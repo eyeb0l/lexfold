@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-25",
+  "surface": "T3 local browser, localhost-only HTTP",
+  "screenshots": [{"width":1280,"height":800,"file":"desktop-overview.png"},{"width":820,"height":1180,"file":"tablet-dossier.png"},{"width":390,"height":844,"file":"mobile-draft.png"}],
+  "functionalChecks": [
+    "Keyboard Tab reached the skip link; Enter moved focus to main.",
+    "Area filter selected Taxation; one catalogue entry remained. Incompatible text returned the empty state. Clear restored results and searching TX-01 returned one entry.",
+    "Followed TX-01 to TX-D1 and inspected draft text. Read actual source extract and correspondence table on the consumer draft.",
+    "Searched 61 instruments for FOIA 2000, expanded DPA 2018 target and observed originating section 40.",
+    "Searched sources for TX-01; verified primary records appeared. Activated catalogue download; browser completed JSON file delivery.",
+    "Expanded a defined-term match for acquiring authority. Scottish and English planning source provisions and different referenced Acts appeared.",
+    "Compared both empirical figures with machine-readable values and table counts. Each bar width derives from the underlying unrounded rate.",
+    "320 px inspection found 30 px catalogue overflow from the long native area selector. CSS changed and retest returned 320 px body for 320 px viewport, with 280 px selector."
+  ],
+  "automatedAccessibility": {
+    "engine":"axe-core 4.10.3",
+    "tags":["wcag2a","wcag2aa","wcag21a","wcag21aa"],
+    "viewport":[390,844],
+    "results":[["index.html",14,0],["catalogue.html",22,0],["TX-01.html",19,0],["CJ-D1.html",24,0],["outcomes.html",21,0],["atlas-ukpga-2000-36.html",22,0],["sources.html",25,0],["downloads.html",15,0]],
+    "resultColumns":["page","applicable rules passed","detected violations"],
+    "boundary":"Representative pages, one browser engine. Automated tests and keyboard inspection do not establish WCAG conformance or screen-reader usability."
+  }
+}

@@ -1,0 +1,9 @@
+# Edition and continuation state
+
+**Baseline:** 1 January 2025. **Research and publication build:** November 2026. Use research/chapters/updates.md when moving from the historical investigation to a possible present-day intervention. Treat a dated official consolidated text as a later editorial reconstruction. Separate date of effect, date of enactment, information available to contemporaries and date of collection.
+
+**Research strategy:** compare decisions across sectors and legal systems, then select sites where a counterexample or source discrepancy can be verified. The study developed a main-text corpus, a separate XHTML-table sensitivity check, a definitions experiment and two administrative-data studies. It moved away from ranking whole Acts once differences in markup and source selection proved consequential. No composite complexity score.
+
+**State of the evidence:** the field records, 35 dossiers and seven major drafts have separate AI reviews. Review files preserve original objections. Substantive proposals include conditional pilots. The repeal study has a restricted legislative candidate and a rejected alternative. No draft is certified for enactment. See docs/AUDIT.md for the release checks.
+
+**Before a next edition:** retain a copy of the frozen data, choose a new common date, recheck enacted and prospective changes plus continuing historical effects, repeat extraction and control cases, then run field studies. Highest-value new evidence is task-level error and cost data, paired testing of staged editorial changes, original-language Welsh sources, and independent legal review by practitioners in each affected jurisdiction. Generalisation to actual case outcomes, uptake and harm remains open. This project contains no individual participant data. No external publication, correspondence, expenditure or deployment was undertaken.

@@ -1,0 +1,61 @@
+{
+  "source": "https://assets.publishing.service.gov.uk/media/67570940f96f5424a4b877d2/foi-statistics-q3-2024-published-data.csv",
+  "denominator": "requests excluding on-hold and lapsed",
+  "strata": {
+    "Q3 2023": {
+      "National Archives": {
+        "received": 5588,
+        "eligible": 5532,
+        "met": 2826,
+        "extension": 288,
+        "late": 2418,
+        "in_time": 3114,
+        "rate": 0.5629067245119306,
+        "weight": 0.29904319152386616
+      },
+      "Other monitored bodies": {
+        "received": 12967,
+        "eligible": 12967,
+        "met": 11001,
+        "extension": 648,
+        "late": 1318,
+        "in_time": 11649,
+        "rate": 0.8983573687051747,
+        "weight": 0.7009568084761338
+      }
+    },
+    "Q3 2024": {
+      "National Archives": {
+        "received": 8247,
+        "eligible": 7766,
+        "met": 3717,
+        "extension": 241,
+        "late": 3808,
+        "in_time": 3958,
+        "rate": 0.5096574813288695,
+        "weight": 0.3924997472960679
+      },
+      "Other monitored bodies": {
+        "received": 12020,
+        "eligible": 12020,
+        "met": 10251,
+        "extension": 664,
+        "late": 1105,
+        "in_time": 10915,
+        "rate": 0.9080698835274542,
+        "weight": 0.607500252703932
+      }
+    }
+  },
+  "results_percentage_points": {
+    "change": -4.63500211219997,
+    "composition_at_2023_rates": -3.1350061837866927,
+    "composition_at_2024_rates": -3.723425088640886,
+    "symmetric_composition": -3.4292156362137893,
+    "symmetric_within_strata": -1.2057864759861814
+  },
+  "total_percent": {
+    "Q3 2023": 79.804313746689,
+    "Q3 2024": 75.16931163448903
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "scope": "Selected publication observations; live source bytes may change.",
+  "receipts": {
+    "rule": {
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01/data.xml",
+      "bytes_sha256": "1b817175e90cc999496c33fed219fccff1bb1021eaee90d3cae1532079650f4b",
+      "matches": {
+        "other than a claim form within the United Kingdom , served": true
+      }
+    },
+    "amendment": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/88/rule/4/made/data.xml",
+      "bytes_sha256": "c746170965fd097177a70e77682dc135ebec494c518ce0b7e3a4bb515a2234d2",
+      "matches": {
+        "after “claim form, served” insert “within the United Kingdom”": true
+      }
+    },
+    "court_rules": {
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06",
+      "bytes_sha256": "48f7f2efbeccfce9835cf89a6cc9761813ec5d05bda1357c2a50c248c170983c",
+      "matches": {
+        "other than a claim form, served within the United Kingdom": true
+      }
+    },
+    "gate": {
+      "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01/data.xml",
+      "bytes_sha256": "f4d8cc6d3495d3301cb901a547debfd63fa69caae0f4087a3a74b74c7c948449",
+      "matches": {
+        "is not less than such amount": true,
+        "is not less than such proportion": true
+      }
+    },
+    "original": {
+      "url": "https://www.legislation.gov.uk/uksi/1996/1654/made/data.xml",
+      "bytes_sha256": "e14fe95e89d06518890f5de492efc256deab46e21eb1ef155dd2ab8365308338",
+      "matches": {
+        "£500": true,
+        "one to four": true
+      }
+    },
+    "money_change": {
+      "url": "https://www.legislation.gov.uk/uksi/2008/838/made/data.xml",
+      "bytes_sha256": "38c3c99f3cf9f4675ba037940f5e08cd5362df9ef3c0efa52f4345ce29fa9a92",
+      "matches": {
+        "for “£500” substitute “£1,000”": true
+      }
+    },
+    "fraction_change": {
+      "url": "https://www.legislation.gov.uk/uksi/1997/2491/made/data.xml",
+      "bytes_sha256": "ffc8d69f5a20f68a26cb6a50d1b4d983409565a1d9360bb8cb928d30fc12e4a4",
+      "matches": {
+        "for the word “four” there shall be substituted the word “five”": true
+      }
+    },
+    "effects": {
+      "url": "https://www.legislation.gov.uk/changes/affected/uksi/1996/1654/data.feed",
+      "bytes_sha256": "50464a11dbac27a6996cfff7cc6356f46d0d5862fe19c23d476fd53faea2af7e",
+      "effects": [
+        {
+          "source": "http://www.legislation.gov.uk/id/uksi/1997/2491",
+          "target": "reg.4",
+          "authority": "reg.2",
+          "applied": "false"
+        },
+        {
+          "source": "http://www.legislation.gov.uk/id/uksi/1997/2491",
+          "target": "reg.4",
+          "authority": "reg.2",
+          "applied": "false"
+        },
+        {
+          "source": "http://www.legislation.gov.uk/id/uksi/2008/838",
+          "target": "reg 3",
+          "authority": "reg 2",
+          "applied": "false"
+        }
+      ]
+    },
+    "sam": {
+      "url": "https://www.gov.uk/api/content/hmrc-internal-manuals/self-assessment-manual/sam121490",
+      "bytes_sha256": "3b245bc0f82ff289aa885ffcb35f8e42ef4e8ec61cc0dc443aae6c9209b37524",
+      "first_published_at": "2016-04-08T17:21:01+01:00",
+      "public_updated_at": "2016-02-23T14:56:19+00:00",
+      "matches": {
+        "80 per cent or more": true
+      }
+    },
+    "salf": {
+      "url": "https://www.gov.uk/api/content/hmrc-internal-manuals/self-assessment-legal-framework/salf303",
+      "bytes_sha256": "1afc60ef65da7fcfd1a7180e289b0a87e5e0f0aec7f405133a55da82011bcf59",
+      "first_published_at": "2016-04-18T15:20:49+01:00",
+      "public_updated_at": "2026-09-28T01:00:00+01:00",
+      "matches": {
+        "more than 80%": true
+      }
+    },
+    "cest": {
+      "url": "https://www.gov.uk/api/content/government/publications/check-employment-status-for-tax-cest-2019-enhancement/check-employment-status-for-tax-cest-usage-data",
+      "bytes_sha256": "3305fb4d46eb37ee5547a010eff31fd79706c4b0abcfe553a84320698a9577a6",
+      "first_published_at": "2020-12-10T15:01:28+00:00",
+      "public_updated_at": "2025-04-30T14:00:00+01:00",
+      "matches": {
+        "558,346 333,431 233,631 1,125,408": true,
+        "392,706 176,452 142,922 712,080": true
+      }
+    }
+  },
+  "effect_rows": 3,
+  "distinct_amendment_target_triples": 2,
+  "unmatched": []
+}

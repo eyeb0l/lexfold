@@ -1,0 +1,397 @@
+{
+  "retrieved_utc": "2026-11-25T03:03:34.505710+00:00",
+  "sources": [
+    {
+      "url": "https://www.legislation.gov.uk/anaw/2016/1/section/45/2025-01-01",
+      "title": "Renting Homes (Wales) Act 2016",
+      "snapshot": "anaw-2016-1-section-45-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "ac66198db5c3c29783550de2e8f7f3731733c02351ce0977019137ab448c5908"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asc/2023/3/schedule/14/2025-01-01",
+      "title": "Historic Environment (Wales) Act 2023",
+      "snapshot": "asc-2023-3-schedule-14-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "dc77a6bf629c34559362046cf1c9556ad7fc4eec71365302172ee50c234d65fd"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asc/2023/3/section/88/2025-01-01",
+      "title": "Historic Environment (Wales) Act 2023",
+      "snapshot": "asc-2023-3-section-88-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "1f0850ebfcba40cc75d70ac318402771ed74f1b207792023b4cbf005181cdca6"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asc/2023/3/section/89/2025-01-01",
+      "title": "Historic Environment (Wales) Act 2023",
+      "snapshot": "asc-2023-3-section-89-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "145849bb10b6f4d9cef2e147897023bbcc0ba27666cc438d1c2a46b5840204cd"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asc/2023/3/section/97/2025-01-01",
+      "title": "Historic Environment (Wales) Act 2023",
+      "snapshot": "asc-2023-3-section-97-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "e67d3c6d63a13fab7a81463507d9a7ee0e0b9c151d229caa4e6deadee55ac87e"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asp/2010/13/section/113/2025-01-01",
+      "title": "Criminal Justice and Licensing (Scotland) Act 2010",
+      "snapshot": "asp-2010-13-section-113-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "d47994ce184a432e969441e3563b9f8afda69e32264147131a250ea81442df7c"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2025-01-01",
+      "title": "The Private Tenancies (Northern Ireland) Order 2006",
+      "snapshot": "nisi-2006-1459-article-5B-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "8bef6384b80b6a8a2815867e347b8fcb3ed0cacc5f41e79ddb0c404e1a3c7a14"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/nisr/2023/20/made",
+      "title": "The Private Tenancies (2022 Act) (Commencement No.1) Order (Northern Ireland) 2023",
+      "snapshot": "nisr-2023-20-made.xml.gz",
+      "version": "as made",
+      "sha256_xml": "990f14b9ba91ab3d473897acb71b3f03afa300ad088ae08c0c5de2c71167def1"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ssi/2011/176/regulation/3/2025-01-01",
+      "title": "The Tenancy Deposit Schemes (Scotland) Regulations 2011",
+      "snapshot": "ssi-2011-176-regulation-3-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "ba5bf82dca48a6d961fee6792366fba9312c46b39025d537b25f01ce15b77672"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ssi/2011/176/regulation/42/2025-01-01",
+      "title": "The Tenancy Deposit Schemes (Scotland) Regulations 2011",
+      "snapshot": "ssi-2011-176-regulation-42-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "3458cc361a0c967c9c6212e304c50abade93ed2e716d4fb5c686eb64d0e68cd9"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2025-01-01",
+      "title": "Interpretation Act 1978",
+      "snapshot": "ukpga-1978-30-section-16-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "9633f6524dc3a6de8a8ee8753410c06ec33b1cb8f52a2f5d8efc39756876a1a5"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1984/27/section/14/2025-01-01",
+      "title": "Road Traffic Regulation Act 1984",
+      "snapshot": "ukpga-1984-27-section-14-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "549cfda01742d3068049b27db8e169ee8cfd0c2bde9d8ea3874101254baaad6c"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1984/27/section/15/2025-01-01",
+      "title": "Road Traffic Regulation Act 1984",
+      "snapshot": "ukpga-1984-27-section-15-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "e2ed18bef801ad2d1c2240858af7a198f7aa77ebae6e47f520238256ecb7328b"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1988/33/section/133/2025-01-01",
+      "title": "Criminal Justice Act 1988",
+      "snapshot": "ukpga-1988-33-section-133-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "825c08a7078daa1fef4f3c91f22ec133bf74c732b077e4bd4d4603e7aa5e7073"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1990/8/schedule/7A/paragraph/13/2025-01-01",
+      "title": "Town and Country Planning Act 1990",
+      "snapshot": "ukpga-1990-8-schedule-7A-paragraph-13-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "afc1e4946dfb826618931e67c6a64db9c698f93ab6727b03f64acd95cd6202b0"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1990/8/schedule/7A/paragraph/2/2025-01-01",
+      "title": "Town and Country Planning Act 1990",
+      "snapshot": "ukpga-1990-8-schedule-7A-paragraph-2-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "8d65d93572424b9b5ffde235a4c82c02f1c168edd4412b0c25f312afcec5d8c8"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/1/2025-01-01",
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "snapshot": "ukpga-1990-9-section-1-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "7259db6bf3a8b271449d2496a56a8d74494f268f226b97cd1569f318d703e009"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/7/2025-01-01",
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "snapshot": "ukpga-1990-9-section-7-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "ec7aed0de92990cb08739c3944e28d2a9cf7694eb89ba3f699f69cc5b3868e90"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/8/2025-01-01",
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "snapshot": "ukpga-1990-9-section-8-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "6857d2ba0443a8d05892cd874b0cbd3c333a67d8bf2babd6fe18827989049d7a"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/9/2025-01-01",
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "snapshot": "ukpga-1990-9-section-9-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "42db608dce47dc8c989ac6e77c86535b627f635e23db0d25c597599288983566"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/91/2025-01-01",
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "snapshot": "ukpga-1990-9-section-91-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "1f1f0e6e67502acc8005f8e9785657a559a4c9ce644a5282ddd5b45f3e2a219c"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/92/2025-01-01",
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "snapshot": "ukpga-1990-9-section-92-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "0e367b787694dfd8ebbc972fa556c1aafd84802404ac596699a7c49827b3997f"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2025-01-01",
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "snapshot": "ukpga-1990-9-section-93-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "7818c295bfda3782476b6919243ac11f4ed12ec314bdaeba881a9aef5356e731"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1995/35/section/28/2025-01-01",
+      "title": "Criminal Appeal Act 1995",
+      "snapshot": "ukpga-1995-35-section-28-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "2c71b9364f1693dd20fd227ec6141ab4dcd398de155c1a25c855dea13fa77534"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1995/35/section/33/2025-01-01",
+      "title": "Criminal Appeal Act 1995",
+      "snapshot": "ukpga-1995-35-section-33-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "db97a504a1ea8a13594adb42bbe609b24017a563af488985531e9268e20cb1d6"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/212/2025-01-01",
+      "title": "Housing Act 2004",
+      "snapshot": "ukpga-2004-34-section-212-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "5bbbef2fb798f50c9df79e9459381b71be2ea285009ebc2c8b5886fc723af456"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/213/2025-01-01",
+      "title": "Housing Act 2004",
+      "snapshot": "ukpga-2004-34-section-213-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "756b3cc950bb1689a3fd44bd13347e568da8f54cd113edb07d0a939bc914f6f8"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/214/2025-01-01",
+      "title": "Housing Act 2004",
+      "snapshot": "ukpga-2004-34-section-214-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "2d898e4df881b09303e1529fc6be27011556048a981ae95259ad76800ff6bde7"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215/2025-01-01",
+      "title": "Housing Act 2004",
+      "snapshot": "ukpga-2004-34-section-215-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "4267f1abc7c1ff572d61334c79522507ec819784c3ca2ab001ef4a10e1b69d67"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215A/2025-01-01",
+      "title": "Housing Act 2004",
+      "snapshot": "ukpga-2004-34-section-215A-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "22936bfc07a57aee61d11a4c2add860d73530a0a4e1988b367529e3862fbea42"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215B/2025-01-01",
+      "title": "Housing Act 2004",
+      "snapshot": "ukpga-2004-34-section-215B-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "a7b7e41e97d912f000193d5ec1c7e33dfc9f4442c20721ced1285eae29dc0d9b"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2008/4/schedule/27/paragraph/22/2025-01-01",
+      "title": "Criminal Justice and Immigration Act 2008",
+      "snapshot": "ukpga-2008-4-schedule-27-paragraph-22-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "1d99e44115616cf77b9996b4ab52ed52f0d035639eab8081388e0bbab901b5bc"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2008/4/section/61/2025-01-01",
+      "title": "Criminal Justice and Immigration Act 2008",
+      "snapshot": "ukpga-2008-4-section-61-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "44b43ed6f2b00fd3dc6d63de455051230511e61336e2cd71cc7d45955a8f0cbd"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/6/2025-01-01",
+      "title": "Tenant Fees Act 2019",
+      "snapshot": "ukpga-2019-4-schedule-2-paragraph-6-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "d3b6a239adf5aa47e07d0bb238afee0434050676a8a660ad10a48aa7618dcedc"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/7/2025-01-01",
+      "title": "Tenant Fees Act 2019",
+      "snapshot": "ukpga-2019-4-schedule-2-paragraph-7-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "feb85b690e7aa089334ebdcc9858c62a0410ffce66a8002cbb1a9095bce7d2d3"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2019/4/section/28/2025-01-01",
+      "title": "Tenant Fees Act 2019",
+      "snapshot": "ukpga-2019-4-section-28-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "e4622241521a3c9e4fc1efbeed4a71a14b7f665c9f5f4ff3bf969ba6eedabbea"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2024/10/section/93/2025-01-01",
+      "title": "Automated Vehicles Act 2024",
+      "snapshot": "ukpga-2024-10-section-93-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "54afa79b77dc58e914e7d48e766c0a3b71810d30e6880facedcb3348f11c4d0a"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2024/10/section/99/2025-01-01",
+      "title": "Automated Vehicles Act 2024",
+      "snapshot": "ukpga-2024-10-section-99-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "3ed63ea768bc227a1f31b492f6a15306896886f0c573d712c4a557752e04f9c1"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1995/3061/made",
+      "title": "The Criminal Appeal Act 1995 (Commencement No. 1 and Transitional Provisions) Order 1995",
+      "snapshot": "uksi-1995-3061-made.xml.gz",
+      "version": "as made",
+      "sha256_xml": "bef2e638776430fa751a566f2ed22ec47ee48f376ae74b75767f91a92cb9d286"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2001/24/made",
+      "title": "The Authorisation of Works (Listed Buildings) (England) Order 2001",
+      "snapshot": "uksi-2001-24-made.xml.gz",
+      "version": "as made",
+      "sha256_xml": "5ac42eef3ef69458ea94e79024dfe6c70a7c51faef87b881276d35c3f2ea286f"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2007/797/article/2/2025-01-01",
+      "title": "The Housing (Tenancy Deposits) (Prescribed Information) Order 2007",
+      "snapshot": "uksi-2007-797-article-2-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "627b194915f658b343c474e5c77d5a0a7140f4e27ca264a0e1c621547b25a183"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2008/2993/made",
+      "title": "The Criminal Justice and Immigration Act 2008 (Commencement No. 4 and Saving Provision) Order 2008",
+      "snapshot": "uksi-2008-2993-made.xml.gz",
+      "version": "as made",
+      "sha256_xml": "d12a0cebd58df67f43f8e3cef69c193fb478c6587c7fc9bebee3719cad54e312"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2089/regulation/13/2025-01-01",
+      "title": "The Local Authorities (Executive Arrangements) (Meetings and Access to Information) (England) Regulations 2012",
+      "snapshot": "uksi-2012-2089-regulation-13-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "e1c4103d646fcb6c37006dae899602acd87e008075b9ca1bbdd5189d98ad9a5d"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2013/2148/schedule/1/2025-01-01",
+      "title": "The Town and Country Planning (Isles of Scilly) Order 2013",
+      "snapshot": "uksi-2013-2148-schedule-1-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "e37aa856e65063db266b86429ca096def4b60415dba7b7e73edfd5a9842c93b6"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/6/2025-01-01",
+      "title": "The Openness of Local Government Bodies Regulations 2014",
+      "snapshot": "uksi-2014-2095-regulation-6-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "83afb2a91c325916ea80e27802d1f92bfb23e6d9f259022bc5de0c2063dc33f0"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/7/2025-01-01",
+      "title": "The Openness of Local Government Bodies Regulations 2014",
+      "snapshot": "uksi-2014-2095-regulation-7-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "85310e5c10b31c5510f8e9cf1464cc2fca1722bd2f512371169d860d8cb786f9"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/8/2025-01-01",
+      "title": "The Openness of Local Government Bodies Regulations 2014",
+      "snapshot": "uksi-2014-2095-regulation-8-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "f4f164eeef54e6d33a105133c866e1a490c06aeca1a4d183e646a1cfb69faa1d"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/9/2025-01-01",
+      "title": "The Openness of Local Government Bodies Regulations 2014",
+      "snapshot": "uksi-2014-2095-regulation-9-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "7dd2f5c6da9aa4817de479455be972c02a85a4486e56d18f7a75a3c040f72110"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2017/571/regulation/18/2025-01-01",
+      "title": "The Town and Country Planning (Environmental Impact Assessment) Regulations 2017",
+      "snapshot": "uksi-2017-571-regulation-18-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "332b4e50abcb66f5407757d9d202ea2f5e8eddfec644f459c4b9a0d4fb2656d3"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2017/571/regulation/26/2025-01-01",
+      "title": "The Town and Country Planning (Environmental Impact Assessment) Regulations 2017",
+      "snapshot": "uksi-2017-571-regulation-26-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "db650cd4a28dc52e6a6d1649d95ea3a29018ae0d506a70a55d901cc40318b4e3"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2017/571/regulation/4/2025-01-01",
+      "title": "The Town and Country Planning (Environmental Impact Assessment) Regulations 2017",
+      "snapshot": "uksi-2017-571-regulation-4-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "06f2cdd617c17b159501d2858895a7169137955c4b617a98fc46a52aaee72129"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2024/44/made",
+      "title": "The Environment Act 2021 (Commencement No. 8 and Transitional Provisions) Regulations 2024",
+      "snapshot": "uksi-2024-44-made.xml.gz",
+      "version": "as made",
+      "sha256_xml": "51a9e75ec7aa29cc0c53f73f943b404f22b2765a62899b3865e9bfac75614902"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2024/47/regulation/3/2025-01-01",
+      "title": "The Biodiversity Gain Requirements (Exemptions) Regulations 2024",
+      "snapshot": "uksi-2024-47-regulation-3-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "a787251cc108daa25d8b6f485494dc9372eb7cc5351193b7c3ead0045772c6b5"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/wsi/2022/1172/regulation/8/2025-01-01",
+      "title": "The Renting Homes (Wales) Act 2016 (Saving and Transitional Provisions) Regulations 2022",
+      "snapshot": "uksi-2022-1172-regulation-8-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "5f8e83547f5617c218079fba3c1ec9182029a82b85c6c7b36253feff13a49575"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/wsi/2022/1172/regulation/9/2025-01-01",
+      "title": "The Renting Homes (Wales) Act 2016 (Saving and Transitional Provisions) Regulations 2022",
+      "snapshot": "uksi-2022-1172-regulation-9-2025-01-01.xml.gz",
+      "version": "as at 2025-01-01",
+      "sha256_xml": "dab6f6c6d1fd2098f13179d22ba1267e0b97e05f27a62b96ca195783ed9da449"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/wsi/2024/860/made",
+      "title": "The Historic Environment (Wales) Act 2023 (Commencement) Order 2024",
+      "snapshot": "wsi-2024-860-made.xml.gz",
+      "version": "as made",
+      "sha256_xml": "a67675e95d06edfc3adedc36167dcc139da43fea76dd13a8bbf52fb1238b29d8"
+    }
+  ]
+}

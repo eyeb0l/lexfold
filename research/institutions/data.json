@@ -1,0 +1,152 @@
+{
+  "areas": [
+    {
+      "name": "Immigration and nationality",
+      "analysis": "The same calendar date can select different rules for neighbouring paragraphs of a single statement of changes. In HC 590 the implementation block for APP SW1–28 uses the sponsor’s certificate, with an express family link. Another block uses the application. A timeline of the main applicant alone loses information. British nationality poses a different problem: proof of a historical status may fail even when the legal proposition is clear. The National Audit Office's Windrush investigation describes the gap between legal status and documents. A more legible edition of the Rules could help an adviser identify an applicable rule. It cannot reconstruct the Home Office's missing records or determine entitlement to citizenship.",
+      "sources": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-590-14-march-2024/statement-of-changes-to-the-immigration-rules-hc-590-14-march-2024-accessible-version",
+        "https://www.gov.uk/government/publications/simplifying-the-immigration-rules-a-response/simplifying-the-immigration-rules-a-response-accessible",
+        "https://www.gov.uk/government/collections/archive-immigration-rules",
+        "https://www.legislation.gov.uk/ukpga/1971/77/section/3/2025-01-01",
+        "https://supremecourt.uk/uploads/uksc_2011_0182_judgment_9be2bb232f.pdf",
+        "https://www.nao.org.uk/reports/handling-of-the-windrush-situation/"
+      ]
+    },
+    {
+      "name": "Criminal law and sentencing",
+      "analysis": "The Sentencing Code supplies an unusually strong UK demonstration of how to simplify a system of temporal versions. Section 2 selects the regime by conviction for the offence, including subsequent dealings with an old sentence. Parliament used a separate pre-consolidation Act to alter the temporal operation of earlier law. That change is substantive in method even where the policy is continuity. Section 1(4) preserves lower historical maxima and subsection (5) retains specific exceptions. A single text therefore still requires facts about the offence. This is an England and Wales example; importing its thresholds into Scottish sentencing or Northern Ireland would be a category error. The Commission's pre-enactment account of errors supports investigation of the mechanism. It supplies no controlled estimate here of the Code's effect on appeals.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2020/9/section/1/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2020/9/schedule/1/2025-01-01",
+        "https://lawcom.gov.uk/project/sentencing-code/"
+      ]
+    },
+    {
+      "name": "Legislative maintenance",
+      "analysis": "Statute Law (Repeals) Act 2013 s 1 makes the repeal expressly subject to Schedule 2. Interpretation Act 1978 s 16 protects, among other things, accrued liabilities and proceedings unless contrary intention appears. Together they show why a count of old Acts cannot identify safe repeals. The Welsh statutory programme adds something a catalogue cannot achieve: a named pair of office-holders, a reporting cycle, and a duty to consider accessibility in both languages. The Law Commission’s 2018 Welsh planning report followed consultation and produced 193 recommendations; the 2020 response was a further decision point. Treating the report as enacted law at the baseline would skip the legislature.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/2013/2/section/1/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2013/2/schedule/2/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2025-01-01",
+        "https://lawcom.gov.uk/repeals/",
+        "https://www.legislation.gov.uk/anaw/2019/4/section/2/2025-01-01",
+        "https://lawcom.gov.uk/project/planning-law-in-wales/"
+      ]
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "LX-IMM-01",
+      "title": "Record which event selects each version of an immigration rule",
+      "area": "Immigration and nationality",
+      "classification": "E",
+      "problem": "An adviser can find the archive for 4 April 2024 and still apply the wrong edition to a later application. The missing input may belong to another person.",
+      "law": "Immigration Act 1971 s 3(2) requires statements of the Rules and changes to be laid. HC 590, Implementation, has several blocks for the same effective date. The certificate-based block includes APP SW1–28 and applications by a partner or dependent child of the specified applicant.",
+      "evidence": "Verified counterexample: a qualifying main application made on 5 April using a certificate issued on 3 April, and a linked dependent application, fall within the saving for that block. Looking up both on the application date alone points to the changed edition. An unrelated applicant with a certificate issued on 4 April cannot invoke this saving. This establishes an error in the lookup method; frequency is unknown.",
+      "proposal": "Alongside each future statement publish paragraph identifiers, old-version link, effective date, event, comparator, linked-person predicate and exceptions in a downloadable table. Print the row alongside the operative words. Record ‘requires legal assessment’ for a condition that cannot be expressed reliably. The Commission already recommended date and transition information; the additional proposal is paragraph-level scope and explicit relationship tests.",
+      "effects": "Publication pilot. No power to add admissibility conditions or determine an application. In R (Alvi) v SSHD [2012] UKSC 33 the Supreme Court examined the statutory laying requirement for rules affecting qualification. Treat a mismatch as an editorial incident and refer to the laid instrument; any substantive new selection criterion would need an appropriate legislative basis, including laying Rules under s 3(2) where applicable. Courts adjudicate legality.",
+      "distribution": "Applicants with dependants and advisers handling historic applications may gain most. Version management costs fall on the Home Office. An inaccurate official-looking lookup could harm an unrepresented applicant more than a professional. Offer printable rows, assisted access and corrections with version history.",
+      "implementation": "Home Office Rules team pairs one drafter with an independent caseworker. Replay old and new cases blinded to the expected answer, include ambiguous and linked-person facts. Check paragraph coverage before publication. Keep archives accessible indefinitely for the pilot. UK immigration scope; test the particular routes and exceptions only.",
+      "objection": "A second representation creates a fresh source of errors, especially under urgent changes. Publication of precise commencement prose might achieve most of the benefit more cheaply. Compare both with existing archives in a task trial.",
+      "confidence": "High confidence in the counterexample. Moderate confidence in feasibility. No estimate of decision error, caseworker minutes or appeal reduction. Retain only if fewer wrong-version choices justify dual maintenance.",
+      "sources": [
+        "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-590-14-march-2024/statement-of-changes-to-the-immigration-rules-hc-590-14-march-2024-accessible-version",
+        "https://www.gov.uk/government/publications/simplifying-the-immigration-rules-a-response/simplifying-the-immigration-rules-a-response-accessible",
+        "https://www.gov.uk/government/collections/archive-immigration-rules",
+        "https://www.legislation.gov.uk/ukpga/1971/77/section/3/2025-01-01",
+        "https://supremecourt.uk/uploads/uksc_2011_0182_judgment_9be2bb232f.pdf",
+        "https://www.nao.org.uk/reports/handling-of-the-windrush-situation/"
+      ]
+    },
+    {
+      "id": "LX-CRIM-01",
+      "title": "Keep mixed-date sentencing cases in consolidation tests",
+      "area": "Criminal law and sentencing",
+      "classification": "E",
+      "problem": "A code described as applying from a particular date encourages readers to use the hearing date for every count. On one hearing day different offences can require different regimes.",
+      "law": "Sentencing Act 2020 s 2(1)–(3); Sentencing (Pre-consolidation Amendments) Act 2020 s 1(2)–(6) and Sch 1. The first selects Code entry; the second controls the clean sweep and its exceptions. Neither is a sentencing tariff.",
+      "evidence": "A conviction on 30 November 2020 dealt with on 2 December remains outside the Code. A conviction on 1 December crosses the entry gate, subject to separate temporal safeguards. A later direction to treat an old offender as just convicted does not by itself switch the regime. These are statutory regression cases, not observed judicial mistakes.",
+      "proposal": "For proposed amendments to Code application or sentences carrying changed maxima, publish a per-offence regression sheet. Each row must give the conviction date, offence date, later procedural event and affected maximum or exception. Refer unresolved classification to the court.",
+      "effects": "The sheet accompanies proposals. It has no effect on discretion, sentencing power, Article 7 protections, criminal appeal or the meaning of conviction. A general statutory clean sweep in welfare or tax is rejected without specific evidence and authority.",
+      "distribution": "Court staff and representatives would gain a check on mixed-date files. Victims and defendants have distinct interests in lawful, timely sentencing. The cost of maintaining realistic cases falls on legislative teams; errors in a calculator could be severe.",
+      "implementation": "England and Wales. Start in pre-introduction scrutiny with Ministry of Justice drafters and criminal practitioners. Keep the prior text for old cases. Check a later amendment against every previously published regression before considering operational use.",
+      "objection": "Worked examples can be overread as an exhaustive list. Exception-heavy files and transitional powers are particularly resistant to automation; publish failure cases and leave the sentence itself uncomputed.",
+      "confidence": "High for the entry gate; no assurance of any individual sentence, incidence of mixed-date cases, improved outcomes or suitability for other jurisdictions.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2020/9/section/1/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2020/9/schedule/1/2025-01-01",
+        "https://lawcom.gov.uk/project/sentencing-code/"
+      ]
+    },
+    {
+      "id": "LX-MAINT-01",
+      "title": "Require a residual-use file before advancing a repeal candidate",
+      "area": "Legislative maintenance",
+      "classification": "E",
+      "problem": "A citation graph can give an old provision no incoming edges while live rights, contracts, investigations or transitional regimes still depend on it. An erroneous repeal imposes concentrated costs on people with old claims.",
+      "law": "The 2013 repeals Act s 1 links Sch 1 to express savings in Sch 2. Interpretation Act 1978 s 16 is a default qualified by contrary intention. It is not a legal determination of every potential future entitlement under every system.",
+      "evidence": "The 2013 Act supplies a counterexample to a mechanical deletion workflow. Its general repeal list alone does not express the complete legislative outcome. The Commissions' historical work included bespoke draft legislation and consultation; this proposal adds an inspectable record of failed searches and counterexamples. Schedule 2 paragraph 1 preserves corporate status after repeal of the 1806 Act. Paragraph 2 preserves the continuing operation of still-effective provisions of confirmed provisional orders.",
+      "proposal": "Pilot a public repeal file containing predecessor and successor provisions, extent and application, affected cohorts, expressly saved matters, unresolved cases, search perimeter and reasons for treating any remaining risk as acceptable. Publish withdrawn candidates alongside successful ones.",
+      "effects": "Procedural change in preparing recommendations. No repeal is authorised by an empty file. Any later repeal and its savings still require the competent legislature. Do not infer UK-wide application of s 16 to each devolved instrument.",
+      "distribution": "Cost is front-loaded for sponsoring departments. Small claimants and people without a digital trail are the least visible in administrative use data. Include archival and professional consultation rather than requiring these groups to prove continuing use.",
+      "implementation": "Start with one candidate from an existing programme. Obtain input from the relevant administration and custodians of old schemes. Require a named sign-off owner, preserve consultation objections, and send unresolved rights cases back for policy determination.",
+      "objection": "Existing Commission practice may already discover all material risks. Publishing the file may add cost or expose protected case details. Pilot with redacted hypothetical cases and compare added discoveries with normal scrutiny.",
+      "confidence": "High confidence that zero measured degree cannot establish obsolescence. Uncertain marginal value of a public file. Do not proceed to a general reporting duty until tested.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/2013/2/section/1/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2013/2/schedule/2/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2025-01-01",
+        "https://lawcom.gov.uk/repeals/"
+      ]
+    },
+    {
+      "id": "LX-MAINT-02",
+      "title": "Pilot a legal-effect statement for consolidation amendments",
+      "area": "Legislative maintenance",
+      "classification": "E",
+      "problem": "Calling a Bill a consolidation does not tell a committee which differences require a policy decision. A table mapping section numbers can conceal changed triggers or delegated powers.",
+      "law": "Legislation (Wales) Act 2019 s 2 establishes a programme for accessibility. New Zealand Legislation Act 2019 ss 92–99 provide a distinct revision procedure, defined powers and certification. The two regimes solve different institutional problems.",
+      "evidence": "The UK sentencing example separates preparatory modifications from the Code. Australian Law Reform Commission Report 141 recommendations 24–25 connect navigability to delegation and parliamentary accountability. Lords Delegated Powers Committee, HL Paper 106, ch 3 identifies guidance acting as disguised legislation. UK consolidation already uses Tables of Origins. Section 1 of the Consolidation of Enactments (Procedure) Act 1949 provides for a memorandum of proposed corrections and minor improvements in its particular procedure. Publish the additional material alongside these existing documents.",
+      "proposal": "For one consolidation, accompany each clause group with old-law sources, intended differences, difficult cases and the person responsible for resolving them. Publish the corresponding document in Welsh where relevant. Place intentional policy changes before the legislature explicitly; allow contested equivalence to be marked unresolved.",
+      "effects": "An administrative pilot can inform scrutiny. It cannot bind courts, change parliamentary procedure or confer a correction power. Any mandatory legislative procedure would require separate constitutional design.",
+      "distribution": "Committees and specialist advisers may gain time; backbenchers and affected groups gain a traceable place to object. Small drafting teams may face an unfunded translation and maintenance burden. Fund bilingual review at preparation stage.",
+      "implementation": "Start with a willing sponsor and competent legislature. In Wales build on the statutory programme. A Northern Ireland pilot requires a funded owner: the Commission’s non-operational status was reported in the 2022–23 Law Commission report. Each legislature determines its own scrutiny process.",
+      "objection": "Certification can become a formality or lend undue authority to a non-binding view. New Zealand's revision powers and legislative institutions do not transfer wholesale. Measure whether independent readers actually detect seeded differences in a non-live trial.",
+      "confidence": "Moderate support for a bounded pilot; no evidence here for a UK-wide statutory certification office. Resource and scrutiny effects need direct observation.",
+      "sources": [
+        "https://www.legislation.gov.uk/anaw/2019/4/section/2/2025-01-01",
+        "https://lawcom.gov.uk/project/planning-law-in-wales/",
+        "https://www.legislation.govt.nz/act/public/2019/58/en/2024-07-01.pdf",
+        "https://www.alrc.gov.au/wp-content/uploads/2024/01/ALRC-FSL-Final-Report-141.pdf",
+        "https://publications.parliament.uk/pa/ld5802/ldselect/lddelreg/106/10607.htm",
+        "https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2024/11/AnnualReport-22-23_Law_Commission.pdf",
+        "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2020/9/section/1/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/33/section/1",
+        "https://researchbriefings.files.parliament.uk/documents/SN07156/SN07156.pdf"
+      ]
+    }
+  ],
+  "drafts": [
+    {
+      "id": "DR-SENT-01",
+      "dossier": "LX-CRIM-01",
+      "title": "Which convictions fall outside the Sentencing Code?",
+      "text": "Proposed substitution for section 2 of the Sentencing Act 2020\n\n(1) The Sentencing Code does not apply where a person is convicted of an offence before 1 December 2020.\n\n(2) A provision corresponding to a provision of the Sentencing Code continues on and after that date to have effect as regards dealing with a person—\n(a) for an offence of which the person was convicted before that date, and\n(b) in relation to a sentence passed for an offence of which the person was convicted before that date.\n\n(3) Subsection (2) continues to apply where, on or after that date, a court dealing with a person in relation to an offence of which the person was convicted before that date is required to treat the person as just convicted of the offence.",
+      "notes": "The entry gate and subsection anchors are retained. Subsection (3) expresses the continuing effect directly. Deal with each offence separately. Failure to meet the condition removes this exclusion only. It says nothing about the sentence available under other provisions.",
+      "correspondence": "Old s 2(1) → (1), existing exclusion and scope. Old s 2(2)(a) and (b) → (2)(a) and (b), both categories of later dealings. Old s 2(3) → (3), a later deeming event preserves the old-law rule. No anchor is reassigned.",
+      "consequences": "Substitute section 2 only. Existing subsection numbers continue to identify the same subjects. Search external instruments and historic references before any introduction. Leave the pre-consolidation Act s 1 and Sch 1 in place.",
+      "savings": "If enacted prospectively, the substitution must have effect without prejudice to anything previously done or any proceedings already under way under section 2 as previously in force. Preserve the old text for appeals. Do not reopen a sentence solely by reason of the substitution.",
+      "tests": "Convicted 30 November, sentenced 2 December 2020: both preserve corresponding provisions. Convicted exactly 1 December: neither excludes by s 2. Two offences with convictions either side: test separately in each text. Old conviction treated as just convicted after 1 December: both continue corresponding law. Offence predates December but conviction is later: neither excludes on that fact alone; maximum and Sch 1 still require investigation.",
+      "limitations": "Separate review identified narrower wording in the first draft and a risk to citations in later proceedings. This revision restores the original exclusion and subsection numbers. The resulting change is modest. Retain the existing section unless a controlled comparison shows that the positive statement in subsection (3) improves comprehension. No general equivalence or readiness for enactment is claimed.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2020/9/section/1/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2020/9/schedule/1/2025-01-01",
+        "https://lawcom.gov.uk/project/sentencing-code/"
+      ]
+    }
+  ]
+}

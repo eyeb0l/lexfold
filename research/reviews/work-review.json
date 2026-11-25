@@ -1,0 +1,139 @@
+[
+  {
+    "id": "INF-01",
+    "objection": "One intake channel could turn an oral environmental request into an invalid written-only process, or disclose personal data to the public. The three notices also need to be read by outcome.",
+    "evidence": "Regulation 5 lacks FOIA s 8’s writing condition. The Home Office notice makes separate findings on regime, completeness and timeliness. In IC-176096-Y7H5 FOIA was correct. That is a counterexample to a presumption that disputed cases are all EIR, rather than another proven misclassification.",
+    "disposition": "Retain staff-side item-by-item pilot, private responses and original receipt. Count directions of actual correction separately in evaluation.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/2000/36/section/8/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/2004/3391/regulation/5/2025-01-01",
+      "https://ico.org.uk/action-weve-taken/decision-notices/2024/07/ic-277736-j5z7/",
+      "https://ico.org.uk/action-weve-taken/decision-notices/2024/01/ic-176096-y7h5/"
+    ]
+  },
+  {
+    "id": "INF-02",
+    "objection": "A simple 40-day deadline could authorise delaying until the last day, or be applied to a Scottish public authority.",
+    "evidence": "Regulation 11(4) contains both promptness and an outer ceiling. Scottish reg 16(4) gives 20 days as its ceiling; under (5) a finding of noncompliance entails immediate remedial steps. The Cheshire West notice found a procedural breach while upholding withholding.",
+    "disposition": "Retain a dated, jurisdiction-specific notice. The proposal is a test of understanding; cases of delay do not prove drafting caused delay.",
+    "sources": [
+      "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01",
+      "https://www.legislation.gov.uk/ssi/2004/520/regulation/16/2025-01-01",
+      "https://ico.org.uk/action-weve-taken/decision-notices/2022/08/ic-111462-p2k5/"
+    ]
+  },
+  {
+    "id": "INF-03",
+    "objection": "An in-time series could be mistaken for the percentage answered within 20 days. Changes in case mix can move the series even if offices get no worse.",
+    "evidence": "The Cabinet Office methodology expressly counts permitted extensions, including public interest, EIR complexity and certain archival records. TNA accounts for 73% of the other monitored bodies’ volume in Q3. Independently retrieved both quarters of the original CSV. The eligible-denominator reconstruction and symmetric two-stratum decomposition give a 4.64-point overall fall, 3.43 points assigned to composition and 1.21 points to changes within strata. Choice of decomposition order shifts the composition term from 3.14 to 3.72 points.",
+    "disposition": "Revised to explain the denominator’s timeliness convention. A rationale-coded sample remains defensible; effects on aggregate delay remain unmeasured.",
+    "sources": [
+      "https://www.gov.uk/government/statistics/freedom-of-information-statistics-july-to-september-2024/freedom-of-information-statistics-july-to-september-2024-bulletin"
+    ]
+  },
+  {
+    "id": "DAT-01",
+    "objection": "Treating all listed provisions independently would misdescribe how the article 5 principles can operate in combination. The statute also limits which decisions require the specific para 4B record.",
+    "evidence": "SI 2024/342, reg 3 new para 4A(2)(b),(c) refers to para 4(2)(a)–(f). Paragraph 4A(4) permits the combined case involving (g); para 4B(1) refers back to decisions mentioned in 4A(4).",
+    "disposition": "Revised to identify the separate and combined tests. Keep retrospective sampling of legally specified decisions and record any access bias caused by sampling only recorded cases.",
+    "sources": [
+      "https://www.legislation.gov.uk/uksi/2024/342/made",
+      "https://www.legislation.gov.uk/ukpga/2018/12/schedule/2/2025-01-01"
+    ]
+  },
+  {
+    "id": "DAT-02",
+    "objection": "A historical export that removes later enactments indiscriminately could mislead a court about what governs the earlier facts today.",
+    "evidence": "The explicit deemed commencement in DUAA 2025 s 78(5) reaches 1 January 2024 and accompanies, among other provisions, new UK GDPR art 15(1A). Ordinary metadata about the date of retrieval cannot reproduce past knowledge.",
+    "disposition": "Retain clearly distinguished legally effective and contemporary-evidence views. Do not assert how the 2025 Act affects proceedings beyond its actual terms.",
+    "sources": [
+      "https://www.legislation.gov.uk/eur/2016/679/article/15/2025-01-01",
+      "https://www.legislation.gov.uk/ukpga/2025/18/section/78/enacted"
+    ]
+  },
+  {
+    "id": "CON-01",
+    "objection": "A date receipt after a repair can look like an unconditional right to reject, including while a reasonable time for repair has yet to pass.",
+    "evidence": "CRA s 22(7) is conditional on nonconformity of goods supplied in response. Section 23(5)–(7) separately addresses reasonable time and significant inconvenience. The seven-day comparison does not adjudicate either issue.",
+    "disposition": "Retain pilot with conditional language and separate assessment of facts. Changes to the draft waiting-period boundary recorded under DR-CON-01.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01",
+      "https://www.legislation.gov.uk/ukpga/2015/15/section/23/2025-01-01"
+    ]
+  },
+  {
+    "id": "CON-02",
+    "objection": "A missed cancellation route or personalised-product exclusion can be wrongly applied to every route arising from the sale. Equally, a bespoke specification does not itself prove breach.",
+    "evidence": "CCR reg 28(1)(b) is an exclusion from Part 3 for specified goods. CRA s 19(3) requires an underlying failure of conformity engaging its listed statutory terms.",
+    "disposition": "Retain separate, nonexclusive entry questions and human escalation. Product type and method of payment alone cannot establish rights.",
+    "sources": [
+      "https://www.legislation.gov.uk/uksi/2013/3134/regulation/28/2025-01-01",
+      "https://www.legislation.gov.uk/ukpga/2015/15/section/19/2025-01-01"
+    ]
+  },
+  {
+    "id": "CO-01",
+    "objection": "The look-back mechanism could be mistaken for permission to refile earlier accounts on favourable new thresholds or to ignore an ineligible group.",
+    "evidence": "SI 2024/1303 regs 2(2), 3(1)–(3), 9 tie the purpose of the assumed prior facts to the later year. Sections 382–384 and 477–479 impose separate group and audit questions.",
+    "disposition": "Retain with an explicit financial year and relief, independently checked the illustration; do not output audit exemption from a size result alone.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/2006/46/section/382/2025-01-01",
+      "https://www.legislation.gov.uk/ukpga/2006/46/section/478/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/2024/1303/made"
+    ]
+  },
+  {
+    "id": "FIN-01",
+    "objection": "A cross-register link may lend official credibility to an impersonator whose target has found a genuine company.",
+    "evidence": "FSMA s 19 distinguishes authorised and exempt persons. The two named FCA warnings affirm specific impersonation attempts and identify distinct contact information; neither is a trial of cross-register links.",
+    "disposition": "Retain only as a behavioural trial which measures correct contact verification and can stop on false confidence.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/2000/8/section/19/2025-01-01",
+      "https://www.fca.org.uk/news/warnings/financial-compliance-agency-clone-fca-authorised-firm",
+      "https://www.fca.org.uk/news/warnings/wwwfcmlimitedcom-clone-fca-authorised-firm"
+    ]
+  },
+  {
+    "id": "FIN-02",
+    "objection": "A valid card transaction, a £500 basket or foreign sale alone proves neither a qualifying chain nor underlying breach.",
+    "evidence": "CCA s 75(3)(b) applies the limit to the cash price for the single item. Sections 75(1) and 12(b),(c) govern the financing chain. OFT v Lloyds [2]–[8] concerns qualifying arrangements funding foreign transactions, not every foreign credit agreement.",
+    "disposition": "Retain item-level and party-level fields, no automatic adverse answer on country or deposit and specialist route where the connection is contested.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/1974/39/section/75/2025-01-01",
+      "https://www.legislation.gov.uk/ukpga/1974/39/section/12/2025-01-01",
+      "https://publications.parliament.uk/pa/ld200607/ldjudgmt/jd071031/lloyds-1.htm"
+    ]
+  },
+  {
+    "id": "DR-INF-01",
+    "objection": "Substituting a positive mental-state formulation for “appears to” before the representations stage risks changing who may bring an objection. A numerical test also cannot decide urgency.",
+    "evidence": "The original reg 11(1) uses appearances while (2) uses belief; (4) requires action as soon as possible. Cross-checked both drafts and ran the revised test suite.",
+    "disposition": "Revised to preserve the original first-stage threshold. The receipt event, promptness and required corrective notice survive. Full enactment still requires clearance of external cross-references.",
+    "sources": [
+      "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/2004/3391/regulation/18/2025-01-01"
+    ]
+  },
+  {
+    "id": "DR-CON-01",
+    "objection": "The first draft said the waiting period includes two days and the days between. That did not define its bounds and left the effect of an unreturned item uncertain.",
+    "evidence": "CRA s 22(8) defines when the period begins and ends separately. The end may never arrive. Section 23(6) and (7) separately guard reasonable repair time. An arithmetic model of completed repairs could not detect this drafting problem.",
+    "disposition": "Revised to reinstate the begin/end structure and test an open waiting period. Reran eight test methods covering the two drafts, including 28,365 completed repair and 6,144 EIR combinations. Outside the single completed repair examples, retain a legal review before enactment.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01",
+      "https://www.legislation.gov.uk/ukpga/2015/15/section/23/2025-01-01"
+    ]
+  },
+  {
+    "id": "INF-04",
+    "objection": "Forty working days might be misdescribed as a binding legal deadline, or a ban on accepting a complaint sooner. Publication of acceptance guidance could already achieve most of the proposed benefit.",
+    "evidence": "FOIA s 50(2)(a) qualifies the duty to decide in the absence of exhaustion of a conforming complaints process. ICO notice IC-296282-R4L3 distinguishes code guidance from a statutory internal review. Recommendation 2 of the 2016 report actually sought a 20-working-day statutory limit. The 2023 bulletin confirms 617 reversals in whole or part, with known outcomes as denominator.",
+    "disposition": "Retain the reminder and access audit. The suggested statutory option is conditional on showing that actual refusal solely for non-exhaustion after 40 days denies access. Preserve discretion to accept earlier complaints and assess the EIR application separately.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/2000/36/section/50/2025-01-01",
+      "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/504139/Independent_Freedom_of_Information_Commission_Report.pdf",
+      "https://www.gov.uk/government/statistics/freedom-of-information-statistics-annual-2023/freedom-of-information-statistics-annual-2023-bulletin",
+      "https://ico.org.uk/media2/migrated/decision-notices/4031590/ic-296282-r4l3.pdf"
+    ]
+  }
+]

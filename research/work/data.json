@@ -1,0 +1,591 @@
+{
+  "cutoff": "2025-01-01",
+  "areas": [
+    {
+      "name": "Taxation",
+      "analysis": "A percentage can have the right numerical value and the wrong legal boundary. Income-tax payments on account depend on the previous year’s assessment, a defined amount deducted at source and two inclusive thresholds. Their operative values occupy two different amending instruments. Dissatisfaction with payment timing concerns a separate policy trade-off about working capital and accurate in-year estimates. HMRC’s 2021 timely-payment exercise favoured further testing. A threshold concordance can be evaluated without deciding who should finance the interval between earning and paying tax.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1996/1654/made",
+        "https://www.legislation.gov.uk/uksi/1997/2491/made",
+        "https://www.legislation.gov.uk/uksi/2008/838/made",
+        "https://www.gov.uk/government/calls-for-evidence/call-for-evidence-timely-payment"
+      ]
+    },
+    {
+      "name": "Employment",
+      "analysis": "Two tasks described as determining employment status can have different legal objects. Uber concerned workers’ protective rights. PGMOL concerned whether individual engagements were contracts of employment for tax and National Insurance. The Supreme Court remitted the ultimate conclusion in PGMOL. A universal employment label would force choices over who gains rights or bears tax. Working time offers a second warning: an ordinary shift, a young person’s combined jobs and a continuity-of-service activity can call for different tests.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/1996/18/section/230/2025-01-01",
+        "https://caselaw.nationalarchives.gov.uk/uksc/2021/5",
+        "https://caselaw.nationalarchives.gov.uk/uksc/2024/29",
+        "https://www.gov.uk/government/consultations/employment-status",
+        "https://www.legislation.gov.uk/uksi/1998/1833/regulation/12/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/1833/regulation/21/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/1833/regulation/24/2025-01-01"
+      ]
+    },
+    {
+      "name": "Social security",
+      "analysis": "An accurate payroll feed can still yield an irregular benefit award. Receipt of data, receipt of earnings and the period to which a decision-maker attributes earnings are distinct events. Great Britain’s 2020 amendment to regulation 61 responded to Johnson by authorising reallocation in defined circumstances. A regularly monthly-paid worker with a non-banking-day shift and a four-weekly-paid worker receiving thirteen payments over fifty-two weeks present different questions. Northern Ireland operates a separate statutory scheme.",
+      "sources": [
+        "https://www.legislation.gov.uk/uksi/2013/376/regulation/21/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2013/376/regulation/61/2025-01-01",
+        "https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/778",
+        "https://www.legislation.gov.uk/uksi/2020/1138/made",
+        "https://www.bailii.org/ew/cases/EWCA/Civ/2021/1454.html",
+        "https://assets.publishing.service.gov.uk/media/631af4608fa8f5020b48553d/ssac-minutes-october-2020.pdf",
+        "https://cpag.org.uk/welfare-rights/test-cases/test-case-updates/universal-credit-benefit-cap-those-paid-4-weekly"
+      ]
+    },
+    {
+      "name": "Occupational regulation",
+      "analysis": "Publishing entry requirements can lower a search cost while preserving different professional standards. Section 8 requires six kinds of absence statement, accommodates joint regulators and limits publication by territorial function. Section 9 sets conditions on individual information transfers. The central register announced in 2023 includes some accreditation schemes as well as regulated professions. A directory entry therefore cannot itself establish a statutory prohibition, registration duty or automatic entitlement to practise.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/2022/20/section/8/2025-01-01",
+        "https://www.gov.uk/government/news/regulated-professions-register-launch",
+        "https://www.legislation.gov.uk/ukpga/2022/20/section/9/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2022/20/section/21/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2022/936/made"
+      ]
+    },
+    {
+      "name": "Public procurement",
+      "analysis": "A new Act can simplify future procurement while increasing the reconstruction work on a live contract. By 1 January 2025 the general transition was scheduled for 24 February. Different trigger events preserve existing procedures, some with modified duties. A tender submission date or contract signature alone cannot determine the governing regime. The 2015 reporting rules also illustrate that an apparent duplicate can be satisfied by a reference, while a separate obligation to justify the decision survives.",
+      "sources": [
+        "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2024/959/made",
+        "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-01-01"
+      ]
+    },
+    {
+      "name": "Civil procedure and access to justice",
+      "analysis": "In England and Wales, establishing that a form was served by an authorised method, completing the relevant step on time and calculating deemed service are distinct inquiries. In Barton a divided Supreme Court refused retrospective validation of emailed service. For subsequent documents the ordinary deemed date depends on the method and calendar. A Friday posting does not have the same clock as a Friday claim-form posting. This inquiry addresses domestic service in ordinary proceedings.",
+      "sources": [
+        "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06",
+        "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06/pd_part06a",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.14/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/7.5/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01",
+        "https://caselaw.nationalarchives.gov.uk/uksc/2018/12"
+      ]
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "TX-01",
+      "title": "Publish and test both payments-on-account thresholds together",
+      "area": "Taxation",
+      "classification": "B, D, E",
+      "problem": "A taxpayer near either threshold must discover a money limit, a fraction and whether equality qualifies. Misreading the boundary changes when money is due, even if final annual liability is unchanged.",
+      "law": "UK income tax. TMA 1970 s 59A(1) uses the previous year’s section 9 assessment and a defined deduction at source. The relevant excess must meet both prescribed minima. Regulation 3 of SI 1996/1654 was changed by SI 2008/838. Regulation 4 was changed separately by SI 1997/2491. Section 59A(3)–(5), (8)–(10) must still be applied where relevant.",
+      "evidence": "At £5,000 assessed and £4,000 deducted on the simple facts, the £1,000 excess equals one fifth. Before adjustments, two payments of £500 follow. The original 1996 instrument supplies neither operative value. A retrospective check of the published HMRC manuals revealed a second problem: SAM121490 includes exactly 80% deducted within its exclusion, whereas SALF303 uses more than 80%. The live manual comparison is distinct from the dated statutory reconstruction.",
+      "proposal": "First publish a single linked statement of the two thresholds, with equality and one-penny controls shared between the guidance and software owners. If an administrative consolidation is difficult to maintain, consider the prospective remake in TX-D1 at the next relevant instrument. Do not spend parliamentary time merely to correct a manual.",
+      "effects": "Preserves the charging and payment machinery and both delegated limits. A cash-flow difference of £500 at each due date in the model illustrates mistiming, not lost revenue. No evidence establishes wrong bills or their frequency.",
+      "distribution": "Timing matters to taxpayers with uneven earnings. Advisers and HMRC carry the small cost of keeping examples in sync. Scope excludes an estimate of how many people sit at exact equality.",
+      "implementation": "HMRC legal, publications and calculator teams should reproduce the example on the dated rule, compare versions, then review edge-case outputs under controlled conditions. Draft remake for prospective tax years only, contingent on legal sign-off and current-law refresh. Publish the rule version with the test.",
+      "objection": "If collection software and public-facing guidance already give the correct result, editing a specialist manual may solve the entire problem. A new instrument changes citations in established systems. Stop after the editorial repair if testing finds no further need.",
+      "confidence": "High for statutory arithmetic and observed conflict in retrieved text. No evidence of payments actually mistimed. Low delivery difficulty for an editorial repair, moderate for an instrument.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1996/1654/made",
+        "https://www.legislation.gov.uk/uksi/1997/2491/made",
+        "https://www.legislation.gov.uk/uksi/2008/838/made",
+        "https://www.legislation.gov.uk/changes/affected/uksi/1996/1654/data.feed",
+        "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam121490",
+        "https://www.gov.uk/hmrc-internal-manuals/self-assessment-legal-framework/salf303",
+        "https://www.gov.uk/government/calls-for-evidence/call-for-evidence-timely-payment"
+      ]
+    },
+    {
+      "id": "EM-01",
+      "title": "Let workers reuse facts across status enquiries",
+      "area": "Employment",
+      "classification": "E",
+      "problem": "A hirer’s tax result may be mistaken for a decision about paid leave or minimum pay. Repeated questions are intrusive, but forcing common outcomes could extinguish protective rights.",
+      "law": "ERA 1996 s 230 distinguishes employees and other personal-service workers and has purpose-specific extensions. In Uber [76] the written contract could not supply the starting point for protective status where the statutory purpose would be defeated. PGMOL [93] remitted the distinct question of a contract of employment for individual match engagements after finding the minimum control and mutuality requirements met.",
+      "evidence": "Of 1,125,408 completed HMRC tool uses reporting an intermediary in the 2019–21 publication, 233,631 were undetermined. For direct engagements the counts were 142,922 of 712,080. These are uses, potentially repeated, not unique disputes or proof a new rule would resolve them. OTS examined status in 2015. Government retained the framework after consultation in 2022. NAO recorded £263m in additional tax paid, owed or expected in departmental accounts for 2020–21; this is not a recoverable administration cost.",
+      "proposal": "Pilot a dated, user-held statement of factual answers about the specific engagement: personal performance, substitution in practice, control, payment, responsibilities and divergence from written terms. Attach separate tax and rights routes and an explicit opportunity for each party to dispute the facts. An undetermined tax result must remain available.",
+      "effects": "No status presumption, evidential estoppel, changed burden of proof or automatic transfer to another authority. Tribunal and HMRC decisions continue to use their governing tests. A common questionnaire may prompt fuller investigation at greater cost.",
+      "distribution": "Platform workers may lack the employer’s records. Offer separate accounts and paper access. A hirer should never be able to overwrite a worker’s response. A new permanent shared government file would impose privacy and security costs.",
+      "implementation": "Start with a voluntary Great Britain rights pilot alongside UK tax materials. In Northern Ireland use local rights authorities before adapting fields. Measure repeated entry, independent advisers’ identification of the right forum, disagreement and abandonment. Do not collect employment histories in one central register.",
+      "objection": "Standard questions can prime decision-makers to overvalue contractual form or to miss factors particular to a profession. Compare against two existing guidance journeys and abandon reuse if it biases outcomes.",
+      "confidence": "High that tax and protective rights differ in scope. Moderate that facts are reusable. Impact on decisions or time is unmeasured. Moderate implementation difficulty.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/1996/18/section/230/2025-01-01",
+        "https://caselaw.nationalarchives.gov.uk/uksc/2021/5",
+        "https://caselaw.nationalarchives.gov.uk/uksc/2024/29",
+        "https://www.gov.uk/government/publications/check-employment-status-for-tax-cest-2019-enhancement/check-employment-status-for-tax-cest-usage-data",
+        "https://www.nao.org.uk/wp-content/uploads/2022/02/Investigation-into-the-implementation-of-IR35-tax-reforms.pdf",
+        "https://www.gov.uk/government/publications/employment-status-review",
+        "https://www.gov.uk/government/consultations/employment-status"
+      ]
+    },
+    {
+      "id": "EM-02",
+      "title": "Test a rest-break guide against actual rota arrangements",
+      "area": "Employment",
+      "classification": "D, E",
+      "problem": "A rota with an apparent break and a job arranged so that a worker can take it are different things. Simplifying the law to a universal shift-length rule would obscure exceptions and invite employers to substitute nominal compliance.",
+      "law": "GB Working Time Regulations 1998 reg 12(1)–(3) use more than six hours and a default uninterrupted minimum of 20 minutes subject to applicable agreements. The young-worker rule in (4)–(5) uses more than 4½ hours and aggregates multiple employers for that paragraph. Regs 21 and 24 qualify the ordinary entitlement in defined special cases and protect compensatory rest; other sector provisions also matter.",
+      "evidence": "Grange, EAT [43]–[50], rejected a prior request as a necessary condition. Whether the working arrangements in fact permitted a break still required findings. A 3-hour and a 2-hour shift for a young worker with different employers can trigger the young-worker test when neither shift alone does. That example assumes regulation 12(4) applies and no special exception.",
+      "proposal": "Publish a worked rota exercise for employers and workers: assess age, aggregate where required, identify working time, agreement, sector-specific rules and usable coverage. Flag disputed facts for advice. Test whether a person working through a designated break is asked about relief and workload.",
+      "effects": "Guidance only. No mandated new record or universal paid-break rule. The right to leave a workstation and the qualification concerning consecutive time for young workers should appear alongside durations.",
+      "distribution": "Young and multi-job workers may benefit disproportionately, but disclosure of a second job can carry risks. Use fictional practice cases and permit private self-assessment. Small employers could face real costs in providing cover if rights have previously been missed.",
+      "implementation": "Acas and representative worker and employer bodies could compare unaided answers with guided answers across age and agreement boundaries in GB. Exclude sector-specific cases from automated answers until specialists validate them. No rollout to Northern Ireland on this evidence.",
+      "objection": "Shifts cannot always be captured by a checklist, and a guide may acquire quasi-legal authority. Keep all case-dependent outcomes conditional and retain links to the tribunal route.",
+      "confidence": "Strong legal basis for the selected boundaries. Frequency of missed entitlements or of misleading rotas unknown. Low prototype difficulty.",
+      "sources": [
+        "https://www.legislation.gov.uk/uksi/1998/1833/regulation/12/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/1833/regulation/21/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/1833/regulation/24/2025-01-01",
+        "https://assets.publishing.service.gov.uk/media/58b030b6ed915d603800006b/Mr_L_Grange_v_Abellio_London_Ltd_UKEAT_0130_16_DA.pdf"
+      ]
+    },
+    {
+      "id": "SS-01",
+      "title": "Make payroll attribution decisions intelligible to claimants",
+      "area": "Social security",
+      "classification": "E",
+      "problem": "Two payroll entries in one assessment period can indicate a real change in resources, a late report or a regular monthly wage moved around a non-banking day. A single earnings total does not identify which interpretation produced an award.",
+      "law": "Great Britain Universal Credit Regulations 2013 reg 61(2) uses RTI information received in the period. Paragraphs (3)–(4) require a different determination when specified exceptions apply. Paragraph (5) addresses a late or wrongly reported payment. Paragraph (6) permits reallocation of one of multiple reports for the same regularly monthly-paid employment to maintain a regular pattern. Paragraph (7) permits consequential adjustments.",
+      "evidence": "Johnson [107]–[110] found irrationality in leaving a specific non-banking-day anomaly unresolved and rejected the broader lower-court construction. SI 2020/1138 substituted reg 61 from 16 November 2020. SSAC raised the risk of reliance on claimant notification. This is historical evidence about mechanism and oversight, not a finding that present automation fails.",
+      "proposal": "Test a claimant-facing account of which payment dates and employment were used, which period each amount was attributed to, and where to query a missing or moved amount. Use redacted employer labels on joint or shared screens where appropriate. Provide a verbal or written alternative.",
+      "effects": "No new requirement that a claimant prove a payroll fault before DWP checks it. Preserve discretion under (5)–(7), mandatory treatment under (3)–(4), and challenge routes. Do not make receipt of a second payment an automatic adjustment.",
+      "distribution": "Greatest plausible value for workers unable to absorb a month of lower support. More data on an award statement can confuse claimants or expose sensitive household finances. Decision-makers need time for genuinely exceptional cases.",
+      "implementation": "DWP should examine a lawful, stratified sample of monthly and non-monthly cases. Test whether people can identify the affected period and seek correction. Count correct automatic decisions, incorrect reallocations and unresolved enquiries. Test with assisted-digital claimants. A Northern Ireland pilot needs a separate legal map.",
+      "objection": "Automation may already correct most relevant cases. An extra notice for every regular payslip could increase anxiety. Trial exception-only explanations alongside an on-demand breakdown.",
+      "confidence": "High for the distinction between (4), (5) and (6). Unmeasured incidence after implementation. Moderate difficulty, subject to a protected data evaluation.",
+      "sources": [
+        "https://www.legislation.gov.uk/uksi/2013/376/regulation/21/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2013/376/regulation/61/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2020/1138/made",
+        "https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/778",
+        "https://assets.publishing.service.gov.uk/media/631af4608fa8f5020b48553d/ssac-minutes-october-2020.pdf",
+        "https://www.bailii.org/ew/cases/EWCA/Civ/2021/1454.html",
+        "https://cpag.org.uk/welfare-rights/test-cases/test-case-updates/universal-credit-benefit-cap-those-paid-4-weekly"
+      ]
+    },
+    {
+      "id": "RG-01",
+      "title": "Distinguish absent requirements from missing register data",
+      "area": "Occupational regulation",
+      "classification": "E",
+      "problem": "A blank cell for fees, overseas recognition or ongoing training cannot tell an applicant whether a requirement is absent, unknown or published by a co-regulator.",
+      "law": "Professional Qualifications Act 2022 s 8(2)–(3) names specific matters where a nil statement is required. Subsections (4)–(6) address joint regulators, fee references and territorial functions. Section 21(3) brought the balance of s 8 into force six months after passage. A public register entry does not displace the duty on the regulator-maintained website.",
+      "evidence": "The 2023 register launch explicitly described a mixture of statutory regulation and some charter-based accreditation. Section 8(3) requires six types of nil statements; it does not turn every empty statistical field into a finding of zero. Different meanings of silence follow from the statutory design itself. No audit of actual register omissions has been undertaken.",
+      "proposal": "Offer a voluntary publication template with fields for statutory basis, relevant part of the UK, named co-regulator, and the six express absence statements. Index the regulator’s dated statement in the existing register. Distinguish no requirement, unknown to the index and no data returned.",
+      "effects": "Changes how existing disclosures are found. Makes no new qualification, admission presumption or statutory release duty. Suppress identifiable detail where other legal duties require it. Metadata alone cannot answer unusual individual eligibility questions.",
+      "distribution": "Applicants moving between UK nations and people trained overseas can more readily identify the regulator. Small regulators should have an HTML or paper-to-web option; a compulsory API could make participation disproportionately expensive.",
+      "implementation": "DBT and willing regulators should audit a sample of site and register pairs for mismatched dates, routes and jurisdiction. Test applicants’ ability to identify the legally relevant route. Retain source links, and avoid copying fees where updates cannot be synchronised.",
+      "objection": "An explicit flag can imply a stronger legal assurance than the underlying source gives. Withdrawal or dormancy of a training route might be temporary. Date and attribute every answer and expire stale links for manual review.",
+      "confidence": "High for the statutory distinction. Moderate for usability mechanism. No measured volume of stale records. Low-cost optional pilot.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/2022/20/section/8/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2022/20/section/21/2025-01-01",
+        "https://www.gov.uk/government/news/regulated-professions-register-launch"
+      ]
+    },
+    {
+      "id": "RG-02",
+      "title": "Route inter-regulator evidence requests by purpose",
+      "area": "Occupational regulation",
+      "classification": "E",
+      "problem": "A request for a worker’s complete professional history can be excessive; asking applicants to obtain evidence already held by another UK regulator may duplicate work. A broad “tell us once” mandate obscures both problems.",
+      "law": "Section 9 of the Professional Qualifications Act 2022 applies to a person entitled, or previously entitled, to practise in one part of the UK who seeks to practise a corresponding profession elsewhere in the UK. Subsection (2) requires held information relating to that person, requested by the second regulator or by the person for provision to it, and required for the second regulator’s decision. Subsections (3) and (4) address confidentiality and data protection. Section 9 commenced on 28 October 2022.",
+      "evidence": "The information conditions are cumulative. A request by an applicant to send a record to themselves is outside this particular transfer duty, as is an unrequested bulk transfer to keep an employer directory current. The law already provides a directed transfer. The unresolved question is whether application processes use it efficiently.",
+      "proposal": "Pilot a regulator-to-regulator request form stating destination profession and territory, specific question, requested fields, requester and reason each item is required. Confirm receipt to the applicant through their chosen channel. Keep regulator assessment of necessity and lawful disclosure.",
+      "effects": "No central database or automatic recognition. No blanket statutory reliance on consent, new disclosure ground or authority to retain a second copy indefinitely. A receiving regulator can still require evidence that the first regulator does not hold.",
+      "distribution": "The applicant may avoid paying for duplicate attestations. Small regulators incur verification costs. A forged request could expose disciplinary information; authenticated professional contacts and an audit record are necessary.",
+      "implementation": "Two willing counterpart regulators should first check whether they already have an equivalent process. Compare duplicate document requests and completion time, with confidentiality incidents and access needs as stopping conditions. Review retention and privacy notices before trial.",
+      "objection": "A new standard can create form-filling for exchanges already resolved by an email between known regulators. Use only if a sample shows avoidable repeat requests or missing purpose explanations.",
+      "confidence": "High statutory confidence. Low empirical confidence about avoidable delays. Moderate organisational and privacy costs.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/2022/20/section/9/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2022/936/made"
+      ]
+    },
+    {
+      "id": "PR-01",
+      "title": "Keep the statutory transition trigger with the procurement file",
+      "area": "Public procurement",
+      "classification": "E",
+      "problem": "An officer inheriting a procurement after the changeover needs to know whether the old rules survive. Using the award date alone can misclassify a competition that started earlier.",
+      "law": "At the cut-off SI 2024/716 reg 5 as amended by SI 2024/959 scheduled specific savings for the Public Contracts Regulations 2015. Regulation 5(3)(c) uses submission of a qualifying notice for publication; (d) uses actual publication of a voluntary transparency notice. Paragraph (2) has a separate 26 May 2023 cutoff for a sub-central authority’s qualifying prior information notice. Paragraph (4) modifies some surviving rules.",
+      "evidence": "Submitting and publishing can fall on opposite sides of midnight. A generic “notice date” field loses the statutory distinction. SI 2024/959 moved the main date from October 2024 to February 2025 and altered subsidiary deadlines. These are observable reconstruction risks, not evidence that competitions were conducted unlawfully.",
+      "proposal": "Keep a dated internal note identifying the instrument, relevant trigger limb, authority, timestamp, underlying receipt or notice, and any surviving modification. Link it to the procurement and framework identifiers. Require a human assessment for transfers, mixed regimes and cross-border arrangements.",
+      "effects": "The entry records reasons. It cannot determine governing law, exempt a procurement or alter challenge periods. No new public notice or supplier filing. Procurement-specific confidentiality remains applicable.",
+      "distribution": "Helps successors and auditors; extra work for buyers and potential litigation over inaccurate records. Keep the receipt already generated instead of obtaining new declarations from bidders.",
+      "implementation": "Start with ordinary 2015-regime files in an English authority. Check devolved Welsh and Northern Ireland rules before adoption. The new Act generally excludes devolved Scottish authorities, with statutory qualifications. Extend only after testing framework and special-sector treatment.",
+      "objection": "Existing tender systems may already retain legally sufficient timestamps and explanations. Sample closed files, ask an independent reader to reconstruct the trigger, and add a field only if they cannot.",
+      "confidence": "Strong evidence of distinct trigger events. Actual recosting, dispute reduction and UK-wide generalisation unproved. Low prototype difficulty.",
+      "sources": [
+        "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2024/959/made",
+        "https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-01-01"
+      ]
+    },
+    {
+      "id": "PR-02",
+      "title": "Reuse published award facts while retaining decision reasons",
+      "area": "Public procurement",
+      "classification": "E",
+      "problem": "The public contract award notice and internal report can contain overlapping facts. Removing the report would also remove records explaining rejection or selection that cannot safely be inferred from the public notice.",
+      "law": "Regulation 84(1) of the 2015 Regulations sets minimum individual report content; (2) exempts specified framework contracts. Paragraph (3) allows reference to the award notice to the extent it contains required information. Paragraphs (7)–(9) separately require documentation sufficient to justify decisions and minimum retention. Paragraph (4) provides request channels including devolved administrations.",
+      "evidence": "The reuse permission already exists. A published award value may be referenced, while an internal justification for rejecting an abnormally low tender may still need to be recorded. The Act’s phased transition leaves real uses for the older rules. No measured staff-hour saving is available.",
+      "proposal": "For saved procurements, add a field-level mapping in the internal report that identifies the retained notice version and points each covered item to its source. Prompt the author for required facts or reasons absent from the notice. Archive an accessible copy with the file.",
+      "effects": "Administrative use of existing permission. No relaxation of confidentiality, report duties, exceptions or retention and no automatic public release of tender evaluation material.",
+      "distribution": "Reduces rekeying where a notice already exists. Archiving and controlled access cost the authority money. Suppliers benefit from decision traceability but would be harmed by releasing commercially sensitive reasoning.",
+      "implementation": "Pilot in the same authority as PR-01 after confirming that the saved 2015 rules apply. Audit a sample for omitted reasons and whether an auditor can retrieve the exact notice. Avoid expensive system changes for a shrinking cohort of legacy cases.",
+      "objection": "Producing a separate report may be quicker for small awards. A broken link or mutable public notice could erase the record. Stop if the versioned reference takes longer or leaves gaps.",
+      "confidence": "High confidence in the legal permission. Marginal value depends on current software and remaining legacy caseload. Low difficulty for a template.",
+      "sources": [
+        "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01"
+      ]
+    },
+    {
+      "id": "CJ-01",
+      "title": "Separate valid service, completion of the step and deemed date",
+      "area": "Civil procedure and access to justice",
+      "classification": "D, E",
+      "problem": "Electronic receipt can give a claimant false confidence that proceedings were properly served. Different date calculations apply after a method is established. Treating these as a single deadline creates consequential errors at the end of limitation periods.",
+      "law": "England and Wales CPR rr 6.3 and 6.15 govern methods and alternative service for claim forms. For other documents r 6.20 supplies the permitted methods and r 6.27 applies the alternative-service rule; PD 6A deals with indications of willingness to accept electronic service. Rule 7.5(1) concerns completion of a step for domestic service within the jurisdiction. Rule 6.14 deems claim-form service on the second business day after that step. Rule 6.26 specifies the method-dependent deemed date for other documents served within the UK.",
+      "evidence": "In Barton the Supreme Court divided 3–2 on retrospective validation. The majority gave weight to the reason for formal service and the accrued limitation defence. The dissent gave greater weight to the actual receipt and purpose achieved. The case shows the possible severity of error, not its frequency. A second finding is that the dated XML of r 6.26 places the territorial words at a different anchor from SI 2011/88 r 4(p). The latter and the MoJ text agree.",
+      "proposal": "Provide an accessible, printable domestic-service decision sheet that asks document, court order, method and authority before dates. Label the last date to take a step and the deemed date separately. Test the two-rule table in CJ-D1 against the existing printed table before proposing adoption.",
+      "effects": "No deemed consent to email and no automatic validation, extension or replacement for judicial discretion. Conditions in other Parts, statutory modifications and applicable practice directions take precedence. The prototype supplies no personalised litigation advice.",
+      "distribution": "Especially valuable to people acting without representation; wrong dates could also prejudice a defendant entitled to finality. Offer printable instructions, links for urgent independent help and an explicit route for disputed facts.",
+      "implementation": "HMCTS can test presentation. The Civil Procedure Rule Committee must consider consequential amendment, consult and obtain allowance through the Civil Procedure Act route for any rule change. Include Welsh practice and accessibility testing. Verify the specific commencement instrument alongside both consolidated texts.",
+      "objection": "The existing table is familiar. A shorter common rule may demand more working memory, and an official-looking calculator could encourage service on the last day. Retain the table if timed, blinded comprehension tests favour it.",
+      "confidence": "High for the two statutory anchors and the domestic date examples. Unknown effect on litigation. Pilot difficulty moderate; legislation contingent on independent review of adjoining regimes.",
+      "sources": [
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2011/88/rule/4/made",
+        "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.14/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/7.5/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.2/2025-01-01",
+        "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06/pd_part06a",
+        "https://caselaw.nationalarchives.gov.uk/uksc/2018/12",
+        "https://www.legislation.gov.uk/ukpga/1997/12/section/2/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2016/1024/schedule/4/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.20/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.27/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.15/2025-01-01"
+      ]
+    }
+  ],
+  "drafts": [
+    {
+      "id": "TX-D1",
+      "title": "A single prospective statement of the statutory payment thresholds",
+      "dossier": "TX-01",
+      "text": "Model Income Tax (Payments on Account) Regulations. Proposed provisions only.\n\n1. These Regulations may be cited as the Income Tax (Payments on Account) Regulations and come into force on 6 April in the calendar year following the year in which they are made.\n\n2. In relation to a year of assessment beginning on or after commencement, for the purposes of section 59A(1) of the Taxes Management Act 1970 the prescribed values are—\n(a) under paragraph (c), £1,000;\n(b) under paragraph (d), one fifth.\n\n3. The Income Tax (Payments on Account) Regulations 1996 (S.I. 1996/1654), the Income Tax (Payments on Account)(Amendment) Regulations 1997 (S.I. 1997/2491) and the Income Tax (Payments on Account) (Amendment) Regulations 2008 (S.I. 2008/838) are revoked in relation to years of assessment beginning on or after commencement.\n\n4. These Regulations do not affect the operation of any of the instruments in regulation 3 in relation to an earlier year of assessment, including any subsequent assessment, amendment, direction, claim, adjustment, repayment or proceeding relating to a payment on account for such a year.",
+      "notes": "The delegated task is to prescribe two values. The Act supplies the comparison, dates, amounts and adjustment machinery. Restating the whole section here would exceed the function of prescribing values. Draft regulation 2 refers to the year for which the payment on account is due. It still uses the preceding year’s liability as directed by the Act. The 2008 instrument was made by the Commissioners for HMRC under s 59A(1) and laid before the House of Commons. CRCA 2005 s 5(2)(a) transferred functions and Interpretation Act 1978 s 14 provides the qualified power to revoke or re-enact. The same conditions and limitations apply to a remake. Confirm current procedure and amendments before laying.",
+      "correspondence": "1996 reg 1 (commencement and historic application) → draft regs 1 and 4. Reg 2 (shorthand for s 59A(1)) → direct reference in draft reg 2. Reg 3 as amended by 2008 reg 2 → draft reg 2(a). Reg 4 as amended by 1997 reg 2 → draft reg 2(b). The 1997 and 2008 commencement provisions → retained for old years under draft regs 3–4. TMA s 59A(1)(a)–(d), (2)–(6) and (8)–(10) → retained in the Act.",
+      "consequences": "Three instruments would cease to govern new payment years; the primary power remains untouched. Include the new citation in forms, manuals and software metadata, and retain the old citations for historical enquiries. No increase in the cash limit, change to the proportion, abolition of instalments or change to Class 4 contribution machinery is proposed. Before use, inventory statutory references beyond the tested income-tax gate.",
+      "savings": "A person disputing a prior year’s instalment after commencement remains under the rules for that payment year. For the first new payment year the prior year’s assessment remains the source of the figures. The tax year, rather than the date an official opens the file, determines the instrument.",
+      "tests": "Paired outcomes, assuming an ordinary s 9 assessment, adjusted tax deducted at source as stated and no claim or direction. (1) £5,000 assessed, £4,000 deducted: old and draft give £500 twice. (2) £5,000.01 and £4,000.01: both exclude because £1,000 is less than one fifth. (3) £4,999.99 and £4,000: both exclude because £999.99 misses the amount gate even if another condition could qualify. (4) £1,000 and zero: both give £500 twice. (5) No positive assessment or excess: neither gate opens. A valid s 59A(3) claim changes the result under both; a threshold calculator cannot determine that claim. The exact-fraction and integer formulations agree across 63,507 extra generated comparisons.",
+      "limitations": "The model starts after legal assessment and adjustment of deductions. It has no opinion on competing assessments, PAYE coding, tax credits, other liabilities, fractional-penny handling, discovery or disputed beliefs. The analytical equality follows for a positive assessed amount because multiplication by five and the positive denominator preserves the inequality. Correct arithmetic is weaker than correct input selection. Formal enactment requires a fresh current-law and delegated-power audit.",
+      "sources": [
+        "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1996/1654/made",
+        "https://www.legislation.gov.uk/uksi/1997/2491/made",
+        "https://www.legislation.gov.uk/uksi/2008/838/made",
+        "https://www.legislation.gov.uk/changes/affected/uksi/1996/1654/data.feed",
+        "https://www.gov.uk/hmrc-internal-manuals/self-assessment-legal-framework/salf303",
+        "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam121490",
+        "https://www.legislation.gov.uk/ukpga/1978/30/section/14/2025-01-01",
+        "https://www.legislation.gov.uk/ukpga/2005/11/section/5/2025-01-01"
+      ]
+    },
+    {
+      "id": "CJ-D1",
+      "title": "Two clocks for deemed service of subsequent documents",
+      "dossier": "CJ-01",
+      "text": "Model Civil Procedure (Amendment) Rules. Proposed provisions only.\n\n1. These Rules come into force on the first 1 October falling at least three months after the date on which they are made.\n\n2. In rule 6.26, for the words from “on the day shown” to the end of the table substitute “as follows.\n\n(1) For first class post or another service providing for delivery on the next business day, take the second calendar day after posting, leaving with, delivery to or collection by the relevant service provider. For document exchange, take the second calendar day after leaving with, delivery to or collection by the relevant service provider. Service is deemed to take place on the resulting day if it is a business day, and otherwise on the next business day.\n\n(2) For each method listed below, service is deemed to take place on the day of the specified event if that event occurs on a business day before 4.30 p.m.—\n(a) delivery to or leaving at a permitted address: delivery or leaving there;\n(b) fax: completion of transmission;\n(c) another electronic method: sending the email or other electronic transmission;\n(d) personal service: service on the person.\n\n(3) In any other case under paragraph (2), service is deemed to take place on the next business day after the day of the specified event, except that for fax it is the next business day after the day on which the fax was transmitted.”\n\n3. Rule 6.26 as previously in force continues to apply where the act identified for the method concerned in the former table occurred before commencement. For a fax whose transmission began before commencement the former rule applies.",
+      "notes": "Existing structure: after the rule’s conditions, six method rows each specify a complete date calculation. Replacement: one two-calendar-day clock for post and exchange, and one local business-day/time test for four other methods. The trigger remains method-specific. The amending words leave the opening condition, business-day definition, PD examples and claim-form rule intact. The hand-off between versions is keyed to the service act rather than the date a court considers the issue.",
+      "correspondence": "Old rows 1 and 2 → paragraph (1), retaining the difference between posting and leaving with the provider. Old row 3 → (2)(a) and (3). Row 4 → (2)(b) and fax-specific limb of (3). Row 5 → (2)(c) and (3). Row 6 → (2)(d) and (3). CPR 6.2 business-day definition, 6.14, 6.15, 7.5 and PD 6A → outside substitution. The explicit England/Wales procedural context does not mean the calendar can ignore the part of the UK where service takes place.",
+      "consequences": "Replace only the table and its introducing words. No repeal of other rules. Cross-check references to numbered table entries and review PD 6A paras 10.1 onwards with the committee. Check before enactment all application-with-modification instruments including Insolvency Rules 2016 Sch 4 para 1 and specialist administration rules. The proof covers ordinary domestic cases, not a completed consequential amendments schedule for those specialist regimes.",
+      "savings": "Draft rule 3 preserves the earlier table for a pre-commencement act, even if the deemed date or hearing is later. Special handling keeps a fax spanning midnight at commencement within one version. If receipt and transmission dates or the fact of service are contested, the court retains its existing role.",
+      "tests": "Assume valid domestic service for England and Wales proceedings and ordinary England/Wales business days. Fri 20 Dec 2024 first-class post → Mon 23 Dec in both (the second calendar day is Sunday). A claim form instead under r 6.14 → Tue 24 Dec. Document exchange on Mon 23 Dec → Fri 27 Dec in both. Valid email Tue 24 Dec at 16:29:59 → Tue 24 in both; at exactly 16:30 → Fri 27 in both. Personal service on Wed 1 Jan 2025 → Thu 2 Jan in both. Delivery Fri 27 Dec at 16:31 → Mon 30 in both. Fax completed 16:30 Tue 24 Dec and transmitted that day → Fri 27 in both. Barton’s unsuccessful claim-form service is outside both versions: no deemed date cures the absent authority. Each of 616 generated date/method inputs agreed in the finite calendar model. If an order under rr 6.27 and 6.15(4)(b) specifies 30 December as the deemed date for a document emailed at 14:00 on 24 December, both versions use the ordered date. The ordinary table does not override it.",
+      "limitations": "A fax transmission spanning two dates exposes a textual ambiguity in the original fallback. The draft preserves the word “transmitted” rather than resolving a possible dispute about which day it denotes. The model tests both supplied dates; no claim about the right factual/legal choice. Local holidays, permitted methods, special directions, cross-border rules, default judgments, time-zone disputes and contrary orders must be investigated separately. No user comprehension trial has established that the shorter rule is easier.",
+      "sources": [
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2011/88/rule/4/made",
+        "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.14/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/7.5/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.2/2025-01-01",
+        "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06/pd_part06a",
+        "https://caselaw.nationalarchives.gov.uk/uksc/2018/12",
+        "https://www.legislation.gov.uk/ukpga/1997/12/section/2/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/2016/1024/schedule/4/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.20/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.27/2025-01-01",
+        "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.15/2025-01-01"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01",
+      "title": "Taxes Management Act 1970",
+      "pin": "s 59A(1)–(6), (8)–(10), including retrospective adjustments"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1996/1654/made",
+      "title": "Income Tax (Payments on Account) Regulations 1996",
+      "pin": "regs 1–4, as made"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1997/2491/made",
+      "title": "Income Tax (Payments on Account) (Amendment) Regulations 1997",
+      "pin": "regs 1–2, change of denominator"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2008/838/made",
+      "title": "Income Tax (Payments on Account) (Amendment) Regulations 2008",
+      "pin": "regs 1–2, applies from tax year 2009–10"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/uksi/1996/1654/data.feed",
+      "title": "The National Archives, effects affecting SI 1996/1654",
+      "pin": "Three feed rows. Compare target, amending provision and change rather than row count."
+    },
+    {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam121490",
+      "title": "HMRC Self Assessment Manual, SAM121490",
+      "pin": "Third paragraph, 80% test. Live publication inspected after the cut-off."
+    },
+    {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-legal-framework/salf303",
+      "title": "HMRC Self Assessment Legal Framework, SALF303",
+      "pin": "Subheading on limits for payments on account. Live publication inspected after the cut-off."
+    },
+    {
+      "url": "https://www.gov.uk/government/calls-for-evidence/call-for-evidence-timely-payment",
+      "title": "HMRC, Timely payment call for evidence (2021)",
+      "pin": "November 2021 outcome, contrasting cash-flow and timing issues"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/230/2025-01-01",
+      "title": "Employment Rights Act 1996",
+      "pin": "s 230(1)–(3), (6)–(7), including extended definitions"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/5",
+      "title": "Uber BV v Aslam [2021] UKSC 5",
+      "pin": "[68]–[76], [90]–[101], [126]–[130], worker rights and working time"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2024/29",
+      "title": "HMRC v Professional Game Match Officials Ltd [2024] UKSC 29",
+      "pin": "[23]–[26], [56]–[57], [88]–[93], remittal to First-tier Tribunal"
+    },
+    {
+      "url": "https://www.gov.uk/government/consultations/employment-status",
+      "title": "Employment status consultation and 2022 government response",
+      "pin": "Outcome and feedback on common tests, retention of worker category and implementation costs"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/employment-status-review",
+      "title": "Office of Tax Simplification, Employment Status Review",
+      "pin": "March 2015 report and July 2015 responses"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/check-employment-status-for-tax-cest-2019-enhancement/check-employment-status-for-tax-cest-usage-data",
+      "title": "HMRC, Check Employment Status for Tax usage data",
+      "pin": "Sections 2 and 3.1, completed uses from 25 November 2019 to 31 August 2021, outcomes by intermediary"
+    },
+    {
+      "url": "https://www.nao.org.uk/wp-content/uploads/2022/02/Investigation-into-the-implementation-of-IR35-tax-reforms.pdf",
+      "title": "NAO, Investigation into the implementation of IR35 tax reforms (2022)",
+      "pin": "Summary paras 14–16. Additional tax figures include amounts paid, owed or expected."
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/12/2025-01-01",
+      "title": "Working Time Regulations 1998",
+      "pin": "reg 12(1)–(5), breaks including young workers"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/21/2025-01-01",
+      "title": "Working Time Regulations 1998",
+      "pin": "reg 21, special cases subject to reg 24"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/24/2025-01-01",
+      "title": "Working Time Regulations 1998",
+      "pin": "reg 24(a)–(b), equivalent rest and exceptional protection"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/58b030b6ed915d603800006b/Mr_L_Grange_v_Abellio_London_Ltd_UKEAT_0130_16_DA.pdf",
+      "title": "Grange v Abellio London Ltd, UKEAT/0130/16/DA",
+      "pin": "[43]–[47], employer arrangements and opportunities for rest, remittal"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2013/376/regulation/21/2025-01-01",
+      "title": "Universal Credit Regulations 2013",
+      "pin": "reg 21(1)–(3D), assessment periods including exceptions"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2013/376/regulation/61/2025-01-01",
+      "title": "Universal Credit Regulations 2013",
+      "pin": "reg 61(1)–(8), exceptions, reallocation and consequential adjustments"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2020/1138/made",
+      "title": "Universal Credit (Earned Income) Amendment Regulations 2020",
+      "pin": "regs 1–2 and explanatory note"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/778",
+      "title": "SSWP v Johnson [2020] EWCA Civ 778",
+      "pin": "[46]–[50], [103]–[110]; remedy limited to monthly non-banking day problem"
+    },
+    {
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2021/1454.html",
+      "title": "Pantellerisco v SSWP [2021] EWCA Civ 1454",
+      "pin": "Judgment on four-weekly pay and benefit-cap challenge, distinguishing Johnson"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/631af4608fa8f5020b48553d/ssac-minutes-october-2020.pdf",
+      "title": "Social Security Advisory Committee, October 2020 minutes",
+      "pin": "Discussion and correspondence on the Earned Income Amendment Regulations, reliance on claimants"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2022/20/section/8/2025-01-01",
+      "title": "Professional Qualifications Act 2022",
+      "pin": "s 8(1)–(6): positive duties, six express absence statements, joint regulators, territorial functions"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2022/20/section/9/2025-01-01",
+      "title": "Professional Qualifications Act 2022",
+      "pin": "s 9(1)–(5), domestic information exchange and data protection"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2022/20/section/21/2025-01-01",
+      "title": "Professional Qualifications Act 2022",
+      "pin": "s 21(1)(d), (3), (4)(c), commencement"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2022/936/made",
+      "title": "Professional Qualifications Act 2022 commencement regulations",
+      "pin": "reg 3(a), s 9 effective 28 October 2022"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/regulated-professions-register-launch",
+      "title": "Department for Business and Trade, Regulated Professions Register launch",
+      "pin": "14 June 2023; includes statutory professions and some chartered accreditation schemes"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01",
+      "title": "Public Contracts Regulations 2015",
+      "pin": "reg 84(1)–(4), (7)–(9), report exception, reference to published notice, separate retention"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01",
+      "title": "Public Contracts Regulations 2015",
+      "pin": "reg 1, extent, application and commencement"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01",
+      "title": "Procurement Act 2023 commencement and saving provisions",
+      "pin": "reg 5(2)–(5), trigger-specific savings for the 2015 regime"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2024/959/made",
+      "title": "Procurement Act 2023 amended commencement and saving provisions",
+      "pin": "regs 1–2, revised February date and changed limits"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-01-01",
+      "title": "Procurement Act 2023",
+      "pin": "s 2(5)–(8), devolved Scottish authorities"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01",
+      "title": "Civil Procedure Rules 1998",
+      "pin": "r 6.26 table and introductory text as presented in point-in-time consolidation"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2011/88/rule/4/made",
+      "title": "Civil Procedure (Amendment) Rules 2011",
+      "pin": "r 4(p), insertion after the words “claim form, served”"
+    },
+    {
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06",
+      "title": "Ministry of Justice, Civil Procedure Rules Part 6",
+      "pin": "rr 6.1, 6.2, 6.14, 6.15 and 6.26; consolidation checked against amending instrument"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.14/2025-01-01",
+      "title": "Civil Procedure Rules 1998",
+      "pin": "r 6.14, claim form deemed date"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/7.5/2025-01-01",
+      "title": "Civil Procedure Rules 1998",
+      "pin": "r 7.5(1)–(2), service step by deadline and out-of-jurisdiction cases"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.2/2025-01-01",
+      "title": "Civil Procedure Rules 1998",
+      "pin": "r 6.2(a)–(b), relevant local bank holidays and business day"
+    },
+    {
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06/pd_part06a",
+      "title": "Civil Practice Direction 6A",
+      "pin": "paras 4.1–4.3, electronic service; 10.1 onwards, examples"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2018/12",
+      "title": "Barton v Wright Hassall LLP [2018] UKSC 12",
+      "pin": "Majority [9]–[10], [15]–[25]; dissent [28]–[43]"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1997/12/section/2/2025-01-01",
+      "title": "Civil Procedure Act 1997",
+      "pin": "s 2(6)–(9), consultation, simplicity, signing and allowance"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1024/schedule/4/2025-01-01",
+      "title": "Insolvency (England and Wales) Rules 2016",
+      "pin": "Sch 4 para 1: application of CPR Part 6 subject to modifications"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.20/2025-01-01",
+      "title": "Civil Procedure Rules 1998",
+      "pin": "r 6.20, permitted methods for other documents"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.27/2025-01-01",
+      "title": "Civil Procedure Rules 1998",
+      "pin": "r 6.27, application of alternative-service order to any document"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.15/2025-01-01",
+      "title": "Civil Procedure Rules 1998",
+      "pin": "r 6.15(4)(b), order specifies deemed date"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/14/2025-01-01",
+      "title": "Interpretation Act 1978",
+      "pin": "s 14, implied power to revoke, amend or re-enact under the same conditions"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2005/11/section/5/2025-01-01",
+      "title": "Commissioners for Revenue and Customs Act 2005",
+      "pin": "s 5(2)(a), vesting existing Commissioners’ functions"
+    },
+    {
+      "title": "CPAG, case history of Pantellerisco",
+      "url": "https://cpag.org.uk/welfare-rights/test-cases/test-case-updates/universal-credit-benefit-cap-those-paid-4-weekly",
+      "pin": "Litigating organisation records appeal outcome and refusal of permission to appeal. Supplement to the judgment."
+    }
+  ]
+}

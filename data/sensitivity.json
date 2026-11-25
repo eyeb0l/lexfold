@@ -1,0 +1,987 @@
+{
+  "baseline_pairs": 358,
+  "cutoff": "2025-01-01",
+  "comparison": {
+    "addressable_p1": {
+      "matches": 24,
+      "unique_origin_target_links": 19,
+      "previously_unreported_origin_target_links": 18,
+      "unique_pairs": 19,
+      "additional_pairs": [
+        [
+          "ukpga/1985/70",
+          "ukpga/1972/70"
+        ]
+      ],
+      "union_pairs": 359
+    },
+    "without_addressable_p1": {
+      "matches": 82,
+      "unique_origin_target_links": 73,
+      "previously_unreported_origin_target_links": 73,
+      "unique_pairs": 63,
+      "additional_pairs": [
+        [
+          "anaw/2019/4",
+          "ukpga/1972/70"
+        ],
+        [
+          "anaw/2019/4",
+          "ukpga/2020/17"
+        ],
+        [
+          "ukpga/1992/4",
+          "ukpga/1988/50"
+        ],
+        [
+          "ukpga/1996/18",
+          "ukpga/1988/50"
+        ],
+        [
+          "ukpga/2003/1",
+          "asp/2003/1"
+        ],
+        [
+          "ukpga/2003/1",
+          "ukpga/2007/3"
+        ],
+        [
+          "ukpga/2003/1",
+          "ukpga/2009/4"
+        ],
+        [
+          "ukpga/2012/21",
+          "ukpga/2007/15"
+        ],
+        [
+          "ukpga/2012/5",
+          "ukpga/2007/15"
+        ],
+        [
+          "ukpga/2013/2",
+          "ukpga/2000/36"
+        ],
+        [
+          "ukpga/2013/2",
+          "ukpga/2007/3"
+        ],
+        [
+          "ukpga/2013/2",
+          "ukpga/2009/4"
+        ]
+      ],
+      "union_pairs": 370
+    },
+    "all_cells": {
+      "matches": 106,
+      "unique_origin_target_links": 92,
+      "previously_unreported_origin_target_links": 91,
+      "unique_pairs": 81,
+      "additional_pairs": [
+        [
+          "anaw/2019/4",
+          "ukpga/1972/70"
+        ],
+        [
+          "anaw/2019/4",
+          "ukpga/2020/17"
+        ],
+        [
+          "ukpga/1985/70",
+          "ukpga/1972/70"
+        ],
+        [
+          "ukpga/1992/4",
+          "ukpga/1988/50"
+        ],
+        [
+          "ukpga/1996/18",
+          "ukpga/1988/50"
+        ],
+        [
+          "ukpga/2003/1",
+          "asp/2003/1"
+        ],
+        [
+          "ukpga/2003/1",
+          "ukpga/2007/3"
+        ],
+        [
+          "ukpga/2003/1",
+          "ukpga/2009/4"
+        ],
+        [
+          "ukpga/2012/21",
+          "ukpga/2007/15"
+        ],
+        [
+          "ukpga/2012/5",
+          "ukpga/2007/15"
+        ],
+        [
+          "ukpga/2013/2",
+          "ukpga/2000/36"
+        ],
+        [
+          "ukpga/2013/2",
+          "ukpga/2007/3"
+        ],
+        [
+          "ukpga/2013/2",
+          "ukpga/2009/4"
+        ]
+      ],
+      "union_pairs": 371
+    }
+  },
+  "cell_hits": [
+    {
+      "source": "ukpga/2018/12",
+      "target": "ukpga/2000/36",
+      "origin": "ukpga/2018/12/schedule/2/paragraph/11",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Freedom of Information Act 2000"
+    },
+    {
+      "source": "ukpga/2018/12",
+      "target": "uksi/2004/3391",
+      "origin": "ukpga/2018/12/schedule/2/paragraph/11",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Environmental Information Regulations 2004"
+    },
+    {
+      "source": "ukpga/2018/12",
+      "target": "asp/2002/13",
+      "origin": "ukpga/2018/12/schedule/2/paragraph/11",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Freedom of Information (Scotland) Act 2002"
+    },
+    {
+      "source": "ukpga/2018/12",
+      "target": "ssi/2004/520",
+      "origin": "ukpga/2018/12/schedule/2/paragraph/11",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Environmental Information (Scotland) Regulations 2004"
+    },
+    {
+      "source": "ukpga/2018/12",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2018/12/schedule/2/paragraph/11",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2018/12",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2018/12/schedule/2/paragraph/11",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2018/12",
+      "target": "ukpga/2012/21",
+      "origin": "ukpga/2018/12/schedule/2/paragraph/11",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Financial Services Act 2012"
+    },
+    {
+      "source": "ukpga/2015/15",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2015/15/schedule/5/paragraph/11",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2015/15",
+      "target": "ukpga/2012/21",
+      "origin": "ukpga/2015/15/schedule/5/paragraph/11",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Financial Services Act 2012"
+    },
+    {
+      "source": "ukpga/2002/40",
+      "target": "ukpga/1972/70",
+      "origin": "ukpga/2002/40/schedule/26",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Local Government Act 1972"
+    },
+    {
+      "source": "ukpga/2002/40",
+      "target": "ukpga/1996/18",
+      "origin": "ukpga/2002/40/schedule/26",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Employment Rights Act 1996"
+    },
+    {
+      "source": "ukpga/2002/40",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2002/40/schedule/26",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2012/21",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2012/21/schedule/19",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2012/21",
+      "target": "ukpga/2002/40",
+      "origin": "ukpga/2012/21/schedule/19",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Enterprise Act 2002"
+    },
+    {
+      "source": "ukpga/2012/21",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2012/21/schedule/19",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2012/21",
+      "target": "ukpga/2006/46",
+      "origin": "ukpga/2012/21/schedule/19",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Companies Act 2006"
+    },
+    {
+      "source": "ukpga/2012/21",
+      "target": "ukpga/2007/15",
+      "origin": "ukpga/2012/21/schedule/19",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Tribunals, Courts and Enforcement Act 2007"
+    },
+    {
+      "source": "ukpga/2006/46",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2006/46/schedule/16",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2006/46",
+      "target": "ukpga/2002/40",
+      "origin": "ukpga/2006/46/schedule/16",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Enterprise Act 2002"
+    },
+    {
+      "source": "ukpga/1996/18",
+      "target": "ukpga/1988/50",
+      "origin": "ukpga/1996/18/schedule/3/part/I",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Housing Act 1988"
+    },
+    {
+      "source": "ukpga/1996/18",
+      "target": "ukpga/1990/43",
+      "origin": "ukpga/1996/18/schedule/3/part/I",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Environmental Protection Act 1990"
+    },
+    {
+      "source": "ukpga/1996/18",
+      "target": "ukpga/1978/30",
+      "origin": "ukpga/1996/18/schedule/3/paragraph/2",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Interpretation Act 1978"
+    },
+    {
+      "source": "ukpga/2010/15",
+      "target": "ukpga/1996/18",
+      "origin": "ukpga/2010/15/schedule/27/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Employment Rights Act 1996"
+    },
+    {
+      "source": "ukpga/2010/15",
+      "target": "ukpga/2002/41",
+      "origin": "ukpga/2010/15/schedule/27/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Nationality, Immigration and Asylum Act 2002"
+    },
+    {
+      "source": "ukpga/2010/15",
+      "target": "ukpga/2002/41",
+      "origin": "ukpga/2010/15/schedule/27/part/1A",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Nationality, Immigration and Asylum Act 2002"
+    },
+    {
+      "source": "ukpga/2010/15",
+      "target": "ukpga/2007/15",
+      "origin": "ukpga/2010/15/schedule/27/part/1A",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Tribunals, Courts and Enforcement Act 2007"
+    },
+    {
+      "source": "ukpga/2003/1",
+      "target": "ukpga/1992/4",
+      "origin": "ukpga/2003/1/schedule/1/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Social Security Contributions and Benefits Act 1992"
+    },
+    {
+      "source": "ukpga/2003/1",
+      "target": "ukpga/1996/18",
+      "origin": "ukpga/2003/1/schedule/1/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Employment Rights Act 1996"
+    },
+    {
+      "source": "ukpga/2003/1",
+      "target": "nisi/1996/1919",
+      "origin": "ukpga/2003/1/schedule/1/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Employment Rights (Northern Ireland) Order 1996"
+    },
+    {
+      "source": "ukpga/2003/1",
+      "target": "asp/2003/1",
+      "origin": "ukpga/2003/1/schedule/1/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Local Government in Scotland Act 2003"
+    },
+    {
+      "source": "ukpga/2003/1",
+      "target": "ukpga/2007/3",
+      "origin": "ukpga/2003/1/schedule/1/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Income Tax Act 2007"
+    },
+    {
+      "source": "ukpga/2003/1",
+      "target": "ukpga/2009/4",
+      "origin": "ukpga/2003/1/schedule/1/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Corporation Tax Act 2009"
+    },
+    {
+      "source": "ukpga/2003/1",
+      "target": "ukpga/2012/5",
+      "origin": "ukpga/2003/1/schedule/1/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Welfare Reform Act 2012"
+    },
+    {
+      "source": "ukpga/2003/1",
+      "target": "ukpga/1992/4",
+      "origin": "ukpga/2003/1/schedule/8/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Social Security Contributions and Benefits Act 1992"
+    },
+    {
+      "source": "ukpga/2003/1",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2003/1/schedule/8/part/2",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2007/3",
+      "target": "ukpga/1992/4",
+      "origin": "ukpga/2007/3/schedule/3/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Social Security Contributions and Benefits Act 1992"
+    },
+    {
+      "source": "ukpga/2007/3",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2007/3/schedule/3/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2007/3",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2007/3/schedule/3/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2007/3",
+      "target": "ukpga/2003/1",
+      "origin": "ukpga/2007/3/schedule/3/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Income Tax (Earnings and Pensions) Act 2003"
+    },
+    {
+      "source": "ukpga/2007/3",
+      "target": "ukpga/2003/1",
+      "origin": "ukpga/2007/3/schedule/3/part/2",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Income Tax (Earnings and Pensions) Act 2003"
+    },
+    {
+      "source": "ukpga/2009/4",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2009/4/schedule/3/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2009/4",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2009/4/schedule/3/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2009/4",
+      "target": "ukpga/2003/1",
+      "origin": "ukpga/2009/4/schedule/3/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Income Tax (Earnings and Pensions) Act 2003"
+    },
+    {
+      "source": "ukpga/2009/4",
+      "target": "ukpga/2007/3",
+      "origin": "ukpga/2009/4/schedule/3/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Income Tax Act 2007"
+    },
+    {
+      "source": "ukpga/2009/4",
+      "target": "ukpga/2006/46",
+      "origin": "ukpga/2009/4/schedule/3/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Companies Act 2006"
+    },
+    {
+      "source": "ukpga/2012/5",
+      "target": "ukpga/1992/4",
+      "origin": "ukpga/2012/5/schedule/14/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Social Security Contributions and Benefits Act 1992"
+    },
+    {
+      "source": "ukpga/2012/5",
+      "target": "ukpga/2007/15",
+      "origin": "ukpga/2012/5/schedule/14/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Tribunals, Courts and Enforcement Act 2007"
+    },
+    {
+      "source": "ukpga/2012/5",
+      "target": "ukpga/2009/4",
+      "origin": "ukpga/2012/5/schedule/14/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Corporation Tax Act 2009"
+    },
+    {
+      "source": "ukpga/2012/5",
+      "target": "ukpga/1992/4",
+      "origin": "ukpga/2012/5/schedule/14/part/7",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Social Security Contributions and Benefits Act 1992"
+    },
+    {
+      "source": "ukpga/2012/5",
+      "target": "ukpga/1992/4",
+      "origin": "ukpga/2012/5/schedule/14/part/8",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Social Security Contributions and Benefits Act 1992"
+    },
+    {
+      "source": "ukpga/2012/5",
+      "target": "ukpga/2000/36",
+      "origin": "ukpga/2012/5/schedule/14/part/8",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Freedom of Information Act 2000"
+    },
+    {
+      "source": "ukpga/2012/5",
+      "target": "ukpga/1992/4",
+      "origin": "ukpga/2012/5/schedule/14/part/9",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Social Security Contributions and Benefits Act 1992"
+    },
+    {
+      "source": "ukpga/2012/5",
+      "target": "ukpga/1992/4",
+      "origin": "ukpga/2012/5/schedule/14/part/9",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Social Security Contributions and Benefits Act 1992"
+    },
+    {
+      "source": "ukpga/2012/5",
+      "target": "ukpga/1992/4",
+      "origin": "ukpga/2012/5/schedule/14/part/9",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Social Security Contributions and Benefits Act 1992"
+    },
+    {
+      "source": "ukpga/2012/5",
+      "target": "ukpga/2003/1",
+      "origin": "ukpga/2012/5/schedule/14/part/9",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Income Tax (Earnings and Pensions) Act 2003"
+    },
+    {
+      "source": "ukpga/1992/4",
+      "target": "ukpga/1988/50",
+      "origin": "ukpga/1992/4/schedule/14",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Housing Act 1988"
+    },
+    {
+      "source": "ukpga/1981/61",
+      "target": "ukpga/1971/77",
+      "origin": "ukpga/1981/61/schedule/9",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Immigration Act 1971"
+    },
+    {
+      "source": "ukpga/1981/61",
+      "target": "ukpga/1978/30",
+      "origin": "ukpga/1981/61/schedule/9",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Interpretation Act 1978"
+    },
+    {
+      "source": "ukpga/2002/41",
+      "target": "ukpga/1971/77",
+      "origin": "ukpga/2002/41/schedule/9",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Immigration Act 1971"
+    },
+    {
+      "source": "ukpga/2002/41",
+      "target": "ukpga/1981/61",
+      "origin": "ukpga/2002/41/schedule/9",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "British Nationality Act 1981"
+    },
+    {
+      "source": "ukpga/2002/41",
+      "target": "ukpga/1971/77",
+      "origin": "ukpga/2002/41/schedule/9",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Immigration Act 1971"
+    },
+    {
+      "source": "ukpga/1990/8",
+      "target": "ukpga/1972/70",
+      "origin": "ukpga/1990/8/schedule/20/paragraph/1",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Local Government Act 1972"
+    },
+    {
+      "source": "ukpga/1990/8",
+      "target": "ukpga/1978/30",
+      "origin": "ukpga/1990/8/schedule/20/paragraph/1",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Interpretation Act 1978"
+    },
+    {
+      "source": "ukpga/1990/8",
+      "target": "ukpga/1988/50",
+      "origin": "ukpga/1990/8/schedule/20/paragraph/1",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Housing Act 1988"
+    },
+    {
+      "source": "ukpga/1997/8",
+      "target": "ukpga/1978/30",
+      "origin": "ukpga/1997/8/schedule/18/paragraph/5",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Interpretation Act 1978"
+    },
+    {
+      "source": "ukpga/1997/8",
+      "target": "ukpga/1978/30",
+      "origin": "ukpga/1997/8/schedule/18/paragraph/5",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Interpretation Act 1978"
+    },
+    {
+      "source": "ukpga/1997/8",
+      "target": "ukpga/1978/30",
+      "origin": "ukpga/1997/8/schedule/18/paragraph/5",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Interpretation Act 1978"
+    },
+    {
+      "source": "ukpga/1997/8",
+      "target": "ukpga/1978/30",
+      "origin": "ukpga/1997/8/schedule/18/paragraph/5",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Interpretation Act 1978"
+    },
+    {
+      "source": "ukpga/1997/8",
+      "target": "ukpga/1972/70",
+      "origin": "ukpga/1997/8/schedule/18/paragraph/5",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Local Government Act 1972"
+    },
+    {
+      "source": "ukpga/1985/70",
+      "target": "ukpga/1972/70",
+      "origin": "ukpga/1985/70/schedule/paragraph/9",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Local Government Act 1972"
+    },
+    {
+      "source": "ukpga/1990/43",
+      "target": "ukpga/1972/70",
+      "origin": "ukpga/1990/43/schedule/16/part/I",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Local Government Act 1972"
+    },
+    {
+      "source": "ukpga/1990/43",
+      "target": "ukpga/1972/70",
+      "origin": "ukpga/1990/43/schedule/16/part/III",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Local Government Act 1972"
+    },
+    {
+      "source": "ukpga/1990/43",
+      "target": "ukpga/1990/8",
+      "origin": "ukpga/1990/43/schedule/16/part/III",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Town and Country Planning Act 1990"
+    },
+    {
+      "source": "ukpga/2020/17",
+      "target": "ukpga/1990/43",
+      "origin": "ukpga/2020/17/section/160",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Environmental Protection Act 1990"
+    },
+    {
+      "source": "ukpga/2020/17",
+      "target": "ukpga/1971/77",
+      "origin": "ukpga/2020/17/section/160",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Immigration Act 1971"
+    },
+    {
+      "source": "ukpga/2020/17",
+      "target": "ukpga/2003/44",
+      "origin": "ukpga/2020/17/section/166",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Criminal Justice Act 2003"
+    },
+    {
+      "source": "ukpga/2020/17",
+      "target": "ukpga/2003/44",
+      "origin": "ukpga/2020/17/section/166",
+      "inAddressableP1": true,
+      "cell": "td",
+      "matched": "Criminal Justice Act 2003"
+    },
+    {
+      "source": "ukpga/2020/17",
+      "target": "ukpga/2003/44",
+      "origin": "ukpga/2020/17/schedule/28",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Criminal Justice Act 2003"
+    },
+    {
+      "source": "ukpga/2020/17",
+      "target": "ukpga/2007/15",
+      "origin": "ukpga/2020/17/schedule/28",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Tribunals, Courts and Enforcement Act 2007"
+    },
+    {
+      "source": "ukpga/2020/17",
+      "target": "ukpga/2020/9",
+      "origin": "ukpga/2020/17/schedule/28",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Sentencing (Pre-consolidation Amendments) Act 2020"
+    },
+    {
+      "source": "ukpga/2020/17",
+      "target": "ukpga/2003/44",
+      "origin": "ukpga/2020/17/schedule/28",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Criminal Justice Act 2003"
+    },
+    {
+      "source": "ukpga/2020/17",
+      "target": "ukpga/2003/44",
+      "origin": "ukpga/2020/17/schedule/28",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Criminal Justice Act 2003"
+    },
+    {
+      "source": "ukpga/2020/17",
+      "target": "ukpga/2003/44",
+      "origin": "ukpga/2020/17/schedule/29",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Criminal Justice Act 2003"
+    },
+    {
+      "source": "ukpga/2003/44",
+      "target": "ukpga/1978/30",
+      "origin": "ukpga/2003/44/schedule/37/part/4",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Interpretation Act 1978"
+    },
+    {
+      "source": "ukpga/2003/44",
+      "target": "ukpga/1990/8",
+      "origin": "ukpga/2003/44/schedule/37/part/9",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Town and Country Planning Act 1990"
+    },
+    {
+      "source": "ukpga/2003/44",
+      "target": "ukpga/1990/43",
+      "origin": "ukpga/2003/44/schedule/37/part/9",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Environmental Protection Act 1990"
+    },
+    {
+      "source": "ukpga/1988/52",
+      "target": "ukpga/1984/27",
+      "origin": "ukpga/1988/52/section/12E",
+      "inAddressableP1": true,
+      "cell": "th",
+      "matched": "Road Traffic Regulation Act 1984"
+    },
+    {
+      "source": "ukpga/1984/27",
+      "target": "ukpga/1972/70",
+      "origin": "ukpga/1984/27/schedule/14",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Local Government Act 1972"
+    },
+    {
+      "source": "ukpga/1984/27",
+      "target": "ukpga/1972/70",
+      "origin": "ukpga/1984/27/schedule/14/crossheading/table-of-derivationsnotethe-following-abbreviations-are-used-in-this-table",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Local Government Act 1972"
+    },
+    {
+      "source": "uksi/1998/3132",
+      "target": "ukpga/2006/46",
+      "origin": "uksi/1998/3132/part/19",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Companies Act 2006"
+    },
+    {
+      "source": "uksi/1998/3132",
+      "target": "ukpga/2006/46",
+      "origin": "uksi/1998/3132/part/19",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Companies Act 2006"
+    },
+    {
+      "source": "uksi/1998/3132",
+      "target": "ukpga/2021/30",
+      "origin": "uksi/1998/3132/part/54",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "ENVIRONMENT ACT 2021"
+    },
+    {
+      "source": "uksi/1998/3132",
+      "target": "anaw/2016/1",
+      "origin": "uksi/1998/3132/part/56",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "RENTING HOMES (WALES) ACT 2016"
+    },
+    {
+      "source": "ukpga/2007/15",
+      "target": "ukpga/2002/41",
+      "origin": "ukpga/2007/15/schedule/6/part/4",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Nationality, Immigration and Asylum Act 2002"
+    },
+    {
+      "source": "ukpga/2007/15",
+      "target": "ukpga/2007/3",
+      "origin": "ukpga/2007/15/schedule/6/part/4",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Income Tax Act 2007"
+    },
+    {
+      "source": "ukpga/2007/15",
+      "target": "ukpga/2000/36",
+      "origin": "ukpga/2007/15/schedule/23/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Freedom of Information Act 2000"
+    },
+    {
+      "source": "ukpga/2007/15",
+      "target": "ukpga/2000/8",
+      "origin": "ukpga/2007/15/schedule/23/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Financial Services and Markets Act 2000"
+    },
+    {
+      "source": "ukpga/2007/15",
+      "target": "ukpga/2002/41",
+      "origin": "ukpga/2007/15/schedule/23/part/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Nationality, Immigration and Asylum Act 2002"
+    },
+    {
+      "source": "ukpga/2007/15",
+      "target": "ukpga/2002/40",
+      "origin": "ukpga/2007/15/schedule/23/part/2",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Enterprise Act 2002"
+    },
+    {
+      "source": "ukpga/2007/15",
+      "target": "ukpga/1988/50",
+      "origin": "ukpga/2007/15/schedule/23/part/4",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Housing Act 1988"
+    },
+    {
+      "source": "ukpga/2013/2",
+      "target": "ukpga/2007/3",
+      "origin": "ukpga/2013/2/schedule/1/part/10/chapter/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Income Tax Act 2007"
+    },
+    {
+      "source": "ukpga/2013/2",
+      "target": "ukpga/2009/4",
+      "origin": "ukpga/2013/2/schedule/1/part/10/chapter/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Corporation Tax Act 2009"
+    },
+    {
+      "source": "ukpga/2013/2",
+      "target": "ukpga/2000/36",
+      "origin": "ukpga/2013/2/schedule/1/part/10/chapter/3",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Freedom of Information Act 2000"
+    },
+    {
+      "source": "anaw/2019/4",
+      "target": "ukpga/1978/30",
+      "origin": "anaw/2019/4/schedule/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Interpretation Act 1978"
+    },
+    {
+      "source": "anaw/2019/4",
+      "target": "ukpga/2020/17",
+      "origin": "anaw/2019/4/schedule/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Sentencing Act 2020"
+    },
+    {
+      "source": "anaw/2019/4",
+      "target": "ukpga/1972/70",
+      "origin": "anaw/2019/4/schedule/1",
+      "inAddressableP1": false,
+      "cell": "td",
+      "matched": "Local Government Act 1972"
+    }
+  ]
+}

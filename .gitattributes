@@ -1,0 +1,4 @@
+# CSV writers preserve RFC 4180 CRLF line endings.
+*.csv -text whitespace=cr-at-eol
+# Preserve the source bytes used in HMRC checksum verification.
+research/empirical/hmrc-tables.html -text -whitespace

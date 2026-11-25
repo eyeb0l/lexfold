@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{{ description }}"><meta name="theme-color" content="#f7f5ee"><title>{{ title }} · Project Lexfold</title><link rel="stylesheet" href="{{ base }}assets/site.css"><script defer src="{{ base }}assets/site.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<div class="folio"><div>Independent legislative research</div><div>Historical edition <b>1 January 2025</b></div></div>
+<header><div class="mast"><a class="brand" href="{{ base }}index.html" aria-label="Project Lexfold home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Lexfold</a><nav aria-label="Publication">{% for label,path in nav %}<a {% if path==current %}aria-current="page"{% endif %} href="{{ base }}{{ path }}">{{ label }}</a>{% endfor %}</nav></div></header>
+<main id="main" tabindex="-1">{{ content|safe }}</main>
+<footer><a class="footbrand" href="{{ base }}index.html">Project Lexfold</a><p>Independent, AI-assisted research on UK legislation. Historical law at 1 January 2025. Draft clauses are proposals.</p><div><a href="{{ base }}method.html">Methodology</a> <a href="{{ base }}review.html">Critical review</a> <a href="{{ base }}downloads.html">Downloads</a></div></footer>
+</body></html>

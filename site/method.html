@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="How to read the evidence in Project Lexfold’s historical research edition."><meta name="theme-color" content="#f7f5ee"><title>How to read the evidence · Project Lexfold</title><link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<div class="folio"><div>Independent legislative research</div><div>Historical edition <b>1 January 2025</b></div></div>
+<header><div class="mast"><a class="brand" href="index.html" aria-label="Project Lexfold home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Lexfold</a><nav aria-label="Publication"><a aria-current="page" href="report.html">Report</a><a  href="areas.html">Areas of law</a><a  href="catalogue.html">Proposals</a><a  href="drafts.html">Drafts</a><a  href="atlas.html">Atlas</a><a  href="sources.html">Sources</a></nav></div></header>
+<main id="main" tabindex="-1"><div class="bodyhead"><div class="eyebrow">Research report</div><h1>How to read the evidence</h1></div><div class="layout"><aside class="aside"><a class="" href="report.html">Report contents</a><a class="" href="summary.html">Executive summary</a><a class="" href="history.html">Previous reforms and comparators</a><a class="" href="graph.html">Testing the dependency graph</a><a class="" href="definitions.html">Comparing statutory definitions</a><a class="" href="impact.html">Costs and distribution</a><a class="" href="roadmap.html">Implementation roadmap</a><a class="" href="review.html">Critical review</a><a class="" href="repeal.html">A repeal under scrutiny</a><a class="" href="outcomes.html">Observed outcomes</a><a class="" href="timeliness.html">Information request outcomes</a><a class="" href="updates.html">Changes since the baseline</a></aside><div class="prose"><p>The legal baseline is <strong>1 January 2025</strong>. It gives every field the same historical question and puts recently enacted regimes alongside their transitional predecessors. The texts were collected in November 2026. Later official editorial work, retrospective amendments and present-day metadata can appear in an earlier dated view. The baseline does not describe current obligations. A reference to later guidance identifies evidence about presentation and cannot establish what a person saw in 2025.</p>
+<h2>Four different difficulties</h2>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable data table"><table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Observable question</th>
+<th>What would test its consequences?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Structural</td>
+<td>Which texts and versions must be opened to answer a specified question?</td>
+<td>Record necessary documents on a verified path, then compare the errors of readers using alternative presentations.</td>
+</tr>
+<tr>
+<td>Semantic</td>
+<td>Does the same expression select the same people, events or days in context?</td>
+<td>Test one fact on either side of the boundary, including statutory exceptions and judicial qualifications.</td>
+</tr>
+<tr>
+<td>Procedural</td>
+<td>Who must act, when, and with what evidence?</td>
+<td>Follow actual transactions, separating waiting time from time spent by each party.</td>
+</tr>
+<tr>
+<td>Practical</td>
+<td>Who suffers if the answer is wrong or arrives late?</td>
+<td>Examine correction, appeal, exclusion and costs by user group, including people who abandon a process.</td>
+</tr>
+</tbody>
+</table></div>
+<p>We do not add these dimensions. A dense but stable professional code and a short, frequently misunderstood citizen-facing deadline cannot be ranked on a common scale without deciding whose time, risk and rights count most.</p>
+<h2>The computational perimeter</h2>
+<p>The sample deliberately includes Westminster Acts, Acts of the devolved legislatures, orders and statutory instruments. It is a set of institutional and sectoral contrasts, selected by title before graph extraction. It is neither a random sample nor a denominator for the entire statute book. English-language revised CLML is the measurement surface. Welsh-language divergence, local and private Acts, case law, regulator handbooks and much delegated law lie outside the graph.</p>
+<p>The unit is an addressable P1 XML element, commonly a section, regulation or schedule paragraph. We count occurrences outside quoted amendment blocks and alternate-version containers. A repealed stub or a prospective provision can still have an address. Heading and extent use ancestor markup where present. The date bounds come as one pair from the nearest element declaring either bound. An unspecified bound remains unknown. This avoids constructing an impossible interval by joining dates from different levels. Extent identifies the legal systems of which a provision forms part. Application can turn on the location of land, a public authority, a person, an event or a saving. We make no automatic inference of territorial application or commencement. The raw XML preserves alternative versions, commencement and editorial annotations that the compact table omits.</p>
+<p>We count explicit citation, citation sub-reference and internal-link elements inside addressable provisions. Independently we match the normalised full titles of other sample instruments inside Text elements. Title matching ignores case and a leading “The”. It misses abbreviations, renumbered provisions, anaphora and references to out-of-sample titles. It can find a mention with no substantive dependency. A citation in legislative text may amend, define, except, cite a historic rule or merely supply a name. The graph groups identifiable targets by instrument, retaining originating provision addresses and detection method. Bare fragment identifiers and unfamiliar URI schemes that the normaliser cannot classify remain in the downloaded corpus. Open-text requirements and judicial authorities have no automatic edge.</p>
+<p>The effects list is a retrieval-time editorial feed attached to a historical document. It can include later enactments, duplicates, non-textual effects or changes marked as not requiring application. Its rows do not measure amendment frequency at the baseline. The preambles of sampled instruments preserve evidence of makers and enabling powers; no universal current-owner classifier is claimed. Checksums cover the uncompressed XML. Rebuilding from the included captures is a replication. Refetching is a new observation.</p>
+<h2>From a lead to a recommendation</h2>
+<p>For each candidate we ask for an identifiable decision, a plausible error pathway, the legal source that resolves it, a counterexample and an implementer. A legal proposition can be well established when both the prevalence of error and the benefit of intervention remain unknown. An editorial defect is evidence about the text. It is not a finding that courts, authorities or claimants have in fact reached the wrong result. The dossiers label factual observations, interpretations, proposals and confidence separately. Where there is no material identified judgment, the textual exercise makes no judicial prediction. Research does not include a comprehensive citator search for every provision.</p>
+<p>The initial ambition of around fifty proposals was a search target. Several superficially similar opportunities collapse into a single underlying intervention. Some are unsupported by evidence about real users; others require a substantive political choice. The catalogue counts identified interventions once, including trials subject to explicit gates. We give no national savings figure. Dated snapshots and finite models do not warrant an opinion on any individual case.</p>
+<p>The compensation investigation supplies a concrete test of the alternate-version exclusion. In the dated XML for Criminal Justice Act 1988 s 133, the Scottish section group is in a Versions element. The main group cannot answer the Scottish question. A complete jurisdiction-aware corpus must preserve alternatives and link them back to the affected location; this edition's counts deliberately describe the main extraction surface. <a href="repeal.html">Read the territorial test</a></p>
+<p>An additional integrity check found nine reversed date intervals in the source elements themselves. The compact records retain the supplied dates and flag these cases with <code>invertedSourceInterval</code>. They cannot support date arithmetic. The initial pipeline had also combined boundaries from separate ancestors; that error was corrected before publication. XHTML tables are examined in a separate sensitivity analysis. <a href="graph.html">Results and counterexamples</a></p>
+</div></div></main>
+<footer><a class="footbrand" href="index.html">Project Lexfold</a><p>Independent, AI-assisted research on UK legislation. Historical law at 1 January 2025. Draft clauses are proposals.</p><div><a href="method.html">Methodology</a> <a href="review.html">Critical review</a> <a href="downloads.html">Downloads</a></div></footer>
+</body></html>

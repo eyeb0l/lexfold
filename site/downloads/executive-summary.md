@@ -1,0 +1,29 @@
+# Which law applies?
+
+A reader can have the right Act open and still reach the wrong answer. A transfer of functions can change the identity of the authority named on the page. An application made after a rule changes can still fall under its predecessor. A deadline can apply to only part of a payment. These are tractable problems of legal architecture. The evidence supports testing targeted changes to how rules are connected, presented and maintained. It does not support a national estimate of savings or a programme of repeal by volume.
+
+## Three findings with practical consequences
+
+**A cash threshold has two boundaries.** On the simple facts of £5,000 assessed and £4,000 deducted, the £1,000 difference meets both statutory minima for payments on account. The two thresholds were altered by different instruments. HMRC manual pages consulted during research express the percentage boundary differently. A calculator can appear correct on either side while failing at equality. Check the amending instruments, then test the boundary against both manuals before advancing a consolidation. This is evidence of a discrepancy in presentation; the study found no evidence that a taxpayer was charged incorrectly as a result. Read the tax dossier (see TX-01)
+
+**A register of links can omit the controlling rule.** Within the sampled Freedom of Information Act 2000 text, no tagged citation was recovered by the provision extractor. Section 40 nonetheless expressly depends on the Data Protection Act 2018. Across the 61-instrument sample, 341 directed pairs of sampled instruments were found by matching full titles but missed by the tagged-link method. The statistic describes the performance of two extractors on one corpus. A court may need a third source that neither extractor recognises. Inspect the atlas (see atlas)
+
+**The relevant date belongs to an event, sometimes to another person.** For specified paragraphs of immigration statement HC 590, a qualifying certificate issued before 4 April 2024 can preserve the earlier rules, including for a linked partner or dependent child. Under English deposit law, the agreement date fixes deemed receipt, for section 213, of the amount applied with consent towards the tenancy deposit. A separate payment can have a different receipt date. The common opportunity is to present the trigger, scope and exception together. A standard date field shared across regimes loses information. Immigration dossier (see LX-IMM-01) · Deposit dossier (see HOU-01)
+
+## Decisions
+
+Start with reversible checks on tax thresholds, editorial amendment placement and status-dependent deadlines. Make readers work through realistic files, including partial payments, different territories and disputed evidence. Compare the existing text, a better editorial presentation and the proposed wording. Advance legislative change only where counsel can account for rights, powers, older cases and external references, and the change offers an advantage over maintaining the existing law. Implementation roadmap (see Implementation roadmap)
+
+Keep distinct statutory protections where their differences serve different functions. A public information request and a request for the applicant’s personal data have different audiences. A company register entry does not answer a financial authorisation or identity question. An ordinary court service rule for documents after a claim has begun cannot safely answer how to serve the claim form itself. These examples tell against a universal deadline, identity or compliance rule. Reform catalogue (see catalogue)
+
+## Reach of the conclusion
+
+The strongest evidence concerns the existence of individual mismatches and the feasibility of testing them. It is weaker on the frequency of mistakes, the cost to affected people and the performance of alternative wording. No field experiment, independent human peer review or exhaustive UK-wide legislative inventory underlies the findings. The edition fixes a historical baseline of 1 January 2025. Later-retrieved material is identified where it sheds light on a presentation problem. Recheck later law before considering implementation.
+
+## Two tests of the wider claim
+
+Across 39 monitored authorities, the proportion of eligible information requests handled in time fell by 4.64 percentage points between Q3 2023 and Q3 2024. In a two-group decomposition, the changing share of requests received by The National Archives accounts arithmetically for 3.43 points. The other 38 bodies combined improved. A fall in a headline rate is poor evidence that statutory complexity caused delay. The employment-status study reaches a related conclusion: whether intermediary engagements appear harder to classify depends in part on the mix of workers and hirers using the tool. Information-request study (see Information request outcomes) · Employment-status study (see Observed outcomes)
+
+The strongest repeal candidate is correspondingly modest. The 2015 joint repeals report treated an earlier compensation provision as superseded. Examination of the Scottish text and a later Scottish amendment shows a limit to that explanation. A geographically confined repeal of the spent amending instruction, with express savings for its results, could accompany future revision. There is little case for spending parliamentary time on it alone. Repeal investigation (see A repeal under scrutiny) · Selected changes since 2025 (see Changes since the baseline)
+
+Shared language also supplies an unreliable shortcut. In the sample, 159 defined labels had an identical normalised formula in at least two instruments. For vehicle weighing, identical wording about a road leads to different harbour-operation definitions in Great Britain and Northern Ireland. The legal work begins after the match. Definitions study and statutory examples (see Comparing statutory definitions)

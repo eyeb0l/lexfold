@@ -1,0 +1,23 @@
+# What the citation graph misses
+
+A dependency can be visible to a reader and invisible to a link extractor. We tested that proposition by comparing explicit XML link elements with a separate search for full instrument titles. We counted each distinct directed pair of different instruments once. Both endpoints had to belong to the purposive sample. Including repeated occurrences, internal links or external instruments gives a different denominator.
+
+## A matched comparison
+
+Of the 358 source–target instrument pairs recovered by at least one method, 341 appear only in the title search and 17 in both. In this particular comparison no pair appeared only among the tagged links. These are not precision or recall estimates: the union is not ground truth. The title matcher was deliberately supplied with the titles of every potential in-sample target. The tagged-link method also finds external authorities and internal references that the comparison excludes. Changing the question changes which method appears more useful. [Download the graph and counts](downloads.html)
+
+## Three inspected edges
+
+- **An exemption that imports another test.** FOIA s 40(3A)(b) asks whether disclosure would contravene the data protection principles if the exemptions in s 24(1) of the Data Protection Act 2018 were disregarded. This title match leads to a real interpretive dependency. In contrast s 44(1)(a) refers generally to prohibitions under any enactment. No finite list of titles in that subsection can retrieve all relevant prohibitions. [Section 40](https://www.legislation.gov.uk/ukpga/2000/36/section/40/2025-01-01) · [Section 44](https://www.legislation.gov.uk/ukpga/2000/36/section/44/2025-01-01)
+- **A list that defines the relevant offences.** Online Safety Act 2023 s 40 names offences under the Financial Services and Markets Act 2000 and Financial Services Act 2012. The same provision names the Fraud Act 2006, outside the sample. The first two edges survive a closed-sample title test while the third cannot. This illustrates truncation at the sample boundary even where the legal relationship is the same. [Online Safety Act, s 40](https://www.legislation.gov.uk/ukpga/2023/50/section/40/2025-01-01)
+- **An instruction whose effect is read elsewhere.** Nationality, Immigration and Asylum Act 2002 s 2 amends requirements in Schedule 1 to the British Nationality Act 1981. For an application, the next destination is the applicable version of that schedule. Counting the amending instruction as an extra continuing duty would double-count a change in the law. [2002 Act, s 2](https://www.legislation.gov.uk/ukpga/2002/41/section/2/2025-01-01)
+
+## What the experiment rules out
+
+A zero-link provision is unsuitable as an automatic repeal candidate. An instrument with many links can be an editor's well-marked text, a bundle of amending instructions or a tightly specified safeguard. Even graph depth conflates different tasks: an amendment may end the search while an exception may open a further inquiry. The atlas makes it possible to move from an observed pair to the originating provision and ask which relationship it actually contains. It does not predict workload, legal importance or a court's interpretation.
+
+## Sensitivity to table markup
+
+The core extractor traverses legislative XML elements and skips XHTML tables. A second pass through table cells found 106 full-title occurrences. Including cells inside addressable provisions adds one instrument pair. Including tables elsewhere in the main body or schedules adds twelve more, taking the union from 358 to 371. These are additional *detected pairs*. A source table can describe the origin of a provision rather than require a reader to apply the older law. In the Landlord and Tenant Act 1985, Schedule paragraph 9 supplies an example. [Table of derivations](https://www.legislation.gov.uk/ukpga/1985/70/schedule/paragraph/9/2025-01-01)
+
+A counterexample runs the other way. In Consumer Rights Act 2015, Schedule 6 paragraph 85, a title match on “Enterprise Act 2002” occurs inside the name of the Enterprise Act 2002 (Amendment) Regulations 2006. The immediate target there is the instrument, even though the same paragraph also refers directly to the Act. Inspecting a single correct pair therefore does not validate every occurrence assigned to it. The baseline and extended table analysis are available separately so a reader can reproduce either perimeter. [Consumer Rights Act 2015, Sch 6 para 85](https://www.legislation.gov.uk/ukpga/2015/15/schedule/6/paragraph/85/2025-01-01) · [Sensitivity data](downloads/sensitivity.json)

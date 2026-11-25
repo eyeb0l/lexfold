@@ -1,0 +1,156 @@
+[
+  {
+    "id": "LX-IMM-01",
+    "objection": "A table keyed only to the principal applicant would mishandle dependants. Treating an editorial table as a source of eligibility criteria would also bypass parliamentary scrutiny.",
+    "evidence": "Checked HC 590 Implementation. Its 4 April certificate block covers applications using a pre-4 April certificate and applications as a partner or dependent child of a person who made such an application. Other blocks use different predicates. Alvi [57], [94] and Immigration Act 1971 s 3(2) support laying substantive criteria in rules before Parliament; judicial approval is not the mechanism for making those rules.",
+    "disposition": "Revised and verified. The dossier now identifies the appropriate legislative basis, including laying rules where applicable. The worked example remains confined to the specified changes and makes no claim about actual errors.",
+    "sources": [
+      "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-590-14-march-2024/statement-of-changes-to-the-immigration-rules-hc-590-14-march-2024-accessible-version",
+      "https://www.legislation.gov.uk/ukpga/1971/77/section/3/2025-01-01",
+      "https://supremecourt.uk/uploads/uksc_2011_0182_judgment_9be2bb232f.pdf"
+    ]
+  },
+  {
+    "id": "LX-CRIM-01",
+    "objection": "A conviction date cannot identify the maximum sentence or all temporal safeguards. Can the same accused receive different treatment in one hearing?",
+    "evidence": "Read Sentencing Act 2020 s 2(1)–(3), pre-consolidation Act s 1(2)–(7) and Sch 1. The second regime protects maxima and has listed exceptions and provision for regulations. S 2 refers separately to dealing with a person for an offence and in relation to a sentence passed for it. A mixed-date pair at one hearing is consistent with those separate offence-specific conditions.",
+    "disposition": "Retain the per-offence scrutiny sheet as a test of entry and routing. It cannot calculate an individual sentence. Require specific Schedule 1 or regulation checks where relevant to the worked example.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01",
+      "https://www.legislation.gov.uk/ukpga/2020/9/section/1/2025-01-01",
+      "https://www.legislation.gov.uk/ukpga/2020/9/schedule/1/2025-01-01"
+    ]
+  },
+  {
+    "id": "DR-SENT-01",
+    "objection": "The old s 2(1) excludes the Code where the pre-date conviction condition holds. Replacing this with an exclusion “in relation to that conviction” could invite an argument that a later question about a sentence falls outside it.",
+    "evidence": "Compared each limb with the dated s 2. Subsection (2)(b) expressly addresses a sentence passed, giving a concrete procedural context distinct from the original conviction. Draft (3)(b) preserves corresponding provisions, but preserving them does not by itself determine whether the Code also applies. Renumbering creates a further risk to references applying the original subsections.",
+    "disposition": "Revised and verified. The text restores the original exclusion wording and preserves all three subsection numbers. The original wording concern is resolved. Enactment and practitioner-readability testing remain open.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01"
+    ]
+  },
+  {
+    "id": "TX-01",
+    "objection": "An exact 80% deduction might be within the exclusion if either statute or prescription used a strict comparison, or if HMRC publications consistently explained the exception.",
+    "evidence": "Checked TMA s 59A(1)(a)–(d), (8)–(10), the 1996 original and both changing SIs. At £5,000 and £4,000 inputs, the excess meets both inclusive gates. SAM121490 uses an inclusive 80% exclusion. This is an observed publication conflict on the research retrieval date, not archived proof the same manual text existed on 1 January 2025.",
+    "disposition": "Accept the editorial action first. No claim about incorrect tax collected or the population at exact equality. Different adjusted deductions or a direction can change a real result.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/1996/1654/made",
+      "https://www.legislation.gov.uk/uksi/1997/2491/made",
+      "https://www.legislation.gov.uk/uksi/2008/838/made",
+      "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam121490"
+    ]
+  },
+  {
+    "id": "TX-D1",
+    "objection": "The first assessment year under a replacement SI could be keyed mistakenly to the preceding year. The original cash and proportion provisions did not start in the same assessment year.",
+    "evidence": "Compared draft regs 1–4 against 1996 reg 1(2)–(3), 1997 reg 2, 2008 regs 1–2, s 59A(1) and both inclusivity boundaries. New SI uses the payment year while the Act supplies the prior-year inputs. Earlier liabilities and retrospective amendments remain on the old route. Reran the stated penny/fraction checks.",
+    "disposition": "The two prescribed values survive. Retain as a conditional remake. Historic effects and wider application to other collection machinery still require enactment audit, even if a future commencement falls at a tax-year boundary.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/1996/1654/made",
+      "https://www.legislation.gov.uk/uksi/1997/2491/made",
+      "https://www.legislation.gov.uk/uksi/2008/838/made"
+    ]
+  },
+  {
+    "id": "EM-01",
+    "objection": "A reusable factual record can inadvertently hard-code the answer across tax and employment protections. The referee litigation might be read as finally classifying the referees as employees.",
+    "evidence": "At [93] in PGMOL the Supreme Court remitted the remaining whole-contract question. ERA s 230(3)(b) adds a personal-service category with a client/customer qualification; that statutory branch does not become a tax classification. CEST counts are tool usages and an inconclusive result is not a finding of misclassification.",
+    "disposition": "Retain only user-controlled facts with dates, capacity to disagree and separate legal enquiries. No single status indicator or enforcement inference.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/1996/18/section/230/2025-01-01",
+      "https://supremecourt.uk/cases/judgments/uksc-2021-0220",
+      "https://www.gov.uk/government/publications/check-employment-status-for-tax-cest-2019-enhancement/check-employment-status-for-tax-cest-usage-data"
+    ]
+  },
+  {
+    "id": "EM-02",
+    "objection": "A three-hour shift and a two-hour shift with separate employers can appear to qualify an adult as well as a young worker, or imply every synchronised rest opportunity must be taken.",
+    "evidence": "Compared reg 12(1)–(5). Aggregation across employers is explicit for the young-worker paragraph, whose threshold is more than 4½ hours and which qualifies the requirement for consecutiveness. The general rule uses more than six hours and agreement-based qualifications. Grange contextualises a denied opportunity to rest rather than imposing a compulsory request.",
+    "disposition": "Supported as a scoped guide. Require the two jobs to be on the same day and keep special provisions for particular workers explicit. Evidence does not quantify denied opportunities.",
+    "sources": [
+      "https://www.legislation.gov.uk/uksi/1998/1833/regulation/12/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/1998/1833/regulation/21/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/1998/1833/regulation/24/2025-01-01",
+      "https://assets.publishing.service.gov.uk/media/58b030b6ed915d603800006b/Mr_L_Grange_v_Abellio_London_Ltd_UKEAT_0130_16_DA.pdf"
+    ]
+  },
+  {
+    "id": "SS-01",
+    "objection": "An early payday or late report could be presented as an automatic right to a particular period allocation, or the historical decision in Johnson as proof the current procedure fails.",
+    "evidence": "Read reg 61(2)–(7). A missing HMRC report is usually nil, but failure-to-report cases within (3)(c) take the mandatory (4) evidential determination. Reallocation in (5), (6) and adjustments in (7) use discretion. Paragraph (6) refers to multiple payments for the same regular monthly employment. A weekly job cannot qualify by counting reports alone.",
+    "disposition": "Retain explanations of the actual determination, the discretion used and the route to query. Separate historical failure from unknown incidence since the 2020 amendment.",
+    "sources": [
+      "https://www.legislation.gov.uk/uksi/2013/376/regulation/21/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/2013/376/regulation/61/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/2020/1138/made",
+      "https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/778"
+    ]
+  },
+  {
+    "id": "RG-01",
+    "objection": "A UK-wide index could purport to cure a failure by the competent regulator to publish on its own website, or mark six nil categories as required in every case.",
+    "evidence": "Section 8(1) requires currency as well as a usable public website. Subsection (3) requires a nil statement only when the relevant absence actually holds. Under (4) a qualifying co-regulator’s action and site can count for both. Subsections (5)–(6) distinguish UK-wide and territorial functions.",
+    "disposition": "Keep the central index secondary. Pilot fields can have six absence categories without declaring all six absent. Preserve co-regulator attribution and source date.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/2022/20/section/8/2025-01-01",
+      "https://www.legislation.gov.uk/ukpga/2022/20/section/21/2025-01-01"
+    ]
+  },
+  {
+    "id": "RG-02",
+    "objection": "A request to obtain one’s own file or a bulk request unrelated to an individual recognition decision might appear to trigger disclosure.",
+    "evidence": "Checked s 9(1)–(5). Where the individual makes the request, information must be requested for supply to the second regulator. Mere willingness or generic similarity of names is insufficient. The statute defines corresponding activity. The data protection qualification expressly takes the statutory duty into account.",
+    "disposition": "Support routing existing requests. No independent entitlement to copies under this provision, blanket transfer or statutory power to standardise another regulator’s decision.",
+    "sources": [
+      "https://www.legislation.gov.uk/ukpga/2022/20/section/9/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/2022/936/made"
+    ]
+  },
+  {
+    "id": "PR-01",
+    "objection": "A single date field could collapse notice submission into publication, ignore the earlier prior-information-notice exception or misapply the English scheme to a devolved purchase.",
+    "evidence": "SI 2024/716 reg 5(2), (3)(c)–(e), (4) distinguishes submission, actual publication and specific surviving modifications. Reg 5(3)(b) can instead turn on a contact to start a qualifying negotiated procedure. Amendment SI 2024/959 establishes the scheduled, future February 2025 boundary as seen from the cut-off.",
+    "disposition": "Accept a field recording the actual legal trigger and proof rather than a mandatory notice identifier for every file. Keep separate legal review for cross-border procurements and no claim of universal UK coverage.",
+    "sources": [
+      "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/2024/959/made",
+      "https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01"
+    ]
+  },
+  {
+    "id": "PR-02",
+    "objection": "Referencing a notice might extinguish the duty to keep reasons for rejected bids, or require an individual report for an exempt call-off.",
+    "evidence": "Read reg 84(1)–(4), (7)–(9). The framework exception in (2) is limited to contracts within the named reg 33 limbs. Subsection (3) permits a reference only to the extent that the qualifying award notice contains the required information. Separate documentation of procedure and reasons survives. Reg 5(4) modifies DPS duration and invoice reporting, not the report/reuse distinction.",
+    "disposition": "Retain the internal mapping and versioned report. Do not assume that a public notice is a complete report or that all framework call-offs are excepted.",
+    "sources": [
+      "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01"
+    ]
+  },
+  {
+    "id": "CJ-01",
+    "objection": "Citing only the claim-form method rules can obscure separate routes for later documents, including an order with its own deemed date.",
+    "evidence": "Checked r 6.20, which gives methods and special company/LLP routes; r 6.27 applies r 6.15 to later documents. Rule 6.15(4)(b) requires an order under that rule to specify the deemed date. A calculator applying r 6.26 unconditionally could override that date.",
+    "disposition": "Author revised the dossier with rr 6.20 and 6.27. Retain document classification, authority to serve and court orders before any date computation. Barton illustrates the claim-form boundary only.",
+    "sources": [
+      "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.20/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.27/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.15/2025-01-01"
+    ]
+  },
+  {
+    "id": "CJ-D1",
+    "objection": "The two-day clock could be misread as two business days. A fax can begin and end on different days. The amendment cannot turn service on a person without authority into valid service.",
+    "evidence": "Compared each r 6.26 table row, SI 2011/88 r 4(p), and r 6.2. Fax fallback uses the day transmitted whereas its same-day test uses completion. The model takes the transmitted day as a separate input. The off-court-order model was rerun across the stated calendar; checks give no guarantee outside that calendar or on contested facts.",
+    "disposition": "Author clarified second calendar day and added the order counterexample. Retain the fax-specific wording and separate commencement saving. Do not promote the exercise as an exhaustive timetable or a settled interpretation of a transmission spanning midnight.",
+    "sources": [
+      "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01",
+      "https://www.legislation.gov.uk/uksi/2011/88/rule/4/made",
+      "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.2/2025-01-01"
+    ]
+  }
+]

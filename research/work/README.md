@@ -1,0 +1,9 @@
+# Payment, work and procedural decisions
+
+The structured publication in `data.json` contains six area surveys, nine dossiers and two draft exercises. The legal baseline is 1 January 2025. The HMRC manual formulations and The National Archives XML were inspected later. The official text of the amending instrument, rather than a manual or a derived XML view, grounds each statutory finding.
+
+Run `python3 research/work/verify_rules.py` from the repository root for the two offline regression comparisons. Integer-pence tax inputs are limited to already adjusted assessment and deduction figures. The service calendar covers 15 December 2024 through 5 January 2025 and assumes the ordinary England/Wales holiday pattern. The court-order and jurisdiction controls in the draft commentary are legal scenarios. The programme does not determine permission to serve or read orders.
+
+Run `python3 research/work/check_publications.py` for the live source comparison. It reads the official point-in-time s 59A excerpt, three statutory instruments as made, the legislative effects feed, two HMRC manuals, sections of the Civil Procedure Rules and the 2011 amending instrument, the Ministry of Justice’s Part 6 and the official employment-status tables. It prints a JSON report containing byte hashes and small string probes. `publication-check.json` preserves the inspection on 25 November 2026. An unmatched probe calls for a legal and editorial review; it may indicate an entirely legitimate correction or change of formatting. The full-body hashes include metadata, so a changed hash alone cannot establish changed law.
+
+The observed employment-status study is maintained separately in `research/empirical/`. For external review of these dossiers see `research/reviews/`. None of the models covers all amendments, subordinate applications, all taxes or all procedural regimes.

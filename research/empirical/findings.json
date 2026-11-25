@@ -1,0 +1,403 @@
+{
+  "groups": {
+    "All": {
+      "Direct": {
+        "outside": 392603,
+        "inside": 176400,
+        "undetermined": 142866,
+        "completed": 711869
+      },
+      "Intermediary": {
+        "outside": 558127,
+        "inside": 333187,
+        "undetermined": 233531,
+        "completed": 1124845
+      }
+    },
+    "Hirer": {
+      "Direct": {
+        "outside": 231927,
+        "inside": 57110,
+        "undetermined": 75376,
+        "completed": 364413
+      },
+      "Intermediary": {
+        "outside": 348532,
+        "inside": 216655,
+        "undetermined": 162942,
+        "completed": 728129
+      }
+    },
+    "Worker": {
+      "Direct": {
+        "outside": 145171,
+        "inside": 108747,
+        "undetermined": 62243,
+        "completed": 316161
+      },
+      "Intermediary": {
+        "outside": 209593,
+        "inside": 116527,
+        "undetermined": 70587,
+        "completed": 396707
+      }
+    },
+    "Agency": {
+      "Direct": {
+        "outside": 15506,
+        "inside": 10548,
+        "undetermined": 5249,
+        "completed": 31303
+      },
+      "Intermediary": {
+        "outside": 0,
+        "inside": 0,
+        "undetermined": 0,
+        "completed": 0
+      }
+    }
+  },
+  "common_role_month_n": 1805410,
+  "month_and_role_standardised_percent": {
+    "Direct": 21.638183967892335,
+    "Intermediary": 20.54830026104623
+  },
+  "hirer_months_with_positive_difference": 3,
+  "monthly_role_discrepancies": [
+    {
+      "month": "2019-12",
+      "engagement": "Direct",
+      "overall_minus_roles": {
+        "outside": -1,
+        "inside": 0,
+        "undetermined": 0,
+        "completed": -1
+      }
+    },
+    {
+      "month": "2019-12",
+      "engagement": "Intermediary",
+      "overall_minus_roles": {
+        "outside": 1,
+        "inside": 0,
+        "undetermined": 0,
+        "completed": 1
+      }
+    },
+    {
+      "month": "2020-02",
+      "engagement": "Intermediary",
+      "overall_minus_roles": {
+        "outside": 1,
+        "inside": 0,
+        "undetermined": 0,
+        "completed": 1
+      }
+    },
+    {
+      "month": "2020-09",
+      "engagement": "Direct",
+      "overall_minus_roles": {
+        "outside": 0,
+        "inside": -1,
+        "undetermined": 0,
+        "completed": -1
+      }
+    },
+    {
+      "month": "2020-09",
+      "engagement": "Intermediary",
+      "overall_minus_roles": {
+        "outside": 0,
+        "inside": 1,
+        "undetermined": 0,
+        "completed": 1
+      }
+    },
+    {
+      "month": "2021-03",
+      "engagement": "Direct",
+      "overall_minus_roles": {
+        "outside": 0,
+        "inside": -1,
+        "undetermined": 0,
+        "completed": -1
+      }
+    },
+    {
+      "month": "2021-03",
+      "engagement": "Intermediary",
+      "overall_minus_roles": {
+        "outside": 0,
+        "inside": 1,
+        "undetermined": 0,
+        "completed": 1
+      }
+    },
+    {
+      "month": "2021-05",
+      "engagement": "Direct",
+      "overall_minus_roles": {
+        "outside": 0,
+        "inside": -1,
+        "undetermined": -1,
+        "completed": -2
+      }
+    },
+    {
+      "month": "2021-05",
+      "engagement": "Intermediary",
+      "overall_minus_roles": {
+        "outside": 0,
+        "inside": 1,
+        "undetermined": 1,
+        "completed": 2
+      }
+    },
+    {
+      "month": "2021-06",
+      "engagement": "Direct",
+      "overall_minus_roles": {
+        "outside": 0,
+        "inside": -2,
+        "undetermined": 0,
+        "completed": -2
+      }
+    },
+    {
+      "month": "2021-06",
+      "engagement": "Intermediary",
+      "overall_minus_roles": {
+        "outside": 0,
+        "inside": 2,
+        "undetermined": 0,
+        "completed": 2
+      }
+    },
+    {
+      "month": "2021-08",
+      "engagement": "Direct",
+      "overall_minus_roles": {
+        "outside": 0,
+        "inside": 0,
+        "undetermined": -1,
+        "completed": -1
+      }
+    },
+    {
+      "month": "2021-08",
+      "engagement": "Intermediary",
+      "overall_minus_roles": {
+        "outside": 0,
+        "inside": 0,
+        "undetermined": 1,
+        "completed": 1
+      }
+    }
+  ],
+  "common_worker_hirer_weights": {
+    "Worker": 0.3948510310677353,
+    "Hirer": 0.6051489689322647
+  },
+  "standardised_percent": {
+    "Intermediary": 20.56780734937707,
+    "Direct": 20.29051682399189
+  },
+  "observed_percent_without_agency": {
+    "Intermediary": 20.761159849080222,
+    "Direct": 20.221019316047926
+  },
+  "monthly": [
+    {
+      "month": "2019-11",
+      "outside": 16163,
+      "inside": 13245,
+      "undetermined": 6966,
+      "completed": 36374
+    },
+    {
+      "month": "2019-12",
+      "outside": 34155,
+      "inside": 23739,
+      "undetermined": 15163,
+      "completed": 73057
+    },
+    {
+      "month": "2020-01",
+      "outside": 73341,
+      "inside": 54429,
+      "undetermined": 33781,
+      "completed": 161551
+    },
+    {
+      "month": "2020-02",
+      "outside": 114293,
+      "inside": 71045,
+      "undetermined": 48410,
+      "completed": 233748
+    },
+    {
+      "month": "2020-03",
+      "outside": 143706,
+      "inside": 50188,
+      "undetermined": 35283,
+      "completed": 229177
+    },
+    {
+      "month": "2020-04",
+      "outside": 28788,
+      "inside": 6643,
+      "undetermined": 4734,
+      "completed": 40165
+    },
+    {
+      "month": "2020-05",
+      "outside": 10064,
+      "inside": 6233,
+      "undetermined": 4566,
+      "completed": 20863
+    },
+    {
+      "month": "2020-06",
+      "outside": 12014,
+      "inside": 7247,
+      "undetermined": 5624,
+      "completed": 24885
+    },
+    {
+      "month": "2020-07",
+      "outside": 13363,
+      "inside": 7725,
+      "undetermined": 6106,
+      "completed": 27194
+    },
+    {
+      "month": "2020-08",
+      "outside": 11520,
+      "inside": 7912,
+      "undetermined": 5564,
+      "completed": 24996
+    },
+    {
+      "month": "2020-09",
+      "outside": 14749,
+      "inside": 9870,
+      "undetermined": 7002,
+      "completed": 31621
+    },
+    {
+      "month": "2020-10",
+      "outside": 17216,
+      "inside": 11572,
+      "undetermined": 7908,
+      "completed": 36696
+    },
+    {
+      "month": "2020-11",
+      "outside": 19843,
+      "inside": 13582,
+      "undetermined": 9281,
+      "completed": 42706
+    },
+    {
+      "month": "2020-12",
+      "outside": 24505,
+      "inside": 12327,
+      "undetermined": 8319,
+      "completed": 45151
+    },
+    {
+      "month": "2021-01",
+      "outside": 30933,
+      "inside": 21052,
+      "undetermined": 13699,
+      "completed": 65684
+    },
+    {
+      "month": "2021-02",
+      "outside": 58373,
+      "inside": 35987,
+      "undetermined": 25004,
+      "completed": 119364
+    },
+    {
+      "month": "2021-03",
+      "outside": 120761,
+      "inside": 62754,
+      "undetermined": 49618,
+      "completed": 233133
+    },
+    {
+      "month": "2021-04",
+      "outside": 66980,
+      "inside": 30848,
+      "undetermined": 27802,
+      "completed": 125630
+    },
+    {
+      "month": "2021-05",
+      "outside": 42856,
+      "inside": 19261,
+      "undetermined": 18786,
+      "completed": 80903
+    },
+    {
+      "month": "2021-06",
+      "outside": 37317,
+      "inside": 16091,
+      "undetermined": 16164,
+      "completed": 69572
+    },
+    {
+      "month": "2021-07",
+      "outside": 33264,
+      "inside": 14861,
+      "undetermined": 14595,
+      "completed": 62720
+    },
+    {
+      "month": "2021-08",
+      "outside": 26526,
+      "inside": 12976,
+      "undetermined": 12022,
+      "completed": 51524
+    }
+  ],
+  "source_html_sha256": "0a7dd2bcf73b0294ed3a1d467048794e4aa8cb5bd7e325e322d3b290e2b31b8b",
+  "equal_role_weight_difference_pp": -0.09996741102731477,
+  "printed_row_discrepancies": [
+    {
+      "month": "2021-08",
+      "user": "All",
+      "printed_total": 51523,
+      "cell_sum": 51524
+    },
+    {
+      "month": "2021-06",
+      "user": "Worker",
+      "printed_total": 19650,
+      "cell_sum": 19653
+    }
+  ],
+  "published_summary": {
+    "Intermediary": {
+      "outside": 558346,
+      "inside": 333431,
+      "undetermined": 233631,
+      "completed": 1125408
+    },
+    "Direct": {
+      "outside": 392706,
+      "inside": 176452,
+      "undetermined": 142922,
+      "completed": 712080
+    }
+  },
+  "published_user_totals": {
+    "Worker": 713197,
+    "Hirer": 1092979,
+    "Agency": 31312,
+    "All": 1837488
+  },
+  "overall_printed_monthly_totals": 1836713
+}
