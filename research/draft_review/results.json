@@ -1,0 +1,603 @@
+{
+  "baseline": "2025-01-01",
+  "drafts": {
+    "CJ-D1": {
+      "cases": [
+        {
+          "clock_if_valid": "2025-03-14",
+          "event": "2025-03-14T16:29:00",
+          "qualifying_recipient": true,
+          "result": "2025-03-14"
+        },
+        {
+          "clock_if_valid": "2025-03-17",
+          "event": "2025-03-14T16:30:00",
+          "qualifying_recipient": true,
+          "result": "2025-03-17"
+        },
+        {
+          "clock_if_valid": "2025-03-14",
+          "event": "2025-03-14T16:29:00",
+          "qualifying_recipient": false,
+          "result": "no date by this route"
+        },
+        {
+          "clock_if_valid": "2025-03-14",
+          "event": "2025-03-14T16:29:00",
+          "qualifying_recipient": null,
+          "result": "check recipient"
+        }
+      ],
+      "illustrative_edit_sha256": "dc22d87f5764cd7904b837d4d94a207ad5f61c35b3cd382054b3b70cfea98ef8",
+      "original_sha256": "82bb309fc2b20215d5b43440ad3317d04081a2a616cd20d4cb15b9e11ec054b5",
+      "sources": [
+        "personal",
+        "company",
+        "direction",
+        "deemed",
+        "business",
+        "holidays"
+      ]
+    },
+    "DR-CON-01": {
+      "cases": {
+        "arithmetic": [
+          {
+            "limit": null,
+            "receipt": null
+          },
+          {
+            "limit": "2024-03-08",
+            "receipt": "2024-02-29"
+          },
+          {
+            "limit": "2024-03-12",
+            "receipt": "2024-03-04"
+          }
+        ],
+        "as_of": "2024-03-01",
+        "at_review": [
+          {
+            "attempt": true,
+            "available": "2024-02-29",
+            "short_term": null
+          },
+          {
+            "attempt": false,
+            "available": null,
+            "short_term": null
+          }
+        ]
+      },
+      "original_sha256": "682cf17ac197648f80a67d362a67b7f7b5204df93475c89c5062b444a2536005",
+      "sources": [
+        "rights",
+        "receipt",
+        "attempt",
+        "repair"
+      ]
+    },
+    "DR-INF-01": {
+      "cases": {
+        "controls": [
+          {
+            "day_40": "2025-03-03",
+            "earlier_possible": false,
+            "late": true,
+            "receipt": "2025-01-06",
+            "reply_day": 41
+          },
+          {
+            "day_40": "2025-03-03",
+            "earlier_possible": true,
+            "late": true,
+            "receipt": "2025-01-06",
+            "reply_day": 41
+          },
+          {
+            "day_40": "2025-03-04",
+            "earlier_possible": false,
+            "late": false,
+            "receipt": "2025-01-07",
+            "reply_day": 40
+          },
+          {
+            "day_40": "2025-03-04",
+            "earlier_possible": true,
+            "late": true,
+            "receipt": "2025-01-07",
+            "reply_day": 40
+          }
+        ],
+        "reply": "2025-03-04"
+      },
+      "illustrative_edit_sha256": "81f0b99a503b072280fceea0b84713beb9192bcc110b97011b068d67565128c1",
+      "original_sha256": "2bebefefaa4759287575d8f393e02cc0c23c03781cdaa17bb841a6af155f717f",
+      "sources": [
+        "review",
+        "medway",
+        "working",
+        "foia",
+        "holidays"
+      ]
+    },
+    "DR-SENT-01": {
+      "cases": [
+        {
+          "april_day_and_age": [
+            [
+              13,
+              18
+            ],
+            [
+              14,
+              18
+            ]
+          ],
+          "pounds": 21,
+          "table": 2,
+          "version": "2019-06-28"
+        },
+        {
+          "april_day_and_age": [
+            [
+              14,
+              18
+            ],
+            [
+              13,
+              18
+            ]
+          ],
+          "pounds": 21,
+          "table": 2,
+          "version": "2019-06-28"
+        },
+        {
+          "april_day_and_age": [
+            [
+              13,
+              17
+            ],
+            [
+              14,
+              18
+            ]
+          ],
+          "pounds": 16,
+          "table": 1,
+          "version": "2019-06-28"
+        },
+        {
+          "april_day_and_age": [
+            [
+              14,
+              18
+            ],
+            [
+              13,
+              17
+            ]
+          ],
+          "pounds": 16,
+          "table": 1,
+          "version": "2019-06-28"
+        }
+      ],
+      "original_sha256": "682fe8ae2c0980244d77d69918936c3f4cc09df3d261328d175492da82440dee",
+      "sources": [
+        "entry",
+        "ages",
+        "prices",
+        "saving",
+        "exception",
+        "bridge",
+        "duty"
+      ]
+    },
+    "HOU-D1": {
+      "cases": [
+        {
+          "day_30": "2024-04-14",
+          "deadline": "2024-03-17",
+          "holding": "2024-03-03",
+          "paragraph_4c_end": null,
+          "paragraph_7_date": "2024-03-16"
+        },
+        {
+          "day_30": "2024-04-14",
+          "deadline": "2024-03-15",
+          "holding": "2024-03-01",
+          "paragraph_4c_end": "2024-03-21",
+          "paragraph_7_date": "2024-03-16"
+        }
+      ],
+      "original_sha256": "452db5695fa95b431a4d16b0afe4d8f9cdb5aa032991880810947ff1f422b0d1",
+      "sources": [
+        "holding",
+        "tenancy"
+      ]
+    },
+    "PLN-D1": {
+      "cases": {
+        "cases": [
+          {
+            "condition_met": false,
+            "statement": "2025-05-30T09:59:00"
+          },
+          {
+            "condition_met": true,
+            "statement": "2025-05-30T10:01:00"
+          }
+        ],
+        "date_only": "check sequence",
+        "notice": "2025-05-30T10:00:00",
+        "works": "2025-06-02T00:00:00"
+      },
+      "original_sha256": "cf8b1539650965d63e3d0975ea14062eb6bec7cc131401bc58efce4bb39e6ae4",
+      "sources": [
+        "consent",
+        "order",
+        "name"
+      ]
+    },
+    "TX-D1": {
+      "cases": {
+        "assessed_pounds": 5000,
+        "cases": [
+          {
+            "counted": 4100,
+            "excess": 900,
+            "later": 0,
+            "previous": 0,
+            "thresholds": false
+          },
+          {
+            "counted": 4000,
+            "excess": 1000,
+            "later": 0,
+            "previous": 100,
+            "thresholds": true
+          },
+          {
+            "counted": 4100,
+            "excess": 900,
+            "later": 100,
+            "previous": 100,
+            "thresholds": false
+          }
+        ],
+        "collected_pounds": 4100
+      },
+      "original_sha256": "fbd12aabbaf27cce8105460e424b4ad61cc3931b392e344b1344fc5b866ef46c",
+      "sources": [
+        "tax",
+        "original",
+        "fraction_change",
+        "money_change",
+        "manual"
+      ]
+    }
+  },
+  "review_sha256": "980ff8520c3a37b0b08fd6d36464438c04f936750d0e3ac0971e3d9b9f0dbef0",
+  "sources": {
+    "ages": {
+      "anchors": {
+        "article-4-2": "1d915cc594bac040b036a9adca8f72f04f50502833f9f27c9763942291902e90",
+        "article-4-2-a": "b86aa2cdf233a8d664b97e3a5da1bd218064adbf1b6453a289c8b7b09452e67f",
+        "article-5-2": "4b8cc37274d653328b6462f844858d3ef517b10f61037a456aef406c5c07a3b4",
+        "article-5-2-a": "b86aa2cdf233a8d664b97e3a5da1bd218064adbf1b6453a289c8b7b09452e67f",
+        "article-5-3": "945e4fc70817ad4e1bb0678bb4b5b55c98a579169ee2274b9c9a85307c80ffa2"
+      },
+      "file": "research/models/convictions/evidence/uksi-2012-1696-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:53:15+00:00",
+      "sha256": "73929ebcd3d4e64cbc57fc273c263fcea82df42e56b1d8fa6f4cef2071d4a51c",
+      "url": "https://www.legislation.gov.uk/uksi/2012/1696/2025-01-01"
+    },
+    "attempt": {
+      "anchors": {
+        "section-24-5-a": "d07e813ab7f654b512ad573da191f1c38c6b7a7079c19da1faed36ef73b2ed39",
+        "section-24-6": "a4c95c4eac17e29f353235805e263a4ff2bd1deb3e20ecb241957b91fce309e0",
+        "section-24-7": "827231d6cc055f4b6a799e6b3fdbf719460467770615ea34c02e421d26bb1fe6"
+      },
+      "file": "research/changes/evidence/ukpga-2015-15-section-24-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:08:12+00:00",
+      "sha256": "50548b5ee579b43e2a3a2cf5785a78ea2d39ac40ed890e919d78ff5b464f3fbc",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24/2025-01-01"
+    },
+    "bridge": {
+      "anchors": {
+        "schedule-24-paragraph-406-b": "4cbd7b332fb4b4cb561412c4aa61e6d87ac04d4f7b92c3272577894f56b5baac",
+        "schedule-24-paragraph-406-c": "fe4af8ef984b53e18ef273ace9ed9338f99327e43f08e84668415b8facabe572",
+        "schedule-24-paragraph-407-2-a": "46f1b797664f6bb3303b3eed5fdb666c6ba2483a2b6fec21da39630d50de2a5a",
+        "schedule-24-paragraph-407-3-a": "46f1b797664f6bb3303b3eed5fdb666c6ba2483a2b6fec21da39630d50de2a5a",
+        "schedule-24-paragraph-447": "50d8fc1c7ce5efd5755701d28b5b57622e46ace3bfb56817ae0a6fb59b687d7c"
+      },
+      "file": "data/raw/ukpga-2020-17.xml.gz",
+      "observed": null,
+      "sha256": "ff6e79cca7e5b5d21c71656b8d95a5ff9953c5cb6655111c3619ada346d459ad",
+      "url": "https://www.legislation.gov.uk/ukpga/2020/17/2025-01-01"
+    },
+    "business": {
+      "anchors": {
+        "rule-6.2-a": "faca3e8d0076e5fb71ca69aeeedf59491a12057c40da567a7f25c6ec818a38c7",
+        "rule-6.2-b": "12c78f619e21146847919121f605e809de7afbc96775a3abc9faa91ceeef91be"
+      },
+      "file": "research/changes/evidence/uksi-1998-3132-rule-6.2-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:10:43+00:00",
+      "sha256": "802c8a07c46a84fee8a9daebfe70f9ccff91a1f7e210c22cbbd67527f60d779e",
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.2/2025-01-01"
+    },
+    "company": {
+      "anchors": {
+        "rule-6.5-3-b": "fb052f8df95e14fa57727cd9bde233d52ae8f3cecaefaf5f26f7e0c6560b5d21"
+      },
+      "file": "research/draft_review/evidence/uksi-1998-3132-rule-6.5-2025-01-01.xml.gz",
+      "observed": "2026-12-13T03:49:09+00:00",
+      "sha256": "37b3350dd8f6764078f8ded49731572252b15ac3b5ce43d2572568c72cfe0e6f",
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.5/2025-01-01"
+    },
+    "consent": {
+      "anchors": {
+        "section-8-2-c": "6e5cd0e295c0a28a08ce58ebb0d48254f82ead1e43b01ed2a4cf0d165e4a74c3",
+        "section-8-2-c-i": "4bcf5ebc922d27284829c6ab243f2f61a7ee2c189247c596b8dd5a436d58bc86",
+        "section-8-2-c-ii": "4bb50d15743c4ab112129aeefd2deded5e152df4fa9ea1d721635f5ecffd137c"
+      },
+      "file": "research/changes/evidence/ukpga-1990-9-section-8-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:01:31+00:00",
+      "sha256": "4bed87cfaad9b75a76f8fdf412e307c031b4836ff5ea6cc11b3558938bfdaec2",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/8/2025-01-01"
+    },
+    "deemed": {
+      "anchors": {
+        "rule-6.26": "41f06e20d0e36a2c8d87818d2ecb3dabf2e9846ccb6997b5987bff3cf996dfa7"
+      },
+      "file": "research/changes/evidence/uksi-1998-3132-rule-6.26-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:11:11+00:00",
+      "sha256": "d9f9dfaedaaa9593b3e866e56edc46e8052fbdd6140c1da7b629eeb841367c29",
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01"
+    },
+    "direction": {
+      "bytes": 98019,
+      "file": "practice.html.gz",
+      "fragment_bytes": 10208,
+      "fragment_sha256": "fe1801e4049c610bca997e4af6c00522b7a970989c0fb218206a179cd4e39ba6",
+      "length": 10208,
+      "observed": "2026-12-13T01:54:59+00:00",
+      "offset": 74448,
+      "sha256": "6d7ec141b2840079ea245b2d02aa21da5494d9b170bf87fe15cd7559bd3254ae",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06/pd_part06a"
+    },
+    "duty": {
+      "anchors": {
+        "section-42-3": "3f4a1ecfd7309b1e5fdfbbe30c2aeec7cbf319135fe4a911da557890d1efb954"
+      },
+      "file": "research/models/convictions/evidence/ukpga-2020-17-section-42-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:53:26+00:00",
+      "sha256": "b10ac6683948a2756f1dc1e364d47264053b5f9c421c51e833abc7170b423d8e",
+      "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/42/2025-01-01"
+    },
+    "entry": {
+      "anchors": {
+        "section-2-1": "7c868d21374b4e10a24e9d9fde4d4a2d0288734bd09db853f03c0913ebd63797"
+      },
+      "file": "research/changes/evidence/ukpga-2020-17-section-2-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:09:36+00:00",
+      "sha256": "0f647c137d05f36accebb20df60f7691d6e10268cd09a3c7b3f9c7ea2322ca86",
+      "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01"
+    },
+    "exception": {
+      "anchors": {
+        "regulation-2": "a509e4cdb926ce325fee29bdc69509f8b1d72e31ff51731d33703db183ff8735"
+      },
+      "file": "research/models/convictions/evidence/uksi-2020-1081-made.xml.gz",
+      "observed": "2026-12-13T01:52:53+00:00",
+      "sha256": "5a70af105d1c42384c1831a5d022b1011431c79c5581a4f8fb6d04dc661393d6",
+      "url": "https://www.legislation.gov.uk/uksi/2020/1081/made"
+    },
+    "foia": {
+      "anchors": {
+        "section-10-6": "ffeda444ef7facfeaa8b1051e159b3cf0f1fe6a2b3afae3806d6b8320fd0b659"
+      },
+      "file": "research/changes/evidence/ukpga-2000-36-section-10-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:18:01+00:00",
+      "sha256": "880d5efba9f10fb55e0843cdf5e6b3cf220107d5581eaa91285ab642db69693a",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/10/2025-01-01"
+    },
+    "fraction_change": {
+      "anchors": {
+        "regulation-2": "04557542d0f4fcb81144f24a0a2a05effce3c5745f49d6259b5858a93ad9be62"
+      },
+      "file": "research/formal/evidence/fraction_change.xml.gz",
+      "observed": "2026-12-13",
+      "sha256": "ffc8d69f5a20f68a26cb6a50d1b4d983409565a1d9360bb8cb928d30fc12e4a4",
+      "url": "https://www.legislation.gov.uk/uksi/1997/2491/made"
+    },
+    "holding": {
+      "anchors": {
+        "schedule-2-paragraph-11": "2719823ff2a8bbc1e3e0082e1e103db82d3cd7fd494babdcdd0c8051738af277",
+        "schedule-2-paragraph-2": "9b75f1a9da5a8d53ae68d7eca28fd960b9b34a91eec49e257907be8f35e7d128",
+        "schedule-2-paragraph-3-c": "831ce5a12a849b10c291396c7a970822003c6c85f437d699200038d113f8da2a",
+        "schedule-2-paragraph-4": "6b22d330f4bf7c6c7750a9af20b4b048741c5eb6beb4c355af5694aac3edd6bd",
+        "schedule-2-paragraph-6": "f75d87cb90c16b3612e8af3613579a1a530753488123f99a2cd865cca4190038",
+        "schedule-2-paragraph-7": "1fdb6a921118995fa7e47a72f0d989186dcb1a0ee2a6b6f6b9fff33dc3711a13"
+      },
+      "file": "research/models/place/evidence/ukpga-2019-4-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:50:01+00:00",
+      "sha256": "c04e0c22b1e746d1a322fef2073891c4b4739b13ddc19ba4801a057be8a6d4b9",
+      "url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/2025-01-01"
+    },
+    "holidays": {
+      "bytes": 20070,
+      "file": "calendar.json.gz",
+      "fragment_bytes": 20070,
+      "fragment_sha256": "d699abfad684b428392302cd9f3fd32f3550ff11ede9e6870954e5ea9046dd2c",
+      "observed": "2026-12-13T01:54:56+00:00",
+      "sha256": "d699abfad684b428392302cd9f3fd32f3550ff11ede9e6870954e5ea9046dd2c",
+      "url": "https://www.gov.uk/bank-holidays.json"
+    },
+    "manual": {
+      "api": "https://www.gov.uk/api/content/hmrc-internal-manuals/self-assessment-legal-framework/salf303",
+      "file": "salf.json.gz",
+      "observed": "2026-12-13",
+      "sha256": "1afc60ef65da7fcfd1a7180e289b0a87e5e0f0aec7f405133a55da82011bcf59",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-legal-framework/salf303"
+    },
+    "medway": {
+      "bytes": 58554,
+      "extract_sha256": "8467c09de757a01a674ed1371cd6654d13969acad1283470fc9c84506dedaa54",
+      "normalised_page_sha256": "64e52870ce10b0982f4e437009b407fc972b2826fb0c4cc04746c69c4db2fe4b",
+      "observed": "2026-12-13T03:51:17+00:00",
+      "page": 4,
+      "paragraphs": "24–25",
+      "pypdf": "6.16.1",
+      "sha256": "c3c9daef69a551219dd05835d74c714c7ec947207e2299ccc9c1d3f39e00e416",
+      "url": "https://ico.org.uk/media2/migrated/decision-notices/2013760/fer0655721.pdf"
+    },
+    "money_change": {
+      "anchors": {
+        "regulation-1": "94753e4fb5a36eff6c21ba14c3eba4eaeb965cd9dd48767b6b30e07b5f42fb65",
+        "regulation-2": "71c5f72c704b0a4703821b185e3efbb415dca5c0e2c9aa6a54358e5b5657a167"
+      },
+      "file": "research/formal/evidence/money_change.xml.gz",
+      "observed": "2026-12-13",
+      "sha256": "38c3c99f3cf9f4675ba037940f5e08cd5362df9ef3c0efa52f4345ce29fa9a92",
+      "url": "https://www.legislation.gov.uk/uksi/2008/838/made"
+    },
+    "name": {
+      "anchors": {
+        "section-91-1": "b13616156dd3e522d0c1987c668d100207349e5d29317be2f2ff7bea58376c97"
+      },
+      "file": "research/changes/evidence/ukpga-1990-9-section-91-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:01:56+00:00",
+      "sha256": "aca39845cf7c34c95c57afd41e6520b2a721702abda1a7f2ea78d0806cfa1591",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/91/2025-01-01"
+    },
+    "order": {
+      "anchors": {
+        "article-1": "bfd6e7e5768e7fb37be210d33dd91e0271107c361155844774d736dac0f2eb91",
+        "article-2": "533135e3f542885b11bb049e4122d97135ff349fcbf0ec30c20ea4e90e27233e"
+      },
+      "file": "research/housing/evidence/uksi-2001-24-made.xml.gz",
+      "observed": "2026-11-25T03:03:34.505710+00:00",
+      "sha256": "5ac42eef3ef69458ea94e79024dfe6c70a7c51faef87b881276d35c3f2ea286f",
+      "url": "https://www.legislation.gov.uk/uksi/2001/24/made"
+    },
+    "original": {
+      "anchors": {
+        "regulation-3": "f2536eefb33e62a889a2422bc6d5a466ade669747341c29cad8829f99312bf2a",
+        "regulation-4": "aebaf23c2b54165ee6c874b925cd5b84aa6526bb868f3ffea15df685123629e8"
+      },
+      "file": "research/formal/evidence/original.xml.gz",
+      "observed": "2026-12-13",
+      "sha256": "e1536b46c1cfe3c619f50b27d492b849d7962deba92c8165031ed33bc441a9ef",
+      "url": "https://www.legislation.gov.uk/uksi/1996/1654/made"
+    },
+    "personal": {
+      "anchors": {
+        "rule-6.22-1": "835f6c45bf03aec682a3f2eb74b16723b87240a63e075612f70d5050aeeaebf6",
+        "rule-6.22-3": "e98d37af302f50342c8d11b053297227cbd255e8851bc372b001581917aa2ca6"
+      },
+      "file": "research/draft_review/evidence/uksi-1998-3132-rule-6.22-2025-01-01.xml.gz",
+      "observed": "2026-12-13T03:49:04+00:00",
+      "sha256": "0cedeffcf533cc1a02a7923d11d6ae3f53e62a0d8c5a4c24aff2abe471eb8204",
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.22/2025-01-01"
+    },
+    "prices": {
+      "anchors": {
+        "article-1": "40388292305dfb4655888f642e672f17300eb191e998b3b1b163a5783f893e56",
+        "article-2": "729505da903234fea951f020dd03786a18f97bdef0fe877728c4b0589e90dfc4"
+      },
+      "file": "research/models/convictions/evidence/uksi-2019-985-made.xml.gz",
+      "observed": "2026-12-13T01:53:04+00:00",
+      "sha256": "3e3b6a4bdb97900daa1897127a25617791b55a0deb62a4a2c4da898d61f62231",
+      "tables": {
+        "1": 16,
+        "2": 21
+      },
+      "url": "https://www.legislation.gov.uk/uksi/2019/985/made"
+    },
+    "receipt": {
+      "anchors": {
+        "section-22-3": "c672ad7b75db135071b6f7ed8aca29fe81fefebda76d4f5e765453d44e09be28",
+        "section-22-7": "2ed0df0a9b6a71ad69ea800b640f7b504fffe9b874d0efd0f018b69a5bd90a5c",
+        "section-22-8": "d67123e9a35952cba0bd86bed13f733f25f4f2390ba3e52948b88505e5d99883"
+      },
+      "file": "research/changes/evidence/ukpga-2015-15-section-22-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:07:47+00:00",
+      "sha256": "ff4043b72ab54be768e2dee139ca072c62db45cbf6c48bf108efe16076e3bf0d",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01"
+    },
+    "repair": {
+      "anchors": {
+        "section-23-2-a": "a27a97f2550fee464f59d64c57fa462397773167c8cecd6791d4c4f78f71423f",
+        "section-23-6": "cac09621a309d13fdab31027c51994c0e147332b3ad48f8e16038db6e0c65de6"
+      },
+      "file": "research/changes/evidence/ukpga-2015-15-section-23-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:07:59+00:00",
+      "sha256": "437092cadb0ce188dda5f9ea7f64b37b5ef3f8dcd5a5c45352f6b3ccfba6724c",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23/2025-01-01"
+    },
+    "review": {
+      "anchors": {
+        "regulation-11-1": "90a6b1a0f19010e1469d453831115f59b476c974e6b40b907f43e9250e5cd992",
+        "regulation-11-2": "96d70ee2a2f5a4f448e1c85c6707ce8144af8741419acd27a3fb7e16f336f9f7",
+        "regulation-11-3": "c4eac3be00c0565e1af7c041708f61d564655a352715e899952d7947409b44db",
+        "regulation-11-4": "b946396bab64ed6850329412f868bb280a8447d265f5857c835d775395481678"
+      },
+      "file": "research/changes/evidence/uksi-2004-3391-regulation-11-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:11:44+00:00",
+      "sha256": "deb2b6b14d63443ca13e0723c14acf554c6c776e44b8e0d7400a0cb2e15fae6d",
+      "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01"
+    },
+    "rights": {
+      "anchors": {
+        "section-19-3": "39dcba40b49afc108ab2b638e6a52cfa6b662064fb9de7ab9c6f6adf6c655f37"
+      },
+      "file": "research/changes/evidence/ukpga-2015-15-section-19-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:07:01+00:00",
+      "sha256": "586cdbe19db32700e62f9ec90d4f8635649e0670a19fd323ee2387d5e9b332d0",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19/2025-01-01"
+    },
+    "saving": {
+      "anchors": {
+        "article-1": "717ea19bdaa8e0241e799a14aba1199357ba42437e6a8d04c320cd48edf60932",
+        "article-3-b": "72bad66bd548ae06976bc37957994ba1f01afe1329b2c8354e4ee0c092ee769d"
+      },
+      "file": "research/models/convictions/evidence/uksi-2020-310-made.xml.gz",
+      "observed": "2026-12-13T01:52:58+00:00",
+      "sha256": "e18b4e7f6279c8e77e3581d700ef7055716668a2a3ae498ff185b2a08f9b0823",
+      "url": "https://www.legislation.gov.uk/uksi/2020/310/made"
+    },
+    "tax": {
+      "anchors": {
+        "section-59A-1": "84f08a408e12917df35bf35a7b62ca145cbc67132d2c58119cac24b518bda64c",
+        "section-59A-8": "00bab9845b964c0d01bbb9d938a8a498b1ea644420157b2b97c72a8c6b7509c7",
+        "section-59A-8-b": "a5a98951fd091a1e9b7443a3294af56b180317cec22018ebf997baa4738b9c6c"
+      },
+      "file": "research/changes/evidence/ukpga-1970-9-section-59A-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:00:58+00:00",
+      "sha256": "a8ef47f16ffc816e761433d2c06c63da73927364fe792238d2707dffbdddbbaf",
+      "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01"
+    },
+    "tenancy": {
+      "anchors": {
+        "section-213-3": "06f36989a4a147eab95fd06b16e8ad14932ca00484987043132b5f9986b6963c",
+        "section-213-6-b": "3cffd1d9d002bbeb37cd6e73794bf915335d4edf9f2cffe52d1b779b61dd6b65"
+      },
+      "file": "research/changes/evidence/ukpga-2004-34-section-213-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:27:35+00:00",
+      "sha256": "d1b40be9aa43d342718bce16fd25b5511b1478599f85c92e9bfe718434007e7e",
+      "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/213/2025-01-01"
+    },
+    "working": {
+      "anchors": {
+        "regulation-2-1": "74f67236a1cfffd40dc5cfae052e8123db02f3f183aed802d3003dfb46dd9001"
+      },
+      "file": "research/changes/evidence/uksi-2004-3391-regulation-2-2025-01-01.xml.gz",
+      "observed": "2026-12-13T01:12:23+00:00",
+      "sha256": "d5903f1710eed472a2d88643b5dd44f4b2f4d36f6d3c237f4fd2aefa5b22d661",
+      "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/2/2025-01-01"
+    }
+  }
+}

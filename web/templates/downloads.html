@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, contents %}
+{% block main %}
+{{ intro(title, 'Take the research with you, inspect an individual proof or rebuild the publication from its source files.') }}
+<div class="reading-grid">
+  <nav class="rail" aria-label="Download groups">
+    <div class="contents">{% for group in groups %}<a href="#{{ group|slug }}">{{ group }}</a>{% endfor %}<a href="#credits">Credits and reuse</a></div>
+  </nav>
+  <div>
+  {% for group,files in groups.items() %}
+    <section id="{{ group|slug }}" class="reading-group downloads">
+      <h2>{{ group }}</h2>
+      {% if group=='Inspect the proofs' %}<p>The <a href="proof-library.html">proof library</a> explains each result and how to check it. These files run individually with Lean 4.36.0.</p>{% endif %}
+      {% if group=='Original proof modules' %}<p>These are parts of the original projects. For dependencies, tests and commands, extract the <a href="#reproduce-the-publication">two research archives</a>.</p>{% endif %}
+      {% for file, label, desc, bytes in files %}
+      <a class="row" href="downloads/{{ file }}" download>
+        <div><h3>{{ label }}</h3><p>{{ desc }}</p></div>
+        <small>{{ file }}<br>{{ bytes|size }}</small>
+        {{ icon('download',20) }}
+      </a>
+      {% endfor %}
+    </section>
+  {% endfor %}
+  <section id="credits" class="reading-group">
+    <h2>Credits and reuse</h2>
+    <div class="prose">{{ credits|safe }}</div>
+  </section>
+  </div>
+</div>
+{% endblock %}

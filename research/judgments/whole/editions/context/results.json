@@ -1,0 +1,53 @@
+{
+  "judgments": 13,
+  "body_spans": 23,
+  "decisions": {
+    "context": 9,
+    "match": 11,
+    "unresolved": 3
+  },
+  "relative_to_hand_down": {
+    "case_page_label": {
+      "after": 3,
+      "before": 10
+    },
+    "created": {
+      "before": 5,
+      "after": 6,
+      "same_day": 2
+    },
+    "modified": {
+      "after": 8,
+      "before": 2,
+      "same_day": 3
+    }
+  },
+  "adoption": {
+    "spans": 137,
+    "expressions": 16,
+    "destinations": 22,
+    "other_words": 19,
+    "differing_origins": [
+      25,
+      90,
+      108,
+      120
+    ],
+    "html": {
+      "topic_one_later": 7,
+      "topic_at_destination": 8,
+      "includes_self": 1
+    },
+    "pdf": {
+      "topic_at_destination": 12,
+      "includes_self": 1,
+      "topic_one_later": 3
+    }
+  },
+  "dockets": {
+    "html_pages": 161,
+    "extra_pages": 31,
+    "multiple_pages": 23,
+    "different_bodies": 3
+  }
+}

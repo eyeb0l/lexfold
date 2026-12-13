@@ -1,0 +1,732 @@
+{
+  "stems": {
+    "1": "In sections 671 to 674, except in relation to Northern Ireland—",
+    "2": "In sections 671 to 674, in relation to Northern Ireland—"
+  },
+  "definitions": {
+    "amounts_1": "“age-related amount” and “applicable amount” mean the amounts determined as such in accordance with regulations made under section 4 of JSA 1995;",
+    "joint_1": "“contribution-based jobseeker’s allowance” and “income-based jobseeker’s allowance” have the same meaning as in section 1(4) of JSA 1995;",
+    "couples_1": "“married couple” and “unmarried couple” have the same meaning as in section 35(1) of JSA 1995.",
+    "amounts_2": "“age-related amount” and “applicable amount” mean the amounts determined as such in accordance with regulations made under Article 6 of JS(NI)O 1995;",
+    "joint_2": "“contribution-based jobseeker’s allowance” and “income-based jobseeker’s allowance” have the same meaning as in Article 3(4) of JS(NI)O 1995;",
+    "couples_2": "“married couple” and “unmarried couple” have the same meaning as in Article 2(2) of JS(NI)O 1995.",
+    "couple_1": "“couple” has the same meaning as in section 35(1) of JSA 1995",
+    "couple_2": "“couple” has the same meaning as in Article 2(2) of JS(NI)O 1995",
+    "replace_contribution": "“contribution-based jobseeker’s allowance” means a jobseeker’s allowance entitlement to which is based on the claimant’s satisfying conditions which include those set out in section 2 of JSA 1995;",
+    "replace_income": "“income-based jobseeker’s allowance” means a jobseeker’s allowance entitlement to which is based on the claimant’s satisfying conditions which include those set out in section 3 of JSA 1995 or a joint-claim jobseeker’s allowance (which means a jobseeker’s allowance entitlement to which arises by virtue of section 1(2B) of JSA 1995);",
+    "insert_contribution": "“contribution-based jobseeker’s allowance” means a jobseeker’s allowance entitlement to which is based on the claimant satisfying conditions which include those set out in Article 4 of the JS(NI)O 1995;",
+    "insert_income": "“income-based jobseeker’s allowance” means a jobseeker’s allowance entitlement to which is based on the claimant satisfying conditions which include those set out in Article 5 of the JS(NI)O 1995 or a joint-claim jobseeker’s allowance (which means a jobseeker’s allowance entitlement to which arises by virtue of Article 3(2B) of the JS(NI)O 1995);"
+  },
+  "lists": {
+    "enacted": {
+      "1": [
+        "amounts_1",
+        "joint_1",
+        "couples_1"
+      ],
+      "2": [
+        "amounts_2",
+        "joint_2",
+        "couples_2"
+      ]
+    },
+    "couples": {
+      "1": [
+        "amounts_1",
+        "joint_1",
+        "couple_1"
+      ],
+      "2": [
+        "amounts_2",
+        "joint_2",
+        "couple_2"
+      ]
+    },
+    "substitution": {
+      "1": [
+        "amounts_1",
+        "replace_contribution",
+        "replace_income",
+        "couple_1"
+      ],
+      "2": [
+        "amounts_2",
+        "joint_2",
+        "couple_2"
+      ]
+    },
+    "returned": {
+      "1": [
+        "amounts_1",
+        "insert_contribution",
+        "insert_income",
+        "couple_1"
+      ],
+      "2": [
+        "amounts_2",
+        "joint_2",
+        "couple_2"
+      ]
+    },
+    "directed_example": {
+      "1": [
+        "amounts_1",
+        "replace_contribution",
+        "replace_income",
+        "couple_1"
+      ],
+      "2": [
+        "amounts_2",
+        "insert_contribution",
+        "insert_income",
+        "couple_2"
+      ]
+    }
+  },
+  "A1_numbers_and_text": [
+    "A1",
+    "In section 671 “relevant welfare supplementary payments” means payments to which a person is entitled under–",
+    "a",
+    "regulation 8 (when the recipient is entitled to the payment by meeting the condition in regulation 8(2)(a)) of WSP(LCP)R(NI) 2016, or",
+    "b",
+    "regulation 11, 12, 13, 14 or 15 of WSP(LDRP)R(NI) 2016."
+  ],
+  "editions": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/enacted/data.xml",
+      "document_valid": null,
+      "section_start": null,
+      "section_end": null,
+      "section_extent": null,
+      "unapplied_records_checked": 5,
+      "layout": "nested",
+      "lists": "enacted",
+      "markers": "enacted"
+    },
+    "first-version": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2003-04-06/data.xml",
+      "document_valid": "2003-04-06",
+      "section_start": "2003-04-06",
+      "section_end": "2005-12-05",
+      "section_extent": null,
+      "unapplied_records_checked": 5,
+      "layout": "following",
+      "lists": "enacted",
+      "markers": "enacted"
+    },
+    "second-version": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2005-12-05/data.xml",
+      "document_valid": "2005-12-05",
+      "section_start": "2005-12-05",
+      "section_end": "2013-04-29",
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 5,
+      "layout": "following",
+      "lists": "couples",
+      "markers": "couples"
+    },
+    "before": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2013-04-28/data.xml",
+      "document_valid": "2013-04-08",
+      "section_start": "2005-12-05",
+      "section_end": "2013-04-29",
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 5,
+      "layout": "following",
+      "lists": "couples",
+      "markers": "couples"
+    },
+    "first": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2013-04-29/data.xml",
+      "document_valid": "2013-04-29",
+      "section_start": "2013-04-29",
+      "section_end": "2017-04-01",
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 5,
+      "layout": "following",
+      "lists": "substitution",
+      "markers": "substitution"
+    },
+    "year": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2016-12-31/data.xml",
+      "document_valid": "2016-12-31",
+      "section_start": "2013-04-29",
+      "section_end": "2017-04-01",
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 5,
+      "layout": "following",
+      "lists": "substitution",
+      "markers": "substitution"
+    },
+    "A1-eve": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2017-03-31/data.xml",
+      "document_valid": "2017-03-31",
+      "section_start": "2013-04-29",
+      "section_end": "2017-04-01",
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 5,
+      "layout": "following",
+      "lists": "substitution",
+      "markers": "substitution"
+    },
+    "A1-start": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2017-04-01/data.xml",
+      "document_valid": "2017-04-01",
+      "section_start": "2017-04-01",
+      "section_end": "2017-09-27",
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 5,
+      "layout": "following",
+      "lists": "substitution",
+      "markers": "a1"
+    },
+    "eve": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2017-09-26/data.xml",
+      "document_valid": "2017-04-27",
+      "section_start": "2017-04-01",
+      "section_end": "2017-09-27",
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 5,
+      "layout": "following",
+      "lists": "substitution",
+      "markers": "a1"
+    },
+    "next": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2017-09-27/data.xml",
+      "document_valid": "2017-09-27",
+      "section_start": "2017-09-27",
+      "section_end": null,
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 5,
+      "layout": "following",
+      "lists": "returned",
+      "markers": "returned"
+    },
+    "frozen": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2025-01-01/data.xml",
+      "document_valid": "2024-12-13",
+      "section_start": "2017-09-27",
+      "section_end": null,
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 5,
+      "layout": "following",
+      "lists": "returned",
+      "markers": "returned"
+    },
+    "december": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2026-12-13/data.xml",
+      "document_valid": "2026-07-15",
+      "section_start": "2017-09-27",
+      "section_end": null,
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 5,
+      "layout": "following",
+      "lists": "returned",
+      "markers": "december"
+    },
+    "archive": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/2025-01-01/data.xml",
+      "document_valid": "2024-12-13",
+      "section_start": "2017-09-27",
+      "section_end": null,
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 51,
+      "layout": "following",
+      "lists": "returned",
+      "markers": "returned"
+    },
+    "repeat": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/2025-01-01/data.xml",
+      "document_valid": "2024-12-13",
+      "section_start": "2017-09-27",
+      "section_end": null,
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 51,
+      "layout": "following",
+      "lists": "returned",
+      "markers": "returned"
+    }
+  },
+  "narrow": {
+    "nested": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2/enacted/data.xml",
+      "document_valid": null,
+      "section_start": null,
+      "section_end": null,
+      "section_extent": null,
+      "unapplied_records_checked": 5,
+      "stem": "In sections 671 to 674, in relation to Northern Ireland—",
+      "definition_items": 3
+    },
+    "rest": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/1/2025-01-01/data.xml",
+      "document_valid": "2024-12-13",
+      "section_start": "2017-09-27",
+      "section_end": null,
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 5,
+      "stem": "In sections 671 to 674, except in relation to Northern Ireland—",
+      "definition_items": 0
+    },
+    "ni": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2/2025-01-01/data.xml",
+      "document_valid": "2024-12-13",
+      "section_start": "2017-09-27",
+      "section_end": null,
+      "section_extent": "E+W+S+N.I.",
+      "unapplied_records_checked": 5,
+      "stem": "In sections 671 to 674, in relation to Northern Ireland—",
+      "definition_items": 0
+    }
+  },
+  "commentary": {
+    "civil1": {
+      "id": "key-2b36d22cb03b6109b7d1d78b3054b3cc",
+      "note": "Words in s. 675(1) substituted (5.12.2005) by The Tax and Civil Partnership Regulations 2005 (S.I. 2005/3229), regs. 1(1), 167(a)",
+      "operative": "https://www.legislation.gov.uk/id/uksi/2005/3229/regulation/167/a"
+    },
+    "civil2": {
+      "id": "key-1c9f486e65a4db6bad900abfeb190ad9",
+      "note": "Words in s. 675(2) substituted (5.12.2005) by The Tax and Civil Partnership Regulations 2005 (S.I. 2005/3229), regs. 1(1), 167(b)",
+      "operative": "https://www.legislation.gov.uk/id/uksi/2005/3229/regulation/167/b"
+    },
+    "replace": {
+      "id": "key-2a99f06a98c299d78a8608ab2dd7df0d",
+      "note": "Words in s. 675(1) substituted (29.4.2013) by The Universal Credit (Consequential, Supplementary, Incidental and Miscellaneous Provisions) Regulations 2013 (S.I. 2013/630), regs. 1(2), 16(4)",
+      "operative": "https://www.legislation.gov.uk/id/uksi/2013/630/regulation/16/4"
+    },
+    "a1": {
+      "id": "key-548cf9cc84216d0c001fa10fd6e80d76",
+      "note": "S. 675(A1) inserted (with effect in accordance with reg. 2 of the amending S.I.) by The Taxation of Northern Ireland Welfare Supplementary Payments Regulations 2017 (S.I. 2017/338), regs. 1, 14",
+      "operative": "https://www.legislation.gov.uk/id/uksi/2017/338/regulation/14"
+    },
+    "omit": {
+      "id": "key-74e8c4af965d7774c9750e942ee1240c",
+      "note": "Words in s. 675(2) omitted (coming into force in accordance with reg. 1(1) of the amending Rule) by virtue of The Universal Credit (Consequential, Supplementary, Incidental and Miscellaneous Provisions) Regulations (Northern Ireland) 2016 (S.R. 2016/236), regs. 1(1), 12(3)(a)",
+      "operative": "https://www.legislation.gov.uk/id/nisr/2016/236/regulation/12/3/a"
+    },
+    "insert": {
+      "id": "key-d064abecb5b66e3f856715fcbfbb23b8",
+      "note": "Words in s. 675(2) inserted (coming into force in accordance with reg. 1(1) of the amending Rule) by The Universal Credit (Consequential, Supplementary, Incidental and Miscellaneous Provisions) Regulations (Northern Ireland) 2016 (S.R. 2016/236), regs. 1(1), 12(3)(b)",
+      "operative": "https://www.legislation.gov.uk/id/nisr/2016/236/regulation/12/3/b"
+    }
+  },
+  "marker_positions": {
+    "enacted": {},
+    "couples": {
+      "civil1": [
+        "1/3"
+      ],
+      "civil2": [
+        "2/3"
+      ]
+    },
+    "substitution": {
+      "civil1": [
+        "1/4"
+      ],
+      "civil2": [
+        "2/3"
+      ],
+      "replace": [
+        "1/2",
+        "1/3"
+      ]
+    },
+    "a1": {
+      "civil1": [
+        "1/4"
+      ],
+      "civil2": [
+        "2/3"
+      ],
+      "replace": [
+        "1/2",
+        "1/3"
+      ],
+      "a1": [
+        "A1/1",
+        "A1/2",
+        "A1/3",
+        "A1/4",
+        "A1/5",
+        "A1/6"
+      ]
+    },
+    "returned": {
+      "civil1": [
+        "1/6"
+      ],
+      "civil2": [
+        "2/3"
+      ],
+      "a1": [
+        "A1/1",
+        "A1/2",
+        "A1/3",
+        "A1/4",
+        "A1/5",
+        "A1/6"
+      ],
+      "omit": [
+        "1/2",
+        "1/4"
+      ],
+      "insert": [
+        "1/3",
+        "1/5"
+      ]
+    },
+    "december": {
+      "civil1": [
+        "1/6"
+      ],
+      "civil2": [
+        "2/3"
+      ],
+      "a1": [
+        "A1/1",
+        "A1/2",
+        "A1/3",
+        "A1/4",
+        "A1/5",
+        "A1/6"
+      ],
+      "bare_dots": [
+        "1/2",
+        "1/4"
+      ],
+      "insert": [
+        "1/3",
+        "1/5"
+      ]
+    }
+  },
+  "placements": [
+    {
+      "omission_after": "1",
+      "insertion_after": "1",
+      "placements": 6,
+      "matching_positions": [
+        [
+          2,
+          3
+        ]
+      ],
+      "matches_ignoring_order_within_lists": 6
+    },
+    {
+      "omission_after": "1",
+      "insertion_after": "2",
+      "placements": 10,
+      "matching_positions": [],
+      "matches_ignoring_order_within_lists": 0
+    },
+    {
+      "omission_after": "2",
+      "insertion_after": "1",
+      "placements": 15,
+      "matching_positions": [],
+      "matches_ignoring_order_within_lists": 0
+    },
+    {
+      "omission_after": "2",
+      "insertion_after": "2",
+      "placements": 6,
+      "matching_positions": [],
+      "matches_ignoring_order_within_lists": 0
+    }
+  ],
+  "without_2013_then_redirect": {
+    "same_final_words": true,
+    "same_prechange_words": false
+  },
+  "history_footnotes": {
+    "2013": "Section 675 was amended by S.I. 2005/3229.",
+    "2016": "Section 675 was amended by regulation 167 of S.I. 2005/3229",
+    "2017": "Section 675 was amended by regulation 167 of S.I. 2005/3229 and regulation 16 of S.I. 2013/630."
+  },
+  "allowance_term_ids_by_list": {
+    "before": [
+      [
+        "term-contribution-based-jobseekers-allowance",
+        "term-income-based-jobseekers-allowance"
+      ],
+      [
+        "term-contribution-based-jobseekers-allowance",
+        "term-income-based-jobseekers-allowance"
+      ]
+    ],
+    "first": [
+      [],
+      [
+        "term-contribution-based-jobseekers-allowance",
+        "term-income-based-jobseekers-allowance"
+      ]
+    ],
+    "eve": [
+      [],
+      [
+        "term-contribution-based-jobseekers-allowance",
+        "term-income-based-jobseekers-allowance"
+      ]
+    ],
+    "frozen": [
+      [],
+      [
+        "term-contribution-based-jobseekers-allowance",
+        "term-income-based-jobseekers-allowance"
+      ]
+    ]
+  },
+  "whole_act_sha256": {
+    "archive": "284225d7496f974c177e62b7235512d7a6a6a435d67be6a8f56d9bfa3512e0cd",
+    "repeat": "3e627104dac7021f19622e8c7f864edb8b0a2af5347e2dc0834e48d03d395451"
+  },
+  "html": {
+    "eve": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2017-09-26",
+      "labels": {
+        "a1": "F1",
+        "replace": "F2",
+        "civil1": "F3",
+        "civil2": "F4"
+      },
+      "links": {
+        "a1": [
+          "A1/1"
+        ],
+        "replace": [
+          "1/2"
+        ],
+        "civil1": [
+          "1/4"
+        ],
+        "civil2": [
+          "2/3"
+        ]
+      }
+    },
+    "frozen": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2025-01-01",
+      "labels": {
+        "a1": "F1",
+        "omit": "F2",
+        "insert": "F3",
+        "civil1": "F4",
+        "civil2": "F5"
+      },
+      "links": {
+        "a1": [
+          "A1/1"
+        ],
+        "omit": [
+          "1/2",
+          "1/4"
+        ],
+        "insert": [
+          "1/3",
+          "1/5"
+        ],
+        "civil1": [
+          "1/6"
+        ],
+        "civil2": [
+          "2/3"
+        ]
+      }
+    },
+    "december": {
+      "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2026-12-13",
+      "labels": {
+        "a1": "F1",
+        "insert": "F2",
+        "civil1": "F3",
+        "civil2": "F4"
+      },
+      "links": {
+        "a1": [
+          "A1/1"
+        ],
+        "insert": [
+          "1/3",
+          "1/5"
+        ],
+        "civil1": [
+          "1/6"
+        ],
+        "civil2": [
+          "2/3"
+        ]
+      }
+    }
+  },
+  "changes": {
+    "gb": {
+      "page_3_url": "https://www.legislation.gov.uk/changes/affecting/uksi/2013/630?results-count=100&sort=affected-year-number&page=3",
+      "pages": 5,
+      "unique_ids": 405,
+      "itepa": [
+        {
+          "page_3_row": 42,
+          "id": "key-d2b1a3225d1e145e11d7468daf8f47e9",
+          "target": "s. 318D(2)",
+          "effect": "words inserted",
+          "direction": "reg. 16(2)",
+          "applied_to_database": "Y"
+        },
+        {
+          "page_3_row": 43,
+          "id": "key-f9a25a2561556d96192f34baf8e8ee00",
+          "target": "s. 660(1) Table A",
+          "effect": "words substituted",
+          "direction": "reg. 16(3)",
+          "applied_to_database": "Y"
+        },
+        {
+          "page_3_row": 44,
+          "id": "key-2a99f06a98c299d78a8608ab2dd7df0d",
+          "target": "s. 675(1)",
+          "effect": "words substituted",
+          "direction": "reg. 16(4)",
+          "applied_to_database": "Y"
+        }
+      ],
+      "note_on_all_three": ""
+    },
+    "ni": {
+      "page_3_url": "https://www.legislation.gov.uk/changes/affecting/nisr/2016/236?results-count=100&sort=affected-year-number&page=3",
+      "pages": 5,
+      "unique_ids": 458,
+      "itepa": [
+        {
+          "page_3_row": 11,
+          "id": "key-59c125ad90546e1ecab1b9358cdf7663",
+          "target": "s. 318D(2)",
+          "effect": "words inserted",
+          "direction": "reg. 12(2)",
+          "applied_to_database": "Y"
+        },
+        {
+          "page_3_row": 12,
+          "id": "key-74e8c4af965d7774c9750e942ee1240c",
+          "target": "s. 675(2)",
+          "effect": "words omitted",
+          "direction": "reg. 12(3)(a)",
+          "applied_to_database": "Y"
+        },
+        {
+          "page_3_row": 13,
+          "id": "key-d064abecb5b66e3f856715fcbfbb23b8",
+          "target": "s. 675(2)",
+          "effect": "words inserted",
+          "direction": "reg. 12(3)(b)",
+          "applied_to_database": "Y"
+        }
+      ],
+      "note_on_all_three": "This amendement comes into operation on the day on which the Universal Credit Regulations come into operation."
+    }
+  },
+  "as_made": {
+    "first-couples": "https://www.legislation.gov.uk/uksi/2005/3229/regulation/167/made",
+    "gb": "https://www.legislation.gov.uk/uksi/2013/630/regulation/16/made",
+    "tax14": "https://www.legislation.gov.uk/uksi/2017/338/regulation/14/made",
+    "rule": "https://www.legislation.gov.uk/nisr/2016/236/regulation/12/made"
+  },
+  "print_pages": {
+    "gb": "https://www.legislation.gov.uk/uksi/2013/630/pdfs/uksi_20130630_en.pdf#page=6",
+    "rule": "https://www.legislation.gov.uk/nisr/2016/236/pdfs/nisr_20160236_en.pdf#page=4",
+    "slip": "https://www.legislation.gov.uk/ukpga/2003/1/pdfs/ukpgacs_20030001_en.pdf#page=1",
+    "rule-slip": "https://www.legislation.gov.uk/nisr/2016/236/pdfs/nisrcs_20160236_en.pdf#page=1"
+  },
+  "lexfold": {
+    "occurrences_at_section": {
+      "supplied": 4,
+      "synthetic": 6
+    },
+    "allowances": [
+      {
+        "term": "contribution-based jobseeker's allowance",
+        "pin_in_both_runs": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2025-01-01",
+        "retained_in_both_runs": "means a jobseeker's allowance entitlement to which is based on the claimant satisfying conditions which include those set out in Article 4 of the JS(NI)O 1995",
+        "additional_in_synthetic_run": "means a jobseeker's allowance entitlement to which is based on the claimant's satisfying conditions which include those set out in section 2 of JSA 1995",
+        "directions": [
+          "https://www.legislation.gov.uk/uksi/2013/630/regulation/16/4/made",
+          "https://www.legislation.gov.uk/nisr/2016/236/regulation/12/3/a/made",
+          "https://www.legislation.gov.uk/nisr/2016/236/regulation/12/3/b/made"
+        ]
+      },
+      {
+        "term": "income-based jobseeker's allowance",
+        "pin_in_both_runs": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2025-01-01",
+        "retained_in_both_runs": "means a jobseeker's allowance entitlement to which is based on the claimant satisfying conditions which include those set out in Article 5 of the JS(NI)O 1995 or a joint-claim jobseeker's allowance (which means a jobseeker's allowance entitlement to which arises by virtue of Article 3(2B) of the JS(NI)O 1995)",
+        "additional_in_synthetic_run": "means a jobseeker's allowance entitlement to which is based on the claimant's satisfying conditions which include those set out in section 3 of JSA 1995 or a joint-claim jobseeker's allowance (which means a jobseeker's allowance entitlement to which arises by virtue of section 1(2B) of JSA 1995)",
+        "directions": [
+          "https://www.legislation.gov.uk/uksi/2013/630/regulation/16/4/made",
+          "https://www.legislation.gov.uk/nisr/2016/236/regulation/12/3/a/made",
+          "https://www.legislation.gov.uk/nisr/2016/236/regulation/12/3/b/made"
+        ]
+      }
+    ],
+    "metrics": {
+      "supplied": {
+        "itepa": {
+          "textUnits": 15802,
+          "introductions": 573,
+          "retained": 471,
+          "distinctTerms": 310
+        },
+        "sample": {
+          "instruments": 61,
+          "instrumentsWithMatches": 58,
+          "textUnits": 250604,
+          "unitsWithQuotedBlocksExcluded": 7132,
+          "introductions": 7500,
+          "openOrEllipticalIntroductions": 1414,
+          "retained": 6086,
+          "distinctTerms": 3643,
+          "crossInstrumentTerms": 609,
+          "termsWithCrossInstrumentExactFormula": 159,
+          "crossInstrumentExactTermFormulas": 180,
+          "crossInstrumentTermsWithMultipleFormulas": 529
+        }
+      },
+      "synthetic": {
+        "itepa": {
+          "textUnits": 15801,
+          "introductions": 575,
+          "retained": 473,
+          "distinctTerms": 310
+        },
+        "sample": {
+          "instruments": 61,
+          "instrumentsWithMatches": 58,
+          "textUnits": 250603,
+          "unitsWithQuotedBlocksExcluded": 7132,
+          "introductions": 7502,
+          "openOrEllipticalIntroductions": 1414,
+          "retained": 6088,
+          "distinctTerms": 3643,
+          "crossInstrumentTerms": 609,
+          "termsWithCrossInstrumentExactFormula": 159,
+          "crossInstrumentExactTermFormulas": 180,
+          "crossInstrumentTermsWithMultipleFormulas": 529
+        }
+      }
+    },
+    "other_supplied_measures": {
+      "provision": {
+        "uri": "ukpga/2003/1/section/675",
+        "heading": "Interpretation",
+        "extent": "E+W+S+N.I.",
+        "versionStart": "2017-09-27",
+        "versionEnd": null,
+        "editorialStatus": "",
+        "invertedSourceInterval": false,
+        "annotations": 2
+      },
+      "outgoing_edges": 0,
+      "sample_title_passages": 0
+    }
+  }
+}

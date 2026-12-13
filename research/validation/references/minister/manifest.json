@@ -1,0 +1,49 @@
+{
+  "article2.xml": {
+    "file": "article2.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:34:38+00:00",
+    "sha256": "547036e490b968f3d731025de94bd0ddc39dc9499d9164256907d022a8f0eae9",
+    "url": "https://www.legislation.gov.uk/uksi/2014/416/article/2/made/data.xml"
+  },
+  "err.pdf": {
+    "file": "err.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:34:32+00:00",
+    "sha256": "4b60ab205827532f32326f4b3e40b6298f94a44a28d77415b4f58ccd3ab7b2b3",
+    "url": "https://www.legislation.gov.uk/ukpga/2013/24/pdfs/ukpga_20130024_en.pdf"
+  },
+  "para29.xml": {
+    "file": "para29.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:34:20+00:00",
+    "sha256": "3bc9919bbe8b05c530438d9a4b9abcc28d48a9a6357778210fbd52ec469b5d5c",
+    "url": "https://www.legislation.gov.uk/ukpga/2013/24/schedule/10/paragraph/29/enacted/data.xml"
+  },
+  "s169b.xml": {
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T04:34:44+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/2002/40/section/169/6/b/2025-01-01/data.xml"
+  },
+  "s169ba.xml": {
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T04:34:52+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/2002/40/section/169/6/ba/2025-01-01/data.xml"
+  },
+  "section169.html": {
+    "file": "section169.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:34:27+00:00",
+    "sha256": "3e447350b9d27067cc37074508a2386143a5fd7ad2ea10002f5f1a5841e1baf9",
+    "url": "https://www.legislation.gov.uk/ukpga/2002/40/section/169/2025-01-01"
+  },
+  "section169dec.xml": {
+    "file": "section169dec.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:34:59+00:00",
+    "sha256": "83476ce0699b6b4cd2e70adc004d0fcaacda2f01decdc77943fe4ad2db2fbc2a",
+    "url": "https://www.legislation.gov.uk/ukpga/2002/40/section/169/2026-12-01/data.xml"
+  }
+}

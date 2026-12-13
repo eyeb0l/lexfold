@@ -6,25 +6,36 @@ from html import unescape
 import json
 import re
 import subprocess
+import time
+import hashlib
 import threading
 import argparse
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 
 from sources import ROOT, citations
+from receipts import observations, consultations
 
 LOCKS = {}
+DELAYS = {"www.legislation.gov.uk": 5, "ico.org.uk": 6}
+LAST_REQUEST = {}
 RESULT = ROOT / "docs/source-access.json"
 
 
 def get(url):
+    host = urlsplit(url).hostname
+    if host in DELAYS:
+        due = LAST_REQUEST.get(host, 0.0) + DELAYS[host] - time.monotonic()
+        if due > 0:
+            time.sleep(due)
     # Curl writes transport metadata after content. Never execute a response.
     result = subprocess.run(
         [
             "curl",
-            "-sSL",
+            "-sSL", "--proto", "=https", "--user-agent",
+            "LexfoldResearch/1.0 (citation validation of published UK legal research)",
             "--max-time",
-            "18",
+            "48",
             "--max-redirs",
             "6",
             "--max-filesize",
@@ -35,6 +46,8 @@ def get(url):
         ],
         capture_output=True,
     )
+    if host in DELAYS:
+        LAST_REQUEST[host] = time.monotonic()
     body, _, tail = result.stdout.rpartition(b"\n")
     try:
         info = json.loads(tail)
@@ -86,8 +99,10 @@ def verify(url):
                 if body.startswith(b"%PDF")
                 else "inspect-format"
             )
+        if row["status"] in {"accessible","pdf-signature-verified"}:
+            row["sha256"]=hashlib.sha256(body).hexdigest()
         if (
-            parsed.hostname == "www.legislation.gov.uk"
+            parsed.hostname == "www.legislation.gov.uk" and re.match(r"^/[a-z]+/\d+/",parsed.path)
             and row["status"] == "accessible"
         ):
             if parsed.path.endswith("data.feed"):
@@ -97,7 +112,8 @@ def verify(url):
             if parsed.path.endswith("/data.xml"):
                 xml = body
             else:
-                xml, _ = get(url.rstrip("/") + "/data.xml")
+                xml_url=parsed._replace(path=parsed.path.rstrip("/")+"/data.xml",query="",fragment="")
+                xml, _ = get(xml_url.geturl())
             try:
                 root = ET.fromstring(xml)
             except ET.ParseError:
@@ -107,6 +123,7 @@ def verify(url):
                 root.findtext(".//{http://purl.org/dc/elements/1.1/}identifier") or ""
             )
             row["xml_identifier"] = identity
+            row["instrument_title"]=" ".join(root.findtext(".//{http://purl.org/dc/elements/1.1/}title", "").split())
             found = urlsplit(identity).path.rstrip("/")
             expected = parsed.path.removesuffix("/data.xml").rstrip("/")
             if found == expected:
@@ -118,61 +135,55 @@ def verify(url):
         return row
 
 
+def request(url):
+    row=verify(url)
+    row["checked_utc"]=datetime.now(timezone.utc).isoformat(timespec="seconds")
+    print(row["http"],row["status"],url,flush=True)
+    return row
+
+
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument(
-        "--sync",
-        action="store_true",
-        help="Check newly cited URLs, keeping earlier audit timestamps for retained URLs",
-    )
-    incremental = parser.parse_args().sync
-    prior = {}
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sync",action="store_true",help="Reuse archived XML and earlier checks for retained URLs")
+    parser.add_argument("--offline",action="store_true",help="Use existing observations only. Never issue network requests.")
+    args=parser.parse_args()
+    prior={}
     if RESULT.exists():
-        prior = {r["url"]: r for r in json.loads(RESULT.read_text()).get("sources", [])}
-    citations_at_start = citations()
-    for u in citations_at_start:
-        LOCKS.setdefault(urlsplit(u).netloc, threading.BoundedSemaphore(2))
-    with ThreadPoolExecutor(max_workers=6) as executor:
-        to_check = (
-            sorted(citations_at_start.keys() - prior.keys())
-            if incremental
-            else sorted(citations_at_start)
-        )
-        checked = list(executor.map(verify, to_check))
-    checked_now = datetime.now(timezone.utc).isoformat()
-    for row in checked:
-        row["checked_utc"] = checked_now
-    rows = checked + (
-        [prior[u] for u in sorted(citations_at_start.keys() & prior.keys())]
-        if incremental
-        else []
-    )
-    rows.sort(key=lambda r: r["url"])
+        prior={r["url"]:r for r in json.loads(RESULT.read_text())["sources"]}
+    usage=citations()
+    keep=consultations()
+    if args.sync or args.offline:
+        keep.update(prior)
+        keep.update(observations())
+    to_check=sorted(usage.keys()-keep.keys())
+    if args.offline and to_check:
+        raise SystemExit(f"Missing receipts for {len(to_check)} sources, starting with {to_check[0]}")
+    for u in to_check:
+        host=urlsplit(u).netloc
+        LOCKS.setdefault(host,threading.BoundedSemaphore(1 if host in DELAYS else 2))
+    # Keep other publishers moving while the single legislative queue is paced.
+    to_check.sort(key=lambda u:urlsplit(u).hostname=="www.legislation.gov.uk")
+    with ThreadPoolExecutor(max_workers=5) as executor:
+        for row in executor.map(request,to_check):
+            keep[row["url"]]=row
+    rows=[keep[u] for u in sorted(usage)]
     for r in rows:
-        if r["status"] not in (
-            "xml-locator-matched",
-            "xml-contents-locator-matched",
-            "accessible",
-            "pdf-signature-verified",
-        ):
-            print(
-                r["status"],
-                r["http"],
-                r["url"],
-                r.get("xml_identifier", ""),
-                flush=True,
-            )
-    for r in rows:
-        if "judgement" in prior.get(r["url"], {}):
-            r["judgement"] = prior[r["url"]]["judgement"]
+        old=prior.get(r["url"],{})
+        if (old.get("judgement") and old["status"]==r["status"]
+                and old.get("xml_identifier")==r.get("xml_identifier")
+                and old.get("resolved_url")==r.get("resolved_url")):
+            r["judgement"]=old["judgement"]
     result = dict(
-        checked_utc=datetime.now(timezone.utc).isoformat(),
-        scope="Distinct URLs from citations(). Direct GET; dated legislation checked against CLML dc:identifier, except where a review judgement records an alternative. Transport and identity do not certify legal effect. Editorial judgements describe the inspected audit and need review if rerun.",
-        distinct_urls=len(rows),
-        sources=rows,
+        checked_utc=max(r["checked_utc"] for r in rows),
+        scope=("Distinct citation addresses without fragments. Each row has its own date. "
+               "Archived matches use the XML response at the stated path, verified against its digest and dc:identifier. "
+               "Reading-only entries identify a consulted text without a direct HTTP check. The Supreme Court study retains projected data and digests, without the full reasons. XML checks are identified separately. "
+               "An accessible locator does not establish legal effect or which version was in force."),
+        distinct_urls=len(rows), sources=rows,
     )
-    RESULT.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
+    RESULT.write_text(json.dumps(result,indent=2,ensure_ascii=False)+"\n")
+    print(f"Checked {len(rows)} source entries. Made {len(to_check)} new checks.")
 
 
-if __name__ == "__main__":
+if __name__=="__main__":
     main()

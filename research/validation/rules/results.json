@@ -1,0 +1,389 @@
+{
+  "baseline": "2025-01-01",
+  "observed": "2026-12-13",
+  "lean": "4.36.0",
+  "claims": [
+    "matchesOriginal",
+    "difference",
+    "bothEqualities",
+    "answers",
+    "distinct",
+    "cannotUseTwo"
+  ],
+  "tax_pairs_in_pence": [
+    [
+      100000,
+      0
+    ],
+    [
+      1000000,
+      800000
+    ],
+    [
+      200000,
+      150000
+    ],
+    [
+      500000,
+      400000
+    ],
+    [
+      499995,
+      399996
+    ],
+    [
+      499996,
+      399997
+    ],
+    [
+      100001,
+      0
+    ],
+    [
+      499999,
+      399999
+    ],
+    [
+      1000000,
+      800001
+    ],
+    [
+      1000000,
+      799999
+    ],
+    [
+      200000,
+      50000
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      600000,
+      600001
+    ],
+    [
+      500001,
+      400001
+    ],
+    [
+      500005,
+      400004
+    ],
+    [
+      100000,
+      100000
+    ]
+  ],
+  "panel_size": 3,
+  "readings": [
+    {
+      "strict_cash": false,
+      "strict_percent": false,
+      "gross": false,
+      "outcomes": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "strict_cash": false,
+      "strict_percent": false,
+      "gross": true,
+      "outcomes": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "strict_cash": false,
+      "strict_percent": true,
+      "gross": false,
+      "outcomes": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "strict_cash": false,
+      "strict_percent": true,
+      "gross": true,
+      "outcomes": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "strict_cash": true,
+      "strict_percent": false,
+      "gross": false,
+      "outcomes": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "strict_cash": true,
+      "strict_percent": false,
+      "gross": true,
+      "outcomes": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "strict_cash": true,
+      "strict_percent": true,
+      "gross": false,
+      "outcomes": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "strict_cash": true,
+      "strict_percent": true,
+      "gross": true,
+      "outcomes": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "trigger": "2024-01-31",
+      "request": "2024-02-23",
+      "receipt": "2024-02-29",
+      "limit": 30,
+      "request_day": 23,
+      "receipt_day": 29,
+      "last_day": 37,
+      "last_date": "2024-03-08"
+    },
+    {
+      "trigger": "2024-01-31",
+      "request": "2024-02-24",
+      "receipt": "2024-02-29",
+      "limit": 30,
+      "request_day": 24,
+      "receipt_day": 29,
+      "last_day": 36,
+      "last_date": "2024-03-07"
+    },
+    {
+      "trigger": "2024-01-31",
+      "request": "2024-02-25",
+      "receipt": "2024-02-29",
+      "limit": 30,
+      "request_day": 25,
+      "receipt_day": 29,
+      "last_day": 36,
+      "last_date": "2024-03-07"
+    },
+    {
+      "trigger": "2024-01-31",
+      "request": "2024-03-01",
+      "receipt": "2024-03-01",
+      "limit": 30,
+      "request_day": 30,
+      "receipt_day": 30,
+      "last_day": 37,
+      "last_date": "2024-03-08"
+    },
+    {
+      "trigger": "2023-01-31",
+      "request": "2023-02-23",
+      "receipt": "2023-03-01",
+      "limit": 30,
+      "request_day": 23,
+      "receipt_day": 29,
+      "last_day": 37,
+      "last_date": "2023-03-09"
+    },
+    {
+      "trigger": "2024-12-13",
+      "request": "2025-01-01",
+      "receipt": "2025-01-02",
+      "limit": 30,
+      "request_day": 19,
+      "receipt_day": 20,
+      "last_day": 32,
+      "last_date": "2025-01-14"
+    },
+    {
+      "trigger": "2024-12-31",
+      "request": "2025-01-01",
+      "receipt": "2025-01-01",
+      "limit": 30,
+      "request_day": 1,
+      "receipt_day": 1,
+      "last_day": 31,
+      "last_date": "2025-01-31"
+    },
+    {
+      "trigger": "2024-03-01",
+      "request": "2024-03-04",
+      "receipt": "2024-03-06",
+      "limit": 30,
+      "request_day": 3,
+      "receipt_day": 5,
+      "last_day": 33,
+      "last_date": "2024-04-03"
+    },
+    {
+      "trigger": "2024-03-01",
+      "request": "2024-03-30",
+      "receipt": "2024-04-02",
+      "limit": 30,
+      "request_day": 29,
+      "receipt_day": 32,
+      "last_day": 39,
+      "last_date": "2024-04-09"
+    },
+    {
+      "trigger": "2024-03-01",
+      "request": "2024-03-25",
+      "receipt": "2024-03-25",
+      "limit": 30,
+      "request_day": 24,
+      "receipt_day": 24,
+      "last_day": 31,
+      "last_date": "2024-04-01"
+    },
+    {
+      "trigger": "2024-03-01",
+      "request": "2024-03-05",
+      "receipt": "2024-03-06",
+      "limit": 5,
+      "request_day": 4,
+      "receipt_day": 5,
+      "last_day": 12,
+      "last_date": "2024-03-13"
+    }
+  ],
+  "closed_examples": 150,
+  "cases_sha256": "5e76eb1aa7b777bac5771fc29c4e91052b64375cf85705b1ffc2278f44dbc8ce",
+  "sha256": {
+    "Boundaries.lean": "47f252a9fe8bfc9cf749a2bfe2df270e93ca19d59cf6440972ac4dcc25da6ce2",
+    "Statements.lean": "0b874cbfe9a46efbce2e25eeaa0fc83acdbdf87e09ec30dcdfbad99895e29157",
+    "documents.py": "6466d79a66fc339632d4a2c0fe66787e1557d8d5a4d1c4e5e7c0e9bcaeb00d8e",
+    "verify.py": "5083c9bbf39a88619d8414ea083026678fc957906b802c36146461856183bdeb",
+    "evidence/manifest.json": "4108b60b22adb27707db54edf2245bbd0eab690890e6f8a66b6b68a91c774a80",
+    "../../formal/Rules.lean": "2e205322672df6b76d0914daa4d55cdcaf778acde3712fe415dbd66cebb4bafd",
+    "../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92"
+  }
+}

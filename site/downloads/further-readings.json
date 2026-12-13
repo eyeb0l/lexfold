@@ -1,0 +1,2545 @@
+{
+  "tables": {
+    "context": {
+      "marks": 20,
+      "readings": {
+        "local": 5,
+        "recorded": 11,
+        "other": 2,
+        "receiving": 2
+      },
+      "appearances": {
+        "enacted": {
+          "same": 20
+        },
+        "2026-12-01": {
+          "same": 19,
+          "plain": 1
+        }
+      }
+    },
+    "ordinary": {
+      "marks": 25,
+      "readings": {
+        "local": 22,
+        "receiving": 1,
+        "wrapper": 2
+      },
+      "appearances": {
+        "enacted": {
+          "same": 25
+        },
+        "2026-12-01": {
+          "same": 16,
+          "plain": 9
+        }
+      }
+    },
+    "primary": {
+      "marks": 11,
+      "readings": {
+        "recorded": 7,
+        "local": 4
+      },
+      "appearances": {
+        "enacted": {
+          "same": 11
+        },
+        "2026-12-01": {
+          "same": 9,
+          "plain": 2
+        }
+      }
+    },
+    "wider": {
+      "marks": 13,
+      "readings": {
+        "recorded": 8,
+        "local": 3,
+        "other": 2
+      },
+      "appearances": {
+        "enacted": {
+          "same": 13
+        },
+        "2026-12-01": {
+          "same": 13
+        }
+      }
+    }
+  },
+  "annual_overlap": 0,
+  "earlier_overlap": 0,
+  "rows": [
+    {
+      "act": "ukpga/2025/4",
+      "index": 1,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "6A",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 1(2), new s 6A(2) and (3)",
+      "pages": [
+        5
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/4/section/1/2/enacted",
+      "host": "section-1-2",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/4/section/1/1/enacted",
+      "ref": "section-1-1",
+      "label": "(1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/4/pdfs/ukpga_20250004_en.pdf#page=5",
+      "text": "For the purposes of subsection (1), agreement between the parties that a particular law applies to an agreement of which the arbitration agreement forms a part does not constitute express agreement that that law also applies to the arbitration agreement.",
+      "line": 7,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-1-1",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/4/enacted#section-1-2"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-1-1",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/4/2026-12-01#section-1-2"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/4",
+      "index": 2,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "6A",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 1(2), new s 6A(2) and (3)",
+      "pages": [
+        5
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/4/section/1/2/enacted",
+      "host": "section-1-2",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/4/section/1/1/enacted",
+      "ref": "section-1-1",
+      "label": "(1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/4/pdfs/ukpga_20250004_en.pdf#page=5",
+      "text": "Subsection (1) does not apply to an arbitration agreement derived from a standing offer to submit disputes to arbitration where the offer is contained in—",
+      "line": 8,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-1-1",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/4/enacted#section-1-2"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-1-1",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/4/2026-12-01#section-1-2"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/8",
+      "index": 480,
+      "group": "primary",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p15714"
+      },
+      "pinpoint": "Sch 4 para 33, new s 198ZA(2)(b)",
+      "pages": [
+        156
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/4/paragraph/33/enacted",
+      "host": "schedule-4-paragraph-33",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/4/paragraph/34/enacted",
+      "ref": "p15714",
+      "label": "(7)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/8/pdfs/ukpga_20250008_en.pdf#page=156",
+      "text": "subsection (7) of that section were omitted.",
+      "line": 2191,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p15714",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/enacted#schedule-4-paragraph-33"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p15714",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/2026-12-01#schedule-4-paragraph-33"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/8",
+      "index": 666,
+      "group": "primary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "564WA",
+          "2"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "Sch 7 para 1(7), new s 564WA(4)",
+      "pages": [
+        202
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/7/paragraph/1/7/enacted",
+      "host": "schedule-7-paragraph-1-7",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/7/paragraph/2/9/enacted",
+      "ref": "p20488",
+      "label": "(2)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/8/pdfs/ukpga_20250008_en.pdf#page=202",
+      "text": "In subsections (2) and (3), “the customer” has the same meaning as in section 564DA.",
+      "line": 3092,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p20488",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/enacted#schedule-7-paragraph-1-7"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p20488",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/2026-12-01#schedule-7-paragraph-1-7"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/8",
+      "index": 667,
+      "group": "context",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "564WA",
+          "3"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "Sch 7 para 1(7), new s 564WA(4)",
+      "pages": [
+        202
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/7/paragraph/1/7/enacted",
+      "host": "schedule-7-paragraph-1-7",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/7/paragraph/2/9/enacted",
+      "ref": "p20496",
+      "label": "(3)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/8/pdfs/ukpga_20250008_en.pdf#page=202",
+      "text": "In subsections (2) and (3), “the customer” has the same meaning as in section 564DA.",
+      "line": 3092,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p20496",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/enacted#schedule-7-paragraph-1-7"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p20496",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/2026-12-01#schedule-7-paragraph-1-7"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/8",
+      "index": 1210,
+      "group": "primary",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p05116"
+      },
+      "pinpoint": "Sch 13 para 16, new s 81B(1)(b)",
+      "pages": [
+        286
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/13/paragraph/16/enacted",
+      "host": "schedule-13-paragraph-16",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/8/section/45/3/enacted",
+      "ref": "p05116",
+      "label": "(2)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/8/pdfs/ukpga_20250008_en.pdf#page=286",
+      "text": "the property would, apart from this section, be excluded property by virtue of meeting the condition in any of subsections (2) to (4) of section 48ZA (excluded property: long-term residence and domicile tests).",
+      "line": 4652,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p05116",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/enacted#schedule-13-paragraph-16"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p05116",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/2026-12-01#schedule-13-paragraph-16"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/18",
+      "index": 783,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "45A",
+          "2"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 79(6), new s 45A(3)",
+      "pages": [
+        105
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/18/section/79/6/enacted",
+      "host": "section-79-6",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/18/section/79/2/enacted",
+      "ref": "section-79-2",
+      "label": "(2)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/18/pdfs/ukpga_20250018_en.pdf#page=105",
+      "text": "Subsection (2)(a) and (b) do not apply to the extent that complying with them would—",
+      "line": 1685,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-79-2",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/18/enacted#section-79-6"
+        },
+        "2026-12-01": {
+          "status": "plain",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/18/2026-12-01#section-79-6"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/18",
+      "index": 1006,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": "p13032",
+        "path": [
+          "183A",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 106(2), new s 183A(2) and (3)",
+      "pages": [
+        147
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/18/section/106/2/enacted",
+      "host": "section-106-2",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/18/section/106/1/enacted",
+      "ref": "section-106-1",
+      "label": "(1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/18/pdfs/ukpga_20250018_en.pdf#page=147",
+      "text": "Subsection (1) does not apply—",
+      "line": 2503,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-106-1",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/18/enacted#section-106-2"
+        },
+        "2026-12-01": {
+          "status": "plain",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/18/2026-12-01#section-106-2"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/18",
+      "index": 1007,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": "p13032",
+        "path": [
+          "183A",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 106(2), new s 183A(2) and (3)",
+      "pages": [
+        147
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/18/section/106/2/enacted",
+      "host": "section-106-2",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/18/section/106/1/enacted",
+      "ref": "section-106-1",
+      "label": "(1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/18/pdfs/ukpga_20250018_en.pdf#page=147",
+      "text": "Subsection (1) does not prevent a duty or power to process personal data from being taken into account for the purpose of determining whether it is possible to rely on an exception to a requirement under the main data protection legislation that is available where there is such a duty or power.",
+      "line": 2506,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-106-1",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/18/enacted#section-106-2"
+        },
+        "2026-12-01": {
+          "status": "plain",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/18/2026-12-01#section-106-2"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/18",
+      "index": 1010,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": "p13032",
+        "path": [
+          "183A",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 106(2), new s 183A(5)",
+      "pages": [
+        147,
+        148
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/18/section/106/2/enacted",
+      "host": "section-106-2",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/18/section/106/1/enacted",
+      "ref": "section-106-1",
+      "label": "(1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/18/pdfs/ukpga_20250018_en.pdf#page=147",
+      "text": "The reference in subsection (1) to an enactment or rule of law which imposes a duty, or confers a power, to process personal data is a reference to an enactment or rule of law which, directly or indirectly, requires or authorises the processing of personal data, including (for example)—",
+      "line": 2513,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-106-1",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/18/enacted#section-106-2"
+        },
+        "2026-12-01": {
+          "status": "plain",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/18/2026-12-01#section-106-2"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/18",
+      "index": 1031,
+      "group": "primary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "186A",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 106(5), new s 186A(4)",
+      "pages": [
+        149
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/18/section/106/5/enacted",
+      "host": "section-106-5",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/18/section/106/3/enacted",
+      "ref": "p13107",
+      "label": "(1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/18/pdfs/ukpga_20250018_en.pdf#page=149",
+      "text": "Nothing is to be implied about a relationship described in subsection (1) merely due to the fact that express provision stating that section 186(1) applies (or with similar effect) is made in connection with one such relationship but not another.",
+      "line": 2546,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p13107",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/18/enacted#section-106-5"
+        },
+        "2026-12-01": {
+          "status": "plain",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/18/2026-12-01#section-106-5"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/18",
+      "index": 1140,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "18AA",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 128(3), new s 18AA(5)",
+      "pages": [
+        174
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/18/section/128/3/enacted",
+      "host": "section-128-3",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/18/section/128/1/enacted",
+      "ref": "section-128-1",
+      "label": "(1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/18/pdfs/ukpga_20250018_en.pdf#page=174",
+      "text": "The reference in subsection (1) to material obtained or acquired as part of a request or notification includes material obtained or acquired as part of a communication, sent to the United Kingdom via INTERPOL’s systems, correcting, updating or otherwise supplementing the request or notification.",
+      "line": 3011,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-128-1",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/18/enacted#section-128-3"
+        },
+        "2026-12-01": {
+          "status": "plain",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/18/2026-12-01#section-128-3"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 195,
+      "group": "primary",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p02609"
+      },
+      "pinpoint": "s 15, new s 16I(2)",
+      "pages": [
+        35
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/15/enacted",
+      "host": "section-15",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/12/enacted",
+      "ref": "p02609",
+      "label": "(8)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=35",
+      "text": "Where a landlord fulfils the requirement in section 16D, a local housing authority may not impose a financial penalty on a person who contravenes section 16D only by virtue of subsection (8) of that section.",
+      "line": 437,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p02609",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-15"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p02609",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-15"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 287,
+      "group": "wider",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p03143"
+      },
+      "pinpoint": "s 18(b), new s 44(1A)(b)(i), (iii) and (iv)",
+      "pages": [
+        45
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/18/b/enacted",
+      "host": "section-18-b",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/15/enacted",
+      "ref": "p03143",
+      "label": "(a)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=45",
+      "text": "being a landlord under an assured tenancy, or acting or purporting to act on behalf of such a landlord, and (in relation to that tenancy) satisfying the condition in paragraph (a) of section 16J(1) where the condition in paragraph (b) of section 16J(1) is also satisfied,",
+      "line": 601,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p03143",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-18-b"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p03143",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-18-b"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 290,
+      "group": "wider",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p03147"
+      },
+      "pinpoint": "s 18(b), new s 44(1A)(b)(i), (iii) and (iv)",
+      "pages": [
+        45
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/18/b/enacted",
+      "host": "section-18-b",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/15/enacted",
+      "ref": "p03147",
+      "label": "(b)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=45",
+      "text": "being a landlord under an assured tenancy, or acting or purporting to act on behalf of such a landlord, and (in relation to that tenancy) satisfying the condition in paragraph (a) of section 16J(1) where the condition in paragraph (b) of section 16J(1) is also satisfied,",
+      "line": 601,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p03147",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-18-b"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p03147",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-18-b"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 296,
+      "group": "wider",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p03164"
+      },
+      "pinpoint": "s 18(b), new s 44(1A)(b)(i), (iii) and (iv)",
+      "pages": [
+        45
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/18/b/enacted",
+      "host": "section-18-b",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/15/enacted",
+      "ref": "p03164",
+      "label": "(a)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=45",
+      "text": "satisfying the conditions in paragraphs (a) and (b) of section 16J(3), or",
+      "line": 603,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p03164",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-18-b"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p03164",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-18-b"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 300,
+      "group": "wider",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p03184"
+      },
+      "pinpoint": "s 18(b), new s 44(1A)(b)(i), (iii) and (iv)",
+      "pages": [
+        45
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/18/b/enacted",
+      "host": "section-18-b",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/15/enacted",
+      "ref": "p03184",
+      "label": "(a)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=45",
+      "text": "satisfying the conditions in paragraphs (a) and (b)(i) of section 16J(4),",
+      "line": 604,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p03184",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-18-b"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p03184",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-18-b"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 416,
+      "group": "ordinary",
+      "reading": "receiving",
+      "read_address": {
+        "prior_text": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/1/paragraph/8/2/2025-01-01"
+      },
+      "pinpoint": "s 32(2)(d), new Sch 1 para 8(11)(h)(ii)",
+      "pages": [
+        64
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/32/2/d/enacted",
+      "host": "section-32-2-d",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/32/2/enacted",
+      "ref": "section-32-2",
+      "label": "(2)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=64",
+      "text": "are not specified by regulations under sub-paragraph (2) as a body of persons otherwise than as a member of that code of practice.",
+      "line": 965,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-32-2",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-32-2-d"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-32-2",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-32-2-d"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 539,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "54A",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 46(3), new s 54A(2) in Welsh",
+      "pages": [
+        88
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/46/3/enacted",
+      "host": "section-46-3",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/46/1/enacted",
+      "ref": "section-46-1",
+      "label": "(1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=88",
+      "text": "Ni chaniateir i’r landlord o dan gontract meddiannaeth ymyrryd â hawl deiliad y contract o dan is-adran (1) na chyfyngu ar arfer yr hawl honno, oni bai bod yr ymyrryd neu’r cyfyngu yn fodd cymesur o gyflawni nod dilys.",
+      "line": 1363,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-46-1",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-46-3"
+        },
+        "2026-12-01": {
+          "status": "plain",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-46-3"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 547,
+      "group": "context",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p07843"
+      },
+      "pinpoint": "s 46(7), new s 54A(2) in English",
+      "pages": [
+        89
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/46/7/enacted",
+      "host": "section-46-7",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/46/7/enacted",
+      "ref": "p07843",
+      "label": "(1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=89",
+      "text": "The landlord under an occupation contract must not interfere with or restrict the exercise of the contract-holder’s right under subsection (1), unless the interference or restriction is a proportionate means of achieving a legitimate aim.",
+      "line": 1377,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p07843",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-46-7"
+        },
+        "2026-12-01": {
+          "status": "plain",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-46-7"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 610,
+      "group": "context",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "101A",
+          "4",
+          "a"
+        ],
+        "equal_words": true
+      },
+      "pinpoint": "s 50(8), new s 101A(4)",
+      "pages": [
+        99
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/50/8/enacted",
+      "host": "section-50-8",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/50/6/enacted",
+      "ref": "p08570",
+      "label": "(a)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=99",
+      "text": "is entitled, by virtue of section 80 of the Local Government Finance Act 1992, to a reduction in the amount of council tax payable in respect of the property on the basis of income or an entitlement to a payment mentioned in paragraph (a),",
+      "line": 1547,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p08570",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-50-8"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p08570",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-50-8"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 647,
+      "group": "ordinary",
+      "reading": "wrapper",
+      "read_address": {
+        "id": null,
+        "path": [
+          "1A",
+          "3"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 58(3), new s 1A(7)",
+      "pages": [
+        104
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/58/3/enacted",
+      "host": "section-58-3",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/58/3/enacted",
+      "ref": "section-58-3",
+      "label": "(3)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=104",
+      "text": "The Secretary of State may by regulations amend the amount specified in subsection (3) to reflect changes in the value of money.",
+      "line": 1649,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-58-3",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-58-3"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-58-3",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-58-3"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 657,
+      "group": "context",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p09571"
+      },
+      "pinpoint": "s 60(2)(d), new s 10A(5A)",
+      "pages": [
+        108
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/60/2/d/enacted",
+      "host": "section-60-2-d",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/60/2/b/enacted",
+      "ref": "p09571",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=108",
+      "text": "For the purposes of subsection (1) it is immaterial that the lease also demises other property (which may consist of or include one or more other dwelling-houses).",
+      "line": 1723,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p09571",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-60-2-d"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p09571",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-60-2-d"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 658,
+      "group": "context",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p09571"
+      },
+      "pinpoint": "s 60(2)(d), new s 10A(5B)",
+      "pages": [
+        109
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/60/2/d/enacted",
+      "host": "section-60-2-d",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/60/2/b/enacted",
+      "ref": "p09571",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=109",
+      "text": "In determining for the purposes of subsection (1)(a) whether a lease is for a term of less than 7 years—",
+      "line": 1724,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p09571",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-60-2-d"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p09571",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-60-2-d"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 659,
+      "group": "context",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p09574"
+      },
+      "pinpoint": "s 60(2)(d), new s 10A(5B)",
+      "pages": [
+        109
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/60/2/d/enacted",
+      "host": "section-60-2-d",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/60/2/b/enacted",
+      "ref": "p09574",
+      "label": "(a)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=109",
+      "text": "In determining for the purposes of subsection (1)(a) whether a lease is for a term of less than 7 years—",
+      "line": 1724,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p09574",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-60-2-d"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p09574",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-60-2-d"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 660,
+      "group": "wider",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "5B",
+          "b"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 60(2)(d), new s 10A(5B)(c)",
+      "pages": [
+        109
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/60/2/d/enacted",
+      "host": "section-60-2-d",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/60/2/b/enacted",
+      "ref": "p09578",
+      "label": "paragraph (b)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=109",
+      "text": "a lease (other than one to which paragraph (b) applies) is not to be treated as a lease for a term of less than 7 years if it confers on the lessee an option for renewal for a term which, together with the original term, amounts to 7 years or more.",
+      "line": 1727,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p09578",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-60-2-d"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p09578",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-60-2-d"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 963,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "4"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 94(3), new s 29(3)(b)(ii)",
+      "pages": [
+        141
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/94/3/enacted",
+      "host": "section-94-3",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/94/4/enacted",
+      "ref": "section-94-4",
+      "label": "(4)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=141",
+      "text": "the order relates to an offence to which subsection (4) applies.",
+      "line": 2318,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-94-4",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-94-3"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-94-4",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-94-3"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/26",
+      "index": 1025,
+      "group": "wider",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p13197"
+      },
+      "pinpoint": "s 100(5), new s 2B(1)(d)",
+      "pages": [
+        147
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/26/section/100/5/enacted",
+      "host": "section-100-5",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/26/section/100/3/enacted",
+      "ref": "p13197",
+      "label": "(e)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf#page=147",
+      "text": "any accommodation falling within paragraph (e) of the definition of “residential premises” in section 1(4) (homelessness), except where the accommodation is social housing and the provider of the accommodation is a registered provider of social housing, and",
+      "line": 2425,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p13197",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/enacted#section-100-5"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p13197",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-01#section-100-5"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/27",
+      "index": 7,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "12B",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 2(2), new s 12B(2)",
+      "pages": [
+        7
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/27/section/2/2/enacted",
+      "host": "section-2-2",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/27/section/2/1/enacted",
+      "ref": "section-2-1",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/27/pdfs/ukpga_20250027_en.pdf#page=7",
+      "text": "The provision that may be made under subsection (1) includes, in particular, provision—",
+      "line": 49,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-2-1",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/27/enacted#section-2-2"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-2-1",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/27/2026-12-01#section-2-2"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/31",
+      "index": 400,
+      "group": "primary",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p04737"
+      },
+      "pinpoint": "s 48(3), new s 14A(6)",
+      "pages": [
+        54
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/31/section/48/3/enacted",
+      "host": "section-48-3",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/31/section/48/4/enacted",
+      "ref": "p04737",
+      "label": "(2)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/31/pdfs/ukpga_20250031_en.pdf#page=54",
+      "text": "This section is subject to subsection (2) of section 15A (which provides for subsection (1)(a) of that section not to apply in relation to an online matching service).",
+      "line": 875,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p04737",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/31/enacted#section-48-3"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p04737",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/31/2026-12-01#section-48-3"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/31",
+      "index": 402,
+      "group": "primary",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p04724"
+      },
+      "pinpoint": "s 48(3), new s 14A(6)",
+      "pages": [
+        54
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/31/section/48/3/enacted",
+      "host": "section-48-3",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/31/section/48/4/enacted",
+      "ref": "p04724",
+      "label": "(1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/31/pdfs/ukpga_20250031_en.pdf#page=54",
+      "text": "This section is subject to subsection (2) of section 15A (which provides for subsection (1)(a) of that section not to apply in relation to an online matching service).",
+      "line": 875,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p04724",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/31/enacted#section-48-3"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p04724",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/31/2026-12-01#section-48-3"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/33",
+      "index": 215,
+      "group": "primary",
+      "reading": "local",
+      "read_address": {
+        "id": "p05090",
+        "path": [
+          "48A",
+          "3"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 37(3), new s 48A(1)",
+      "pages": [
+        56
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/33/section/37/3/enacted",
+      "host": "section-37-3",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/33/section/37/2/enacted",
+      "ref": "p04975",
+      "label": "(3)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/33/pdfs/ukpga_20250033_en.pdf#page=56",
+      "text": "As soon as practicable after a relevant referring body makes an initial request for a medical report in relation to a person (“P”) to whom section 48 applies, the body must give a referral notice to the persons specified in subsection (3).",
+      "line": 951,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p04975",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/enacted#section-37-3"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p04975",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/2026-12-01#section-37-3"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/33",
+      "index": 410,
+      "group": "context",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p07468"
+      },
+      "pinpoint": "Sch 2 para 29(d), new Sch 1 para 8ZA(a) and (b)",
+      "pages": [
+        94
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/29/d/enacted",
+      "host": "schedule-2-paragraph-29-d",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/2/enacted",
+      "ref": "p07468",
+      "label": "(2)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/33/pdfs/ukpga_20250033_en.pdf#page=94",
+      "text": "in subsection (2)(b) the reference to an approved mental health professional is to be read as a reference to the responsible clinician;",
+      "line": 1629,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p07468",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/enacted#schedule-2-paragraph-29-d"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p07468",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/2026-12-01#schedule-2-paragraph-29-d"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/33",
+      "index": 411,
+      "group": "context",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p07475"
+      },
+      "pinpoint": "Sch 2 para 29(d), new Sch 1 para 8ZA(a) and (b)",
+      "pages": [
+        94
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/29/d/enacted",
+      "host": "schedule-2-paragraph-29-d",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/2/enacted",
+      "ref": "p07475",
+      "label": "(b)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/33/pdfs/ukpga_20250033_en.pdf#page=94",
+      "text": "in subsection (2)(b) the reference to an approved mental health professional is to be read as a reference to the responsible clinician;",
+      "line": 1629,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p07475",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/enacted#schedule-2-paragraph-29-d"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p07475",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/2026-12-01#schedule-2-paragraph-29-d"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/33",
+      "index": 412,
+      "group": "context",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p07484"
+      },
+      "pinpoint": "Sch 2 para 29(d), new Sch 1 para 8ZA(a) and (b)",
+      "pages": [
+        94
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/29/d/enacted",
+      "host": "schedule-2-paragraph-29-d",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/2/enacted",
+      "ref": "p07484",
+      "label": "(3)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/33/pdfs/ukpga_20250033_en.pdf#page=94",
+      "text": "in subsection (3), paragraphs (a) and (b) are to be omitted.",
+      "line": 1630,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p07484",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/enacted#schedule-2-paragraph-29-d"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p07484",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/2026-12-01#schedule-2-paragraph-29-d"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/33",
+      "index": 413,
+      "group": "wider",
+      "reading": "other",
+      "read_address": {
+        "id": "p07487",
+        "path": [
+          "30B",
+          "3",
+          "a"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "Sch 2 para 29(d), new Sch 1 para 8ZA(b)",
+      "pages": [
+        94
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/29/d/enacted",
+      "host": "schedule-2-paragraph-29-d",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/2/enacted",
+      "ref": "p07471",
+      "label": "(a)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/33/pdfs/ukpga_20250033_en.pdf#page=94",
+      "text": "in subsection (3), paragraphs (a) and (b) are to be omitted.",
+      "line": 1630,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p07471",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/enacted#schedule-2-paragraph-29-d"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p07471",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/2026-12-01#schedule-2-paragraph-29-d"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/33",
+      "index": 414,
+      "group": "context",
+      "reading": "other",
+      "read_address": {
+        "id": "p07491",
+        "path": [
+          "30B",
+          "3",
+          "b"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "Sch 2 para 29(d), new Sch 1 para 8ZA(b)",
+      "pages": [
+        94
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/29/d/enacted",
+      "host": "schedule-2-paragraph-29-d",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/2/enacted",
+      "ref": "p07475",
+      "label": "(b)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/33/pdfs/ukpga_20250033_en.pdf#page=94",
+      "text": "in subsection (3), paragraphs (a) and (b) are to be omitted.",
+      "line": 1630,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p07475",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/enacted#schedule-2-paragraph-29-d"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p07475",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/2026-12-01#schedule-2-paragraph-29-d"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/33",
+      "index": 421,
+      "group": "context",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p07468"
+      },
+      "pinpoint": "Sch 2 para 30(e), new Sch 1 para 7A(a) and (b)",
+      "pages": [
+        95
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/30/e/enacted",
+      "host": "schedule-2-paragraph-30-e",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/2/enacted",
+      "ref": "p07468",
+      "label": "(2)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/33/pdfs/ukpga_20250033_en.pdf#page=95",
+      "text": "in subsection (2)(b) the reference to an approved mental health professional is to be read as a reference to the responsible clinician;",
+      "line": 1649,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p07468",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/enacted#schedule-2-paragraph-30-e"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p07468",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/2026-12-01#schedule-2-paragraph-30-e"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/33",
+      "index": 422,
+      "group": "context",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p07475"
+      },
+      "pinpoint": "Sch 2 para 30(e), new Sch 1 para 7A(a) and (b)",
+      "pages": [
+        95
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/30/e/enacted",
+      "host": "schedule-2-paragraph-30-e",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/2/enacted",
+      "ref": "p07475",
+      "label": "(b)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/33/pdfs/ukpga_20250033_en.pdf#page=95",
+      "text": "in subsection (2)(b) the reference to an approved mental health professional is to be read as a reference to the responsible clinician;",
+      "line": 1649,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p07475",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/enacted#schedule-2-paragraph-30-e"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p07475",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/2026-12-01#schedule-2-paragraph-30-e"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/33",
+      "index": 423,
+      "group": "context",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p07484"
+      },
+      "pinpoint": "Sch 2 para 30(e), new Sch 1 para 7A(a) and (b)",
+      "pages": [
+        95
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/30/e/enacted",
+      "host": "schedule-2-paragraph-30-e",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/2/enacted",
+      "ref": "p07484",
+      "label": "(3)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/33/pdfs/ukpga_20250033_en.pdf#page=95",
+      "text": "in subsection (3), paragraphs (a) to (c) are to be omitted.",
+      "line": 1650,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p07484",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/enacted#schedule-2-paragraph-30-e"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p07484",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/2026-12-01#schedule-2-paragraph-30-e"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/33",
+      "index": 424,
+      "group": "wider",
+      "reading": "other",
+      "read_address": {
+        "id": "p07487",
+        "path": [
+          "30B",
+          "3",
+          "a"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "Sch 2 para 30(e), new Sch 1 para 7A(b)",
+      "pages": [
+        95
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/30/e/enacted",
+      "host": "schedule-2-paragraph-30-e",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/2/enacted",
+      "ref": "p07471",
+      "label": "(a)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/33/pdfs/ukpga_20250033_en.pdf#page=95",
+      "text": "in subsection (3), paragraphs (a) to (c) are to be omitted.",
+      "line": 1650,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p07471",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/enacted#schedule-2-paragraph-30-e"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p07471",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/2026-12-01#schedule-2-paragraph-30-e"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/33",
+      "index": 425,
+      "group": "context",
+      "reading": "other",
+      "read_address": {
+        "id": null,
+        "path": [
+          "30B",
+          "3",
+          "c"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "Sch 2 para 30(e), new Sch 1 para 7A(b)",
+      "pages": [
+        95
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/30/e/enacted",
+      "host": "schedule-2-paragraph-30-e",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/33/schedule/2/paragraph/2/enacted",
+      "ref": "p07479",
+      "label": "(c)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/33/pdfs/ukpga_20250033_en.pdf#page=95",
+      "text": "in subsection (3), paragraphs (a) to (c) are to be omitted.",
+      "line": 1650,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p07479",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/enacted#schedule-2-paragraph-30-e"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p07479",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/33/2026-12-01#schedule-2-paragraph-30-e"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/34",
+      "index": 1054,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "32A",
+          "6"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 111(3), new s 32A(7)",
+      "pages": [
+        170
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/3/enacted",
+      "host": "section-111-3",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/6/enacted",
+      "ref": "section-111-6",
+      "label": "subsection (6)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/34/pdfs/ukpga_20250034_en.pdf#page=170",
+      "text": "In subsection (6), references to a compulsory acquisition are to the compulsory acquisition in consequence of which the person is displaced.",
+      "line": 3050,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-111-6",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/enacted#section-111-3"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-111-6",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/2026-12-01#section-111-3"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/34",
+      "index": 1058,
+      "group": "context",
+      "reading": "receiving",
+      "read_address": {
+        "prior_text": "https://www.legislation.gov.uk/ukpga/1973/26/section/33D/1/2025-01-01"
+      },
+      "pinpoint": "s 111(5), replacement s 33D(6)",
+      "pages": [
+        171
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/5/enacted",
+      "host": "section-111-5",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/3/enacted",
+      "ref": "p15135",
+      "label": "(1)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/34/pdfs/ukpga_20250034_en.pdf#page=171",
+      "text": "For the purposes of subsection (1)(c), the relevant time is the date on which any of the following occurs—",
+      "line": 3068,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p15135",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/enacted#section-111-5"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p15135",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/2026-12-01#section-111-5"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/34",
+      "index": 1059,
+      "group": "context",
+      "reading": "receiving",
+      "read_address": {
+        "prior_text": "https://www.legislation.gov.uk/ukpga/1973/26/section/33D/1/c/2025-01-01"
+      },
+      "pinpoint": "s 111(5), replacement s 33D(6)",
+      "pages": [
+        171
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/5/enacted",
+      "host": "section-111-5",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/3/enacted",
+      "ref": "p15147",
+      "label": "(c)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/34/pdfs/ukpga_20250034_en.pdf#page=171",
+      "text": "For the purposes of subsection (1)(c), the relevant time is the date on which any of the following occurs—",
+      "line": 3068,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p15147",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/enacted#section-111-5"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p15147",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/2026-12-01#section-111-5"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/34",
+      "index": 1060,
+      "group": "wider",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "6",
+          "a"
+        ],
+        "equal_words": true
+      },
+      "pinpoint": "s 111(5), replacement s 33D(6)(c) and (d)",
+      "pages": [
+        171
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/5/enacted",
+      "host": "section-111-5",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/3/enacted",
+      "ref": "p15223",
+      "label": "(a)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/34/pdfs/ukpga_20250034_en.pdf#page=171",
+      "text": "in the case of a compulsory acquisition which does not fall within paragraph (a) or (b) and which is deemed to be authorised following service of a notice by the owner requiring the purchase of their interest, a notice to treat is deemed to have been served;",
+      "line": 3075,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p15223",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/enacted#section-111-5"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p15223",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/2026-12-01#section-111-5"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/34",
+      "index": 1061,
+      "group": "context",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "6",
+          "b"
+        ],
+        "equal_words": true
+      },
+      "pinpoint": "s 111(5), replacement s 33D(6)(c) and (d)",
+      "pages": [
+        171
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/5/enacted",
+      "host": "section-111-5",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/3/enacted",
+      "ref": "p15243",
+      "label": "(b)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/34/pdfs/ukpga_20250034_en.pdf#page=171",
+      "text": "in the case of a compulsory acquisition which does not fall within paragraph (a) or (b) and which is deemed to be authorised following service of a notice by the owner requiring the purchase of their interest, a notice to treat is deemed to have been served;",
+      "line": 3075,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p15243",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/enacted#section-111-5"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p15243",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/2026-12-01#section-111-5"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/34",
+      "index": 1062,
+      "group": "wider",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "6",
+          "a"
+        ],
+        "equal_words": true
+      },
+      "pinpoint": "s 111(5), replacement s 33D(6)(c) and (d)",
+      "pages": [
+        171
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/5/enacted",
+      "host": "section-111-5",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/3/enacted",
+      "ref": "p15223",
+      "label": "(a)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/34/pdfs/ukpga_20250034_en.pdf#page=171",
+      "text": "in the case of a compulsory acquisition which does not fall within paragraph (a), (b) or (c) and which is to be authorised by a special enactment, the enactment is passed.",
+      "line": 3076,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p15223",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/enacted#section-111-5"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p15223",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/2026-12-01#section-111-5"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/34",
+      "index": 1063,
+      "group": "context",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "6",
+          "b"
+        ],
+        "equal_words": true
+      },
+      "pinpoint": "s 111(5), replacement s 33D(6)(c) and (d)",
+      "pages": [
+        171
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/5/enacted",
+      "host": "section-111-5",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/3/enacted",
+      "ref": "p15243",
+      "label": "(b)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/34/pdfs/ukpga_20250034_en.pdf#page=171",
+      "text": "in the case of a compulsory acquisition which does not fall within paragraph (a), (b) or (c) and which is to be authorised by a special enactment, the enactment is passed.",
+      "line": 3076,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p15243",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/enacted#section-111-5"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p15243",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/2026-12-01#section-111-5"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/34",
+      "index": 1064,
+      "group": "context",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "6",
+          "c"
+        ],
+        "equal_words": true
+      },
+      "pinpoint": "s 111(5), replacement s 33D(6)(c) and (d)",
+      "pages": [
+        171
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/5/enacted",
+      "host": "section-111-5",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/34/section/111/3/enacted",
+      "ref": "p15247",
+      "label": "(c)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/34/pdfs/ukpga_20250034_en.pdf#page=171",
+      "text": "in the case of a compulsory acquisition which does not fall within paragraph (a), (b) or (c) and which is to be authorised by a special enactment, the enactment is passed.",
+      "line": 3076,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p15247",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/enacted#section-111-5"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p15247",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/34/2026-12-01#section-111-5"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/36",
+      "index": 491,
+      "group": "wider",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p00916"
+      },
+      "pinpoint": "s 5(2), new s 27BY(8)(b)(i)",
+      "pages": [
+        44
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/5/2/enacted",
+      "host": "section-5-2",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/36/section/1/4/enacted",
+      "ref": "p00916",
+      "label": "(i)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/36/pdfs/ukpga_20250036_en.pdf#page=44",
+      "text": "section 27BA(5)(a) has effect as if for sub-paragraphs (i) and (ii) there were substituted—",
+      "line": 505,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p00916",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/enacted#section-5-2"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p00916",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/2026-12-01#section-5-2"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/36",
+      "index": 498,
+      "group": "wider",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p01720"
+      },
+      "pinpoint": "s 5(2), new s 27BY(8)(b)(ii)",
+      "pages": [
+        44
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/5/2/enacted",
+      "host": "section-5-2",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/36/section/1/4/enacted",
+      "ref": "p01720",
+      "label": "(a)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/36/pdfs/ukpga_20250036_en.pdf#page=44",
+      "text": "section 27BF(3) has effect as if for paragraphs (a) and (b) there were substituted—",
+      "line": 508,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p01720",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/enacted#section-5-2"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p01720",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/2026-12-01#section-5-2"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/36",
+      "index": 515,
+      "group": "wider",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p16403"
+      },
+      "pinpoint": "s 5(2), new s 27BY(8)(d)",
+      "pages": [
+        45
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/5/2/enacted",
+      "host": "section-5-2",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/36/schedule/1/enacted",
+      "ref": "p16403",
+      "label": "(a)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/36/pdfs/ukpga_20250036_en.pdf#page=45",
+      "text": "in relation to an agency worker and the work-finding agency with which the agency worker has a worker’s contract or an arrangement by virtue of which the agency worker is (or is to be) supplied to work for and under the supervision and direction of a hirer, paragraph 7(3) of Schedule A1 has effect as if for paragraphs (a) and (b) there were substituted—",
+      "line": 514,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p16403",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/enacted#section-5-2"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p16403",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/2026-12-01#section-5-2"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/36",
+      "index": 1370,
+      "group": "primary",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p00898"
+      },
+      "pinpoint": "Sch 1, new Sch A1 para 6(4)",
+      "pages": [
+        188
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/36/schedule/1/enacted",
+      "host": "schedule-1",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/36/section/1/4/enacted",
+      "ref": "p00898",
+      "label": "(4)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/36/pdfs/ukpga_20250036_en.pdf#page=188",
+      "text": "Where, by virtue of sub-paragraphs (2) and (3), a qualifying agency worker and a hirer are treated as entering into a worker’s contract on a day, and accordingly from that day the qualifying agency worker becomes a worker and the hirer becomes that worker’s employer, Chapter 2 of Part 2A applies in relation to that worker and that employer as if in section 27BA (employer’s duty to make a guaranteed hours offer) subsections (4)(a) and (5) (which provide for the initial reference period to be a reference period and define the initial reference period) were omitted.",
+      "line": 3169,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p00898",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/enacted#schedule-1"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p00898",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/2026-12-01#schedule-1"
+        }
+      }
+    },
+    {
+      "act": "ukpga/2025/36",
+      "index": 1929,
+      "group": "primary",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p18593"
+      },
+      "pinpoint": "Sch 2 para 15, new s 104BB(6)",
+      "pages": [
+        217
+      ],
+      "source": "https://www.legislation.gov.uk/ukpga/2025/36/schedule/2/paragraph/15/enacted",
+      "host": "schedule-2-paragraph-15",
+      "target": "https://www.legislation.gov.uk/ukpga/2025/36/schedule/2/paragraph/11/enacted",
+      "ref": "p18593",
+      "label": "(6)",
+      "pdf": "https://www.legislation.gov.uk/ukpga/2025/36/pdfs/ukpga_20250036_en.pdf#page=217",
+      "text": "“relevant person” means a person falling within subsection (6)(a) or (c) of section 47I.",
+      "line": 3620,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p18593",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/enacted#schedule-2-paragraph-15"
+        },
+        "2026-12-01": {
+          "status": "plain",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/2026-12-01#schedule-2-paragraph-15"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/2",
+      "index": 156,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "85G",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 16(2), new s 85G(2)",
+      "pages": [
+        31
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/2/section/16/2/enacted",
+      "host": "section-16-2",
+      "target": "https://www.legislation.gov.uk/asp/2025/2/section/16/1/enacted",
+      "ref": "section-16-1",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/2/pdfs/asp_20250002_en.pdf#page=31",
+      "text": "A person appointed under section 85A or 85B (or treated as being so appointed as a result of regulations made under section 85F) is not liable under subsection (1) where the person has—",
+      "line": 503,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-16-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/2/enacted#section-16-2"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-16-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/2/2026-12-01#section-16-2"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/10",
+      "index": 44,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "6B",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 16(2), new s 6B(2) and (3)",
+      "pages": [
+        23
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/10/section/16/2/enacted",
+      "host": "section-16-2",
+      "target": "https://www.legislation.gov.uk/asp/2025/10/section/42/1/enacted",
+      "ref": "section-42-1",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/10/pdfs/asp_20250010_en.pdf#page=23",
+      "text": "Regulations under subsection (1) may make different provision for different purposes and different areas (including different parts of the area of an education authority).",
+      "line": 324,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-42-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/10/enacted#section-16-2"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-42-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/10/2026-12-01#section-16-2"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/10",
+      "index": 45,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "6B",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 16(2), new s 6B(2) and (3)",
+      "pages": [
+        23
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/10/section/16/2/enacted",
+      "host": "section-16-2",
+      "target": "https://www.legislation.gov.uk/asp/2025/10/section/42/1/enacted",
+      "ref": "section-42-1",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/10/pdfs/asp_20250010_en.pdf#page=23",
+      "text": "In preparing regulations under subsection (1), the Scottish Ministers must consult—",
+      "line": 325,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-42-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/10/enacted#section-16-2"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-42-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/10/2026-12-01#section-16-2"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/12",
+      "index": 70,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "6A",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 33(2), new s 6A(3)",
+      "pages": [
+        28
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/12/section/33/2/enacted",
+      "host": "section-33-2",
+      "target": "https://www.legislation.gov.uk/asp/2025/12/section/33/1/enacted",
+      "ref": "section-33-1",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/12/pdfs/asp_20250012_en.pdf#page=28",
+      "text": "The prosecutor must inform the victim of the event mentioned in paragraph (a) or (b) of subsection (1)—",
+      "line": 341,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-33-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/12/enacted#section-33-2"
+        },
+        "2026-12-01": {
+          "status": "plain",
+          "source": "https://www.legislation.gov.uk/asp/2025/12/2026-12-01#section-33-2"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/12",
+      "index": 260,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": "p07471",
+        "path": [
+          "106A",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 104(2), new s 106A(2) and (5)",
+      "pages": [
+        85
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/12/section/104/2/enacted",
+      "host": "section-104-2",
+      "target": "https://www.legislation.gov.uk/asp/2025/12/section/104/1/enacted",
+      "ref": "section-104-1",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/12/pdfs/asp_20250012_en.pdf#page=85",
+      "text": "For the purposes of subsection (1), information relating to a person includes in particular—",
+      "line": 1474,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-104-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/12/enacted#section-104-2"
+        },
+        "2026-12-01": {
+          "status": "plain",
+          "source": "https://www.legislation.gov.uk/asp/2025/12/2026-12-01#section-104-2"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/12",
+      "index": 264,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": "p07471",
+        "path": [
+          "106A",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 104(2), new s 106A(2) and (5)",
+      "pages": [
+        85
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/12/section/104/2/enacted",
+      "host": "section-104-2",
+      "target": "https://www.legislation.gov.uk/asp/2025/12/section/104/1/enacted",
+      "ref": "section-104-1",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/12/pdfs/asp_20250012_en.pdf#page=85",
+      "text": "The offences referred to in subsection (1) are—",
+      "line": 1484,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-104-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/12/enacted#section-104-2"
+        },
+        "2026-12-01": {
+          "status": "plain",
+          "source": "https://www.legislation.gov.uk/asp/2025/12/2026-12-01#section-104-2"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/13",
+      "index": 198,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": "p02357",
+        "path": [
+          "17D",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 23(3), new s 17D(3)",
+      "pages": [
+        29
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/13/section/23/3/enacted",
+      "host": "section-23-3",
+      "target": "https://www.legislation.gov.uk/asp/2025/13/section/19/1/enacted",
+      "ref": "section-19-1",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/13/pdfs/asp_20250013_en.pdf#page=29",
+      "text": "A process referred to in subsection (1)(b) that is specified in regulations under subsection (1), in relation to a property, may, in particular, include—",
+      "line": 398,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-19-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/enacted#section-23-3"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-19-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/2026-12-01#section-23-3"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/13",
+      "index": 203,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": "p02357",
+        "path": [
+          "17D",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 23(3), new s 17D(3)(b), (4) and (5)",
+      "pages": [
+        30
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/13/section/23/3/enacted",
+      "host": "section-23-3",
+      "target": "https://www.legislation.gov.uk/asp/2025/13/section/19/1/enacted",
+      "ref": "section-19-1",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/13/pdfs/asp_20250013_en.pdf#page=30",
+      "text": "signification in a form specified in the regulations that the property is of a description referred to in subsection (1)(a), which may include the inclusion of the property in a register specified in the regulations.",
+      "line": 400,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-19-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/enacted#section-23-3"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-19-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/2026-12-01#section-23-3"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/13",
+      "index": 206,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": "p02357",
+        "path": [
+          "17D",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 23(3), new s 17D(3)(b), (4) and (5)",
+      "pages": [
+        30
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/13/section/23/3/enacted",
+      "host": "section-23-3",
+      "target": "https://www.legislation.gov.uk/asp/2025/13/section/19/1/enacted",
+      "ref": "section-19-1",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/13/pdfs/asp_20250013_en.pdf#page=30",
+      "text": "If regulations under subsection (1) provide that a person specified in the regulations is to approve that a property is of a description referred to in subsection (1)(a), the regulations may, in particular, make provision for or in connection with—",
+      "line": 401,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-19-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/enacted#section-23-3"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-19-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/2026-12-01#section-23-3"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/13",
+      "index": 208,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": "p02357",
+        "path": [
+          "17D",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 23(3), new s 17D(3)(b), (4) and (5)",
+      "pages": [
+        30
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/13/section/23/3/enacted",
+      "host": "section-23-3",
+      "target": "https://www.legislation.gov.uk/asp/2025/13/section/19/1/enacted",
+      "ref": "section-19-1",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/13/pdfs/asp_20250013_en.pdf#page=30",
+      "text": "If regulations under subsection (1) provide that confirmation that a property is of a description referred to in subsection (1)(a) is to be signified by the inclusion of the property in a register specified in the regulations, the regulations may, in particular, make provision for or in connection with—",
+      "line": 414,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-19-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/enacted#section-23-3"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-19-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/2026-12-01#section-23-3"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/13",
+      "index": 209,
+      "group": "ordinary",
+      "reading": "local",
+      "read_address": {
+        "id": "p02357",
+        "path": [
+          "17D",
+          "1"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 23(3), new s 17D(3)(b), (4) and (5)",
+      "pages": [
+        30
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/13/section/23/3/enacted",
+      "host": "section-23-3",
+      "target": "https://www.legislation.gov.uk/asp/2025/13/section/19/1/enacted",
+      "ref": "section-19-1",
+      "label": "subsection (1)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/13/pdfs/asp_20250013_en.pdf#page=30",
+      "text": "If regulations under subsection (1) provide that confirmation that a property is of a description referred to in subsection (1)(a) is to be signified by the inclusion of the property in a register specified in the regulations, the regulations may, in particular, make provision for or in connection with—",
+      "line": 414,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-19-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/enacted#section-23-3"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-19-1",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/2026-12-01#section-23-3"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/13",
+      "index": 461,
+      "group": "primary",
+      "reading": "local",
+      "read_address": {
+        "id": null,
+        "path": [
+          "51A",
+          "5"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 28(2), new s 51A(1) and (5)",
+      "pages": [
+        47
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/13/section/28/2/enacted",
+      "host": "section-28-2",
+      "target": "https://www.legislation.gov.uk/asp/2025/13/section/29/2/enacted",
+      "ref": "p04208",
+      "label": "subsection (5)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/13/pdfs/asp_20250013_en.pdf#page=47",
+      "text": "When specifying in an eviction order the day on which a tenancy is to end, the First-tier Tribunal must consider whether it would be reasonable in the circumstances to specify a day that has the effect of delaying the bringing of the tenancy to an end (but see subsection (5)).",
+      "line": 716,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p04208",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/enacted#section-28-2"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p04208",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/2026-12-01#section-28-2"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/13",
+      "index": 508,
+      "group": "context",
+      "reading": "recorded",
+      "read_address": {
+        "id": "p04700"
+      },
+      "pinpoint": "s 34(2)(e), new s 59(5)",
+      "pages": [
+        54
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/13/section/34/2/e/enacted",
+      "host": "section-34-2-e",
+      "target": "https://www.legislation.gov.uk/asp/2025/13/section/34/2/d/enacted",
+      "ref": "p04700",
+      "label": "paragraph (b)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/13/pdfs/asp_20250013_en.pdf#page=54",
+      "text": "The Scottish Ministers may by regulations modify the definition of “relevant sum” in subsection (4) so as to substitute a different amount for the one for the time being specified in paragraph (b) of the definition.",
+      "line": 849,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#p04700",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/enacted#section-34-2-e"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#p04700",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/2026-12-01#section-34-2-e"
+        }
+      }
+    },
+    {
+      "act": "asp/2025/13",
+      "index": 660,
+      "group": "ordinary",
+      "reading": "wrapper",
+      "read_address": {
+        "id": "p06411",
+        "path": [
+          "48A",
+          "3"
+        ],
+        "equal_words": false
+      },
+      "pinpoint": "s 44(3), new s 48A(1)(a)(ii)",
+      "pages": [
+        71
+      ],
+      "source": "https://www.legislation.gov.uk/asp/2025/13/section/44/3/enacted",
+      "host": "section-44-3",
+      "target": "https://www.legislation.gov.uk/asp/2025/13/section/44/3/enacted",
+      "ref": "section-44-3",
+      "label": "subsection (3)",
+      "pdf": "https://www.legislation.gov.uk/asp/2025/13/pdfs/asp_20250013_en.pdf#page=71",
+      "text": "that fulfils the requirements described in subsection (3), and",
+      "line": 1184,
+      "links": {
+        "enacted": {
+          "status": "same",
+          "href": "#section-44-3",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/enacted#section-44-3"
+        },
+        "2026-12-01": {
+          "status": "same",
+          "href": "#section-44-3",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/2026-12-01#section-44-3"
+        }
+      }
+    }
+  ]
+}

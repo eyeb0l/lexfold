@@ -1,0 +1,170 @@
+{
+  "scripts-CentralConfig.js": {
+    "file": "scripts-CentralConfig.js.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:40:28+00:00",
+    "sha256": "9c85bc64cf2997454dd929ddd5c13c91b50414c23ee5834e48a4c49d056720f5",
+    "url": "https://www.legislation.gov.uk/scripts/CentralConfig.js"
+  },
+  "scripts-SidebarScroll.js": {
+    "file": "scripts-SidebarScroll.js.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:40:33+00:00",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "url": "https://www.legislation.gov.uk/scripts/SidebarScroll.js"
+  },
+  "scripts-StickyElements.js": {
+    "file": "scripts-StickyElements.js.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:40:38+00:00",
+    "sha256": "d6e31ba6572fc23e2d22ddf14a2eb158f11b2851adbd7f2d2f55703c921b39b1",
+    "url": "https://www.legislation.gov.uk/scripts/StickyElements.js"
+  },
+  "scripts-chrome.js": {
+    "file": "scripts-chrome.js.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:40:44+00:00",
+    "sha256": "713135d55289d5e414c639a654e36debe2ac5e931868ebd05b314517b0a2d9a5",
+    "url": "https://www.legislation.gov.uk/scripts/chrome.js"
+  },
+  "scripts-cookie-directive.js": {
+    "file": "scripts-cookie-directive.js.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:40:49+00:00",
+    "sha256": "efca8ea22b6e2d5f90e90ce23e996c3f3f5a9033220511c572a100471d0cc2ba",
+    "url": "https://www.legislation.gov.uk/scripts/cookie-directive.js"
+  },
+  "scripts-jquery-4.0.0.min.js": {
+    "file": "scripts-jquery-4.0.0.min.js.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:40:54+00:00",
+    "sha256": "39a546ea9ad97f8bfaf5d3e0e8f8556adb415e470e59007ada9759dce472adaa",
+    "url": "https://www.legislation.gov.uk/scripts/jquery-4.0.0.min.js"
+  },
+  "scripts-jquery-cookie-directive-jquery-cookie-functions.js": {
+    "file": "scripts-jquery-cookie-directive-jquery-cookie-functions.js.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:40:59+00:00",
+    "sha256": "95cc4f1d8db15a795277860f24af9fda7553d0be29aa07a610b66458ae9d48fc",
+    "url": "https://www.legislation.gov.uk/scripts/jquery-cookie-directive/jquery-cookie-functions.js"
+  },
+  "scripts-jquery-cookie-directive-jquery.cookie.js": {
+    "file": "scripts-jquery-cookie-directive-jquery.cookie.js.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:41:04+00:00",
+    "sha256": "cb3774beccc68c8b42efd8cce15881732b2b2ef036295a4d4af6b7e85aec751b",
+    "url": "https://www.legislation.gov.uk/scripts/jquery-cookie-directive/jquery.cookie.js"
+  },
+  "scripts-jquery-ui-1.14.2.custom.min.js": {
+    "file": "scripts-jquery-ui-1.14.2.custom.min.js.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:41:09+00:00",
+    "sha256": "9cb4df086c870df4b487525fe6298623f71973001171cde2ad8a0c889419dd16",
+    "url": "https://www.legislation.gov.uk/scripts/jquery-ui-1.14.2.custom.min.js"
+  },
+  "scripts-libs-scrollmagic-ScrollMagic.min.js": {
+    "file": "scripts-libs-scrollmagic-ScrollMagic.min.js.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:41:14+00:00",
+    "sha256": "042929c15e68dda73d182fda168e3f960af3c111ef50d25a69c0b8d9865290ac",
+    "url": "https://www.legislation.gov.uk/scripts/libs/scrollmagic/ScrollMagic.min.js"
+  },
+  "scripts-survey-survey.js": {
+    "file": "scripts-survey-survey.js.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:41:20+00:00",
+    "sha256": "743b058d6ac8b6e9943a20ad78b054cf71dade1719bcea9cfc725746743a5b21",
+    "url": "https://www.legislation.gov.uk/scripts/survey/survey.js"
+  },
+  "scripts-view-scrollbar.js": {
+    "file": "scripts-view-scrollbar.js.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:41:25+00:00",
+    "sha256": "947c867a436f4c9736f19ee3244e9aafbc20d1bc36f2357a9927cf1d005cf225",
+    "url": "https://www.legislation.gov.uk/scripts/view/scrollbar.js"
+  },
+  "styles-NIlegislation.css": {
+    "file": "styles-NIlegislation.css.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:41:30+00:00",
+    "sha256": "fbe38a16735623cb7f79881c0645c02a233a046ac1c264457e0a204dae209f92",
+    "url": "https://www.legislation.gov.uk/styles/NIlegislation.css"
+  },
+  "styles-SPOlegislation.css": {
+    "file": "styles-SPOlegislation.css.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:41:35+00:00",
+    "sha256": "5156c3df3ceeb1e820d0adc105a5a589e8c07feeec93a28e1b50703f80c4ae5b",
+    "url": "https://www.legislation.gov.uk/styles/SPOlegislation.css"
+  },
+  "styles-SPOprimarylegislation.css": {
+    "file": "styles-SPOprimarylegislation.css.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:41:40+00:00",
+    "sha256": "0cc80af1729b45c6b24d50c05dfe9d5cbb4a4a6ded2e76976524398b40b93128",
+    "url": "https://www.legislation.gov.uk/styles/SPOprimarylegislation.css"
+  },
+  "styles-buy-now.css": {
+    "file": "styles-buy-now.css.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:41:45+00:00",
+    "sha256": "f8488f2c0e8acc5d32eb58e07e8dd89d054381e080a93206c171db403d8290c7",
+    "url": "https://www.legislation.gov.uk/styles/buy-now.css"
+  },
+  "styles-legislation.css": {
+    "file": "styles-legislation.css.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:41:50+00:00",
+    "sha256": "f510f14a7c130e03fa125a29d7cf1b127301189bb25aa0d0646b21251ce9e328",
+    "url": "https://www.legislation.gov.uk/styles/legislation.css"
+  },
+  "styles-legislationOverwrites.css": {
+    "file": "styles-legislationOverwrites.css.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:41:55+00:00",
+    "sha256": "750e3c27c2c33d7998a26ef43c12258d3fc4bcfdd45a1b31bfdecdab6acec809",
+    "url": "https://www.legislation.gov.uk/styles/legislationOverwrites.css"
+  },
+  "styles-primarylegislation.css": {
+    "file": "styles-primarylegislation.css.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:42:00+00:00",
+    "sha256": "7ff5b8a57f11ee5dc254c24371c639ac7938ff843ffeeb7705479e3b3f9f2a23",
+    "url": "https://www.legislation.gov.uk/styles/primarylegislation.css"
+  },
+  "styles-screen.css": {
+    "file": "styles-screen.css.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:42:06+00:00",
+    "sha256": "2c3635096850f9348d5bb2771dc6f80380a840173d731378d8f8cc6b8c9a53bf",
+    "url": "https://www.legislation.gov.uk/styles/screen.css"
+  },
+  "styles-secondarylegislation.css": {
+    "file": "styles-secondarylegislation.css.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:42:11+00:00",
+    "sha256": "60a4d9c4e46acedd79577e405d4a8f5e46753a6cd03a98c26a1081796ecce511",
+    "url": "https://www.legislation.gov.uk/styles/secondarylegislation.css"
+  },
+  "styles-survey-survey.css": {
+    "file": "styles-survey-survey.css.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:42:16+00:00",
+    "sha256": "0ad64376ccfc6c52cc6fa42dadd699326413abf970a243f70de8efe418630100",
+    "url": "https://www.legislation.gov.uk/styles/survey/survey.css"
+  },
+  "styles-view-changesOverTime.css": {
+    "file": "styles-view-changesOverTime.css.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:42:21+00:00",
+    "sha256": "27941ca4e009fa59fbd9d47f24d1c813a84dfe9f4ae09ee9dc4d06207673689c",
+    "url": "https://www.legislation.gov.uk/styles/view/changesOverTime.css"
+  },
+  "styles-website.css": {
+    "file": "styles-website.css.gz",
+    "http": 200,
+    "observed": "2026-12-13T06:42:26+00:00",
+    "sha256": "373b0ac5abcbdc9d3a2956995d646dcc3d5ab5c61fd4494c4117a79df46947ac",
+    "url": "https://www.legislation.gov.uk/styles/website.css"
+  }
+}

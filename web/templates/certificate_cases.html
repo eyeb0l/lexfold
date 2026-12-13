@@ -1,0 +1,33 @@
+<figure class="filing" id="other-certificates" data-choice="example">
+  <figcaption>Eighteen certificate histories</figcaption>
+  <label class="history-select" hidden>Example
+    <select>
+      {% for label, group in data %}
+      <optgroup label="{{ label }}">
+        {% for r in group %}<option value="{{ r.id }}">{{ r.title }}</option>{% endfor %}
+      </optgroup>
+      {% endfor %}
+    </select>
+  </label>
+  <p class="sr" role="status"></p>
+  {% for label, group in data %}
+    {% for r in group %}
+    <details class="certificate-case" data-option="{{ r.id }}"{% if r.id=='expiry-transition' %} open{% endif %}>
+      <summary>{{ r.title }}</summary>
+      <div>
+        <p class="filing-rule">{{ r.stage }} · {{ r.rule }}</p>
+        <p class="filing-verdict">{{ r.verdict }}</p>
+        <p class="filing-why">{{ r.note }}</p>
+        <dl>
+          <div><dt>Period</dt><dd>{{ r.start|date }} to {{ r.end|date }}</dd></div>
+          <div><dt>{{ r.certificate|capitalize }} effective</dt><dd>{{ r.effective|date }}</dd></div>
+          {% if r.on %}<div><dt>{{ r.action }}</dt><dd>{{ r.on|date }}{% if r.direction %}, earlier effect preserved{% endif %}</dd></div>{% endif %}
+          <div><dt>Filed</dt><dd>{{ r.filed|date }}, {{ 'with' if r.accompanies else 'without' }} certificate</dd></div>
+          <div><dt>At filing</dt><dd>{{ 'Initially passes' if r.expect.provisional else 'Fails' }}</dd></div>
+          {% if r.completion %}<div><dt>Completion test</dt><dd>{{ {'open':'Still open','met':'Assumed met','failed':'Assumed failed'}[r.completion] }}</dd></div>{% endif %}
+        </dl>
+      </div>
+    </details>
+    {% endfor %}
+  {% endfor %}
+</figure>

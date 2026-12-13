@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Check the exact boundary of two illustrative rules against different interpretations and inspect the claims proved in Lean.">
+  <meta name="theme-color" content="#fafaf6">
+  <title>Test the rules — Lexfold</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/evidence.css"><script defer src="assets/rules.js"></script>  <script defer src="assets/lookup.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="sprite">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.25"/><path d="m16 16 5.1 5.1"/></symbol>
+    <symbol id="i-east" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-west" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+    <symbol id="i-leave" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v14M6 10l6 6 6-6M3 17v4h18v-4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M1.5 4c4-1 7-.25 10.5 2 3.5-2.25 6.5-3 10.5-2v15C18.5 18 15 18.75 12 21 9 18.75 5.5 18 1.5 19zM12 6v15"/></symbol>
+    <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5m-.5 7h.5M3 19h.5"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5zM9 11h6m-6 5h6M14 2v5h5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="7" width="12" height="14" rx="1.5"/><path d="M16 7V3H4v14h4"/></symbol>
+    <symbol id="i-tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-top" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+  </defs>
+</svg>
+<header class="masthead" id="top">
+  <div class="wrap mast">
+    <a class="brand" href="index.html" aria-label="Lexfold home"><img src="assets/mark.svg" width="40" height="40" alt="">Lexfold</a>
+    <nav id="main-nav" aria-label="Main">
+      <a href="report.html" aria-current="location">Research</a>
+      <a href="areas.html">Areas of law</a>
+      <a href="catalogue.html">Proposals</a>
+      <a href="drafts.html">Drafts</a>
+      <a href="atlas.html">Atlas</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <div class="utility">
+      <a class="search-link" href="search.html" aria-label="Search Lexfold" ><svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-search"/></svg> <span>Search</span></a>
+      <button hidden class="menu-toggle" aria-controls="main-nav" aria-expanded="false"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span>Menu</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+<nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="report.html">Research</a><span aria-hidden="true">/</span><a href="formal.html">A penny and a day</a></nav><div class="page-head"><h1>Test the rules</h1><p class="standfirst">Try a worked example, then change one figure. These exercises isolate the arithmetic after the legal facts have been settled.</p></div>
+
+<div class="reading-grid">
+  <aside class="rail">
+  <nav aria-label="Two rules" class="contents">
+    <h2><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-list"/></svg> Two rules</h2>
+    <ol>
+<li><a href="#tax">Payments on account</a></li><li><a href="#repair">A failed repair</a></li><li><a href="#proofs">What was checked</a></li>    </ol>
+  </nav>
+<div class="other-links"><a href="formal.html">Read the study <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a><a href="downloads/formal.json">Get the results <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a></div></aside>
+
+  <div class="workbook">
+    <section id="tax" class="tool-section">
+      <h2>Which figure has to reach £1,000?</h2>
+      <p>The two inputs are settled, non-negative whole-penny amounts under section 59A. This checks the ordinary income tax thresholds only. It does not calculate the inputs, a bill, a reduction claim or an amount collectible.</p>
+      <form class="experiment" data-rule="tax" hidden novalidate>
+        <label>Worked example
+          <select name="example">
+<option value="0" data-inputs="{&#34;assessed&#34;: 500000, &#34;deducted&#34;: 400000}" data-reason="The £1,000 excess is exactly one fifth of £5,000. Both minima include equality.">Exactly on both boundaries</option><option value="1" data-inputs="{&#34;assessed&#34;: 500001, &#34;deducted&#34;: 400001}" data-reason="The excess stays at £1,000. Five times that amount falls a penny short of the assessment.">A penny on both figures</option><option value="2" data-inputs="{&#34;assessed&#34;: 200000, &#34;deducted&#34;: 150000}" data-reason="A quarter remains, but the £500 excess fails the cash test. Using the £2,000 assessment for that test reverses the answer.">The wrong amount</option><option value="3" data-inputs="{&#34;assessed&#34;: 499995, &#34;deducted&#34;: 399996}" data-reason="The £999.99 excess meets one fifth exactly and still misses the cash threshold.">Last possible gross-amount error</option><option value="4" data-inputs="{&#34;assessed&#34;: 499996, &#34;deducted&#34;: 399997}" data-reason="Even £999.99 now fails the fraction. Every whole-penny excess that meets one fifth also meets the cash test.">A penny beyond that limit</option><option value="5" data-inputs="{&#34;assessed&#34;: 600000, &#34;deducted&#34;: 500000}" data-reason="£1,000 falls below £1,200. The workbook formula stops here. Its label, read literally, asks only whether the two numbers are equal.">The label fails in reverse</option><option value="6" data-inputs="{&#34;assessed&#34;: 100000, &#34;deducted&#34;: 0}" data-reason="The whole assessment remains outstanding. The cash threshold is met exactly.">Cash minimum with no deduction</option><option value="7" data-inputs="{&#34;assessed&#34;: 0, &#34;deducted&#34;: 0}" data-reason="There is no positive excess. No division by a zero assessment is needed.">No positive excess</option>            <option value="custom">Your own figures</option>
+          </select>
+        </label>
+        <div class="inputs">
+          <label>Tax assessed (£)<input inputmode="decimal" name="assessed" autocomplete="off"></label>
+          <label>Deducted at source (£)<input inputmode="decimal" name="deducted" autocomplete="off"></label>
+        </div>
+        <div role="status" aria-live="polite" aria-atomic="true" class="answer">
+          <h3 data-result></h3><p data-reason></p>
+          <dl class="workings"></dl>
+        </div>
+        <details class="rivals">
+          <summary>What if the wording is read differently?</summary>
+          <p>We hold both inputs fixed and compare four readings. A tick means only that this reading allows the calculation to continue.</p>
+          <dl></dl>
+          <a href="formal.html#the-instruction-and-the-formula">Inspect the workbook cells</a>
+        </details>
+        <button type="reset" class="reset-link">Restore the first example</button>
+      </form>
+      <details class="example-list">
+        <summary>All 8 worked examples</summary>
+        <ol>
+          <li><strong>Exactly on both boundaries</strong>
+<p>Assessed £5,000.00 · Deducted £4,000.00</p>
+            <p><b>Both thresholds met.</b> The £1,000 excess is exactly one fifth of £5,000. Both minima include equality.</p>
+          </li>
+          <li><strong>A penny on both figures</strong>
+<p>Assessed £5,000.01 · Deducted £4,000.01</p>
+            <p><b>Thresholds not met.</b> The excess stays at £1,000. Five times that amount falls a penny short of the assessment.</p>
+          </li>
+          <li><strong>The wrong amount</strong>
+<p>Assessed £2,000.00 · Deducted £1,500.00</p>
+            <p><b>Thresholds not met.</b> A quarter remains, but the £500 excess fails the cash test. Using the £2,000 assessment for that test reverses the answer.</p>
+          </li>
+          <li><strong>Last possible gross-amount error</strong>
+<p>Assessed £4,999.95 · Deducted £3,999.96</p>
+            <p><b>Thresholds not met.</b> The £999.99 excess meets one fifth exactly and still misses the cash threshold.</p>
+          </li>
+          <li><strong>A penny beyond that limit</strong>
+<p>Assessed £4,999.96 · Deducted £3,999.97</p>
+            <p><b>Thresholds not met.</b> Even £999.99 now fails the fraction. Every whole-penny excess that meets one fifth also meets the cash test.</p>
+          </li>
+          <li><strong>The label fails in reverse</strong>
+<p>Assessed £6,000.00 · Deducted £5,000.00</p>
+            <p><b>Thresholds not met.</b> £1,000 falls below £1,200. The workbook formula stops here. Its label, read literally, asks only whether the two numbers are equal.</p>
+          </li>
+          <li><strong>Cash minimum with no deduction</strong>
+<p>Assessed £1,000.00 · Deducted £0.00</p>
+            <p><b>Both thresholds met.</b> The whole assessment remains outstanding. The cash threshold is met exactly.</p>
+          </li>
+          <li><strong>No positive excess</strong>
+<p>Assessed £0.00 · Deducted £0.00</p>
+            <p><b>Thresholds not met.</b> There is no positive excess. No division by a zero assessment is needed.</p>
+          </li>
+        </ol>
+      </details>
+      <details>
+        <summary>Words behind the rule</summary>
+        <dl class="proof-list">          <dt><a href="https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01#section-59A-1-c">Taxes Management Act 1970, s 59A(1)(c) <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“the amount of the excess (the relevant amount) is not less than”</dd>
+          <dt><a href="https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01#section-59A-1-d">Taxes Management Act 1970, s 59A(1)(d) <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“is not less than such proportion”</dd>
+          <dt><a href="https://www.legislation.gov.uk/uksi/1996/1654/made#regulation-3">SI 1996/1654, reg 3 as made <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“the amount of £500”</dd>
+          <dt><a href="https://www.legislation.gov.uk/uksi/1996/1654/made#regulation-4">SI 1996/1654, reg 4 as made <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“the proportion of one to four”</dd>
+          <dt><a href="https://www.legislation.gov.uk/uksi/1997/2491/made#regulation-2">SI 1997/2491, reg 2 <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“for the word “four” there shall be substituted the word “five””</dd>
+          <dt><a href="https://www.legislation.gov.uk/uksi/2008/838/made#regulation-2">SI 2008/838, reg 2 <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“for “£500” substitute “£1,000””</dd>
+          <dt><a href="https://www.legislation.gov.uk/uksi/2008/838/made#regulation-2">SI 2008/838, reg 2, parenthesis <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“prescribes the assessed amount”</dd>
+          <dt><a href="https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam121490">HMRC, SAM121490 <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“80 per cent or more”</dd>
+          <dt><a href="https://www.gov.uk/hmrc-internal-manuals/self-assessment-legal-framework/salf303">HMRC, SALF303 <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“more than 80%”</dd>
+          <dt><a href="https://www.gov.uk/government/publications/self-assessment-technical-specifications-2025-for-individual-returns">HMRC test workbook 2.4.1, POAs (c13), E63 <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“if box c13.13 minus c13.11 = 0”</dd>
+          <dt><a href="https://www.gov.uk/government/publications/self-assessment-technical-specifications-2025-for-individual-returns">HMRC test workbook 2.4.1, POAs (c13), E64 <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“c13.16 = 0”</dd>
+          <dt><a href="https://www.gov.uk/government/publications/self-assessment-technical-specifications-2025-for-individual-returns">HMRC test workbook 2.4.1, POAs (c13), I71 <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“IF(I51&gt;I42,0,IF(claim_to_reduce,MIN(I58,I61),I61))”</dd>
+          <dt><a href="https://www.gov.uk/government/publications/self-assessment-technical-specifications-2025-for-individual-returns">HMRC Stage 13 for 2024–25, c13.16 <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“If c13.11 &lt; c13.13 set c13.16 to zero”</dd>
+          <dt><a href="https://www.gov.uk/government/publications/self-assessment-technical-specifications-2026-for-individual-returns">HMRC Stage 13 for 2025–26, c13.16 <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“If c13.11 &lt; c13.13 set c13.16 to zero”</dd>
+          <dt><a href="https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/enacted#schedule-10-paragraph-9-6">Finance Act 2025, Sch 10 para 9(6), later law <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“does not apply in relation to amounts of TRF charge”</dd>
+</dl>
+      </details>
+      <details>
+        <summary>10 propositions checked in Lean</summary>
+        <p>Two plausible misreadings require different tests. The gross-amount shortcut can fail up to £4,999.95 assessed. Excluding exact 80% deductions can first fail at £5,000.</p>
+        <ol class="proof-list">
+          <li id="tax-restatement"><p>On whole-penny inputs, the statutory comparison agrees with taking the larger of £1,000 and one fifth of the assessment rounded up to a penny.</p>
+          <code>theorem restatement (a d : Nat) : source a d = draft a d</code><small>Tax.restatement · Claims.lean, line 7</small></li>
+          <li id="tax-deductiontest"><p>The threshold is met exactly when the excess reaches £1,000 and deductions do not exceed four fifths of the assessment.</p>
+          <code>theorem deductionTest (a d : Nat) : source a d = true ↔ d + 100000 ≤ a ∧ 5 * d ≤ 4 * a</code><small>Tax.deductionTest · Claims.lean, line 11</small></li>
+          <li id="tax-equalitygap"><p>Excluding exact 80% deductions changes the answer precisely at that equality when the assessment is at least £5,000.</p>
+          <code>theorem equalityGap (a d : Nat) : source a d ≠ excludeEquality a d ↔ 500000 ≤ a ∧ 5 * d = 4 * a</code><small>Tax.equalityGap · Claims.lean, line 16</small></li>
+          <li id="tax-equalitygrid"><p>A whole-penny deduction can expose that exclusion precisely for assessments of £5,000 or more divisible by five pence.</p>
+          <code>theorem equalityGrid (a : Nat) : (∃ d, source a d ≠ excludeEquality a d) ↔ 500000 ≤ a ∧ a % 5 = 0</code><small>Tax.equalityGrid · Claims.lean, line 21</small></li>
+          <li id="tax-grossgap"><p>Testing the gross assessment instead changes the answer exactly when it reaches £1,000, the excess does not, and the proportion still qualifies.</p>
+          <code>theorem grossGap (a d : Nat) : source a d ≠ grossTest a d ↔ 100000 ≤ a ∧ a &lt; d + 100000 ∧ 5 * d ≤ 4 * a</code><small>Tax.grossGap · Claims.lean, line 30</small></li>
+          <li id="tax-grossband"><p>Some deduction exposes the gross-amount shortcut exactly for assessments from £1,000 to £4,999.95 inclusive.</p>
+          <code>theorem grossBand (a : Nat) : (∃ d, source a d ≠ grossTest a d) ↔ 100000 ≤ a ∧ a ≤ 499995</code><small>Tax.grossBand · Claims.lean, line 36</small></li>
+          <li id="tax-separatetests"><p>Even varying the deduction cannot expose both of those errors at a single assessment.</p>
+          <code>theorem separateTests (a : Nat) : (∃ d, source a d ≠ excludeEquality a d) → ∀ d, source a d = grossTest a d</code><small>Tax.separateTests · Claims.lean, line 45</small></li>
+          <li id="tax-stagecomparison"><p>With the two Stage 13 inputs set to the excess and assessment, its exact-arithmetic branch agrees with the statutory comparison.</p>
+          <code>theorem stageComparison (a d : Nat) : stage13 (a - d) a = source a d</code><small>Tax.stageComparison · Claims.lean, line 54</small></li>
+          <li id="tax-labelgap"><p>After the cash minimum is met, the workbook label read literally differs from its formula exactly when the balance is at most one fifth of the total.</p>
+          <code>theorem labelGap (b a : Nat) : stage13 b a ≠ worksheetLabel b a ↔ 100000 ≤ b ∧ 5 * b ≤ a</code><small>Tax.labelGap · Claims.lean, line 62</small></li>
+          <li id="tax-removecharge"><p>If a separate charge enters both amounts additively and is removed from both before comparison, the original result is restored.</p>
+          <code>theorem removeCharge (a d x : Nat) : stage13 (a + x - d - x) (a + x - x) = source a d</code><small>Tax.removeCharge · Claims.lean, line 70</small></li>
+        </ol>
+      </details>
+      <details>
+        <summary>6 errors the proofs caught</summary>
+        <p>Each change below breaks a claim. The example shows a concrete difference in the answer. Money in the code is in pence.</p>
+        <dl class="proof-list">          <dt>Use the original £500 cash amount</dt><dd><code>Tax.source 200000 150000</code><br>From <code>false</code> to <code>true</code>. Caught by <a href="#tax-restatement">Tax.restatement</a>.</dd>
+          <dt>Keep the original one-quarter proportion</dt><dd><code>Tax.source 500000 400000</code><br>From <code>true</code> to <code>false</code>. Caught by <a href="#tax-restatement">Tax.restatement</a>.</dd>
+          <dt>Require more than £1,000</dt><dd><code>Tax.source 100000 0</code><br>From <code>true</code> to <code>false</code>. Caught by <a href="#tax-deductiontest">Tax.deductionTest</a>.</dd>
+          <dt>Round one fifth down to a whole penny</dt><dd><code>Tax.draft 500001 400001</code><br>From <code>false</code> to <code>true</code>. Caught by <a href="#tax-restatement">Tax.restatement</a>.</dd>
+          <dt>Set Stage 13 to zero at equality</dt><dd><code>Tax.stage13 100000 500000</code><br>From <code>true</code> to <code>false</code>. Caught by <a href="#tax-stagecomparison">Tax.stageComparison</a>.</dd>
+          <dt>Quietly replace the literal label with the formula</dt><dd><code>Tax.worksheetLabel 100000 500000</code><br>From <code>false</code> to <code>true</code>. Caught by <a href="#tax-labelgap">Tax.labelGap</a>.</dd>
+</dl>
+      </details>
+      <div class="subnav"><a href="TX-D1.html">Read draft TX-D1 <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a><a href="#repair">Try the repair period <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a></div>
+    </section>
+    <section id="repair" class="tool-section">
+      <h2>How much time remains after a failed repair?</h2>
+      <p>Day 1 is the first running day. Assume one qualifying request or agreement in a period of 1 to 30 days. If goods arrive in response, they still do not conform. The model cannot decide whether a right exists, has been exercised or may be exercised now.</p>
+      <form class="experiment" data-rule="repair" hidden novalidate>
+        <label>Worked example
+          <select name="example">
+<option value="0" data-inputs="{&#34;limit&#34;: 30, &#34;receipt&#34;: 3, &#34;request&#34;: 1}" data-reason="No day has yet run. All 30 remain after receipt. Giving just seven would lose 23 days.">Request on the first day</option><option value="1" data-inputs="{&#34;limit&#34;: 30, &#34;receipt&#34;: 5, &#34;request&#34;: 3}" data-reason="Days 3, 4 and 5 all count towards the pause. The original limit moves to day 33, well beyond day 12.">A short wait early on</option><option value="2" data-inputs="{&#34;limit&#34;: 30, &#34;receipt&#34;: 39, &#34;request&#34;: 25}" data-reason="A watch comes back two weeks after the request. Six unused days remain, so the seven-day minimum decides the result.">The watch in the business guide</option><option value="3" data-inputs="{&#34;limit&#34;: 30, &#34;receipt&#34;: 39, &#34;request&#34;: 23}" data-reason="Keep receipt on day 39 but move the request to day 23. Eight days remain. A fixed seven-day answer now loses a day.">Two days earlier</option><option value="4" data-inputs="{&#34;limit&#34;: 30, &#34;receipt&#34;: 24, &#34;request&#34;: 24}" data-reason="Even a same-day response pauses the clock for one day. Both routes end on day 31.">Same-day tie</option><option value="5" data-inputs="{&#34;limit&#34;: 30, &#34;receipt&#34;: 32, &#34;request&#34;: 29}" data-reason="The four-day pause extends the original limit to day 34. The seven days after receipt run to day 39.">A late request</option><option value="6" data-inputs="{&#34;limit&#34;: 5, &#34;receipt&#34;: 5, &#34;request&#34;: 4}" data-reason="Assume a five-day perishable-goods period. The minimum runs to day 12, beyond the extended end on day 7.">A shorter original period</option><option value="7" data-inputs="{&#34;limit&#34;: 30, &#34;receipt&#34;: null, &#34;request&#34;: 5}" data-reason="The end of the wait is unknown. Section 23 may matter before the goods come back.">Nothing received yet</option><option value="8" data-inputs="{&#34;limit&#34;: 30, &#34;receipt&#34;: 4, &#34;request&#34;: 5}" data-reason="A response cannot precede its request. The dates need checking before any result can be given.">An impossible sequence</option>            <option value="custom">Your own figures</option>
+          </select>
+        </label>
+        <div class="inputs">
+          <label>Original period (days)<input inputmode="numeric" name="limit" autocomplete="off"></label>
+          <label>Day of request<input inputmode="numeric" name="request" autocomplete="off"></label>
+          <label>Day of receipt<input inputmode="numeric" name="receipt" autocomplete="off" aria-describedby="waiting"></label>
+        </div>
+<p class="small" id="waiting">Leave the day of receipt blank if the goods have yet to arrive.</p>        <div role="status" aria-live="polite" aria-atomic="true" class="answer">
+          <h3 data-result></h3><p data-reason></p>
+          <dl class="workings"></dl>
+        </div>
+        <button type="reset" class="reset-link">Restore the first example</button>
+      </form>
+      <details class="example-list">
+        <summary>All 9 worked examples</summary>
+        <ol>
+          <li><strong>Request on the first day</strong>
+<p>Period of 30 days · Request on day 1 · Receipt on day 3</p>            <p><b>Day 33.</b> No day has yet run. All 30 remain after receipt. Giving just seven would lose 23 days.</p>
+          </li>
+          <li><strong>A short wait early on</strong>
+<p>Period of 30 days · Request on day 3 · Receipt on day 5</p>            <p><b>Day 33.</b> Days 3, 4 and 5 all count towards the pause. The original limit moves to day 33, well beyond day 12.</p>
+          </li>
+          <li><strong>The watch in the business guide</strong>
+<p>Period of 30 days · Request on day 25 · Receipt on day 39</p>            <p><b>Day 46.</b> A watch comes back two weeks after the request. Six unused days remain, so the seven-day minimum decides the result.</p>
+          </li>
+          <li><strong>Two days earlier</strong>
+<p>Period of 30 days · Request on day 23 · Receipt on day 39</p>            <p><b>Day 47.</b> Keep receipt on day 39 but move the request to day 23. Eight days remain. A fixed seven-day answer now loses a day.</p>
+          </li>
+          <li><strong>Same-day tie</strong>
+<p>Period of 30 days · Request on day 24 · Receipt on day 24</p>            <p><b>Day 31.</b> Even a same-day response pauses the clock for one day. Both routes end on day 31.</p>
+          </li>
+          <li><strong>A late request</strong>
+<p>Period of 30 days · Request on day 29 · Receipt on day 32</p>            <p><b>Day 39.</b> The four-day pause extends the original limit to day 34. The seven days after receipt run to day 39.</p>
+          </li>
+          <li><strong>A shorter original period</strong>
+<p>Period of 5 days · Request on day 4 · Receipt on day 5</p>            <p><b>Day 12.</b> Assume a five-day perishable-goods period. The minimum runs to day 12, beyond the extended end on day 7.</p>
+          </li>
+          <li><strong>Nothing received yet</strong>
+<p>Period of 30 days · Request on day 5 · No receipt</p>            <p><b>Waiting for receipt.</b> The end of the wait is unknown. Section 23 may matter before the goods come back.</p>
+          </li>
+          <li><strong>An impossible sequence</strong>
+<p>Period of 30 days · Request on day 5 · Receipt on day 4</p>            <p><b>Outside the model.</b> A response cannot precede its request. The dates need checking before any result can be given.</p>
+          </li>
+        </ol>
+      </details>
+      <details>
+        <summary>Words behind the rule</summary>
+        <dl class="proof-list">          <dt><a href="https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01#section-22-6">Consumer Rights Act 2015, s 22(6) <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“stops running”</dd>
+          <dt><a href="https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01#section-22-7-a">Consumer Rights Act 2015, s 22(7)(a) <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“7 days after the waiting period ends”</dd>
+          <dt><a href="https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01#section-22-7-b">Consumer Rights Act 2015, s 22(7)(b) <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“extended by the waiting period”</dd>
+          <dt><a href="https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01#section-22-8-a">Consumer Rights Act 2015, s 22(8)(a) <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“begins with the day”</dd>
+          <dt><a href="https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01#section-22-8-b">Consumer Rights Act 2015, s 22(8)(b) <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“ends with the day”</dd>
+          <dt><a href="https://www.legislation.gov.uk/ukpga/2015/15/section/19/2025-01-01#section-19-3-a">Consumer Rights Act 2015, s 19(3)(a) <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“the short-term right to reject”</dd>
+          <dt><a href="https://www.legislation.gov.uk/ukpga/2015/15/section/20/2025-01-01#section-20-6">Consumer Rights Act 2015, s 20(6) <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“clear enough to be understood by the trader”</dd>
+          <dt><a href="https://www.legislation.gov.uk/ukpga/2015/15/section/23/2025-01-01#section-23-6">Consumer Rights Act 2015, s 23(6) <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“unless giving the trader that time would cause significant inconvenience”</dd>
+          <dt><a href="https://www.legislation.gov.uk/uksi/2015/1630/made#article-6-1-a">SI 2015/1630, art 6(1)(a) <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-leave"/></svg></a></dt>
+          <dd>“any contract entered into before 1st October 2015”</dd>
+</dl>
+      </details>
+      <details>
+        <summary>9 propositions checked in Lean</summary>
+        <p>On an ordinary 30-day clock, a day-24 request makes the two dates coincide. An earlier request leaves more than seven days. Giving everyone just seven can cut the period by 23 days.</p>
+        <ol class="proof-list">
+          <li id="repair-inclusive"><p>Counting both endpoints adds one more day than subtracting the two dates.</p>
+          <code>theorem inclusive (limit elapsed : Nat) : pause limit elapsed = limit + elapsed + 1</code><small>Repair.inclusive · Claims.lean, line 79</small></li>
+          <li id="repair-restatement"><p>For a receipt on or after the request, adding each stopped day and comparing the two dates gives the same limit as the draft calculation.</p>
+          <code>theorem restatement (l q t : Nat) (h : q ≤ t) : source l q t = draft l q t</code><small>Repair.restatement · Claims.lean, line 87</small></li>
+          <li id="repair-remainingtime"><p>The days after receipt equal the larger of seven and the days left when the request was made, including the request day.</p>
+          <code>theorem remainingTime (l q t : Nat) (hq : q ≤ l) (ht : q ≤ t) : source l q t = t + max 7 (l + 1 - q)</code><small>Repair.remainingTime · Claims.lean, line 91</small></li>
+          <li id="repair-sevendayloss"><p>Always allowing seven days loses the excess, if any, of the original limit over the request day plus six.</p>
+          <code>theorem sevenDayLoss (l q t : Nat) (hq : q ≤ l) (ht : q ≤ t) : source l q t - (t + 7) = l - q - 6</code><small>Repair.sevenDayLoss · Claims.lean, line 96</small></li>
+          <li id="repair-largestloss"><p>On the modelled clocks the largest loss is 23 days. It occurs exactly for a day-one request in a 30-day period.</p>
+          <code>theorem largestLoss (l q t : Nat) (hl : l ≤ 30) (lo : 1 ≤ q) (hq : q ≤ l) (ht : q ≤ t) : source l q t - (t + 7) ≤ 23 ∧ (source l q t - (t + 7) = 23 ↔ l = 30 ∧ q = 1)</code><small>Repair.largestLoss · Claims.lean, line 101</small></li>
+          <li id="repair-candidatestie"><p>The extended limit and seven-day minimum coincide exactly when the request day plus six equals the original last day.</p>
+          <code>theorem candidatesTie (l q t : Nat) (ht : q ≤ t) : pause l (t - q) = t + 7 ↔ q + 6 = l</code><small>Repair.candidatesTie · Claims.lean, line 107</small></li>
+          <li id="repair-onedayloss"><p>Omitting one endpoint shortens the answer by one day exactly when more than seven days would otherwise remain.</p>
+          <code>theorem oneDayLoss (l q t : Nat) (hq : q ≤ l) (ht : q ≤ t) : source l q t - max (t + 7) (l + (t - q)) = if q + 6 &lt; l then 1 else 0</code><small>Repair.oneDayLoss · Claims.lean, line 112</small></li>
+          <li id="repair-pendingonly"><p>Only a request inside the modelled period with no receipt date returns a pending result.</p>
+          <code>theorem pendingOnly (l q : Nat) (t : Option Nat) : check l q t = .pending ↔ 1 ≤ q ∧ q ≤ l ∧ l ≤ 30 ∧ t = none</code><small>Repair.pendingOnly · Claims.lean, line 117</small></li>
+          <li id="repair-completeonly"><p>A date is returned exactly for an in-scope request and a receipt on or after that request, and equals the source calculation.</p>
+          <code>theorem completeOnly (l q : Nat) (t : Option Nat) (day : Nat) : check l q t = .deadline day ↔ 1 ≤ q ∧ q ≤ l ∧ l ≤ 30 ∧ ∃ r, t = some r ∧ q ≤ r ∧ source l q r = day</code><small>Repair.completeOnly · Claims.lean, line 127</small></li>
+        </ol>
+      </details>
+      <details>
+        <summary>6 errors the proofs caught</summary>
+        <p>Each change below breaks a claim. The example shows a concrete difference in the answer. Money in the code is in pence.</p>
+        <dl class="proof-list">          <dt>Omit one end of the waiting period</dt><dd><code>Repair.draft 30 3 5</code><br>From <code>33</code> to <code>32</code>. Caught by <a href="#repair-restatement">Repair.restatement</a>.</dd>
+          <dt>Take the earlier date</dt><dd><code>Repair.draft 30 3 5</code><br>From <code>33</code> to <code>12</code>. Caught by <a href="#repair-restatement">Repair.restatement</a>.</dd>
+          <dt>Count only six days after receipt</dt><dd><code>Repair.draft 30 29 32</code><br>From <code>39</code> to <code>38</code>. Caught by <a href="#repair-restatement">Repair.restatement</a>.</dd>
+          <dt>Give an open wait a fixed deadline</dt><dd><code>Repair.check 30 5 none</code><br>From <code>.pending</code> to <code>.deadline 30</code>. Caught by <a href="#repair-pendingonly">Repair.pendingOnly</a>.</dd>
+          <dt>Exclude a same-day response</dt><dd><code>Repair.check 30 24 (some 24)</code><br>From <code>.deadline 31</code> to <code>.outside</code>. Caught by <a href="#repair-completeonly">Repair.completeOnly</a>.</dd>
+          <dt>Accept a 31-day original period</dt><dd><code>Repair.check 31 1 none</code><br>From <code>.outside</code> to <code>.pending</code>. Caught by <a href="#repair-pendingonly">Repair.pendingOnly</a>.</dd>
+</dl>
+      </details>
+      <div class="subnav"><a href="DR-CON-01.html">Read draft DR-CON-01 <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a><a href="#tax">Try the tax thresholds <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a></div>
+    </section>
+    <section id="proofs" class="tool-section">
+      <h2>What was checked</h2>
+      <p>Lean 4.36.0 checked 19 claims about the written rules. A separate Python calculation agreed on 93,686 examples. For each of 12 deliberate errors we checked that the altered definition compiled and the original claim failed. The worked examples above also exercise this page’s own calculation.</p>
+      <p>These checks leave important questions open. They cannot decide which deductions count, whether the goods conform or whether the drafting preserves legal effect beyond the cases modelled.</p>
+      <p>Inspect the <a href="downloads/Rules.lean">definitions</a>, <a href="downloads/Claims.lean">proofs</a> and <a href="downloads/Locks.lean">checks on the claims themselves</a>. The <a href="downloads.html">research materials</a> include the original comparisons, sources, tests and instructions.</p>
+    </section>
+  </div>
+</div>
+</main>
+<footer class="page-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div>
+        <a href="index.html" class="brand"><img src="assets/mark.svg" width="30" height="30" alt="">Lexfold</a>
+        <p>Independent, AI-assisted research on UK legislation. The studies use the law at <strong>1 January 2025</strong> unless a later date is given. This is research, not legal advice.</p>
+      </div>
+      <nav aria-label="About the research">
+        <a href="method.html">How we work</a>
+        <a href="updates.html">Later developments</a>
+        <a href="review.html">Critical review</a>
+        <a href="downloads.html#credits">Credits and reuse</a>
+      </nav>
+      <nav aria-label="Research materials">
+        <a href="proof-library.html">The proof library</a>
+        <a href="downloads.html">Data and downloads</a>
+        <a href="sources.html">Source library</a>
+        <a href="search.html">Search the publication</a>
+      </nav>
+    </div>
+    <div class="colophon"><span>December 2026 edition</span><a href="#top">Back to top <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-top"/></svg></a></div>
+  </div>
+</footer>
+<dialog id="quick-search" aria-labelledby="quick-title">
+  <div class="modal-head"><h2 id="quick-title">Search Lexfold</h2><button type="button" data-close aria-label="Close search"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button></div>
+  <form action="search.html" method="get" role="search" data-search-form>
+    <label class="search-box"><svg class="icon" width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><input type="search" name="q" aria-label="Search all research" placeholder="Try a case, Act or question" autocomplete="off"></label>
+    <p role="status" class="search-status"></p>
+    <div class="results"></div>
+    <button class="more-results" type="submit">Open full search <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></button>
+  </form>
+</dialog>
+</body>
+</html>

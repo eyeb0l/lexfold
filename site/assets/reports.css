@@ -1,0 +1,49 @@
+.report-pairs {
+  container-type:inline-size; margin:2.1rem 0 2.65rem; padding:1.45rem 0 .2rem;
+  border-block:2px solid var(--green); color:var(--text);
+  font:440 1rem/1.52 var(--body); font-variant-numeric:tabular-nums;
+}
+.report-pairs figcaption { margin:0 0 .85rem; font:565 clamp(1.6rem,3vw,2rem)/1.2 var(--serif); color:var(--ink); }
+.pair-buttons { display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; }
+.pair-buttons button {
+  border:1px solid var(--control); border-radius:.25rem; min-height:2.8rem; padding:.55rem 1rem;
+  color:var(--green); font-weight:555;
+}
+.pair-buttons button[data-solve] { background:var(--green); color:white; }
+.pair-buttons button[data-solve]:hover { background:var(--deep); }
+.pair-buttons button[data-reset]:hover { background:var(--sage); }
+.report-pairs .pair-score { margin:1rem 0; font-weight:550; }
+.report-pair summary { gap:.75rem; align-items:center; padding:.8rem 0; }
+.report-pair summary span { flex:1; font-weight:590; color:var(--ink); font-size:1.02rem; }
+.report-pair summary small { display:block; font-size:.94rem; }
+.report-pair summary b { font-weight:530; color:var(--green); font-size:.94rem; }
+.report-pair summary .pair-differs { color:var(--ruby); }
+.report-pair[open]>summary { background:var(--sage); padding-inline:.8rem; }
+.report-pair fieldset { margin:1.1rem 0; padding:0; min-width:0; border:0; }
+.report-pair legend { font:520 1.32rem/1.3 var(--serif); color:var(--ink); padding:0 0 .8rem; }
+.pair-line {
+  display:flex; align-items:center; justify-content:space-between; gap:.3rem 1rem; flex-wrap:wrap;
+  padding:.8rem .75rem; border-bottom:1px solid var(--line);
+}
+.pair-line:has(:checked) { background:var(--faint); }
+.pair-line>div { flex:1 1 13rem; }
+.pair-line strong { font-weight:585; display:block; }
+.pair-line a,.pair-line label { font-size:.95rem; }
+.pair-line label { display:flex; align-items:center; gap:.6rem; min-height:2.8rem; padding:.28rem .55rem; cursor:pointer; }
+.pair-line label:hover { background:var(--sage); }
+.pair-line input { margin:0; width:1.22rem; height:1.22rem; padding:0; min-height:0; accent-color:var(--green); }
+.pair-line small { color:var(--muted); font-size:.94rem; padding-right:.55rem; }
+.report-pair .pair-result { font-weight:550; color:var(--green); }
+.report-pair:has(.pair-differs) .pair-result { color:var(--ruby); }
+.report-pair .pair-source { font-size:.95rem; }
+.report-pair+p { margin-top:1.2rem; }
+@container (max-width:27rem) {
+  .pair-line { padding-inline:.6rem; }
+  .pair-line label { padding-left:0; }
+  .report-pair summary b { max-width:5rem; }
+  .pair-buttons button { flex:1 1 12rem; }
+}
+@media print {
+  .pair-buttons, .pair-experiment, .pair-line label, .pair-line small, .pair-result, .report-pair summary b { display:none; }
+  .pair-line,.report-pair { break-inside:avoid; }
+}

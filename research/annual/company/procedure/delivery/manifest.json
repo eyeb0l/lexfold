@@ -1,0 +1,136 @@
+{
+  "1.xml": {
+    "chain": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T08:40:31+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/2003/282/2025-03-20/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/2003/282/2025-03-20/data.xml",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T08:40:31+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/2003/282/2025-03-20/data.xml"
+  },
+  "2.xml": {
+    "chain": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T08:40:37+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/2003/282/2026-12-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/2003/282/2026-12-01/data.xml",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T08:40:37+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/2003/282/2026-12-01/data.xml"
+  },
+  "3.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:40:43+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/2003/282/made/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/2003/282/made/data.xml",
+    "file": "3.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:40:43+00:00",
+    "sha256": "71845b79421ec858fee4bac3e59301dfd2476d9d7beec1265473a287f0dda9b6",
+    "url": "https://www.legislation.gov.uk/uksi/2003/282/made/data.xml"
+  },
+  "4.html": {
+    "chain": [
+      {
+        "http": 307,
+        "observed": "2026-12-13T08:40:49+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/2003/282/contents"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:40:55+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/2003/282/contents/made"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/2003/282/contents/made",
+    "file": "4.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:40:55+00:00",
+    "sha256": "51c2ef03a8d0543fdc0c05522a63c64675d4440e89113d0e89b5fba4397294e4",
+    "url": "https://www.legislation.gov.uk/uksi/2003/282/contents"
+  },
+  "5.html": {
+    "chain": [
+      {
+        "http": 307,
+        "observed": "2026-12-13T08:41:16+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/2003/282/regulation/3"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:41:22+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/2003/282/regulation/3/made"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/2003/282/regulation/3/made",
+    "file": "5.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:41:22+00:00",
+    "sha256": "8acfeb236298bdfa8f9fec3c6bd020303db19c01062e840efdfa649f863e69b0",
+    "url": "https://www.legislation.gov.uk/uksi/2003/282/regulation/3"
+  },
+  "6.html": {
+    "chain": [
+      {
+        "http": 307,
+        "observed": "2026-12-13T08:41:31+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/2003/282/regulation/10"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:41:38+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/2003/282/regulation/10/made"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/2003/282/regulation/10/made",
+    "file": "6.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:41:38+00:00",
+    "sha256": "53839947c212a59ddd682d35a72885a75b4c4fd4f8467856bd86adff502e6dcf",
+    "url": "https://www.legislation.gov.uk/uksi/2003/282/regulation/10"
+  },
+  "7.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:41:55+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1998/36/schedule/18/paragraph/83WA/2025-03-20/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1998/36/schedule/18/paragraph/83WA/2025-03-20/data.xml",
+    "file": "7.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:41:55+00:00",
+    "sha256": "4efc3d11e6122a71fd34cf840e90d720a4066c185208aa016a5c020974aff10c",
+    "url": "https://www.legislation.gov.uk/ukpga/1998/36/schedule/18/paragraph/83WA/2025-03-20/data.xml"
+  },
+  "8.pdf": {
+    "capture_label": "8.html",
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:42:01+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/3/pdfs/ukpga_20240003_en.pdf"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2024/3/pdfs/ukpga_20240003_en.pdf",
+    "file": "8.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:42:01+00:00",
+    "sha256": "9e998f76e8088227c6e7fd8db5b592e9a2102d4d2ff99ddf9df44d0419a46a3a",
+    "url": "https://www.legislation.gov.uk/ukpga/2024/3/pdfs/ukpga_20240003_en.pdf"
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "source": "Prison Service Instruction 04/2013. Physical PDF pages start at 1 including the cover. Dates are transcribed in ISO order. Each earlier illustration is grouped across three editions with the same arithmetic.",
+  "editions": {
+    "2022": {
+      "issued": "2022-06-15",
+      "pdf": "guide-20220704032646.pdf",
+      "sha256": "55c53e3f485abe322cdfc7a37ec80732eb41994ceaadfac93b4d1c867aae0318"
+    },
+    "2024": {
+      "issued": "2024-02-27",
+      "pdf": "guide24-20240314111127.pdf",
+      "sha256": "1941e4c8bccb40e25bf1536c7387cc4363a1e0b476c3bc73b539500cf140aa15"
+    },
+    "2025": {
+      "issued": "2025-09-23",
+      "pdf": "guide25-20251105173901.pdf",
+      "sha256": "fa919eaf0f5bb9936e6d6c839768a16b930aa100c129476117c2a32cc563f702"
+    },
+    "2026": {
+      "issued": "2026-03-27",
+      "pdf": "guide26-20260508141949.pdf",
+      "sha256": "ac643d6edebe8fa7e112ec1260abfe7f1dc88c28ddb42e5c75914b4b1e485e27"
+    }
+  },
+  "conventions": {
+    "removal": "Use only the event named in each example. No example dates both prison departure and departure from the UK.",
+    "balance": "Count from the day after removal through CRD inclusive. Custody is day one of that count on return. Cap the candidate at expiry. Keep the original expiry.",
+    "delay": "Count only whole days strictly between the two events. Advance each supplied endpoint by that many days.",
+    "published": "Only the printed claims checked against the computation. The first and last days of a counted interval are inclusive. Expiry denotes the supplied SED or SLED."
+  },
+  "examples": [
+    {
+      "id": "earlier-467",
+      "location": "Unnumbered illustration before 7.5",
+      "physical_pages": {"2022": [25], "2024": [27], "2025": [24]},
+      "method": "delay",
+      "inputs": {
+        "removal_event": "prison",
+        "removal": "2023-11-23",
+        "custody": "2025-03-05",
+        "crd": null,
+        "expiry": null
+      },
+      "published": {"first": "2023-11-24", "last": "2025-03-04", "days": 467},
+      "note": "The first custody date is the police handover. Prison reception on 2025-03-07 would add two spurious days. No original CRD or expiry is given."
+    },
+    {
+      "id": "earlier-1",
+      "location": "7.5, Example 1",
+      "physical_pages": {"2022": [25, 26], "2024": [27, 28], "2025": [24, 25]},
+      "method": "balance",
+      "inputs": {
+        "removal_event": "UK",
+        "removal": "2009-03-13",
+        "custody": "2009-09-25",
+        "crd": "2009-10-21",
+        "expiry": "2011-04-21"
+      },
+      "published": {"days": 222, "release": "2010-05-04", "expiry": "2011-04-21"}
+    },
+    {
+      "id": "earlier-2",
+      "location": "7.6, Example 2",
+      "physical_pages": {"2022": [26], "2024": [28], "2025": [25]},
+      "method": "balance",
+      "inputs": {
+        "removal_event": "UK",
+        "removal": "2009-11-30",
+        "custody": "2010-02-16",
+        "crd": "2010-07-28",
+        "expiry": "2015-01-26"
+      },
+      "published": {"days": 240, "release": "2010-10-13", "expiry": "2015-01-26"},
+      "note": "The separate sentence has a stated release date of 2010-03-01. The calculation here starts from arrest and checks the first term alone."
+    },
+    {
+      "id": "earlier-3",
+      "location": "7.7, Example 3",
+      "physical_pages": {"2022": [26], "2024": [28], "2025": [25]},
+      "method": "balance",
+      "inputs": {
+        "removal_event": "UK",
+        "removal": "2009-05-08",
+        "custody": "2011-01-07",
+        "crd": "2010-01-14",
+        "expiry": "2011-07-15"
+      },
+      "published": {"days": 251, "candidate": "2011-09-14", "release": "2011-07-15"},
+      "note": "The candidate exceeds the stated expiry by 61 days. The example applies the cap."
+    },
+    {
+      "id": "earlier-4",
+      "location": "7.8, Example 4",
+      "physical_pages": {"2022": [26], "2024": [28], "2025": [25]},
+      "method": "balance",
+      "inputs": {
+        "removal_event": "unspecified",
+        "removal": "2016-05-16",
+        "custody": "2017-02-26",
+        "crd": "2017-01-09",
+        "expiry": "2024-01-08"
+      },
+      "published": {"days": 238, "release": "2017-10-21", "expiry": "2024-01-08"},
+      "note": "The example describes early removal without naming its location. Use the stated removal date, distinct from the ERSED of 2016-04-15."
+    },
+    {
+      "id": "2026-6",
+      "location": "2.93, Example 6",
+      "physical_pages": {"2026": [24]},
+      "method": "delay",
+      "inputs": {
+        "removal_event": "prison",
+        "removal": "2022-08-12",
+        "custody": "2024-04-15",
+        "crd": "2023-07-20",
+        "expiry": "2028-01-19"
+      },
+      "published": {
+        "first": "2022-08-13", "last": "2024-04-14", "days": 611,
+        "release": "2025-03-22", "expiry": "2029-09-21"
+      },
+      "note": "Add the full 611-day delay separately to each original endpoint."
+    },
+    {
+      "id": "2026-7",
+      "location": "2.100, Example 7",
+      "physical_pages": {"2026": [25]},
+      "method": "balance",
+      "inputs": {
+        "removal_event": "prison",
+        "removal": "2021-08-24",
+        "custody": "2022-04-15",
+        "crd": "2022-03-14",
+        "expiry": "2023-04-29"
+      },
+      "published": {
+        "first": "2021-08-25", "last": "2022-03-14", "days": 202,
+        "release": "2022-11-02", "expiry": "2023-04-29"
+      },
+      "note": "The printed + 202 counts arrest as day one. Ordinary date addition would give 2022-11-03."
+    },
+    {
+      "id": "2026-8",
+      "location": "2.106, Example 8",
+      "physical_pages": {"2026": [27]},
+      "method": "balance",
+      "inputs": {
+        "removal_event": "prison",
+        "removal": "2021-07-30",
+        "custody": "2023-03-10",
+        "crd": "2022-04-16",
+        "expiry": "2027-04-16",
+        "further_gap": {"released": "2023-03-12", "rearrested": "2023-09-15"}
+      },
+      "published": {
+        "first": "2021-07-31", "days": 260,
+        "initial_release": "2023-11-24", "initial_expiry": "2027-04-16",
+        "extra_first": "2023-03-13", "extra_last": "2023-09-14", "extra_days": 186,
+        "release": "2024-05-28", "expiry": "2027-10-19"
+      },
+      "misprint": "The period line ends with 16/04/20222. That malformed field is excluded from published comparisons. The separately printed CRD is 16/04/2022.",
+      "note": "The printed + 260 counts arrest as day one. Ordinary addition would give 2023-11-25. The further gap after release in error postpones both initial endpoints by the full 186 days."
+    }
+  ]
+}

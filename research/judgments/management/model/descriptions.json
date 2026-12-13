@@ -1,0 +1,16 @@
+{
+  "Lexfold.Membership.sufficient_number": "Once the building qualifies by number, the membership count in section 79 agrees with the numerical safeguard for incorrect names in section 81(2).",
+  "Lexfold.Membership.lower_bound": "The minimum is two or half of all flats rounded up, whichever is larger. An eligible building has enough qualifying tenants to reach it.",
+  "Lexfold.Membership.outside": "Without checking the building first, the two counts can disagree at three small inputs or where two people join in a building with at least five flats and only two qualifying tenants.",
+  "Lexfold.Membership.converse": "Even without the building test, the numerical safeguard for incorrect names never accepts fewer members than the claim rule requires.",
+  "Lexfold.Membership.two_flats": "With an eligible building and a different qualifying tenant per flat held, changing the exception from two qualifying tenants to two flats leaves every count unchanged.",
+  "Lexfold.Membership.half_alone": "Relying on half of all flats alone admits one extra case in eligible buildings. It is one member in a building with two qualifying tenants and two flats.",
+  "Lexfold.Membership.one_way": "Substituting qualifying tenants for all flats while keeping the exception never rejects someone who meets the original membership count.",
+  "Lexfold.Membership.changed": "With the exception preserved, the substitute passes a count that fails the Act exactly when there are other than two qualifying tenants and twice the members reaches their number but falls short of all flats.",
+  "Lexfold.Membership.first_case": "Among buildings with at most five flats that pass the premises test, the sole extra acceptance is five flats, four qualifying tenants and two members.",
+  "Lexfold.Membership.always_agree": "The substitute agrees at every possible membership count precisely for two qualifying tenants, full coverage, or an even number of flats with just one flat outside the qualifying group.",
+  "Lexfold.Membership.greatest_gap": "From four flats upwards, the largest possible shortfall equals half of the flats rounded up minus one third rounded up. Some qualifying building attains the bound at every size.",
+  "Lexfold.Membership.any_gap": "For every positive k, six times k flats with four times k qualifying tenants and twice k members pass the substitute but fall k members short under the Act.",
+  "Lexfold.Membership.later_evidence": "With fixed membership and fixed total flats, evidence of more qualifying non-members cannot undo success on the two statutory counts.",
+  "Lexfold.Membership.reverse_direction": "With more than two qualifying tenants, increasing their number reverses a pass on the substitute exactly when the new count crosses twice the membership."
+}

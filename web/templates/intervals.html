@@ -1,0 +1,29 @@
+<figure id="keep-the-warning" class="copy-warnings" data-total="{{ data.total }}">
+  <figcaption>Which warnings survive a copy?</figcaption>
+  <p>These {{ data.total }} pages all contain words. We found five patterns. Open an example to see the warnings on that page.</p>
+  <fieldset hidden>
+    <legend>Choose what to copy with the words</legend>
+    {% for key, title in data.layers %}<label><input type="checkbox" value="{{ key }}"{% if loop.first %} checked{% endif %}> {{ title }}</label>{% endfor %}
+  </fieldset>
+  <div class="copy-count" hidden>
+    <div role="status" aria-atomic="true"><strong></strong><span></span></div>
+    <div class="copy-track" aria-hidden="true"><span></span></div>
+  </div>
+  {% for row in data.examples %}
+  <details class="copy-pattern" data-flags="{{ row.flags }}" data-count="{{ row.count }}">
+    <summary>
+      <span><strong>{{ row.lines|map('first')|join(' + ') }}</strong>
+        <small>{{ row.count }} {{ 'pages' if row.count != 1 else 'page' }} · {{ row.label }} {{ row.number }}</small>
+      </span>
+      <b hidden></b>
+    </summary>
+    <dl>
+      {% for title, line in row.lines %}
+      <div><dt>{{ title }}<small hidden></small></dt><dd>{{ line }}</dd></div>
+      {% endfor %}
+    </dl>
+    <p><a href="{{ row.url }}">Read the page for {{ row.label }} {{ row.number }} on 1 January 2025</a></p>
+  </details>
+  {% endfor %}
+  <p class="warning-note">We count <em>Valid from</em> and <em>Prospective</em> headings, text after the date in the status line and warnings in the timeline. A warning can concern a whole Part. The date alone and dates in amendment notes do not count. <a href="downloads/display-dates.json">Inspect all 842 pages in the data</a>.</p>
+</figure>

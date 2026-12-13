@@ -1,0 +1,33 @@
+.copy-warnings {
+  container-type:inline-size; margin:2.15rem 0 2.65rem; padding:1.48rem 0 0;
+  border-block:2px solid var(--green); color:var(--text);
+  font:444 1rem/1.5 var(--body); font-variant-numeric:tabular-nums;
+}
+.copy-warnings figcaption { margin:0 0 .85rem; font:565 clamp(1.6rem,3vw,2rem)/1.2 var(--serif); }
+.copy-warnings fieldset { display:flex; flex-wrap:wrap; gap:.55rem; margin:1rem 0 1.25rem; padding:0; min-width:0; border:0; }
+.copy-warnings legend { padding:0 0 .55rem; font-weight:555; }
+.copy-warnings label { display:flex; gap:.6rem; align-items:center; min-height:2.8rem; padding:.5rem .8rem; cursor:pointer; border:1px solid var(--control); border-radius:.25rem; }
+.copy-warnings label:has(:checked),.copy-warnings label:hover { background:var(--sage); }
+.copy-warnings input { margin:0; padding:0; width:1.16rem; height:1.16rem; min-height:0; accent-color:var(--green); }
+.copy-count [role] { display:flex; gap:.35rem 1rem; flex-wrap:wrap; align-items:baseline; justify-content:space-between; }
+.copy-count strong { font:545 1.55rem/1.28 var(--serif); color:var(--green); }
+.copy-track { height:.75rem; margin:.65rem 0 1.1rem; background:repeating-linear-gradient(45deg,var(--paper) 0 4px,var(--ruby) 4px 6px); }
+.copy-track span { height:100%; display:block; background:var(--green); }
+.copy-pattern summary { align-items:center; gap:.85rem; padding:.85rem 0; }
+.copy-pattern summary span { flex:1; display:grid; gap:.1rem; font-size:1rem; color:var(--ink); }
+.copy-pattern summary small { font-size:.92rem; }
+.copy-pattern summary b { font-weight:565; color:var(--green); }
+.copy-pattern.lost summary b { color:var(--ruby); }
+.copy-pattern dl { margin:0 0 .85rem; padding:.65rem 1rem; background:var(--faint); }
+.copy-pattern dl div { display:grid; padding:.6rem 0; grid-template-columns:7.5rem 1fr; gap:.5rem; }
+.copy-pattern dl div+div { border-top:1px solid var(--line); }
+.copy-pattern dt { font-weight:530; }
+.copy-pattern dt small { display:block; font-size:.86rem; color:var(--muted); }
+.copy-pattern dd { margin:0; font:435 1.17rem/1.42 var(--serif); }
+.copy-warnings .warning-note { margin:1.1rem 0 1.3rem; color:var(--muted); font-size:.94rem; }
+@container (max-width:29rem) {
+  .copy-pattern dl div { grid-template-columns:1fr; gap:.2rem; }
+  .copy-pattern dt { display:flex; gap:.45rem; align-items:baseline; }
+  .copy-warnings label { flex:1 0 auto; justify-content:center; font-size:.95rem; padding:.42rem .55rem; }
+}
+@media print { .copy-warnings fieldset,.copy-count { display:none; } .copy-pattern { break-inside:avoid; } }

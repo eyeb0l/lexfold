@@ -1,0 +1,37 @@
+{% from "icons.html" import icon %}
+{% set address = 'https://www.legislation.gov.uk/ukpga/2016/25/part/9/2026-12-01' %}
+{% set first,second = data.part9.values() %}
+<figure class="nine" id="scope-of-the-reference">
+  <figcaption>Investigatory Powers Act 2016 <span>Part 9 on 1 December 2026</span></figcaption>
+  <fieldset>
+    <legend>Read the disputed words as</legend>
+    {% for id,wording in [('exact','Chapter 9'),('one','Chapter 1 of Part 9'),('both','Part 9')] %}
+    <label><input type="radio" name="nine" value="{{ id }}"{% if loop.first %} checked{% endif %}>{{ wording }}</label>
+    {% endfor %}
+  </fieldset>
+  <div aria-live="polite" aria-atomic="true" class="nine-outcome">
+    <p data-choice="exact"><strong>Chapter 9</strong> has no literal target. The other references in the sentence remain.</p>
+    <p data-choice="one"><strong>Chapter 1 of Part 9</strong> points to {{ first|length }} sections, including both disclosure restrictions.</p>
+    <p data-choice="both"><strong>Part 9</strong> points to {{ (first|length)+(second|length) }} sections. The {{ second|length }} additional sections are in Chapter 2.</p>
+  </div>
+  <div class="nine-track" aria-hidden="true">
+    {% for group in [first, second] %}
+    <div>
+      <span>Chapter {{ loop.index }}</span>
+      <div>{% for ref in group %}<i{% if ref in ('section-255','section-258A') %} class="nine-duty"{% endif %}></i>{% endfor %}</div>
+      <span>{{ group[0][8:] }}–{{ group[-1][8:] }}</span>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="nine-legend">Each mark represents a section. The two dots indicate sections 255 and 258A.</div>
+  {% for group in [first,second] %}
+  <details id="look-at-chapter-{{ loop.index }}">
+    <summary>Chapter {{ loop.index }} · {{ 'Miscellaneous' if loop.first else 'General' }} <span>{{ group|length }} sections</span>{{ icon('down',16) }}</summary>
+    <ol>
+      {% for ref in group %}
+      <li><a href="{{ address }}#{{ ref }}"><span>{{ ref[8:] }}</span><span>{{ data.titles[ref] }}</span>{{ icon('leave',13) }}</a></li>
+      {% endfor %}
+    </ol>
+  </details>
+  {% endfor %}
+</figure>

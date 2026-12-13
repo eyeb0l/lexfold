@@ -1,0 +1,1239 @@
+{
+  "sample_responses": 250,
+  "additional_responses": 63,
+  "measurement": {
+    "source_uses": 262,
+    "instruments": 51,
+    "unique_owners": {
+      "areas": 19,
+      "dossiers": 35,
+      "drafts": 7
+    },
+    "modes": {
+      "main": {
+        "changed": 24,
+        "missed": [],
+        "added": []
+      },
+      "all_text": {
+        "changed": 23,
+        "missed": [
+          "ukpga-2004-34-section-215A"
+        ],
+        "added": []
+      },
+      "without_cells": {
+        "changed": 22,
+        "missed": [
+          "ukpga-2006-46-section-382",
+          "ukpga-2006-46-section-383"
+        ],
+        "added": []
+      },
+      "ignore_extent": {
+        "changed": 23,
+        "missed": [
+          "uksi-2007-797-article-2"
+        ],
+        "added": []
+      }
+    },
+    "unresolved": {
+      "ukpga/2023/54/section/2": {
+        "flags": [
+          {
+            "date": "2025-01-01",
+            "element": "P1group",
+            "status": null,
+            "start": "2025-02-24"
+          }
+        ],
+        "unguarded": "changed"
+      },
+      "ukpga/2024/10/section/93": {
+        "flags": [
+          {
+            "date": "2025-01-01",
+            "element": "P1group",
+            "status": null,
+            "start": "2026-05-15"
+          }
+        ],
+        "unguarded": "same"
+      },
+      "uksi/2015/102/regulation/1": {
+        "flags": [
+          {
+            "date": "2026-12-01",
+            "element": "P1group",
+            "status": "Repealed",
+            "start": "2025-02-24"
+          }
+        ],
+        "unguarded": "changed"
+      },
+      "uksi/2015/102/regulation/84": {
+        "flags": [
+          {
+            "date": "2026-12-01",
+            "element": "P1group",
+            "status": "Repealed",
+            "start": "2025-02-24"
+          }
+        ],
+        "unguarded": "changed"
+      }
+    },
+    "valid_predates_request": 224,
+    "annotation_check": {
+      "comparable": 121,
+      "both": 24,
+      "neither": 97,
+      "text_only": [],
+      "links_only": [],
+      "distinct_new_operative_links": 63
+    }
+  },
+  "target_notices": [
+    {
+      "locator": "ukpga/1970/9/section/59A",
+      "comparison": "same",
+      "id": "key-3917812f94c330315f7d35607799c9d3",
+      "target": "s. 59A(1)(a)",
+      "type": "words substituted",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2017/32",
+      "provision": "Sch. 14 para. 23(2)",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/1970/9/section/59A",
+      "comparison": "same",
+      "id": "key-06dd811308c4f825f69a00d9fe4d1efa",
+      "target": "s. 59A(4A)(a)",
+      "type": "words substituted",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2017/32",
+      "provision": "Sch. 14 para. 23(3)",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/1970/9/section/59A",
+      "comparison": "same",
+      "id": "key-cad0da4b510e28ee5e537d5862c87bff",
+      "target": "s. 59A",
+      "type": "excluded by 1992 c. 4, s. 11A(2)(3) (as inserted)",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2015/5",
+      "provision": "Sch. 1 para. 3",
+      "in_force": [
+        {
+          "Date": "2015-02-12",
+          "Qualification": "with effect in accordance with",
+          "OtherQualification": "Sch. 1 para. 35"
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/1970/9/section/59A",
+      "comparison": "same",
+      "id": "key-fe8b2f30a1767eb35e3069abdd5776d8",
+      "target": "s. 59A",
+      "type": "excluded by 1992 c. 7 (N.I.), s. 11A(2)(3) (as inserted)",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2015/5",
+      "provision": "Sch. 1 para. 12",
+      "in_force": [
+        {
+          "Date": "2015-02-12",
+          "Qualification": "with effect in accordance with",
+          "OtherQualification": "Sch. 1 para. 35"
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/1978/30/section/16",
+      "comparison": "same",
+      "id": "key-cee84a29baad11bebe6c0c73baf776a2",
+      "target": "s. 16(1)",
+      "type": "applied",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2023/37",
+      "provision": "s. 26(7)",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/1990/8/schedule/7A/paragraph/13",
+      "comparison": "same",
+      "id": "key-500419f33072853890a101c18f17656f",
+      "target": "Sch. 7A para. 13(1)",
+      "type": "words omitted",
+      "authority": "http://www.legislation.gov.uk/id/asc/2026/7",
+      "provision": "Sch. 1 para. 191(4)",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/1990/9/section/93",
+      "comparison": "same",
+      "id": "key-4b3bae066229de36c4f325e7c35ca506",
+      "target": "s. 93(6)",
+      "type": "words omitted",
+      "authority": "http://www.legislation.gov.uk/id/asc/2023/3",
+      "provision": "Sch. 13 para. 155(f)",
+      "in_force": [
+        {
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/1990/9/section/93",
+      "comparison": "same",
+      "id": "key-ad9cbc42b1b7f0d2fd6b16c4d75c1c58",
+      "target": "s. 93(5A)",
+      "type": "words inserted",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2013/24",
+      "provision": "Sch. 17 para. 18(3)",
+      "in_force": [
+        {
+          "Prospective": "true",
+          "Qualification": ""
+        },
+        {
+          "CommencingURI": "http://www.legislation.gov.uk/id/uksi/2014/416",
+          "CommencingClass": "UnitedKingdomStatutoryInstrument",
+          "Date": "2014-04-06",
+          "Qualification": "wholly in force",
+          "CommencingYear": "2014",
+          "CommencingNumber": "416"
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/1990/9/section/93",
+      "comparison": "same",
+      "id": "key-50ac5cbe51be607411d99776b82d84e5",
+      "target": "s. 93(4)",
+      "type": "word inserted",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2008/29",
+      "provision": "Sch. 10 para. 23(2)",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/1990/9/section/93",
+      "comparison": "same",
+      "id": "key-74d8cfa7686c83d65beac2214a705566",
+      "target": "s. 93(5A)",
+      "type": "inserted",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2008/29",
+      "provision": "Sch. 10 para. 23(3)",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/1996/18/section/230",
+      "comparison": "same",
+      "id": "key-a2f94736e6c939d768d703e92449ca2f",
+      "target": "s. 230(6)",
+      "type": "words substituted",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2017/16",
+      "provision": "s. 32(5)",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/1997/12/section/2",
+      "comparison": "same",
+      "id": "key-8f45eb796d8dd0cb942f68b9e81eb4ee",
+      "target": "s. 2(6)-(8)",
+      "type": "repealed",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2003/39",
+      "provision": "s. 85(1) Sch. 10",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/2005/11/section/5",
+      "comparison": "same",
+      "id": "key-ed95e123a539a212e1bac53e7027a95b",
+      "target": "s. 5(1)",
+      "type": "word inserted",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2012/5",
+      "provision": "Sch. 3 para. 20",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/2005/11/section/5",
+      "comparison": "same",
+      "id": "key-90775f056279bd49449094c5668aea89",
+      "target": "s. 5(1)(c) and word",
+      "type": "repealed",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2012/5",
+      "provision": "Sch. 14 Pt. 1",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "ukpga/2019/4/section/28",
+      "comparison": "changed",
+      "id": "key-d957e9378e494a97e3d1f66055311b2e",
+      "target": "s. 28(1)",
+      "type": "words omitted",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2024/22",
+      "provision": "Sch. 9 para. 18",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "uksi/2004/3391/regulation/13",
+      "comparison": "changed",
+      "id": "key-34a978558c182795a55425d54cbd8beb",
+      "target": "reg. 13(3A)(b)",
+      "type": "words substituted",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2025/18",
+      "provision": "s. 88(11)(12)",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "uksi/2004/3391/regulation/13",
+      "comparison": "changed",
+      "id": "key-6ff495ab67cafcc424628bc4bd0d70ec",
+      "target": "reg. 13(5B)(d)",
+      "type": "words substituted",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2025/18",
+      "provision": "s. 88(11)(12)",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ]
+    },
+    {
+      "locator": "uksi/2015/102/regulation/84",
+      "comparison": "unresolved",
+      "id": "key-6e3257324a4407543103aef1224f8f91",
+      "target": "reg. 84(4)",
+      "type": "substituted",
+      "authority": "http://www.legislation.gov.uk/id/uksi/2019/560",
+      "provision": "reg. 5(55)(a)",
+      "in_force": [
+        {
+          "Date": "2020-12-31",
+          "Qualification": "wholly in force"
+        }
+      ]
+    },
+    {
+      "locator": "uksi/2015/102/regulation/84",
+      "comparison": "unresolved",
+      "id": "key-9e72ac8ee0db65992e7f5a8029407b0c",
+      "target": "reg. 84(5)",
+      "type": "omitted",
+      "authority": "http://www.legislation.gov.uk/id/uksi/2019/560",
+      "provision": "reg. 5(55)(b)",
+      "in_force": [
+        {
+          "Date": "2020-12-31",
+          "Qualification": "wholly in force"
+        }
+      ]
+    },
+    {
+      "locator": "uksi/2015/102/regulation/84",
+      "comparison": "unresolved",
+      "id": "key-e32bf0f046d4f35b59d5e54be275a0d8",
+      "target": "reg. 84(6) and cross-heading",
+      "type": "omitted",
+      "authority": "http://www.legislation.gov.uk/id/uksi/2019/560",
+      "provision": "reg. 5(55)(c)",
+      "in_force": [
+        {
+          "Date": "2020-12-31",
+          "Qualification": "wholly in force"
+        }
+      ]
+    },
+    {
+      "locator": "uksi/2024/716/regulation/5",
+      "comparison": "changed",
+      "id": "key-d1f6baa8151d078e4c936fd82c6fb846",
+      "target": "reg. 5(1)",
+      "type": "words substituted",
+      "authority": "http://www.legislation.gov.uk/id/uksi/2026/360",
+      "provision": "reg. 5(a)",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Date": "2027-05-01",
+          "Qualification": "wholly in force"
+        }
+      ]
+    },
+    {
+      "locator": "uksi/2024/716/regulation/5",
+      "comparison": "changed",
+      "id": "key-b2da06e321df70fb0c41af88e68026d8",
+      "target": "reg. 5(4)(aa)",
+      "type": "inserted",
+      "authority": "http://www.legislation.gov.uk/id/uksi/2026/360",
+      "provision": "reg. 5(b)",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Date": "2027-05-01",
+          "Qualification": "wholly in force"
+        }
+      ]
+    },
+    {
+      "locator": "uksi/2024/716/regulation/5",
+      "comparison": "changed",
+      "id": "key-22d3b4581316781196e80f3eb43c6937",
+      "target": "reg. 5(4)(ba)-(bc)",
+      "type": "inserted",
+      "authority": "http://www.legislation.gov.uk/id/uksi/2026/360",
+      "provision": "reg. 5(c)",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Date": "2027-05-01",
+          "Qualification": "wholly in force"
+        }
+      ]
+    }
+  ],
+  "earlier_capture": {
+    "earlier_retrieval": "2026-11-25T03:03:34.505710+00:00",
+    "total": 50,
+    "bytes_match": 22,
+    "bytes_differ": 28,
+    "body": {
+      "same": 49,
+      "unresolved": 1
+    },
+    "pairs": [
+      {
+        "locator": "anaw/2016/1/section/45/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "asc/2023/3/schedule/14/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "asc/2023/3/section/88/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "asc/2023/3/section/89/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "asc/2023/3/section/97/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "asp/2010/13/section/113/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "nisi/2006/1459/article/5B/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "ssi/2011/176/regulation/3/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "ssi/2011/176/regulation/42/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1978/30/section/16/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1984/27/section/14/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1984/27/section/15/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1988/33/section/133/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1990/8/schedule/7A/paragraph/13/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1990/8/schedule/7A/paragraph/2/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1990/9/section/1/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1990/9/section/7/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1990/9/section/8/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1990/9/section/9/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1990/9/section/91/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1990/9/section/92/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1990/9/section/93/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1995/35/section/28/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/1995/35/section/33/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/2004/34/section/212/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/2004/34/section/213/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/2004/34/section/214/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/2004/34/section/215/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/2004/34/section/215A/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/2004/34/section/215B/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/2008/4/schedule/27/paragraph/22/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/2008/4/section/61/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/2019/4/schedule/2/paragraph/6/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/2019/4/schedule/2/paragraph/7/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/2019/4/section/28/2025-01-01",
+        "bytes_match": false,
+        "body": "same"
+      },
+      {
+        "locator": "ukpga/2024/10/section/93/2025-01-01",
+        "bytes_match": true,
+        "body": "unresolved",
+        "reason": "The returned text starts on 2026-05-15, after this date."
+      },
+      {
+        "locator": "ukpga/2024/10/section/99/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "uksi/2007/797/article/2/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "uksi/2012/2089/regulation/13/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "uksi/2013/2148/schedule/1/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "uksi/2014/2095/regulation/6/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "uksi/2014/2095/regulation/7/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "uksi/2014/2095/regulation/8/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "uksi/2014/2095/regulation/9/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "uksi/2017/571/regulation/18/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "uksi/2017/571/regulation/26/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "uksi/2017/571/regulation/4/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "uksi/2024/47/regulation/3/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "wsi/2022/1172/regulation/8/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      },
+      {
+        "locator": "wsi/2022/1172/regulation/9/2025-01-01",
+        "bytes_match": true,
+        "body": "same"
+      }
+    ]
+  },
+  "procurement": {
+    "lists": {
+      "regulation-5-4-d": {
+        "first_additions": 2,
+        "further_additions": 1
+      },
+      "regulation-5-4-e": {
+        "first_additions": 1,
+        "further_additions": 1
+      }
+    },
+    "entry_into_force": "2026-07-15",
+    "postponement": {
+      "before": "Regulation 5 comes into force on 1st October 2026.",
+      "after": "Regulation 5 comes into force on 1st May 2027.",
+      "changed_on": "2026-07-01",
+      "pending_dates": [
+        "2027-05-01",
+        "2027-05-01",
+        "2027-05-01"
+      ]
+    },
+    "framework_contact_14_july_is_before": true,
+    "request_15_july_is_on_or_after": true
+  },
+  "worked_examples": {
+    "replayed_substitutions": {
+      "ukpga/2004/34/section/213": [
+        "section-213-1",
+        "section-213-2",
+        "section-213-3",
+        "section-213-7"
+      ],
+      "uksi/2007/797/article/2": [
+        "article-2-1-c"
+      ],
+      "ukpga/2006/46/section/382": [
+        "section-382-3, row 1, cell 2",
+        "section-382-3, row 2, cell 2"
+      ],
+      "ukpga/2006/46/section/383": [
+        "section-383-4, row 1, cell 2",
+        "section-383-4, row 2, cell 2"
+      ]
+    },
+    "housing_213_6_matches": true,
+    "company": {
+      "turnover_gbp": 12000000,
+      "balance_sheet_gbp": 6000000,
+      "employees": 55,
+      "observations": [
+        {
+          "date": "2025-01-01",
+          "ceilings": [
+            10200000,
+            5100000,
+            50
+          ],
+          "limbs_met": 0
+        },
+        {
+          "date": "2026-12-01",
+          "ceilings": [
+            15000000,
+            7500000,
+            50
+          ],
+          "limbs_met": 2
+        }
+      ]
+    },
+    "access": {
+      "enacted": "2025-06-19",
+      "deemed": "2024-01-01",
+      "article_15_1A_matches_both_dates": true
+    }
+  },
+  "appeals": {
+    "enacted": "2026-07-08",
+    "insertion": "section 33D or",
+    "replayed": [
+      {
+        "id": "section-133-h",
+        "before": "on an appeal under Schedule 9 to the National Security Act 2023.",
+        "after": "on an appeal under section 33D or Schedule 9 to the National Security Act 2023."
+      },
+      {
+        "id": "section-133-5-h",
+        "before": "on an appeal under Schedule 9 to the National Security Act 2023.",
+        "after": "on an appeal under section 33D or Schedule 9 to the National Security Act 2023."
+      }
+    ],
+    "destinations": [
+      {
+        "destination": "ukpga/2000/11/section/7",
+        "anchor": "section-7-2-a",
+        "mentions_appeal_against_conviction": true
+      },
+      {
+        "destination": "ukpga/2011/23/schedule/3",
+        "anchor": "schedule-3-paragraph-1",
+        "mentions_appeal_against_conviction": true,
+        "quashing_direction": "schedule-3-paragraph-4-1"
+      },
+      {
+        "destination": "ukpga/2015/6/schedule/4",
+        "anchor": "schedule-4-paragraph-1",
+        "mentions_appeal_against_conviction": true,
+        "quashing_direction": "schedule-4-paragraph-4-1"
+      },
+      {
+        "destination": "ukpga/2023/32/section/33D",
+        "anchor": "section-33D-1",
+        "mentions_appeal_against_conviction": false
+      },
+      {
+        "destination": "ukpga/2023/32/schedule/9",
+        "anchor": "schedule-9-paragraph-1",
+        "mentions_appeal_against_conviction": true,
+        "quashing_direction": "schedule-9-paragraph-4-1"
+      }
+    ]
+  },
+  "consents": [
+    {
+      "language": "cy",
+      "inserted": "section-11-3",
+      "limb": "20(1)(c)(i)",
+      "from_term": "gydsyniad heneb gofrestredig",
+      "to_term": "gydsyniad heneb gofrestredig",
+      "terms_match": true,
+      "insertion_equals_revision": true,
+      "whole_instruction_contains_destination_term": true
+    },
+    {
+      "language": "cy",
+      "inserted": "section-88-4",
+      "limb": "20(1)(c)(ii)",
+      "from_term": "gydsyniad heneb gofrestredig",
+      "to_term": "gydsyniad adeilad rhestredig",
+      "terms_match": false,
+      "insertion_equals_revision": true,
+      "whole_instruction_contains_destination_term": true
+    },
+    {
+      "language": "cy",
+      "inserted": "section-161-6",
+      "limb": "20(1)(c)(iii)",
+      "from_term": "gydsyniad ardal gadwraeth",
+      "to_term": "gydsyniad ardal gadwraeth",
+      "terms_match": true,
+      "insertion_equals_revision": true,
+      "whole_instruction_contains_destination_term": true
+    },
+    {
+      "language": "en",
+      "inserted": "section-11-3",
+      "limb": "20(1)(c)(i)",
+      "from_term": "scheduled monument consent",
+      "to_term": "scheduled monument consent",
+      "terms_match": true,
+      "insertion_equals_revision": true,
+      "whole_instruction_contains_destination_term": true
+    },
+    {
+      "language": "en",
+      "inserted": "section-88-4",
+      "limb": "20(1)(c)(ii)",
+      "from_term": "listed building consent",
+      "to_term": "listed building consent",
+      "terms_match": true,
+      "insertion_equals_revision": true,
+      "whole_instruction_contains_destination_term": true
+    },
+    {
+      "language": "en",
+      "inserted": "section-161-6",
+      "limb": "20(1)(c)(iii)",
+      "from_term": "conservation area consent",
+      "to_term": "conservation area consent",
+      "terms_match": true,
+      "insertion_equals_revision": false,
+      "whole_instruction_contains_destination_term": true
+    }
+  ],
+  "masked": {
+    "commencement": "2025-09-05",
+    "control_commencement": "2026-02-05",
+    "instructions": {
+      "section-88-11": [
+        [
+          "subsection (4) of that section",
+          "section 45(4) or 78A of that Act"
+        ]
+      ],
+      "section-70-8": [
+        [
+          "gateway",
+          "gateways"
+        ],
+        [
+          "were omitted",
+          "disapplied only the gateway in point (ea) (recognised legitimate interests)"
+        ]
+      ]
+    },
+    "destinations": [
+      {
+        "locator": "ukpga/2000/36/section/40",
+        "limb": "a",
+        "whole_text_changed": true,
+        "section_88": [
+          {
+            "anchor": "section-40-4A-b",
+            "text": "substituted",
+            "notice": null,
+            "same_notice_both_dates": false
+          },
+          {
+            "anchor": "section-40-5B-d",
+            "text": "substituted",
+            "notice": null,
+            "same_notice_both_dates": false
+          }
+        ],
+        "section_70_anchor": "section-40-8",
+        "section_70": "substituted"
+      },
+      {
+        "locator": "asp/2002/13/section/38",
+        "limb": "b",
+        "whole_text_changed": true,
+        "section_88": [
+          {
+            "anchor": "section-38-3A-b",
+            "text": "substituted",
+            "notice": null,
+            "same_notice_both_dates": false
+          }
+        ],
+        "section_70_anchor": "section-38-5A",
+        "section_70": "substituted"
+      },
+      {
+        "locator": "uksi/2004/3391/regulation/13",
+        "limb": "c",
+        "whole_text_changed": true,
+        "section_88": [
+          {
+            "anchor": "regulation-13-3A-b",
+            "text": "original",
+            "notice": {
+              "id": "key-34a978558c182795a55425d54cbd8beb",
+              "applied": "false",
+              "prospective": "true"
+            },
+            "same_notice_both_dates": true
+          },
+          {
+            "anchor": "regulation-13-5B-d",
+            "text": "original",
+            "notice": {
+              "id": "key-6ff495ab67cafcc424628bc4bd0d70ec",
+              "applied": "false",
+              "prospective": "true"
+            },
+            "same_notice_both_dates": true
+          }
+        ],
+        "section_70_anchor": "regulation-13-6",
+        "section_70": "substituted"
+      },
+      {
+        "locator": "ssi/2004/520/regulation/11",
+        "limb": "d",
+        "whole_text_changed": true,
+        "section_88": [
+          {
+            "anchor": "regulation-11-4A-b",
+            "text": "original",
+            "notice": {
+              "id": "key-8cd4414e4af00d940c16294df74e52ff",
+              "applied": "false",
+              "prospective": "true"
+            },
+            "same_notice_both_dates": true
+          }
+        ],
+        "section_70_anchor": "regulation-11-7",
+        "section_70": "substituted"
+      },
+      {
+        "locator": "uksi/2005/2042/regulation/45",
+        "limb": "e",
+        "whole_text_changed": true,
+        "section_88": [
+          {
+            "anchor": "regulation-45-1C-b",
+            "text": "original",
+            "notice": {
+              "id": "key-b886c5c53c45ce416faa28c02ee3da6b",
+              "applied": "false",
+              "prospective": "true"
+            },
+            "same_notice_both_dates": true
+          }
+        ],
+        "section_70_anchor": "regulation-45-1E",
+        "section_70": "substituted"
+      },
+      {
+        "locator": "ssi/2005/494/regulation/39",
+        "limb": "f",
+        "whole_text_changed": true,
+        "section_88": [
+          {
+            "anchor": "regulation-39-1C-b",
+            "text": "original",
+            "notice": {
+              "id": "key-c7f9bd5a405bc7b4c5caaddbee63ef82",
+              "applied": "false",
+              "prospective": "true"
+            },
+            "same_notice_both_dates": true
+          }
+        ],
+        "section_70_anchor": "regulation-39-1E",
+        "section_70": "substituted"
+      }
+    ],
+    "outside_control": [
+      "ssi/2009/440/regulation/10",
+      "uksi/2009/3157/regulation/9"
+    ]
+  },
+  "notices": {
+    "ukpga/1988/33/section/133/2026-12-01": {
+      "correction_slips": [],
+      "unapplied_effects": [
+        {
+          "AffectedProvisions": "s. 36(2)(b)(v) and word",
+          "AffectingProvisions": "s. 13(3)(b)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2019/17",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "s. 139AZA(1)(a)(iii) and word",
+          "AffectingProvisions": "s. 13(4)(b)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2019/17",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "s. 36(3A) (3B)",
+          "AffectingProvisions": "s. 46(2)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2008/4",
+          "Type": "substituted for s. 36(3A)"
+        },
+        {
+          "AffectedProvisions": "Sch. 3 para. 1(5)",
+          "AffectingProvisions": "s. 13(2)(d)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/19",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "s. 139AB",
+          "AffectingProvisions": "s. 28(1)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "s. 141(1A)(ca)(cb)",
+          "AffectingProvisions": "s. 29(1)(b)(iii)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "s. 141B(4)(4A)",
+          "AffectingProvisions": "s. 32(2)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "substituted for s. 141B(4)"
+        },
+        {
+          "AffectedProvisions": "s. 141B(10)-(12)",
+          "AffectingProvisions": "s. 32(6)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "s. 141C(5)(5A)",
+          "AffectingProvisions": "s. 33(2)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "substituted for s. 141C(5)"
+        },
+        {
+          "AffectedProvisions": "s. 141C(11)-(13)",
+          "AffectingProvisions": "s. 33(6)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "s. 141D",
+          "AffectingProvisions": "s. 42(1)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "s. 40(3)(ad)",
+          "AffectingProvisions": "s. 45(6)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "s. 41(4A)",
+          "AffectingProvisions": "Sch. 10 para. 28",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2004/28",
+          "Type": "inserted"
+        }
+      ]
+    },
+    "ukpga/2026/24/schedule/paragraph/4/2026-12-01": {
+      "correction_slips": [],
+      "unapplied_effects": []
+    },
+    "ukpga/2023/32/section/33D/2026-12-01": {
+      "correction_slips": [],
+      "unapplied_effects": [
+        {
+          "AffectedProvisions": "Sch. 7 para. 8(4)(ea)",
+          "AffectingProvisions": "s. 239(6)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "Sch. 7 para. 8(4A)",
+          "AffectingProvisions": "s. 239(7)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "Sch. 7 para. 8(7)(8)",
+          "AffectingProvisions": "s. 239(8)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "inserted"
+        }
+      ]
+    },
+    "ukpga/2023/32/section/33F/2026-12-01": {
+      "correction_slips": [],
+      "unapplied_effects": [
+        {
+          "AffectedProvisions": "Sch. 7 para. 8(4)(ea)",
+          "AffectingProvisions": "s. 239(6)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "Sch. 7 para. 8(4A)",
+          "AffectingProvisions": "s. 239(7)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "Sch. 7 para. 8(7)(8)",
+          "AffectingProvisions": "s. 239(8)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/20",
+          "Type": "inserted"
+        }
+      ]
+    },
+    "asc/2023/3/section/88/2026-12-01": {
+      "correction_slips": [],
+      "unapplied_effects": [
+        {
+          "AffectedProvisions": "s. 143(5)",
+          "AffectingProvisions": "Sch. 3 para. 52(c)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/asc/2026/7",
+          "Type": "inserted"
+        }
+      ]
+    },
+    "asc/2023/3/section/88/2026-12-01/welsh": {
+      "correction_slips": [],
+      "unapplied_effects": [
+        {
+          "AffectedProvisions": "s. 143(5)",
+          "AffectingProvisions": "Sch. 3 para. 52(c)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/asc/2026/7",
+          "Type": "inserted"
+        },
+        {
+          "AffectedProvisions": "Act",
+          "AffectingProvisions": "s. 43(1)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2025/34",
+          "Type": "applied by 1992 c. 42, s. 17A(5) (as substituted)"
+        }
+      ]
+    },
+    "asc/2024/3/section/20/2026-12-01/welsh": {
+      "correction_slips": [],
+      "unapplied_effects": []
+    },
+    "asc/2024/3/schedule/3/paragraph/15/2026-12-01/welsh": {
+      "correction_slips": [],
+      "unapplied_effects": []
+    }
+  }
+}

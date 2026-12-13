@@ -1,0 +1,449 @@
+{
+  "experiment": {
+    "cutoff": "2025-01-01",
+    "projection_sha256": "3b91f9bcae509165a32cc501acb25ec0bce211f505c47b8cd2a6136845db5540",
+    "vertices": 61,
+    "mentions": {
+      "absent": 16,
+      "body": 40,
+      "pin": 1797
+    },
+    "direct": 358,
+    "tagged": 17,
+    "affected": [
+      {
+        "source": "ukpga/1972/70",
+        "target": "ukpga/1990/8",
+        "absent": [
+          1739,
+          1740,
+          1741,
+          1742,
+          1743,
+          1744,
+          1745,
+          1746
+        ],
+        "retained": true
+      },
+      {
+        "source": "ukpga/1984/27",
+        "target": "ukpga/1978/30",
+        "absent": [
+          1724,
+          1725
+        ],
+        "retained": true
+      },
+      {
+        "source": "ukpga/1984/27",
+        "target": "ukpga/1988/52",
+        "absent": [
+          1723
+        ],
+        "retained": true
+      },
+      {
+        "source": "ukpga/1988/50",
+        "target": "ukpga/1996/18",
+        "absent": [
+          1265
+        ],
+        "retained": false
+      },
+      {
+        "source": "ukpga/1990/43",
+        "target": "ukpga/1996/18",
+        "absent": [
+          1306
+        ],
+        "retained": false
+      },
+      {
+        "source": "ukpga/1990/8",
+        "target": "ukpga/1972/70",
+        "absent": [
+          1178,
+          1179
+        ],
+        "retained": true
+      },
+      {
+        "source": "ukpga/2003/44",
+        "target": "nisi/1995/2994",
+        "absent": [
+          1649
+        ],
+        "retained": true
+      }
+    ],
+    "html": {
+      "mentions": 1837,
+      "direct": 356,
+      "reachable": 2767,
+      "lost": 0,
+      "longer": 25,
+      "extra": {
+        "1": 25
+      },
+      "removed": [
+        {
+          "source": "ukpga/1988/50",
+          "target": "ukpga/1996/18",
+          "instead": [
+            "ukpga/1988/50",
+            "ukpga/1992/4",
+            "ukpga/1996/18"
+          ]
+        },
+        {
+          "source": "ukpga/1990/43",
+          "target": "ukpga/1996/18",
+          "instead": [
+            "ukpga/1990/43",
+            "ukpga/1972/70",
+            "ukpga/1996/18"
+          ]
+        }
+      ]
+    },
+    "routes": [
+      {
+        "source": "ukpga/1988/50",
+        "target": "ukpga/1996/18",
+        "instead": [
+          "ukpga/1988/50",
+          "ukpga/1992/4",
+          "ukpga/1996/18"
+        ],
+        "absent": [
+          1265
+        ],
+        "witnesses": [
+          1254,
+          1002
+        ],
+        "longer": 11
+      },
+      {
+        "source": "ukpga/1990/43",
+        "target": "ukpga/1996/18",
+        "instead": [
+          "ukpga/1990/43",
+          "ukpga/1972/70",
+          "ukpga/1996/18"
+        ],
+        "absent": [
+          1306
+        ],
+        "witnesses": [
+          1300,
+          1729
+        ],
+        "longer": 14
+      }
+    ],
+    "before": {
+      "reachable": 2767,
+      "distances": {
+        "1": 358,
+        "2": 1065,
+        "3": 936,
+        "4": 300,
+        "5": 91,
+        "6": 15,
+        "7": 2
+      },
+      "pairs_sha256": "6ab94773a88b50e10ce935e1a52305a28bae5020d47891482313350727331890"
+    },
+    "after": {
+      "reachable": 2767,
+      "distances": {
+        "1": 356,
+        "2": 1057,
+        "3": 937,
+        "4": 307,
+        "5": 91,
+        "6": 17,
+        "7": 2
+      },
+      "pairs_sha256": "e36bf0ea5a3051e6b2548890e8e21b6f454c2bd6b17ce7444525a200b6b1a264"
+    },
+    "changes": [
+      {
+        "source": "anaw/2016/1",
+        "target": "ukpga/1996/18",
+        "before": 2,
+        "after": 3,
+        "via": "ukpga/1988/50"
+      },
+      {
+        "source": "anaw/2016/1",
+        "target": "uksi/1998/1833",
+        "before": 3,
+        "after": 4,
+        "via": "ukpga/1988/50"
+      },
+      {
+        "source": "anaw/2016/1",
+        "target": "uksi/2002/253",
+        "before": 3,
+        "after": 4,
+        "via": "ukpga/1988/50"
+      },
+      {
+        "source": "anaw/2016/3",
+        "target": "ukpga/1996/18",
+        "before": 2,
+        "after": 3,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "anaw/2016/3",
+        "target": "uksi/1998/1833",
+        "before": 3,
+        "after": 4,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "asp/2003/1",
+        "target": "ukpga/1996/18",
+        "before": 2,
+        "after": 3,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "asp/2003/1",
+        "target": "uksi/1998/1833",
+        "before": 3,
+        "after": 4,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "asp/2003/1",
+        "target": "uksi/2002/253",
+        "before": 3,
+        "after": 4,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "ukpga/1988/50",
+        "target": "ssi/2015/446",
+        "before": 3,
+        "after": 4,
+        "via": "ukpga/1988/50"
+      },
+      {
+        "source": "ukpga/1988/50",
+        "target": "ukpga/1996/18",
+        "before": 1,
+        "after": 2,
+        "via": "ukpga/1988/50"
+      },
+      {
+        "source": "ukpga/1988/50",
+        "target": "ukpga/1997/12",
+        "before": 5,
+        "after": 6,
+        "via": "ukpga/1988/50"
+      },
+      {
+        "source": "ukpga/1988/50",
+        "target": "ukpga/2010/15",
+        "before": 2,
+        "after": 3,
+        "via": "ukpga/1988/50"
+      },
+      {
+        "source": "ukpga/1988/50",
+        "target": "uksi/1998/1833",
+        "before": 2,
+        "after": 3,
+        "via": "ukpga/1988/50"
+      },
+      {
+        "source": "ukpga/1988/50",
+        "target": "uksi/1998/3132",
+        "before": 4,
+        "after": 5,
+        "via": "ukpga/1988/50"
+      },
+      {
+        "source": "ukpga/1988/50",
+        "target": "uksi/2002/253",
+        "before": 2,
+        "after": 3,
+        "via": "ukpga/1988/50"
+      },
+      {
+        "source": "ukpga/1988/50",
+        "target": "uksi/2015/102",
+        "before": 3,
+        "after": 4,
+        "via": "ukpga/1988/50"
+      },
+      {
+        "source": "ukpga/1990/43",
+        "target": "ssi/2015/446",
+        "before": 3,
+        "after": 4,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "ukpga/1990/43",
+        "target": "ukpga/1992/4",
+        "before": 2,
+        "after": 3,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "ukpga/1990/43",
+        "target": "ukpga/1996/18",
+        "before": 1,
+        "after": 2,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "ukpga/1990/43",
+        "target": "ukpga/1997/12",
+        "before": 5,
+        "after": 6,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "ukpga/1990/43",
+        "target": "ukpga/2010/15",
+        "before": 2,
+        "after": 3,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "ukpga/1990/43",
+        "target": "uksi/1998/1833",
+        "before": 2,
+        "after": 3,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "ukpga/1990/43",
+        "target": "uksi/1998/3132",
+        "before": 4,
+        "after": 5,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "ukpga/1990/43",
+        "target": "uksi/2002/253",
+        "before": 2,
+        "after": 3,
+        "via": "ukpga/1990/43"
+      },
+      {
+        "source": "ukpga/1990/43",
+        "target": "uksi/2015/102",
+        "before": 3,
+        "after": 4,
+        "via": "ukpga/1990/43"
+      }
+    ]
+  },
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "name": "Lexfold.Detours.distance_formula",
+        "file": "Detours.lean",
+        "line": 82,
+        "meaning": "If every deleted arrow ends at the same vertex, an original walk of at most n steps exists exactly when a retained walk fits that limit or one deleted arrow between two retained walks fits it."
+      },
+      {
+        "name": "Lexfold.Detours.one_target",
+        "file": "Detours.lean",
+        "line": 111,
+        "meaning": "For deletions into one vertex, reachability is unchanged and each shortest distance rises by at most b exactly when every deleted arrow has a replacement of at most b + 1 steps in the retained graph."
+      },
+      {
+        "name": "Lexfold.Detours.many_targets",
+        "file": "Detours.lean",
+        "line": 140,
+        "meaning": "List every deletion target. If each missing arrow can be replaced in the final graph in at most one step plus its target’s allowance, the sum of the listed allowances bounds every increase in shortest distance and reachability is unchanged."
+      },
+      {
+        "name": "Lexfold.Detours.chain",
+        "file": "Detours.lean",
+        "line": 221,
+        "meaning": "Give each of k consecutive blocks of b + 1 steps a direct arrow. Removing the shortcuts takes the end-to-end distance from k to k + k × b. For positive b, exactly k distinct targets lose an arrow."
+      },
+      {
+        "name": "Lexfold.Detours.sharp",
+        "file": "Detours.lean",
+        "line": 263,
+        "meaning": "In the chain of k blocks the smallest allowance covering all shortest distances is k × b. Two targets with one extra step each can therefore require two extra steps overall."
+      },
+      {
+        "name": "Lexfold.Detours.certificate",
+        "file": "Detours.lean",
+        "line": 360,
+        "meaning": "The Housing Act 1988 and Environmental Protection Act 1990 lose direct links to the Employment Rights Act 1996. Their only two-step alternatives go through the Social Security Contributions and Benefits Act 1992 and the Local Government Act 1972 respectively."
+      },
+      {
+        "name": "Lexfold.Detours.dated",
+        "file": "Detours.lean",
+        "line": 387,
+        "meaning": "For the two encoded graphs of 61 instruments, reachability is the same and the smallest allowance covering all increases in shortest distance is one step."
+      }
+    ],
+    "mutations": [
+      [
+        "original",
+        "y.val ∈ (rows[x.val]?).getD []",
+        "x.val ∈ (rows[y.val]?).getD []",
+        "22 27"
+      ],
+      [
+        "retained",
+        "x = 22 ∨ x = 24",
+        "x = 22 ∧ x = 24",
+        "22 27"
+      ],
+      [
+        "retained",
+        "y = 27",
+        "y = 26",
+        "22 26"
+      ],
+      [
+        "line",
+        "x + 1",
+        "x + 2",
+        "0 1"
+      ]
+    ],
+    "restriction": "Requiring different endpoints would exclude every journey from a vertex to itself.",
+    "ordered_pairs": 3721,
+    "trace_sha256": "e402be370dd7a4c625fa5ea5e9515f733ce442aef34754d5754c93aa5cdbdab6",
+    "inputs": {
+      "verify.py": "d1df3f0bc03eebc76a620075c73665579c60f20f5609e25a6cc9cb613da4698f",
+      "crosscheck.py": "c428fe58a4795c9283b88cd4e75fff7065ba0661383f838ceeb81463aa0b3f73",
+      "descriptions.json": "1acefba2b97ce39d56e9921e131567e75e2953840bbbfe6d66f8f44eb5c6be26",
+      "../../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92",
+      "Detours.lean": "07088a4f55f0cdd4614a0aa2e5fdeb1ec56f1e029cc35c68ee52ac21e5027ca0",
+      "Statements.lean": "b32ad01b2f500f7903d0b2b41c8b888a7e25b1addebe3e16b423a134b01b503d",
+      "Trace.lean": "0130f41312cd7729dbbd49eb6a9063124358e736a924d71d12e9fe24c861e419"
+    }
+  }
+}

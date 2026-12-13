@@ -1,0 +1,34 @@
+{
+  "bill.json": {
+    "url": "https://bills-api.parliament.uk/api/v1/Bills/3832/Publications",
+    "saved_utc": "2026-12-13T04:01:14+00:00",
+    "original_bytes": 79506,
+    "original_sha256": "c8f2d701786648ff50d63057391412a8644443de13971f9cc23a6eb3a0a86d88",
+    "extract": "catalogue.json",
+    "extract_sha256": "58d70b434dd6d0647f2694247621bf6fd8b9b0a5410cd1288d5b3541bc52bd3e"
+  },
+  "5901041.xml": {
+    "url": "https://bills-api.parliament.uk/api/v1/Publications/56544/Documents/5216/Download",
+    "saved_utc": "2026-12-13T04:01:25+00:00",
+    "original_bytes": 1206864,
+    "original_sha256": "004c45979d9de5091b3f1b277c632a709824bdcc258481748cc85f7b1fc8cddd",
+    "extract": "5901041.xml.gz",
+    "extract_sha256": "9e745d556b1e268c32e40a9af4fdb54cba4465436a11bcda404f97a63f795f9f"
+  },
+  "5901059.html": {
+    "url": "https://bills-api.parliament.uk/api/v1/Publications/57769/Documents/5630/Download",
+    "saved_utc": "2026-12-13T04:01:25+00:00",
+    "original_bytes": 2521205,
+    "original_sha256": "c21d20a08cc0f60f1205ce90d3a62378bbd49d4b37f50a418bd3855a0b24e7ad",
+    "extract": "5901059.html.gz",
+    "extract_sha256": "8e32aefecfb29db98f4d8002b182c7f158c264bfd7ae31d15883c979114c4191"
+  },
+  "5901082.xml": {
+    "url": "https://bills-api.parliament.uk/api/v1/Publications/59797/Documents/6230/Download",
+    "saved_utc": "2026-12-13T04:01:25+00:00",
+    "original_bytes": 1224008,
+    "original_sha256": "322be5d6d4a4e60cc838ffb93ca20a6c1aa9e890381dec2dde854c766984c34b",
+    "extract": "5901082.xml.gz",
+    "extract_sha256": "a700bbd04b787092786baeb38f9fa19414075d2fb1d5a331f81b72e17548c5c2"
+  }
+}

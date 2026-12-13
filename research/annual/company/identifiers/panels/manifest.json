@@ -1,0 +1,115 @@
+{
+  "appointment.pdf": {
+    "file": "appointment.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:45:48+00:00",
+    "sha256": "948d4ff3e9b2b4787a8cb212120b825d7c115fa7ecb32921574750276d94b711",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1382/pdfs/uksi_20231382_en.pdf"
+  },
+  "appointment.xml": {
+    "file": "appointment.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:44:43+00:00",
+    "sha256": "9b479edb39c87358f84230003fa1ffc02100af4178405f9b7b6f6eb640d8b8dc",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1382/made/data.xml"
+  },
+  "authority.xml": {
+    "file": "authority.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:45:58+00:00",
+    "sha256": "b722b34f43e9b3b8d5f4064435018d1777c57c8d556606b89629098625fc6d68",
+    "url": "https://www.legislation.gov.uk/uksi/2023/779/regulation/4/made/data.xml"
+  },
+  "context.xml": {
+    "file": "context.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:41:04+00:00",
+    "sha256": "03912568570462d5bdc9c6f15024a97411bf40745111cedf976f44a381744e88",
+    "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/138JA/2026-12-01/data.xml"
+  },
+  "copy.pdf": {
+    "file": "copy.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:40:58+00:00",
+    "sha256": "fc6e146b77a2a02a5f5f224de32bf78a340038b4af565b058ee9c4e3a8162522",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1273/pdfs/uksi_20231273_en.pdf"
+  },
+  "explanatory.pdf": {
+    "file": "explanatory.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:41:43+00:00",
+    "sha256": "d36885c1959d296a2a3fa394862ff2619084ea4ed0dcb087b4497e948d69033b",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1273/pdfs/uksiem_20231273_en_001.pdf"
+  },
+  "fca.xml": {
+    "file": "fca.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:42:11+00:00",
+    "sha256": "2a71252b0ee7414ecb666485f3c161b79b5621c2c645eeadddde228b1f7a8d10",
+    "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/1MA/2026-12-01/data.xml"
+  },
+  "later.xml": {
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T13:40:53+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1273/regulation/2/2026-12-01/data.xml"
+  },
+  "notes.pdf": {
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T13:41:09+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1273/pdfs/uksiem_20231273_en.pdf"
+  },
+  "page.html": {
+    "file": "page.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:41:54+00:00",
+    "sha256": "566ad8c4a422dcf3303c0a85b229a81df23a5a75cdbfc5474e01cafffce09839",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1273/made"
+  },
+  "power.pdf": {
+    "file": "power.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:46:03+00:00",
+    "sha256": "5281f5d537b1680c2ba1785dd70b84677a5ed374b767ca3624b66bcc4b7b6c16",
+    "url": "https://www.legislation.gov.uk/uksi/2023/779/pdfs/uksi_20230779_en.pdf"
+  },
+  "power.xml": {
+    "failure": "curl: (28) Operation timed out after 55002 milliseconds with 0 bytes received\n",
+    "http": 0,
+    "observed": "2026-12-13T13:45:43+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/2023/779/made/data.xml"
+  },
+  "pra.xml": {
+    "file": "pra.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:42:05+00:00",
+    "sha256": "34dd111841e04e1aa284d45cf2c6bfdba281e59b2143dfdf52c436763a41b670",
+    "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/2LA/2026-12-01/data.xml"
+  },
+  "publication.xml": {
+    "failure": "HTTP 307",
+    "http": 307,
+    "observed": "2026-12-13T13:41:49+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1273/data.xml"
+  },
+  "regulation.xml": {
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T13:40:47+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1273/regulation/2/2025-01-01/data.xml"
+  },
+  "result.html": {
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T13:41:59+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1273/2026-12-01"
+  },
+  "terms.xml": {
+    "file": "terms.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:40:42+00:00",
+    "sha256": "09843d78bb28a256c1a8b82ca143a2babca6f9f9d427accaf8dcad5e2f99aa4b",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1273/made/data.xml"
+  }
+}

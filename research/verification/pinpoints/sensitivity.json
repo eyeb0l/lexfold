@@ -1,0 +1,234 @@
+{
+  "all": {
+    "direct": [
+      358,
+      353
+    ],
+    "extra_steps": {
+      "1": 70,
+      "2": 6,
+      "3": 6,
+      "5": 2
+    },
+    "hits": [
+      1853,
+      1833
+    ],
+    "longer": 84,
+    "reachable": [
+      2767,
+      2767
+    ],
+    "removed": [
+      {
+        "replacement": [
+          "ukpga/1984/27",
+          "ukpga/1972/70",
+          "ukpga/1971/77",
+          "ukpga/2020/17",
+          "ukpga/2012/5",
+          "ukpga/2009/4",
+          "ukpga/1997/8"
+        ],
+        "source": "ukpga/1984/27",
+        "target": "ukpga/1997/8"
+      },
+      {
+        "replacement": [
+          "ukpga/1985/70",
+          "ukpga/1988/50",
+          "ukpga/2006/46"
+        ],
+        "source": "ukpga/1985/70",
+        "target": "ukpga/2006/46"
+      },
+      {
+        "replacement": [
+          "ukpga/1990/43",
+          "ukpga/1984/27",
+          "ukpga/1972/70"
+        ],
+        "source": "ukpga/1990/43",
+        "target": "ukpga/1972/70"
+      },
+      {
+        "replacement": [
+          "ukpga/1990/43",
+          "ukpga/1984/27",
+          "ukpga/1990/8"
+        ],
+        "source": "ukpga/1990/43",
+        "target": "ukpga/1990/8"
+      },
+      {
+        "replacement": [
+          "ukpga/1990/43",
+          "ukpga/1996/18",
+          "ukpga/2006/46"
+        ],
+        "source": "ukpga/1990/43",
+        "target": "ukpga/2006/46"
+      }
+    ]
+  },
+  "excluding_prospective": {
+    "direct": [
+      349,
+      344
+    ],
+    "extra_steps": {
+      "1": 87,
+      "2": 12,
+      "3": 2,
+      "4": 4,
+      "5": 2
+    },
+    "hits": [
+      1831,
+      1811
+    ],
+    "longer": 107,
+    "reachable": [
+      2713,
+      2713
+    ],
+    "removed": [
+      {
+        "replacement": [
+          "ukpga/1984/27",
+          "ukpga/1972/70",
+          "ukpga/1996/18",
+          "ukpga/1992/4",
+          "ukpga/2007/3",
+          "ukpga/2009/4",
+          "ukpga/1997/8"
+        ],
+        "source": "ukpga/1984/27",
+        "target": "ukpga/1997/8"
+      },
+      {
+        "replacement": [
+          "ukpga/1985/70",
+          "ukpga/1988/50",
+          "ukpga/2006/46"
+        ],
+        "source": "ukpga/1985/70",
+        "target": "ukpga/2006/46"
+      },
+      {
+        "replacement": [
+          "ukpga/1990/43",
+          "ukpga/1984/27",
+          "ukpga/1972/70"
+        ],
+        "source": "ukpga/1990/43",
+        "target": "ukpga/1972/70"
+      },
+      {
+        "replacement": [
+          "ukpga/1990/43",
+          "ukpga/1984/27",
+          "ukpga/1990/8"
+        ],
+        "source": "ukpga/1990/43",
+        "target": "ukpga/1990/8"
+      },
+      {
+        "replacement": [
+          "ukpga/1990/43",
+          "ukpga/1996/18",
+          "ukpga/2006/46"
+        ],
+        "source": "ukpga/1990/43",
+        "target": "ukpga/2006/46"
+      }
+    ]
+  },
+  "instruments": 6,
+  "keeping_inner_changes": {
+    "direct": [
+      358,
+      357
+    ],
+    "extra_steps": {
+      "1": 5
+    },
+    "hits": [
+      1853,
+      1846
+    ],
+    "longer": 5,
+    "reachable": [
+      2767,
+      2767
+    ],
+    "removed": [
+      {
+        "replacement": [
+          "ukpga/1990/43",
+          "ukpga/1972/70",
+          "ukpga/1990/8"
+        ],
+        "source": "ukpga/1990/43",
+        "target": "ukpga/1990/8"
+      }
+    ]
+  },
+  "keeping_linked_additions": {
+    "direct": [
+      358,
+      354
+    ],
+    "extra_steps": {
+      "1": 29
+    },
+    "hits": [
+      1853,
+      1834
+    ],
+    "longer": 29,
+    "reachable": [
+      2767,
+      2767
+    ],
+    "removed": [
+      {
+        "replacement": [
+          "ukpga/1985/70",
+          "ukpga/1988/50",
+          "ukpga/2006/46"
+        ],
+        "source": "ukpga/1985/70",
+        "target": "ukpga/2006/46"
+      },
+      {
+        "replacement": [
+          "ukpga/1990/43",
+          "ukpga/1984/27",
+          "ukpga/1972/70"
+        ],
+        "source": "ukpga/1990/43",
+        "target": "ukpga/1972/70"
+      },
+      {
+        "replacement": [
+          "ukpga/1990/43",
+          "ukpga/1984/27",
+          "ukpga/1990/8"
+        ],
+        "source": "ukpga/1990/43",
+        "target": "ukpga/1990/8"
+      },
+      {
+        "replacement": [
+          "ukpga/1990/43",
+          "ukpga/1996/18",
+          "ukpga/2006/46"
+        ],
+        "source": "ukpga/1990/43",
+        "target": "ukpga/2006/46"
+      }
+    ]
+  },
+  "marked": 20
+}

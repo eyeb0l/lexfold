@@ -1,0 +1,61 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:42:20+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/31/resources"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/31/resources",
+    "file": "1.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:42:20+00:00",
+    "sha256": "6bc57a8afba4485de14b813e95699aae0490329aabe4e103687ef403b84f6392",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/31/resources"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T08:42:25+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/31/enacted/resources"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/31/enacted/resources",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T08:42:25+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/31/enacted/resources"
+  },
+  "3.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:42:30+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/31"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/31",
+    "file": "3.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:42:30+00:00",
+    "sha256": "ece0917fa874dddfbce7d16a95206f7e5b34dfedd297b062ff0f67d3d2a9eafe",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/31"
+  },
+  "4.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:42:36+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/31/resources/2026-12-01"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/31/resources/2026-12-01",
+    "file": "4.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:42:36+00:00",
+    "sha256": "b52619f5e88008e92bb3f5995219ff1c5a65f7aa905430d1653d821ac2324626",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/31/resources/2026-12-01"
+  }
+}

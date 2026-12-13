@@ -1,0 +1,282 @@
+{
+  "anchors": {
+    "crest": 73,
+    "formula": 6,
+    "local": 19976,
+    "marker": 3614,
+    "outward": 6040
+  },
+  "below_section": {
+    "different": 1,
+    "same": 21
+  },
+  "evidence": {
+    "also_used_without_warning": {
+      "https://www.legislation.gov.uk/ukpga/2004/34/section/95": 8,
+      "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC": 9
+    },
+    "cases": {
+      "chapter-seven": 1,
+      "consents": 1,
+      "contents": 2,
+      "definition": 1,
+      "film": 8,
+      "infrastructure": 3,
+      "joined-schedule": 5,
+      "levels": 3,
+      "next-subsection": 1,
+      "part-nine": 1,
+      "premium": 1,
+      "range": 2,
+      "roman": 1
+    },
+    "distinct_outward": 20,
+    "local": 4,
+    "outward": {
+      "context": 16,
+      "fragment": 1,
+      "http": 12,
+      "prose": 1
+    },
+    "outward_texts": 8,
+    "responses": {
+      "200": 59,
+      "301": 1,
+      "404": 13,
+      "500": 1
+    },
+    "single_views": 17,
+    "with_redirect": 8
+  },
+  "form": {
+    "absolute": 5174,
+    "page": 1,
+    "root": 865
+  },
+  "kind": {
+    "Citation": 2839,
+    "ExternalLink": 3201
+  },
+  "labels": {
+    "distinct": 1727,
+    "most": 154,
+    "once": 1057,
+    "repeated": 670
+  },
+  "literal": {
+    "distinct": 2095,
+    "most": 120,
+    "once": 967,
+    "repeated": 1128
+  },
+  "named": {
+    "by_level": {
+      "article": {
+        "same": 22
+      },
+      "chapter": {
+        "different": 2,
+        "same": 39
+      },
+      "paragraph": {
+        "absent": 232,
+        "different": 39,
+        "same": 129
+      },
+      "part": {
+        "absent": 4,
+        "different": 7,
+        "same": 157
+      },
+      "regulation": {
+        "same": 39
+      },
+      "schedule": {
+        "same": 140
+      },
+      "section": {
+        "absent": 2,
+        "different": 2,
+        "same": 1151
+      }
+    },
+    "count": 1965,
+    "differences": {
+      "Roman": 9,
+      "earlier outer paragraph": 39,
+      "review": 2
+    },
+    "results": {
+      "absent": 238,
+      "different": 50,
+      "same": 1677
+    }
+  },
+  "ranges": {
+    "endpoints": {
+      "local": 281,
+      "outward": 14,
+      "plain": 67
+    },
+    "excluding_film_and_games": {
+      "directions": 22,
+      "governed": 101,
+      "outward": 58,
+      "results": {
+        "quotation": 3,
+        "same": 55
+      },
+      "with_outward": 8
+    },
+    "explicit": {
+      "directions": 24,
+      "governed": 109,
+      "outward": 74,
+      "results": {
+        "different": 8,
+        "quotation": 3,
+        "same": 63
+      },
+      "with_outward": 10
+    },
+    "lines": {
+      "other wording": 157,
+      "range": 24
+    },
+    "linked_as_expected": 20,
+    "pairs": {
+      "elsewhere": 6,
+      "host": 132,
+      "outward/outward": 7,
+      "plain/local": 1,
+      "plain/plain": 33,
+      "split": 2
+    }
+  },
+  "region": {
+    "Body": 3189,
+    "PrimaryPrelims": 6,
+    "Schedules": 2845
+  },
+  "resolved": {
+    "distinct": 2095,
+    "most": 120,
+    "once": 967,
+    "repeated": 1128
+  },
+  "review": [
+    {
+      "code": "out-ukpga-10-36",
+      "reading": "joined segments"
+    },
+    {
+      "code": "out-ukpga-11-5",
+      "reading": "empty segment"
+    },
+    {
+      "code": "out-ukpga-12-1",
+      "reading": "joined segments"
+    },
+    {
+      "code": "out-ukpga-12-4",
+      "reading": "joined segments"
+    },
+    {
+      "code": "out-ukpga-12-10",
+      "reading": "joined segments"
+    },
+    {
+      "code": "out-ukpga-12-11",
+      "reading": "joined segments"
+    },
+    {
+      "code": "out-ukpga-12-15",
+      "reading": "joined segments"
+    },
+    {
+      "code": "out-ukpga-12-19",
+      "reading": "joined segments"
+    },
+    {
+      "code": "out-ukpga-22-207",
+      "reading": "text in path"
+    },
+    {
+      "code": "out-ukpga-26-714",
+      "reading": "fragment"
+    },
+    {
+      "code": "out-ukpga-26-717",
+      "reading": "fragment"
+    }
+  ],
+  "same_instrument": 34,
+  "scheme": {
+    "document": 5173,
+    "european": 25,
+    "id": 840,
+    "unclassified": 2
+  },
+  "scope": {
+    "contents": 214,
+    "fragment": 2,
+    "instrument": 2003,
+    "provision": 3812,
+    "unclassified": 9
+  },
+  "section_refs": 853,
+  "short": {
+    "collisions_outside": 560,
+    "count": 815,
+    "in_quotations": 2,
+    "instruction": {
+      "different": 4,
+      "no words": 1,
+      "same": 810
+    },
+    "joint": {
+      "different / different": 4,
+      "different / same": 62,
+      "no section path / no words": 1,
+      "same / same": 748
+    },
+    "nearest": {
+      "different": 66,
+      "no section path": 1,
+      "same": 748
+    },
+    "nearest_method": {
+      "earlier": 618,
+      "following": 7,
+      "line": 190
+    },
+    "prior": {
+      "different": 48,
+      "none": 15,
+      "same": 752
+    },
+    "prior_in_collisions": {
+      "different": 31,
+      "none": 12,
+      "same": 517
+    }
+  },
+  "texts": 73,
+  "total_anchors": 29709,
+  "unit": {
+    "cell": 12,
+    "heading": 102,
+    "row": 7,
+    "text": 5803,
+    "whole heading": 116
+  },
+  "where_label_and_href_repeat": {
+    "distinct": 4025,
+    "most": 91,
+    "once": 3243,
+    "repeated": 782
+  },
+  "whitespace_only": 0,
+  "with_outward": 53,
+  "xml_ids": 4915
+}

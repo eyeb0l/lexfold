@@ -1,0 +1,87 @@
+[
+  {
+    "draft": "HOU-D1",
+    "question": "Can one receipt date stand for a deposit paid in parts?",
+    "finding": "The draft preserves the date for each classified amount. One date for a total can give the wrong answer as soon as two positive amounts have different effective dates. Daily totals are enough to recover every amount that has reached day 30.",
+    "limits": "The comparison uses the English rules at 1 January 2025. It assumes that the tenancy, payment, payer, agreement and any ordinary receipt have been identified. A missing consent finding stays unresolved. The arithmetic cannot establish a breach, the number of deposits, the information due on a top-up or a remedy.",
+    "claims": [
+      {"name": "Deposit.receipt", "statement": "The two routes agree for each portion, including a disputed conversion and a payment outside section 213."},
+      {"name": "Deposit.relocation", "statement": "For any commencement and any finite list of portions, the established amounts and dates are unchanged."},
+      {"name": "Deposit.changeOfText", "statement": "Moving commencement from the agreement date to the next day changes the applicable text while leaving the result unchanged."},
+      {"name": "Deposit.recover", "statement": "The increase in the cumulative amount between days 29 and 30 for a particular receipt date recovers exactly the amount attributed to that date."},
+      {"name": "Deposit.sufficientAndNecessary", "statement": "Two ledgers agree at every day-30 cut-off exactly when they have the same total on every effective receipt date."},
+      {"name": "Deposit.cannotMerge", "statement": "At the earlier thirtieth day, no single date for the sum of two positive amounts on different dates gives the correct cumulative amount."},
+      {"name": "Deposit.inclusiveCount", "statement": "On the separate holding-deposit clock, day 15 is receipt plus 14. In the simple paragraph 4(c) case the repayment period ends six days later. A valid written replacement date moves that starting point."}
+    ],
+    "examples": [
+      {
+        "label": "The payer is someone else",
+        "facts": "A parent paid the holding deposit on the tenant’s behalf. The tenant alone agreed to convert it and lacked authority to speak for the parent.",
+        "result": "No deemed receipt is established on this route.",
+        "reason": "Paragraph 6(b) requires the payer’s consent. An ordinary receipt or a repayment obligation would need separate consideration."
+      },
+      {
+        "label": "The evidence is incomplete",
+        "facts": "A landlord records £120 as security. The payer disputes agreeing to the transfer and no finding has been made.",
+        "result": "Leave the conversion unresolved.",
+        "reason": "A bookkeeping label cannot supply a missing fact. The numerical comparison includes only established dates."
+      },
+      {
+        "label": "The agreement crosses commencement",
+        "facts": "The holding deposit arrived on 1 March. The draft hypothetically starts on 10 March, the day of the agreement. The payer authorises £120 towards security.",
+        "result": "Clause 4 points to the new provision. Both texts give 10 March.",
+        "reason": "The agreement selects the text. An agreement on 9 March would remain under the former paragraph 7."
+      },
+      {
+        "label": "A licence outside the housing rule",
+        "facts": "An English licence falls within the Tenant Fees Act definition but is outside the 2025 shorthold tenancy test.",
+        "result": "Outside this section 213 comparison.",
+        "reason": "A cross-reference to the Fees Act leaves the Housing Act’s conditions for coverage in place."
+      }
+    ]
+  },
+  {
+    "draft": "PLN-D1",
+    "question": "Does naming the English recorder once preserve all three of its functions?",
+    "finding": "The draft and the 2001 Order resolve all three references to the same body. Two files can confirm that result against the seven possible copying errors. Identifying any one of the eight patterns takes five fixed files, or four if the answers guide the next test.",
+    "limits": "This is the ordinary English section 8(2) route with other facts supplied. The study flags certain early notices for review. It does not decide listing, demolition, reasonable access, calendar-month sufficiency, later retention consent, statutory exceptions or criminal liability. The test counts depend on using one notice label per file.",
+    "claims": [
+      {"name": "Record.recording", "statement": "Applying the Order to each occurrence gives the same result as the draft for every combination of the modelled facts and event positions."},
+      {"name": "Record.continuity", "statement": "Selecting the former or proposed text by when works begin preserves the result for any commencement."},
+      {"name": "Record.changeOfText", "statement": "Works starting exactly at commencement use the new text. Delaying commencement by one event changes the text but preserves the result."},
+      {"name": "Record.scopeOfCaution", "statement": "Both routes flag precisely those otherwise successful files in which the notice has not been placed strictly after the grant."},
+      {"name": "Record.earlierNotice", "statement": "A file that passes with a notice before commencement and works from commencement still passes. Discarding the only notice makes that file fail."},
+      {"name": "Record.probe", "statement": "With the remaining conditions satisfied, each diagnostic file gives the same answer as the full section 8(2) test with the selected names."},
+      {"name": "Record.grouped", "statement": "Grouping the files by the name used for notice preserves every answer in each group."},
+      {"name": "Record.twoToConfirm", "statement": "One access file and one reply file can distinguish the required reading from every incomplete substitution. One file always leaves at least one copying error undetected."},
+      {"name": "Record.fiveToDiagnose", "statement": "Five fixed files can distinguish all eight patterns. Every shorter fixed list leaves some pair indistinguishable."},
+      {"name": "Record.fourAdaptive", "statement": "Four files suffice if earlier results can guide the next choice. No strategy using at most three can distinguish all eight patterns."}
+    ],
+    "examples": [
+      {
+        "label": "The old reference survives in one place",
+        "facts": "Consent and conditions are in order. The Commission gets notice and its authorised officer replies in writing after notice that it declines to record. There is no month of access.",
+        "result": "The written route suffices on those facts.",
+        "reason": "A rewrite that corrects the recipient but leaves the old name in the response limb will reject this file."
+      },
+      {
+        "label": "The second route hides the error",
+        "facts": "The Commission gets notice, receives a full qualifying opportunity and also supplies a qualifying written response.",
+        "result": "The file passes even if a copyist has used the wrong name on either one of the two alternatives.",
+        "reason": "Test the two routes separately. A successful response can conceal a broken access test, and conversely."
+      },
+      {
+        "label": "The grant came second",
+        "facts": "There was one notice, then consent, then a full month of reasonable access before works. All the other requirements are met.",
+        "result": "The express timing checks pass. Refer the notice for legal review.",
+        "reason": "Lord Hope’s reasoning in Shimizu assumes that grant precedes notification. The validity of this early notice was not the issue decided."
+      },
+      {
+        "label": "The new text starts tomorrow",
+        "facts": "After grant, an effective notice goes to the Commission. The draft starts the next day. A qualifying written response follows, before works begin.",
+        "result": "The notice survives the switch.",
+        "reason": "Clause 3(2) carries forward the notice’s existing effect. It supplies no missing authority and repairs no earlier defect."
+      }
+    ]
+  }
+]

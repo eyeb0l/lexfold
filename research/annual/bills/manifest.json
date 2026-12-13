@@ -1,0 +1,53 @@
+{
+  "introduced.pdf": {
+    "file": "introduced.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:00:20+00:00",
+    "sha256": "49c99b0a48b4efd24d34e19e8e296fe8d3f4407b4295c0ab66dd2151ac3dbc99",
+    "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/introduction/bill-as-introduced.pdf"
+  },
+  "minutes.pdf": {
+    "extract": {
+      "file": "minutes-page-2-extract.pdf.gz",
+      "label": "Page 2 extract - Scottish Parliament, Minutes of Proceedings, 17 December 2024",
+      "sha256": "8bba3c485e833bd8898244f0519d9fa7a35f0f6a6d08a5035f37b80b3cef7d0f",
+      "source_page": 2,
+      "writer": "pypdf 6.16.1"
+    },
+    "source": {
+      "file": "minutes.pdf.gz",
+      "http": 200,
+      "observed": "2026-12-13T04:08:10+00:00",
+      "sha256": "ec41a0289f54a72d02bd22dc080069606a1d4176257de8addd5ccae73756cda6",
+      "url": "https://www.parliament.scot/-/media/files/chamber-office/minutes-of-proceedings/december-2024/chamber_minutes_20241217.pdf"
+    }
+  },
+  "passed.pdf": {
+    "file": "passed.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:00:31+00:00",
+    "sha256": "864f08ba9e9dd350a8199b5960f7a2be68d9a7776e176647a94a3decaf88cd21",
+    "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/stage-3/bill-as-passed.pdf"
+  },
+  "printing.pdf": {
+    "file": "printing.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:06:43+00:00",
+    "sha256": "7e753469e2dbf36c78f536d7b5e3493d1aad8cc2cc23234097e833ec43a12b33",
+    "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/stage-3/spbill42bpcs062024.pdf"
+  },
+  "stage2.pdf": {
+    "file": "stage2.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:00:26+00:00",
+    "sha256": "b2e0f2c3d380ddfb6fac1f8d395b4725b06c88f8d473da06de9a1763f9280d2b",
+    "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/stage-2/bill-as-amended-at-stage-2.pdf"
+  },
+  "stage3.pdf": {
+    "file": "stage3.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:06:38+00:00",
+    "sha256": "d5b2e819c17bc94e7225ca1f705cef397ce35c17e824a8a382a5e8c7bcc68b54",
+    "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/stage-3/marshalled-list-of-amendments-for-stage-3.pdf"
+  }
+}

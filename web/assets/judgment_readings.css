@@ -1,0 +1,141 @@
+/* A shared reading desk for the case register and the search experiment. */
+.judgment-tally {
+  display:grid; grid-template-columns:1fr minmax(23rem,.88fr); gap:var(--gap);
+  align-items:center; padding:2.3rem 0 2.7rem; border-block:1px solid var(--rule);
+}
+.judgment-tally h2,.case-register h2 { margin-bottom:1.2rem; }
+.judgment-tally p { max-width:55ch; }
+.judgment-tally table { table-layout:fixed; }
+.judgment-tally caption { font-size:.88rem; padding:0 0 .6rem; text-align:left; color:var(--muted); }
+.judgment-tally th,.judgment-tally td { text-align:center; padding:.5rem .32rem; vertical-align:middle; }
+.judgment-tally th:first-child { text-align:left; }
+.judgment-tally tbody td { padding:0; color:var(--muted); }
+.judgment-tally td.coincide { background:var(--sage); }
+.judgment-tally td a { display:block; padding:.55rem .1rem; font:570 1.4rem var(--serif); }
+.case-register { margin:3.5rem 0 1.75rem; }
+.case-register .measure { max-width:72ch; }
+.case-register .filters label:first-child { flex-grow:2; }
+.case-pair>summary {
+  display:grid; align-items:center; gap:clamp(.8rem,2.3vw,2rem);
+  grid-template-columns:minmax(10rem,1.1fr) 3fr minmax(9rem,1fr) auto;
+  padding:1.35rem .45rem;
+}
+.case-pair>summary span { font:545 1rem/1.4 var(--body); color:inherit; }
+.case-pair>summary .pair-name { font:550 clamp(1.3rem,1.7vw,1.65rem)/1.25 var(--serif); }
+.case-pair>summary .pair-answer { font-size:.94rem; }
+.case-pair>summary small { display:block; margin-top:.25rem; font:420 .9rem/1.45 var(--body); }
+.case-pair[open]>summary { background:var(--sage); padding-inline:1rem; }
+.case-register details.case-pair:target { border-top:2px solid var(--green); background:transparent; box-shadow:none; }
+.pair-body { padding:1.2rem 1rem .6rem; }
+.case-sources { display:flex; flex-wrap:wrap; gap:.8rem 1.8rem; font-size:.92rem; }
+.case-sources a { min-height:1.65rem; }
+.case-sources + p.small { margin-top:.9rem; }
+.paired-claims { display:grid; grid-template-columns:1fr 1fr; gap:0; margin-block:2.1rem 1.8rem; }
+.paired-claims>section { min-width:0; }
+.paired-claims>section:first-child { padding-right:calc(var(--gap)*.55); }
+.paired-claims>section+section { padding-left:calc(var(--gap)*.55); border-left:1px solid var(--line); }
+.paired-claims h3 { display:flex; flex-wrap:wrap; align-items:baseline; gap:.4rem 1rem; }
+.paired-claims h3 span,.check-call {
+  font:600 .955rem/1.5 var(--body); color:var(--ruby);
+}
+.paired-claims h4 { font-size:1.3rem; line-height:1.3; margin:1.2rem 0 .65rem; text-wrap:pretty; }
+.pair-body p { margin-bottom:.85em; max-width:80ch; }
+.pair-body p.small { font-size:.92rem; line-height:1.57; color:var(--muted); }
+.pair-compare,.case-review {
+  display:grid; grid-template-columns:1.3fr 3fr; align-items:start;
+  column-gap:var(--gap); padding-block:1.6rem 1rem; border-top:1px solid var(--line);
+}
+.later-review:target { border-top:2px solid var(--ruby); }
+.later-review>summary { flex-wrap:wrap; }
+.later-review>summary span { color:var(--ruby); font-weight:580; font-size:.96rem; }
+.later-review:last-of-type { margin-bottom:1.25rem; }
+.later-review .case-review { padding-bottom:0; }
+.pair-compare h3,.case-review h3 { grid-column:1; line-height:1.2; }
+.pair-compare>*:not(h3),.case-review>*:not(h3) { grid-column:2; }
+.pin-list { display:flex; flex-wrap:wrap; list-style:none; gap:.45rem; margin:.6rem 0 .75rem; padding:0; }
+.pin-list a {
+  display:block; border:1px solid var(--rule); padding:.26rem .55rem;
+  text-decoration:none; font-size:.925rem; font-variant-numeric:tabular-nums;
+}
+.pin-list .focal { background:var(--green); color:white; border-color:var(--green); }
+.pin-list a:hover { color:white; background:var(--ruby); border-color:var(--ruby); }
+.yield-check {
+  font:400 .96rem/1.57 var(--body); margin:2.1rem 0 2.5rem;
+  padding:1.5rem 0 1rem; border-block:2px solid var(--green);
+}
+.yield-check h3 { margin:0 0 1.4rem; font-size:1.72rem; }
+.opening-choices { display:grid; grid-template-columns:1fr 1.28fr; gap:.8rem 1rem; margin-bottom:1rem; }
+.opening-choices label { display:grid; gap:.4rem; font-weight:580; font-size:.9rem; min-width:0; }
+.yield-check select { width:100%; font-size:1rem; font-weight:430; }
+.yield-check #rule-note { color:var(--muted); }
+.rate-heading,.rate-line {
+  display:grid; grid-template-columns:1fr 1.2fr 1.2fr; align-items:center;
+  gap:1rem; border-bottom:1px solid var(--line); padding:.88rem 0;
+}
+.rate-heading { color:var(--muted); font-size:.875rem; padding-bottom:.58rem; font-weight:565; }
+.rate-caption { position:absolute; clip-path:inset(50%); height:1px; width:1px; overflow:hidden; }
+.rate-line a { font-weight:570; line-height:1.3; }
+.rate-line b { display:block; font:520 1.55rem/1.2 var(--serif); font-variant-numeric:lining-nums tabular-nums; }
+.rate-strip,.rate-strip>span { display:block; height:.46rem; }
+.rate-strip { background:#e3e7df; margin-top:.52rem; }
+.rate-strip>span { background:var(--green); }
+[data-bar=wide] .rate-strip>span { background:var(--ruby); }
+.yield-check .rate-summary { margin:1.35rem 0; font:470 1.26rem/1.45 var(--serif); }
+.open-decisions { border-top:1px solid var(--line); }
+.open-decisions summary { flex-wrap:wrap; gap:.3rem 1rem; }
+.open-decisions fieldset { border:0; padding:0; margin:0; min-width:0; }
+.yield-check button { color:var(--green); font-weight:570; text-decoration:underline; text-underline-offset:.2em; min-height:2.45rem; }
+.check-actions,.link-bar { display:flex; flex-wrap:wrap; gap:.25rem 1.3rem; align-items:center; font-size:.9rem; }
+.check-actions { margin-bottom:.8rem; }
+.link-bar { justify-content:space-between; margin-top:.55rem; }
+.yield-check [data-choices]>div {
+  display:grid; grid-template-columns:minmax(9.6rem,.64fr) 1.3fr;
+  align-items:center; gap:.4rem 1.2rem; border-top:1px solid var(--line);
+  padding-block:.72rem; font-size:.91rem;
+}
+.yield-check [data-choices] label { display:flex; gap:.57rem; align-items:center; cursor:pointer; }
+.yield-check [data-choices] input {
+  accent-color:var(--green); width:1.25rem; min-height:1.25rem; height:1.25rem; margin:0; flex-shrink:0;
+}
+@media(max-width:60rem) {
+  .judgment-tally { grid-template-columns:1fr; gap:1.45rem; }
+  .judgment-tally table { max-width:34rem; }
+  .judgment-tally p { max-width:68ch; }
+  .case-pair>summary { grid-template-columns:9.5rem 1fr auto; gap:.4rem 1rem; }
+  .case-pair>summary::after { grid-column:3; grid-row:1; }
+  .case-pair>summary .pair-answer { grid-column:2; color:var(--muted); }
+  .case-register .filters { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)) auto; }
+  .case-register .filters label:first-child,.case-register .filter-count { grid-column:1/-1; max-width:none; }
+}
+@media(max-width:46rem) {
+  .case-register .filters { grid-template-columns:1fr auto; gap:.7rem; }
+  .case-register .filters label { grid-column:1/-1; max-width:none; }
+  .case-register .filters label:last-of-type { grid-column:1; }
+  .case-register .filters button { grid-column:2; }
+  .paired-claims,.pair-compare,.case-review { display:block; }
+  .paired-claims>section+section { border:0; border-top:1px solid var(--line); padding:1.4rem 0 0; margin-top:1.5rem; }
+  .paired-claims>section:first-child { padding:0; }
+  .case-pair>summary { grid-template-columns:1fr auto; gap:.55rem; }
+  .case-pair>summary::after { grid-column:2; }
+  .case-pair>summary .pair-answer,.case-pair>summary .pair-name { grid-column:1/-1; }
+  .case-pair>summary .cite { display:flex; flex-wrap:wrap; align-items:baseline; gap:.35rem .9rem; }
+  .case-pair>summary small { font-size:.86rem; }
+  .pair-body { padding-inline:0; }
+  .case-review h3,.pair-compare h3 { margin-bottom:.8rem; }
+}
+@media(max-width:36rem) {
+  .opening-choices,.yield-check [data-choices]>div { grid-template-columns:minmax(0,1fr); }
+  .rate-heading { display:none; }
+  .rate-line { grid-template-columns:1fr 1fr; }
+  .rate-line>a { grid-column:1/-1; }
+  .rate-caption { position:static; clip-path:none; height:auto; width:auto; font-size:.86rem; color:var(--muted); }
+  .rate-line b { font-size:1.47rem; margin-top:.25rem; }
+  .judgment-tally th,.judgment-tally td { font-size:.85rem; }
+}
+@media print {
+  .check-actions,.link-bar,.yield-check [data-choices]>div:not(:has(:checked)) { display:none; }
+  .pin-list a,.pin-list .focal { color:var(--ink); background:none; }
+  .pin-list .focal { border:2px solid var(--ink); }
+  .paired-claims,.case-review,.pair-compare { display:block; }
+  .paired-claims>section+section { border:0; padding-left:0; margin-top:1rem; }
+}

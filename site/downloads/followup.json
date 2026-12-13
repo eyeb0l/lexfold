@@ -1,0 +1,3239 @@
+{
+  "quarters": [
+    {
+      "quarter": "Q3 2023",
+      "all": {
+        "observations": 39,
+        "received": 18555,
+        "held": 56,
+        "eligible": 18499,
+        "met": 13827,
+        "extensions": 936,
+        "late": 3736,
+        "timely": 14763,
+        "timely_pct": 79.804314,
+        "processed": 15551,
+        "pending": 2948,
+        "pending_timely_min": 35,
+        "full_count": 4066,
+        "partial_count": 1754,
+        "broad": {
+          "lo": 3924,
+          "closed_lo": 4325,
+          "hi": 5820,
+          "lo_pct": 21.211957,
+          "closed_lo_pct": 23.379642,
+          "hi_pct": 31.46116,
+          "pooled_lo": 2084,
+          "pooled_hi": 5820
+        },
+        "full": {
+          "lo": 2421,
+          "closed_lo": 2620,
+          "hi": 4066,
+          "lo_pct": 13.087194,
+          "closed_lo_pct": 14.162928,
+          "hi_pct": 21.979566,
+          "pooled_lo": 330,
+          "pooled_hi": 4066
+        }
+      },
+      "others": {
+        "observations": 38,
+        "received": 12967,
+        "held": 0,
+        "eligible": 12967,
+        "met": 11001,
+        "extensions": 648,
+        "late": 1318,
+        "timely": 11649,
+        "timely_pct": 89.835737,
+        "processed": 12345,
+        "pending": 622,
+        "pending_timely_min": 35,
+        "full_count": 3612,
+        "partial_count": 1560,
+        "broad": {
+          "lo": 3924,
+          "closed_lo": 4057,
+          "hi": 5172,
+          "lo_pct": 30.261433,
+          "closed_lo_pct": 31.287113,
+          "hi_pct": 39.885864,
+          "pooled_lo": 3854,
+          "pooled_hi": 5172
+        },
+        "full": {
+          "lo": 2421,
+          "closed_lo": 2546,
+          "hi": 3612,
+          "lo_pct": 18.670471,
+          "closed_lo_pct": 19.634457,
+          "hi_pct": 27.855325,
+          "pooled_lo": 2294,
+          "pooled_hi": 3612
+        }
+      },
+      "stable_others": {
+        "observations": 32,
+        "received": 9112,
+        "held": 0,
+        "eligible": 9112,
+        "met": 7917,
+        "extensions": 412,
+        "late": 783,
+        "timely": 8329,
+        "timely_pct": 91.406936,
+        "processed": 8738,
+        "pending": 374,
+        "pending_timely_min": 8,
+        "full_count": 2530,
+        "partial_count": 1148,
+        "broad": {
+          "lo": 2965,
+          "closed_lo": 3035,
+          "hi": 3678,
+          "lo_pct": 32.539508,
+          "closed_lo_pct": 33.307726,
+          "hi_pct": 40.364355,
+          "pooled_lo": 2895,
+          "pooled_hi": 3678
+        },
+        "full": {
+          "lo": 1874,
+          "closed_lo": 1936,
+          "hi": 2530,
+          "lo_pct": 20.566286,
+          "closed_lo_pct": 21.246708,
+          "hi_pct": 27.765584,
+          "pooled_lo": 1747,
+          "pooled_hi": 2530
+        }
+      },
+      "archive": {
+        "observations": 1,
+        "received": 5588,
+        "held": 56,
+        "eligible": 5532,
+        "met": 2826,
+        "extensions": 288,
+        "late": 2418,
+        "timely": 3114,
+        "timely_pct": 56.290672,
+        "processed": 3206,
+        "pending": 2326,
+        "pending_timely_min": 0,
+        "full_count": 454,
+        "partial_count": 194,
+        "broad": {
+          "lo": 0,
+          "closed_lo": 268,
+          "hi": 648,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 4.844541,
+          "hi_pct": 11.713666,
+          "pooled_lo": 0,
+          "pooled_hi": 648
+        },
+        "full": {
+          "lo": 0,
+          "closed_lo": 74,
+          "hi": 454,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 1.337672,
+          "hi_pct": 8.206797,
+          "pooled_lo": 0,
+          "pooled_hi": 454
+        }
+      }
+    },
+    {
+      "quarter": "Q4 2023",
+      "all": {
+        "observations": 39,
+        "received": 19632,
+        "held": 483,
+        "eligible": 19149,
+        "met": 13194,
+        "extensions": 984,
+        "late": 4971,
+        "timely": 14178,
+        "timely_pct": 74.04042,
+        "processed": 14775,
+        "pending": 4374,
+        "pending_timely_min": 78,
+        "full_count": 3346,
+        "partial_count": 1540,
+        "broad": {
+          "lo": 3042,
+          "closed_lo": 3547,
+          "hi": 4886,
+          "lo_pct": 15.885947,
+          "closed_lo_pct": 18.52316,
+          "hi_pct": 25.515693,
+          "pooled_lo": 0,
+          "pooled_hi": 4886
+        },
+        "full": {
+          "lo": 1781,
+          "closed_lo": 2055,
+          "hi": 3346,
+          "lo_pct": 9.300747,
+          "closed_lo_pct": 10.731631,
+          "hi_pct": 17.473497,
+          "pooled_lo": 0,
+          "pooled_hi": 3346
+        }
+      },
+      "others": {
+        "observations": 38,
+        "received": 11542,
+        "held": 0,
+        "eligible": 11542,
+        "met": 9460,
+        "extensions": 689,
+        "late": 1393,
+        "timely": 10149,
+        "timely_pct": 87.931034,
+        "processed": 10780,
+        "pending": 762,
+        "pending_timely_min": 44,
+        "full_count": 2923,
+        "partial_count": 1349,
+        "broad": {
+          "lo": 3042,
+          "closed_lo": 3194,
+          "hi": 4272,
+          "lo_pct": 26.355918,
+          "closed_lo_pct": 27.672847,
+          "hi_pct": 37.012649,
+          "pooled_lo": 2879,
+          "pooled_hi": 4272
+        },
+        "full": {
+          "lo": 1781,
+          "closed_lo": 1893,
+          "hi": 2923,
+          "lo_pct": 15.430601,
+          "closed_lo_pct": 16.40097,
+          "hi_pct": 25.3249,
+          "pooled_lo": 1530,
+          "pooled_hi": 2923
+        }
+      },
+      "stable_others": {
+        "observations": 32,
+        "received": 8076,
+        "held": 0,
+        "eligible": 8076,
+        "met": 6753,
+        "extensions": 449,
+        "late": 874,
+        "timely": 7202,
+        "timely_pct": 89.177811,
+        "processed": 7590,
+        "pending": 486,
+        "pending_timely_min": 3,
+        "full_count": 2013,
+        "partial_count": 994,
+        "broad": {
+          "lo": 2296,
+          "closed_lo": 2374,
+          "hi": 3007,
+          "lo_pct": 28.429916,
+          "closed_lo_pct": 29.39574,
+          "hi_pct": 37.233779,
+          "pooled_lo": 2133,
+          "pooled_hi": 3007
+        },
+        "full": {
+          "lo": 1381,
+          "closed_lo": 1425,
+          "hi": 2013,
+          "lo_pct": 17.10005,
+          "closed_lo_pct": 17.644874,
+          "hi_pct": 24.925706,
+          "pooled_lo": 1139,
+          "pooled_hi": 2013
+        }
+      },
+      "archive": {
+        "observations": 1,
+        "received": 8090,
+        "held": 483,
+        "eligible": 7607,
+        "met": 3734,
+        "extensions": 295,
+        "late": 3578,
+        "timely": 4029,
+        "timely_pct": 52.964375,
+        "processed": 3995,
+        "pending": 3612,
+        "pending_timely_min": 34,
+        "full_count": 423,
+        "partial_count": 191,
+        "broad": {
+          "lo": 0,
+          "closed_lo": 353,
+          "hi": 614,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 4.640463,
+          "hi_pct": 8.071513,
+          "pooled_lo": 0,
+          "pooled_hi": 614
+        },
+        "full": {
+          "lo": 0,
+          "closed_lo": 162,
+          "hi": 423,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 2.129617,
+          "hi_pct": 5.560668,
+          "pooled_lo": 0,
+          "pooled_hi": 423
+        }
+      }
+    },
+    {
+      "quarter": "Q1 2024",
+      "all": {
+        "observations": 39,
+        "received": 22215,
+        "held": 434,
+        "eligible": 21781,
+        "met": 15521,
+        "extensions": 1134,
+        "late": 5126,
+        "timely": 16655,
+        "timely_pct": 76.465727,
+        "processed": 17377,
+        "pending": 4404,
+        "pending_timely_min": 153,
+        "full_count": 4050,
+        "partial_count": 2006,
+        "broad": {
+          "lo": 3743,
+          "closed_lo": 4444,
+          "hi": 6056,
+          "lo_pct": 17.184702,
+          "closed_lo_pct": 20.403104,
+          "hi_pct": 27.804049,
+          "pooled_lo": 930,
+          "pooled_hi": 6056
+        },
+        "full": {
+          "lo": 2109,
+          "closed_lo": 2537,
+          "hi": 4050,
+          "lo_pct": 9.682751,
+          "closed_lo_pct": 11.647766,
+          "hi_pct": 18.594188,
+          "pooled_lo": 0,
+          "pooled_hi": 4050
+        }
+      },
+      "others": {
+        "observations": 38,
+        "received": 14248,
+        "held": 0,
+        "eligible": 14248,
+        "met": 11692,
+        "extensions": 855,
+        "late": 1701,
+        "timely": 12547,
+        "timely_pct": 88.061482,
+        "processed": 13344,
+        "pending": 904,
+        "pending_timely_min": 78,
+        "full_count": 3556,
+        "partial_count": 1769,
+        "broad": {
+          "lo": 3743,
+          "closed_lo": 3917,
+          "hi": 5325,
+          "lo_pct": 26.270354,
+          "closed_lo_pct": 27.491578,
+          "hi_pct": 37.373666,
+          "pooled_lo": 3624,
+          "pooled_hi": 5325
+        },
+        "full": {
+          "lo": 2109,
+          "closed_lo": 2247,
+          "hi": 3556,
+          "lo_pct": 14.802077,
+          "closed_lo_pct": 15.770634,
+          "hi_pct": 24.957889,
+          "pooled_lo": 1855,
+          "pooled_hi": 3556
+        }
+      },
+      "stable_others": {
+        "observations": 32,
+        "received": 9991,
+        "held": 0,
+        "eligible": 9991,
+        "met": 8364,
+        "extensions": 557,
+        "late": 1070,
+        "timely": 8921,
+        "timely_pct": 89.290361,
+        "processed": 9386,
+        "pending": 605,
+        "pending_timely_min": 40,
+        "full_count": 2477,
+        "partial_count": 1312,
+        "broad": {
+          "lo": 2838,
+          "closed_lo": 2956,
+          "hi": 3789,
+          "lo_pct": 28.405565,
+          "closed_lo_pct": 29.586628,
+          "hi_pct": 37.924132,
+          "pooled_lo": 2719,
+          "pooled_hi": 3789
+        },
+        "full": {
+          "lo": 1645,
+          "closed_lo": 1735,
+          "hi": 2477,
+          "lo_pct": 16.464818,
+          "closed_lo_pct": 17.365629,
+          "hi_pct": 24.792313,
+          "pooled_lo": 1407,
+          "pooled_hi": 2477
+        }
+      },
+      "archive": {
+        "observations": 1,
+        "received": 7967,
+        "held": 434,
+        "eligible": 7533,
+        "met": 3829,
+        "extensions": 279,
+        "late": 3425,
+        "timely": 4108,
+        "timely_pct": 54.533386,
+        "processed": 4033,
+        "pending": 3500,
+        "pending_timely_min": 75,
+        "full_count": 494,
+        "partial_count": 237,
+        "broad": {
+          "lo": 0,
+          "closed_lo": 527,
+          "hi": 731,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 6.995885,
+          "hi_pct": 9.703969,
+          "pooled_lo": 0,
+          "pooled_hi": 731
+        },
+        "full": {
+          "lo": 0,
+          "closed_lo": 290,
+          "hi": 494,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 3.849728,
+          "hi_pct": 6.557812,
+          "pooled_lo": 0,
+          "pooled_hi": 494
+        }
+      }
+    },
+    {
+      "quarter": "Q2 2024",
+      "all": {
+        "observations": 39,
+        "received": 20402,
+        "held": 430,
+        "eligible": 19972,
+        "met": 13931,
+        "extensions": 854,
+        "late": 5187,
+        "timely": 14785,
+        "timely_pct": 74.02864,
+        "processed": 15311,
+        "pending": 4661,
+        "pending_timely_min": 146,
+        "full_count": 3462,
+        "partial_count": 1721,
+        "broad": {
+          "lo": 3524,
+          "closed_lo": 4005,
+          "hi": 5183,
+          "lo_pct": 17.644703,
+          "closed_lo_pct": 20.053074,
+          "hi_pct": 25.951332,
+          "pooled_lo": 0,
+          "pooled_hi": 5183
+        },
+        "full": {
+          "lo": 2055,
+          "closed_lo": 2369,
+          "hi": 3462,
+          "lo_pct": 10.289405,
+          "closed_lo_pct": 11.861606,
+          "hi_pct": 17.334268,
+          "pooled_lo": 0,
+          "pooled_hi": 3462
+        }
+      },
+      "others": {
+        "observations": 38,
+        "received": 11808,
+        "held": 0,
+        "eligible": 11808,
+        "met": 10003,
+        "extensions": 613,
+        "late": 1192,
+        "timely": 10616,
+        "timely_pct": 89.905149,
+        "processed": 11236,
+        "pending": 572,
+        "pending_timely_min": 52,
+        "full_count": 3075,
+        "partial_count": 1571,
+        "broad": {
+          "lo": 3524,
+          "closed_lo": 3615,
+          "hi": 4646,
+          "lo_pct": 29.844173,
+          "closed_lo_pct": 30.614837,
+          "hi_pct": 39.346206,
+          "pooled_lo": 3454,
+          "pooled_hi": 4646
+        },
+        "full": {
+          "lo": 2055,
+          "closed_lo": 2129,
+          "hi": 3075,
+          "lo_pct": 17.403455,
+          "closed_lo_pct": 18.030149,
+          "hi_pct": 26.041667,
+          "pooled_lo": 1883,
+          "pooled_hi": 3075
+        }
+      },
+      "stable_others": {
+        "observations": 32,
+        "received": 8358,
+        "held": 0,
+        "eligible": 8358,
+        "met": 7192,
+        "extensions": 381,
+        "late": 785,
+        "timely": 7573,
+        "timely_pct": 90.607801,
+        "processed": 7959,
+        "pending": 399,
+        "pending_timely_min": 34,
+        "full_count": 2153,
+        "partial_count": 1128,
+        "broad": {
+          "lo": 2566,
+          "closed_lo": 2652,
+          "hi": 3281,
+          "lo_pct": 30.701125,
+          "closed_lo_pct": 31.730079,
+          "hi_pct": 39.255803,
+          "pooled_lo": 2496,
+          "pooled_hi": 3281
+        },
+        "full": {
+          "lo": 1540,
+          "closed_lo": 1609,
+          "hi": 2153,
+          "lo_pct": 18.425461,
+          "closed_lo_pct": 19.251017,
+          "hi_pct": 25.759751,
+          "pooled_lo": 1368,
+          "pooled_hi": 2153
+        }
+      },
+      "archive": {
+        "observations": 1,
+        "received": 8594,
+        "held": 430,
+        "eligible": 8164,
+        "met": 3928,
+        "extensions": 241,
+        "late": 3995,
+        "timely": 4169,
+        "timely_pct": 51.065654,
+        "processed": 4075,
+        "pending": 4089,
+        "pending_timely_min": 94,
+        "full_count": 387,
+        "partial_count": 150,
+        "broad": {
+          "lo": 0,
+          "closed_lo": 390,
+          "hi": 537,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 4.77707,
+          "hi_pct": 6.577658,
+          "pooled_lo": 0,
+          "pooled_hi": 537
+        },
+        "full": {
+          "lo": 0,
+          "closed_lo": 240,
+          "hi": 387,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 2.939735,
+          "hi_pct": 4.740323,
+          "pooled_lo": 0,
+          "pooled_hi": 387
+        }
+      }
+    },
+    {
+      "quarter": "Q3 2024",
+      "all": {
+        "observations": 39,
+        "received": 20267,
+        "held": 481,
+        "eligible": 19786,
+        "met": 13968,
+        "extensions": 905,
+        "late": 4913,
+        "timely": 14873,
+        "timely_pct": 75.169312,
+        "processed": 15202,
+        "pending": 4584,
+        "pending_timely_min": 180,
+        "full_count": 3509,
+        "partial_count": 1773,
+        "broad": {
+          "lo": 3661,
+          "closed_lo": 4183,
+          "hi": 5282,
+          "lo_pct": 18.502982,
+          "closed_lo_pct": 21.141211,
+          "hi_pct": 26.695643,
+          "pooled_lo": 369,
+          "pooled_hi": 5282
+        },
+        "full": {
+          "lo": 2111,
+          "closed_lo": 2436,
+          "hi": 3509,
+          "lo_pct": 10.66916,
+          "closed_lo_pct": 12.311736,
+          "hi_pct": 17.734762,
+          "pooled_lo": 0,
+          "pooled_hi": 3509
+        }
+      },
+      "others": {
+        "observations": 38,
+        "received": 12020,
+        "held": 0,
+        "eligible": 12020,
+        "met": 10251,
+        "extensions": 664,
+        "late": 1105,
+        "timely": 10915,
+        "timely_pct": 90.806988,
+        "processed": 11350,
+        "pending": 670,
+        "pending_timely_min": 74,
+        "full_count": 3128,
+        "partial_count": 1638,
+        "broad": {
+          "lo": 3661,
+          "closed_lo": 3802,
+          "hi": 4766,
+          "lo_pct": 30.457571,
+          "closed_lo_pct": 31.630616,
+          "hi_pct": 39.650582,
+          "pooled_lo": 3661,
+          "pooled_hi": 4766
+        },
+        "full": {
+          "lo": 2111,
+          "closed_lo": 2190,
+          "hi": 3128,
+          "lo_pct": 17.562396,
+          "closed_lo_pct": 18.219634,
+          "hi_pct": 26.023295,
+          "pooled_lo": 2023,
+          "pooled_hi": 3128
+        }
+      },
+      "stable_others": {
+        "observations": 32,
+        "received": 8330,
+        "held": 0,
+        "eligible": 8330,
+        "met": 7199,
+        "extensions": 413,
+        "late": 718,
+        "timely": 7612,
+        "timely_pct": 91.380552,
+        "processed": 7908,
+        "pending": 422,
+        "pending_timely_min": 37,
+        "full_count": 2134,
+        "partial_count": 1208,
+        "broad": {
+          "lo": 2624,
+          "closed_lo": 2735,
+          "hi": 3342,
+          "lo_pct": 31.5006,
+          "closed_lo_pct": 32.833133,
+          "hi_pct": 40.120048,
+          "pooled_lo": 2624,
+          "pooled_hi": 3342
+        },
+        "full": {
+          "lo": 1476,
+          "closed_lo": 1543,
+          "hi": 2134,
+          "lo_pct": 17.719088,
+          "closed_lo_pct": 18.523409,
+          "hi_pct": 25.618247,
+          "pooled_lo": 1416,
+          "pooled_hi": 2134
+        }
+      },
+      "archive": {
+        "observations": 1,
+        "received": 8247,
+        "held": 481,
+        "eligible": 7766,
+        "met": 3717,
+        "extensions": 241,
+        "late": 3808,
+        "timely": 3958,
+        "timely_pct": 50.965748,
+        "processed": 3852,
+        "pending": 3914,
+        "pending_timely_min": 106,
+        "full_count": 381,
+        "partial_count": 135,
+        "broad": {
+          "lo": 0,
+          "closed_lo": 381,
+          "hi": 516,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 4.906001,
+          "hi_pct": 6.644347,
+          "pooled_lo": 0,
+          "pooled_hi": 516
+        },
+        "full": {
+          "lo": 0,
+          "closed_lo": 246,
+          "hi": 381,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 3.167654,
+          "hi_pct": 4.906001,
+          "pooled_lo": 0,
+          "pooled_hi": 381
+        }
+      }
+    },
+    {
+      "quarter": "Q4 2024",
+      "all": {
+        "observations": 39,
+        "received": 20397,
+        "held": 418,
+        "eligible": 19979,
+        "met": 14589,
+        "extensions": 969,
+        "late": 4421,
+        "timely": 15558,
+        "timely_pct": 77.871765,
+        "processed": 15983,
+        "pending": 3996,
+        "pending_timely_min": 168,
+        "full_count": 3460,
+        "partial_count": 1612,
+        "broad": {
+          "lo": 3373,
+          "closed_lo": 3841,
+          "hi": 5072,
+          "lo_pct": 16.882727,
+          "closed_lo_pct": 19.225186,
+          "hi_pct": 25.386656,
+          "pooled_lo": 651,
+          "pooled_hi": 5072
+        },
+        "full": {
+          "lo": 1970,
+          "closed_lo": 2275,
+          "hi": 3460,
+          "lo_pct": 9.860353,
+          "closed_lo_pct": 11.386956,
+          "hi_pct": 17.318184,
+          "pooled_lo": 0,
+          "pooled_hi": 3460
+        }
+      },
+      "others": {
+        "observations": 38,
+        "received": 12625,
+        "held": 0,
+        "eligible": 12625,
+        "met": 10584,
+        "extensions": 756,
+        "late": 1285,
+        "timely": 11340,
+        "timely_pct": 89.821782,
+        "processed": 11882,
+        "pending": 743,
+        "pending_timely_min": 51,
+        "full_count": 3126,
+        "partial_count": 1509,
+        "broad": {
+          "lo": 3373,
+          "closed_lo": 3500,
+          "hi": 4635,
+          "lo_pct": 26.716832,
+          "closed_lo_pct": 27.722772,
+          "hi_pct": 36.712871,
+          "pooled_lo": 3350,
+          "pooled_hi": 4635
+        },
+        "full": {
+          "lo": 1970,
+          "closed_lo": 2037,
+          "hi": 3126,
+          "lo_pct": 15.60396,
+          "closed_lo_pct": 16.134653,
+          "hi_pct": 24.760396,
+          "pooled_lo": 1841,
+          "pooled_hi": 3126
+        }
+      },
+      "stable_others": {
+        "observations": 32,
+        "received": 8757,
+        "held": 0,
+        "eligible": 8757,
+        "met": 7365,
+        "extensions": 488,
+        "late": 904,
+        "timely": 7853,
+        "timely_pct": 89.67683,
+        "processed": 8246,
+        "pending": 511,
+        "pending_timely_min": 36,
+        "full_count": 2095,
+        "partial_count": 1099,
+        "broad": {
+          "lo": 2313,
+          "closed_lo": 2438,
+          "hi": 3194,
+          "lo_pct": 26.413155,
+          "closed_lo_pct": 27.840585,
+          "hi_pct": 36.473678,
+          "pooled_lo": 2290,
+          "pooled_hi": 3194
+        },
+        "full": {
+          "lo": 1320,
+          "closed_lo": 1385,
+          "hi": 2095,
+          "lo_pct": 15.073655,
+          "closed_lo_pct": 15.815919,
+          "hi_pct": 23.923718,
+          "pooled_lo": 1191,
+          "pooled_hi": 2095
+        }
+      },
+      "archive": {
+        "observations": 1,
+        "received": 7772,
+        "held": 418,
+        "eligible": 7354,
+        "met": 4005,
+        "extensions": 213,
+        "late": 3136,
+        "timely": 4218,
+        "timely_pct": 57.356541,
+        "processed": 4101,
+        "pending": 3253,
+        "pending_timely_min": 117,
+        "full_count": 334,
+        "partial_count": 103,
+        "broad": {
+          "lo": 0,
+          "closed_lo": 341,
+          "hi": 437,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 4.636932,
+          "hi_pct": 5.942344,
+          "pooled_lo": 0,
+          "pooled_hi": 437
+        },
+        "full": {
+          "lo": 0,
+          "closed_lo": 238,
+          "hi": 334,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 3.236334,
+          "hi_pct": 4.541746,
+          "pooled_lo": 0,
+          "pooled_hi": 334
+        }
+      }
+    },
+    {
+      "quarter": "Q1 2025",
+      "all": {
+        "observations": 39,
+        "received": 22935,
+        "held": 20,
+        "eligible": 22915,
+        "met": 16278,
+        "extensions": 1069,
+        "late": 5568,
+        "timely": 17347,
+        "timely_pct": 75.701506,
+        "processed": 18452,
+        "pending": 4463,
+        "pending_timely_min": 17,
+        "full_count": 4174,
+        "partial_count": 2178,
+        "broad": {
+          "lo": 3968,
+          "closed_lo": 4380,
+          "hi": 6352,
+          "lo_pct": 17.316168,
+          "closed_lo_pct": 19.114117,
+          "hi_pct": 27.719834,
+          "pooled_lo": 784,
+          "pooled_hi": 6352
+        },
+        "full": {
+          "lo": 2335,
+          "closed_lo": 2455,
+          "hi": 4174,
+          "lo_pct": 10.189832,
+          "closed_lo_pct": 10.713506,
+          "hi_pct": 18.215143,
+          "pooled_lo": 0,
+          "pooled_hi": 4174
+        }
+      },
+      "others": {
+        "observations": 38,
+        "received": 14759,
+        "held": 0,
+        "eligible": 14759,
+        "met": 12570,
+        "extensions": 812,
+        "late": 1377,
+        "timely": 13382,
+        "timely_pct": 90.6701,
+        "processed": 13944,
+        "pending": 815,
+        "pending_timely_min": 17,
+        "full_count": 3591,
+        "partial_count": 1703,
+        "broad": {
+          "lo": 3968,
+          "closed_lo": 4122,
+          "hi": 5294,
+          "lo_pct": 26.88529,
+          "closed_lo_pct": 27.928721,
+          "hi_pct": 35.869639,
+          "pooled_lo": 3917,
+          "pooled_hi": 5294
+        },
+        "full": {
+          "lo": 2335,
+          "closed_lo": 2455,
+          "hi": 3591,
+          "lo_pct": 15.820855,
+          "closed_lo_pct": 16.633918,
+          "hi_pct": 24.330917,
+          "pooled_lo": 2214,
+          "pooled_hi": 3591
+        }
+      },
+      "stable_others": {
+        "observations": 32,
+        "received": 10425,
+        "held": 0,
+        "eligible": 10425,
+        "met": 8908,
+        "extensions": 530,
+        "late": 987,
+        "timely": 9438,
+        "timely_pct": 90.532374,
+        "processed": 9862,
+        "pending": 563,
+        "pending_timely_min": 5,
+        "full_count": 2541,
+        "partial_count": 1298,
+        "broad": {
+          "lo": 2903,
+          "closed_lo": 3038,
+          "hi": 3839,
+          "lo_pct": 27.846523,
+          "closed_lo_pct": 29.141487,
+          "hi_pct": 36.82494,
+          "pooled_lo": 2852,
+          "pooled_hi": 3839
+        },
+        "full": {
+          "lo": 1675,
+          "closed_lo": 1776,
+          "hi": 2541,
+          "lo_pct": 16.067146,
+          "closed_lo_pct": 17.035971,
+          "hi_pct": 24.374101,
+          "pooled_lo": 1554,
+          "pooled_hi": 2541
+        }
+      },
+      "archive": {
+        "observations": 1,
+        "received": 8176,
+        "held": 20,
+        "eligible": 8156,
+        "met": 3708,
+        "extensions": 257,
+        "late": 4191,
+        "timely": 3965,
+        "timely_pct": 48.614517,
+        "processed": 4508,
+        "pending": 3648,
+        "pending_timely_min": 0,
+        "full_count": 583,
+        "partial_count": 475,
+        "broad": {
+          "lo": 0,
+          "closed_lo": 258,
+          "hi": 1058,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 3.163315,
+          "hi_pct": 12.972045,
+          "pooled_lo": 0,
+          "pooled_hi": 1058
+        },
+        "full": {
+          "lo": 0,
+          "closed_lo": 0,
+          "hi": 583,
+          "lo_pct": 0.0,
+          "closed_lo_pct": 0.0,
+          "hi_pct": 7.148112,
+          "pooled_lo": 0,
+          "pooled_hi": 583
+        }
+      }
+    },
+    {
+      "quarter": "Q2 2025",
+      "all": {
+        "observations": 39,
+        "received": 23547,
+        "held": 2,
+        "eligible": 23545,
+        "met": 20589,
+        "extensions": 1105,
+        "late": 1851,
+        "timely": 21694,
+        "timely_pct": 92.138458,
+        "processed": 22456,
+        "pending": 1089,
+        "pending_timely_min": 130,
+        "full_count": 5793,
+        "partial_count": 3292,
+        "broad": {
+          "lo": 7413,
+          "closed_lo": 7513,
+          "hi": 9085,
+          "lo_pct": 31.484392,
+          "closed_lo_pct": 31.90911,
+          "hi_pct": 38.585687,
+          "pooled_lo": 7234,
+          "pooled_hi": 9085
+        },
+        "full": {
+          "lo": 4292,
+          "closed_lo": 4384,
+          "hi": 5793,
+          "lo_pct": 18.228923,
+          "closed_lo_pct": 18.619664,
+          "hi_pct": 24.60395,
+          "pooled_lo": 3942,
+          "pooled_hi": 5793
+        }
+      },
+      "others": {
+        "observations": 38,
+        "received": 15251,
+        "held": 0,
+        "eligible": 15251,
+        "met": 12681,
+        "extensions": 878,
+        "late": 1692,
+        "timely": 13559,
+        "timely_pct": 88.905646,
+        "processed": 14358,
+        "pending": 893,
+        "pending_timely_min": 93,
+        "full_count": 3621,
+        "partial_count": 1819,
+        "broad": {
+          "lo": 3927,
+          "closed_lo": 4027,
+          "hi": 5440,
+          "lo_pct": 25.749131,
+          "closed_lo_pct": 26.404826,
+          "hi_pct": 35.669792,
+          "pooled_lo": 3748,
+          "pooled_hi": 5440
+        },
+        "full": {
+          "lo": 2279,
+          "closed_lo": 2371,
+          "hi": 3621,
+          "lo_pct": 14.943282,
+          "closed_lo_pct": 15.546522,
+          "hi_pct": 23.742705,
+          "pooled_lo": 1929,
+          "pooled_hi": 3621
+        }
+      },
+      "stable_others": {
+        "observations": 32,
+        "received": 10493,
+        "held": 0,
+        "eligible": 10493,
+        "met": 8717,
+        "extensions": 572,
+        "late": 1204,
+        "timely": 9289,
+        "timely_pct": 88.525684,
+        "processed": 9885,
+        "pending": 608,
+        "pending_timely_min": 62,
+        "full_count": 2478,
+        "partial_count": 1352,
+        "broad": {
+          "lo": 2805,
+          "closed_lo": 2889,
+          "hi": 3830,
+          "lo_pct": 26.732107,
+          "closed_lo_pct": 27.532641,
+          "hi_pct": 36.500524,
+          "pooled_lo": 2626,
+          "pooled_hi": 3830
+        },
+        "full": {
+          "lo": 1624,
+          "closed_lo": 1700,
+          "hi": 2478,
+          "lo_pct": 15.476985,
+          "closed_lo_pct": 16.201277,
+          "hi_pct": 23.615744,
+          "pooled_lo": 1274,
+          "pooled_hi": 2478
+        }
+      },
+      "archive": {
+        "observations": 1,
+        "received": 8296,
+        "held": 2,
+        "eligible": 8294,
+        "met": 7908,
+        "extensions": 227,
+        "late": 159,
+        "timely": 8135,
+        "timely_pct": 98.082952,
+        "processed": 8098,
+        "pending": 196,
+        "pending_timely_min": 37,
+        "full_count": 2172,
+        "partial_count": 1473,
+        "broad": {
+          "lo": 3486,
+          "closed_lo": 3486,
+          "hi": 3645,
+          "lo_pct": 42.030383,
+          "closed_lo_pct": 42.030383,
+          "hi_pct": 43.947432,
+          "pooled_lo": 3486,
+          "pooled_hi": 3645
+        },
+        "full": {
+          "lo": 2013,
+          "closed_lo": 2013,
+          "hi": 2172,
+          "lo_pct": 24.270557,
+          "closed_lo_pct": 24.270557,
+          "hi_pct": 26.187605,
+          "pooled_lo": 2013,
+          "pooled_hi": 2172
+        }
+      }
+    },
+    {
+      "quarter": "Q3 2025",
+      "all": {
+        "observations": 39,
+        "received": 24216,
+        "held": 189,
+        "eligible": 24027,
+        "met": 20282,
+        "extensions": 1365,
+        "late": 2380,
+        "timely": 21647,
+        "timely_pct": 90.094477,
+        "processed": 22535,
+        "pending": 1492,
+        "pending_timely_min": 65,
+        "full_count": 6099,
+        "partial_count": 3096,
+        "broad": {
+          "lo": 6955,
+          "closed_lo": 7156,
+          "hi": 9195,
+          "lo_pct": 28.946602,
+          "closed_lo_pct": 29.783161,
+          "hi_pct": 38.269447,
+          "pooled_lo": 6815,
+          "pooled_hi": 9195
+        },
+        "full": {
+          "lo": 4013,
+          "closed_lo": 4201,
+          "hi": 6099,
+          "lo_pct": 16.702044,
+          "closed_lo_pct": 17.484497,
+          "hi_pct": 25.383943,
+          "pooled_lo": 3719,
+          "pooled_hi": 6099
+        }
+      },
+      "others": {
+        "observations": 38,
+        "received": 16510,
+        "held": 0,
+        "eligible": 16510,
+        "met": 13265,
+        "extensions": 1105,
+        "late": 2140,
+        "timely": 14370,
+        "timely_pct": 87.038159,
+        "processed": 15304,
+        "pending": 1206,
+        "pending_timely_min": 19,
+        "full_count": 4006,
+        "partial_count": 1787,
+        "broad": {
+          "lo": 3793,
+          "closed_lo": 3968,
+          "hi": 5793,
+          "lo_pct": 22.973955,
+          "closed_lo_pct": 24.033919,
+          "hi_pct": 35.087826,
+          "pooled_lo": 3653,
+          "pooled_hi": 5793
+        },
+        "full": {
+          "lo": 2160,
+          "closed_lo": 2322,
+          "hi": 4006,
+          "lo_pct": 13.08298,
+          "closed_lo_pct": 14.064204,
+          "hi_pct": 24.264082,
+          "pooled_lo": 1866,
+          "pooled_hi": 4006
+        }
+      },
+      "stable_others": {
+        "observations": 32,
+        "received": 11698,
+        "held": 0,
+        "eligible": 11698,
+        "met": 9357,
+        "extensions": 824,
+        "late": 1517,
+        "timely": 10181,
+        "timely_pct": 87.031971,
+        "processed": 10787,
+        "pending": 911,
+        "pending_timely_min": 19,
+        "full_count": 2843,
+        "partial_count": 1362,
+        "broad": {
+          "lo": 2828,
+          "closed_lo": 2950,
+          "hi": 4205,
+          "lo_pct": 24.175073,
+          "closed_lo_pct": 25.217986,
+          "hi_pct": 35.946316,
+          "pooled_lo": 2688,
+          "pooled_hi": 4205
+        },
+        "full": {
+          "lo": 1620,
+          "closed_lo": 1729,
+          "hi": 2843,
+          "lo_pct": 13.848521,
+          "closed_lo_pct": 14.780304,
+          "hi_pct": 24.3033,
+          "pooled_lo": 1326,
+          "pooled_hi": 2843
+        }
+      },
+      "archive": {
+        "observations": 1,
+        "received": 7706,
+        "held": 189,
+        "eligible": 7517,
+        "met": 7017,
+        "extensions": 260,
+        "late": 240,
+        "timely": 7277,
+        "timely_pct": 96.807237,
+        "processed": 7231,
+        "pending": 286,
+        "pending_timely_min": 46,
+        "full_count": 2093,
+        "partial_count": 1309,
+        "broad": {
+          "lo": 3162,
+          "closed_lo": 3188,
+          "hi": 3402,
+          "lo_pct": 42.064653,
+          "closed_lo_pct": 42.410536,
+          "hi_pct": 45.257417,
+          "pooled_lo": 3162,
+          "pooled_hi": 3402
+        },
+        "full": {
+          "lo": 1853,
+          "closed_lo": 1879,
+          "hi": 2093,
+          "lo_pct": 24.650792,
+          "closed_lo_pct": 24.996674,
+          "hi_pct": 27.843555,
+          "pooled_lo": 1853,
+          "pooled_hi": 2093
+        }
+      }
+    },
+    {
+      "quarter": "Q4 2025",
+      "all": {
+        "observations": 39,
+        "received": 23823,
+        "held": 60,
+        "eligible": 23763,
+        "met": 19867,
+        "extensions": 1273,
+        "late": 2623,
+        "timely": 21140,
+        "timely_pct": 88.961831,
+        "processed": 22402,
+        "pending": 1361,
+        "pending_timely_min": 54,
+        "full_count": 5948,
+        "partial_count": 3365,
+        "broad": {
+          "lo": 6869,
+          "closed_lo": 7134,
+          "hi": 9313,
+          "lo_pct": 28.906283,
+          "closed_lo_pct": 30.021462,
+          "hi_pct": 39.19118,
+          "pooled_lo": 6690,
+          "pooled_hi": 9313
+        },
+        "full": {
+          "lo": 3662,
+          "closed_lo": 3927,
+          "hi": 5948,
+          "lo_pct": 15.410512,
+          "closed_lo_pct": 16.525691,
+          "hi_pct": 25.03051,
+          "pooled_lo": 3325,
+          "pooled_hi": 5948
+        }
+      },
+      "others": {
+        "observations": 38,
+        "received": 14472,
+        "held": 0,
+        "eligible": 14472,
+        "met": 11490,
+        "extensions": 1067,
+        "late": 1915,
+        "timely": 12557,
+        "timely_pct": 86.767551,
+        "processed": 13407,
+        "pending": 1065,
+        "pending_timely_min": 54,
+        "full_count": 3142,
+        "partial_count": 1646,
+        "broad": {
+          "lo": 3052,
+          "closed_lo": 3227,
+          "hi": 4788,
+          "lo_pct": 21.088999,
+          "closed_lo_pct": 22.298231,
+          "hi_pct": 33.084577,
+          "pooled_lo": 2873,
+          "pooled_hi": 4788
+        },
+        "full": {
+          "lo": 1564,
+          "closed_lo": 1739,
+          "hi": 3142,
+          "lo_pct": 10.807076,
+          "closed_lo_pct": 12.016307,
+          "hi_pct": 21.71089,
+          "pooled_lo": 1227,
+          "pooled_hi": 3142
+        }
+      },
+      "stable_others": {
+        "observations": 32,
+        "received": 10327,
+        "held": 0,
+        "eligible": 10327,
+        "met": 8202,
+        "extensions": 774,
+        "late": 1351,
+        "timely": 8976,
+        "timely_pct": 86.917788,
+        "processed": 9536,
+        "pending": 791,
+        "pending_timely_min": 50,
+        "full_count": 2142,
+        "partial_count": 1244,
+        "broad": {
+          "lo": 2214,
+          "closed_lo": 2330,
+          "hi": 3386,
+          "lo_pct": 21.438946,
+          "closed_lo_pct": 22.562216,
+          "hi_pct": 32.787838,
+          "pooled_lo": 2035,
+          "pooled_hi": 3386
+        },
+        "full": {
+          "lo": 1128,
+          "closed_lo": 1244,
+          "hi": 2142,
+          "lo_pct": 10.922824,
+          "closed_lo_pct": 12.046093,
+          "hi_pct": 20.741745,
+          "pooled_lo": 791,
+          "pooled_hi": 2142
+        }
+      },
+      "archive": {
+        "observations": 1,
+        "received": 9351,
+        "held": 60,
+        "eligible": 9291,
+        "met": 8377,
+        "extensions": 206,
+        "late": 708,
+        "timely": 8583,
+        "timely_pct": 92.379722,
+        "processed": 8995,
+        "pending": 296,
+        "pending_timely_min": 0,
+        "full_count": 2806,
+        "partial_count": 1719,
+        "broad": {
+          "lo": 3817,
+          "closed_lo": 3907,
+          "hi": 4525,
+          "lo_pct": 41.082768,
+          "closed_lo_pct": 42.051448,
+          "hi_pct": 48.703046,
+          "pooled_lo": 3817,
+          "pooled_hi": 4525
+        },
+        "full": {
+          "lo": 2098,
+          "closed_lo": 2188,
+          "hi": 2806,
+          "lo_pct": 22.580992,
+          "closed_lo_pct": 23.549672,
+          "hi_pct": 30.20127,
+          "pooled_lo": 2098,
+          "pooled_hi": 2806
+        }
+      }
+    },
+    {
+      "quarter": "Q1 2026",
+      "all": {
+        "observations": 39,
+        "received": 20592,
+        "held": 11,
+        "eligible": 20581,
+        "met": 16995,
+        "extensions": 1348,
+        "late": 2238,
+        "timely": 18343,
+        "timely_pct": 89.125893,
+        "processed": 18979,
+        "pending": 1602,
+        "pending_timely_min": 160,
+        "full_count": 5380,
+        "partial_count": 2948,
+        "broad": {
+          "lo": 6385,
+          "closed_lo": 6571,
+          "hi": 8328,
+          "lo_pct": 31.02376,
+          "closed_lo_pct": 31.927506,
+          "hi_pct": 40.464506,
+          "pooled_lo": 6090,
+          "pooled_hi": 8328
+        },
+        "full": {
+          "lo": 3582,
+          "closed_lo": 3768,
+          "hi": 5380,
+          "lo_pct": 17.404402,
+          "closed_lo_pct": 18.308148,
+          "hi_pct": 26.140615,
+          "pooled_lo": 3142,
+          "pooled_hi": 5380
+        }
+      },
+      "others": {
+        "observations": 38,
+        "received": 14971,
+        "held": 0,
+        "eligible": 14971,
+        "met": 11894,
+        "extensions": 1135,
+        "late": 1942,
+        "timely": 13029,
+        "timely_pct": 87.028255,
+        "processed": 13614,
+        "pending": 1357,
+        "pending_timely_min": 160,
+        "full_count": 3275,
+        "partial_count": 1805,
+        "broad": {
+          "lo": 3433,
+          "closed_lo": 3587,
+          "hi": 5080,
+          "lo_pct": 22.931,
+          "closed_lo_pct": 23.959655,
+          "hi_pct": 33.932269,
+          "pooled_lo": 3138,
+          "pooled_hi": 5080
+        },
+        "full": {
+          "lo": 1773,
+          "closed_lo": 1927,
+          "hi": 3275,
+          "lo_pct": 11.842896,
+          "closed_lo_pct": 12.871552,
+          "hi_pct": 21.875626,
+          "pooled_lo": 1333,
+          "pooled_hi": 3275
+        }
+      },
+      "stable_others": {
+        "observations": 32,
+        "received": 10701,
+        "held": 0,
+        "eligible": 10701,
+        "met": 8513,
+        "extensions": 785,
+        "late": 1403,
+        "timely": 9298,
+        "timely_pct": 86.889076,
+        "processed": 9694,
+        "pending": 1007,
+        "pending_timely_min": 152,
+        "full_count": 2287,
+        "partial_count": 1328,
+        "broad": {
+          "lo": 2507,
+          "closed_lo": 2606,
+          "hi": 3615,
+          "lo_pct": 23.427717,
+          "closed_lo_pct": 24.352864,
+          "hi_pct": 33.78189,
+          "pooled_lo": 2212,
+          "pooled_hi": 3615
+        },
+        "full": {
+          "lo": 1324,
+          "closed_lo": 1423,
+          "hi": 2287,
+          "lo_pct": 12.372675,
+          "closed_lo_pct": 13.297823,
+          "hi_pct": 21.371834,
+          "pooled_lo": 884,
+          "pooled_hi": 2287
+        }
+      },
+      "archive": {
+        "observations": 1,
+        "received": 5621,
+        "held": 11,
+        "eligible": 5610,
+        "met": 5101,
+        "extensions": 213,
+        "late": 296,
+        "timely": 5314,
+        "timely_pct": 94.723708,
+        "processed": 5365,
+        "pending": 245,
+        "pending_timely_min": 0,
+        "full_count": 2105,
+        "partial_count": 1143,
+        "broad": {
+          "lo": 2952,
+          "closed_lo": 2984,
+          "hi": 3248,
+          "lo_pct": 52.620321,
+          "closed_lo_pct": 53.190731,
+          "hi_pct": 57.896613,
+          "pooled_lo": 2952,
+          "pooled_hi": 3248
+        },
+        "full": {
+          "lo": 1809,
+          "closed_lo": 1841,
+          "hi": 2105,
+          "lo_pct": 32.245989,
+          "closed_lo_pct": 32.816399,
+          "hi_pct": 37.522282,
+          "pooled_lo": 1809,
+          "pooled_hi": 2105
+        }
+      }
+    },
+    {
+      "quarter": "Q2 2026",
+      "all": {
+        "observations": 39,
+        "received": 19628,
+        "held": 13,
+        "eligible": 19615,
+        "met": 15798,
+        "extensions": 1301,
+        "late": 2516,
+        "timely": 17099,
+        "timely_pct": 87.173082,
+        "processed": 17908,
+        "pending": 1707,
+        "pending_timely_min": 200,
+        "full_count": 5124,
+        "partial_count": 2809,
+        "broad": {
+          "lo": 6021,
+          "closed_lo": 6275,
+          "hi": 7933,
+          "lo_pct": 30.695896,
+          "closed_lo_pct": 31.990823,
+          "hi_pct": 40.443538,
+          "pooled_lo": 5417,
+          "pooled_hi": 7933
+        },
+        "full": {
+          "lo": 3380,
+          "closed_lo": 3615,
+          "hi": 5124,
+          "lo_pct": 17.23171,
+          "closed_lo_pct": 18.429773,
+          "hi_pct": 26.122865,
+          "pooled_lo": 2608,
+          "pooled_hi": 5124
+        }
+      },
+      "others": {
+        "observations": 38,
+        "received": 13966,
+        "held": 0,
+        "eligible": 13966,
+        "met": 10659,
+        "extensions": 1111,
+        "late": 2196,
+        "timely": 11770,
+        "timely_pct": 84.276099,
+        "processed": 12540,
+        "pending": 1426,
+        "pending_timely_min": 200,
+        "full_count": 2968,
+        "partial_count": 1675,
+        "broad": {
+          "lo": 3051,
+          "closed_lo": 3214,
+          "hi": 4643,
+          "lo_pct": 21.845911,
+          "closed_lo_pct": 23.013032,
+          "hi_pct": 33.245024,
+          "pooled_lo": 2447,
+          "pooled_hi": 4643
+        },
+        "full": {
+          "lo": 1544,
+          "closed_lo": 1688,
+          "hi": 2968,
+          "lo_pct": 11.05542,
+          "closed_lo_pct": 12.086496,
+          "hi_pct": 21.251611,
+          "pooled_lo": 772,
+          "pooled_hi": 2968
+        }
+      },
+      "stable_others": {
+        "observations": 32,
+        "received": 9904,
+        "held": 0,
+        "eligible": 9904,
+        "met": 7466,
+        "extensions": 806,
+        "late": 1632,
+        "timely": 8272,
+        "timely_pct": 83.521809,
+        "processed": 8731,
+        "pending": 1173,
+        "pending_timely_min": 200,
+        "full_count": 1995,
+        "partial_count": 1228,
+        "broad": {
+          "lo": 2195,
+          "closed_lo": 2335,
+          "hi": 3223,
+          "lo_pct": 22.162763,
+          "closed_lo_pct": 23.576333,
+          "hi_pct": 32.542407,
+          "pooled_lo": 1591,
+          "pooled_hi": 3223
+        },
+        "full": {
+          "lo": 1135,
+          "closed_lo": 1256,
+          "hi": 1995,
+          "lo_pct": 11.460016,
+          "closed_lo_pct": 12.681745,
+          "hi_pct": 20.143376,
+          "pooled_lo": 363,
+          "pooled_hi": 1995
+        }
+      },
+      "archive": {
+        "observations": 1,
+        "received": 5662,
+        "held": 13,
+        "eligible": 5649,
+        "met": 5139,
+        "extensions": 190,
+        "late": 320,
+        "timely": 5329,
+        "timely_pct": 94.335281,
+        "processed": 5368,
+        "pending": 281,
+        "pending_timely_min": 0,
+        "full_count": 2156,
+        "partial_count": 1134,
+        "broad": {
+          "lo": 2970,
+          "closed_lo": 3061,
+          "hi": 3290,
+          "lo_pct": 52.575677,
+          "closed_lo_pct": 54.186582,
+          "hi_pct": 58.240397,
+          "pooled_lo": 2970,
+          "pooled_hi": 3290
+        },
+        "full": {
+          "lo": 1836,
+          "closed_lo": 1927,
+          "hi": 2156,
+          "lo_pct": 32.501328,
+          "closed_lo_pct": 34.112232,
+          "hi_pct": 38.166047,
+          "pooled_lo": 1836,
+          "pooled_hi": 2156
+        }
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "start": "Q3 2023",
+      "end": "Q3 2024",
+      "all": {
+        "n": 39,
+        "change_pp": -4.635002,
+        "observed_direction": "down",
+        "first_weights_pp": -0.864319,
+        "last_weights_pp": -1.330828,
+        "pooled_weights_pp": -1.059797,
+        "equal_weights_pp": 1.059332,
+        "deadline_only_pp": -4.14921,
+        "all_received_pp": -6.178154,
+        "rose": 16,
+        "fell": 16,
+        "level": 7,
+        "reversed_by": [
+          {
+            "body": "National Archives",
+            "change_pp": 0.971251
+          }
+        ],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -12.958178,
+          "hi_pp": 5.483686,
+          "closed_lo_pp": -10.319949,
+          "closed_hi_pp": 3.316001,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -11.310406,
+          "hi_pp": 4.647568,
+          "closed_lo_pp": -9.667831,
+          "closed_hi_pp": 3.571834,
+          "direction": "undetermined"
+        }
+      },
+      "others": {
+        "n": 38,
+        "change_pp": 0.971251,
+        "observed_direction": "up",
+        "first_weights_pp": 1.038671,
+        "last_weights_pp": 1.249717,
+        "pooled_weights_pp": 1.225239,
+        "equal_weights_pp": 1.227339,
+        "deadline_only_pp": 0.444426,
+        "all_received_pp": 0.971251,
+        "rose": 16,
+        "fell": 15,
+        "level": 7,
+        "reversed_by": [
+          {
+            "body": "Department for Education",
+            "change_pp": -0.104664
+          }
+        ],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -9.428293,
+          "hi_pp": 9.389149,
+          "closed_lo_pp": -8.255248,
+          "closed_hi_pp": 8.363469,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -10.292929,
+          "hi_pp": 7.352823,
+          "closed_lo_pp": -9.635691,
+          "closed_hi_pp": 6.388838,
+          "direction": "undetermined"
+        }
+      },
+      "stable_others": {
+        "n": 32,
+        "change_pp": -0.026384,
+        "observed_direction": "down",
+        "first_weights_pp": 0.177716,
+        "last_weights_pp": 0.822981,
+        "pooled_weights_pp": 0.727996,
+        "equal_weights_pp": 1.040809,
+        "deadline_only_pp": -0.462857,
+        "all_received_pp": -0.026384,
+        "rose": 12,
+        "fell": 13,
+        "level": 7,
+        "reversed_by": [
+          {
+            "body": "Attorney General's Office",
+            "change_pp": 0.029562
+          },
+          {
+            "body": "Department for Culture, Media and Sport",
+            "change_pp": 0.13861
+          },
+          {
+            "body": "Department for Environment, Food and Rural Affairs",
+            "change_pp": 0.046554
+          },
+          {
+            "body": "Department of Health and Social Care",
+            "change_pp": 0.094047
+          },
+          {
+            "body": "Food Standards Agency",
+            "change_pp": 0.001762
+          },
+          {
+            "body": "Government Legal Department",
+            "change_pp": 0.014642
+          },
+          {
+            "body": "Health and Safety Executive",
+            "change_pp": 1.027705
+          },
+          {
+            "body": "Home Office",
+            "change_pp": 0.245072
+          },
+          {
+            "body": "Office for National Statistics",
+            "change_pp": 0.059058
+          },
+          {
+            "body": "Scotland Office",
+            "change_pp": 0.003521
+          }
+        ],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -8.863754,
+          "hi_pp": 7.58054,
+          "closed_lo_pp": -7.531221,
+          "closed_hi_pp": 6.812322,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -10.046496,
+          "hi_pp": 5.051961,
+          "closed_lo_pp": -9.242174,
+          "closed_hi_pp": 4.37154,
+          "direction": "undetermined"
+        }
+      }
+    },
+    {
+      "start": "Q4 2023",
+      "end": "Q4 2024",
+      "all": {
+        "n": 39,
+        "change_pp": 3.831345,
+        "observed_direction": "up",
+        "first_weights_pp": 2.915666,
+        "last_weights_pp": 2.565532,
+        "pooled_weights_pp": 2.788973,
+        "equal_weights_pp": 0.988497,
+        "deadline_only_pp": 4.119902,
+        "all_received_pp": 4.057097,
+        "rose": 17,
+        "fell": 18,
+        "level": 4,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -8.632966,
+          "hi_pp": 9.500709,
+          "closed_lo_pp": -6.290506,
+          "closed_hi_pp": 6.863496,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -7.613144,
+          "hi_pp": 8.017437,
+          "closed_lo_pp": -6.086541,
+          "closed_hi_pp": 6.586553,
+          "direction": "undetermined"
+        }
+      },
+      "others": {
+        "n": 38,
+        "change_pp": 1.890748,
+        "observed_direction": "up",
+        "first_weights_pp": 1.942547,
+        "last_weights_pp": 1.501528,
+        "pooled_weights_pp": 1.930065,
+        "equal_weights_pp": 0.898927,
+        "deadline_only_pp": 1.872132,
+        "all_received_pp": 1.890748,
+        "rose": 16,
+        "fell": 18,
+        "level": 4,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -10.295818,
+          "hi_pp": 10.356954,
+          "closed_lo_pp": -9.289877,
+          "closed_hi_pp": 9.040024,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -9.72094,
+          "hi_pp": 9.329795,
+          "closed_lo_pp": -9.190247,
+          "closed_hi_pp": 8.359426,
+          "direction": "undetermined"
+        }
+      },
+      "stable_others": {
+        "n": 32,
+        "change_pp": 0.499019,
+        "observed_direction": "up",
+        "first_weights_pp": 0.72349,
+        "last_weights_pp": 0.430071,
+        "pooled_weights_pp": 0.993082,
+        "equal_weights_pp": 0.245703,
+        "deadline_only_pp": 0.486017,
+        "all_received_pp": 0.499019,
+        "rose": 13,
+        "fell": 15,
+        "level": 4,
+        "reversed_by": [
+          {
+            "body": "Department for Science, Innovation and Technology",
+            "change_pp": -0.002353
+          },
+          {
+            "body": "Foreign, Commonwealth and Development Office",
+            "change_pp": -1.173499
+          }
+        ],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -10.820624,
+          "hi_pp": 8.043762,
+          "closed_lo_pp": -9.393194,
+          "closed_hi_pp": 7.077938,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -9.85205,
+          "hi_pp": 6.823669,
+          "closed_lo_pp": -9.109787,
+          "closed_hi_pp": 6.278844,
+          "direction": "undetermined"
+        }
+      }
+    },
+    {
+      "start": "Q1 2024",
+      "end": "Q1 2025",
+      "all": {
+        "n": 39,
+        "change_pp": -0.764221,
+        "observed_direction": "down",
+        "first_weights_pp": -0.482779,
+        "last_weights_pp": -0.670641,
+        "pooled_weights_pp": -0.50317,
+        "equal_weights_pp": 2.36916,
+        "deadline_only_pp": -0.222915,
+        "all_received_pp": 0.663626,
+        "rose": 16,
+        "fell": 19,
+        "level": 4,
+        "reversed_by": [
+          {
+            "body": "National Archives",
+            "change_pp": 2.608617
+          }
+        ],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -10.487881,
+          "hi_pp": 10.535132,
+          "closed_lo_pp": -8.689932,
+          "closed_hi_pp": 7.316731,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -8.404356,
+          "hi_pp": 8.532392,
+          "closed_lo_pp": -7.880681,
+          "closed_hi_pp": 6.567377,
+          "direction": "undetermined"
+        }
+      },
+      "others": {
+        "n": 38,
+        "change_pp": 2.608617,
+        "observed_direction": "up",
+        "first_weights_pp": 2.391314,
+        "last_weights_pp": 2.229593,
+        "pooled_weights_pp": 2.398284,
+        "equal_weights_pp": 2.587266,
+        "deadline_only_pp": 3.107732,
+        "all_received_pp": 2.608617,
+        "rose": 16,
+        "fell": 18,
+        "level": 4,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -10.488376,
+          "hi_pp": 9.599285,
+          "closed_lo_pp": -9.444945,
+          "closed_hi_pp": 8.378061,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -9.137034,
+          "hi_pp": 9.528839,
+          "closed_lo_pp": -8.323971,
+          "closed_hi_pp": 8.560282,
+          "direction": "undetermined"
+        }
+      },
+      "stable_others": {
+        "n": 32,
+        "change_pp": 1.242013,
+        "observed_direction": "up",
+        "first_weights_pp": 1.139825,
+        "last_weights_pp": 1.088915,
+        "pooled_weights_pp": 1.309007,
+        "equal_weights_pp": 1.961494,
+        "deadline_only_pp": 1.733097,
+        "all_received_pp": 1.242013,
+        "rose": 12,
+        "fell": 16,
+        "level": 4,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -10.077609,
+          "hi_pp": 8.419375,
+          "closed_lo_pp": -8.782645,
+          "closed_hi_pp": 7.238312,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -8.725167,
+          "hi_pp": 7.909282,
+          "closed_lo_pp": -7.756342,
+          "closed_hi_pp": 7.008472,
+          "direction": "undetermined"
+        }
+      }
+    },
+    {
+      "start": "Q2 2024",
+      "end": "Q2 2025",
+      "all": {
+        "n": 39,
+        "change_pp": 18.109818,
+        "observed_direction": "up",
+        "first_weights_pp": 18.24136,
+        "last_weights_pp": 15.651965,
+        "pooled_weights_pp": 15.467205,
+        "equal_weights_pp": 0.979062,
+        "deadline_only_pp": 17.692664,
+        "all_received_pp": 19.662247,
+        "rose": 15,
+        "fell": 18,
+        "level": 6,
+        "reversed_by": [
+          {
+            "body": "National Archives",
+            "change_pp": -0.999504
+          }
+        ],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": 5.53306,
+          "hi_pp": 20.940984,
+          "closed_lo_pp": 5.957778,
+          "closed_hi_pp": 18.532613,
+          "direction": "up"
+        },
+        "full": {
+          "lo_pp": 0.894655,
+          "hi_pp": 14.314545,
+          "closed_lo_pp": 1.285396,
+          "closed_hi_pp": 12.742344,
+          "direction": "up"
+        }
+      },
+      "others": {
+        "n": 38,
+        "change_pp": -0.999504,
+        "observed_direction": "down",
+        "first_weights_pp": -1.654198,
+        "last_weights_pp": -1.405544,
+        "pooled_weights_pp": -1.435716,
+        "equal_weights_pp": -0.232471,
+        "deadline_only_pp": -1.565107,
+        "all_received_pp": -0.999504,
+        "rose": 14,
+        "fell": 18,
+        "level": 6,
+        "reversed_by": [
+          {
+            "body": "Health and Safety Executive",
+            "change_pp": 0.380721
+          }
+        ],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -13.597075,
+          "hi_pp": 5.825619,
+          "closed_lo_pp": -12.94138,
+          "closed_hi_pp": 5.054955,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -11.098384,
+          "hi_pp": 6.33925,
+          "closed_lo_pp": -10.495145,
+          "closed_hi_pp": 5.712556,
+          "direction": "undetermined"
+        }
+      },
+      "stable_others": {
+        "n": 32,
+        "change_pp": -2.082117,
+        "observed_direction": "down",
+        "first_weights_pp": -2.379062,
+        "last_weights_pp": -2.225038,
+        "pooled_weights_pp": -2.137192,
+        "equal_weights_pp": -0.559571,
+        "deadline_only_pp": -2.974864,
+        "all_received_pp": -2.082117,
+        "rose": 11,
+        "fell": 15,
+        "level": 6,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -12.523696,
+          "hi_pp": 5.799399,
+          "closed_lo_pp": -11.723162,
+          "closed_hi_pp": 4.770445,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -10.282766,
+          "hi_pp": 5.190283,
+          "closed_lo_pp": -9.558474,
+          "closed_hi_pp": 4.364727,
+          "direction": "undetermined"
+        }
+      }
+    },
+    {
+      "start": "Q3 2024",
+      "end": "Q3 2025",
+      "all": {
+        "n": 39,
+        "change_pp": 14.925165,
+        "observed_direction": "up",
+        "first_weights_pp": 15.534083,
+        "last_weights_pp": 11.646562,
+        "pooled_weights_pp": 13.44479,
+        "equal_weights_pp": 0.117745,
+        "deadline_only_pp": 13.817998,
+        "all_received_pp": 16.006005,
+        "rose": 13,
+        "fell": 23,
+        "level": 3,
+        "reversed_by": [
+          {
+            "body": "National Archives",
+            "change_pp": -3.76883
+          }
+        ],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": 2.250958,
+          "hi_pp": 19.766465,
+          "closed_lo_pp": 3.087517,
+          "closed_hi_pp": 17.128236,
+          "direction": "up"
+        },
+        "full": {
+          "lo_pp": -1.032718,
+          "hi_pp": 14.714783,
+          "closed_lo_pp": -0.250265,
+          "closed_hi_pp": 13.072207,
+          "direction": "undetermined"
+        }
+      },
+      "others": {
+        "n": 38,
+        "change_pp": -3.76883,
+        "observed_direction": "down",
+        "first_weights_pp": -4.047224,
+        "last_weights_pp": -3.922382,
+        "pooled_weights_pp": -3.911698,
+        "equal_weights_pp": -1.085511,
+        "deadline_only_pp": -4.937617,
+        "all_received_pp": -3.76883,
+        "rose": 12,
+        "fell": 23,
+        "level": 3,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -16.676627,
+          "hi_pp": 4.630255,
+          "closed_lo_pp": -15.616664,
+          "closed_hi_pp": 3.45721,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -12.940314,
+          "hi_pp": 6.701686,
+          "closed_lo_pp": -11.959091,
+          "closed_hi_pp": 6.044448,
+          "direction": "undetermined"
+        }
+      },
+      "stable_others": {
+        "n": 32,
+        "change_pp": -4.348581,
+        "observed_direction": "down",
+        "first_weights_pp": -4.69008,
+        "last_weights_pp": -4.357735,
+        "pooled_weights_pp": -4.423431,
+        "equal_weights_pp": -0.95403,
+        "deadline_only_pp": -6.434537,
+        "all_received_pp": -4.348581,
+        "rose": 11,
+        "fell": 18,
+        "level": 3,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -15.944975,
+          "hi_pp": 4.445715,
+          "closed_lo_pp": -14.902062,
+          "closed_hi_pp": 3.113182,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -11.769726,
+          "hi_pp": 6.584212,
+          "closed_lo_pp": -10.837943,
+          "closed_hi_pp": 5.77989,
+          "direction": "undetermined"
+        }
+      }
+    },
+    {
+      "start": "Q4 2024",
+      "end": "Q4 2025",
+      "all": {
+        "n": 39,
+        "change_pp": 11.090066,
+        "observed_direction": "up",
+        "first_weights_pp": 10.932807,
+        "last_weights_pp": 11.719626,
+        "pooled_weights_pp": 10.187798,
+        "equal_weights_pp": 0.732354,
+        "deadline_only_pp": 10.583091,
+        "all_received_pp": 12.461851,
+        "rose": 16,
+        "fell": 19,
+        "level": 4,
+        "reversed_by": [
+          {
+            "body": "National Archives",
+            "change_pp": -3.054231
+          }
+        ],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": 3.519627,
+          "hi_pp": 22.308453,
+          "closed_lo_pp": 4.634806,
+          "closed_hi_pp": 19.965993,
+          "direction": "up"
+        },
+        "full": {
+          "lo_pp": -1.907672,
+          "hi_pp": 15.170156,
+          "closed_lo_pp": -0.792493,
+          "closed_hi_pp": 13.643553,
+          "direction": "undetermined"
+        }
+      },
+      "others": {
+        "n": 38,
+        "change_pp": -3.054231,
+        "observed_direction": "down",
+        "first_weights_pp": -3.099718,
+        "last_weights_pp": -3.241218,
+        "pooled_weights_pp": -3.117726,
+        "equal_weights_pp": -0.170037,
+        "deadline_only_pp": -4.43897,
+        "all_received_pp": -3.054231,
+        "rose": 15,
+        "fell": 19,
+        "level": 4,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -15.623872,
+          "hi_pp": 6.367745,
+          "closed_lo_pp": -14.41464,
+          "closed_hi_pp": 5.361805,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -13.95332,
+          "hi_pp": 6.10693,
+          "closed_lo_pp": -12.744089,
+          "closed_hi_pp": 5.576237,
+          "direction": "undetermined"
+        }
+      },
+      "stable_others": {
+        "n": 32,
+        "change_pp": -2.759042,
+        "observed_direction": "down",
+        "first_weights_pp": -2.775807,
+        "last_weights_pp": -2.964218,
+        "pooled_weights_pp": -2.736496,
+        "equal_weights_pp": 0.440195,
+        "deadline_only_pp": -4.681273,
+        "all_received_pp": -2.759042,
+        "rose": 14,
+        "fell": 14,
+        "level": 4,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -15.034732,
+          "hi_pp": 6.374683,
+          "closed_lo_pp": -13.911463,
+          "closed_hi_pp": 4.947253,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -13.000895,
+          "hi_pp": 5.66809,
+          "closed_lo_pp": -11.877625,
+          "closed_hi_pp": 4.925826,
+          "direction": "undetermined"
+        }
+      }
+    },
+    {
+      "start": "Q1 2025",
+      "end": "Q1 2026",
+      "all": {
+        "n": 39,
+        "change_pp": 13.424387,
+        "observed_direction": "up",
+        "first_weights_pp": 14.099552,
+        "last_weights_pp": 10.049033,
+        "pooled_weights_pp": 13.738724,
+        "equal_weights_pp": -0.222465,
+        "deadline_only_pp": 11.539723,
+        "all_received_pp": 13.442791,
+        "rose": 12,
+        "fell": 22,
+        "level": 5,
+        "reversed_by": [
+          {
+            "body": "National Archives",
+            "change_pp": -3.641845
+          }
+        ],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": 3.303926,
+          "hi_pp": 23.148338,
+          "closed_lo_pp": 4.207672,
+          "closed_hi_pp": 21.350389,
+          "direction": "up"
+        },
+        "full": {
+          "lo_pp": -0.810741,
+          "hi_pp": 15.950783,
+          "closed_lo_pp": 0.093005,
+          "closed_hi_pp": 15.427109,
+          "direction": "undetermined"
+        }
+      },
+      "others": {
+        "n": 38,
+        "change_pp": -3.641845,
+        "observed_direction": "down",
+        "first_weights_pp": -3.589358,
+        "last_weights_pp": -3.463591,
+        "pooled_weights_pp": -3.60371,
+        "equal_weights_pp": -1.441719,
+        "deadline_only_pp": -5.721441,
+        "all_received_pp": -3.641845,
+        "rose": 11,
+        "fell": 22,
+        "level": 5,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -12.938639,
+          "hi_pp": 7.046979,
+          "closed_lo_pp": -11.909984,
+          "closed_hi_pp": 6.003548,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -12.48802,
+          "hi_pp": 6.054771,
+          "closed_lo_pp": -11.459365,
+          "closed_hi_pp": 5.241708,
+          "direction": "undetermined"
+        }
+      },
+      "stable_others": {
+        "n": 32,
+        "change_pp": -3.643298,
+        "observed_direction": "down",
+        "first_weights_pp": -3.761306,
+        "last_weights_pp": -3.485811,
+        "pooled_weights_pp": -3.738072,
+        "equal_weights_pp": -1.027897,
+        "deadline_only_pp": -5.895128,
+        "all_received_pp": -3.643298,
+        "rose": 11,
+        "fell": 16,
+        "level": 5,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -13.397223,
+          "hi_pp": 5.935367,
+          "closed_lo_pp": -12.472076,
+          "closed_hi_pp": 4.640403,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -12.001425,
+          "hi_pp": 5.304688,
+          "closed_lo_pp": -11.076278,
+          "closed_hi_pp": 4.335863,
+          "direction": "undetermined"
+        }
+      }
+    },
+    {
+      "start": "Q2 2025",
+      "end": "Q2 2026",
+      "all": {
+        "n": 39,
+        "change_pp": -4.965376,
+        "observed_direction": "down",
+        "first_weights_pp": -4.339094,
+        "last_weights_pp": -4.212645,
+        "pooled_weights_pp": -4.306978,
+        "equal_weights_pp": -3.755253,
+        "deadline_only_pp": -6.904915,
+        "all_received_pp": -5.015287,
+        "rose": 11,
+        "fell": 24,
+        "level": 4,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -7.889791,
+          "hi_pp": 8.959147,
+          "closed_lo_pp": -6.594864,
+          "closed_hi_pp": 8.534428,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -7.372239,
+          "hi_pp": 7.893942,
+          "closed_lo_pp": -6.174177,
+          "closed_hi_pp": 7.503201,
+          "direction": "undetermined"
+        }
+      },
+      "others": {
+        "n": 38,
+        "change_pp": -4.629546,
+        "observed_direction": "down",
+        "first_weights_pp": -4.660729,
+        "last_weights_pp": -4.400719,
+        "pooled_weights_pp": -4.606627,
+        "equal_weights_pp": -3.755452,
+        "deadline_only_pp": -6.827581,
+        "all_received_pp": -4.629546,
+        "rose": 11,
+        "fell": 23,
+        "level": 4,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -13.823881,
+          "hi_pp": 7.495892,
+          "closed_lo_pp": -12.65676,
+          "closed_hi_pp": 6.840198,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -12.687285,
+          "hi_pp": 6.308329,
+          "closed_lo_pp": -11.65621,
+          "closed_hi_pp": 5.70509,
+          "direction": "undetermined"
+        }
+      },
+      "stable_others": {
+        "n": 32,
+        "change_pp": -5.003874,
+        "observed_direction": "down",
+        "first_weights_pp": -5.588884,
+        "last_weights_pp": -5.158046,
+        "pooled_weights_pp": -5.421647,
+        "equal_weights_pp": -3.540082,
+        "deadline_only_pp": -7.690747,
+        "all_received_pp": -5.003874,
+        "rose": 10,
+        "fell": 18,
+        "level": 4,
+        "reversed_by": [],
+        "flat_by": [],
+        "broad": {
+          "lo_pp": -14.337762,
+          "hi_pp": 5.8103,
+          "closed_lo_pp": -12.924191,
+          "closed_hi_pp": 5.009766,
+          "direction": "undetermined"
+        },
+        "full": {
+          "lo_pp": -12.155728,
+          "hi_pp": 4.666392,
+          "closed_lo_pp": -10.933999,
+          "closed_hi_pp": 3.942099,
+          "direction": "undetermined"
+        }
+      }
+    }
+  ],
+  "reversals": [
+    "Q3 2024",
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026"
+  ],
+  "sensitivity_exclusions": [
+    "Cabinet Office",
+    "Department for Education",
+    "Department for Work and Pensions",
+    "HM Treasury",
+    "Ministry of Defence",
+    "Ministry of Housing, Communities and Local Government"
+  ],
+  "calendar_years": {
+    "2024": {
+      "annual": {
+        "observations": 39,
+        "received": 83041,
+        "held": 1652,
+        "eligible": 81389,
+        "met": 58026,
+        "extensions": 3690,
+        "late": 19673,
+        "timely": 61716,
+        "timely_pct": 75.828429,
+        "processed": 67655,
+        "pending": 13734,
+        "pending_timely_min": 1,
+        "full_count": 15219,
+        "partial_count": 8195,
+        "broad": {
+          "lo": 15030,
+          "closed_lo": 15620,
+          "hi": 23414,
+          "lo_pct": 18.466869,
+          "closed_lo_pct": 19.191783,
+          "hi_pct": 28.768015,
+          "pooled_lo": 3741,
+          "pooled_hi": 23414
+        },
+        "full": {
+          "lo": 8389,
+          "closed_lo": 8501,
+          "hi": 15219,
+          "lo_pct": 10.30729,
+          "closed_lo_pct": 10.4449,
+          "hi_pct": 18.699087,
+          "pooled_lo": 0,
+          "pooled_hi": 15219
+        }
+      },
+      "quarterly_sum": {
+        "observations": 156,
+        "received": 83281,
+        "held": 1763,
+        "eligible": 81518,
+        "met": 58009,
+        "extensions": 3862,
+        "late": 19647,
+        "timely": 61871,
+        "timely_pct": 75.898575,
+        "processed": 63873,
+        "pending": 17645,
+        "pending_timely_min": 647,
+        "full_count": 14481,
+        "partial_count": 7112,
+        "broad": {
+          "lo": 14301,
+          "closed_lo": 16473,
+          "hi": 21593,
+          "lo_pct": 17.543365,
+          "closed_lo_pct": 20.207807,
+          "hi_pct": 26.488628,
+          "pooled_lo": 1946,
+          "pooled_hi": 21593
+        },
+        "full": {
+          "lo": 8245,
+          "closed_lo": 9617,
+          "hi": 14481,
+          "lo_pct": 10.114331,
+          "closed_lo_pct": 11.797394,
+          "hi_pct": 17.764175,
+          "pooled_lo": 0,
+          "pooled_hi": 14481
+        }
+      },
+      "quarterly_by_body": {
+        "observations": 39,
+        "received": 83281,
+        "held": 1763,
+        "eligible": 81518,
+        "met": 58009,
+        "extensions": 3862,
+        "late": 19647,
+        "timely": 61871,
+        "timely_pct": 75.898575,
+        "processed": 63873,
+        "pending": 17645,
+        "pending_timely_min": 621,
+        "full_count": 14481,
+        "partial_count": 7112,
+        "broad": {
+          "lo": 14230,
+          "closed_lo": 16346,
+          "hi": 21593,
+          "lo_pct": 17.456267,
+          "closed_lo_pct": 20.052013,
+          "hi_pct": 26.488628,
+          "pooled_lo": 1946,
+          "pooled_hi": 21593
+        },
+        "full": {
+          "lo": 8133,
+          "closed_lo": 9472,
+          "hi": 14481,
+          "lo_pct": 9.976938,
+          "closed_lo_pct": 11.61952,
+          "hi_pct": 17.764175,
+          "pooled_lo": 0,
+          "pooled_hi": 14481
+        }
+      },
+      "broad_lower_loss_by_body": {
+        "Department for Culture, Media and Sport": 6,
+        "Department for Science, Innovation and Technology": 18,
+        "Foreign, Commonwealth and Development Office": 47
+      },
+      "zero_rows": 2
+    },
+    "2025": {
+      "annual": {
+        "observations": 39,
+        "received": 94526,
+        "held": 790,
+        "eligible": 93736,
+        "met": 76455,
+        "extensions": 4751,
+        "late": 12530,
+        "timely": 81206,
+        "timely_pct": 86.63267,
+        "processed": 88798,
+        "pending": 4938,
+        "pending_timely_min": 28,
+        "full_count": 22770,
+        "partial_count": 12917,
+        "broad": {
+          "lo": 23339,
+          "closed_lo": 25841,
+          "hi": 35687,
+          "lo_pct": 24.898652,
+          "closed_lo_pct": 27.56785,
+          "hi_pct": 38.071819,
+          "pooled_lo": 23157,
+          "pooled_hi": 35687
+        },
+        "full": {
+          "lo": 11210,
+          "closed_lo": 13712,
+          "hi": 22770,
+          "lo_pct": 11.959119,
+          "closed_lo_pct": 14.628318,
+          "hi_pct": 24.291628,
+          "pooled_lo": 10240,
+          "pooled_hi": 22770
+        }
+      },
+      "quarterly_sum": {
+        "observations": 156,
+        "received": 94521,
+        "held": 271,
+        "eligible": 94250,
+        "met": 77016,
+        "extensions": 4812,
+        "late": 12422,
+        "timely": 81828,
+        "timely_pct": 86.820159,
+        "processed": 85845,
+        "pending": 8405,
+        "pending_timely_min": 266,
+        "full_count": 22014,
+        "partial_count": 11931,
+        "broad": {
+          "lo": 25205,
+          "closed_lo": 26183,
+          "hi": 33945,
+          "lo_pct": 26.742706,
+          "closed_lo_pct": 27.780371,
+          "hi_pct": 36.015915,
+          "pooled_lo": 21523,
+          "pooled_hi": 33945
+        },
+        "full": {
+          "lo": 14302,
+          "closed_lo": 14967,
+          "hi": 22014,
+          "lo_pct": 15.174536,
+          "closed_lo_pct": 15.880106,
+          "hi_pct": 23.357029,
+          "pooled_lo": 9592,
+          "pooled_hi": 22014
+        }
+      },
+      "quarterly_by_body": {
+        "observations": 39,
+        "received": 94521,
+        "held": 271,
+        "eligible": 94250,
+        "met": 77016,
+        "extensions": 4812,
+        "late": 12422,
+        "timely": 81828,
+        "timely_pct": 86.820159,
+        "processed": 85845,
+        "pending": 8405,
+        "pending_timely_min": 127,
+        "full_count": 22014,
+        "partial_count": 11931,
+        "broad": {
+          "lo": 21980,
+          "closed_lo": 25990,
+          "hi": 33945,
+          "lo_pct": 23.320955,
+          "closed_lo_pct": 27.575597,
+          "hi_pct": 36.015915,
+          "pooled_lo": 21523,
+          "pooled_hi": 33945
+        },
+        "full": {
+          "lo": 10668,
+          "closed_lo": 14649,
+          "hi": 22014,
+          "lo_pct": 11.318833,
+          "closed_lo_pct": 15.542706,
+          "hi_pct": 23.357029,
+          "pooled_lo": 9592,
+          "pooled_hi": 22014
+        }
+      },
+      "broad_lower_loss_by_body": {
+        "Health and Safety Executive": 92,
+        "National Archives": 3133
+      },
+      "zero_rows": 0
+    }
+  },
+  "alternate_snapshot": {
+    "quarter": "Q4 2024",
+    "changed_by": 35,
+    "reversals": [
+      "Q3 2024",
+      "Q1 2025",
+      "Q2 2025",
+      "Q3 2025",
+      "Q4 2025",
+      "Q1 2026"
+    ],
+    "archive_pct": 57.832472,
+    "all_pct": 78.046949
+  },
+  "audit": {
+    "original_rows": 78,
+    "raw_labels": 40,
+    "matched_bodies": 39,
+    "release_rows": 3042,
+    "fields_per_row": 17,
+    "reused_labels": [
+      {
+        "release": "Q4 2025",
+        "period": "Q3 2023",
+        "source_name": "Ministry of Housing, Communities and Local Government",
+        "latest_name": "Department for Levelling Up, Housing and Communities"
+      },
+      {
+        "release": "Q4 2025",
+        "period": "Q4 2023",
+        "source_name": "Ministry of Housing, Communities and Local Government",
+        "latest_name": "Department for Levelling Up, Housing and Communities"
+      },
+      {
+        "release": "Q4 2025",
+        "period": "Q1 2024",
+        "source_name": "Ministry of Housing, Communities and Local Government",
+        "latest_name": "Department for Levelling Up, Housing and Communities"
+      },
+      {
+        "release": "Q4 2025",
+        "period": "Q2 2024",
+        "source_name": "Ministry of Housing, Communities and Local Government",
+        "latest_name": "Department for Levelling Up, Housing and Communities"
+      }
+    ],
+    "count_differences": [
+      {
+        "release": "Q4 2025",
+        "period": "Q4 2024",
+        "body": "National Archives",
+        "changes": {
+          "Permitted extension to 20-day deadline": [
+            248,
+            213
+          ],
+          "Late response (i.e. 20-day deadline missed)": [
+            3101,
+            3136
+          ]
+        }
+      }
+    ],
+    "scope_changes": [
+      {
+        "quarter": "Q4 2023",
+        "parent": "HM Treasury",
+        "body": "Office for Budget Responsibility",
+        "listed": false
+      },
+      {
+        "quarter": "Q3 2024",
+        "parent": "Cabinet Office",
+        "body": "Government Equalities Office",
+        "listed": false
+      },
+      {
+        "quarter": "Q3 2024",
+        "parent": "HM Treasury",
+        "body": "Office for Budget Responsibility",
+        "listed": true
+      },
+      {
+        "quarter": "Q4 2025",
+        "parent": "Department for Education",
+        "body": "Education and Skills Funding Agency",
+        "listed": false
+      },
+      {
+        "quarter": "Q4 2025",
+        "parent": "Department for Education",
+        "body": "Institute for Apprenticeships and Technical Education",
+        "listed": false
+      },
+      {
+        "quarter": "Q4 2025",
+        "parent": "Department for Education",
+        "body": "Skills England",
+        "listed": true
+      },
+      {
+        "quarter": "Q4 2025",
+        "parent": "Ministry of Defence",
+        "body": "Defence Electronics and Components Agency",
+        "listed": false
+      },
+      {
+        "quarter": "Q4 2025",
+        "parent": "Ministry of Defence",
+        "body": "Defence Nuclear Organisation",
+        "listed": false
+      },
+      {
+        "quarter": "Q2 2026",
+        "parent": "Cabinet Office",
+        "body": "Crown Commercial Service",
+        "listed": false
+      },
+      {
+        "quarter": "Q2 2026",
+        "parent": "Cabinet Office",
+        "body": "Government Commercial Agency",
+        "listed": true
+      },
+      {
+        "quarter": "Q2 2026",
+        "parent": "Department for Education",
+        "body": "Skills England",
+        "listed": false
+      },
+      {
+        "quarter": "Q2 2026",
+        "parent": "Department for Work and Pensions",
+        "body": "Skills England",
+        "listed": true
+      }
+    ],
+    "dates": {
+      "Q3 2023": {
+        "publication": "2023-12-20",
+        "returns": "November 2023",
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-july-to-september-2023"
+      },
+      "Q4 2023": {
+        "publication": "2024-04-24",
+        "returns": "February 2024",
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-october-to-december-2023"
+      },
+      "Q1 2024": {
+        "publication": "2024-06-26",
+        "returns": "May 2024",
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-january-to-march-2024"
+      },
+      "Q2 2024": {
+        "publication": "2024-09-18",
+        "returns": "August 2024",
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-april-to-june-2024"
+      },
+      "Q3 2024": {
+        "publication": "2024-12-18",
+        "returns": "November 2024",
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-july-to-september-2024"
+      },
+      "Q4 2024": {
+        "publication": "2025-04-30",
+        "returns": "February 2025",
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-october-to-december-2024"
+      },
+      "Q1 2025": {
+        "publication": "2025-06-18",
+        "returns": "May 2025",
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-january-to-march-2025"
+      },
+      "Q2 2025": {
+        "publication": "2025-09-17",
+        "returns": "August 2025",
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-april-to-june-2025"
+      },
+      "Q3 2025": {
+        "publication": "2025-12-17",
+        "returns": "November 2025",
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-july-to-september-2025"
+      },
+      "Q4 2025": {
+        "publication": "2026-04-29",
+        "returns": "February 2026",
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-october-to-december-2025"
+      },
+      "Q1 2026": {
+        "publication": "2026-06-17",
+        "returns": "May 2026",
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-january-to-march-2026"
+      },
+      "Q2 2026": {
+        "publication": "2026-09-16",
+        "returns": "August 2026",
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-april-to-june-2026"
+      }
+    },
+    "archive_types": [
+      {
+        "quarter": "Q1 2025",
+        "types": {
+          "MOD service records": {
+            "received": 7191,
+            "percent": 42
+          },
+          "Other archival records": {
+            "received": 964,
+            "percent": 94
+          },
+          "Corporate requests": {
+            "received": 22,
+            "percent": 90
+          },
+          "All requests": {
+            "received": 8177,
+            "percent": 49
+          }
+        },
+        "difference_from_cabinet_office": 1
+      },
+      {
+        "quarter": "Q2 2025",
+        "types": {
+          "MOD service records": {
+            "received": 7406,
+            "percent": 99
+          },
+          "Other archival records": {
+            "received": 863,
+            "percent": 93
+          },
+          "Corporate requests": {
+            "received": 27,
+            "percent": 100
+          },
+          "All requests": {
+            "received": 8296,
+            "percent": 98
+          }
+        },
+        "difference_from_cabinet_office": 0
+      },
+      {
+        "quarter": "Q3 2025",
+        "types": {
+          "MOD service records": {
+            "received": 6876,
+            "percent": 97
+          },
+          "Other archival records": {
+            "received": 800,
+            "percent": 93
+          },
+          "Corporate requests": {
+            "received": 32,
+            "percent": 97
+          },
+          "All requests": {
+            "received": 7708,
+            "percent": 97
+          }
+        },
+        "difference_from_cabinet_office": 2
+      },
+      {
+        "quarter": "Q4 2025",
+        "types": {
+          "MOD service records": {
+            "received": 8564,
+            "percent": 92
+          },
+          "Other archival records": {
+            "received": 765,
+            "percent": 93
+          },
+          "Corporate requests": {
+            "received": 23,
+            "percent": 95
+          },
+          "All requests": {
+            "received": 9352,
+            "percent": 92
+          }
+        },
+        "difference_from_cabinet_office": 1
+      }
+    ],
+    "annual_correction": {
+      "body": "HM Land Registry",
+      "year": 2025,
+      "met": [
+        223,
+        239
+      ],
+      "late": [
+        33,
+        17
+      ]
+    }
+  },
+  "coverage": "Quarterly non-routine requests, 39 central government reporting bodies",
+  "unit": "Percentages of eligible requests. Changes in percentage points.",
+  "bounds": "Broad uses grants in full and partial withholdings. Full uses grants in full only. The additional closed lower bound requires all cases in the deadline-met column to have finished.",
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "name": "Lexfold.Overlap.necessary",
+        "statement": "Every table meeting the margins stays inside the bounds."
+      },
+      {
+        "name": "Lexfold.Overlap.attainable",
+        "statement": "Each integer in the range has a table with the stated margins."
+      },
+      {
+        "name": "Lexfold.Overlap.exact_range",
+        "statement": "The range describes precisely the feasible counts, with or without the additional completion restriction."
+      },
+      {
+        "name": "Lexfold.Overlap.nonempty",
+        "statement": "Compatible margins leave at least one feasible count."
+      },
+      {
+        "name": "Lexfold.Overlap.pending_in_time",
+        "statement": "When pending cases outnumber late cases, at least the excess must be in the two in-time columns."
+      },
+      {
+        "name": "Lexfold.Overlap.split",
+        "statement": "Retaining separate groups can narrow the range and can never widen it."
+      },
+      {
+        "name": "Lexfold.Overlap.stricter",
+        "statement": "Requiring the first timing category to have finished can only raise the lower bound."
+      },
+      {
+        "name": "Lexfold.Overlap.not_identified",
+        "statement": "Even with that requirement, identical margins can allow different answers."
+      }
+    ],
+    "negative_controls": [
+      "Reduce the late count by every pending case",
+      "Assume every case labelled in time met the ordinary deadline",
+      "Drop the selected-outcome cap",
+      "Ignore the additional completion restriction"
+    ],
+    "real_tables": 2808,
+    "enumeration": {
+      "maximum_total": 7,
+      "tables": 11440,
+      "sets_of_margins": 5322
+    },
+    "sha256": {
+      "capture.py": "fc4dd7520c6680b31144f931401bac185f5feac0b5057f95888d7c0d73c2c66a",
+      "observations.py": "eb6909fff75381e06bb60898593b99d0a2c40ffc4994ea7fc3371cf5aae56216",
+      "analyse.py": "77a91314c1bc05f188bad8d45b87f882655a3aaf0e4017541bcae84d334a247a",
+      "verify.py": "72cfa8ed68f6ed83bce7a9a6f859504aea49e9bada601d57a640d3580755cbce",
+      "Overlap.lean": "d391bdf2fabf951d54b78d3ee792427b3980facd496f0b946eca712be598187e",
+      "Statements.lean": "cfa86e85729f804b113dd34b77d8f17eb7dddf2ce07835b247402fdbac0cd9ed",
+      "Evaluate.lean": "9a9bc24cf637ebc98a72bf4daa54222803cec4b6d2dfe24d1f4f4edf6bc581ff",
+      "evidence/manifest.json": "2a4168b6f86564a645fde9ef33c36190298586ef727a0d4a7e7df361ec7d0aba"
+    }
+  }
+}

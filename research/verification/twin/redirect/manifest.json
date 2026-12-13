@@ -1,0 +1,42 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T09:46:39+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/b/2025-01-01"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T09:46:44+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2025-01-01#section-25-2A-b"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2025-01-01#section-25-2A-b",
+    "file": "1.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:46:44+00:00",
+    "sha256": "93bf8c556a2b345e5d81bf932bbdf233a73be70b41a98659c91bc489e5bf6910",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/b/2025-01-01"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T09:46:49+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/2025-01-01"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T09:46:54+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2025-01-01#section-25-2A"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2025-01-01#section-25-2A",
+    "file": "2.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:46:54+00:00",
+    "sha256": "93bf8c556a2b345e5d81bf932bbdf233a73be70b41a98659c91bc489e5bf6910",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/2025-01-01"
+  }
+}

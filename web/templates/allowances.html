@@ -1,0 +1,62 @@
+{% set views = [
+  ("substitution", "Before", "26 September 2017", "The first list has two separate entries. The second still has one entry covering both kinds of allowance."),
+  ("returned", "As published", "27 September 2017 and 1 January 2025", "The Northern Ireland articles now appear in (1). The joint entry in (2) is unchanged."),
+  ("directed_example", "Apply the Rule", "Reconstruction from both instructions", "The references to the 1995 Act remain in (1). The new references to the Northern Ireland Order appear in (2).")
+] %}
+{% set references = {
+  "joint_2": "Article 3(4)",
+  "replace_contribution": "Section 2",
+  "replace_income": "Sections 3 and 1(2B)",
+  "insert_contribution": "Article 4",
+  "insert_income": "Articles 5 and 3(2B)"
+} %}
+<figure class="response-sheet day-trial allowance-check" id="two-lists">
+  <figcaption><strong>Two meanings of jobseeker’s allowance</strong><span>Section 675</span></figcaption>
+  <fieldset>
+    <legend>Which wording should we use?</legend>
+    <div>
+      {% for key,choice,title,answer in views %}
+      <label><input type="radio" name="lists" value="{{ loop.index }}"{% if loop.index==2 %} checked{% endif %}><span>{{ choice }}</span></label>
+      {% endfor %}
+    </div>
+  </fieldset>
+  <div aria-live="polite" aria-atomic="true">
+    {% for key,choice,title,answer in views %}
+    <section class="received trial-{{ loop.index }}" aria-label="{{ title }}">
+      <p class="receipt-label">{{ title }}</p>
+      <div class="allowance-pair">
+      {% for number in ('1','2') %}
+        {% set middle = data.lists[key][number][1:-1] %}
+        {% set conflict = key=='returned' and number=='1' %}
+        <div{% if conflict %} class="misplaced"{% endif %}>
+          <p class="scope-mark">({{ number }}) {{ 'Except in relation to' if number=='1' else 'In relation to' }} Northern Ireland</p>
+          <p class="law-name">{{ 'Jobseekers Act 1995' if middle[0].startswith('replace_') else 'Jobseekers (Northern Ireland) Order 1995' }}</p>
+          <dl>
+            {% for item in middle %}
+            <div>
+              <dt>{{ 'Both types' if item=='joint_2' else ('Contribution-based' if loop.first else 'Income-based') }}</dt>
+              <dd>{{ references[item] }}</dd>
+            </div>
+            {% endfor %}
+          </dl>
+        </div>
+      {% endfor %}
+      </div>
+      <p class="test-conclusion">{{ answer }}</p>
+      <details>
+        <summary>Read the two sets of definitions</summary>
+        {% for number in ('1','2') %}
+        <blockquote>
+          <p>({{ number }}) {{ data.stems[number] }}</p>
+          {% for item in data.lists[key][number][1:-1] %}
+          <p>{{ data.definitions[item] }}</p>
+          {% endfor %}
+        </blockquote>
+        {% endfor %}
+        <p class="small">Only the allowance entries are shown. Spaces have been normalised and editorial marks removed.</p>
+      </details>
+    </section>
+    {% endfor %}
+  </div>
+  <p class="test-caveat">“Apply the Rule” shows one possible ordering of the new entries at the destination the Rule names. It is our reconstruction.</p>
+</figure>

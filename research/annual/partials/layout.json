@@ -1,0 +1,149 @@
+{
+  "platform": "darwin",
+  "arch": "arm64",
+  "node": "v26.15.0",
+  "playwright": "1.66.0",
+  "observed": [
+    {
+      "engine": "chrome",
+      "version": "159.0.8154.59",
+      "pageRequests": 0,
+      "sameLine": {
+        "section-8-2-a": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "section-9-2": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "section-26-2-e": {
+          "390": false,
+          "820": false,
+          "1280": false
+        },
+        "syntheticJoin": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "p06226": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "p06337": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "section-8-2-b": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "section-27-1-c": {
+          "390": true,
+          "820": true,
+          "1280": true
+        }
+      }
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0",
+      "pageRequests": 0,
+      "sameLine": {
+        "section-8-2-a": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "section-9-2": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "section-26-2-e": {
+          "390": false,
+          "820": false,
+          "1280": false
+        },
+        "syntheticJoin": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "p06226": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "p06337": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "section-8-2-b": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "section-27-1-c": {
+          "390": true,
+          "820": true,
+          "1280": true
+        }
+      }
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "pageRequests": 0,
+      "sameLine": {
+        "section-8-2-a": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "section-9-2": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "section-26-2-e": {
+          "390": false,
+          "820": false,
+          "1280": false
+        },
+        "syntheticJoin": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "p06226": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "p06337": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "section-8-2-b": {
+          "390": true,
+          "820": true,
+          "1280": true
+        },
+        "section-27-1-c": {
+          "390": true,
+          "820": true,
+          "1280": true
+        }
+      }
+    }
+  ]
+}

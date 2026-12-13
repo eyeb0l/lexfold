@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% block main %}
+{{ intro(title, 'Which words should a reader expect to find on 1 December 2026? These 14 readings cover every notice that named one of the provisions in our comparison, or a part of it.', [('report','Research'),('notices','Which amendments are overdue?')]) }}
+<nav class="subnav" aria-label="Check the notices">
+  <a href="notices.html#compare-five">Try five substitutions {{ icon('east',15) }}</a>
+  <a href="comparison.html">Compare the dated texts {{ icon('east',15) }}</a>
+  <a href="downloads/notices.json" download>{{ icon('download',15) }} Full register</a>
+</nav>
+<div class="notice-intro">
+  <p>Start with the <a href="#notice-1">payments on account</a>, a <a href="#notice-8">missing subsection</a> or <a href="#notice-21">a date in 2027</a>. The flags describe the publisher’s record. The conclusions are our readings and await independent legal review.</p>
+  <p>“Matched” and “changed” compare the words of the whole provision with 1 January 2025. An amendment can affect just one paragraph. Both files were collected on 13 December 2026.</p>
+</div>
+<section id="check-notices">
+  <h2>Find a reading</h2>
+  {{ filters('register', 'Search all 14 readings', options, 'Act, notice number or words') }}
+  <div id="register" class="collection">
+    {% for g in groups %}
+    <details class="notice-group" data-item data-entry="{{ g.flags|join('|') }}" data-text="{{ g.comparison }}" id="reading-{{ g.identifier }}">
+      <summary>
+        <span class="notice-ordinal">{{ g.caption }}<small>Whole text · {{ g.measurement }}</small></span>
+        <span>{{ g.title }}<small>{{ g.statute }} · {{ g.reference }}</small></span>
+      </summary>
+      <div class="notice-content">
+        <p class="notice-lead">{{ g.conclusion }}</p>
+        <a href="{{ g.side_by_side }}">Compare the two versions of {{ g.reference[:1]|lower }}{{ g.reference[1:] }} {{ icon('east',15) }}</a>
+        {% for n in g.notices %}
+        <section class="notice-card" id="notice-{{ n.ordinal }}" tabindex="-1">
+          <h3><a href="#notice-{{ n.ordinal }}">Notice {{ n.ordinal }}</a> · {{ n.target }}</h3>
+          <p>{{ n.source_title }}, {{ n.provision }}</p>
+          <dl>
+            <div><dt>Change recorded</dt><dd>{{ n.type }}</dd></div>
+            <div><dt>RequiresApplied flag</dt><dd>{{ n.requires_applied }}</dd></div>
+            {% for record in n.in_force %}
+            <div><dt>Commencement{% if n.in_force|length > 1 %} {{ loop.index }}{% endif %}</dt>
+              <dd>{% if record.Date is defined %}{{ record.Date|date }}{% else %}No date given{% endif %}
+                {% if record.get('Prospective') == 'true' %} · Prospective{% endif %}
+                {% if record.get('Applied') == 'false' %} · Applied set to false{% endif %}
+                {% if record.Qualification %} · {{ record.Qualification }}{% if record.OtherQualification is defined %} {{ record.OtherQualification }}{% endif %}{% endif %}
+                {% if record.CommencingNumber is defined %} · SI {{ record.CommencingYear }}/{{ record.CommencingNumber }}{% endif %}
+              </dd>
+            </div>
+            {% endfor %}
+            <div><dt>Notice modified</dt><dd>{{ n.modified[:10]|date }}</dd></div>
+          </dl>
+          <p class="notice-addresses"><a href="{{ n.url }}">Open {{ g.reference[:1]|lower }}{{ g.reference[1:] }}</a> <a href="{{ n.earlier_xml_url }}">January XML</a> <a href="{{ n.xml_url }}">December XML</a></p>
+          <p class="small">To find this notice in the XML, search for <code>{{ n.id }}</code>.</p>
+        </section>
+        {% endfor %}
+        <h3>How we read it</h3>
+        <p>{{ g.reason }}</p>
+        <h3>How to test this reading</h3>
+        <p>{{ g.test }}</p>
+        {% if g.related %}<p>Also check {% for other in g.related %}{% if not loop.first %}{{ ' and ' if loop.last else ', ' }}{% endif %}<a href="#notice-{{ other }}">notice {{ other }}</a>{% endfor %}.</p>{% endif %}
+        <h3>Sources for {{ g.caption|lower }}</h3>
+        <ul class="notice-sources">{% for s in g.sources %}<li><a href="{{ s.url }}">{{ s.label }}</a></li>{% endfor %}</ul>
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

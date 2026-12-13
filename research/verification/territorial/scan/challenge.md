@@ -1,0 +1,5 @@
+# Challenge after the first count
+
+Exploratory, 13 December 2026. The registered count found two mixed placements in ITEPA and no further single-position disagreements. Its strict treatment of commencement and source citations rejects many notes. Could those exclusions conceal an especially useful contrast?
+
+Hold the primary count fixed. Among notes excluded for wording or citation outside the seed, retain the same one-paragraph, one-text opening, literal target and operation, through a space followed by an opening parenthesis or “by”. Ignore the rest of the note *for retrieval only*. Reapply all linkage, marker, address, variant and position checks unchanged. Report separately. Inspect every disagreement and mixed position in the full note and section before interpreting it, since the ignored material could qualify the operation or introduce a second target. No selection on the identity of the amending law or the observed position. The challenge shares the same archive, note formula and limitations as the main comparison.

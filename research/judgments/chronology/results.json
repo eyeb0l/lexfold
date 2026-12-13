@@ -1,0 +1,3140 @@
+{
+  "HTML": {
+    "copies": 161,
+    "texts": 133,
+    "judgments": 130,
+    "forms": 620,
+    "standalone": 53,
+    "annex": 10,
+    "cross_block": 0,
+    "other": {
+      "word": 1,
+      "report": 6,
+      "no number": 1,
+      "docket": 2
+    },
+    "links": {
+      "www.legislation.gov.uk": 194,
+      "caselaw.nationalarchives.gov.uk": 12
+    },
+    "linked_judgments": [
+      "2024-5",
+      "2024-9",
+      "2024-10",
+      "2024-19",
+      "2024-23"
+    ],
+    "same_path": [
+      [
+        "2024-23",
+        2,
+        "[1991] 1 AC 398"
+      ],
+      [
+        "2024-23",
+        24,
+        "[2021] Bus LR 1357"
+      ],
+      [
+        "2024-23",
+        26,
+        "[2022] Bus LR 1079"
+      ],
+      [
+        "2024-23",
+        28,
+        "[2020] 1 WLR 3426"
+      ],
+      [
+        "2024-23",
+        29,
+        "[2020] Bus LR 1140"
+      ],
+      [
+        "2024-23",
+        29,
+        "[2021] 1 All ER 697"
+      ],
+      [
+        "2024-23",
+        71,
+        "[1955] 2 QB 68"
+      ]
+    ]
+  },
+  "PDF": {
+    "judgments": 130,
+    "pages": 5392,
+    "numbered": 567,
+    "other": {
+      "report": 6,
+      "case-number": 13,
+      "unnumbered": 1
+    },
+    "reviewed": 97,
+    "pairs": 92,
+    "citing": 51
+  },
+  "readings": {
+    "first": {
+      "point": 80,
+      "example": 6,
+      "update": 2,
+      "submission": 2,
+      "context": 6,
+      "limit": 1
+    },
+    "second": {
+      "rule": 69,
+      "example": 15,
+      "history": 2,
+      "submission": 2,
+      "background": 8,
+      "distinction": 1
+    },
+    "differences": 12,
+    "headings": {
+      "other": 87,
+      "concurring": 4,
+      "dissenting": 6
+    }
+  },
+  "dates": {
+    "all": {
+      "pairs": 92,
+      "citing": 51,
+      "cited": 46,
+      "occurrences": 97
+    },
+    "intervals": {
+      "before": {
+        "pairs": 62,
+        "citing": 42,
+        "cited": 34,
+        "occurrences": 64
+      },
+      "hearing interval": {
+        "pairs": 1,
+        "citing": 1,
+        "cited": 1,
+        "occurrences": 1
+      },
+      "after": {
+        "pairs": 29,
+        "citing": 22,
+        "cited": 25,
+        "occurrences": 32
+      },
+      "same delivery": {
+        "pairs": 0,
+        "citing": 0,
+        "cited": 0,
+        "occurrences": 0
+      },
+      "later": {
+        "pairs": 0,
+        "citing": 0,
+        "cited": 0,
+        "occurrences": 0
+      }
+    },
+    "endpoint_tests": [
+      {
+        "after_first": 29,
+        "after_last": 29,
+        "changed": 0,
+        "configurations": 48
+      }
+    ],
+    "cited_with_earlier_outcome": [],
+    "citing_with_earlier_outcome": [
+      "2026-32"
+    ],
+    "last_day_before_2024": 21,
+    "same_hearing_day": {
+      "pairs": 1,
+      "citing": 1,
+      "cited": 1,
+      "occurrences": 1
+    },
+    "target_argument_began_later": {
+      "pairs": 6,
+      "citing": 6,
+      "cited": 6,
+      "occurrences": 6
+    },
+    "from_last_day": [
+      1,
+      324
+    ],
+    "next_day": {
+      "pairs": 3,
+      "citing": 3,
+      "cited": 3,
+      "occurrences": 3
+    },
+    "smallest_lead": [
+      [
+        "2024-41",
+        "2024-37",
+        7
+      ],
+      [
+        "2025-33",
+        "2025-28",
+        9
+      ]
+    ],
+    "variants": {
+      "without updates": {
+        "all": {
+          "pairs": 90,
+          "citing": 50,
+          "cited": 45,
+          "occurrences": 95
+        },
+        "after": {
+          "pairs": 28,
+          "citing": 22,
+          "cited": 24,
+          "occurrences": 31
+        },
+        "least_lead": 9
+      },
+      "without labelled dissents": {
+        "all": {
+          "pairs": 88,
+          "citing": 51,
+          "cited": 44,
+          "occurrences": 91
+        },
+        "after": {
+          "pairs": 28,
+          "citing": 21,
+          "cited": 24,
+          "occurrences": 31
+        },
+        "least_lead": 7
+      },
+      "without separate headings": {
+        "all": {
+          "pairs": 85,
+          "citing": 49,
+          "cited": 43,
+          "occurrences": 87
+        },
+        "after": {
+          "pairs": 27,
+          "citing": 21,
+          "cited": 24,
+          "occurrences": 29
+        },
+        "least_lead": 7
+      },
+      "proposition in both readings": {
+        "all": {
+          "pairs": 67,
+          "citing": 40,
+          "cited": 36,
+          "occurrences": 69
+        },
+        "after": {
+          "pairs": 23,
+          "citing": 20,
+          "cited": 19,
+          "occurrences": 25
+        },
+        "least_lead": 9
+      }
+    }
+  },
+  "pairs": [
+    {
+      "source": "2024-19",
+      "target": "2024-6",
+      "start": "2023-10-17",
+      "end": "2023-10-18",
+      "handed": "2024-06-12",
+      "cited": "2024-02-14",
+      "heard": "2023-11-23",
+      "listed": false,
+      "timing": "after",
+      "from_end": 119,
+      "until_reasons": 119,
+      "sites": [
+        {
+          "pin": "98",
+          "page": 28,
+          "block": 145,
+          "ordinal": 2,
+          "authors": "Leggatt",
+          "heading": "",
+          "identity": "match",
+          "reading": "Armstead [19–20] illustrates the limits of negligence claims for economic loss.",
+          "use": "point",
+          "second": "Financial loss following damage to property can be compensable in tort.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2024-24",
+      "target": "2024-16",
+      "start": "2024-02-06",
+      "end": "2024-02-06",
+      "handed": "2024-07-10",
+      "cited": "2024-05-08",
+      "heard": "2023-11-28",
+      "listed": false,
+      "timing": "after",
+      "from_end": 92,
+      "until_reasons": 63,
+      "sites": [
+        {
+          "pin": "227",
+          "page": 86,
+          "block": 513,
+          "ordinal": 6,
+          "authors": "Lloyd-Jones",
+          "heading": "",
+          "identity": "match",
+          "reading": "Argentum [90] on interpreting legislation consistently with a treaty. This passage questions the majority’s approach and reserves the Withdrawal Agreement point.",
+          "use": "point",
+          "second": "Read implementing legislation consistently with the treaty obligation.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2024-34",
+      "target": "2024-22",
+      "start": "2024-07-03",
+      "end": "2024-07-03",
+      "handed": "2024-10-23",
+      "cited": "2024-07-02",
+      "heard": "2023-03-06",
+      "listed": false,
+      "timing": "before",
+      "from_end": -1,
+      "until_reasons": 113,
+      "sites": [
+        {
+          "pin": "48",
+          "page": 12,
+          "block": 72,
+          "ordinal": 2,
+          "authors": "Hamblen",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "Manchester Ship Canal [110] on looking behind a consolidation. The parties appear in the other order. The judge need not decide whether to go behind an unambiguous text here.",
+          "use": "point",
+          "second": "Quotes an exception to the suggested need for obvious ambiguity. The parties appear in reverse order.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2024-37",
+      "target": "2024-28",
+      "start": "2024-05-14",
+      "end": "2024-05-14",
+      "handed": "2024-11-13",
+      "cited": "2024-09-12",
+      "heard": "2024-04-23",
+      "listed": false,
+      "timing": "after",
+      "from_end": 121,
+      "until_reasons": 62,
+      "sites": [
+        {
+          "pin": "43",
+          "page": 13,
+          "block": 59,
+          "ordinal": 1,
+          "authors": "Leggatt and Simler",
+          "heading": "",
+          "identity": "match",
+          "reading": "Tesco [3–5] on incorporating collective terms and the interests represented in bargaining.",
+          "use": "point",
+          "second": "The union negotiators’ objective intentions can inform the construction of the employment contract.",
+          "role": "rule",
+          "different": false
+        },
+        {
+          "pin": "59",
+          "page": 18,
+          "block": 79,
+          "ordinal": 3,
+          "authors": "Leggatt and Simler",
+          "heading": "",
+          "identity": "match",
+          "reading": "Tesco as an example of using a representative claim to decide terms of employment.",
+          "use": "example",
+          "second": "A recent dispute about incorporated terms illustrates a workable procedure.",
+          "role": "example",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2024-41",
+      "target": "2024-28",
+      "start": "2024-07-01",
+      "end": "2024-07-02",
+      "handed": "2024-11-20",
+      "cited": "2024-09-12",
+      "heard": "2024-04-23",
+      "listed": false,
+      "timing": "after",
+      "from_end": 72,
+      "until_reasons": 69,
+      "sites": [
+        {
+          "pin": "19",
+          "page": 8,
+          "block": 33,
+          "ordinal": 2,
+          "authors": "Sales and Rose",
+          "heading": "",
+          "identity": "match",
+          "reading": "Lord Sales and Lady Rose use Tesco [4, 151–153] on collective agreements and individual contracts.",
+          "use": "point",
+          "second": "Collective bargaining informs the objective reading of an incorporated term.",
+          "role": "rule",
+          "different": false
+        },
+        {
+          "pin": "143",
+          "page": 46,
+          "block": 218,
+          "ordinal": 8,
+          "authors": "Burrows",
+          "heading": "concurring",
+          "identity": "match",
+          "reading": "Lord Burrows uses Tesco [3–5, 150–153] on the bargaining context and expressly dates it after the hearing.",
+          "use": "point",
+          "second": "Concurring reasons invoke the bargaining context and expressly date Tesco after this hearing.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2024-41",
+      "target": "2024-2",
+      "start": "2024-07-01",
+      "end": "2024-07-02",
+      "handed": "2024-11-20",
+      "cited": "2024-01-17",
+      "heard": "2023-10-04",
+      "listed": false,
+      "timing": "before",
+      "from_end": -167,
+      "until_reasons": 308,
+      "sites": [
+        {
+          "pin": "89",
+          "page": 30,
+          "block": 140,
+          "ordinal": 5,
+          "authors": "Sales and Rose",
+          "heading": "",
+          "identity": "match",
+          "reading": "Herculito (The Polar) [76–87] supplies a shipping example of terms incorporated by reference.",
+          "use": "example",
+          "second": "The maritime appeal illustrates how several documents may supply contractual terms.",
+          "role": "example",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2024-41",
+      "target": "2024-37",
+      "start": "2024-07-01",
+      "end": "2024-07-02",
+      "handed": "2024-11-20",
+      "cited": "2024-11-13",
+      "heard": "2024-05-14",
+      "listed": false,
+      "timing": "after",
+      "from_end": 134,
+      "until_reasons": 7,
+      "sites": [
+        {
+          "pin": "102",
+          "page": 34,
+          "block": 154,
+          "ordinal": 6,
+          "authors": "Sales and Rose",
+          "heading": "",
+          "identity": "appeal",
+          "reading": "The Court of Appeal citation in the Nexus dispute gets an update identifying the further appeal.",
+          "use": "update",
+          "second": "Updates the Court of Appeal decision on rectification. The text calls the executive “Passengers” where the cover has “Passenger”.",
+          "role": "history",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-1",
+      "target": "2024-31",
+      "start": "2024-10-15",
+      "end": "2024-10-15",
+      "handed": "2025-01-29",
+      "cited": "2024-10-16",
+      "heard": "2024-06-25",
+      "listed": false,
+      "timing": "after",
+      "from_end": 1,
+      "until_reasons": 105,
+      "sites": [
+        {
+          "pin": "82",
+          "page": 24,
+          "block": 107,
+          "ordinal": 3,
+          "authors": "Sales and Stephens",
+          "heading": "",
+          "identity": "match",
+          "reading": "McAleenon [50–64] on a suitable alternative remedy to judicial review.",
+          "use": "point",
+          "second": "A suitable alternative remedy ordinarily precludes judicial review.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-1",
+      "target": "2024-32",
+      "start": "2024-10-15",
+      "end": "2024-10-15",
+      "handed": "2025-01-29",
+      "cited": "2024-10-23",
+      "heard": "2024-06-05",
+      "listed": false,
+      "timing": "after",
+      "from_end": 8,
+      "until_reasons": 98,
+      "sites": [
+        {
+          "pin": "88",
+          "page": 26,
+          "block": 113,
+          "ordinal": 5,
+          "authors": "Sales and Stephens",
+          "heading": "",
+          "identity": "match",
+          "reading": "CAO [25–27] illustrates the discussion of review of refusals of permission to appeal.",
+          "use": "example",
+          "second": "Identifies a challenge to an appellate tribunal’s refusal of permission.",
+          "role": "example",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-6",
+      "target": "2024-26",
+      "start": "2024-11-19",
+      "end": "2024-11-19",
+      "handed": "2025-02-26",
+      "cited": "2024-08-05",
+      "heard": "2024-03-12",
+      "listed": false,
+      "timing": "before",
+      "from_end": -106,
+      "until_reasons": 205,
+      "sites": [
+        {
+          "pin": "26",
+          "page": 9,
+          "block": 45,
+          "ordinal": 1,
+          "authors": "Sales and Stephens",
+          "heading": "",
+          "identity": "match",
+          "reading": "QX [71] on the right of a British citizen to enter the UK.",
+          "use": "point",
+          "second": "Quotes Lord Reed on the common law right of abode.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-6",
+      "target": "2024-27",
+      "start": "2024-11-19",
+      "end": "2024-11-19",
+      "handed": "2025-02-26",
+      "cited": "2024-08-16",
+      "heard": "2024-02-08",
+      "listed": false,
+      "timing": "before",
+      "from_end": -95,
+      "until_reasons": 194,
+      "sites": [
+        {
+          "pin": "88",
+          "page": 29,
+          "block": 165,
+          "ordinal": 7,
+          "authors": "Sales and Stephens",
+          "heading": "",
+          "identity": "match",
+          "reading": "A1 Properties [57–68] on the consequences of failing to meet a statutory condition.",
+          "use": "point",
+          "second": "Uses the statutory purpose to assess what follows from non-compliance.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-7",
+      "target": "2024-27",
+      "start": "2025-01-21",
+      "end": "2025-01-21",
+      "handed": "2025-02-26",
+      "cited": "2024-08-16",
+      "heard": "2024-02-08",
+      "listed": false,
+      "timing": "before",
+      "from_end": -158,
+      "until_reasons": 194,
+      "sites": [
+        {
+          "pin": "21",
+          "page": 9,
+          "block": 38,
+          "ordinal": 1,
+          "authors": "Briggs",
+          "heading": "",
+          "identity": "match",
+          "reading": "The respondent’s third argument uses A1 Properties to suggest flexibility over the time allowed for registration.",
+          "use": "submission",
+          "second": "The respondent suggested an alternative way to allow flexibility under the boundary condition.",
+          "role": "submission",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-8",
+      "target": "2024-13",
+      "start": "2024-10-23",
+      "end": "2024-10-24",
+      "handed": "2025-03-06",
+      "cited": "2024-04-24",
+      "heard": "2023-12-06",
+      "listed": false,
+      "timing": "before",
+      "from_end": -183,
+      "until_reasons": 316,
+      "sites": [
+        {
+          "pin": "41",
+          "page": 16,
+          "block": 78,
+          "ordinal": 8,
+          "authors": "Sales and Morgan",
+          "heading": "",
+          "identity": "match",
+          "reading": "AM (Belarus) [53] on the steps in examining proportionality under article 8.",
+          "use": "point",
+          "second": "Identifies a recent restatement of the proportionality questions.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-10",
+      "target": "2024-17",
+      "start": "2024-07-23",
+      "end": "2024-07-24",
+      "handed": "2025-03-19",
+      "cited": "2024-05-15",
+      "heard": "2023-02-20",
+      "listed": false,
+      "timing": "before",
+      "from_end": -70,
+      "until_reasons": 308,
+      "sites": [
+        {
+          "pin": "274",
+          "page": 95,
+          "block": 443,
+          "ordinal": 7,
+          "authors": "Burrows",
+          "heading": "concurring",
+          "identity": "match",
+          "reading": "Lifestyle Equities v Ahmed supplies a comparison on calculating profits. The passage is expressly described as obiter.",
+          "use": "point",
+          "second": "Concurring reasons compare a trade mark case and expressly call the cited passage obiter.",
+          "role": "example",
+          "different": true
+        }
+      ]
+    },
+    {
+      "source": "2025-12",
+      "target": "2024-27",
+      "start": "2025-03-03",
+      "end": "2025-03-04",
+      "handed": "2025-04-02",
+      "cited": "2024-08-16",
+      "heard": "2024-02-08",
+      "listed": false,
+      "timing": "before",
+      "from_end": -200,
+      "until_reasons": 229,
+      "sites": [
+        {
+          "pin": "77",
+          "page": 24,
+          "block": 152,
+          "ordinal": 3,
+          "authors": "Hamblen",
+          "heading": "",
+          "identity": "match",
+          "reading": "A1 Properties [61] on consequences of procedural defects. The possibility of a statutory application complicates this case.",
+          "use": "point",
+          "second": "Considers prejudice and injustice when a statutory procedure has been breached.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-14",
+      "target": "2024-38",
+      "start": "2025-02-05",
+      "end": "2025-02-06",
+      "handed": "2025-04-09",
+      "cited": "2024-11-13",
+      "heard": "2024-07-17",
+      "listed": false,
+      "timing": "before",
+      "from_end": -85,
+      "until_reasons": 147,
+      "sites": [
+        {
+          "pin": "57",
+          "page": 14,
+          "block": 100,
+          "ordinal": 3,
+          "authors": "Hamblen",
+          "heading": "",
+          "identity": "match",
+          "reading": "FIMbank (The Giant Ace) [34] on reading treaties under the Vienna Convention.",
+          "use": "point",
+          "second": "Recalls the approach to construing treaties under the Vienna Convention.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-15",
+      "target": "2024-26",
+      "start": "2024-04-15",
+      "end": "2024-04-16",
+      "handed": "2025-04-16",
+      "cited": "2024-08-05",
+      "heard": "2024-03-12",
+      "listed": false,
+      "timing": "after",
+      "from_end": 111,
+      "until_reasons": 254,
+      "sites": [
+        {
+          "pin": "92",
+          "page": 32,
+          "block": 134,
+          "ordinal": 11,
+          "authors": "Reed and Briggs",
+          "heading": "",
+          "identity": "match",
+          "reading": "QX [53] on the relationship of domestic law and Convention rights.",
+          "use": "point",
+          "second": "Illustrates the relationship between domestic law and Convention rights.",
+          "role": "example",
+          "different": true
+        }
+      ]
+    },
+    {
+      "source": "2025-15",
+      "target": "2025-8",
+      "start": "2024-04-15",
+      "end": "2024-04-16",
+      "handed": "2025-04-16",
+      "cited": "2025-03-06",
+      "heard": "2024-10-23",
+      "listed": false,
+      "timing": "after",
+      "from_end": 324,
+      "until_reasons": 41,
+      "sites": [
+        {
+          "pin": "190",
+          "page": 63,
+          "block": 280,
+          "ordinal": 15,
+          "authors": "Sales",
+          "heading": "concurring",
+          "identity": "match",
+          "reading": "JR123 [54] on the margin of appreciation when balancing rights.",
+          "use": "point",
+          "second": "Concurring reasons cite the usual width of the margin when competing individual rights are balanced.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-19",
+      "target": "2025-6",
+      "start": "2024-11-20",
+      "end": "2024-11-21",
+      "handed": "2025-05-12",
+      "cited": "2025-02-26",
+      "heard": "2024-11-19",
+      "listed": false,
+      "timing": "after",
+      "from_end": 97,
+      "until_reasons": 75,
+      "sites": [
+        {
+          "pin": "51",
+          "page": 16,
+          "block": 76,
+          "ordinal": 3,
+          "authors": "Reed",
+          "heading": "",
+          "identity": "linked",
+          "reading": "N3 [44] on a claim that deprivation of citizenship would cause statelessness.",
+          "use": "point",
+          "second": "Distinguishes the issue of statelessness from the lawfulness of the Secretary of State’s decision.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-19",
+      "target": "2024-26",
+      "start": "2024-11-20",
+      "end": "2024-11-21",
+      "handed": "2025-05-12",
+      "cited": "2024-08-05",
+      "heard": "2024-03-12",
+      "listed": false,
+      "timing": "before",
+      "from_end": -108,
+      "until_reasons": 280,
+      "sites": [
+        {
+          "pin": "99",
+          "page": 32,
+          "block": 146,
+          "ordinal": 7,
+          "authors": "Reed",
+          "heading": "",
+          "identity": "match",
+          "reading": "QX directs the reader to authorities about the scope of Convention protection in immigration proceedings.",
+          "use": "point",
+          "second": "Points to authorities on the civil limb of article 6 in immigration proceedings.",
+          "role": "background",
+          "different": true
+        }
+      ]
+    },
+    {
+      "source": "2025-20",
+      "target": "2025-6",
+      "start": "2024-10-08",
+      "end": "2024-10-08",
+      "handed": "2025-05-21",
+      "cited": "2025-02-26",
+      "heard": "2024-11-19",
+      "listed": false,
+      "timing": "after",
+      "from_end": 141,
+      "until_reasons": 84,
+      "sites": [
+        {
+          "pin": "15",
+          "page": 5,
+          "block": 20,
+          "ordinal": 1,
+          "authors": "Sales and Stephens",
+          "heading": "",
+          "identity": "linked",
+          "reading": "N3 [61–63] on words, context and purpose in statutory interpretation.",
+          "use": "point",
+          "second": "Statutory words take their meaning from context and purpose.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-21",
+      "target": "2024-6",
+      "start": "2024-12-02",
+      "end": "2024-12-05",
+      "handed": "2025-05-21",
+      "cited": "2024-02-14",
+      "heard": "2023-11-23",
+      "listed": false,
+      "timing": "before",
+      "from_end": -295,
+      "until_reasons": 462,
+      "sites": [
+        {
+          "pin": "27",
+          "page": 8,
+          "block": 37,
+          "ordinal": 1,
+          "authors": "Hamblen and Burrows",
+          "heading": "",
+          "identity": "match",
+          "reading": "Armstead [20] on the treatment of pure economic loss in negligence.",
+          "use": "point",
+          "second": "Recalls the general bar on recovery of pure economic loss in negligence.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-22",
+      "target": "2025-7",
+      "start": "2025-02-27",
+      "end": "2025-02-27",
+      "handed": "2025-06-04",
+      "cited": "2025-02-26",
+      "heard": "2025-01-21",
+      "listed": false,
+      "timing": "before",
+      "from_end": -1,
+      "until_reasons": 98,
+      "sites": [
+        {
+          "pin": "60",
+          "page": 22,
+          "block": 89,
+          "ordinal": 1,
+          "authors": "Simler",
+          "heading": "",
+          "identity": "match",
+          "reading": "Brown [30] explains the de minimis principle, here in a dispute about a surety.",
+          "use": "point",
+          "second": "Quotes Lord Briggs on the de minimis principle.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-25",
+      "target": "2024-36",
+      "start": "2025-03-17",
+      "end": "2025-03-18",
+      "handed": "2025-06-24",
+      "cited": "2024-11-13",
+      "heard": "2023-06-28",
+      "listed": false,
+      "timing": "before",
+      "from_end": -125,
+      "until_reasons": 223,
+      "sites": [
+        {
+          "pin": "17",
+          "page": 7,
+          "block": 28,
+          "ordinal": 1,
+          "authors": "Briggs and Stephens",
+          "heading": "",
+          "identity": "match",
+          "reading": "SkyKick [54] on trade marks as indicators of origin.",
+          "use": "point",
+          "second": "Identifies the essential function of a registered trade mark.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-25",
+      "target": "2024-8",
+      "start": "2025-03-17",
+      "end": "2025-03-18",
+      "handed": "2025-06-24",
+      "cited": "2024-03-06",
+      "heard": "2023-11-15",
+      "listed": false,
+      "timing": "before",
+      "from_end": -377,
+      "until_reasons": 475,
+      "sites": [
+        {
+          "pin": "95",
+          "page": 37,
+          "block": 213,
+          "ordinal": 2,
+          "authors": "Briggs and Stephens",
+          "heading": "",
+          "identity": "match",
+          "reading": "Lifestyle Equities v Amazon on the limits of appellate review.",
+          "use": "point",
+          "second": "Recalls limits on appellate interference in a trade mark dispute.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-28",
+      "target": "2025-10",
+      "start": "2025-02-25",
+      "end": "2025-02-26",
+      "handed": "2025-07-23",
+      "cited": "2025-03-19",
+      "heard": "2024-07-23",
+      "listed": false,
+      "timing": "after",
+      "from_end": 21,
+      "until_reasons": 126,
+      "sites": [
+        {
+          "pin": "21",
+          "page": 8,
+          "block": 33,
+          "ordinal": 1,
+          "authors": "Briggs",
+          "heading": "",
+          "identity": "match",
+          "reading": "Rukhadze [3, 16, 24–25] on applying principles about trusts to directors and companies.",
+          "use": "point",
+          "second": "Explains the historical application of principles governing trustees to directors.",
+          "role": "background",
+          "different": true
+        }
+      ]
+    },
+    {
+      "source": "2025-28",
+      "target": "2024-17",
+      "start": "2025-02-25",
+      "end": "2025-02-26",
+      "handed": "2025-07-23",
+      "cited": "2024-05-15",
+      "heard": "2023-02-20",
+      "listed": false,
+      "timing": "before",
+      "from_end": -287,
+      "until_reasons": 434,
+      "sites": [
+        {
+          "pin": "132",
+          "page": 40,
+          "block": 198,
+          "ordinal": 9,
+          "authors": "Burrows",
+          "heading": "dissenting",
+          "identity": "match",
+          "reading": "Lifestyle Equities v Ahmed supplies an analogy on the liability of an accessory.",
+          "use": "point",
+          "second": "The dissent draws an analogy with an accessory’s liability to account for profits.",
+          "role": "example",
+          "different": true
+        }
+      ]
+    },
+    {
+      "source": "2025-29",
+      "target": "2025-17",
+      "start": "2025-03-25",
+      "end": "2025-03-27",
+      "handed": "2025-07-23",
+      "cited": "2025-04-30",
+      "heard": "2025-03-24",
+      "listed": false,
+      "timing": "after",
+      "from_end": 34,
+      "until_reasons": 84,
+      "sites": [
+        {
+          "pin": "114",
+          "page": 37,
+          "block": 211,
+          "ordinal": 1,
+          "authors": "Leggatt",
+          "heading": "",
+          "identity": "match",
+          "reading": "Perry [24] on the division between judge and jury. The text places the argument in Perry immediately before these appeals.",
+          "use": "point",
+          "second": "Reports approval of a distinction about documents in a case argued immediately before these appeals.",
+          "role": "rule",
+          "different": false
+        },
+        {
+          "pin": "200",
+          "page": 62,
+          "block": 362,
+          "ordinal": 3,
+          "authors": "Leggatt",
+          "heading": "",
+          "identity": "match",
+          "reading": "Perry [33–35] on raising an argument for the first time in a final appeal.",
+          "use": "point",
+          "second": "Uses limits on revisiting concurrent findings of fact on appeal.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-29",
+      "target": "2024-28",
+      "start": "2025-03-25",
+      "end": "2025-03-27",
+      "handed": "2025-07-23",
+      "cited": "2024-09-12",
+      "heard": "2024-04-23",
+      "listed": false,
+      "timing": "before",
+      "from_end": -196,
+      "until_reasons": 314,
+      "sites": [
+        {
+          "pin": "203",
+          "page": 63,
+          "block": 365,
+          "ordinal": 4,
+          "authors": "Leggatt",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "Tesco [104–106] on the implication of terms, here in a banking code.",
+          "use": "point",
+          "second": "Discusses the implication of contractual terms. The parties appear in reverse order.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-30",
+      "target": "2025-8",
+      "start": "2025-01-15",
+      "end": "2025-01-16",
+      "handed": "2025-07-29",
+      "cited": "2025-03-06",
+      "heard": "2024-10-23",
+      "listed": false,
+      "timing": "after",
+      "from_end": 49,
+      "until_reasons": 145,
+      "sites": [
+        {
+          "pin": "118",
+          "page": 31,
+          "block": 191,
+          "ordinal": 3,
+          "authors": "Sales and Rose",
+          "heading": "",
+          "identity": "match",
+          "reading": "JR123 [41–42] for the test of proportionality.",
+          "use": "point",
+          "second": "Restates the questions for assessing proportionality.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-30",
+      "target": "2025-19",
+      "start": "2025-01-15",
+      "end": "2025-01-16",
+      "handed": "2025-07-29",
+      "cited": "2025-05-12",
+      "heard": "2024-11-20",
+      "listed": false,
+      "timing": "after",
+      "from_end": 116,
+      "until_reasons": 78,
+      "sites": [
+        {
+          "pin": "123",
+          "page": 34,
+          "block": 208,
+          "ordinal": 8,
+          "authors": "Sales and Rose",
+          "heading": "",
+          "identity": "match",
+          "reading": "U3 [65–82, 94–107] on weight given to the decision-maker’s assessment.",
+          "use": "point",
+          "second": "Explains the weight given to the executive in assessing proportionality.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-30",
+      "target": "2025-1",
+      "start": "2025-01-15",
+      "end": "2025-01-16",
+      "handed": "2025-07-29",
+      "cited": "2025-01-29",
+      "heard": "2024-10-15",
+      "listed": false,
+      "timing": "after",
+      "from_end": 13,
+      "until_reasons": 181,
+      "sites": [
+        {
+          "pin": "143",
+          "page": 41,
+          "block": 231,
+          "ordinal": 14,
+          "authors": "Sales and Rose",
+          "heading": "",
+          "identity": "match",
+          "reading": "The Father [89–91] on avoiding unnecessary relitigation in higher courts.",
+          "use": "point",
+          "second": "Discusses the rationale for review on appeal.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-32",
+      "target": "2025-16",
+      "start": "2025-05-20",
+      "end": "2025-05-20",
+      "handed": "2025-07-30",
+      "cited": "2025-04-16",
+      "heard": "2024-11-26",
+      "listed": false,
+      "timing": "before",
+      "from_end": -34,
+      "until_reasons": 105,
+      "sites": [
+        {
+          "pin": "56",
+          "page": 14,
+          "block": 101,
+          "ordinal": 2,
+          "authors": "Hamblen",
+          "heading": "",
+          "identity": "match",
+          "reading": "For Women Scotland [13–14] illustrates the presumption that a word repeated in an Act bears a consistent meaning.",
+          "use": "point",
+          "second": "A recent example of the presumption that repeated statutory words have a consistent meaning.",
+          "role": "example",
+          "different": true
+        }
+      ]
+    },
+    {
+      "source": "2025-33",
+      "target": "2025-10",
+      "start": "2025-04-01",
+      "end": "2025-04-03",
+      "handed": "2025-08-01",
+      "cited": "2025-03-19",
+      "heard": "2024-07-23",
+      "listed": false,
+      "timing": "before",
+      "from_end": -15,
+      "until_reasons": 135,
+      "sites": [
+        {
+          "pin": "69",
+          "page": 25,
+          "block": 190,
+          "ordinal": 1,
+          "authors": "Reed, Hodge, Lloyd-Jones, Briggs and Hamblen",
+          "heading": "",
+          "identity": "match",
+          "reading": "Rukhadze is cited for the rule against fiduciaries profiting from their position.",
+          "use": "point",
+          "second": "Identifies a recent affirmation of the fiduciary’s no-profit rule.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-33",
+      "target": "2025-28",
+      "start": "2025-04-01",
+      "end": "2025-04-03",
+      "handed": "2025-08-01",
+      "cited": "2025-07-23",
+      "heard": "2025-02-25",
+      "listed": false,
+      "timing": "after",
+      "from_end": 111,
+      "until_reasons": 9,
+      "sites": [
+        {
+          "pin": "69",
+          "page": 25,
+          "block": 190,
+          "ordinal": 2,
+          "authors": "Reed, Hodge, Lloyd-Jones, Briggs and Hamblen",
+          "heading": "",
+          "identity": "match",
+          "reading": "Stevens (Hotel Portfolio) is the second recent citation on that rule.",
+          "use": "point",
+          "second": "Identifies a second recent affirmation of the same rule.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-33",
+      "target": "2024-22",
+      "start": "2025-04-01",
+      "end": "2025-04-03",
+      "handed": "2025-08-01",
+      "cited": "2024-07-02",
+      "heard": "2023-03-06",
+      "listed": false,
+      "timing": "before",
+      "from_end": -275,
+      "until_reasons": 395,
+      "sites": [
+        {
+          "pin": "242",
+          "page": 76,
+          "block": 459,
+          "ordinal": 6,
+          "authors": "Reed, Hodge, Lloyd-Jones, Briggs and Hamblen",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "Manchester Ship Canal [14] on statutory controls and common law rights.",
+          "use": "point",
+          "second": "Statutory controls alone do not curtail common law rights. The parties appear in reverse order.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-43",
+      "target": "2025-10",
+      "start": "2025-05-13",
+      "end": "2025-05-15",
+      "handed": "2025-11-24",
+      "cited": "2025-03-19",
+      "heard": "2024-07-23",
+      "listed": false,
+      "timing": "before",
+      "from_end": -57,
+      "until_reasons": 250,
+      "sites": [
+        {
+          "pin": "38",
+          "page": 12,
+          "block": 57,
+          "ordinal": 2,
+          "authors": "Hodge, Briggs and Sales",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "Rukhadze [17] is cited for approval of Millett LJ’s account of a fiduciary. Here Recovery Partners is named first.",
+          "use": "point",
+          "second": "Reports approval of Millett LJ’s account of a fiduciary. The parties appear in reverse order.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-43",
+      "target": "2025-33",
+      "start": "2025-05-13",
+      "end": "2025-05-15",
+      "handed": "2025-11-24",
+      "cited": "2025-08-01",
+      "heard": "2025-04-01",
+      "listed": false,
+      "timing": "after",
+      "from_end": 78,
+      "until_reasons": 115,
+      "sites": [
+        {
+          "pin": "38",
+          "page": 12,
+          "block": 57,
+          "ordinal": 3,
+          "authors": "Hodge, Briggs and Sales",
+          "heading": "",
+          "identity": "linked",
+          "reading": "Hopcraft [89] is cited for approval of the same passage from Mothew.",
+          "use": "point",
+          "second": "Reports further approval of the same passage under the name of one linked appeal.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-43",
+      "target": "2024-37",
+      "start": "2025-05-13",
+      "end": "2025-05-15",
+      "handed": "2025-11-24",
+      "cited": "2024-11-13",
+      "heard": "2024-05-14",
+      "listed": false,
+      "timing": "before",
+      "from_end": -183,
+      "until_reasons": 376,
+      "sites": [
+        {
+          "pin": "72",
+          "page": 23,
+          "block": 108,
+          "ordinal": 7,
+          "authors": "Hodge, Briggs and Sales",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "Nexus supplies an example involving rectification of written instruments.",
+          "use": "example",
+          "second": "Gives rectification as an example from equity. The parties appear in reverse order.",
+          "role": "example",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-44",
+      "target": "2025-6",
+      "start": "2025-06-09",
+      "end": "2025-06-09",
+      "handed": "2025-12-10",
+      "cited": "2025-02-26",
+      "heard": "2024-11-19",
+      "listed": false,
+      "timing": "before",
+      "from_end": -103,
+      "until_reasons": 287,
+      "sites": [
+        {
+          "pin": "22",
+          "page": 11,
+          "block": 66,
+          "ordinal": 4,
+          "authors": "Reed and Burrows",
+          "heading": "",
+          "identity": "linked",
+          "reading": "N3 [62] on ascertaining the meaning of statutory words.",
+          "use": "point",
+          "second": "Includes N3 in a series on statutory construction.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-44",
+      "target": "2025-20",
+      "start": "2025-06-09",
+      "end": "2025-06-09",
+      "handed": "2025-12-10",
+      "cited": "2025-05-21",
+      "heard": "2024-10-08",
+      "listed": false,
+      "timing": "before",
+      "from_end": -19,
+      "until_reasons": 203,
+      "sites": [
+        {
+          "pin": "22",
+          "page": 11,
+          "block": 66,
+          "ordinal": 5,
+          "authors": "Reed and Burrows",
+          "heading": "",
+          "identity": "match",
+          "reading": "Darwall [15] on the same question of interpretation.",
+          "use": "point",
+          "second": "Adds Darwall to the same series.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-47",
+      "target": "2025-19",
+      "start": "2025-06-11",
+      "end": "2025-06-12",
+      "handed": "2025-12-17",
+      "cited": "2025-05-12",
+      "heard": "2024-11-20",
+      "listed": false,
+      "timing": "before",
+      "from_end": -31,
+      "until_reasons": 219,
+      "sites": [
+        {
+          "pin": "38",
+          "page": 14,
+          "block": 63,
+          "ordinal": 3,
+          "authors": "Sales and Stephens",
+          "heading": "",
+          "identity": "match",
+          "reading": "U3 [65–82] on the weight accorded to a minister’s assessment.",
+          "use": "point",
+          "second": "Supports giving weight to the executive’s assessment of national security.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-47",
+      "target": "2025-30",
+      "start": "2025-06-11",
+      "end": "2025-06-12",
+      "handed": "2025-12-17",
+      "cited": "2025-07-29",
+      "heard": "2025-01-15",
+      "listed": false,
+      "timing": "after",
+      "from_end": 47,
+      "until_reasons": 141,
+      "sites": [
+        {
+          "pin": "38",
+          "page": 14,
+          "block": 63,
+          "ordinal": 4,
+          "authors": "Sales and Stephens",
+          "heading": "",
+          "identity": "linked",
+          "reading": "Shvidler [127–129] on the same allocation of responsibility.",
+          "use": "point",
+          "second": "Cites the same point under the name of the first linked appeal.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-49",
+      "target": "2025-6",
+      "start": "2025-11-04",
+      "end": "2025-11-04",
+      "handed": "2025-12-18",
+      "cited": "2025-02-26",
+      "heard": "2024-11-19",
+      "listed": false,
+      "timing": "before",
+      "from_end": -251,
+      "until_reasons": 295,
+      "sites": [
+        {
+          "pin": "1",
+          "page": 3,
+          "block": 4,
+          "ordinal": 2,
+          "authors": "Sales",
+          "heading": "",
+          "identity": "linked",
+          "reading": "N3 helps frame the question of what carries over to a First-tier Tribunal appeal from cases about the Special Immigration Appeals Commission.",
+          "use": "context",
+          "second": "Introduces earlier guidance for appeals before the Special Immigration Appeals Commission.",
+          "role": "background",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-49",
+      "target": "2025-19",
+      "start": "2025-11-04",
+      "end": "2025-11-04",
+      "handed": "2025-12-18",
+      "cited": "2025-05-12",
+      "heard": "2024-11-20",
+      "listed": false,
+      "timing": "before",
+      "from_end": -176,
+      "until_reasons": 220,
+      "sites": [
+        {
+          "pin": "1",
+          "page": 3,
+          "block": 4,
+          "ordinal": 3,
+          "authors": "Sales",
+          "heading": "",
+          "identity": "match",
+          "reading": "U3 is among the cases framing the question of what carries over to a different route of appeal.",
+          "use": "context",
+          "second": "Identifies another decision about appeals before the same commission.",
+          "role": "background",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2025-49",
+      "target": "2025-30",
+      "start": "2025-11-04",
+      "end": "2025-11-04",
+      "handed": "2025-12-18",
+      "cited": "2025-07-29",
+      "heard": "2025-01-15",
+      "listed": false,
+      "timing": "before",
+      "from_end": -98,
+      "until_reasons": 142,
+      "sites": [
+        {
+          "pin": "51",
+          "page": 19,
+          "block": 106,
+          "ordinal": 6,
+          "authors": "Sales",
+          "heading": "",
+          "identity": "linked",
+          "reading": "Shvidler [120–124] on independent determination of proportionality on appeal.",
+          "use": "point",
+          "second": "Illustrates a tribunal’s own determination of proportionality.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-1",
+      "target": "2024-28",
+      "start": "2025-11-10",
+      "end": "2025-11-10",
+      "handed": "2026-01-15",
+      "cited": "2024-09-12",
+      "heard": "2024-04-23",
+      "listed": false,
+      "timing": "before",
+      "from_end": -424,
+      "until_reasons": 490,
+      "sites": [
+        {
+          "pin": "31",
+          "page": 15,
+          "block": 82,
+          "ordinal": 3,
+          "authors": "Burrows",
+          "heading": "",
+          "identity": "match",
+          "reading": "Tesco [4, 150–153] supplies an analogy about the objective intentions behind the incorporated wording of a contract.",
+          "use": "point",
+          "second": "Draws an analogy between collective agreements and standard form contracts.",
+          "role": "example",
+          "different": true
+        }
+      ]
+    },
+    {
+      "source": "2026-4",
+      "target": "2025-6",
+      "start": "2025-12-10",
+      "end": "2025-12-10",
+      "handed": "2026-02-11",
+      "cited": "2025-02-26",
+      "heard": "2024-11-19",
+      "listed": false,
+      "timing": "before",
+      "from_end": -287,
+      "until_reasons": 350,
+      "sites": [
+        {
+          "pin": "10",
+          "page": 4,
+          "block": 14,
+          "ordinal": 3,
+          "authors": "Hamblen and Burrows",
+          "heading": "",
+          "identity": "linked",
+          "reading": "N3 [62] on interpretation, before the discussion of assimilated law.",
+          "use": "point",
+          "second": "Lists N3 among authorities on statutory interpretation.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-4",
+      "target": "2025-20",
+      "start": "2025-12-10",
+      "end": "2025-12-10",
+      "handed": "2026-02-11",
+      "cited": "2025-05-21",
+      "heard": "2024-10-08",
+      "listed": false,
+      "timing": "before",
+      "from_end": -203,
+      "until_reasons": 266,
+      "sites": [
+        {
+          "pin": "10",
+          "page": 4,
+          "block": 14,
+          "ordinal": 4,
+          "authors": "Hamblen and Burrows",
+          "heading": "",
+          "identity": "match",
+          "reading": "Darwall [15] joins N3 in the account of statutory interpretation.",
+          "use": "point",
+          "second": "Lists Darwall in the same discussion of interpretation.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-4",
+      "target": "2025-44",
+      "start": "2025-12-10",
+      "end": "2025-12-10",
+      "handed": "2026-02-11",
+      "cited": "2025-12-10",
+      "heard": "2025-06-09",
+      "listed": true,
+      "timing": "hearing interval",
+      "from_end": 0,
+      "until_reasons": 63,
+      "sites": [
+        {
+          "pin": "10",
+          "page": 4,
+          "block": 14,
+          "ordinal": 5,
+          "authors": "Hamblen and Burrows",
+          "heading": "",
+          "identity": "match",
+          "reading": "X [22] completes the string of citations on interpretation.",
+          "use": "point",
+          "second": "Includes X in the series before considering assimilated law.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-6",
+      "target": "2025-5",
+      "start": "2025-02-17",
+      "end": "2025-02-18",
+      "handed": "2026-02-25",
+      "cited": "2025-02-19",
+      "heard": "2024-07-09",
+      "listed": false,
+      "timing": "after",
+      "from_end": 1,
+      "until_reasons": 371,
+      "sites": [
+        {
+          "pin": "39",
+          "page": 14,
+          "block": 81,
+          "ordinal": 3,
+          "authors": "Hodge and Richards",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "Zavarco v Nasir supplies an analogy with the effect of merger in a judgment.",
+          "use": "point",
+          "second": "Uses merger of judgments by analogy. The parties appear in reverse order.",
+          "role": "example",
+          "different": true
+        }
+      ]
+    },
+    {
+      "source": "2026-6",
+      "target": "2025-32",
+      "start": "2025-02-17",
+      "end": "2025-02-18",
+      "handed": "2026-02-25",
+      "cited": "2025-07-30",
+      "heard": "2025-05-20",
+      "listed": false,
+      "timing": "after",
+      "from_end": 162,
+      "until_reasons": 210,
+      "sites": [
+        {
+          "pin": "165",
+          "page": 47,
+          "block": 249,
+          "ordinal": 5,
+          "authors": "Hodge and Richards",
+          "heading": "",
+          "identity": "match",
+          "reading": "Wathen-Fayed [62, 66] expresses caution about the relevance of settled practice to interpretation.",
+          "use": "point",
+          "second": "Quotes the reservation about the place of settled practice in statutory construction.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-7",
+      "target": "2025-6",
+      "start": "2025-11-18",
+      "end": "2025-11-18",
+      "handed": "2026-02-25",
+      "cited": "2025-02-26",
+      "heard": "2024-11-19",
+      "listed": false,
+      "timing": "before",
+      "from_end": -265,
+      "until_reasons": 364,
+      "sites": [
+        {
+          "pin": "27",
+          "page": 9,
+          "block": 47,
+          "ordinal": 3,
+          "authors": "Stephens and Morgan",
+          "heading": "",
+          "identity": "linked",
+          "reading": "N3 [61–63] on statutory interpretation in this Northern Ireland prosecution.",
+          "use": "point",
+          "second": "Lists N3 on the relevance of context and statutory purpose.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-7",
+      "target": "2025-20",
+      "start": "2025-11-18",
+      "end": "2025-11-18",
+      "handed": "2026-02-25",
+      "cited": "2025-05-21",
+      "heard": "2024-10-08",
+      "listed": false,
+      "timing": "before",
+      "from_end": -181,
+      "until_reasons": 280,
+      "sites": [
+        {
+          "pin": "27",
+          "page": 9,
+          "block": 47,
+          "ordinal": 4,
+          "authors": "Stephens and Morgan",
+          "heading": "",
+          "identity": "match",
+          "reading": "Darwall [15] on interpretation, alongside N3 and X.",
+          "use": "point",
+          "second": "Lists Darwall on the same interpretative approach.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-7",
+      "target": "2025-44",
+      "start": "2025-11-18",
+      "end": "2025-11-18",
+      "handed": "2026-02-25",
+      "cited": "2025-12-10",
+      "heard": "2025-06-09",
+      "listed": false,
+      "timing": "after",
+      "from_end": 22,
+      "until_reasons": 77,
+      "sites": [
+        {
+          "pin": "27",
+          "page": 9,
+          "block": 47,
+          "ordinal": 5,
+          "authors": "Stephens and Morgan",
+          "heading": "",
+          "identity": "match",
+          "reading": "X [22] on interpretation, alongside N3 and Darwall.",
+          "use": "point",
+          "second": "Lists X on that approach.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-8",
+      "target": "2025-8",
+      "start": "2025-11-20",
+      "end": "2025-11-20",
+      "handed": "2026-02-26",
+      "cited": "2025-03-06",
+      "heard": "2024-10-23",
+      "listed": false,
+      "timing": "before",
+      "from_end": -259,
+      "until_reasons": 357,
+      "sites": [
+        {
+          "pin": "139",
+          "page": 45,
+          "block": 253,
+          "ordinal": 4,
+          "authors": "Reed",
+          "heading": "",
+          "identity": "match",
+          "reading": "JR123 [35] on compatibility with Convention rights as a question of law.",
+          "use": "point",
+          "second": "Treats compatibility with Convention rights as a question of law.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-8",
+      "target": "2025-30",
+      "start": "2025-11-20",
+      "end": "2025-11-20",
+      "handed": "2026-02-26",
+      "cited": "2025-07-29",
+      "heard": "2025-01-15",
+      "listed": false,
+      "timing": "before",
+      "from_end": -114,
+      "until_reasons": 212,
+      "sites": [
+        {
+          "pin": "139",
+          "page": 45,
+          "block": 253,
+          "ordinal": 5,
+          "authors": "Reed",
+          "heading": "",
+          "identity": "linked",
+          "reading": "Shvidler [145] on the same point in a discussion of the jury’s role.",
+          "use": "point",
+          "second": "Adds a further authority on that question in addressing a submission about the jury.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-10",
+      "target": "2025-6",
+      "start": "2025-12-08",
+      "end": "2025-12-09",
+      "handed": "2026-03-25",
+      "cited": "2025-02-26",
+      "heard": "2024-11-19",
+      "listed": false,
+      "timing": "before",
+      "from_end": -286,
+      "until_reasons": 392,
+      "sites": [
+        {
+          "pin": "69",
+          "page": 19,
+          "block": 135,
+          "ordinal": 3,
+          "authors": "Stephens",
+          "heading": "",
+          "identity": "linked",
+          "reading": "N3 [61–63] for the approach to reading a statute, here in a dispute over sanctions.",
+          "use": "point",
+          "second": "Includes N3 on reading statutory words in context and in light of their purpose.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-10",
+      "target": "2025-20",
+      "start": "2025-12-08",
+      "end": "2025-12-09",
+      "handed": "2026-03-25",
+      "cited": "2025-05-21",
+      "heard": "2024-10-08",
+      "listed": false,
+      "timing": "before",
+      "from_end": -202,
+      "until_reasons": 308,
+      "sites": [
+        {
+          "pin": "69",
+          "page": 19,
+          "block": 135,
+          "ordinal": 4,
+          "authors": "Stephens",
+          "heading": "",
+          "identity": "match",
+          "reading": "Darwall [15] on interpretation, alongside N3 and X.",
+          "use": "point",
+          "second": "Includes Darwall on the same principle.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-10",
+      "target": "2025-44",
+      "start": "2025-12-08",
+      "end": "2025-12-09",
+      "handed": "2026-03-25",
+      "cited": "2025-12-10",
+      "heard": "2025-06-09",
+      "listed": false,
+      "timing": "after",
+      "from_end": 1,
+      "until_reasons": 105,
+      "sites": [
+        {
+          "pin": "69",
+          "page": 19,
+          "block": 135,
+          "ordinal": 5,
+          "authors": "Stephens",
+          "heading": "",
+          "identity": "match",
+          "reading": "X [22] on interpretation, alongside N3 and Darwall.",
+          "use": "point",
+          "second": "Cites X in the same sequence.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-13",
+      "target": "2025-15",
+      "start": "2026-02-04",
+      "end": "2026-02-04",
+      "handed": "2026-04-22",
+      "cited": "2025-04-16",
+      "heard": "2024-04-15",
+      "listed": false,
+      "timing": "before",
+      "from_end": -294,
+      "until_reasons": 371,
+      "sites": [
+        {
+          "pin": "61",
+          "page": 22,
+          "block": 110,
+          "ordinal": 4,
+          "authors": "Stephens and Simler",
+          "heading": "",
+          "identity": "linked",
+          "reading": "Abbasi illustrates the court’s protective jurisdiction in medical treatment cases.",
+          "use": "example",
+          "second": "A case about a child on life support illustrates the protective jurisdiction.",
+          "role": "example",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-15",
+      "target": "2025-8",
+      "start": "2025-10-14",
+      "end": "2025-10-16",
+      "handed": "2026-05-07",
+      "cited": "2025-03-06",
+      "heard": "2024-10-23",
+      "listed": false,
+      "timing": "before",
+      "from_end": -224,
+      "until_reasons": 427,
+      "sites": [
+        {
+          "pin": "161",
+          "page": 53,
+          "block": 291,
+          "ordinal": 8,
+          "authors": "Reed, Hodge, Lloyd-Jones, Hamblen and Stephens",
+          "heading": "",
+          "identity": "match",
+          "reading": "JR123 [87–90] on the difficulty of a prospective challenge to a measure.",
+          "use": "point",
+          "second": "States the threshold for a prospective challenge to the operation of a legislative scheme.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-15",
+      "target": "2025-47",
+      "start": "2025-10-14",
+      "end": "2025-10-16",
+      "handed": "2026-05-07",
+      "cited": "2025-12-17",
+      "heard": "2025-06-11",
+      "listed": false,
+      "timing": "after",
+      "from_end": 62,
+      "until_reasons": 141,
+      "sites": [
+        {
+          "pin": "209",
+          "page": 66,
+          "block": 361,
+          "ordinal": 10,
+          "authors": "Reed, Hodge, Lloyd-Jones, Hamblen and Stephens",
+          "heading": "",
+          "identity": "match",
+          "reading": "The Secretary of State’s application is cited on balancing interests in a claim to public interest immunity.",
+          "use": "point",
+          "second": "Identifies the competing public interests when a coroner considers withholding material.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-16",
+      "target": "2025-8",
+      "start": "2025-10-20",
+      "end": "2025-10-22",
+      "handed": "2026-06-02",
+      "cited": "2025-03-06",
+      "heard": "2024-10-23",
+      "listed": false,
+      "timing": "before",
+      "from_end": -230,
+      "until_reasons": 453,
+      "sites": [
+        {
+          "pin": "37",
+          "page": 15,
+          "block": 55,
+          "ordinal": 4,
+          "authors": "Sales and Simler",
+          "heading": "",
+          "identity": "match",
+          "reading": "JR123 [87–90] on the test for challenging legislation in advance.",
+          "use": "point",
+          "second": "Uses the test of incompatibility in all or almost all cases.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-18",
+      "target": "2024-29",
+      "start": "2026-01-28",
+      "end": "2026-01-29",
+      "handed": "2026-07-01",
+      "cited": "2024-09-16",
+      "heard": "2023-06-26",
+      "listed": false,
+      "timing": "before",
+      "from_end": -500,
+      "until_reasons": 653,
+      "sites": [
+        {
+          "pin": "60",
+          "page": 21,
+          "block": 141,
+          "ordinal": 3,
+          "authors": "Richards and Simler",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "Professional Game Match Officials identifies a common law test. The proposal to use that test to classify LLP members for tax was rejected.",
+          "use": "context",
+          "second": "Illustrates a common law test considered and rejected as a legislative model. The parties appear in reverse order.",
+          "role": "example",
+          "different": true
+        }
+      ]
+    },
+    {
+      "source": "2026-20",
+      "target": "2025-20",
+      "start": "2026-04-21",
+      "end": "2026-04-21",
+      "handed": "2026-07-14",
+      "cited": "2025-05-21",
+      "heard": "2024-10-08",
+      "listed": false,
+      "timing": "before",
+      "from_end": -335,
+      "until_reasons": 419,
+      "sites": [
+        {
+          "pin": "115",
+          "page": 37,
+          "block": 204,
+          "ordinal": 2,
+          "authors": "Sales",
+          "heading": "concurring",
+          "identity": "match",
+          "reading": "Darwall [41–43] on the conditions for using parliamentary material to interpret legislation.",
+          "use": "point",
+          "second": "Concurring reasons discuss the conditions for using parliamentary material to fix statutory meaning.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-21",
+      "target": "2025-10",
+      "start": "2026-06-17",
+      "end": "2026-06-17",
+      "handed": "2026-07-14",
+      "cited": "2025-03-19",
+      "heard": "2024-07-23",
+      "listed": false,
+      "timing": "before",
+      "from_end": -455,
+      "until_reasons": 482,
+      "sites": [
+        {
+          "pin": "55",
+          "page": 18,
+          "block": 101,
+          "ordinal": 2,
+          "authors": "Briggs",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "Rukhadze on the objective enquiry into fiduciary duties. Again the title puts Recovery Partners first.",
+          "use": "point",
+          "second": "An illustration concerning the fiduciary duty to account for profits. The parties appear in reverse order.",
+          "role": "example",
+          "different": true
+        }
+      ]
+    },
+    {
+      "source": "2026-22",
+      "target": "2024-31",
+      "start": "2026-03-17",
+      "end": "2026-03-17",
+      "handed": "2026-07-22",
+      "cited": "2024-10-16",
+      "heard": "2024-06-25",
+      "listed": false,
+      "timing": "before",
+      "from_end": -517,
+      "until_reasons": 644,
+      "sites": [
+        {
+          "pin": "27",
+          "page": 12,
+          "block": 81,
+          "ordinal": 1,
+          "authors": "Stephens and Rose",
+          "heading": "",
+          "identity": "match",
+          "reading": "McAleenon [50 onwards] on an alternative procedure to judicial review.",
+          "use": "point",
+          "second": "Reviews the effect of alternative proceedings on judicial review.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-22",
+      "target": "2025-6",
+      "start": "2026-03-17",
+      "end": "2026-03-17",
+      "handed": "2026-07-22",
+      "cited": "2025-02-26",
+      "heard": "2024-11-19",
+      "listed": false,
+      "timing": "before",
+      "from_end": -384,
+      "until_reasons": 511,
+      "sites": [
+        {
+          "pin": "63",
+          "page": 23,
+          "block": 140,
+          "ordinal": 4,
+          "authors": "Stephens and Rose",
+          "heading": "",
+          "identity": "linked",
+          "reading": "N3 [61–63] for the approach to interpretation in a housing dispute.",
+          "use": "point",
+          "second": "Includes N3 in the series on statutory construction.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-22",
+      "target": "2025-20",
+      "start": "2026-03-17",
+      "end": "2026-03-17",
+      "handed": "2026-07-22",
+      "cited": "2025-05-21",
+      "heard": "2024-10-08",
+      "listed": false,
+      "timing": "before",
+      "from_end": -300,
+      "until_reasons": 427,
+      "sites": [
+        {
+          "pin": "63",
+          "page": 24,
+          "block": 140,
+          "ordinal": 5,
+          "authors": "Stephens and Rose",
+          "heading": "",
+          "identity": "match",
+          "reading": "Darwall [15] on interpretation, alongside N3 and X.",
+          "use": "point",
+          "second": "Adds Darwall to that series on the next PDF page.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-22",
+      "target": "2025-44",
+      "start": "2026-03-17",
+      "end": "2026-03-17",
+      "handed": "2026-07-22",
+      "cited": "2025-12-10",
+      "heard": "2025-06-09",
+      "listed": false,
+      "timing": "before",
+      "from_end": -97,
+      "until_reasons": 224,
+      "sites": [
+        {
+          "pin": "63",
+          "page": 24,
+          "block": 140,
+          "ordinal": 6,
+          "authors": "Stephens and Rose",
+          "heading": "",
+          "identity": "match",
+          "reading": "X [22] on interpretation, alongside N3 and Darwall.",
+          "use": "point",
+          "second": "Adds X to the same series.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-23",
+      "target": "2026-1",
+      "start": "2026-06-02",
+      "end": "2026-06-02",
+      "handed": "2026-07-22",
+      "cited": "2026-01-15",
+      "heard": "2025-11-10",
+      "listed": false,
+      "timing": "before",
+      "from_end": -138,
+      "until_reasons": 188,
+      "sites": [
+        {
+          "pin": "22",
+          "page": 11,
+          "block": 66,
+          "ordinal": 1,
+          "authors": "Hamblen and Burrows",
+          "heading": "",
+          "identity": "match",
+          "reading": "Providence [21] on the objective and contextual reading of a contract.",
+          "use": "point",
+          "second": "Quotes Lord Burrows on contractual interpretation.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-23",
+      "target": "2024-18",
+      "start": "2026-06-02",
+      "end": "2026-06-02",
+      "handed": "2026-07-22",
+      "cited": "2024-05-15",
+      "heard": "2024-03-06",
+      "listed": false,
+      "timing": "before",
+      "from_end": -748,
+      "until_reasons": 798,
+      "sites": [
+        {
+          "pin": "79",
+          "page": 29,
+          "block": 175,
+          "ordinal": 5,
+          "authors": "Hamblen and Burrows",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "MUR Shipping [44] on the need for clarity before treating a party as giving up valuable rights.",
+          "use": "point",
+          "second": "Recalls the need for clear language to give up valuable rights. The parties appear in reverse order.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-25",
+      "target": "2024-16",
+      "start": "2025-11-26",
+      "end": "2025-11-27",
+      "handed": "2026-07-27",
+      "cited": "2024-05-08",
+      "heard": "2023-11-28",
+      "listed": false,
+      "timing": "before",
+      "from_end": -568,
+      "until_reasons": 810,
+      "sites": [
+        {
+          "pin": "14",
+          "page": 5,
+          "block": 20,
+          "ordinal": 1,
+          "authors": "Lloyd-Jones, Hamblen and Simler",
+          "heading": "",
+          "identity": "ship-cargo",
+          "reading": "Argentum [17–26] supplies the background to the State Immunity Act. Here it is cited by the name of the property in dispute.",
+          "use": "context",
+          "second": "Uses the name of the silver in dispute in place of South Africa when tracing the history of state immunity.",
+          "role": "background",
+          "different": false
+        },
+        {
+          "pin": "166",
+          "page": 60,
+          "block": 356,
+          "ordinal": 17,
+          "authors": "Leggatt",
+          "heading": "dissenting",
+          "identity": "ship-cargo",
+          "reading": "Argentum [17–23] on the move away from near absolute immunity.",
+          "use": "context",
+          "second": "The dissent also uses the title referring to the silver when tracing restrictive immunity.",
+          "role": "background",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-25",
+      "target": "2025-3",
+      "start": "2025-11-26",
+      "end": "2025-11-27",
+      "handed": "2026-07-27",
+      "cited": "2025-02-12",
+      "heard": "2024-10-09",
+      "listed": false,
+      "timing": "before",
+      "from_end": -288,
+      "until_reasons": 530,
+      "sites": [
+        {
+          "pin": "heading before 125",
+          "page": 49,
+          "block": 283,
+          "ordinal": 11,
+          "authors": "Lloyd-Jones, Hamblen and Simler",
+          "heading": "",
+          "identity": "match",
+          "reading": "The majority at [125–126] limits the extradition analogy in El-Khouri. It attributes the argument to Lord Leggatt, not the appellant.",
+          "use": "limit",
+          "second": "The heading introduces the majority’s answer at 125–126 to a comparison drawn by Lord Leggatt.",
+          "role": "distinction",
+          "different": false
+        },
+        {
+          "pin": "201",
+          "page": 70,
+          "block": 407,
+          "ordinal": 20,
+          "authors": "Leggatt",
+          "heading": "dissenting",
+          "identity": "match",
+          "reading": "Lord Leggatt in dissent invokes El-Khouri [51] on acts and their effects. Compare the majority at [125–126].",
+          "use": "point",
+          "second": "The dissent draws an analogy with the location of conduct in an extradition case.",
+          "role": "example",
+          "different": true
+        }
+      ]
+    },
+    {
+      "source": "2026-25",
+      "target": "2025-9",
+      "start": "2025-11-26",
+      "end": "2025-11-27",
+      "handed": "2026-07-27",
+      "cited": "2025-03-06",
+      "heard": "2024-11-06",
+      "listed": false,
+      "timing": "before",
+      "from_end": -266,
+      "until_reasons": 508,
+      "sites": [
+        {
+          "pin": "149",
+          "page": 56,
+          "block": 328,
+          "ordinal": 12,
+          "authors": "Leggatt",
+          "heading": "dissenting",
+          "identity": "match",
+          "reading": "Costantine [36–38] on immunity in customary international law.",
+          "use": "point",
+          "second": "The dissent cites an international obligation to give effect to state immunity.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-25",
+      "target": "2025-18",
+      "start": "2025-11-26",
+      "end": "2025-11-27",
+      "handed": "2026-07-27",
+      "cited": "2025-05-07",
+      "heard": "2024-12-11",
+      "listed": false,
+      "timing": "before",
+      "from_end": -204,
+      "until_reasons": 446,
+      "sites": [
+        {
+          "pin": "160",
+          "page": 59,
+          "block": 347,
+          "ordinal": 14,
+          "authors": "Leggatt",
+          "heading": "dissenting",
+          "identity": "linked",
+          "reading": "Bilta [20] on statutory language and historical context.",
+          "use": "point",
+          "second": "The dissent quotes Lord Hodge on statutory interpretation.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-25",
+      "target": "2026-9",
+      "start": "2025-11-26",
+      "end": "2025-11-27",
+      "handed": "2026-07-27",
+      "cited": "2026-03-04",
+      "heard": "2025-12-01",
+      "listed": false,
+      "timing": "after",
+      "from_end": 97,
+      "until_reasons": 145,
+      "sites": [
+        {
+          "pin": "179",
+          "page": 65,
+          "block": 377,
+          "ordinal": 18,
+          "authors": "Leggatt",
+          "heading": "dissenting",
+          "identity": "reversed",
+          "reading": "Infrastructure Services v Spain illustrates the role of treaty commitments in state immunity.",
+          "use": "example",
+          "second": "The dissent illustrates an agreement not to claim immunity using one linked appeal in reverse party order.",
+          "role": "example",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-26",
+      "target": "2026-18",
+      "start": "2026-01-27",
+      "end": "2026-01-27",
+      "handed": "2026-07-27",
+      "cited": "2026-07-01",
+      "heard": "2026-01-28",
+      "listed": false,
+      "timing": "after",
+      "from_end": 155,
+      "until_reasons": 26,
+      "sites": [
+        {
+          "pin": "33",
+          "page": 11,
+          "block": 65,
+          "ordinal": 4,
+          "authors": "Sales",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "BlueCrest [56–58] on statutory interpretation. Here the name puts the taxpayer first.",
+          "use": "point",
+          "second": "Lists a recent authority on statutory interpretation with the parties in reverse order.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-27",
+      "target": "2024-37",
+      "start": "2026-04-27",
+      "end": "2026-04-29",
+      "handed": "2026-07-27",
+      "cited": "2024-11-13",
+      "heard": "2024-05-14",
+      "listed": false,
+      "timing": "before",
+      "from_end": -532,
+      "until_reasons": 621,
+      "sites": [
+        {
+          "pin": "122",
+          "page": 30,
+          "block": 174,
+          "ordinal": 2,
+          "authors": "Hamblen and Kitchin",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "Nexus on rectification and the rights of absent employees. The procedural point follows at [123].",
+          "use": "point",
+          "second": "Describes the rectification claim in which the court considered Rolls-Royce. The parties appear in reverse order.",
+          "role": "background",
+          "different": true
+        }
+      ]
+    },
+    {
+      "source": "2026-28",
+      "target": "2025-29",
+      "start": "2026-06-25",
+      "end": "2026-06-25",
+      "handed": "2026-07-27",
+      "cited": "2025-07-23",
+      "heard": "2025-03-25",
+      "listed": false,
+      "timing": "before",
+      "from_end": -337,
+      "until_reasons": 369,
+      "sites": [
+        {
+          "pin": "68",
+          "page": 31,
+          "block": 179,
+          "ordinal": 1,
+          "authors": "Lloyd-Jones",
+          "heading": "",
+          "identity": "linked",
+          "reading": "Hayes [42–43] on whether the Court is confined to the certified point.",
+          "use": "point",
+          "second": "The certified point of law does not confine the court’s consideration of the appeal.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-30",
+      "target": "2025-42",
+      "start": "2026-05-07",
+      "end": "2026-05-07",
+      "handed": "2026-08-12",
+      "cited": "2025-11-20",
+      "heard": "2025-03-11",
+      "listed": false,
+      "timing": "before",
+      "from_end": -168,
+      "until_reasons": 265,
+      "sites": [
+        {
+          "pin": "4",
+          "page": 4,
+          "block": 8,
+          "ordinal": 1,
+          "authors": "Simler",
+          "heading": "",
+          "identity": "appeal",
+          "reading": "The later UKSC decision in Jwanczuk is the source of the criticism of the Court of Appeal’s approach to precedent. It is easy to mistake it for the target.",
+          "use": "update",
+          "second": "Identifies this court’s later disapproval of the approach taken in the Court of Appeal decision ([2023] EWCA Civ 1156).",
+          "role": "history",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-31",
+      "target": "2024-27",
+      "start": "2026-07-07",
+      "end": "2026-07-07",
+      "handed": "2026-08-27",
+      "cited": "2024-08-16",
+      "heard": "2024-02-08",
+      "listed": false,
+      "timing": "before",
+      "from_end": -690,
+      "until_reasons": 741,
+      "sites": [
+        {
+          "pin": "2",
+          "page": 3,
+          "block": 6,
+          "ordinal": 1,
+          "authors": "Briggs",
+          "heading": "",
+          "identity": "match",
+          "reading": "A1 Properties sets up the problem of the consequences of a procedural failure in a right to manage claim. See also [46].",
+          "use": "context",
+          "second": "Introduces the court’s earlier treatment of objections to the proposed transfer of management.",
+          "role": "background",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-31",
+      "target": "2026-26",
+      "start": "2026-07-07",
+      "end": "2026-07-07",
+      "handed": "2026-08-27",
+      "cited": "2026-07-27",
+      "heard": "2026-01-27",
+      "listed": false,
+      "timing": "after",
+      "from_end": 20,
+      "until_reasons": 31,
+      "sites": [
+        {
+          "pin": "46",
+          "page": 16,
+          "block": 80,
+          "ordinal": 2,
+          "authors": "Briggs",
+          "heading": "",
+          "identity": "spelling",
+          "reading": "Akbars Restaurant is cited as affirming the Soneji principle on the consequences of non-compliance.",
+          "use": "point",
+          "second": "Cites recent confirmation of the consequences of procedural defects. The target cover spells the town Middlesborough, here Middlesbrough.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-32",
+      "target": "2025-8",
+      "start": "2026-07-02",
+      "end": "2026-07-02",
+      "handed": "2026-09-09",
+      "cited": "2025-03-06",
+      "heard": "2024-10-23",
+      "listed": false,
+      "timing": "before",
+      "from_end": -483,
+      "until_reasons": 552,
+      "sites": [
+        {
+          "pin": "6",
+          "page": 5,
+          "block": 17,
+          "ordinal": 3,
+          "authors": "Stephens and Snowden",
+          "heading": "",
+          "identity": "match",
+          "reading": "JR123 [36] appears in an account of a party’s challenge to the first instance assessment.",
+          "use": "submission",
+          "second": "Appears in the account of M’s submissions challenging the analysis of risk.",
+          "role": "submission",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-34",
+      "target": "2025-30",
+      "start": "2026-06-22",
+      "end": "2026-06-23",
+      "handed": "2026-09-22",
+      "cited": "2025-07-29",
+      "heard": "2025-01-15",
+      "listed": false,
+      "timing": "before",
+      "from_end": -329,
+      "until_reasons": 420,
+      "sites": [
+        {
+          "pin": "76",
+          "page": 33,
+          "block": 196,
+          "ordinal": 1,
+          "authors": "Stephens and Simler",
+          "heading": "",
+          "identity": "linked",
+          "reading": "Shvidler [142–165] on the appellate court’s role in examining proportionality.",
+          "use": "point",
+          "second": "Frames the choice between reviewing proportionality and assessing it afresh.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-34",
+      "target": "2025-8",
+      "start": "2026-06-22",
+      "end": "2026-06-23",
+      "handed": "2026-09-22",
+      "cited": "2025-03-06",
+      "heard": "2024-10-23",
+      "listed": false,
+      "timing": "before",
+      "from_end": -474,
+      "until_reasons": 565,
+      "sites": [
+        {
+          "pin": "89",
+          "page": 37,
+          "block": 210,
+          "ordinal": 3,
+          "authors": "Stephens and Simler",
+          "heading": "",
+          "identity": "match",
+          "reading": "JR123 [49] on the margin of appreciation for social policy.",
+          "use": "point",
+          "second": "Identifies the wide margin of appreciation on a question of social policy.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-36",
+      "target": "2024-22",
+      "start": "2026-06-22",
+      "end": "2026-06-23",
+      "handed": "2026-10-28",
+      "cited": "2024-07-02",
+      "heard": "2023-03-06",
+      "listed": false,
+      "timing": "before",
+      "from_end": -721,
+      "until_reasons": 848,
+      "sites": [
+        {
+          "pin": "112",
+          "page": 32,
+          "block": 173,
+          "ordinal": 3,
+          "authors": "Leggatt and Burrows",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "Manchester Ship Canal [7] on equitable damages for threatened injury.",
+          "use": "point",
+          "second": "Supports the power to award damages for a threatened wrong. The parties appear in reverse order.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-36",
+      "target": "2024-14",
+      "start": "2026-06-22",
+      "end": "2026-06-23",
+      "handed": "2026-10-28",
+      "cited": "2024-05-08",
+      "heard": "2024-02-21",
+      "listed": false,
+      "timing": "before",
+      "from_end": -776,
+      "until_reasons": 903,
+      "sites": [
+        {
+          "pin": "122",
+          "page": 34,
+          "block": 184,
+          "ordinal": 4,
+          "authors": "Leggatt and Burrows",
+          "heading": "",
+          "identity": "match",
+          "reading": "Sharp [51] on limits to an appeal under section 69 of the Arbitration Act.",
+          "use": "point",
+          "second": "Quotes limits on appeals from arbitral awards.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-36",
+      "target": "2026-20",
+      "start": "2026-06-22",
+      "end": "2026-06-23",
+      "handed": "2026-10-28",
+      "cited": "2026-07-14",
+      "heard": "2026-04-21",
+      "listed": false,
+      "timing": "after",
+      "from_end": 21,
+      "until_reasons": 106,
+      "sites": [
+        {
+          "pin": "135",
+          "page": 38,
+          "block": 211,
+          "ordinal": 5,
+          "authors": "Leggatt and Burrows",
+          "heading": "",
+          "identity": "match",
+          "reading": "McCafferty [16–17] on the court’s duty to apply the law even where parties agree on a different view.",
+          "use": "point",
+          "second": "A court may reject an erroneous concession of law.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-36",
+      "target": "2026-19",
+      "start": "2026-06-22",
+      "end": "2026-06-23",
+      "handed": "2026-10-28",
+      "cited": "2026-07-01",
+      "heard": "2026-02-11",
+      "listed": false,
+      "timing": "after",
+      "from_end": 8,
+      "until_reasons": 119,
+      "sites": [
+        {
+          "pin": "141",
+          "page": 39,
+          "block": 219,
+          "ordinal": 6,
+          "authors": "Leggatt and Burrows",
+          "heading": "",
+          "identity": "match",
+          "reading": "Skatteforvaltningen [38, 41, 44] on the limits of issue estoppel.",
+          "use": "point",
+          "second": "Addresses the limits of issue estoppel.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    },
+    {
+      "source": "2026-37",
+      "target": "2026-9",
+      "start": "2026-06-11",
+      "end": "2026-06-11",
+      "handed": "2026-11-25",
+      "cited": "2026-03-04",
+      "heard": "2025-12-01",
+      "listed": false,
+      "timing": "before",
+      "from_end": -99,
+      "until_reasons": 266,
+      "sites": [
+        {
+          "pin": "31",
+          "page": 10,
+          "block": 53,
+          "ordinal": 4,
+          "authors": "Sales",
+          "heading": "",
+          "identity": "reversed",
+          "reading": "Infrastructure Services v Spain [75] on the Vienna Convention framework for treaty interpretation.",
+          "use": "point",
+          "second": "Uses one linked appeal on treaty interpretation. The parties appear in reverse order.",
+          "role": "rule",
+          "different": false
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "id": "certain",
+        "file": "Timeline.lean",
+        "line": 40,
+        "meaning": "Before the hearing ends under every within-day ordering means an earlier calendar date."
+      },
+      {
+        "id": "possible",
+        "file": "Timeline.lean",
+        "line": 48,
+        "meaning": "Before or at close for at least one ordering means a date no later than that day."
+      },
+      {
+        "id": "sharp",
+        "file": "Timeline.lean",
+        "line": 66,
+        "meaning": "Two shared choices of times attain the least and greatest counts simultaneously across a list."
+      },
+      {
+        "id": "decreases",
+        "file": "Timeline.lean",
+        "line": 89,
+        "meaning": "If each citation leads back in time, so does every non-empty chain of citations."
+      },
+      {
+        "id": "closed",
+        "file": "Timeline.lean",
+        "line": 95,
+        "meaning": "A set formed by a delivery cut-off contains every target reachable from an included source, with no cycles, under that ordering."
+      },
+      {
+        "id": "advance",
+        "file": "Timeline.lean",
+        "line": 108,
+        "meaning": "If n days of lead cover all the pairs but one more day fails, the successful leads are precisely zero to n."
+      },
+      {
+        "id": "counts",
+        "file": "Observed.lean",
+        "line": 11,
+        "meaning": "92 ordered pairs, 97 occurrences and 51 sources. 29 pairs fall in the gap, 32 occurrences in 22 sources. Six target hearings started later."
+      },
+      {
+        "id": "both_ends",
+        "file": "Observed.lean",
+        "line": 18,
+        "meaning": "The bounds for a library at close of argument are 62 and 63 pairs and both are attained."
+      },
+      {
+        "id": "all_paths",
+        "file": "Observed.lean",
+        "line": 25,
+        "meaning": "Every chain in these records runs towards an earlier delivery of reasons."
+      },
+      {
+        "id": "lead_time",
+        "file": "Observed.lean",
+        "line": 29,
+        "meaning": "The largest uniform lead before hand-down is seven days, or nine after excluding the two updates."
+      }
+    ],
+    "mutations": [
+      [
+        "strict",
+        " < ",
+        " ≤ ",
+        "tie"
+      ],
+      [
+        "inclusive",
+        " ≤ ",
+        " < ",
+        "tie"
+      ],
+      [
+        "after",
+        "last < ",
+        "last ≤ ",
+        "tie"
+      ],
+      [
+        "after",
+        "p.citing.handed",
+        "p.citing.handed + 1",
+        "same"
+      ],
+      [
+        "enough",
+        " ≤ ",
+        " < ",
+        "7 week"
+      ],
+      [
+        "unheard",
+        "cited.first",
+        "cited.handed",
+        "week"
+      ],
+      [
+        "ordered",
+        "cited.handed",
+        "cited.first",
+        "future"
+      ]
+    ],
+    "restriction": "Excluding a uniform lead of zero days changes the statement.",
+    "trace_sha256": "1baf500328a5b97b49ae5a6c1eb35b4ffeff1237bf7232c5c7b78ce3fde13f99",
+    "inputs": {
+      "protocol.md": "14002aa46011deb17101f3bf60a978676d85203de7a59e89b6b18a99937ccdeb",
+      "uses.tsv": "23379f659211a58c3189db2b9f9f66fd18532f6103a52bd45fd18633eef22f42",
+      "html.json": "7485ae82b58d9e76381160c41b559f318e5096873bcd9ef03f220ee0a2f34af9",
+      "html_check.py": "7453cfa7970231fd9575b95d72dada9c51ce094bddeae94f43506e77c36536bb",
+      "chronology.py": "90e2269a4f5031370957e5b655c04f1c04cac5c650ffcc497563eab8f3ba1c86",
+      "crosscheck.py": "8625fb2b918c936276f5c764a39e35171d1e50e138d7148345e91ad4bb2e686c",
+      "verify.py": "0783da7b1025486764fbf670d3ce1810f635f35c693c11331fd6a33e46de1e0e",
+      "hearings/hearings.json": "8c483a721c3c0f40a091f342d0c00a6d81941ed0988d6e91362a09d4c2a96c25",
+      "hearings/check.py": "71a5dfefda2f567369fe2a4a3c97ef8cc71da600709a2ec0f87916e74b3fadb4",
+      "paper/mentions.json": "11410041ee0b8a3f838c59964c4310b4152fd9ec1ee2b0f27e05f9540f7ebf74",
+      "paper/alternatives.json": "069e717b61a44e67253c0976d55deb52b3d3ac3b191d8712ef40b56390bf72c0",
+      "paper/receipts.json": "a6c87d01a98c304e9df8401a8b06ef810a99cb2e290124ebde1f741c2dd84c00",
+      "paper/reviews.tsv": "17fe9393dcb18bb77dc85f94883b6543886828472a2baca1139e178166cc03de",
+      "paper/verify_pdf.py": "91f0a8e473f1d232e89268169b232fa30d7ecb3cfa02b7205147c6ea794fb070",
+      "../readings.json": "944362053930f5179de49d67ea0646a7cf7ef0004116d3b79e3424467e0ec297",
+      "../papers.json": "3fad63b93c727c2bc0d78603b25620400e4df416b4fbf4bf416c7241996ebd20",
+      "../results.json": "3cb8793d8d4069f094c3cdc67079fd1b13bdf061c5e8338f8518b742aabb74ea",
+      "Timeline.lean": "9edad81100bda5e533e19d48ce26c8ce2455e5710284b2ddf5b16c44fda42621",
+      "Decisions.lean": "f9bf8e754069e0d7fbc1ea183c2cd42c9cd0d9698bc3d76a93f4307aa6b1bcf9",
+      "Observed.lean": "a88e78f494b4f298b1b2e96b35a75f6b6a0b967d508a95e973c8f4e440dee955",
+      "Statements.lean": "a0d876a117c1cb6609a81b17b7a42c968a9dec90b0bb8ef8e77c7a54a639a578",
+      "Trace.lean": "208c416601d0a6e8e139ef719b989a33ceec44e0a6b7d6463d7feb25dd3b22e6"
+    }
+  }
+}

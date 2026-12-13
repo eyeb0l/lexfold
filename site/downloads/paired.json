@@ -1,0 +1,5690 @@
+{
+  "acts": {
+    "asc/2025/1": {
+      "counts": {
+        "amendments": 66,
+        "enclosing": 10,
+        "full_id_found": 51,
+        "full_id_wrong": 41,
+        "number_found": 55,
+        "number_wrong": 45,
+        "section_heads": 61,
+        "subsection_heads": 76,
+        "within_act": 10
+      },
+      "differences": [],
+      "numbered_addresses": 218,
+      "section_example": [
+        "29-1-b",
+        "23"
+      ],
+      "section_heads": {
+        "1-4-a": [
+          "75"
+        ],
+        "1-4-b": [
+          "75"
+        ],
+        "1-5": [
+          "78"
+        ],
+        "10-2": [
+          "75"
+        ],
+        "10-7": [
+          "197(1)",
+          "75"
+        ],
+        "11": [
+          "75"
+        ],
+        "12": [
+          "11"
+        ],
+        "13-2": [
+          "81"
+        ],
+        "13-3": [
+          "81"
+        ],
+        "14-1-a": [
+          "10"
+        ],
+        "14-2": [
+          "10"
+        ],
+        "14-3": [
+          "48"
+        ],
+        "15-2": [
+          "14"
+        ],
+        "16-1": [
+          "18",
+          "16"
+        ],
+        "16-2": [
+          "13"
+        ],
+        "16-3": [
+          "15"
+        ],
+        "16-3-a-ii": [
+          "21(2)(a)"
+        ],
+        "17-2": [
+          "32"
+        ],
+        "17-3": [
+          "32"
+        ],
+        "17-4": [
+          "33"
+        ],
+        "17-5": [
+          "34"
+        ],
+        "17-6": [
+          "35"
+        ],
+        "17-7": [
+          "36"
+        ],
+        "18-2": [
+          "79"
+        ],
+        "19-2": [
+          "147"
+        ],
+        "2-a": [
+          "1"
+        ],
+        "2-b": [
+          "2"
+        ],
+        "20-1": [
+          "35",
+          "117"
+        ],
+        "20-2-a": [
+          "50"
+        ],
+        "20-2-b": [
+          "50"
+        ],
+        "20-2-c": [
+          "53"
+        ],
+        "21-2": [
+          "76(6)"
+        ],
+        "21-3": [
+          "81(3)"
+        ],
+        "23-1": [
+          "24",
+          "117"
+        ],
+        "23-2": [
+          "26",
+          "47"
+        ],
+        "24-3": [
+          "203"
+        ],
+        "26-2": [
+          "47(1)"
+        ],
+        "26-3": [
+          "47(2)"
+        ],
+        "29-1-a-i": [
+          "1"
+        ],
+        "29-1-b": [
+          "23"
+        ],
+        "3-2": [
+          "6"
+        ],
+        "3-3": [
+          "6"
+        ],
+        "4-2": [
+          "3"
+        ],
+        "4-4": [
+          "45",
+          "27"
+        ],
+        "5-2": [
+          "7(1)"
+        ],
+        "5-3": [
+          "7(3)"
+        ],
+        "6-2": [
+          "9(7)"
+        ],
+        "6-3": [
+          "9"
+        ],
+        "7": [
+          "10"
+        ],
+        "8-2": [
+          "11"
+        ],
+        "8-3": [
+          "12"
+        ],
+        "8-4": [
+          "13"
+        ],
+        "8-5": [
+          "13"
+        ],
+        "8-6": [
+          "15"
+        ],
+        "9": [
+          "38"
+        ]
+      },
+      "simple_differences": [],
+      "subsection_readings": {
+        "10-2": [
+          {
+            "destination": "10-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "10-3": [
+          {
+            "destination": "2014 Act s 75",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "10-4": [
+          {
+            "destination": "2014 Act s 75",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "10-5": [
+          {
+            "destination": "2014 Act s 75",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "amendments"
+          }
+        ],
+        "10-6": [
+          {
+            "destination": "2014 Act s 75",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "13-2-a": [
+          {
+            "destination": "2014 Act s 81",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          },
+          {
+            "destination": "2014 Act s 81",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(4)",
+            "reading": "amendments"
+          },
+          {
+            "destination": "2014 Act s 81",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "13-2-b": [
+          {
+            "destination": "2014 Act s 81",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(5)",
+            "reading": "amendments"
+          }
+        ],
+        "13-2-c": [
+          {
+            "destination": "2014 Act s 81",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(6)",
+            "reading": "amendments"
+          }
+        ],
+        "14-1": [
+          {
+            "destination": "14-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "14-2-a": [
+          {
+            "destination": "2016 Act s 10",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "14-2-b": [
+          {
+            "destination": "2016 Act s 10",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "14-2-c": [
+          {
+            "destination": "2016 Act s 10",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "14-2-d": [
+          {
+            "destination": "2016 Act s 10",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(5)",
+            "reading": "amendments"
+          }
+        ],
+        "15-1": [
+          {
+            "destination": "15-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "15-2": [
+          {
+            "destination": "2016 Act s 14",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "16-1": [
+          {
+            "destination": "16-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "16-2-a": [
+          {
+            "destination": "2016 Act s 13",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "16-2-b": [
+          {
+            "destination": "2016 Act s 13",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "16-2-c": [
+          {
+            "destination": "2016 Act s 13",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "16-2-d": [
+          {
+            "destination": "2016 Act s 13",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(5)",
+            "reading": "amendments"
+          },
+          {
+            "destination": "2016 Act s 13",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "amendments"
+          }
+        ],
+        "16-2-e": [
+          {
+            "destination": "2016 Act s 13",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(5)",
+            "reading": "amendments"
+          }
+        ],
+        "16-3-a": [
+          {
+            "destination": "2016 Act s 15",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "16-3-b": [
+          {
+            "destination": "2016 Act s 15",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          },
+          {
+            "destination": "2016 Act s 15",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": true,
+            "head": "(1)(d)",
+            "reading": "amendments"
+          },
+          {
+            "destination": "2016 Act s 15",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": true,
+            "head": "(1)(ba)",
+            "reading": "amendments"
+          }
+        ],
+        "16-3-c": [
+          {
+            "destination": "2016 Act s 15",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "amendments"
+          }
+        ],
+        "16-3-d": [
+          {
+            "destination": "2016 Act s 15",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "amendments"
+          }
+        ],
+        "17-2-a": [
+          {
+            "destination": "2016 Act s 32",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "17-2-b": [
+          {
+            "destination": "2016 Act s 32",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "17-2-c": [
+          {
+            "destination": "2016 Act s 32",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "17-2-d": [
+          {
+            "destination": "2016 Act s 32",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "17-4-a": [
+          {
+            "destination": "2016 Act s 33",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": true,
+            "head": "(1)(b)",
+            "reading": "amendments"
+          }
+        ],
+        "17-4-b": [
+          {
+            "destination": "2016 Act s 33",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "17-4-c": [
+          {
+            "destination": "2016 Act s 33",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "17-5-a": [
+          {
+            "destination": "2016 Act s 34",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "17-5-b": [
+          {
+            "destination": "2016 Act s 34",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "17-5-c": [
+          {
+            "destination": "2016 Act s 34",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "amendments"
+          }
+        ],
+        "17-5-d": [
+          {
+            "destination": "2016 Act s 34",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "17-6-a": [
+          {
+            "destination": "2016 Act s 35",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "17-6-b": [
+          {
+            "destination": "2016 Act s 35",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "17-6-c": [
+          {
+            "destination": "2016 Act s 35",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "17-6-d": [
+          {
+            "destination": "2016 Act s 35",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "17-7-a": [
+          {
+            "destination": "2016 Act s 36",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "17-7-b": [
+          {
+            "destination": "2016 Act s 36",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "amendments"
+          }
+        ],
+        "18-1": [
+          {
+            "destination": "18-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "18-2-a": [
+          {
+            "destination": "2016 Act s 79",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(3)",
+            "reading": "amendments"
+          }
+        ],
+        "18-2-b": [
+          {
+            "destination": "2016 Act s 79",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(3)",
+            "reading": "amendments"
+          }
+        ],
+        "19-1": [
+          {
+            "destination": "19-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "19-2-a": [
+          {
+            "destination": "2016 Act s 147",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "19-2-b": [
+          {
+            "destination": "2016 Act s 147",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "19-2-c": [
+          {
+            "destination": "2016 Act s 147",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(3)",
+            "reading": "amendments"
+          },
+          {
+            "destination": "2016 Act s 147",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": true,
+            "head": "(1)(f)",
+            "reading": "amendments"
+          }
+        ],
+        "19-2-d": [
+          {
+            "destination": "2016 Act s 147",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "19-2-e": [
+          {
+            "destination": "2016 Act s 147",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "20-1": [
+          {
+            "destination": "20-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "21-1": [
+          {
+            "destination": "21-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "24-3-a": [
+          {
+            "destination": "2006 Act s 203",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(6)",
+            "reading": "amendments"
+          }
+        ],
+        "28-5": [
+          {
+            "destination": "28-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "29-3": [
+          {
+            "destination": "29-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "3-2": [
+          {
+            "destination": "2016 Act s 6",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "7-a": [
+          {
+            "destination": "2016 Act s 10",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(2)(a)",
+            "reading": "amendments"
+          }
+        ],
+        "7-b": [
+          {
+            "destination": "2016 Act s 10",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "7-c": [
+          {
+            "destination": "2016 Act s 10",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(6)",
+            "reading": "amendments"
+          }
+        ],
+        "8-2": [
+          {
+            "destination": "2016 Act s 11",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "amendments"
+          }
+        ],
+        "8-3-a": [
+          {
+            "destination": "2016 Act s 12",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          },
+          {
+            "destination": "2016 Act s 12",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "8-3-b": [
+          {
+            "destination": "2016 Act s 12",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "8-4": [
+          {
+            "destination": "2016 Act s 13",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "amendments"
+          }
+        ],
+        "8-5": [
+          {
+            "destination": "2016 Act s 13",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "amendments"
+          }
+        ],
+        "8-6-a": [
+          {
+            "destination": "2016 Act s 15",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "8-6-b": [
+          {
+            "destination": "2016 Act s 15",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "9-a": [
+          {
+            "destination": "2016 Act s 38",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "9-b": [
+          {
+            "destination": "2016 Act s 38",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ]
+      }
+    },
+    "asc/2025/2": {
+      "counts": {
+        "amendments": 7,
+        "enclosing": 66,
+        "full_id_found": 71,
+        "full_id_wrong": 5,
+        "number_found": 71,
+        "number_wrong": 5,
+        "section_heads": 104,
+        "subsection_heads": 73,
+        "within_act": 66
+      },
+      "differences": [
+        {
+          "address": "51-3",
+          "cy": [
+            "1",
+            "2(1)(b)",
+            "579(1)",
+            "3",
+            "8",
+            "5(1)",
+            "5(2)"
+          ],
+          "en": [
+            "1",
+            "2(1)(b)",
+            "8",
+            "5(1)",
+            "3",
+            "579(1)",
+            "5(2)"
+          ],
+          "kind": "section",
+          "order_only": true,
+          "paired_terms": [
+            {
+              "heads": [
+                "1",
+                "2(1)(b)"
+              ],
+              "terms": []
+            },
+            {
+              "heads": [
+                "8"
+              ],
+              "terms": [
+                "compulsory school age",
+                "oedran ysgol gorfodol"
+              ]
+            },
+            {
+              "heads": [
+                "5(1)"
+              ],
+              "terms": [
+                "primary school",
+                "ysgol gynradd"
+              ]
+            },
+            {
+              "heads": [
+                "3"
+              ],
+              "terms": [
+                "pupil",
+                "disgybl"
+              ]
+            },
+            {
+              "heads": [
+                "579(1)"
+              ],
+              "terms": [
+                "school year",
+                "blwyddyn ysgol"
+              ]
+            },
+            {
+              "heads": [
+                "5(2)"
+              ],
+              "terms": [
+                "secondary school",
+                "ysgol uwchradd"
+              ]
+            }
+          ]
+        }
+      ],
+      "numbered_addresses": 652,
+      "section_example": [
+        "2-1-e",
+        "1(1)(a)"
+      ],
+      "section_heads": {
+        "1-1": [
+          "78"
+        ],
+        "1-3": [
+          "78"
+        ],
+        "1-4": [
+          "78(9)"
+        ],
+        "1-5": [
+          "78"
+        ],
+        "10-5": [
+          "1"
+        ],
+        "10-6": [
+          "14(3)"
+        ],
+        "11-5": [
+          "1"
+        ],
+        "11-6": [
+          "6"
+        ],
+        "12-1": [
+          "56"
+        ],
+        "12-2-b": [
+          "6"
+        ],
+        "12-2-c": [
+          "18"
+        ],
+        "12-3": [
+          "7"
+        ],
+        "14-1-c": [
+          "10(6)"
+        ],
+        "14-1-d": [
+          "23(3)"
+        ],
+        "14-1-i": [
+          "17"
+        ],
+        "14-2-a": [
+          "30"
+        ],
+        "14-5": [
+          "20"
+        ],
+        "15-1": [
+          "14"
+        ],
+        "15-3": [
+          "14(2)(b)"
+        ],
+        "15-9": [
+          "14(1)(e)"
+        ],
+        "16-2": [
+          "17"
+        ],
+        "16-3": [
+          "30"
+        ],
+        "16-7-c": [
+          "14(2)(b)"
+        ],
+        "16-9-b": [
+          "14(1)(e)"
+        ],
+        "17-3": [
+          "14(2)(b)",
+          "16(4)"
+        ],
+        "18-1-b": [
+          "10(2)(c)"
+        ],
+        "18-2": [
+          "15(1)"
+        ],
+        "18-3": [
+          "15"
+        ],
+        "19-1": [
+          "18(3)(a)"
+        ],
+        "19-2": [
+          "15(1)"
+        ],
+        "19-2-a": [
+          "18(2)(b)"
+        ],
+        "19-3": [
+          "15"
+        ],
+        "2-1": [
+          "78(8)"
+        ],
+        "2-1-e": [
+          "1(1)(a)"
+        ],
+        "2-3": [
+          "78(8)"
+        ],
+        "21-2": [
+          "30"
+        ],
+        "22-1-a": [
+          "15"
+        ],
+        "22-1-b": [
+          "18"
+        ],
+        "22-1-c": [
+          "41"
+        ],
+        "22-2": [
+          "41"
+        ],
+        "23-4": [
+          "14(1)(d)"
+        ],
+        "24-2": [
+          "78",
+          "1"
+        ],
+        "24-5": [
+          "1(1)(c)"
+        ],
+        "24-8-b": [
+          "6"
+        ],
+        "25-1": [
+          "6"
+        ],
+        "25-2-a": [
+          "24(5)"
+        ],
+        "26-2-b-i": [
+          "24(6)",
+          "25(2)(a)"
+        ],
+        "26-2-b-ii": [
+          "24(5)",
+          "24(7)"
+        ],
+        "27-1": [
+          "24(3)",
+          "25"
+        ],
+        "27-3": [
+          "24(5)"
+        ],
+        "27-5": [
+          "26"
+        ],
+        "29-1": [
+          "78(8)"
+        ],
+        "29-2": [
+          "78(9)"
+        ],
+        "3-1": [
+          "1"
+        ],
+        "3-2": [
+          "1"
+        ],
+        "3-3-a": [
+          "1"
+        ],
+        "3-5": [
+          "6"
+        ],
+        "30-1-b": [
+          "26(2)(a)"
+        ],
+        "30-3-a": [
+          "24(5)"
+        ],
+        "30-3-c": [
+          "23"
+        ],
+        "31-2": [
+          "30(3)"
+        ],
+        "32-2": [
+          "30(5)(b)"
+        ],
+        "34-6": [
+          "30"
+        ],
+        "35-2": [
+          "30"
+        ],
+        "36-3": [
+          "1"
+        ],
+        "37-f-i": [
+          "122"
+        ],
+        "37-g": [
+          "19"
+        ],
+        "39-3": [
+          "25(2)(a)"
+        ],
+        "39-4-d": [
+          "24(8)"
+        ],
+        "39-6-b": [
+          "6"
+        ],
+        "39-7": [
+          "8"
+        ],
+        "4-1": [
+          "26"
+        ],
+        "4-1-a-ii": [
+          "6"
+        ],
+        "4-2-b": [
+          "7"
+        ],
+        "46-2-b": [
+          "41"
+        ],
+        "50": [
+          "578"
+        ],
+        "51-1": [
+          "144",
+          "14(1)"
+        ],
+        "51-3": [
+          "1",
+          "2(1)(b)",
+          "8",
+          "5(1)",
+          "3",
+          "579(1)",
+          "5(2)"
+        ],
+        "54-4-a": [
+          "1(2)"
+        ],
+        "56-1-a": [
+          "49"
+        ],
+        "56-1-b": [
+          "1(1)(a)"
+        ],
+        "56-1-c": [
+          "1(4)",
+          "1(1)(a)"
+        ],
+        "56-2": [
+          "1(5)"
+        ],
+        "56-4": [
+          "49"
+        ],
+        "8-1-a": [
+          "9"
+        ],
+        "8-1-b": [
+          "14"
+        ],
+        "8-1-c": [
+          "22"
+        ],
+        "8-1-d": [
+          "23"
+        ],
+        "9-1-a": [
+          "10"
+        ],
+        "9-1-b": [
+          "11"
+        ],
+        "9-4": [
+          "20"
+        ]
+      },
+      "simple_differences": [
+        {
+          "address": "3-3-a",
+          "cy": [],
+          "en": [
+            "1"
+          ],
+          "kind": "section",
+          "order_only": false
+        },
+        {
+          "address": "51-3",
+          "cy": [
+            "1",
+            "2(1)(b)",
+            "579(1)",
+            "3",
+            "8",
+            "5(1)",
+            "5(2)"
+          ],
+          "en": [
+            "1",
+            "2(1)(b)",
+            "8",
+            "5(1)",
+            "3",
+            "579(1)",
+            "5(2)"
+          ],
+          "kind": "section",
+          "order_only": true
+        },
+        {
+          "address": "1-2",
+          "cy": [
+            "(1)(c)"
+          ],
+          "en": [],
+          "kind": "subsection",
+          "order_only": false
+        },
+        {
+          "address": "27-4-b",
+          "cy": [
+            "(2)"
+          ],
+          "en": [],
+          "kind": "subsection",
+          "order_only": false
+        }
+      ],
+      "subsection_readings": {
+        "1-2": [
+          {
+            "destination": "1-1-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(c)",
+            "reading": "enclosing"
+          }
+        ],
+        "1-3": [
+          {
+            "destination": "1-1-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(a)",
+            "reading": "enclosing"
+          }
+        ],
+        "1-4": [
+          {
+            "destination": "1-1-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(a)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "1-1-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(c)",
+            "reading": "enclosing"
+          }
+        ],
+        "1-5-a": [
+          {
+            "destination": "Government of Wales Act 2006 s 78",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "1-5-b": [
+          {
+            "destination": "Government of Wales Act 2006 s 78",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "1-5-c": [
+          {
+            "destination": "Government of Wales Act 2006 s 78",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(5)",
+            "reading": "amendments"
+          }
+        ],
+        "1-5-d": [
+          {
+            "destination": "Government of Wales Act 2006 s 78",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(10)",
+            "reading": "amendments"
+          }
+        ],
+        "10-1": [
+          {
+            "destination": "10-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "10-3": [
+          {
+            "destination": "10-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "10-4": [
+          {
+            "destination": "10-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "10-5": [
+          {
+            "destination": "10-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "12-3": [
+          {
+            "destination": "Curriculum and Assessment (Wales) Act 2021 s 7",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "15-5": [
+          {
+            "destination": "15-4-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)(a)",
+            "reading": "enclosing"
+          }
+        ],
+        "15-6": [
+          {
+            "destination": "15-4-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)(c)",
+            "reading": "enclosing"
+          }
+        ],
+        "15-7": [
+          {
+            "destination": "15-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "15-4-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)(c)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "15-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "16-7": [
+          {
+            "destination": "16-6-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(6)(c)",
+            "reading": "enclosing"
+          }
+        ],
+        "16-8": [
+          {
+            "destination": "16-5",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(5)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "16-6-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(6)(c)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "16-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "18-3": [
+          {
+            "destination": "18-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "18-3-c": [
+          {
+            "destination": "18-2-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(b)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "18-2-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(c)",
+            "reading": "enclosing"
+          }
+        ],
+        "19-3": [
+          {
+            "destination": "19-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "19-3-a": [
+          {
+            "destination": "19-2-d",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(d)",
+            "reading": "enclosing"
+          }
+        ],
+        "19-3-b": [
+          {
+            "destination": "19-2-d",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(d)",
+            "reading": "enclosing"
+          }
+        ],
+        "19-3-c": [
+          {
+            "destination": "19-2-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(c)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "19-2-d",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(d)",
+            "reading": "enclosing"
+          }
+        ],
+        "2-3": [
+          {
+            "destination": "2-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "22-1-d": [
+          {
+            "destination": "22-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "22-2": [
+          {
+            "destination": "School Standards and Organisation (Wales) Act 2013 s 41",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "22-3": [
+          {
+            "destination": "22-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "23-3": [
+          {
+            "destination": "23-2-b-iv",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(b)(iv)",
+            "reading": "enclosing"
+          }
+        ],
+        "24-10": [
+          {
+            "destination": "24-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "24-11": [
+          {
+            "destination": "24-1-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "27-4-b": [
+          {
+            "destination": "27-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "27-6": [
+          {
+            "destination": "27-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "27-7": [
+          {
+            "destination": "27-6",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(6)",
+            "reading": "enclosing"
+          }
+        ],
+        "28-3": [
+          {
+            "destination": "28-2-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "3-3-b": [
+          {
+            "destination": "3-2-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "3-4": [
+          {
+            "destination": "3-2-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(a)",
+            "reading": "enclosing"
+          }
+        ],
+        "3-5": [
+          {
+            "destination": "3-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "3-6": [
+          {
+            "destination": "3-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "3-6-a": [
+          {
+            "destination": "3-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "3-6-b": [
+          {
+            "destination": "3-2-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(a)",
+            "reading": "enclosing"
+          }
+        ],
+        "32-3": [
+          {
+            "destination": "32-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "32-4": [
+          {
+            "destination": "32-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "32-5": [
+          {
+            "destination": "32-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "32-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "34-2": [
+          {
+            "destination": "34-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "34-4": [
+          {
+            "destination": "34-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "34-5": [
+          {
+            "destination": "34-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "34-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "35-2": [
+          {
+            "destination": "35-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "36-3": [
+          {
+            "destination": "School Standards and Organisation (Wales) Act 2013 s 1",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(13)",
+            "reading": "amendments"
+          }
+        ],
+        "39-3": [
+          {
+            "destination": "39-2-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(c)",
+            "reading": "enclosing"
+          }
+        ],
+        "39-5": [
+          {
+            "destination": "39-2-f",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(f)",
+            "reading": "enclosing"
+          }
+        ],
+        "39-6": [
+          {
+            "destination": "39-2-g",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(g)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "39-5-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(5)(a)",
+            "reading": "enclosing"
+          }
+        ],
+        "4-2-a": [
+          {
+            "destination": "4-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "40-2": [
+          {
+            "destination": "40-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "42-2": [
+          {
+            "destination": "42-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "46-7": [
+          {
+            "destination": "46-5",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(5)",
+            "reading": "enclosing"
+          }
+        ],
+        "5-3": [
+          {
+            "destination": "5-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "51-3": [
+          {
+            "destination": "51-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "53-1-d": [
+          {
+            "destination": "53-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "54-3": [
+          {
+            "destination": "54-2-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(c)",
+            "reading": "enclosing"
+          }
+        ],
+        "54-6": [
+          {
+            "destination": "54-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "55-2": [
+          {
+            "destination": "55-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "56-5": [
+          {
+            "destination": "56-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "9-4": [
+          {
+            "destination": "9-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ]
+      }
+    },
+    "asc/2025/3": {
+      "counts": {
+        "amendments": 2,
+        "enclosing": 2,
+        "full_id_found": 5,
+        "full_id_wrong": 3,
+        "number_found": 5,
+        "number_wrong": 3,
+        "other_section": 1,
+        "section_heads": 9,
+        "subsection_heads": 5,
+        "within_act": 3
+      },
+      "differences": [],
+      "numbered_addresses": 29,
+      "section_example": [
+        "9-2-b",
+        "4"
+      ],
+      "section_heads": {
+        "2-1": [
+          "325"
+        ],
+        "2-2": [
+          "124"
+        ],
+        "5": [
+          "42"
+        ],
+        "6": [
+          "2(3)"
+        ],
+        "9-1": [
+          "10"
+        ],
+        "9-2-a": [
+          "2"
+        ],
+        "9-2-b": [
+          "4"
+        ],
+        "9-2-c": [
+          "7"
+        ],
+        "9-3": [
+          "1(1)"
+        ]
+      },
+      "simple_differences": [],
+      "subsection_readings": {
+        "2-1": [
+          {
+            "destination": "Highways Act 1980 s 325",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "2-2": [
+          {
+            "destination": "Road Traffic Regulation Act 1984 s 124",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "9-2-a": [
+          {
+            "destination": "2-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "other_section"
+          }
+        ],
+        "9-3": [
+          {
+            "destination": "9-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "9-5": [
+          {
+            "destination": "9-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ]
+      }
+    },
+    "asc/2025/4": {
+      "counts": {
+        "amendments": 4,
+        "enclosing": 101,
+        "full_id_found": 106,
+        "full_id_wrong": 5,
+        "number_found": 106,
+        "number_wrong": 5,
+        "other_section": 1,
+        "section_heads": 174,
+        "subsection_heads": 106,
+        "within_act": 102
+      },
+      "differences": [],
+      "numbered_addresses": 899,
+      "section_example": [
+        "9",
+        "8(2)(f)"
+      ],
+      "section_heads": {
+        "18-2-d": [
+          "67"
+        ],
+        "20-1": [
+          "16"
+        ],
+        "21-3-a": [
+          "20"
+        ],
+        "22-1": [
+          "17"
+        ],
+        "23-3-a": [
+          "22"
+        ],
+        "26-1-a": [
+          "20"
+        ],
+        "26-1-b": [
+          "21"
+        ],
+        "26-2-a": [
+          "16"
+        ],
+        "26-2-b": [
+          "25"
+        ],
+        "27-1-a": [
+          "17"
+        ],
+        "27-4-b": [
+          "25"
+        ],
+        "28-a": [
+          "8(1)(a)"
+        ],
+        "31-1": [
+          "13"
+        ],
+        "34-3": [
+          "28(3)"
+        ],
+        "36-1-a": [
+          "35"
+        ],
+        "36-3": [
+          "35"
+        ],
+        "37-1": [
+          "35"
+        ],
+        "37-3": [
+          "35"
+        ],
+        "38-1": [
+          "35",
+          "37"
+        ],
+        "38-4": [
+          "35"
+        ],
+        "39-1": [
+          "38"
+        ],
+        "39-2": [
+          "38"
+        ],
+        "39-3": [
+          "37"
+        ],
+        "39-4": [
+          "38"
+        ],
+        "39-5": [
+          "38"
+        ],
+        "40-1": [
+          "38"
+        ],
+        "40-2": [
+          "38"
+        ],
+        "41-1": [
+          "35",
+          "39"
+        ],
+        "41-3": [
+          "28(3)"
+        ],
+        "42-1-a": [
+          "35",
+          "35"
+        ],
+        "42-2": [
+          "35"
+        ],
+        "42-3": [
+          "35"
+        ],
+        "42-4-a": [
+          "38",
+          "35"
+        ],
+        "42-4-b": [
+          "35"
+        ],
+        "42-4-c": [
+          "35"
+        ],
+        "42-5": [
+          "35"
+        ],
+        "42-6-a": [
+          "41"
+        ],
+        "42-6-b": [
+          "35"
+        ],
+        "43-1-a": [
+          "35"
+        ],
+        "43-5-a": [
+          "42"
+        ],
+        "43-5-b": [
+          "35",
+          "44"
+        ],
+        "43-9": [
+          "40",
+          "40"
+        ],
+        "44-1": [
+          "46"
+        ],
+        "45-1": [
+          "44"
+        ],
+        "46-1": [
+          "44"
+        ],
+        "47-1": [
+          "46"
+        ],
+        "47-3": [
+          "46"
+        ],
+        "48-1": [
+          "35"
+        ],
+        "48-4-b": [
+          "46"
+        ],
+        "48-6-a": [
+          "35",
+          "38"
+        ],
+        "48-6-b": [
+          "35",
+          "38"
+        ],
+        "48-6-c": [
+          "46"
+        ],
+        "49": [
+          "48",
+          "48(8)"
+        ],
+        "50-1-a": [
+          "35"
+        ],
+        "50-1-b": [
+          "44"
+        ],
+        "50-1-c": [
+          "55",
+          "35",
+          "44"
+        ],
+        "51-1-a": [
+          "35"
+        ],
+        "51-3-b": [
+          "50"
+        ],
+        "51-3-c": [
+          "50"
+        ],
+        "51-6": [
+          "52"
+        ],
+        "51-7": [
+          "35",
+          "42",
+          "52"
+        ],
+        "52-1": [
+          "51(4)"
+        ],
+        "52-3-c": [
+          "50"
+        ],
+        "52-3-d": [
+          "50"
+        ],
+        "52-3-e": [
+          "51(3)(c)"
+        ],
+        "52-3-f": [
+          "51(3)"
+        ],
+        "53-1": [
+          "44"
+        ],
+        "53-1-a": [
+          "55"
+        ],
+        "53-1-c": [
+          "50"
+        ],
+        "53-2": [
+          "55",
+          "35"
+        ],
+        "53-2-b": [
+          "50"
+        ],
+        "53-6": [
+          "54"
+        ],
+        "53-9-b": [
+          "44"
+        ],
+        "53-9-c": [
+          "35"
+        ],
+        "54-1": [
+          "53(4)"
+        ],
+        "54-3": [
+          "53(1)"
+        ],
+        "54-3-c": [
+          "46"
+        ],
+        "54-3-d": [
+          "46"
+        ],
+        "54-3-e": [
+          "50"
+        ],
+        "54-3-f": [
+          "50"
+        ],
+        "54-3-g": [
+          "53(1)"
+        ],
+        "54-4": [
+          "53(2)"
+        ],
+        "54-4-b": [
+          "50"
+        ],
+        "54-4-c": [
+          "50"
+        ],
+        "54-4-d": [
+          "53(2)"
+        ],
+        "55-a": [
+          "35",
+          "44"
+        ],
+        "55-b": [
+          "35"
+        ],
+        "56-1-a-i": [
+          "35",
+          "44"
+        ],
+        "56-1-a-ii": [
+          "35"
+        ],
+        "56-1-b": [
+          "35"
+        ],
+        "56-1-c": [
+          "44"
+        ],
+        "56-2": [
+          "35",
+          "44"
+        ],
+        "56-4": [
+          "28(3)"
+        ],
+        "57-4-a": [
+          "3"
+        ],
+        "58-2": [
+          "2",
+          "4"
+        ],
+        "64-1": [
+          "61"
+        ],
+        "64-3": [
+          "61"
+        ],
+        "64-5": [
+          "28(3)"
+        ],
+        "65-1-d": [
+          "35"
+        ],
+        "65-1-e": [
+          "44"
+        ],
+        "66-1": [
+          "65"
+        ],
+        "66-2": [
+          "65"
+        ],
+        "66-3-b": [
+          "65(1)(c)"
+        ],
+        "66-4": [
+          "65"
+        ],
+        "66-5": [
+          "65"
+        ],
+        "66-6-a": [
+          "65"
+        ],
+        "66-8": [
+          "70",
+          "65"
+        ],
+        "67-2-a": [
+          "65(1)"
+        ],
+        "67-3-a": [
+          "66"
+        ],
+        "67-5": [
+          "65(1)"
+        ],
+        "67-8": [
+          "66(7)"
+        ],
+        "68-1": [
+          "67"
+        ],
+        "68-2-b": [
+          "65(1)(c)"
+        ],
+        "68-3": [
+          "67"
+        ],
+        "69-1": [
+          "65(1)",
+          "67(1)"
+        ],
+        "69-4": [
+          "28(3)"
+        ],
+        "70-1": [
+          "65"
+        ],
+        "70-1-b-ii": [
+          "65(1)(c)"
+        ],
+        "70-5-a": [
+          "65"
+        ],
+        "70-6": [
+          "66(7)"
+        ],
+        "72-a": [
+          "71"
+        ],
+        "74-1-a": [
+          "3(4)"
+        ],
+        "74-1-b": [
+          "10"
+        ],
+        "74-1-d": [
+          "33"
+        ],
+        "74-1-f": [
+          "57"
+        ],
+        "74-4-a": [
+          "38"
+        ],
+        "74-4-b": [
+          "43"
+        ],
+        "75-3": [
+          "11"
+        ],
+        "75-4": [
+          "36"
+        ],
+        "79-4-a": [
+          "10(5)"
+        ],
+        "79-4-b": [
+          "20(4)",
+          "22(4)",
+          "29(3)"
+        ],
+        "79-4-c": [
+          "40"
+        ],
+        "79-4-d": [
+          "43"
+        ],
+        "79-4-e": [
+          "58"
+        ],
+        "79-4-f": [
+          "85"
+        ],
+        "79-4-g": [
+          "86"
+        ],
+        "79-5": [
+          "78"
+        ],
+        "80-7": [
+          "231"
+        ],
+        "81-1": [
+          "80"
+        ],
+        "81-4-a-ii": [
+          "80"
+        ],
+        "83-1-a": [
+          "35"
+        ],
+        "83-1-b": [
+          "50"
+        ],
+        "83-1-c": [
+          "51"
+        ],
+        "83-3": [
+          "73"
+        ],
+        "83-4": [
+          "71"
+        ],
+        "83-5": [
+          "25"
+        ],
+        "83-6": [
+          "8"
+        ],
+        "84-2": [
+          "33"
+        ],
+        "89-9-a": [
+          "1"
+        ],
+        "89-9-b": [
+          "85"
+        ],
+        "9": [
+          "8(2)(f)"
+        ],
+        "92-2": [
+          "1"
+        ]
+      },
+      "simple_differences": [],
+      "subsection_readings": {
+        "10-2": [
+          {
+            "destination": "10-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "10-3": [
+          {
+            "destination": "10-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "10-5": [
+          {
+            "destination": "10-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "10-6": [
+          {
+            "destination": "10-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "13-2": [
+          {
+            "destination": "13-1-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "13-9": [
+          {
+            "destination": "13-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "14-3": [
+          {
+            "destination": "14-2-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "16-2": [
+          {
+            "destination": "16-1-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "17-3": [
+          {
+            "destination": "17-2-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "20-4": [
+          {
+            "destination": "20-3-e",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)(e)",
+            "reading": "enclosing"
+          }
+        ],
+        "22-4": [
+          {
+            "destination": "22-3-d",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)(d)",
+            "reading": "enclosing"
+          }
+        ],
+        "24-2": [
+          {
+            "destination": "24-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "29-3": [
+          {
+            "destination": "29-2-e",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(e)",
+            "reading": "enclosing"
+          }
+        ],
+        "3-4": [
+          {
+            "destination": "3-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "30-5": [
+          {
+            "destination": "30-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "30-8": [
+          {
+            "destination": "30-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "31-2": [
+          {
+            "destination": "31-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "32-2": [
+          {
+            "destination": "32-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "33-2": [
+          {
+            "destination": "33-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "34-2": [
+          {
+            "destination": "34-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "34-3": [
+          {
+            "destination": "34-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "36-2": [
+          {
+            "destination": "36-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "36-4": [
+          {
+            "destination": "36-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "36-5": [
+          {
+            "destination": "36-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "37-3": [
+          {
+            "destination": "37-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "39-3": [
+          {
+            "destination": "39-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "39-7": [
+          {
+            "destination": "39-6-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(6)(a)",
+            "reading": "enclosing"
+          }
+        ],
+        "4-2": [
+          {
+            "destination": "4-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "4-3": [
+          {
+            "destination": "4-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "41-2": [
+          {
+            "destination": "41-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "41-3": [
+          {
+            "destination": "41-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "43-4": [
+          {
+            "destination": "43-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "43-5": [
+          {
+            "destination": "43-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "43-6": [
+          {
+            "destination": "43-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "43-9": [
+          {
+            "destination": "40-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "other_section"
+          }
+        ],
+        "44-3": [
+          {
+            "destination": "44-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "45-2": [
+          {
+            "destination": "45-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "45-3": [
+          {
+            "destination": "45-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "46-1": [
+          {
+            "destination": "46-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "46-2": [
+          {
+            "destination": "46-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "46-3-a": [
+          {
+            "destination": "46-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "46-3-b": [
+          {
+            "destination": "46-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "46-5": [
+          {
+            "destination": "46-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "47-3": [
+          {
+            "destination": "47-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "48-1": [
+          {
+            "destination": "48-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "50-2": [
+          {
+            "destination": "50-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "51-2": [
+          {
+            "destination": "51-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "51-7",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(7)",
+            "reading": "enclosing"
+          }
+        ],
+        "51-5": [
+          {
+            "destination": "51-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "51-5-c": [
+          {
+            "destination": "51-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "51-6": [
+          {
+            "destination": "51-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "53-3": [
+          {
+            "destination": "53-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "53-5": [
+          {
+            "destination": "53-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "53-5-d": [
+          {
+            "destination": "53-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "53-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "53-6": [
+          {
+            "destination": "53-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "53-9-a-i": [
+          {
+            "destination": "53-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "53-9-a-ii": [
+          {
+            "destination": "53-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "56-3": [
+          {
+            "destination": "56-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "56-4": [
+          {
+            "destination": "56-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "57-2": [
+          {
+            "destination": "57-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "58-2": [
+          {
+            "destination": "58-1-f",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(f)",
+            "reading": "enclosing"
+          }
+        ],
+        "58-4": [
+          {
+            "destination": "58-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "59-3": [
+          {
+            "destination": "59-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "6-3": [
+          {
+            "destination": "6-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "61-2": [
+          {
+            "destination": "61-1-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "62-3": [
+          {
+            "destination": "62-2-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "62-4": [
+          {
+            "destination": "62-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "64-2": [
+          {
+            "destination": "64-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "64-4": [
+          {
+            "destination": "64-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "64-5": [
+          {
+            "destination": "64-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "65-2": [
+          {
+            "destination": "65-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "65-3": [
+          {
+            "destination": "65-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "66-3": [
+          {
+            "destination": "66-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "66-5-a": [
+          {
+            "destination": "66-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "67-2-b": [
+          {
+            "destination": "67-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "67-4": [
+          {
+            "destination": "67-3-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "67-6": [
+          {
+            "destination": "67-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "68-2": [
+          {
+            "destination": "68-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "69-3": [
+          {
+            "destination": "69-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "69-4": [
+          {
+            "destination": "69-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "70-2": [
+          {
+            "destination": "70-1-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "70-4": [
+          {
+            "destination": "70-1-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "73-2": [
+          {
+            "destination": "73-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "74-3": [
+          {
+            "destination": "74-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "74-5": [
+          {
+            "destination": "74-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "75-3-b": [
+          {
+            "destination": "Mines and Quarries (Tips) Act 1969 s 11",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "75-3-c": [
+          {
+            "destination": "Mines and Quarries (Tips) Act 1969 s 11",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "amendments"
+          }
+        ],
+        "75-4-a": [
+          {
+            "destination": "Mines and Quarries (Tips) Act 1969 s 36",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ],
+        "75-4-b": [
+          {
+            "destination": "Mines and Quarries (Tips) Act 1969 s 36",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "78-2": [
+          {
+            "destination": "78-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "78-3": [
+          {
+            "destination": "78-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "79-4": [
+          {
+            "destination": "79-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "79-5": [
+          {
+            "destination": "79-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "8-1-b": [
+          {
+            "destination": "8-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "8-3": [
+          {
+            "destination": "8-2-f",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(f)",
+            "reading": "enclosing"
+          }
+        ],
+        "80-3": [
+          {
+            "destination": "80-2-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(a)",
+            "reading": "enclosing"
+          }
+        ],
+        "80-4": [
+          {
+            "destination": "80-2-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "80-5": [
+          {
+            "destination": "80-2-d",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(d)",
+            "reading": "enclosing"
+          }
+        ],
+        "81-4": [
+          {
+            "destination": "81-5",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(5)",
+            "reading": "enclosing"
+          }
+        ],
+        "83-2": [
+          {
+            "destination": "83-1-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(a)",
+            "reading": "enclosing"
+          }
+        ],
+        "84-4-a": [
+          {
+            "destination": "84-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "86-4": [
+          {
+            "destination": "86-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "86-5": [
+          {
+            "destination": "86-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "86-6": [
+          {
+            "destination": "86-5",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(5)",
+            "reading": "enclosing"
+          }
+        ],
+        "92-4": [
+          {
+            "destination": "92-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ]
+      }
+    },
+    "asc/2025/5": {
+      "counts": {
+        "amendments": 3,
+        "enclosing": 111,
+        "formula_list": 2,
+        "full_id_found": 110,
+        "full_id_wrong": 1,
+        "number_found": 112,
+        "number_wrong": 1,
+        "section_heads": 105,
+        "subsection_heads": 114,
+        "within_act": 111
+      },
+      "differences": [
+        {
+          "address": "47-10",
+          "cy": [
+            "77(4)",
+            "44"
+          ],
+          "en": [
+            "44",
+            "77(4)"
+          ],
+          "kind": "section",
+          "order_only": true,
+          "paired_terms": [
+            {
+              "heads": [
+                "44"
+              ],
+              "terms": [
+                "destination management and improvement",
+                "rheoli a gwella cyrchfannau"
+              ]
+            },
+            {
+              "heads": [
+                "77(4)"
+              ],
+              "terms": [
+                "senior executive member",
+                "prif aelod gweithrediaeth"
+              ]
+            }
+          ]
+        },
+        {
+          "address": "66-1",
+          "cy": [
+            "29",
+            "3",
+            "3",
+            "36",
+            "2"
+          ],
+          "en": [
+            "29",
+            "3",
+            "36",
+            "2",
+            "3"
+          ],
+          "kind": "section",
+          "order_only": true,
+          "paired_terms": [
+            {
+              "heads": [
+                "29"
+              ],
+              "terms": [
+                "overnight stay in visitor accommodation",
+                "arhosiad dros nos mewn llety ymwelwyr"
+              ]
+            },
+            {
+              "heads": [
+                "3"
+              ],
+              "terms": [
+                "provide",
+                "darparu"
+              ]
+            },
+            {
+              "heads": [
+                "36"
+              ],
+              "terms": [
+                "return",
+                "ffurflen"
+              ]
+            },
+            {
+              "heads": [
+                "2"
+              ],
+              "terms": [
+                "visitor accommodation",
+                "llety ymwelwyr"
+              ]
+            },
+            {
+              "heads": [
+                "3"
+              ],
+              "terms": [
+                "visitor accommodation provider",
+                "darparwr llety ymwelwyr"
+              ]
+            }
+          ]
+        }
+      ],
+      "numbered_addresses": 759,
+      "section_example": [
+        "6-5",
+        "7"
+      ],
+      "section_heads": {
+        "10-1": [
+          "9(1)"
+        ],
+        "10-3": [
+          "9(1)(a)"
+        ],
+        "10-5-a": [
+          "7"
+        ],
+        "10-5-b": [
+          "15"
+        ],
+        "11-1": [
+          "9"
+        ],
+        "11-2-c-i": [
+          "9(1)(a)"
+        ],
+        "11-4": [
+          "10",
+          "9(1)(a)"
+        ],
+        "13-1": [
+          "12(3)"
+        ],
+        "14-5": [
+          "15"
+        ],
+        "15-1": [
+          "14(1)"
+        ],
+        "16-1": [
+          "14(1)"
+        ],
+        "16-2-b-i": [
+          "14(2)"
+        ],
+        "16-4": [
+          "15"
+        ],
+        "19-2-a": [
+          "7(1)"
+        ],
+        "19-2-b": [
+          "10(1)"
+        ],
+        "19-2-c": [
+          "13(1)"
+        ],
+        "19-2-d": [
+          "15(1)"
+        ],
+        "19-3-a": [
+          "7(4)"
+        ],
+        "19-3-b": [
+          "10(3)"
+        ],
+        "19-3-c": [
+          "13(2)"
+        ],
+        "19-3-d": [
+          "15(2)"
+        ],
+        "19-4-c": [
+          "17"
+        ],
+        "20": [
+          "182"
+        ],
+        "23-1": [
+          "172"
+        ],
+        "23-2": [
+          "178"
+        ],
+        "24-3-a": [
+          "9"
+        ],
+        "24-3-b": [
+          "11"
+        ],
+        "24-4": [
+          "36(3)"
+        ],
+        "25-b": [
+          "176(5)"
+        ],
+        "25-c": [
+          "19(1)(b)"
+        ],
+        "26-1-c": [
+          "9(1)"
+        ],
+        "28-3": [
+          "33(3)"
+        ],
+        "29-2-b-ii": [
+          "4"
+        ],
+        "29-2-b-iii": [
+          "3(6)"
+        ],
+        "29-2-b-iv": [
+          "1"
+        ],
+        "31-1-b": [
+          "33"
+        ],
+        "31-5": [
+          "33"
+        ],
+        "32-1": [
+          "34"
+        ],
+        "35-3-b": [
+          "55"
+        ],
+        "35-7-a": [
+          "71",
+          "71"
+        ],
+        "35-7-c": [
+          "64",
+          "64"
+        ],
+        "35-7-d": [
+          "104",
+          "104"
+        ],
+        "36-3-b-ii": [
+          "52"
+        ],
+        "38-1": [
+          "37"
+        ],
+        "38-4": [
+          "39"
+        ],
+        "39-1": [
+          "37"
+        ],
+        "40-1": [
+          "36(3)(a)"
+        ],
+        "40-2": [
+          "36(5)"
+        ],
+        "40-3": [
+          "42(4A)",
+          "45(4)",
+          "50(4)",
+          "52(5)",
+          "61(2)"
+        ],
+        "41-2": [
+          "52"
+        ],
+        "45-3-a": [
+          "46(1)"
+        ],
+        "46-1-b": [
+          "34",
+          "47(4)(b)"
+        ],
+        "47-1": [
+          "48"
+        ],
+        "47-10": [
+          "44",
+          "77(4)"
+        ],
+        "47-11": [
+          "66(3)"
+        ],
+        "47-2": [
+          "34"
+        ],
+        "48-1-a": [
+          "47"
+        ],
+        "49-7": [
+          "48(2)"
+        ],
+        "5-4": [
+          "7"
+        ],
+        "50-b": [
+          "43"
+        ],
+        "50-c": [
+          "47"
+        ],
+        "53-5": [
+          "48"
+        ],
+        "54-1": [
+          "101",
+          "61(2)"
+        ],
+        "54-2": [
+          "61(2)"
+        ],
+        "59-2-e-i": [
+          "58"
+        ],
+        "6-1": [
+          "14"
+        ],
+        "6-5": [
+          "7"
+        ],
+        "65-4-a": [
+          "2(5)"
+        ],
+        "65-4-b": [
+          "5(2)"
+        ],
+        "65-4-c": [
+          "26(1)"
+        ],
+        "65-4-d": [
+          "29(5)"
+        ],
+        "65-4-e": [
+          "29(6)"
+        ],
+        "65-4-f": [
+          "31(6)"
+        ],
+        "65-4-g": [
+          "32(2)"
+        ],
+        "65-4-h": [
+          "33(3)"
+        ],
+        "65-4-i": [
+          "34(1)"
+        ],
+        "65-4-j": [
+          "35(8)"
+        ],
+        "65-4-k": [
+          "37(3)"
+        ],
+        "65-4-l": [
+          "45(5)"
+        ],
+        "65-4-m": [
+          "53(1)"
+        ],
+        "65-4-n": [
+          "54(2)"
+        ],
+        "65-4-o": [
+          "57"
+        ],
+        "65-4-p": [
+          "59(1)"
+        ],
+        "65-4-q": [
+          "60(1)"
+        ],
+        "65-4-r": [
+          "62"
+        ],
+        "65-4-s": [
+          "64(1)"
+        ],
+        "66-1": [
+          "29",
+          "3",
+          "36",
+          "2",
+          "3"
+        ],
+        "8-2-c-i": [
+          "6"
+        ],
+        "8-4": [
+          "7"
+        ],
+        "9-3": [
+          "11"
+        ]
+      },
+      "simple_differences": [
+        {
+          "address": "47-10",
+          "cy": [
+            "77(4)",
+            "44"
+          ],
+          "en": [
+            "44",
+            "77(4)"
+          ],
+          "kind": "section",
+          "order_only": true
+        },
+        {
+          "address": "66-1",
+          "cy": [
+            "29",
+            "3",
+            "3",
+            "36",
+            "2"
+          ],
+          "en": [
+            "29",
+            "3",
+            "36",
+            "2",
+            "3"
+          ],
+          "kind": "section",
+          "order_only": true
+        }
+      ],
+      "subsection_readings": {
+        "10-2": [
+          {
+            "destination": "10-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "10-4": [
+          {
+            "destination": "10-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "11-2": [
+          {
+            "destination": "11-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "11-3": [
+          {
+            "destination": "11-2-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(c)",
+            "reading": "enclosing"
+          }
+        ],
+        "12-1": [
+          {
+            "destination": "12-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "12-2": [
+          {
+            "destination": "12-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "12-3": [
+          {
+            "destination": "12-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "12-4": [
+          {
+            "destination": "12-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "12-5": [
+          {
+            "destination": "12-3-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "13-2": [
+          {
+            "destination": "13-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "13-3": [
+          {
+            "destination": "13-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "14-2": [
+          {
+            "destination": "14-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "14-3": [
+          {
+            "destination": "14-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "14-4": [
+          {
+            "destination": "14-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "15-2": [
+          {
+            "destination": "15-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "15-2-a": [
+          {
+            "destination": "15-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "15-3": [
+          {
+            "destination": "15-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "15-4": [
+          {
+            "destination": "15-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "16-2": [
+          {
+            "destination": "16-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "16-3": [
+          {
+            "destination": "16-2-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "18-2": [
+          {
+            "destination": "18-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "2-2": [
+          {
+            "destination": "2-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "2-3": [
+          {
+            "destination": "2-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "22-2": [
+          {
+            "destination": "22-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "23-1": [
+          {
+            "destination": "Tax Collection and Management (Wales) Act 2016 s 172",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "amendments"
+          }
+        ],
+        "23-2-a": [
+          {
+            "destination": "Tax Collection and Management (Wales) Act 2016 s 178",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "23-2-b": [
+          {
+            "destination": "Tax Collection and Management (Wales) Act 2016 s 178",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(5)",
+            "reading": "amendments"
+          }
+        ],
+        "24-4": [
+          {
+            "destination": "24-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "29-6": [
+          {
+            "destination": "29-2-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "3-4": [
+          {
+            "destination": "3-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "3-5-b": [
+          {
+            "destination": "3-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "31-1-a": [
+          {
+            "destination": "31-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "31-1-b": [
+          {
+            "destination": "31-5",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(5)",
+            "reading": "enclosing"
+          }
+        ],
+        "31-4": [
+          {
+            "destination": "31-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "31-5-a": [
+          {
+            "destination": "31-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "32-2": [
+          {
+            "destination": "32-1-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(a)",
+            "reading": "enclosing"
+          }
+        ],
+        "33-3": [
+          {
+            "destination": "33-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "34-2": [
+          {
+            "destination": "34-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "34-3": [
+          {
+            "destination": "34-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "34-4": [
+          {
+            "destination": "34-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "35-1": [
+          {
+            "destination": "35-5",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(5)",
+            "reading": "enclosing"
+          }
+        ],
+        "35-2-b": [
+          {
+            "destination": "35-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "35-4-b": [
+          {
+            "destination": "35-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "35-5": [
+          {
+            "destination": "35-2-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(a)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "35-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "35-6": [
+          {
+            "destination": "35-2-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(a)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "35-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "35-7": [
+          {
+            "destination": "35-4-a-ii",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)(a)(ii)",
+            "reading": "enclosing"
+          }
+        ],
+        "37-3-a": [
+          {
+            "destination": "37-1-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(a)",
+            "reading": "enclosing"
+          }
+        ],
+        "37-5": [
+          {
+            "destination": "37-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "38-2": [
+          {
+            "destination": "38-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "39-2": [
+          {
+            "destination": "39-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "4-6": [
+          {
+            "destination": "4-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "41-2": [
+          {
+            "destination": "41-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "41-3": [
+          {
+            "destination": "41-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "41-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "41-3-a": [
+          {
+            "destination": "41-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "46-2": [
+          {
+            "destination": "46-1-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(a)",
+            "reading": "enclosing"
+          }
+        ],
+        "46-3-c": [
+          {
+            "destination": "46-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "46-5": [
+          {
+            "destination": "46-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "47-4-b-i": [
+          {
+            "destination": "47-5",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(5)",
+            "reading": "enclosing"
+          }
+        ],
+        "47-5": [
+          {
+            "destination": "47-4-b-i",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)(b)(i)",
+            "reading": "enclosing"
+          }
+        ],
+        "47-6": [
+          {
+            "destination": "47-4-d",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)(d)",
+            "reading": "enclosing"
+          }
+        ],
+        "47-6-h": [
+          {
+            "destination": "47-5-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(5)(c)",
+            "reading": "enclosing"
+          }
+        ],
+        "47-7": [
+          {
+            "destination": "47-4-d",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)(d)",
+            "reading": "enclosing"
+          }
+        ],
+        "47-8-b": [
+          {
+            "destination": "47-9",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(9)",
+            "reading": "enclosing"
+          }
+        ],
+        "47-9-a-ii": [
+          {
+            "destination": "47-4-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "48-2-a": [
+          {
+            "destination": "48-1-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "48-3": [
+          {
+            "destination": "48-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "48-4": [
+          {
+            "destination": "48-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "48-5": [
+          {
+            "destination": "48-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "48-6": [
+          {
+            "destination": "48-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "49-1": [
+          {
+            "destination": "49-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "49-3": [
+          {
+            "destination": "49-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "49-4": [
+          {
+            "destination": "49-5",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(5)",
+            "reading": "enclosing"
+          }
+        ],
+        "5-2": [
+          {
+            "destination": "5-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "5-3": [
+          {
+            "destination": "5-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "5-3-b": [
+          {
+            "destination": "5-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "5-4": [
+          {
+            "destination": "5-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "5-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "52-2": [
+          {
+            "destination": "52-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "53-2": [
+          {
+            "destination": "53-1-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "53-3": [
+          {
+            "destination": "53-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "53-4": [
+          {
+            "destination": "53-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "54-2": [
+          {
+            "destination": "54-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "58-4": [
+          {
+            "destination": "58-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "58-8": [
+          {
+            "destination": "58-6",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(6)",
+            "reading": "enclosing"
+          }
+        ],
+        "59-2": [
+          {
+            "destination": "59-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "6-3-a": [
+          {
+            "destination": "6-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "6-4": [
+          {
+            "destination": "6-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "6-5-b": [
+          {
+            "destination": "6-3-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "60-2": [
+          {
+            "destination": "60-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "60-3-a": [
+          {
+            "destination": "60-2-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "63-2": [
+          {
+            "destination": "63-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "63-4": [
+          {
+            "destination": "63-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "63-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "63-5": [
+          {
+            "destination": "63-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "64-2": [
+          {
+            "destination": "64-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "65-3": [
+          {
+            "destination": "65-2-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "67-1": [
+          {
+            "destination": "67-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "67-3": [
+          {
+            "destination": "67-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "7-3": [
+          {
+            "destination": "7-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "7-4": [
+          {
+            "destination": "7-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "7-4-a": [
+          {
+            "destination": "7-5-a-i",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": true,
+            "formula_list": true,
+            "head": "(5)(a)(i)",
+            "reading": "enclosing"
+          }
+        ],
+        "7-4-b": [
+          {
+            "destination": "7-5-a-ii",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": true,
+            "formula_list": true,
+            "head": "(5)(a)(ii)",
+            "reading": "enclosing"
+          }
+        ],
+        "7-5": [
+          {
+            "destination": "7-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "7-4-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)(a)",
+            "reading": "enclosing"
+          },
+          {
+            "destination": "7-4-b",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)(b)",
+            "reading": "enclosing"
+          }
+        ],
+        "7-6": [
+          {
+            "destination": "7-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "8-2": [
+          {
+            "destination": "8-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "8-3": [
+          {
+            "destination": "8-2-c",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)(c)",
+            "reading": "enclosing"
+          }
+        ],
+        "9-2": [
+          {
+            "destination": "9-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ],
+        "9-3": [
+          {
+            "destination": "9-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "9-4": [
+          {
+            "destination": "9-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ]
+      }
+    },
+    "nia/2025/1": {
+      "counts": {
+        "enclosing": 13,
+        "full_id_found": 13,
+        "full_id_wrong": 0,
+        "number_found": 13,
+        "number_wrong": 0,
+        "section_heads": 25,
+        "subsection_heads": 13,
+        "within_act": 13
+      },
+      "numbered_addresses": 112,
+      "section_heads": {
+        "1-1": [
+          "6(1)",
+          "2"
+        ],
+        "10-1": [
+          "9"
+        ],
+        "11-1": [
+          "9"
+        ],
+        "12-1": [
+          "6(1)"
+        ],
+        "14": [
+          "2(1)",
+          "8(1)",
+          "1(f)"
+        ],
+        "2-1": [
+          "1(3)"
+        ],
+        "2-2": [
+          "1(3)"
+        ],
+        "2-8": [
+          "1",
+          "1"
+        ],
+        "4-1": [
+          "3"
+        ],
+        "4-3": [
+          "3",
+          "3"
+        ],
+        "5-1": [
+          "3"
+        ],
+        "5-3": [
+          "5"
+        ],
+        "6-1": [
+          "1(3)"
+        ],
+        "6-5": [
+          "2(7)"
+        ],
+        "6-6": [
+          "1(3)"
+        ],
+        "6-7": [
+          "6"
+        ],
+        "7-1": [
+          "6(1)",
+          "8"
+        ],
+        "8-1": [
+          "7(3)"
+        ],
+        "8-2": [
+          "7(3)"
+        ]
+      },
+      "subsection_readings": {
+        "1-2": [
+          {
+            "destination": "1-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "1-4": [
+          {
+            "destination": "1-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "10-1": [
+          {
+            "destination": "10-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "12-2": [
+          {
+            "destination": "12-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "12-4": [
+          {
+            "destination": "12-5",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(5)",
+            "reading": "enclosing"
+          }
+        ],
+        "2-2": [
+          {
+            "destination": "2-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "2-3": [
+          {
+            "destination": "2-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "4-1": [
+          {
+            "destination": "4-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "6-1": [
+          {
+            "destination": "6-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "7-2": [
+          {
+            "destination": "7-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "7-4": [
+          {
+            "destination": "7-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "8-2": [
+          {
+            "destination": "8-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "8-3": [
+          {
+            "destination": "8-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ]
+      }
+    },
+    "nia/2025/2": {
+      "counts": {
+        "amendments": 1,
+        "full_id_found": 1,
+        "full_id_wrong": 1,
+        "number_found": 1,
+        "number_wrong": 1,
+        "section_heads": 7,
+        "subsection_heads": 1
+      },
+      "numbered_addresses": 13,
+      "section_heads": {
+        "1-2": [
+          "3"
+        ],
+        "1-3": [
+          "5"
+        ],
+        "1-4": [
+          "13"
+        ],
+        "1-5": [
+          "112(4)"
+        ],
+        "2-1": [
+          "3(1A)"
+        ],
+        "2-2": [
+          "3(1A)"
+        ],
+        "3-1": [
+          "1"
+        ]
+      },
+      "subsection_readings": {
+        "1-2": [
+          {
+            "destination": "Pensions (No. 2) Act (Northern Ireland) 2008 s 3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "amendments"
+          }
+        ]
+      }
+    },
+    "nia/2025/3": {
+      "counts": {
+        "section_heads": 2
+      },
+      "numbered_addresses": 10,
+      "section_heads": {
+        "2-1-a": [
+          "1(2)"
+        ],
+        "2-1-b": [
+          "17"
+        ]
+      },
+      "subsection_readings": {}
+    },
+    "nia/2025/4": {
+      "counts": {
+        "enclosing": 6,
+        "full_id_found": 6,
+        "full_id_wrong": 0,
+        "number_found": 6,
+        "number_wrong": 0,
+        "section_heads": 16,
+        "subsection_heads": 6,
+        "within_act": 6
+      },
+      "numbered_addresses": 59,
+      "section_heads": {
+        "1-1": [
+          "6(1)",
+          "2"
+        ],
+        "2-1": [
+          "1(3)"
+        ],
+        "2-2": [
+          "1(3)"
+        ],
+        "2-8": [
+          "1",
+          "7"
+        ],
+        "4-1": [
+          "3"
+        ],
+        "4-3": [
+          "3",
+          "9"
+        ],
+        "5-1": [
+          "3"
+        ],
+        "5-3": [
+          "11"
+        ],
+        "6-1": [
+          "1(3)"
+        ],
+        "6-5": [
+          "2(7)"
+        ],
+        "6-6": [
+          "1(3)"
+        ],
+        "7": [
+          "2(1)",
+          "1(f)"
+        ]
+      },
+      "subsection_readings": {
+        "1-2": [
+          {
+            "destination": "1-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "1-4": [
+          {
+            "destination": "1-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "2-2": [
+          {
+            "destination": "2-3",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(3)",
+            "reading": "enclosing"
+          }
+        ],
+        "2-3": [
+          {
+            "destination": "2-4",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "enclosing"
+          }
+        ],
+        "4-1": [
+          {
+            "destination": "4-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "6-1": [
+          {
+            "destination": "6-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ]
+      }
+    },
+    "nia/2025/5": {
+      "counts": {
+        "amendments": 7,
+        "enclosing": 2,
+        "full_id_found": 5,
+        "full_id_wrong": 3,
+        "number_found": 7,
+        "number_wrong": 5,
+        "section_heads": 12,
+        "subsection_heads": 9,
+        "within_act": 2
+      },
+      "numbered_addresses": 41,
+      "section_heads": {
+        "2-1": [
+          "2"
+        ],
+        "2-2": [
+          "12"
+        ],
+        "2-3": [
+          "13"
+        ],
+        "3": [
+          "2(2)"
+        ],
+        "4": [
+          "6"
+        ],
+        "5-2": [
+          "4"
+        ],
+        "6-1": [
+          "11"
+        ],
+        "7-1": [
+          "6(2)(b)"
+        ],
+        "7-2": [
+          "12(3)"
+        ],
+        "7-3-a": [
+          "1(1)"
+        ],
+        "8-1-a": [
+          "47"
+        ],
+        "8-3": [
+          "1"
+        ]
+      },
+      "subsection_readings": {
+        "2-1-a": [
+          {
+            "destination": "2011 Act s 2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(a)",
+            "reading": "amendments"
+          }
+        ],
+        "2-1-b": [
+          {
+            "destination": "2011 Act s 2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(b)",
+            "reading": "amendments"
+          }
+        ],
+        "2-1-c": [
+          {
+            "destination": "2011 Act s 2",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": true,
+            "head": "(2)(c)",
+            "reading": "amendments"
+          }
+        ],
+        "2-3-b": [
+          {
+            "destination": "2011 Act s 13",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": true,
+            "head": "(2)(a)",
+            "reading": "amendments"
+          }
+        ],
+        "6-2": [
+          {
+            "destination": "2011 Act s 11",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(4)",
+            "reading": "amendments"
+          }
+        ],
+        "6-3": [
+          {
+            "destination": "2011 Act s 11",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(5)",
+            "reading": "amendments"
+          }
+        ],
+        "6-4": [
+          {
+            "destination": "2011 Act s 11",
+            "enclosing_full_id_exists": false,
+            "enclosing_number_exists": false,
+            "head": "(8)",
+            "reading": "amendments"
+          }
+        ],
+        "8-1": [
+          {
+            "destination": "8-2",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(2)",
+            "reading": "enclosing"
+          }
+        ],
+        "8-2-b": [
+          {
+            "destination": "8-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ]
+      }
+    },
+    "nia/2025/6": {
+      "counts": {
+        "enclosing": 2,
+        "full_id_found": 2,
+        "full_id_wrong": 0,
+        "number_found": 2,
+        "number_wrong": 0,
+        "section_heads": 3,
+        "subsection_heads": 2,
+        "within_act": 2
+      },
+      "numbered_addresses": 27,
+      "section_heads": {
+        "2-3": [
+          "11(1E)",
+          "1"
+        ],
+        "5": [
+          "1(f)"
+        ]
+      },
+      "subsection_readings": {
+        "2-3": [
+          {
+            "destination": "2-1-a",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)(a)",
+            "reading": "enclosing"
+          }
+        ],
+        "4-2": [
+          {
+            "destination": "4-1",
+            "enclosing_full_id_exists": true,
+            "enclosing_number_exists": true,
+            "head": "(1)",
+            "reading": "enclosing"
+          }
+        ]
+      }
+    }
+  },
+  "decisions_sha256": "83273046a71830a42a3b5579009ee2aa695bc358f203aef03e8c2d81b1af7c4a",
+  "edition": "2025 as enacted, captured 13 December 2026",
+  "key": "Address 10-2 means section 10(2). A section head is unclassified except for the five selected examples. The number test looks only at the first subsection number. The full id test includes any adjacent suffix. Both guess the enclosing section. The Welsh section list is the English list amended by differences.",
+  "limits": "Section heads include other Acts. Subsection readings are editorial. No scope, effect or translation test.",
+  "sources": {
+    "asc/2025": {
+      "file": "asc-2025.atom.gz",
+      "http": 200,
+      "observed": "2026-12-13T03:28:21+00:00",
+      "sha256": "f4f82b3825ea3d918db00fbbc649f19c59f90f989c785da161d25bfe79b1fc30",
+      "url": "https://www.legislation.gov.uk/asc/2025/data.feed?results-count=100"
+    },
+    "asc/2025/1/enacted": {
+      "file": "asc-2025-1-enacted.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:35:14+00:00",
+      "sha256": "e06e304c816787ab8a1375263f324cae86f5c0b9a0f7a65250f488232edaa28d",
+      "title": "Health and Social Care (Wales) Act 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/1/enacted/data.xml"
+    },
+    "asc/2025/1/enacted/welsh": {
+      "file": "asc-2025-1-enacted-welsh.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:35:19+00:00",
+      "sha256": "626cc0faf90a11a6e3dee0d19fdc66e4b593ba11ca813c45136f664269bdf543",
+      "title": "Deddf Iechyd a Gofal Cymdeithasol (Cymru) 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/1/enacted/welsh/data.xml"
+    },
+    "asc/2025/2/enacted": {
+      "file": "asc-2025-2-enacted.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:35:25+00:00",
+      "sha256": "e3b1a0e6f08f2de3dd14467d03e8ea5303b3ed17695a95e3e8e9c4cb0bb7ec2b",
+      "title": "Welsh Language and Education (Wales) Act 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/2/enacted/data.xml"
+    },
+    "asc/2025/2/enacted/welsh": {
+      "file": "asc-2025-2-enacted-welsh.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:35:31+00:00",
+      "sha256": "de10cdeb1871e5a0b504e5544ea8a34e2be7e91ab13a42edc1b0fb7cc4e68ecb",
+      "title": "Deddf y Gymraeg ac Addysg (Cymru) 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/2/enacted/welsh/data.xml"
+    },
+    "asc/2025/3/enacted": {
+      "file": "asc-2025-3-enacted.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:35:36+00:00",
+      "sha256": "901576103126f5db58caf9c3a66e859bc41f5bcb30c2b21b2b043ea962752d40",
+      "title": "Legislation (Procedure, Publication and Repeals) (Wales) Act 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/3/enacted/data.xml"
+    },
+    "asc/2025/3/enacted/welsh": {
+      "file": "asc-2025-3-enacted-welsh.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:35:42+00:00",
+      "sha256": "dee88991f1bb8fd42e0774aeb552f6026b19a11adfc9ae9c6b418db17ffc7454",
+      "title": "Deddf Deddfwriaeth (Gweithdrefn, Cyhoeddi a Diddymiadau) (Cymru) 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/3/enacted/welsh/data.xml"
+    },
+    "asc/2025/4/enacted": {
+      "file": "asc-2025-4-enacted.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:35:49+00:00",
+      "sha256": "c4cf1712d6d34d906a8e33f3cf1860cf71927d4897f575c65cc6aefa85c3a329",
+      "title": "Disused Mine and Quarry Tips (Wales) Act 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/4/enacted/data.xml"
+    },
+    "asc/2025/4/enacted/welsh": {
+      "file": "asc-2025-4-enacted-welsh.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:35:54+00:00",
+      "sha256": "712e19204e1177566fc351904cad23a266e820fcfcc61b688000e2dc8c5ae2a1",
+      "title": "Deddf Tomenni Mwyngloddiau a Chwareli Nas Defnyddir (Cymru) 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/4/enacted/welsh/data.xml"
+    },
+    "asc/2025/5/enacted": {
+      "file": "asc-2025-5-enacted.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:36:00+00:00",
+      "sha256": "24fc2527b13f64c28a4bcb3d56f1fe143d7fab4178b31c05b7bba9a9a6a81a43",
+      "title": "Visitor Accommodation (Register and Levy) Etc. (Wales) Act 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/5/enacted/data.xml"
+    },
+    "asc/2025/5/enacted/welsh": {
+      "file": "asc-2025-5-enacted-welsh.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:36:27+00:00",
+      "sha256": "8d54b346b3a1800716df70bc094502f69ad19222649abd077318827649fa656e",
+      "title": "Deddf Llety Ymwelwyr (Cofrestr ac Ardoll) Etc. (Cymru) 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/5/enacted/welsh/data.xml"
+    },
+    "nia/2025": {
+      "file": "nia-2025.atom.gz",
+      "http": 200,
+      "observed": "2026-12-13T03:28:16+00:00",
+      "sha256": "8a2fbe01a16ea511f7dd6f5de944c8e226435bbeffbada262df2dd86afb4a770",
+      "url": "https://www.legislation.gov.uk/nia/2025/data.feed?results-count=100"
+    },
+    "nia/2025/1/enacted": {
+      "file": "nia-2025-1-enacted.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:34:41+00:00",
+      "sha256": "870955ced377a2db30577d21ddf5be52baa6464993aeba4b348cd9828a4f30dc",
+      "title": "Budget Act (Northern Ireland) 2025",
+      "url": "https://www.legislation.gov.uk/nia/2025/1/enacted/data.xml"
+    },
+    "nia/2025/2/enacted": {
+      "file": "nia-2025-2-enacted.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:34:46+00:00",
+      "sha256": "8337aac22b11cc4ba865b968e4ffd9626ade00f3161ba14819377fecbf8b745c",
+      "title": "Pensions (Extension of Automatic Enrolment) Act (Northern Ireland) 2025",
+      "url": "https://www.legislation.gov.uk/nia/2025/2/enacted/data.xml"
+    },
+    "nia/2025/3/enacted": {
+      "file": "nia-2025-3-enacted.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:34:52+00:00",
+      "sha256": "b54a7493fd8970feca467594d23818fe1d6620cea843f7b78027ce21a0a4f086",
+      "title": "Child Support Enforcement Act (Northern Ireland) 2025",
+      "url": "https://www.legislation.gov.uk/nia/2025/3/enacted/data.xml"
+    },
+    "nia/2025/4/enacted": {
+      "file": "nia-2025-4-enacted.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:34:57+00:00",
+      "sha256": "068f31808644023693e3e027a5bad53226fa034a488c9c85f1a25d96abf67fa1",
+      "title": "Budget (No. 2) Act (Northern Ireland) 2025",
+      "url": "https://www.legislation.gov.uk/nia/2025/4/enacted/data.xml"
+    },
+    "nia/2025/5/enacted": {
+      "file": "nia-2025-5-enacted.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:35:03+00:00",
+      "sha256": "d23b20b72238bade2f60e8f35a58c143e3c0f94339be063aed2e8a32d8de9e6c",
+      "title": "Assembly Members (Independent Remuneration Board) Act (Northern Ireland) 2025",
+      "url": "https://www.legislation.gov.uk/nia/2025/5/enacted/data.xml"
+    },
+    "nia/2025/6/enacted": {
+      "file": "nia-2025-6-enacted.xml.gz",
+      "http": 200,
+      "internal_links": 0,
+      "observed": "2026-12-13T03:35:08+00:00",
+      "sha256": "18baafb372c17d8d04935c904435512fd304f182b8464c2badc32155b697e9dc",
+      "title": "Agriculture Act (Northern Ireland) 2025",
+      "url": "https://www.legislation.gov.uk/nia/2025/6/enacted/data.xml"
+    }
+  },
+  "study": "Which subsection (3)?",
+  "totals": {
+    "asc": {
+      "amendments": 82,
+      "enclosing": 290,
+      "formula_list": 2,
+      "full_id_found": 343,
+      "full_id_wrong": 55,
+      "number_found": 349,
+      "number_wrong": 59,
+      "other_section": 2,
+      "section_heads": 453,
+      "subsection_heads": 374,
+      "within_act": 292
+    },
+    "nia": {
+      "amendments": 8,
+      "enclosing": 23,
+      "full_id_found": 27,
+      "full_id_wrong": 4,
+      "number_found": 29,
+      "number_wrong": 6,
+      "section_heads": 65,
+      "subsection_heads": 31,
+      "within_act": 23
+    }
+  },
+  "unit": "First numeric expression after a named unit in main-body Text. One count per language pair for asc."
+}

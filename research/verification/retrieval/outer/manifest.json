@@ -1,0 +1,267 @@
+{
+  "1.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:05:45+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/2/paragraph/aa/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/2/paragraph/aa/2025-01-01/data.xml",
+    "file": "1.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:05:45+00:00",
+    "sha256": "6ca021cd299f4fed703d1548f47965dcf6d9abd5354803e97c105e1f8ff066e5",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/2/paragraph/aa/2025-01-01/data.xml"
+  },
+  "10.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:06:47+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/5/2/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/5/2/2025-01-01/data.xml",
+    "file": "10.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:06:47+00:00",
+    "sha256": "b16979965033f401c811a7d2e1f10c16719e7a5f16bf17757a141e9c26059033",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/5/2/2025-01-01/data.xml"
+  },
+  "11.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:06:54+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/2/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/2/2025-01-01/data.xml",
+    "file": "11.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:06:54+00:00",
+    "sha256": "100ef6178bbe80808a18872da6ac3150e748151eba2054a3024bee8249baf34d",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/2/2025-01-01/data.xml"
+  },
+  "12.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:07:00+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/2025-01-01/data.xml",
+    "file": "12.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:07:00+00:00",
+    "sha256": "91246f23185148ace586ae5b4c1a3c9af905879e4c9de0edf07b86e3acf493cd",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/2025-01-01/data.xml"
+  },
+  "13.xml": {
+    "chain": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T10:07:06+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/6/2/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/6/2/2025-01-01/data.xml",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T10:07:06+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/6/2/2025-01-01/data.xml"
+  },
+  "14.xml": {
+    "chain": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T10:07:12+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/7/2/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/7/2/2025-01-01/data.xml",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T10:07:12+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/7/2/2025-01-01/data.xml"
+  },
+  "15.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:07:18+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.3/8/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.3/8/2025-01-01/data.xml",
+    "file": "15.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:07:18+00:00",
+    "sha256": "57eba415d685ecc86dad0d7092d3ae54a1189b6fc26f91600dd1b569765419a9",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.3/8/2025-01-01/data.xml"
+  },
+  "16.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:07:23+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.3/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.3/2025-01-01/data.xml",
+    "file": "16.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:07:23+00:00",
+    "sha256": "d7a1faa15d2de9edd07b578c2536ed2bcd8d488f4ed616e5cd1a6cc5b44eacbc",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.3/2025-01-01/data.xml"
+  },
+  "17.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:07:29+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.7/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.7/2025-01-01/data.xml",
+    "file": "17.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:07:29+00:00",
+    "sha256": "f84ab35cc4f2ffcd9af9b76b0404a52211a992963ae9bda722f2702f40317da6",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.7/2025-01-01/data.xml"
+  },
+  "18.xml": {
+    "chain": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T10:07:35+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.7/8/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.7/8/2025-01-01/data.xml",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T10:07:35+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.7/8/2025-01-01/data.xml"
+  },
+  "2.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:05:51+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/2/part/I/crossheading/ground-7b/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/2/part/I/crossheading/ground-7b/2025-01-01/data.xml",
+    "file": "2.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:05:51+00:00",
+    "sha256": "9ab74b721d3aa92279082e0a85fb4548612dd9a943896b62e511d1935d662f81",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/2/part/I/crossheading/ground-7b/2025-01-01/data.xml"
+  },
+  "3.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:05:56+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/2/part/II/crossheading/ground-14/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/2/part/II/crossheading/ground-14/2025-01-01/data.xml",
+    "file": "3.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:05:56+00:00",
+    "sha256": "d250cc8259202ed4f115bcbbb6cf79be8ecd89c13c7827f5b95f6d94b779b1f2",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/2/part/II/crossheading/ground-14/2025-01-01/data.xml"
+  },
+  "4.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:06:04+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/a/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/a/2025-01-01/data.xml",
+    "file": "4.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:06:04+00:00",
+    "sha256": "aaa3b5d7ae75dbe18532e425340321a4c9aa63e37639e7de7c069e091314b0ea",
+    "url": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/a/2025-01-01/data.xml"
+  },
+  "5.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:06:10+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/b/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/b/2025-01-01/data.xml",
+    "file": "5.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:06:10+00:00",
+    "sha256": "d584bd5260bf3be056a58de6442771cfacc588b17545065209d8e82fe82c2c3e",
+    "url": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/b/2025-01-01/data.xml"
+  },
+  "6.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:06:17+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/263/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/263/2025-01-01/data.xml",
+    "file": "6.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:06:17+00:00",
+    "sha256": "8f7bb129d7ae18a00fb3cec090b0b8832e4d6d1b95b2c7a51909170b3eccf636",
+    "url": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/263/2025-01-01/data.xml"
+  },
+  "7.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T10:06:24+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/2025-01-01/data.xml",
+    "file": "7.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:06:24+00:00",
+    "sha256": "ab6233d68dd65c2fcc528cc2a655d143bf28033fcabcc64bd87897ce891f76ed",
+    "url": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/2025-01-01/data.xml"
+  },
+  "8.xml": {
+    "chain": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T10:06:33+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/263/a/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/263/a/2025-01-01/data.xml",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T10:06:33+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/263/a/2025-01-01/data.xml"
+  },
+  "9.xml": {
+    "chain": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T10:06:40+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/263/b/2025-01-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/263/b/2025-01-01/data.xml",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T10:06:40+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/263/b/2025-01-01/data.xml"
+  }
+}

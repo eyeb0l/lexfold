@@ -1,0 +1,87 @@
+{
+  "young": {
+    "title": "Young v Ascend Estates Ltd, FTT BIR/00CN/HTC/2021/0001",
+    "url": "https://assets.publishing.service.gov.uk/media/60474bd78fa8f577bf0744d4/B12_0QY_BIR_00CN_HTC_2021_0001.pdf",
+    "pin": "Reasons 2, 9, 20, 23 and 28–29. Dates, summary wording and result.",
+    "marks": {
+      "1": [
+        "BIR/00CN/HTC/2021/0001"
+      ],
+      "2": [
+        "15th day after"
+      ],
+      "3": [
+        "23rd December 2020 was day one"
+      ],
+      "5": [
+        "6th January 2021"
+      ],
+      "6": [
+        "required to be repaid by Ascend"
+      ]
+    },
+    "sha256": "83d34f0641f0f4147bd456cd3c94fa3230cc5e6fb139c1f1276eb55927e9c746",
+    "pages": 11,
+    "page_text_sha256": {
+      "1": "47768429f3a4891bb71300b20a901ca5cc903cf30734f46a35501e05a592a2dc",
+      "2": "c6fa0a5f5ef68250ed7cfd2fc28953bad562c37e284aee991efdc9ef3f1dc780",
+      "3": "fa976d224263842fff7999d75d087ce2f8e287a651b3de056a040ef6178dc4c8",
+      "5": "ce5149a8158ac0c3c0a0747d45bf327d5d08031f999cbcf03bd84e5e938e05e4",
+      "6": "554afe57c785fc34cfea15fac4d304a036bf52f0e8d8b7d010bf04cc5a3455be"
+    },
+    "extractor": "pypdf 6.4.0",
+    "observed": "2026-12-13T01:49:11+00:00"
+  },
+  "tds": {
+    "title": "TDS Custodial Scheme Rules, first edition, effective 1 April 2016",
+    "url": "https://custodial.tenancydepositscheme.com/public/support/tds-custodial-scheme-rules.pdf",
+    "pin": "Rules 5.13–5.14. A historical example of operating a single deposit account.",
+    "marks": {
+      "1": [
+        "Effective 1 April 2016"
+      ],
+      "9": [
+        "5.13 Only one deposit",
+        "5.14 Each time an instalment is added",
+        "within 30 days of receipt"
+      ]
+    },
+    "sha256": "c2a1984166b2fe423c25544cb475c97ef9ec4673c2c04158612a4aa9a72fff8d",
+    "pages": 23,
+    "page_text_sha256": {
+      "1": "5935bf69e0c40484b5906d68fd278996ed9a0aec50203bc20e78272363cf2278",
+      "9": "2bbcd481b64c16a7b7a4200eaeb13f0841165367eed07624ee9d416f235e1ed7"
+    },
+    "extractor": "pypdf 6.4.0",
+    "observed": "2026-12-13T01:49:12+00:00"
+  },
+  "historic": {
+    "title": "Historic England Annual Report and Accounts 2023–24, HC 197",
+    "url": "https://assets.publishing.service.gov.uk/media/66aa4957fc8e12ac3edb08a0/Historic_England_ARA_2023-24_Web_Accessible.pdf",
+    "pin": "Directors’ Report, printed p 44. Identity of the Commission.",
+    "marks": {
+      "43": [
+        "Historic England is the common name of the Historic Buildings and Monuments Commission for England"
+      ]
+    },
+    "sha256": "f8156d036c62233255d553df4fa7c85bab1f3745a7a776148ea28c8a90b14196",
+    "pages": 124,
+    "page_text_sha256": {
+      "43": "bafd216223dc5042e51354c546bc8d6b6ddd8c3e7c32e583d952906fd16e964f"
+    },
+    "extractor": "pypdf 6.4.0",
+    "observed": "2026-12-13T01:59:50+00:00"
+  },
+  "guidance": {
+    "title": "Tenant Fees Act 2019: statutory guidance for enforcement authorities",
+    "url": "https://www.gov.uk/government/publications/tenant-fees-act-amended-by-the-renters-rights-act-2025/tenant-fees-act-2019-statutory-guidance-for-enforcement-authorities#holding-deposit-to-reserve-a-property",
+    "content_api": "https://www.gov.uk/api/content/government/publications/tenant-fees-act-amended-by-the-renters-rights-act-2025/tenant-fees-act-2019-statutory-guidance-for-enforcement-authorities",
+    "content_id": "87fc618c-14b6-4e1d-a50e-c8c29c095d81",
+    "updated": "2026-11-12T13:57:34+00:00",
+    "pin": "Holding deposit to reserve a property",
+    "marker": "15 days after the landlord or letting agent receives the holding deposit",
+    "body_sha256": "686de8fb606e3f7620fbba332f6bcaefd4406c8047e4e8a932b51cfc6565024f",
+    "section_text_sha256": "118fa26ce3e79ca5b38fce80d7dae0c020ca980d1d27fff85e7a5296b7a74593",
+    "observed": "2026-12-13T01:49:12+00:00"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "ni-part.xml": {
+    "file": "ni-part.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:09:41+00:00",
+    "sha256": "ceb6fa9aab8df9dfc14db979bf74f0ec3a5c7ebd8ff5b34649d06a2fe8c40a7a",
+    "url": "https://www.legislation.gov.uk/nisr/2008/280/schedule/4/part/3/made/data.xml"
+  },
+  "ni-schedule.xml": {
+    "file": "ni-schedule.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:09:47+00:00",
+    "sha256": "1bdc4f24fb57dbaa985fbbb7a32096d6d1e17d0defeb98157e2eadfa4193cab7",
+    "url": "https://www.legislation.gov.uk/nisr/2008/280/schedule/4/made/data.xml"
+  },
+  "uc-paragraph.html": {
+    "file": "uc-paragraph.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:09:53+00:00",
+    "sha256": "c58b523082c7e6562d9684e19688045ab2d785786eeb4ef9e6fb82e3aa72e6a3",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/22/schedule/2/paragraph/4/enacted"
+  }
+}

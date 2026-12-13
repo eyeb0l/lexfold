@@ -1,9 +1,88 @@
+{% from 'icons.html' import icon, symbols %}
 <!doctype html>
 <html lang="en-GB">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{{ description }}"><meta name="theme-color" content="#f7f5ee"><title>{{ title }} · Project Lexfold</title><link rel="stylesheet" href="{{ base }}assets/site.css"><script defer src="{{ base }}assets/site.js"></script></head>
-<body><a class="skip" href="#main">Skip to content</a>
-<div class="folio"><div>Independent legislative research</div><div>Historical edition <b>1 January 2025</b></div></div>
-<header><div class="mast"><a class="brand" href="{{ base }}index.html" aria-label="Project Lexfold home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Lexfold</a><nav aria-label="Publication">{% for label,path in nav %}<a {% if path==current %}aria-current="page"{% endif %} href="{{ base }}{{ path }}">{{ label }}</a>{% endfor %}</nav></div></header>
-<main id="main" tabindex="-1">{{ content|safe }}</main>
-<footer><a class="footbrand" href="{{ base }}index.html">Project Lexfold</a><p>Independent, AI-assisted research on UK legislation. Historical law at 1 January 2025. Draft clauses are proposals.</p><div><a href="{{ base }}method.html">Methodology</a> <a href="{{ base }}review.html">Critical review</a> <a href="{{ base }}downloads.html">Downloads</a></div></footer>
-</body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ description }}">
+  <meta name="theme-color" content="#fafaf6">
+  <title>{{ title }} — Lexfold</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  {% if key == 'fieldwork' %}<link rel="stylesheet" href="assets/field_cases.css">{% endif %}
+  {% if key in ['notices','notices-register'] %}<link rel="stylesheet" href="assets/notices.css">{% endif %}
+  {% if key == 'ranges' %}<link rel="stylesheet" href="assets/ranges.css">{% endif %}
+  {% if key == 'reports' %}<link rel="stylesheet" href="assets/reports.css">{% endif %}
+  {% if key == 'intervals' %}<link rel="stylesheet" href="assets/intervals.css">{% endif %}
+  {% if key == 'van' %}<link rel="stylesheet" href="assets/van.css">{% endif %}
+  {% if key == 'assent' %}<link rel="stylesheet" href="assets/assent.css">{% endif %}
+  {% if key == 'followup' %}<link rel="stylesheet" href="assets/returns.css">{% endif %}
+  {% if key == 'directions' %}<link rel="stylesheet" href="assets/directions.css">{% endif %}
+  {% if key == 'contribution' %}<link rel="stylesheet" href="assets/contribution.css">{% endif %}
+  {% if key in ['opening','readings'] %}<link rel="stylesheet" href="assets/judgment_readings.css">{% endif %}
+  {% if key in ['editions','paragraphs'] %}<link rel="stylesheet" href="assets/paragraphs.css">{% endif %}
+  {% if 'proof_library' in scripts %}<link rel="stylesheet" href="assets/proof_library.css">{% endif %}
+  {% if 'filing' in scripts or 'conversion' in scripts %}<link rel="stylesheet" href="assets/filing.css">{% endif %}
+  {% if 'finance' in scripts %}<link rel="stylesheet" href="assets/finance.css">{% endif %}
+  {% if key in ['acts','addresses'] or key.startswith('act-') %}<link rel="stylesheet" href="assets/statute.css">{% endif %}
+  {% if key in ['codes','allowances','lists','verbs','departure','balance','shared','twin','blocks','safeguards','quotations','annotations','hearing-dates','implementation','pointers','references','authorities','liberty','boundary','histories','decisions','calendar','proofs','rules','versions','comparison','terms','atlas','downloads'] or key.startswith('atlas-') %}<link rel="stylesheet" href="assets/evidence.css">{% endif %}
+  {% for script in scripts %}<script defer src="assets/{{ script }}.js"></script>{% endfor %}
+  <script defer src="assets/lookup.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body class="{{ body_class }}">
+<a class="skip" href="#main">Skip to content</a>
+{{ symbols() }}
+<header class="masthead" id="top">
+  <div class="wrap mast">
+    <a class="brand" href="index.html" aria-label="Lexfold home"><img src="assets/mark.svg" width="40" height="40" alt="">Lexfold</a>
+    <nav id="main-nav" aria-label="Main">
+      {% for label, path in nav %}
+      <a href="{{ path }}.html"{% if current == path %} aria-current="{{ 'page' if key == path else 'location' }}"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </nav>
+    <div class="utility">
+      <a class="search-link" href="search.html" aria-label="Search Lexfold" {% if key == 'search' %}aria-current="page"{% endif %}>{{ icon('search', 19) }} <span>Search</span></a>
+      <button hidden class="menu-toggle" aria-controls="main-nav" aria-expanded="false">{{ icon('menu') }}{{ icon('close') }}<span>Menu</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+{% block main %}{{ content }}{% endblock %}
+</main>
+<footer class="page-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div>
+        <a href="index.html" class="brand"><img src="assets/mark.svg" width="30" height="30" alt="">Lexfold</a>
+        <p>Independent, AI-assisted research on UK legislation. The studies use the law at <strong>1 January 2025</strong> unless a later date is given. This is research, not legal advice.</p>
+      </div>
+      <nav aria-label="About the research">
+        <a href="method.html">How we work</a>
+        <a href="updates.html">Later developments</a>
+        <a href="review.html">Critical review</a>
+        <a href="downloads.html#credits">Credits and reuse</a>
+      </nav>
+      <nav aria-label="Research materials">
+        <a href="proof-library.html">The proof library</a>
+        <a href="downloads.html">Data and downloads</a>
+        <a href="sources.html">Source library</a>
+        <a href="search.html">Search the publication</a>
+      </nav>
+    </div>
+    <div class="colophon"><span>{{ edition }} edition</span><a href="#top">Back to top {{ icon('top',15) }}</a></div>
+  </div>
+</footer>
+{% if key != 'search' %}
+<dialog id="quick-search" aria-labelledby="quick-title">
+  <div class="modal-head"><h2 id="quick-title">Search Lexfold</h2><button type="button" data-close aria-label="Close search">{{ icon('close') }}</button></div>
+  <form action="search.html" method="get" role="search" data-search-form>
+    <label class="search-box">{{ icon('search',23) }}<input type="search" name="q" aria-label="Search all research" placeholder="Try a case, Act or question" autocomplete="off"></label>
+    <p role="status" class="search-status"></p>
+    <div class="results"></div>
+    <button class="more-results" type="submit">Open full search {{ icon('east',18) }}</button>
+  </form>
+</dialog>
+{% endif %}
+</body>
+</html>

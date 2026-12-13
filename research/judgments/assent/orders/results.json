@@ -1,0 +1,5478 @@
+{
+  "summary": {
+    "judgments": 22,
+    "case_ids": 28,
+    "opinions": 52,
+    "panel_places": 116,
+    "memberships": 123,
+    "panel_places_by_id": 150,
+    "proposals": 66,
+    "overlap_judgments": 3,
+    "overlap_judges": 7,
+    "case_groups_with_different_votes": 1,
+    "voting_direction": {
+      "express": 50,
+      "conclusion": 1,
+      "general": 1
+    },
+    "earlier_groups": {
+      "majority": 22,
+      "split": 1,
+      "aligned": 18,
+      "opposed": 11
+    },
+    "unanimous_all_files": 11,
+    "members_beyond_first": 18,
+    "panel_divisions": {
+      "4-1": 5,
+      "5-0": 13,
+      "6-1": 3,
+      "7-0": 2,
+      "3-2": 5
+    },
+    "readings": {
+      "same_result_and_basis": 52,
+      "same_pins": 23,
+      "overlapping_pins": 52,
+      "same_support": 9,
+      "same_both_lists": 5,
+      "pins_in_other_opinions": {
+        "blue": 8,
+        "green": 6
+      }
+    },
+    "issues": 18,
+    "judgments_with_issues": 15,
+    "distinct_paragraphs": 385,
+    "paragraphs_across_editions": 501,
+    "methods": {
+      "all": {
+        "results": {
+          "dismiss": 14,
+          "allow": 13,
+          "part": 1
+        },
+        "unanimous": 15,
+        "unassigned": 0,
+        "changed_majority": 0
+      },
+      "express": {
+        "results": {
+          "dismiss": 14,
+          "allow": 13,
+          "part": 1
+        },
+        "unanimous": 12,
+        "unassigned": 3,
+        "changed_majority": 0
+      },
+      "authors": {
+        "results": {
+          "open": 15,
+          "dismiss": 7,
+          "allow": 6
+        },
+        "unanimous": 0,
+        "unassigned": 63,
+        "changed_majority": 0
+      },
+      "first": {
+        "results": {
+          "dismiss": 14,
+          "allow": 12,
+          "part": 1,
+          "open": 1
+        },
+        "unanimous": 1,
+        "unassigned": 41,
+        "changed_majority": 0
+      }
+    },
+    "press_summaries": {
+      "judgments": 9,
+      "case_ids": 15,
+      "statements": 10,
+      "evidence": {
+        "named judges": 1,
+        "unanimous": 6,
+        "numerical majority": 3
+      },
+      "matching_divisions": 15,
+      "unresolved": []
+    },
+    "remaining_summaries": {
+      "judgments": 13,
+      "case_ids": 13,
+      "statements": 13,
+      "evidence": {
+        "unanimous": 5,
+        "conflicting names": 1,
+        "named judges": 4,
+        "numerical majority": 3
+      },
+      "matching_divisions": 12,
+      "unresolved": [
+        "UKSC/2023/0101"
+      ]
+    }
+  },
+  "judgments": [
+    {
+      "citation": "[2025] UKSC 30",
+      "title": "Shvidler and Dalston Projects",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0045",
+      "panel": [
+        "Lord Reed",
+        "Lord Sales",
+        "Lord Leggatt",
+        "Lady Rose",
+        "Lord Richards"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2024/0045",
+          "name": "Shvidler · designation",
+          "appellant": "Mr Shvidler",
+          "pins": [
+            3,
+            5
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0045",
+          "listing": "https://supremecourt.uk/cases/uksc-2024-0045",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 4,
+            "allow": 1
+          },
+          "tests": {
+            "express": {
+              "dismiss": 4,
+              "allow": 1
+            },
+            "authors": {
+              "open": 2,
+              "dismiss": 2,
+              "allow": 1
+            },
+            "first": {
+              "dismiss": 4,
+              "open": 1
+            }
+          }
+        },
+        {
+          "id": "UKSC/2024/0055",
+          "name": "Dalston Projects · detention of the yacht",
+          "appellant": "Dalston Projects and others",
+          "pins": [
+            4,
+            5
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0055",
+          "listing": "https://supremecourt.uk/cases/uksc-2024-0055",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 5
+          },
+          "tests": {
+            "express": {
+              "dismiss": 5
+            },
+            "authors": {
+              "open": 2,
+              "dismiss": 3
+            },
+            "first": {
+              "dismiss": 4,
+              "open": 1
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Sales",
+            "Lady Rose"
+          ],
+          "votes": [
+            "dismiss",
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            223,
+            224,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244
+          ],
+          "note": "Both measures were proportionate. The challenge to the reasons for detention and the conversion claim also fail. The consequence of an unlawful detention for conversion can wait.",
+          "agree": [
+            "Lord Reed",
+            "Lord Richards"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                242,
+                243,
+                244
+              ],
+              "support": [
+                223,
+                224,
+                241,
+                243,
+                244
+              ]
+            },
+            "green": {
+              "pins": [
+                242,
+                243,
+                244
+              ],
+              "support": [
+                241,
+                243,
+                244
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 244
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Leggatt"
+          ],
+          "votes": [
+            "allow",
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            249,
+            251,
+            253,
+            254,
+            255,
+            256,
+            324
+          ],
+          "note": "Declare the restrictions on Mr Shvidler unlawful. Dismiss the challenge to the detention of the Phi. He expressly disagrees with parts of the reasoning on detention.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                249,
+                253,
+                254
+              ],
+              "there": [
+                243,
+                244
+              ],
+              "reason": "Agrees on a fresh assessment in this Court and on the outcome for detention. Differs on designation."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                253,
+                324
+              ],
+              "support": [
+                253,
+                254,
+                256,
+                286,
+                324
+              ]
+            },
+            "green": {
+              "pins": [
+                253,
+                324
+              ],
+              "support": [
+                249,
+                253,
+                254,
+                255,
+                324
+              ]
+            }
+          },
+          "earlier_group": "split",
+          "first": 245,
+          "last": 324
+        }
+      ],
+      "issues": [
+        {
+          "question": "Would an unlawful detention have amounted to conversion?",
+          "positions": [
+            {
+              "answer": "Left open",
+              "pins": [
+                239,
+                240,
+                241
+              ]
+            },
+            {
+              "answer": "No separate answer",
+              "pins": [
+                253
+              ]
+            }
+          ],
+          "counts": {
+            "Left open": 4,
+            "No separate answer": 1
+          }
+        }
+      ],
+      "comparison": "Both readings split Lord Leggatt’s answer correctly. A single dissent label loses the unanimous result on detention. His agreement on that result does not answer the hypothetical about conversion."
+    },
+    {
+      "citation": "[2024] UKSC 15",
+      "title": "Davies v Bridgend",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0028",
+      "panel": [
+        "Lord Reed",
+        "Lord Lloyd-Jones",
+        "Lord Burrows",
+        "Lord Stephens",
+        "Lady Simler"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2023/0028",
+          "name": "Knotweed and loss of value",
+          "appellant": "Bridgend County Borough Council",
+          "pins": [
+            1,
+            7,
+            8
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0028",
+          "listing": "https://supremecourt.uk/cases/uksc-2023-0028",
+          "result": "allow",
+          "counts": {
+            "allow": 5
+          },
+          "tests": {
+            "express": {
+              "allow": 5
+            },
+            "authors": {
+              "open": 3,
+              "allow": 2
+            },
+            "first": {
+              "allow": 4,
+              "open": 1
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Stephens"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            12,
+            71,
+            72,
+            73,
+            74
+          ],
+          "note": "Remove the £4,900 award. The fall in value preceded the breach and the alternative account of stigma lacked pleading and proof. The continuing nuisance finding went unchallenged.",
+          "agree": [
+            "Lord Reed",
+            "Lord Lloyd-Jones",
+            "Lady Simler"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                7,
+                74
+              ],
+              "support": [
+                12,
+                71,
+                72,
+                73
+              ]
+            },
+            "green": {
+              "pins": [
+                74
+              ],
+              "support": [
+                70,
+                72,
+                73
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 74
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Burrows"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            75,
+            78,
+            85,
+            86,
+            87
+          ],
+          "note": "Agree on no damages. On the damage alleged, the claimant has failed to prove an actionable nuisance because the breach did not cause the loss.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                75,
+                87
+              ],
+              "there": [
+                74
+              ],
+              "reason": "Adopts the judgment and adds his own account of causation."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                87
+              ],
+              "support": [
+                75,
+                78,
+                85,
+                86
+              ]
+            },
+            "green": {
+              "pins": [
+                87
+              ],
+              "support": [
+                75,
+                85,
+                86
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 75,
+          "last": 87
+        }
+      ],
+      "issues": [],
+      "comparison": "Blue notes Lord Burrows’s further conclusion about proof of the tort. Green describes the causation point. Read [12] with [86] before treating the result as an appellate rejection of the unchallenged finding."
+    },
+    {
+      "citation": "[2024] UKSC 28",
+      "title": "Tesco and retained pay",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0133",
+      "panel": [
+        "Lord Reed",
+        "Lord Lloyd-Jones",
+        "Lord Leggatt",
+        "Lord Burrows",
+        "Lady Simler"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2022/0133",
+          "name": "Restoring the injunction",
+          "appellant": "USDAW and others",
+          "pins": [
+            2,
+            3,
+            58
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0133",
+          "listing": "https://supremecourt.uk/cases/uksc-2022-0133",
+          "result": "allow",
+          "counts": {
+            "allow": 5
+          },
+          "tests": {
+            "express": {
+              "allow": 5
+            },
+            "authors": {
+              "allow": 4,
+              "open": 1
+            },
+            "first": {
+              "open": 2,
+              "allow": 3
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Burrows",
+            "Lady Simler"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            48,
+            58,
+            84,
+            85
+          ],
+          "note": "Reinstate Ellenbogen J’s injunction in its original terms. Tesco can still terminate employment for unrelated reasons.",
+          "agree": [
+            "Lord Lloyd-Jones"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                58,
+                84,
+                85
+              ],
+              "support": [
+                48,
+                58,
+                83,
+                84
+              ]
+            },
+            "green": {
+              "pins": [
+                84,
+                85
+              ],
+              "support": [
+                43,
+                45,
+                58,
+                84
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 85
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Leggatt"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            86,
+            136,
+            137
+          ],
+          "note": "Restore the trial judge’s order. An implied term protects retained pay here. Damages would be inadequate.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                86,
+                137
+              ],
+              "there": [
+                84,
+                85
+              ],
+              "reason": "Substantially agrees with the reasoning and expressly restores the order."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                86,
+                137
+              ],
+              "support": [
+                86,
+                136,
+                137
+              ]
+            },
+            "green": {
+              "pins": [
+                86,
+                137
+              ],
+              "support": [
+                86,
+                136,
+                137
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 86,
+          "last": 137
+        },
+        {
+          "order": 3,
+          "authors": [
+            "Lord Reed"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            138,
+            148,
+            149
+          ],
+          "note": "Allow for the joint authors’ reasons. He does not restate the injunction or endorse every wider proposition in Lord Leggatt’s account.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                138
+              ],
+              "there": [
+                85
+              ],
+              "reason": "Adopts reasons including the stated remedy."
+            },
+            {
+              "order": 2,
+              "via": [
+                149
+              ],
+              "there": [
+                110,
+                111,
+                112,
+                113,
+                127
+              ],
+              "reason": "Accepts [110]–[113]. Declines to endorse the general proposition at [127]."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                85,
+                138
+              ],
+              "support": [
+                138,
+                149
+              ]
+            },
+            "green": {
+              "pins": [
+                85,
+                138
+              ],
+              "support": [
+                138,
+                148,
+                149
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 138,
+          "last": 153
+        }
+      ],
+      "issues": [
+        {
+          "question": "Who expressly proposes restoring the order?",
+          "positions": [
+            {
+              "answer": "Express restoration",
+              "pins": [
+                85
+              ]
+            },
+            {
+              "answer": "Express restoration",
+              "pins": [
+                137
+              ]
+            },
+            {
+              "answer": "By agreement",
+              "pins": [
+                138
+              ]
+            }
+          ],
+          "counts": {
+            "By agreement": 1,
+            "Express restoration": 4
+          }
+        }
+      ],
+      "comparison": "Both readers cite [85] alongside [138] for Lord Reed. Paragraph 85 belongs to the joint authors. His own paragraph supplies the agreement."
+    },
+    {
+      "citation": "[2024] UKSC 41",
+      "title": "The union’s right to enforce payroll deductions",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0075",
+      "panel": [
+        "Lord Reed",
+        "Lord Sales",
+        "Lord Burrows",
+        "Lady Rose",
+        "Lady Simler"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2023/0075",
+          "name": "Crane · environment department",
+          "appellant": "Public and Commercial Services Union",
+          "pins": [
+            5,
+            6,
+            78
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0075",
+          "listing": "https://supremecourt.uk/cases/uksc-2023-0075",
+          "result": "allow",
+          "counts": {
+            "allow": 5
+          },
+          "tests": {
+            "express": {
+              "allow": 5
+            },
+            "authors": {
+              "open": 2,
+              "allow": 3
+            },
+            "first": {
+              "allow": 4,
+              "open": 1
+            }
+          }
+        },
+        {
+          "id": "UKSC/2023/0076",
+          "name": "Smith · HMRC",
+          "appellant": "Public and Commercial Services Union",
+          "pins": [
+            5,
+            6,
+            78
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0076",
+          "listing": "https://supremecourt.uk/cases/uksc-2023-0076",
+          "result": "allow",
+          "counts": {
+            "allow": 5
+          },
+          "tests": {
+            "express": {
+              "allow": 5
+            },
+            "authors": {
+              "open": 2,
+              "allow": 3
+            },
+            "first": {
+              "allow": 4,
+              "open": 1
+            }
+          }
+        },
+        {
+          "id": "UKSC/2023/0077",
+          "name": "Cox · Home Office",
+          "appellant": "Public and Commercial Services Union",
+          "pins": [
+            5,
+            6,
+            78
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0077",
+          "listing": "https://supremecourt.uk/cases/uksc-2023-0077",
+          "result": "allow",
+          "counts": {
+            "allow": 5
+          },
+          "tests": {
+            "express": {
+              "allow": 5
+            },
+            "authors": {
+              "open": 2,
+              "allow": 3
+            },
+            "first": {
+              "allow": 4,
+              "open": 1
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Sales",
+            "Lady Rose"
+          ],
+          "votes": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            7,
+            78,
+            119,
+            122,
+            126,
+            127,
+            128
+          ],
+          "note": "Allow the union to enforce the payroll deduction term in all three cases. Invite submissions about how the damages claim should proceed. Permission for a cross-appeal had been refused.",
+          "agree": [
+            "Lord Reed",
+            "Lady Simler"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                78,
+                126,
+                127,
+                128
+              ],
+              "support": [
+                78,
+                122
+              ]
+            },
+            "green": {
+              "pins": [
+                78,
+                126,
+                127,
+                128
+              ],
+              "support": [
+                78,
+                119
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 128
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Burrows"
+          ],
+          "votes": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            129,
+            134,
+            147,
+            153
+          ],
+          "note": "Allow the consolidated appeal. The union can enforce the term. He takes the facts and history from the joint authors and gives his own reasons.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                129
+              ],
+              "there": [
+                5,
+                6,
+                126
+              ],
+              "reason": "Agrees on the result and adopts the background."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                129,
+                147,
+                153
+              ],
+              "support": [
+                129,
+                145,
+                147,
+                153
+              ]
+            },
+            "green": {
+              "pins": [
+                129,
+                153
+              ],
+              "support": [
+                129,
+                147,
+                150,
+                153
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 129,
+          "last": 153
+        }
+      ],
+      "issues": [
+        {
+          "question": "What does each opinion propose about directions for the damages claim?",
+          "positions": [
+            {
+              "answer": "Invite submissions",
+              "pins": [
+                127,
+                128
+              ]
+            },
+            {
+              "answer": "No separate answer",
+              "pins": [
+                129,
+                153
+              ]
+            }
+          ],
+          "counts": {
+            "Invite submissions": 4,
+            "No separate answer": 1
+          }
+        }
+      ],
+      "comparison": "Both readers distinguish success on enforcement from directions about damages. The three earlier actions appear in a different order at [5] from the case numbers. Paragraph 129 links the outcomes."
+    },
+    {
+      "citation": "[2025] UKSC 2",
+      "title": "Royal Bank of Canada",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0101",
+      "panel": [
+        "Lord Lloyd-Jones",
+        "Lord Briggs",
+        "Lord Hamblen",
+        "Lord Leggatt",
+        "Lady Rose"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2023/0101",
+          "name": "Oilfield payments under the UK–Canada treaty",
+          "appellant": "HMRC",
+          "pins": [
+            4,
+            5,
+            6
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0101",
+          "listing": "https://supremecourt.uk/cases/uksc-2023-0101",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 4,
+            "allow": 1
+          },
+          "tests": {
+            "express": {
+              "dismiss": 4,
+              "allow": 1
+            },
+            "authors": {
+              "open": 3,
+              "allow": 1,
+              "dismiss": 1
+            },
+            "first": {
+              "dismiss": 4,
+              "open": 1
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lady Rose"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            99,
+            108,
+            122,
+            123
+          ],
+          "note": "No treaty right to tax the payments on this basis. The agreement conferred no right to work the field and the payments were too remote in any event. The domestic charge would apply if the treaty permitted it.",
+          "agree": [
+            "Lord Lloyd-Jones",
+            "Lord Hamblen",
+            "Lord Leggatt"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                123
+              ],
+              "support": [
+                99,
+                108,
+                122
+              ]
+            },
+            "green": {
+              "pins": [
+                123
+              ],
+              "support": [
+                108,
+                114,
+                122,
+                123
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 123
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Briggs"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            124,
+            142,
+            143,
+            144,
+            145
+          ],
+          "note": "Restore both tribunal decisions. The payments were consideration for a right to work the field. He agrees on domestic taxation.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                124
+              ],
+              "there": [
+                122,
+                123
+              ],
+              "reason": "Adopts the factual account and domestic result. Differs on the treaty."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                145
+              ],
+              "support": [
+                124,
+                142,
+                143,
+                144
+              ]
+            },
+            "green": {
+              "pins": [
+                145
+              ],
+              "support": [
+                124,
+                142,
+                143,
+                144
+              ]
+            }
+          },
+          "earlier_group": "opposed",
+          "first": 124,
+          "last": 145
+        }
+      ],
+      "issues": [
+        {
+          "question": "Assuming treaty permission, would section 1313 tax these payments?",
+          "positions": [
+            {
+              "answer": "Yes",
+              "pins": [
+                122
+              ]
+            },
+            {
+              "answer": "Yes",
+              "pins": [
+                124
+              ]
+            }
+          ],
+          "counts": {
+            "Yes": 5
+          }
+        }
+      ],
+      "comparison": "The readers agree on the split and the common domestic conclusion. The condition in [122] matters. Five judges accepting the domestic charge in principle does not mean HMRC won."
+    },
+    {
+      "citation": "[2024] UKSC 1",
+      "title": "Paul, Polmear and Purchase",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0038",
+      "panel": [
+        "Lord Briggs",
+        "Lord Sales",
+        "Lord Leggatt",
+        "Lord Burrows",
+        "Lady Rose",
+        "Lord Richards",
+        "Lord Carloway"
+      ],
+      "overlap": [
+        "Lord Sales"
+      ],
+      "files": [
+        {
+          "id": "UKSC/2022/0038",
+          "name": "Paul · psychiatric injury",
+          "appellant": "The Paul claimants",
+          "pins": [
+            6,
+            7,
+            9,
+            19,
+            20
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0038",
+          "listing": "https://supremecourt.uk/cases/uksc-2022-0038",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 6,
+            "allow": 1
+          },
+          "tests": {
+            "express": {
+              "dismiss": 6,
+              "allow": 1
+            },
+            "authors": {
+              "open": 3,
+              "dismiss": 3,
+              "allow": 1
+            },
+            "first": {
+              "dismiss": 5,
+              "open": 2
+            }
+          }
+        },
+        {
+          "id": "UKSC/2022/0044",
+          "name": "Polmear · psychiatric injury",
+          "appellant": "The Polmear claimants",
+          "pins": [
+            6,
+            7,
+            12,
+            19,
+            20
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0044",
+          "listing": "https://supremecourt.uk/cases/uksc-2022-0044",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 6,
+            "allow": 1
+          },
+          "tests": {
+            "express": {
+              "dismiss": 6,
+              "allow": 1
+            },
+            "authors": {
+              "open": 3,
+              "dismiss": 3,
+              "allow": 1
+            },
+            "first": {
+              "dismiss": 5,
+              "open": 2
+            }
+          }
+        },
+        {
+          "id": "UKSC/2022/0049",
+          "name": "Purchase · psychiatric injury",
+          "appellant": "Ms Purchase",
+          "pins": [
+            6,
+            7,
+            15,
+            19,
+            20
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0049",
+          "listing": "https://supremecourt.uk/cases/uksc-2022-0049",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 6,
+            "allow": 1
+          },
+          "tests": {
+            "express": {
+              "dismiss": 6,
+              "allow": 1
+            },
+            "authors": {
+              "open": 3,
+              "dismiss": 3,
+              "allow": 1
+            },
+            "first": {
+              "dismiss": 5,
+              "open": 2
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Leggatt",
+            "Lady Rose"
+          ],
+          "votes": [
+            "dismiss",
+            "dismiss",
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            7,
+            8,
+            123,
+            142,
+            143
+          ],
+          "note": "The three claims cannot proceed even on the pleaded facts. It remains open whether an accident in a medical setting could give rise to such a claim.",
+          "agree": [
+            "Lord Briggs",
+            "Lord Sales",
+            "Lord Richards"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                7,
+                8,
+                142,
+                143
+              ],
+              "support": [
+                8,
+                123,
+                142
+              ]
+            },
+            "green": {
+              "pins": [
+                143
+              ],
+              "support": [
+                123,
+                142
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 143
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Burrows"
+          ],
+          "votes": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            151,
+            244,
+            247,
+            248,
+            250,
+            251
+          ],
+          "note": "Let all three claims proceed. The relevant event can be the death itself. He agrees with the criticism of requiring a shocking event, despite rejecting the accident requirement.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                248,
+                250
+              ],
+              "there": [
+                71,
+                78,
+                142
+              ],
+              "reason": "Shares the criticism of a shock requirement and disagrees on the need for an accident."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                151,
+                244,
+                251
+              ],
+              "support": [
+                151,
+                244,
+                247,
+                248,
+                250
+              ]
+            },
+            "green": {
+              "pins": [
+                20,
+                251
+              ],
+              "support": [
+                198,
+                199,
+                247,
+                248,
+                250
+              ]
+            }
+          },
+          "earlier_group": "opposed",
+          "first": 144,
+          "last": 251
+        },
+        {
+          "order": 3,
+          "authors": [
+            "Lord Carloway"
+          ],
+          "votes": [
+            "dismiss",
+            "dismiss",
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            252,
+            253,
+            254,
+            256
+          ],
+          "note": "Adopt the joint judgment on English law. The differences in Scots law would not change the result on these facts.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                252,
+                256
+              ],
+              "there": [
+                142,
+                143
+              ],
+              "reason": "Expressly adopts the English analysis and proposes dismissal."
+            }
+          ],
+          "agree": [
+            "Lord Sales"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                143,
+                256
+              ],
+              "support": [
+                252,
+                253,
+                254,
+                256
+              ]
+            },
+            "green": {
+              "pins": [
+                256
+              ],
+              "support": [
+                252,
+                253,
+                256
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 252,
+          "last": 256
+        }
+      ],
+      "issues": [],
+      "comparison": "Both readings reach the same result for each appeal. Green cites the joint account at [20] with the dissent at [251]. Lord Sales joins two sets of reasons and counts once. The applications concern whether the claims can proceed. The facts were assumed."
+    },
+    {
+      "citation": "[2024] UKSC 36",
+      "title": "SkyKick v Sky",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0181",
+      "panel": [
+        "Lord Reed",
+        "Lord Lloyd-Jones",
+        "Lord Kitchin",
+        "Lord Hamblen",
+        "Lord Burrows"
+      ],
+      "overlap": [
+        "Lord Reed",
+        "Lord Lloyd-Jones",
+        "Lord Kitchin",
+        "Lord Hamblen",
+        "Lord Burrows"
+      ],
+      "files": [
+        {
+          "id": "UKSC/2021/0181",
+          "name": "Bad faith and infringement",
+          "appellant": "SkyKick and another",
+          "pins": [
+            1,
+            2,
+            12
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0181",
+          "listing": "https://supremecourt.uk/cases/uksc-2021-0181",
+          "result": "part",
+          "counts": {
+            "part": 5
+          },
+          "tests": {
+            "express": {
+              "part": 5
+            },
+            "authors": {
+              "part": 2,
+              "open": 3
+            },
+            "first": {
+              "part": 5
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Kitchin"
+          ],
+          "votes": [
+            "part"
+          ],
+          "mode": "express",
+          "pins": [
+            12,
+            381,
+            474,
+            475
+          ],
+          "note": "Restore the trial finding of partial bad faith. Cloud Backup infringed, Cloud Migration was unproved. The Court refused withdrawal after settlement. He invites observations about the final order.",
+          "agree": [
+            "Lord Reed",
+            "Lord Lloyd-Jones",
+            "Lord Hamblen",
+            "Lord Burrows"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                381,
+                474
+              ],
+              "support": [
+                12,
+                475
+              ]
+            },
+            "green": {
+              "pins": [
+                381,
+                474
+              ],
+              "support": [
+                12,
+                475
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 475
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Reed"
+          ],
+          "votes": [
+            "part"
+          ],
+          "mode": "express",
+          "pins": [
+            476,
+            513,
+            514
+          ],
+          "note": "Allow to the extent Lord Kitchin proposes. His separate discussion concerns continuing jurisdiction over EU trade marks.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                476,
+                514
+              ],
+              "there": [
+                474,
+                475
+              ],
+              "reason": "Adopts the conclusions and substantially the reasons, including the precise limit on success."
+            }
+          ],
+          "agree": [
+            "Lord Lloyd-Jones",
+            "Lord Kitchin",
+            "Lord Hamblen",
+            "Lord Burrows"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                474,
+                514
+              ],
+              "support": [
+                476,
+                513,
+                514
+              ]
+            },
+            "green": {
+              "pins": [
+                474,
+                514
+              ],
+              "support": [
+                476,
+                513,
+                514
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 476,
+          "last": 514
+        }
+      ],
+      "issues": [
+        {
+          "question": "Which infringement findings survive?",
+          "positions": [
+            {
+              "answer": "Backup only",
+              "pins": [
+                381,
+                474
+              ]
+            },
+            {
+              "answer": "Backup only",
+              "pins": [
+                514
+              ]
+            }
+          ],
+          "counts": {
+            "Backup only": 5
+          }
+        }
+      ],
+      "comparison": "Both readings identify partial success and point to [474]. Each heading names the whole panel. Count five people once. Lord Reed’s [476] comes after an appendix that itself carries the number 476."
+    },
+    {
+      "citation": "[2026] UKSC 20",
+      "title": "R v McCafferty",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0165",
+      "panel": [
+        "Lord Reed",
+        "Lord Sales",
+        "Lord Leggatt",
+        "Lady Simler",
+        "Lord Doherty"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2025/0165",
+          "name": "No case to answer",
+          "appellant": "Mr McCafferty and five others",
+          "pins": [
+            2,
+            3
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0165",
+          "listing": "https://supremecourt.uk/cases/uksc-2025-0165",
+          "result": "allow",
+          "counts": {
+            "allow": 5
+          },
+          "tests": {
+            "express": {
+              "allow": 4,
+              "open": 1
+            },
+            "authors": {
+              "open": 3,
+              "allow": 2
+            },
+            "first": {
+              "allow": 4,
+              "open": 1
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Leggatt"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            2,
+            57,
+            77,
+            78,
+            79,
+            80
+          ],
+          "note": "Confirm the ruling of no case to answer and order acquittals. The Crown had not sought to amend the sole count at trial. He rejects a route to a fresh trial.",
+          "links": [
+            {
+              "order": 2,
+              "via": [
+                57
+              ],
+              "there": [
+                114,
+                115,
+                116
+              ],
+              "reason": "Expressly rejects the suggested use of a Law Commission opinion under adapted Pepper v Hart conditions."
+            }
+          ],
+          "agree": [
+            "Lord Reed",
+            "Lady Simler",
+            "Lord Doherty"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                77,
+                79,
+                80
+              ],
+              "support": [
+                2,
+                77,
+                78,
+                79
+              ]
+            },
+            "green": {
+              "pins": [
+                77,
+                80
+              ],
+              "support": [
+                2,
+                78,
+                79
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 80
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Sales"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "conclusion",
+          "pins": [
+            81,
+            114,
+            115,
+            116,
+            118,
+            119,
+            122
+          ],
+          "note": "Lord Sales comes to the same conclusion and favours the narrow reading. His conditions for using a report to settle a particular meaning fail here. He gives no separate proposal about a retrial.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                81,
+                122
+              ],
+              "there": [
+                77,
+                80
+              ],
+              "reason": "Announces agreement in conclusion and confirms the reading of the offence."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                80,
+                81,
+                122
+              ],
+              "support": [
+                81,
+                114,
+                116,
+                122
+              ]
+            },
+            "green": {
+              "pins": [
+                80,
+                81
+              ],
+              "support": [
+                81,
+                118,
+                119,
+                122
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 81,
+          "last": 122
+        }
+      ],
+      "issues": [
+        {
+          "question": "Does the opinion reject the Crown’s proposed route to a fresh trial?",
+          "positions": [
+            {
+              "answer": "Rejects it",
+              "pins": [
+                78,
+                79,
+                80
+              ]
+            },
+            {
+              "answer": "No separate answer",
+              "pins": [
+                81,
+                122
+              ]
+            }
+          ],
+          "counts": {
+            "Rejects it": 4,
+            "No separate answer": 1
+          }
+        },
+        {
+          "question": "Could a Law Commission opinion itself supply specific guidance on meaning if adapted Pepper v Hart conditions were met?",
+          "positions": [
+            {
+              "answer": "No",
+              "pins": [
+                57
+              ]
+            },
+            {
+              "answer": "Yes in principle",
+              "pins": [
+                114,
+                115,
+                116
+              ]
+            }
+          ],
+          "counts": {
+            "No": 4,
+            "Yes in principle": 1
+          }
+        }
+      ],
+      "comparison": "Both readers carry the ruling and acquittals from [80] into Lord Sales’s account. His own [81] and [122] support the result. A separate reason for refusing a fresh trial is harder to attribute."
+    },
+    {
+      "citation": "[2024] UKSC 6",
+      "title": "Armstead v RSA",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0100",
+      "panel": [
+        "Lord Briggs",
+        "Lord Leggatt",
+        "Lord Burrows",
+        "Lord Richards",
+        "Lady Simler"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2022/0100",
+          "name": "Hire car charge",
+          "appellant": "Ms Armstead",
+          "pins": [
+            1,
+            2,
+            3
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0100",
+          "listing": "https://supremecourt.uk/cases/uksc-2022-0100",
+          "result": "allow",
+          "counts": {
+            "allow": 5
+          },
+          "tests": {
+            "express": {
+              "allow": 5
+            },
+            "authors": {
+              "allow": 3,
+              "open": 2
+            },
+            "first": {
+              "open": 1,
+              "allow": 4
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Leggatt",
+            "Lord Burrows"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            47,
+            71,
+            74
+          ],
+          "note": "Enter judgment for £1,560. The concession about a reasonable estimate of loss was legally sound. The defendant did not plead or prove that the estimate was unreasonable.",
+          "agree": [
+            "Lord Richards",
+            "Lady Simler"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                74
+              ],
+              "support": [
+                47,
+                74
+              ]
+            },
+            "green": {
+              "pins": [
+                74
+              ],
+              "support": [
+                47,
+                71,
+                74
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 74
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Briggs"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            75,
+            76,
+            77,
+            79
+          ],
+          "note": "Allow the appeal. Rely on the concession without adopting the proposition behind it in the absence of argument.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                75,
+                76
+              ],
+              "there": [
+                47,
+                74
+              ],
+              "reason": "Agrees apart from a reservation on the legal status of the concession."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                74,
+                75
+              ],
+              "support": [
+                75,
+                76,
+                77,
+                79
+              ]
+            },
+            "green": {
+              "pins": [
+                74,
+                75
+              ],
+              "support": [
+                75,
+                76,
+                77,
+                79
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 75,
+          "last": 79
+        }
+      ],
+      "issues": [
+        {
+          "question": "Is the concession endorsed as a rule of law?",
+          "positions": [
+            {
+              "answer": "Yes",
+              "pins": [
+                47
+              ]
+            },
+            {
+              "answer": "Reserved",
+              "pins": [
+                76,
+                77,
+                79
+              ]
+            }
+          ],
+          "counts": {
+            "Reserved": 1,
+            "Yes": 4
+          }
+        }
+      ],
+      "comparison": "Both cite [74] and [75] for Lord Briggs. Only the joint judgment gives the sum. A reservation about endorsing the concession is compatible with recovery in full."
+    },
+    {
+      "citation": "[2026] UKSC 24",
+      "title": "AXA and the group litigation order",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0005",
+      "panel": [
+        "Lord Hodge",
+        "Lord Hamblen",
+        "Lord Leggatt",
+        "Lady Rose",
+        "Lord Richards"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2025/0005",
+          "name": "The effect of the Prudential test case",
+          "appellant": "AXA Insurance UK and AXA Insurance (formerly Guardian Royal Exchange Assurance)",
+          "pins": [
+            6,
+            25,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0005",
+          "listing": "https://supremecourt.uk/cases/uksc-2025-0005",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 5
+          },
+          "tests": {
+            "express": {
+              "dismiss": 5
+            },
+            "authors": {
+              "open": 2,
+              "dismiss": 3
+            },
+            "first": {
+              "dismiss": 4,
+              "open": 1
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lady Rose",
+            "Lord Richards"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            150,
+            151,
+            170,
+            172,
+            173
+          ],
+          "note": "Reject both challenges. Release Guardian Royal Exchange from the set-off ruling. Only AXA Insurance UK still needs the limitation point. No binding start date had been decided.",
+          "agree": [
+            "Lord Hodge",
+            "Lord Hamblen"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                150,
+                170,
+                172,
+                173
+              ],
+              "support": [
+                143,
+                150,
+                151,
+                170,
+                172
+              ]
+            },
+            "green": {
+              "pins": [
+                173
+              ],
+              "support": [
+                150,
+                170,
+                172
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 173
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Leggatt"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            174,
+            212,
+            224,
+            225,
+            230,
+            232
+          ],
+          "note": "Dismiss on both points. A change in the law alone would be insufficient on set-off. No further argument was necessary here. Limitation needs no order releasing an earlier ruling.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                174,
+                212,
+                225,
+                232
+              ],
+              "there": [
+                150,
+                170,
+                173
+              ],
+              "reason": "Agrees on the result and specifically on the absence of a limitation decision."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                174,
+                212,
+                230,
+                232
+              ],
+              "support": [
+                174,
+                205,
+                212,
+                224,
+                225,
+                230
+              ]
+            },
+            "green": {
+              "pins": [
+                174,
+                212,
+                230,
+                232
+              ],
+              "support": [
+                212,
+                224,
+                230,
+                231
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 174,
+          "last": 232
+        }
+      ],
+      "issues": [
+        {
+          "question": "Should the set-off ruling cease to bind Guardian Royal Exchange?",
+          "positions": [
+            {
+              "answer": "Yes",
+              "pins": [
+                150
+              ]
+            },
+            {
+              "answer": "Yes",
+              "pins": [
+                225,
+                230
+              ]
+            }
+          ],
+          "counts": {
+            "Yes": 5
+          }
+        },
+        {
+          "question": "Does limitation also need an order releasing a binding ruling?",
+          "positions": [
+            {
+              "answer": "No",
+              "pins": [
+                151,
+                170,
+                172
+              ]
+            },
+            {
+              "answer": "No",
+              "pins": [
+                212
+              ]
+            }
+          ],
+          "counts": {
+            "No": 5
+          }
+        }
+      ],
+      "comparison": "Blue uses the plural for the joint outcome and Green separates the issues. The joint authors use both singular [6] and plural [173]. Lord Leggatt uses the singular [232]. One case ID covers two claimants. No start date was fixed here."
+    },
+    {
+      "citation": "[2024] UKSC 24",
+      "title": "Lipton v BA Cityflyer",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0098",
+      "panel": [
+        "Lord Lloyd-Jones",
+        "Lord Sales",
+        "Lord Burrows",
+        "Lady Rose",
+        "Lady Simler"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2021/0098",
+          "name": "Compensation for a cancelled flight",
+          "appellant": "BA Cityflyer",
+          "pins": [
+            1,
+            3,
+            4
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0098",
+          "listing": "https://supremecourt.uk/cases/uksc-2021-0098",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 5
+          },
+          "tests": {
+            "express": {
+              "dismiss": 5
+            },
+            "authors": {
+              "dismiss": 4,
+              "open": 1
+            },
+            "first": {
+              "open": 2,
+              "dismiss": 3
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Sales",
+            "Lady Rose"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            82,
+            128,
+            132,
+            165,
+            168,
+            169,
+            173
+          ],
+          "note": "The captain’s illness did not establish extraordinary circumstances. Treat the accrued right as retained EU law. This second point makes no difference to the outcome.",
+          "agree": [
+            "Lady Simler"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                168,
+                169,
+                173
+              ],
+              "support": [
+                82,
+                128,
+                132
+              ]
+            },
+            "green": {
+              "pins": [
+                165,
+                173
+              ],
+              "support": [
+                82,
+                128,
+                165,
+                169
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 173
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Burrows"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            174,
+            175,
+            176,
+            177,
+            178,
+            192
+          ],
+          "note": "Agree on the illness and the source of the right. He adds reasons for treating it as retained EU law.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                174,
+                175
+              ],
+              "there": [
+                128,
+                169,
+                173
+              ],
+              "reason": "Adopts the joint reasons on both grounds."
+            },
+            {
+              "order": 3,
+              "via": [
+                177
+              ],
+              "there": [
+                244
+              ],
+              "reason": "Rejects the suggested survival of a separate body of accrued EU rights."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                174
+              ],
+              "support": [
+                174,
+                175,
+                177,
+                178,
+                192
+              ]
+            },
+            "green": {
+              "pins": [
+                174
+              ],
+              "support": [
+                174,
+                175,
+                177,
+                192
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 174,
+          "last": 192
+        },
+        {
+          "order": 3,
+          "authors": [
+            "Lord Lloyd-Jones"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            193,
+            244,
+            245
+          ],
+          "note": "Reject the same defence but regard the original EU right as preserved by the Interpretation Act. He expressly describes the disagreement as obiter.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                193,
+                245
+              ],
+              "there": [
+                82,
+                128,
+                169,
+                173
+              ],
+              "reason": "Agrees on the failed defence and the significance of the disagreement. Differs on the source of the right."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                193,
+                245
+              ],
+              "support": [
+                193,
+                195,
+                244,
+                245
+              ]
+            },
+            "green": {
+              "pins": [
+                245
+              ],
+              "support": [
+                193,
+                244,
+                245
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 193,
+          "last": 245
+        }
+      ],
+      "issues": [
+        {
+          "question": "Was the accrued right part of retained EU law?",
+          "positions": [
+            {
+              "answer": "Yes",
+              "pins": [
+                128,
+                132
+              ]
+            },
+            {
+              "answer": "Yes",
+              "pins": [
+                175
+              ]
+            },
+            {
+              "answer": "No",
+              "pins": [
+                193,
+                244
+              ]
+            }
+          ],
+          "counts": {
+            "No": 1,
+            "Yes": 4
+          }
+        }
+      ],
+      "comparison": "Both readings distinguish five votes to dismiss from the four judges treating the right as retained EU law. That second count cannot make the point decisive."
+    },
+    {
+      "citation": "[2026] UKSC 5",
+      "title": "CCC and damages for the lost years",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0111",
+      "panel": [
+        "Lord Reed",
+        "Lord Briggs",
+        "Lord Burrows",
+        "Lord Stephens",
+        "Lady Rose"
+      ],
+      "overlap": [
+        "Lord Briggs"
+      ],
+      "files": [
+        {
+          "id": "UKSC/2023/0111",
+          "name": "A child’s earnings after her shortened life expectancy",
+          "appellant": "CCC",
+          "pins": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0111",
+          "listing": "https://supremecourt.uk/cases/uksc-2023-0111",
+          "result": "allow",
+          "counts": {
+            "allow": 4,
+            "dismiss": 1
+          },
+          "tests": {
+            "express": {
+              "allow": 4,
+              "dismiss": 1
+            },
+            "authors": {
+              "allow": 3,
+              "open": 1,
+              "dismiss": 1
+            },
+            "first": {
+              "allow": 2,
+              "open": 3
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Reed"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            57,
+            58,
+            61,
+            62,
+            63,
+            64
+          ],
+          "note": "Overrule Croke on the refusal of lost years damages. Remit for assessment by the trial judge. Difficulty estimating substantial loss cannot justify an age bar.",
+          "agree": [
+            "Lord Briggs"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                64
+              ],
+              "support": [
+                4,
+                57,
+                58,
+                63
+              ]
+            },
+            "green": {
+              "pins": [
+                64
+              ],
+              "support": [
+                61,
+                62,
+                63
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 1,
+          "last": 64
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Burrows"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            65,
+            150,
+            151
+          ],
+          "note": "Overrule Croke and remit. Ask the trial judge both whether to make an award on the facts and how much. He expects an award and hopes a future court will reconsider Pickett.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                65
+              ],
+              "there": [
+                64
+              ],
+              "reason": "Agrees on overruling and remittal. Gives reasons developed independently."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                65,
+                150,
+                151
+              ],
+              "support": [
+                65,
+                150,
+                151
+              ]
+            },
+            "green": {
+              "pins": [
+                65,
+                151
+              ],
+              "support": [
+                65,
+                69,
+                150
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 65,
+          "last": 151
+        },
+        {
+          "order": 3,
+          "authors": [
+            "Lord Stephens"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            152,
+            162,
+            163
+          ],
+          "note": "Remit for assessment. Evidential uncertainty should not drive the figure too low.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                152,
+                163
+              ],
+              "there": [
+                57,
+                64
+              ],
+              "reason": "Adopts Lord Reed’s judgment and stresses the duty to assess."
+            }
+          ],
+          "agree": [
+            "Lord Briggs"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                163
+              ],
+              "support": [
+                152,
+                160,
+                162
+              ]
+            },
+            "green": {
+              "pins": [
+                163
+              ],
+              "support": [
+                152,
+                162
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 152,
+          "last": 163
+        },
+        {
+          "order": 4,
+          "authors": [
+            "Lady Rose"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            164,
+            193,
+            199,
+            204,
+            205
+          ],
+          "note": "Confine the claimant’s lost earnings damages to her expected lifetime. Her conclusion extends at least to cases without evidence of individual earning capacity or characteristics.",
+          "links": [
+            {
+              "order": 2,
+              "via": [
+                193
+              ],
+              "there": [
+                119,
+                150
+              ],
+              "reason": "Disputes the usefulness of the tables where evidence of earning prospects is missing."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                204,
+                205
+              ],
+              "support": [
+                164,
+                165,
+                204,
+                205
+              ]
+            },
+            "green": {
+              "pins": [
+                204,
+                205
+              ],
+              "support": [
+                164,
+                204,
+                205
+              ]
+            }
+          },
+          "earlier_group": "opposed",
+          "first": 164,
+          "last": 205
+        }
+      ],
+      "issues": [
+        {
+          "question": "How is the proposed disposal framed?",
+          "positions": [
+            {
+              "answer": "Assess damages",
+              "pins": [
+                64
+              ]
+            },
+            {
+              "answer": "Decide whether and how much",
+              "pins": [
+                151
+              ]
+            },
+            {
+              "answer": "Assess damages",
+              "pins": [
+                163
+              ]
+            },
+            {
+              "answer": "Dismiss",
+              "pins": [
+                205
+              ]
+            }
+          ],
+          "counts": {
+            "Assess damages": 3,
+            "Decide whether and how much": 1,
+            "Dismiss": 1
+          }
+        }
+      ],
+      "comparison": "Both readings preserve the wording of Lord Burrows’s remittal. Lord Briggs joins Lord Reed and Lord Stephens. Four favour remittal. The difference in wording does not establish a dispute over whether a nil award was legally possible."
+    },
+    {
+      "citation": "[2025] UKSC 15",
+      "title": "Abbasi and Haastrup",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0052",
+      "panel": [
+        "Lord Reed",
+        "Lord Hodge",
+        "Lord Briggs",
+        "Lord Sales",
+        "Lord Stephens"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2023/0052",
+          "name": "Abbasi · clinicians’ identities",
+          "appellant": "Newcastle upon Tyne Hospitals NHS Foundation Trust",
+          "pins": [
+            5,
+            6,
+            10,
+            37
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0052",
+          "listing": "https://supremecourt.uk/cases/uksc-2023-0052",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 5
+          },
+          "tests": {
+            "express": {
+              "dismiss": 4,
+              "open": 1
+            },
+            "authors": {
+              "dismiss": 3,
+              "open": 2
+            },
+            "first": {
+              "dismiss": 4,
+              "open": 1
+            }
+          }
+        },
+        {
+          "id": "UKSC/2023/0053",
+          "name": "Haastrup · clinicians’ identities",
+          "appellant": "King’s College Hospital NHS Foundation Trust",
+          "pins": [
+            5,
+            6,
+            14,
+            15,
+            37
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0053",
+          "listing": "https://supremecourt.uk/cases/uksc-2023-0053",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 5
+          },
+          "tests": {
+            "express": {
+              "dismiss": 4,
+              "open": 1
+            },
+            "authors": {
+              "dismiss": 3,
+              "open": 2
+            },
+            "first": {
+              "dismiss": 4,
+              "open": 1
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Reed",
+            "Lord Briggs"
+          ],
+          "votes": [
+            "dismiss",
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            98,
+            152,
+            154,
+            180,
+            181,
+            182
+          ],
+          "note": "Uphold discharge of both injunctions on different reasoning. The original grants were proper. At the later stage the clinicians were not asserting their own rights and the evidence did not establish a continuing threat.",
+          "agree": [
+            "Lord Hodge",
+            "Lord Stephens"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                6,
+                37,
+                154,
+                182
+              ],
+              "support": [
+                152,
+                154,
+                180,
+                181,
+                182
+              ]
+            },
+            "green": {
+              "pins": [
+                6,
+                37,
+                182
+              ],
+              "support": [
+                180,
+                181,
+                182
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 182
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Sales"
+          ],
+          "votes": [
+            "dismiss",
+            "dismiss"
+          ],
+          "mode": "general",
+          "pins": [
+            183,
+            184,
+            201,
+            202,
+            203
+          ],
+          "note": "Generally agree. He favours standing for the trusts at the outset. Ordinarily clinicians should act for themselves after a suitable cooling-off period. He states no separate order.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                183,
+                184,
+                203
+              ],
+              "there": [
+                98,
+                182
+              ],
+              "reason": "General agreement, with additional reasons directed at the initial phase."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                6,
+                182,
+                183,
+                184,
+                202
+              ],
+              "support": [
+                183,
+                184,
+                201,
+                202,
+                203
+              ]
+            },
+            "green": {
+              "pins": [
+                37,
+                182,
+                183,
+                184
+              ],
+              "support": [
+                183,
+                184,
+                201,
+                202,
+                203
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 183,
+          "last": 203
+        }
+      ],
+      "issues": [],
+      "comparison": "Both readers take general agreement to include dismissal. Paragraphs 183–184 distinguish present discharge from initial protection. The stricter count leaves one response open in each case."
+    },
+    {
+      "citation": "[2025] UKSC 21",
+      "title": "URS v BDW",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0110",
+      "panel": [
+        "Lord Lloyd-Jones",
+        "Lord Briggs",
+        "Lord Sales",
+        "Lord Hamblen",
+        "Lord Leggatt",
+        "Lord Burrows",
+        "Lord Richards"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2023/0110",
+          "name": "Recovery of repair costs",
+          "appellant": "URS Corporation",
+          "pins": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0110",
+          "listing": "https://supremecourt.uk/cases/uksc-2023-0110",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 7
+          },
+          "tests": {
+            "express": {
+              "dismiss": 7
+            },
+            "authors": {
+              "open": 4,
+              "dismiss": 3
+            },
+            "first": {
+              "dismiss": 6,
+              "open": 1
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Hamblen",
+            "Lord Burrows"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            162,
+            163,
+            164
+          ],
+          "note": "Reject all four grounds. The claims can proceed. Questions about the reasonableness of the repairs remain for trial. The work could count as compensation in kind for contribution.",
+          "links": [
+            {
+              "order": 2,
+              "via": [
+                162
+              ],
+              "there": [
+                209,
+                266
+              ],
+              "reason": "Adopt Lord Leggatt’s analysis of contribution in [209]–[266]."
+            }
+          ],
+          "agree": [
+            "Lord Lloyd-Jones",
+            "Lord Briggs",
+            "Lord Sales",
+            "Lord Richards"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                11,
+                12,
+                14,
+                162,
+                163,
+                164
+              ],
+              "support": [
+                162,
+                163
+              ]
+            },
+            "green": {
+              "pins": [
+                163,
+                164
+              ],
+              "support": [
+                162,
+                163
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 164
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Leggatt"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            171,
+            266,
+            304,
+            305
+          ],
+          "note": "Agree on the first three conclusions. A contribution claim here needs no previous judgment, settlement or demand. The time extension leaves causation, mitigation and remoteness for earlier works to be decided.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                171
+              ],
+              "there": [
+                163
+              ],
+              "reason": "Agrees on the first three conclusions and gives reasons on the fourth."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                171,
+                266,
+                304,
+                305
+              ],
+              "support": [
+                171,
+                266,
+                303,
+                304
+              ]
+            },
+            "green": {
+              "pins": [
+                171,
+                266,
+                305
+              ],
+              "support": [
+                171,
+                266,
+                304
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 165,
+          "last": 305
+        }
+      ],
+      "issues": [
+        {
+          "question": "Do the reasons permit this contribution claim without a prior demand, judgment or settlement?",
+          "positions": [
+            {
+              "answer": "Yes",
+              "pins": [
+                162,
+                163
+              ]
+            },
+            {
+              "answer": "Yes",
+              "pins": [
+                171,
+                266
+              ]
+            }
+          ],
+          "counts": {
+            "Yes": 7
+          }
+        }
+      ],
+      "comparison": "Both readings trace the fourth ground to Lord Leggatt. His single-author heading gives a misleading count for the contribution analysis if the joint authors’ express adoption at [162] is missed."
+    },
+    {
+      "citation": "[2024] UKSC 20",
+      "title": "Finch v Surrey County Council",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0064",
+      "panel": [
+        "Lord Kitchin",
+        "Lord Sales",
+        "Lord Leggatt",
+        "Lady Rose",
+        "Lord Richards"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2022/0064",
+          "name": "Assessment of oil combustion emissions",
+          "appellant": "Ms Finch on behalf of the Weald Action Group",
+          "pins": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0064",
+          "listing": "https://supremecourt.uk/cases/uksc-2022-0064",
+          "result": "allow",
+          "counts": {
+            "allow": 3,
+            "dismiss": 2
+          },
+          "tests": {
+            "express": {
+              "allow": 3,
+              "dismiss": 2
+            },
+            "authors": {
+              "open": 3,
+              "dismiss": 1,
+              "allow": 1
+            },
+            "first": {
+              "allow": 3,
+              "open": 2
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Leggatt"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            3,
+            7,
+            174
+          ],
+          "note": "The grant of permission was unlawful. The assessment omitted the effects of burning the oil and the reasons for omission were flawed. The assessment duty does not dictate whether consent ultimately follows.",
+          "agree": [
+            "Lord Kitchin",
+            "Lady Rose"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                174
+              ],
+              "support": [
+                62,
+                150,
+                152,
+                174
+              ]
+            },
+            "green": {
+              "pins": [
+                174
+              ],
+              "support": [
+                3,
+                174
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 174
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Sales"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            327,
+            328,
+            329,
+            330,
+            331
+          ],
+          "note": "Uphold the council’s approach. In his view it would have erred in law by treating the combustion emissions as indirect effects requiring assessment. He also rejects the national policy objection.",
+          "agree": [
+            "Lord Richards"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                329,
+                330,
+                331
+              ],
+              "support": [
+                328,
+                329,
+                330,
+                331,
+                332
+              ]
+            },
+            "green": {
+              "pins": [
+                331
+              ],
+              "support": [
+                327,
+                331,
+                332
+              ]
+            }
+          },
+          "earlier_group": "opposed",
+          "first": 175,
+          "last": 333
+        }
+      ],
+      "issues": [
+        {
+          "question": "How does each side treat the scope of this assessment?",
+          "positions": [
+            {
+              "answer": "Omission was unlawful",
+              "pins": [
+                7,
+                174
+              ]
+            },
+            {
+              "answer": "Treating inclusion as required would be unlawful",
+              "pins": [
+                327,
+                329
+              ]
+            }
+          ],
+          "counts": {
+            "Omission was unlawful": 3,
+            "Treating inclusion as required would be unlawful": 2
+          }
+        }
+      ],
+      "comparison": "Blue records the rejection of a duty to assess and the consistency point. Green adds the stronger conclusion at [327]. For Lord Sales, inclusion as a legally required indirect effect would itself have been wrong."
+    },
+    {
+      "citation": "[2024] UKSC 19",
+      "title": "George v Cannell",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0147",
+      "panel": [
+        "Lord Hodge",
+        "Lord Hamblen",
+        "Lord Leggatt",
+        "Lord Burrows",
+        "Lord Richards"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2022/0147",
+          "name": "Liability and damages for malicious falsehood",
+          "appellant": "Ms Cannell and LCA Jobs",
+          "pins": [
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0147",
+          "listing": "https://supremecourt.uk/cases/uksc-2022-0147",
+          "result": "allow",
+          "counts": {
+            "allow": 3,
+            "dismiss": 2
+          },
+          "tests": {
+            "express": {
+              "allow": 3,
+              "dismiss": 2
+            },
+            "authors": {
+              "open": 2,
+              "dismiss": 2,
+              "allow": 1
+            },
+            "first": {
+              "allow": 3,
+              "open": 2
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Leggatt"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            17,
+            82,
+            84,
+            108,
+            109,
+            111,
+            119,
+            120
+          ],
+          "note": "Leave judgment for Ms George in place but set aside the assessment of damages for injured feelings. Give her £5 nominal damages. Her distress would have to result from financial harm.",
+          "links": [
+            {
+              "order": 2,
+              "via": [
+                82,
+                109
+              ],
+              "there": [
+                234,
+                237
+              ],
+              "reason": "Shares the test for likely financial loss. Disagrees about compensation for distress."
+            }
+          ],
+          "agree": [
+            "Lord Hodge",
+            "Lord Richards"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                17,
+                84,
+                120
+              ],
+              "support": [
+                17,
+                82,
+                84,
+                108,
+                109,
+                113,
+                119
+              ]
+            },
+            "green": {
+              "pins": [
+                17,
+                120
+              ],
+              "support": [
+                51,
+                82,
+                84,
+                109,
+                112,
+                119
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 120
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Hamblen",
+            "Lord Burrows"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            135,
+            235,
+            236,
+            237,
+            238
+          ],
+          "note": "Retain liability and the remittal to assess compensation for proved distress. A financial loss causing the distress is unnecessary on this reading.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                236
+              ],
+              "there": [
+                108,
+                109
+              ],
+              "reason": "Reject the proposed restriction on damages."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                135,
+                237,
+                238
+              ],
+              "support": [
+                236,
+                237
+              ]
+            },
+            "green": {
+              "pins": [
+                235,
+                238
+              ],
+              "support": [
+                235,
+                236,
+                237
+              ]
+            }
+          },
+          "earlier_group": "opposed",
+          "first": 121,
+          "last": 238
+        }
+      ],
+      "issues": [
+        {
+          "question": "Should Ms George keep a judgment in her favour?",
+          "positions": [
+            {
+              "answer": "Yes",
+              "pins": [
+                84,
+                120
+              ]
+            },
+            {
+              "answer": "Yes",
+              "pins": [
+                235,
+                237,
+                238
+              ]
+            }
+          ],
+          "counts": {
+            "Yes": 5
+          }
+        },
+        {
+          "question": "Should damages for injured feelings be assessed?",
+          "positions": [
+            {
+              "answer": "No",
+              "pins": [
+                108,
+                120
+              ]
+            },
+            {
+              "answer": "Yes",
+              "pins": [
+                235,
+                238
+              ]
+            }
+          ],
+          "counts": {
+            "No": 3,
+            "Yes": 2
+          }
+        }
+      ],
+      "comparison": "Both readers call the lead result ‘allow’. The defendants’ first request at [17] fails before all five judges. The majority grants their alternative request. The minority would send the amount back for assessment."
+    },
+    {
+      "citation": "[2026] UKSC 25",
+      "title": "Bahrain v Shehabi",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0152",
+      "panel": [
+        "Lord Lloyd-Jones",
+        "Lord Hamblen",
+        "Lord Leggatt",
+        "Lord Burrows",
+        "Lady Simler"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2024/0152",
+          "name": "State immunity and alleged remote interference",
+          "appellant": "The Kingdom of Bahrain",
+          "pins": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0152",
+          "listing": "https://supremecourt.uk/cases/uksc-2024-0152",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 3,
+            "allow": 2
+          },
+          "tests": {
+            "express": {
+              "dismiss": 3,
+              "allow": 2
+            },
+            "authors": {
+              "dismiss": 3,
+              "allow": 2
+            },
+            "first": {
+              "dismiss": 3,
+              "open": 2
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Lloyd-Jones",
+            "Lord Hamblen",
+            "Lady Simler"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            131,
+            147,
+            148
+          ],
+          "note": "The pleaded case falls within the exception to immunity. The claim can proceed. There is no need to decide the alternative argument under article 6.",
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                147,
+                148
+              ],
+              "support": [
+                131,
+                147,
+                148
+              ]
+            },
+            "green": {
+              "pins": [
+                147,
+                148
+              ],
+              "support": [
+                147,
+                148
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 148
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Leggatt"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            151,
+            153,
+            154,
+            317,
+            323
+          ],
+          "note": "Uphold immunity. In his view the agent must have been present in the UK. He would reject the alternative argument about access to a court.",
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                154,
+                317,
+                323
+              ],
+              "support": [
+                151,
+                153,
+                154,
+                317,
+                323
+              ]
+            },
+            "green": {
+              "pins": [
+                154,
+                317
+              ],
+              "support": [
+                154,
+                158,
+                317,
+                323
+              ]
+            }
+          },
+          "earlier_group": "opposed",
+          "first": 149,
+          "last": 323
+        },
+        {
+          "order": 3,
+          "authors": [
+            "Lord Burrows"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            324,
+            352,
+            358,
+            359
+          ],
+          "note": "Uphold immunity and reject the article 6 argument. He considers removal of the presence requirement a matter for Parliament.",
+          "links": [
+            {
+              "order": 2,
+              "via": [
+                324,
+                352
+              ],
+              "there": [
+                154,
+                317
+              ],
+              "reason": "Adopts the essential reasoning, including the response on article 6."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                324,
+                352,
+                359
+              ],
+              "support": [
+                324,
+                351,
+                352,
+                358
+              ]
+            },
+            "green": {
+              "pins": [
+                324,
+                359
+              ],
+              "support": [
+                324,
+                352,
+                358
+              ]
+            }
+          },
+          "earlier_group": "opposed",
+          "first": 324,
+          "last": 359
+        }
+      ],
+      "issues": [
+        {
+          "question": "Does article 6 require the alternative result sought by the respondents?",
+          "positions": [
+            {
+              "answer": "Left open",
+              "pins": [
+                148
+              ]
+            },
+            {
+              "answer": "No",
+              "pins": [
+                317
+              ]
+            },
+            {
+              "answer": "No",
+              "pins": [
+                352
+              ]
+            }
+          ],
+          "counts": {
+            "Left open": 3,
+            "No": 2
+          }
+        }
+      ],
+      "comparison": "Both readings record the alternatives. Two judges expressly reject the article 6 argument. No judge in the majority needs to decide it."
+    },
+    {
+      "citation": "[2025] UKSC 28",
+      "title": "Stevens and Hotel Portfolio II",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0142",
+      "panel": [
+        "Lord Reed",
+        "Lord Briggs",
+        "Lord Hamblen",
+        "Lord Burrows",
+        "Lord Richards"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2023/0142",
+          "name": "Compensation for dissipated profits",
+          "appellant": "Hotel Portfolio II UK and its liquidator",
+          "pins": [
+            5,
+            6,
+            7,
+            18,
+            19
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0142",
+          "listing": "https://supremecourt.uk/cases/uksc-2023-0142",
+          "result": "allow",
+          "counts": {
+            "allow": 4,
+            "dismiss": 1
+          },
+          "tests": {
+            "express": {
+              "allow": 4,
+              "dismiss": 1
+            },
+            "authors": {
+              "open": 3,
+              "allow": 1,
+              "dismiss": 1
+            },
+            "first": {
+              "allow": 4,
+              "open": 1
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Briggs"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            18,
+            19,
+            20,
+            97,
+            99,
+            100,
+            101
+          ],
+          "note": "Restore the compensation order against Mr Stevens for assisting the dissipation. His separate account of his own profits lies outside this appeal. No issue about election between remedies arises.",
+          "agree": [
+            "Lord Reed",
+            "Lord Hamblen",
+            "Lord Richards"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                5,
+                100,
+                101
+              ],
+              "support": [
+                18,
+                20,
+                100
+              ]
+            },
+            "green": {
+              "pins": [
+                19,
+                101
+              ],
+              "support": [
+                20,
+                97,
+                99,
+                100
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 101
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Burrows"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            137,
+            138,
+            139,
+            140
+          ],
+          "note": "Leave the compensation order reversed. He sees no overall loss from one scheme. Mr Stevens remains accountable for his own profits.",
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                137,
+                139,
+                140
+              ],
+              "support": [
+                107,
+                137,
+                138,
+                139
+              ]
+            },
+            "green": {
+              "pins": [
+                139,
+                140
+              ],
+              "support": [
+                137,
+                138,
+                139
+              ]
+            }
+          },
+          "earlier_group": "opposed",
+          "first": 102,
+          "last": 140
+        }
+      ],
+      "issues": [],
+      "comparison": "Blue highlights the limits of the appeal. Green emphasises the absence of any election issue. Both point to restoration of compensation. The separate account would survive either outcome."
+    },
+    {
+      "citation": "[2025] UKSC 10",
+      "title": "Rukhadze and the account of profits",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0062",
+      "panel": [
+        "Lord Reed",
+        "Lord Hodge",
+        "Lord Briggs",
+        "Lord Leggatt",
+        "Lord Burrows",
+        "Lady Rose",
+        "Lord Richards"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2023/0062",
+          "name": "The account following a breach of fiduciary duty",
+          "appellant": "Mr Rukhadze and others",
+          "pins": [
+            1,
+            57,
+            241,
+            242,
+            296
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0062",
+          "listing": "https://supremecourt.uk/cases/uksc-2023-0062",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 7
+          },
+          "tests": {
+            "express": {
+              "dismiss": 7
+            },
+            "authors": {
+              "open": 3,
+              "dismiss": 4
+            },
+            "first": {
+              "dismiss": 4,
+              "open": 3
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Briggs"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            47,
+            48,
+            57,
+            75,
+            76
+          ],
+          "note": "Retain the account. He favours enforcing a duty and says the appellants also fail on Lord Burrows’s remedial analysis. Permission to challenge the allowance had been refused.",
+          "links": [
+            {
+              "order": 3,
+              "via": [
+                48
+              ],
+              "there": [
+                242,
+                287,
+                288
+              ],
+              "reason": "Accepts the outcome of the alternative analysis without adopting its premise."
+            }
+          ],
+          "agree": [
+            "Lord Reed",
+            "Lord Hodge",
+            "Lord Richards"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                57,
+                75,
+                76
+              ],
+              "support": [
+                48,
+                57,
+                75
+              ]
+            },
+            "green": {
+              "pins": [
+                57,
+                75,
+                76
+              ],
+              "support": [
+                2,
+                57,
+                75
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 76
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Leggatt"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            77,
+            146,
+            172,
+            209,
+            238
+          ],
+          "note": "Keep the account on a different analysis. Misuse of the opportunity supplies causation. Hypothetical consent cannot excuse the breach.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                77
+              ],
+              "there": [
+                75,
+                76
+              ],
+              "reason": "Joins the result and the refusal to change the law."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                77,
+                238
+              ],
+              "support": [
+                77,
+                238
+              ]
+            },
+            "green": {
+              "pins": [
+                77,
+                238
+              ],
+              "support": [
+                77,
+                172,
+                238
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 77,
+          "last": 238
+        },
+        {
+          "order": 3,
+          "authors": [
+            "Lord Burrows"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            242,
+            287,
+            288,
+            296,
+            300,
+            301
+          ],
+          "note": "Leave the authorities standing. He sees a remedy for a wrong and rejects the proposed hypothetical defence. The 25% allowance is outside the appeal.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                242
+              ],
+              "there": [
+                47,
+                75,
+                76
+              ],
+              "reason": "Agrees on dismissal and the authorities, differs on the nature of the account."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                242,
+                296,
+                301
+              ],
+              "support": [
+                242,
+                261,
+                287,
+                288,
+                300
+              ]
+            },
+            "green": {
+              "pins": [
+                242,
+                296,
+                301
+              ],
+              "support": [
+                242,
+                287,
+                300
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 239,
+          "last": 301
+        },
+        {
+          "order": 4,
+          "authors": [
+            "Lady Rose"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            302,
+            303,
+            305,
+            307,
+            335
+          ],
+          "note": "Dismiss for other reasons. She leaves the duty or remedy question aside and identifies common ground on the existing law. Any necessary updating is a matter for Parliament.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                302,
+                303
+              ],
+              "there": [
+                47,
+                76
+              ],
+              "reason": "Gives distinct reasons from all three other writers."
+            },
+            {
+              "order": 2,
+              "via": [
+                302
+              ],
+              "there": [
+                77,
+                238
+              ],
+              "reason": "Joins dismissal on different grounds."
+            },
+            {
+              "order": 3,
+              "via": [
+                302
+              ],
+              "there": [
+                242,
+                301
+              ],
+              "reason": "Joins dismissal on different grounds."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                302,
+                303,
+                335
+              ],
+              "support": [
+                302,
+                303,
+                325,
+                326,
+                333,
+                335
+              ]
+            },
+            "green": {
+              "pins": [
+                302
+              ],
+              "support": [
+                302,
+                303,
+                329,
+                335
+              ]
+            }
+          },
+          "earlier_group": "aligned",
+          "first": 302,
+          "last": 335
+        }
+      ],
+      "issues": [],
+      "comparison": "Both readers separate the result from its legal basis. Blue expressly flags Lord Briggs’s alternative at [48]. The earlier cross-appeal at [241] was below. Refusal of permission here at [296] prevents counting a second Supreme Court decision."
+    },
+    {
+      "citation": "[2024] UKSC 3",
+      "title": "Potanina v Potanin",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0130",
+      "panel": [
+        "Lord Lloyd-Jones",
+        "Lord Briggs",
+        "Lord Leggatt",
+        "Lord Stephens",
+        "Lady Rose"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2021/0130",
+          "name": "Leave to seek financial relief",
+          "appellant": "Mr Potanin",
+          "pins": [
+            3,
+            4,
+            98,
+            99
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0130",
+          "listing": "https://supremecourt.uk/cases/uksc-2021-0130",
+          "result": "allow",
+          "counts": {
+            "allow": 3,
+            "dismiss": 2
+          },
+          "tests": {
+            "express": {
+              "allow": 3,
+              "dismiss": 2
+            },
+            "authors": {
+              "open": 3,
+              "dismiss": 1,
+              "allow": 1
+            },
+            "first": {
+              "allow": 3,
+              "open": 2
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Leggatt"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            98,
+            99,
+            104,
+            105,
+            106,
+            107,
+            108
+          ],
+          "note": "Remit grounds 12 and 13 of the wife’s earlier appeal to the Court of Appeal. The without-notice grant required fresh consideration after hearing both sides. The merits of financial relief remain open.",
+          "agree": [
+            "Lord Lloyd-Jones",
+            "Lady Rose"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                99,
+                105,
+                108
+              ],
+              "support": [
+                98,
+                99,
+                104,
+                105,
+                106,
+                107
+              ]
+            },
+            "green": {
+              "pins": [
+                99,
+                108
+              ],
+              "support": [
+                98,
+                99,
+                104,
+                105,
+                106,
+                107
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 108
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Briggs"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            109,
+            110,
+            111,
+            121,
+            142,
+            143,
+            144
+          ],
+          "note": "Preserve the stricter approach to setting aside leave. Leave possible reform to the Family Procedure Rule Committee.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                109,
+                110,
+                144
+              ],
+              "there": [
+                98,
+                108
+              ],
+              "reason": "Accepts the threshold for obtaining leave and differs on setting it aside."
+            }
+          ],
+          "agree": [
+            "Lord Stephens"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                106,
+                144
+              ],
+              "support": [
+                109,
+                110,
+                111,
+                142,
+                143
+              ]
+            },
+            "green": {
+              "pins": [
+                144
+              ],
+              "support": [
+                109,
+                110,
+                143,
+                144
+              ]
+            }
+          },
+          "earlier_group": "opposed",
+          "first": 109,
+          "last": 144
+        }
+      ],
+      "issues": [],
+      "comparison": "Blue cites [106] to explain what dismissal would preserve. That is Lord Leggatt’s account of the Court of Appeal decision. Lord Briggs states his own proposal at [144]. Neither reading turns the remittal into an award."
+    },
+    {
+      "citation": "[2026] UKSC 6",
+      "title": "THG v Zedra",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0047",
+      "panel": [
+        "Lord Hodge",
+        "Lord Lloyd-Jones",
+        "Lord Briggs",
+        "Lord Burrows",
+        "Lord Richards"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2024/0047",
+          "name": "Amending an unfair prejudice petition",
+          "appellant": "Zedra Trust Company (Jersey)",
+          "pins": [
+            2,
+            4,
+            7,
+            8
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0047",
+          "listing": "https://supremecourt.uk/cases/uksc-2024-0047",
+          "result": "allow",
+          "counts": {
+            "allow": 4,
+            "dismiss": 1
+          },
+          "tests": {
+            "express": {
+              "allow": 4,
+              "dismiss": 1
+            },
+            "authors": {
+              "allow": 2,
+              "open": 2,
+              "dismiss": 1
+            },
+            "first": {
+              "allow": 4,
+              "open": 1
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Hodge",
+            "Lord Richards"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            4,
+            7,
+            170,
+            172
+          ],
+          "note": "Remove the statutory time bar to the second amendment. Neither section 8 nor section 9 of the Limitation Act applies here. Prejudicial delay may still affect discretionary relief.",
+          "agree": [
+            "Lord Lloyd-Jones",
+            "Lord Briggs"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                4,
+                7,
+                172
+              ],
+              "support": [
+                4,
+                170,
+                172
+              ]
+            },
+            "green": {
+              "pins": [
+                4,
+                7,
+                8,
+                172
+              ],
+              "support": [
+                4,
+                170,
+                172
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 172
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Burrows"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            240,
+            241
+          ],
+          "note": "Uphold the refusal. For this monetary claim he applies six years, with twelve as the default for an action on a specialty. Prejudicial delay can still matter.",
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                241
+              ],
+              "support": [
+                236,
+                240,
+                241
+              ]
+            },
+            "green": {
+              "pins": [
+                241
+              ],
+              "support": [
+                240,
+                241
+              ]
+            }
+          },
+          "earlier_group": "opposed",
+          "first": 173,
+          "last": 241
+        }
+      ],
+      "issues": [],
+      "comparison": "Both identify the limited scope. The first amendment was outside the appeal. On the second, removing a limitation obstacle does not establish unfair prejudice."
+    },
+    {
+      "citation": "[2025] UKSC 27",
+      "title": "Department for Business and Trade and the Information Commissioner",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0178",
+      "panel": [
+        "Lord Lloyd-Jones",
+        "Lord Sales",
+        "Lord Burrows",
+        "Lord Richards",
+        "Sir Declan Morgan"
+      ],
+      "overlap": [],
+      "files": [
+        {
+          "id": "UKSC/2023/0178",
+          "name": "Weighing reasons for withholding information",
+          "appellant": "The Information Commissioner",
+          "pins": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0178",
+          "listing": "https://supremecourt.uk/cases/uksc-2023-0178",
+          "result": "dismiss",
+          "counts": {
+            "dismiss": 3,
+            "allow": 2
+          },
+          "tests": {
+            "express": {
+              "dismiss": 3,
+              "allow": 2
+            },
+            "authors": {
+              "open": 1,
+              "dismiss": 2,
+              "allow": 2
+            },
+            "first": {
+              "dismiss": 3,
+              "open": 2
+            }
+          }
+        }
+      ],
+      "views": [
+        {
+          "order": 1,
+          "authors": [
+            "Lord Sales",
+            "Lord Burrows"
+          ],
+          "votes": [
+            "dismiss"
+          ],
+          "mode": "express",
+          "pins": [
+            6,
+            7,
+            8,
+            9,
+            34,
+            35,
+            52,
+            59
+          ],
+          "note": "Uphold the cumulative approach. Weigh together the interests recognised by the applicable qualified exemptions. The sole issue on appeal concerned the method.",
+          "agree": [
+            "Lord Lloyd-Jones"
+          ],
+          "readers": {
+            "blue": {
+              "pins": [
+                6,
+                8,
+                34,
+                35,
+                59
+              ],
+              "support": [
+                17,
+                35,
+                40,
+                44
+              ]
+            },
+            "green": {
+              "pins": [
+                8,
+                9,
+                52,
+                59
+              ],
+              "support": [
+                8,
+                49,
+                52,
+                56,
+                57,
+                58
+              ]
+            }
+          },
+          "earlier_group": "majority",
+          "first": 1,
+          "last": 59
+        },
+        {
+          "order": 2,
+          "authors": [
+            "Lord Richards",
+            "Sir Declan Morgan"
+          ],
+          "votes": [
+            "allow"
+          ],
+          "mode": "express",
+          "pins": [
+            60,
+            61,
+            62,
+            70,
+            96,
+            102,
+            103
+          ],
+          "note": "Require separate assessment for each exemption. They would allow the Commissioner’s appeal and give no separate direction to disclose.",
+          "links": [
+            {
+              "order": 1,
+              "via": [
+                60
+              ],
+              "there": [
+                6,
+                7,
+                8,
+                9
+              ],
+              "reason": "Use the joint background and disagree on the method."
+            }
+          ],
+          "agree": [],
+          "readers": {
+            "blue": {
+              "pins": [
+                7,
+                61,
+                62,
+                70,
+                96,
+                103
+              ],
+              "support": [
+                70,
+                92,
+                96,
+                97,
+                101,
+                102,
+                103
+              ]
+            },
+            "green": {
+              "pins": [
+                70,
+                96,
+                103
+              ],
+              "support": [
+                60,
+                70,
+                96,
+                101,
+                102,
+                103
+              ]
+            }
+          },
+          "earlier_group": "opposed",
+          "first": 60,
+          "last": 103
+        }
+      ],
+      "issues": [
+        {
+          "question": "May the applicable public interests be weighed cumulatively?",
+          "positions": [
+            {
+              "answer": "Yes",
+              "pins": [
+                35,
+                52
+              ]
+            },
+            {
+              "answer": "No",
+              "pins": [
+                96,
+                102,
+                103
+              ]
+            }
+          ],
+          "counts": {
+            "Yes": 3,
+            "No": 2
+          }
+        }
+      ],
+      "comparison": "Blue links the dissent to the earlier remittal. Green notes the absence of a new direction. Paragraph 7 records the Upper Tribunal’s order. Paragraph 103 proposes allowing the appeal. The Commissioner challenges the method although the decision to withhold survived [70]."
+    }
+  ],
+  "press": [
+    {
+      "citation": "[2025] UKSC 30",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2024-0045",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2024/0045"
+          ],
+          "direction": "dismiss",
+          "support": 4,
+          "evidence": "named judges"
+        },
+        {
+          "ids": [
+            "UKSC/2024/0055"
+          ],
+          "direction": "dismiss",
+          "support": 5,
+          "evidence": "unanimous"
+        }
+      ],
+      "note": "The paragraph under Judgment names the four judges dismissing Mr Shvidler’s appeal and places Lord Leggatt’s dissent there. It gives a separate unanimous result for Dalston Projects."
+    },
+    {
+      "citation": "[2024] UKSC 41",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2023-0075",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2023/0075",
+            "UKSC/2023/0076",
+            "UKSC/2023/0077"
+          ],
+          "direction": "allow",
+          "support": 5,
+          "evidence": "unanimous"
+        }
+      ],
+      "note": "The union wins the consolidated appeal unanimously. The background identifies the three earlier judgments. This is one statement about the combined outcome."
+    },
+    {
+      "citation": "[2024] UKSC 1",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2022-0038",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2022/0038",
+            "UKSC/2022/0044",
+            "UKSC/2022/0049"
+          ],
+          "direction": "dismiss",
+          "support": 6,
+          "evidence": "numerical majority"
+        }
+      ],
+      "note": "The summary gives six to one for the appeals together and names Lord Sales in both the leading and the concurring groups."
+    },
+    {
+      "citation": "[2024] UKSC 36",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2021-0181",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2021/0181"
+          ],
+          "direction": "part",
+          "support": 5,
+          "evidence": "unanimous"
+        }
+      ],
+      "note": "The summary distinguishes success on bad faith from the two infringement findings. The panel unanimously allows only part of the appeal."
+    },
+    {
+      "citation": "[2026] UKSC 20",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2025-0165",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2025/0165"
+          ],
+          "direction": "allow",
+          "support": 5,
+          "evidence": "unanimous"
+        }
+      ],
+      "note": "Unanimity includes Lord Sales. The Court describes his concurrence as one in the result."
+    },
+    {
+      "citation": "[2026] UKSC 24",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2025-0005",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2025/0005"
+          ],
+          "direction": "dismiss",
+          "support": 5,
+          "evidence": "unanimous"
+        }
+      ],
+      "note": "The summary gives one unanimous result and reports different treatments of set-off and limitation. Its two accounts of earlier authority need separate checks."
+    },
+    {
+      "citation": "[2026] UKSC 5",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2023-0111",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2023/0111"
+          ],
+          "direction": "allow",
+          "support": 4,
+          "evidence": "numerical majority"
+        }
+      ],
+      "note": "The summary describes the remittal in terms close to Lord Burrows at [151], covering whether to award damages and, if so, the amount. It also names Lord Stephens as agreeing with Lord Reed. That agreement is explicit in the body at [152]."
+    },
+    {
+      "citation": "[2025] UKSC 15",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2023-0052",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2023/0052",
+            "UKSC/2023/0053"
+          ],
+          "direction": "dismiss",
+          "support": 5,
+          "evidence": "unanimous"
+        }
+      ],
+      "note": "One unanimous dismissal covers the two cases. The next paragraph distinguishes Lord Sales’s views on the original applications from general agreement on the result."
+    },
+    {
+      "citation": "[2024] UKSC 19",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2022-0147",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2022/0147"
+          ],
+          "direction": "allow",
+          "support": 3,
+          "evidence": "numerical majority"
+        }
+      ],
+      "note": "The two paragraphs under Judgment identify the unanimous liability point and the dissent about compensation for injured feelings. The appeal is allowed by three to two."
+    }
+  ],
+  "remaining_press": [
+    {
+      "citation": "[2024] UKSC 3",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2021-0130",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2021/0130"
+          ],
+          "direction": "allow",
+          "support": 3,
+          "evidence": "numerical majority"
+        }
+      ],
+      "note": "The husband succeeds by three to two. The summary preserves the need for the Court of Appeal to decide the remaining grounds."
+    },
+    {
+      "citation": "[2024] UKSC 6",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2022-0100",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2022/0100"
+          ],
+          "direction": "allow",
+          "support": 5,
+          "evidence": "unanimous"
+        }
+      ],
+      "note": "The sum is £1,560. The final paragraph preserves Lord Briggs’s reservation about the legal basis of the concession."
+    },
+    {
+      "citation": "[2024] UKSC 15",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2023-0028",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2023/0028"
+          ],
+          "direction": "allow",
+          "support": 5,
+          "evidence": "unanimous"
+        }
+      ],
+      "note": "No damages. Read the reference to tortious conduct alongside Lord Burrows at [86]. He says the claimant has failed to establish the tort on the basis advanced."
+    },
+    {
+      "citation": "[2024] UKSC 20",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2022-0064",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2022/0064"
+          ],
+          "direction": "allow",
+          "support": 3,
+          "evidence": "numerical majority"
+        }
+      ],
+      "note": "The three judges allowing the appeal say the council’s grant was unlawful. The summary ties this to the scope of the assessment."
+    },
+    {
+      "citation": "[2024] UKSC 24",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2021-0098",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2021/0098"
+          ],
+          "direction": "dismiss",
+          "support": 5,
+          "evidence": "unanimous"
+        }
+      ],
+      "note": "The summary separates the common result from Lord Lloyd-Jones’s disagreement on accrued rights."
+    },
+    {
+      "citation": "[2024] UKSC 28",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2022-0133",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2022/0133"
+          ],
+          "direction": "allow",
+          "support": 5,
+          "evidence": "unanimous"
+        }
+      ],
+      "note": "The summary confirms reinstatement of the injunction and the limited purpose for which termination is precluded."
+    },
+    {
+      "citation": "[2025] UKSC 2",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2023-0101",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2023/0101"
+          ],
+          "direction": "dismiss",
+          "support": null,
+          "evidence": "conflicting names"
+        }
+      ],
+      "note": "The paragraph under Judgment puts Lord Briggs both with Lady Rose and in dissent. Both HTML and PDF do this. The direction is clear but a literal count fails. The reasons at [122]–[124] and [145] support four to one on the appeal and agreement on the domestic point."
+    },
+    {
+      "citation": "[2025] UKSC 10",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2023-0062",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2023/0062"
+          ],
+          "direction": "dismiss",
+          "support": 7,
+          "evidence": "unanimous"
+        }
+      ],
+      "note": "The three separate opinions are described as concurrences on different grounds. All seven dismiss the appeal."
+    },
+    {
+      "citation": "[2025] UKSC 21",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2023-0110",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2023/0110"
+          ],
+          "direction": "dismiss",
+          "support": 7,
+          "evidence": "named judges"
+        }
+      ],
+      "note": "The paragraph under Judgment maps all seven by name and gives Lord Leggatt the lead on ground 4. The earlier mention of unanimity there concerns the Court of Appeal."
+    },
+    {
+      "citation": "[2025] UKSC 27",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2023-0178",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2023/0178"
+          ],
+          "direction": "dismiss",
+          "support": 3,
+          "evidence": "named judges"
+        }
+      ],
+      "note": "The Commissioner loses on the cumulative approach. Two judges give a joint dissent."
+    },
+    {
+      "citation": "[2025] UKSC 28",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2023-0142",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2023/0142"
+          ],
+          "direction": "allow",
+          "support": 4,
+          "evidence": "named judges"
+        }
+      ],
+      "note": "Hotel Portfolio II succeeds. The summary names Lord Briggs and three judges joining him. Lord Burrows alone would dismiss."
+    },
+    {
+      "citation": "[2026] UKSC 6",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2024-0047",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2024/0047"
+          ],
+          "direction": "allow",
+          "support": 4,
+          "evidence": "numerical majority"
+        }
+      ],
+      "note": "The summary identifies Zedra as the successful appellant and records Lord Burrows’s preference for dismissal."
+    },
+    {
+      "citation": "[2026] UKSC 25",
+      "url": "https://supremecourt.uk/cases/press-summary/uksc-2024-0152",
+      "observations": [
+        {
+          "ids": [
+            "UKSC/2024/0152"
+          ],
+          "direction": "dismiss",
+          "support": 3,
+          "evidence": "named judges"
+        }
+      ],
+      "note": "The three joint authors dismiss. The summary expressly notes that they need not address article 6. It records the contrary approach in the separate reasons."
+    }
+  ],
+  "bank": {
+    "citation": "[2025] UKSC 2",
+    "html": "https://supremecourt.uk/cases/press-summary/uksc-2023-0101",
+    "pdf": "https://supremecourt.uk/uploads/uksc_2023_0101_press_summary_updated_8c88335044.pdf#page=2",
+    "as_printed": {
+      "lead": "Lady Rose",
+      "agree": [
+        "Lord Lloyd-Jones",
+        "Lord Briggs",
+        "Lord Hamblen",
+        "Lord Leggatt"
+      ],
+      "dissent": [
+        "Lord Briggs"
+      ],
+      "direction": "dismiss"
+    },
+    "conflict": [
+      "Lord Briggs"
+    ],
+    "pins": [
+      122,
+      123,
+      124,
+      145
+    ],
+    "judgment": "https://supremecourt.uk/cases/judgments/uksc-2023-0101",
+    "counts": {
+      "dismiss": 4,
+      "allow": 1
+    },
+    "domestic": {
+      "Yes": 5
+    }
+  },
+  "authority": {
+    "linked_to": "[2026] UKSC 24",
+    "previous_listing": "https://supremecourt.uk/cases/uksc-2016-0228",
+    "scope": [
+      {
+        "topic": "What was the claim?",
+        "press_page": 3,
+        "axa": [
+          32,
+          34,
+          99,
+          138,
+          150,
+          151
+        ],
+        "earlier": "fii-2021.pdf",
+        "references": [
+          {
+            "pin": "[105]",
+            "pages": [
+              35
+            ]
+          }
+        ],
+        "finding": "The earlier holding concerns interest for the period before set-off or repayment. It cannot support a blanket denial of restitution for the mistaken payment itself."
+      },
+      {
+        "topic": "Who adopted the test?",
+        "press_page": 4,
+        "axa": [
+          96,
+          97,
+          98,
+          151,
+          170,
+          171,
+          172
+        ],
+        "earlier": "fii-2020.pdf",
+        "references": [
+          {
+            "pin": "[193]",
+            "pages": [
+              74
+            ]
+          },
+          {
+            "pin": "[209](1)",
+            "pages": [
+              81
+            ]
+          },
+          {
+            "pin": "[213](13)",
+            "pages": [
+              82,
+              83,
+              84
+            ]
+          },
+          {
+            "pin": "[243]",
+            "pages": [
+              97
+            ]
+          },
+          {
+            "pin": "[253]–[257]",
+            "pages": [
+              100,
+              101
+            ]
+          },
+          {
+            "pin": "[258]–[259]",
+            "pages": [
+              101,
+              102
+            ]
+          },
+          {
+            "pin": "[297]–[298]",
+            "pages": [
+              118,
+              119
+            ]
+          },
+          {
+            "pin": "[304]",
+            "pages": [
+              121,
+              122
+            ]
+          }
+        ],
+        "finding": "All seven allow HMRC’s appeal on limitation. Four favour the worthwhile claim test. The other three accept the departure from the old rule on the footing that the majority construction must prevail."
+      }
+    ],
+    "counts": {
+      "proposal": {
+        "allow": 7
+      },
+      "applies": {
+        "yes": 4,
+        "no": 3
+      },
+      "adoption": {
+        "preferred": 4,
+        "conditional": 3
+      }
+    },
+    "evidence": {
+      "axa-summary.pdf": "https://supremecourt.uk/uploads/uksc_2025_0005_press_summary_a906dace96.pdf",
+      "fii-2020-summary.pdf": "https://supremecourt.uk/uploads/uksc_2016_0228_press_summary_eab8dbb83c.pdf",
+      "fii-2020.pdf": "https://supremecourt.uk/uploads/uksc_2016_0228_judgment_21a74bb969.pdf",
+      "fii-2021.pdf": "https://supremecourt.uk/uploads/uksc_2016_0228_judgment_1_51a0725405.pdf"
+    },
+    "pages": 24,
+    "differences": [
+      [
+        "fii-2020.pdf",
+        83,
+        [
+          1100
+        ]
+      ],
+      [
+        "fii-2020.pdf",
+        84,
+        [
+          1591
+        ]
+      ],
+      [
+        "fii-2021.pdf",
+        35,
+        [
+          641
+        ]
+      ]
+    ]
+  }
+}

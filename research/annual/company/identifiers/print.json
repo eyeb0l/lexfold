@@ -1,0 +1,79 @@
+{
+  "address": {
+    "extent": 452,
+    "pages": [
+      336
+    ],
+    "projected": [
+      "0e02f4496ea90bd9fd373f45eff40cf56f5986e0d723d0f9fbe1df50ff4d5352",
+      "6adff514e251f17d7861d1275eaa11255df100a8809929bc1f035ec33d11cd5b",
+      "de5634b488d33b4322dd227d14a9ab259cfdd05049e3b60ca51e07328d31b504"
+    ],
+    "sha256": "6bba28f6cf3542012edff238fc951e8c6c53a35eb14dc9c7338d3e651d3aebfe"
+  },
+  "panels": {
+    "extent": 358,
+    "pages": [
+      74
+    ],
+    "projected": [
+      "a2e47caae922ac615a4d972a41d6cb4ad95fd00237622f280c804db52c8cf4d0",
+      "4817d5d11834a6ce2500c5d08930fed9ef593acd46b481c6774e227988baca13"
+    ],
+    "sha256": "152ecdb501e51e1f453d86723bd0cd74d52937ffee4582699942be85040f0bc4"
+  },
+  "subordinate": {
+    "appointment": {
+      "extent": 20,
+      "pages": [
+        5,
+        8
+      ],
+      "projected": [
+        "f370018ba49e0042630b6fd48bc56aa92536105a699a195fa8adfc32239c8405",
+        "e0f7aed68275a99d77eab322d4a1a0de0726ae43207de6121da4c9ed4ae2f1a6",
+        "d340d3e62e90cb3aba12b9b1cfb10db8f28b468e075055efff2478c372eb81cd",
+        "765fc1c7f7212baf7f3566c4f8d963c088a688ebee4121a107ccdc59a33b4dd4"
+      ],
+      "sha256": "948d4ff3e9b2b4787a8cb212120b825d7c115fa7ecb32921574750276d94b711"
+    },
+    "copy": {
+      "extent": 4,
+      "pages": [
+        1,
+        2
+      ],
+      "projected": [
+        "f370018ba49e0042630b6fd48bc56aa92536105a699a195fa8adfc32239c8405",
+        "fb0fd8f97f126d8f790133fda3b8de6cbf96276b3219fc4c1a0792cea703a144",
+        "8a9db4b1fd3b09d317fb8d921a317821a89d529d9f8066f78dd1793a4ce02aa2",
+        "c923fc80b479bdba635c2bd2e70727de78dc07e8c1d26376e3619fd398ac1f74",
+        "e5e61562ecc3f85bcdd8fdd94e844f294fb0f5757da80e45ba6da90820c826f7"
+      ],
+      "sha256": "fc6e146b77a2a02a5f5f224de32bf78a340038b4af565b058ee9c4e3a8162522"
+    },
+    "explanatory": {
+      "extent": 5,
+      "pages": [
+        3
+      ],
+      "projected": [
+        "e4577b0b9de43a0273415388ed5b094fffe815321ade0b07267c2b3f27984c36",
+        "99c51c2b7c5470752af91036cc971d6fc0e951fa67585b3ae14be2dc20948617",
+        "66484a635f4d2f655b99f61171e6aea73154131cea79477e84c74a4cedb1af9a"
+      ],
+      "sha256": "d36885c1959d296a2a3fa394862ff2619084ea4ed0dcb087b4497e948d69033b"
+    },
+    "power": {
+      "extent": 12,
+      "pages": [
+        3
+      ],
+      "projected": [
+        "2a521e0abd01998793259e7407981dfab4bf348b6c6b3370987637e8ec82c22c",
+        "4b000d311207aa889c68ab01f7bb6ae70ae6f216a5a4b65e0ea1475dcfb70549"
+      ],
+      "sha256": "5281f5d537b1680c2ba1785dd70b84677a5ed374b767ca3624b66bcc4b7b6c16"
+    }
+  }
+}

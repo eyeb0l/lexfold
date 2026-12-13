@@ -1,0 +1,72 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:26:28+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/23/enacted"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/26/section/23/enacted",
+    "file": "1.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:26:28+00:00",
+    "sha256": "ec8d235a4ff0bd9cd7172f85d077ade226fc5d2e2efb7d30a1524c7ec8b89b18",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/23/enacted"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T07:26:33+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/section/25/1"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:26:39+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/section/25#section-25-1"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/50/section/25#section-25-1",
+    "file": "2.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:26:39+00:00",
+    "sha256": "c0a3357291ae6d48aa7fc03da0b561ed3c4b2547a9681c23179b339537d0ee6e",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/50/section/25/1"
+  },
+  "3.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T07:26:44+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/section/25/2"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:26:49+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/section/25#section-25-2"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/50/section/25#section-25-2",
+    "file": "3.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:26:49+00:00",
+    "sha256": "c0a3357291ae6d48aa7fc03da0b561ed3c4b2547a9681c23179b339537d0ee6e",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/50/section/25/2"
+  },
+  "4.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:26:56+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/section/25/2025-10-26/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/50/section/25/2025-10-26/data.xml",
+    "file": "4.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:26:56+00:00",
+    "sha256": "d8fc8e8c73cea780be23b1ac355ae05662ad2a0750f8242f6e3ccf6afa2b6c51",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/50/section/25/2025-10-26/data.xml"
+  }
+}

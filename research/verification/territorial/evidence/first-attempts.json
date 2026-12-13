@@ -1,0 +1,14 @@
+{
+  "frozen.html": {
+    "failure": "curl: (28) Operation timed out after 55010 milliseconds with 0 bytes received\n",
+    "http": 0,
+    "observed": "2026-12-13T11:17:56+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/675/2025-01-01"
+  },
+  "gb.xml": {
+    "failure": "curl: (28) Operation timed out after 55011 milliseconds with 0 bytes received\n",
+    "http": 0,
+    "observed": "2026-12-13T11:19:20+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/2013/630/regulation/16/made/data.xml"
+  }
+}

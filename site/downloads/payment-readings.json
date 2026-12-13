@@ -1,0 +1,245 @@
+{
+  "scans": {
+    "engine": "tesseract 5.5.5",
+    "passages": {
+      "old": {
+        "file": "1.pdf",
+        "page": 7,
+        "era": "1963",
+        "box": [
+          590,
+          968,
+          1887,
+          1295
+        ],
+        "readings": {
+          "3": {
+            "image": "29e35840d88f7474bf50da01005ea82292e52940898640992bb8e27bb1eb9421",
+            "length": 298,
+            "sha256": "2524dd20056aa801acc33db4bb9121ff133dd2660def55d3d9b0a2f3644224d0",
+            "changes": []
+          },
+          "4": {
+            "image": "bcf7a76fe1a7f8678583ecd7e7294771762403d696d343a6adf310eb2cac8b7c",
+            "length": 298,
+            "sha256": "2524dd20056aa801acc33db4bb9121ff133dd2660def55d3d9b0a2f3644224d0",
+            "changes": []
+          },
+          "5": {
+            "image": "cafee0871bc0d956d49e9e4ade32ba8b92d73980eebdc2232beeb81869c44e23",
+            "length": 298,
+            "sha256": "2524dd20056aa801acc33db4bb9121ff133dd2660def55d3d9b0a2f3644224d0",
+            "changes": []
+          }
+        }
+      },
+      "northern": {
+        "file": "2.pdf",
+        "page": 8,
+        "era": "1978",
+        "box": [
+          365,
+          330,
+          1342,
+          797
+        ],
+        "readings": {
+          "3": {
+            "image": "ec8379e97ce206a5e03962326f513d3d0e41fb592f53f90b81996ef2b64ad780",
+            "length": 367,
+            "sha256": "d4b0170211c6b805a6b5c53098f912674a5e38361056231cf76a99d8fad3eb07",
+            "changes": []
+          },
+          "4": {
+            "image": "95949bafa8d1f7423b7305214042ee7af5c11efc71d9f9424507829d7bdd5de5",
+            "length": 367,
+            "sha256": "d4b0170211c6b805a6b5c53098f912674a5e38361056231cf76a99d8fad3eb07",
+            "changes": []
+          },
+          "5": {
+            "image": "d1b674a6f5a122759ff40991e2c07636004bb4d2ecdfdc29db25ba812ff786d0",
+            "length": 367,
+            "sha256": "f3ac493bf3d94bf6a28e0f23ec400bcebf87346ee81936abea9b373c3354dbab",
+            "changes": [
+              [
+                0,
+                1,
+                "5"
+              ],
+              [
+                191,
+                192,
+                "m"
+              ]
+            ]
+          }
+        }
+      },
+      "replacement": {
+        "file": "2.pdf",
+        "page": 9,
+        "era": "1978",
+        "box": [
+          601,
+          410,
+          1586,
+          871
+        ],
+        "readings": {
+          "3": {
+            "image": "d555a23c2a128a4ecf4b74cc357f0eb077d36b8f520a656a46a52ada454dcd57",
+            "length": 367,
+            "sha256": "71dec61b266d50e73c26f762cc6a3a582ff81006a3226179927859cb5ad05ca7",
+            "changes": [
+              [
+                0,
+                1,
+                "6"
+              ]
+            ]
+          },
+          "4": {
+            "image": "c9e922e9737160b2646e4f544be27bec58998d0c6272781eba25c3befdc7d7ab",
+            "length": 367,
+            "sha256": "2d666e15a964fae7077bc70c37e71efe777256ffcc1b7eefe014114f9bf3d8e9",
+            "changes": [
+              [
+                42,
+                43,
+                "t"
+              ]
+            ]
+          },
+          "5": {
+            "image": "c16760926666fabe0e14f80f64bf3a8b4a2765fdf15ca79b48371f9d010bdf24",
+            "length": 367,
+            "sha256": "d4b0170211c6b805a6b5c53098f912674a5e38361056231cf76a99d8fad3eb07",
+            "changes": []
+          }
+        }
+      },
+      "current": {
+        "file": "3.pdf",
+        "page": 7,
+        "era": "1980",
+        "box": [
+          311,
+          1506,
+          1556,
+          1884
+        ],
+        "readings": {
+          "3": {
+            "image": "59d3c3677483ee7293436edc7c290a67916419dca044f21b23a93d77548b1e26",
+            "length": 355,
+            "sha256": "b2ace5c4b2eace17b4242853eb2e5f7f6060554dc926d980fb69ed8eadab576c",
+            "changes": []
+          },
+          "4": {
+            "image": "223c40f9d1a782768d121032955e3b9b9598ea10a46572b291d42c0d40c89c7c",
+            "length": 355,
+            "sha256": "b2ace5c4b2eace17b4242853eb2e5f7f6060554dc926d980fb69ed8eadab576c",
+            "changes": []
+          },
+          "5": {
+            "image": "0de5b25efc6c8f4486ede82d8d9183ad1a8d13d1265ca9034056ac388f9ba85d",
+            "length": 355,
+            "sha256": "b2ace5c4b2eace17b4242853eb2e5f7f6060554dc926d980fb69ed8eadab576c",
+            "changes": []
+          }
+        }
+      }
+    }
+  },
+  "text_layer": {
+    "old": {
+      "page_letters": 0,
+      "letter_match": false
+    },
+    "northern": {
+      "page_letters": 1943,
+      "start": 37,
+      "length": 371,
+      "sha256": "5c76992f27fb98f57de9e5ed06daba49f0f2c224f78f7fea2dafd54b86988b97",
+      "letter_match": false
+    },
+    "replacement": {
+      "page_letters": 1929,
+      "start": 98,
+      "length": 367,
+      "sha256": "d4b0170211c6b805a6b5c53098f912674a5e38361056231cf76a99d8fad3eb07",
+      "letter_match": true
+    },
+    "current": {
+      "page_letters": 2108,
+      "start": 1267,
+      "length": 356,
+      "sha256": "01e2216c18f042c5b1452836be5329b52647cfc2f589a71dc23ed0717fd33a90",
+      "letter_match": false
+    }
+  },
+  "court": {
+    "html": {
+      "1963": {
+        "249": 565
+      },
+      "1978": {},
+      "1980": {
+        "228": 1039
+      }
+    },
+    "references": 2,
+    "pdf_sha256": "8577ceb241b882990f562ca71a89068f34c507b83e8b0f7be073c7f16b38c2a5",
+    "other_sha256": "b650fed6c4da026a837bb56795186e9749b259f966e0c3eccb97675bf0169c41",
+    "pages": {
+      "current": {
+        "matches": {
+          "1963": {
+            "73": 208
+          },
+          "1978": {},
+          "1980": {
+            "66": 648
+          }
+        },
+        "page77": "7427eff27ca1b1fea12119862b723cca0993eaa892510356ded13f08537f50f5",
+        "references": 2
+      },
+      "other": {
+        "matches": {
+          "1963": {
+            "73": 208
+          },
+          "1978": {},
+          "1980": {
+            "66": 648
+          }
+        },
+        "page77": "7427eff27ca1b1fea12119862b723cca0993eaa892510356ded13f08537f50f5",
+        "references": 2
+      }
+    },
+    "changed": [
+      [
+        2,
+        "3065dc3de285930363e73f23979c6f87b96adeed25d1695349d9d48f59eab235",
+        "1c95d47cb9d1ffa3ef958eceb85df86f4839371179e86d81090654d77dc29c00"
+      ],
+      [
+        25,
+        "8385de564f9d3daf6ae3cf9c4d356f495a984cafa2a7a4dfbef20c2ffafdad77",
+        "a0e74ad11af482ce404b44d147ddbc8051a6dd495e4f28484e10004546e9e78c"
+      ],
+      [
+        32,
+        "b9a713cc4a679f8962f157fbff909d9f0aec2fa4414105491c4b07f38809faba",
+        "bae6625c7347c56e71ae123e37166426b9bd2b7a7e34d10acce239f372196a86"
+      ],
+      [
+        34,
+        "f2a6a1538c9d7e50821bd671fb6ea3e617a9734525723fe20d558909b49e2db2",
+        "d4256f9258444b7f25dbfa946a375d8a49a7ec74cf4057a4e2d89100e3320ba9"
+      ]
+    ]
+  }
+}

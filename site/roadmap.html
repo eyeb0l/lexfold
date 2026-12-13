@@ -1,22 +1,354 @@
 <!doctype html>
 <html lang="en-GB">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="From evidence to implementation in Project Lexfold’s historical research edition."><meta name="theme-color" content="#f7f5ee"><title>From evidence to implementation · Project Lexfold</title><link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
-<body><a class="skip" href="#main">Skip to content</a>
-<div class="folio"><div>Independent legislative research</div><div>Historical edition <b>1 January 2025</b></div></div>
-<header><div class="mast"><a class="brand" href="index.html" aria-label="Project Lexfold home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Lexfold</a><nav aria-label="Publication"><a aria-current="page" href="report.html">Report</a><a  href="areas.html">Areas of law</a><a  href="catalogue.html">Proposals</a><a  href="drafts.html">Drafts</a><a  href="atlas.html">Atlas</a><a  href="sources.html">Sources</a></nav></div></header>
-<main id="main" tabindex="-1"><div class="bodyhead"><div class="eyebrow">Research report</div><h1>From evidence to implementation</h1></div><div class="layout"><aside class="aside"><a class="" href="report.html">Report contents</a><a class="" href="summary.html">Executive summary</a><a class="" href="history.html">Previous reforms and comparators</a><a class="" href="graph.html">Testing the dependency graph</a><a class="" href="definitions.html">Comparing statutory definitions</a><a class="" href="method.html">Methodology and limitations</a><a class="" href="impact.html">Costs and distribution</a><a class="" href="review.html">Critical review</a><a class="" href="repeal.html">A repeal under scrutiny</a><a class="" href="outcomes.html">Observed outcomes</a><a class="" href="timeliness.html">Information request outcomes</a><a class="" href="updates.html">Changes since the baseline</a></aside><div class="prose"><p>Legal confidence and implementation priority answer different questions. The difference between two thresholds can be certain while the value of redrafting either remains unknown. Give priority to interventions with a verifiable failure mode, a reversible trial and a named institution able to maintain the result. The order below is a proposed sequence, not a statutory timetable.</p>
-<h2>First, reconcile conflicting presentations</h2>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Which proposals merit a correction, a trial or a place in a future Bill.">
+  <meta name="theme-color" content="#fafaf6">
+  <title>From evidence to implementation — Lexfold</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/lookup.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body class="reading">
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="sprite">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.25"/><path d="m16 16 5.1 5.1"/></symbol>
+    <symbol id="i-east" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-west" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+    <symbol id="i-leave" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v14M6 10l6 6 6-6M3 17v4h18v-4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M1.5 4c4-1 7-.25 10.5 2 3.5-2.25 6.5-3 10.5-2v15C18.5 18 15 18.75 12 21 9 18.75 5.5 18 1.5 19zM12 6v15"/></symbol>
+    <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5m-.5 7h.5M3 19h.5"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5zM9 11h6m-6 5h6M14 2v5h5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="7" width="12" height="14" rx="1.5"/><path d="M16 7V3H4v14h4"/></symbol>
+    <symbol id="i-tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-top" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+  </defs>
+</svg>
+<header class="masthead" id="top">
+  <div class="wrap mast">
+    <a class="brand" href="index.html" aria-label="Lexfold home"><img src="assets/mark.svg" width="40" height="40" alt="">Lexfold</a>
+    <nav id="main-nav" aria-label="Main">
+      <a href="report.html" aria-current="location">Research</a>
+      <a href="areas.html">Areas of law</a>
+      <a href="catalogue.html">Proposals</a>
+      <a href="drafts.html">Drafts</a>
+      <a href="atlas.html">Atlas</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <div class="utility">
+      <a class="search-link" href="search.html" aria-label="Search Lexfold" ><svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-search"/></svg> <span>Search</span></a>
+      <button hidden class="menu-toggle" aria-controls="main-nav" aria-expanded="false"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span>Menu</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+<nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="report.html">Research</a><span aria-hidden="true">/</span><a href="report.html#reform-in-practice">Reform in practice</a></nav>
+<article class="article">
+  <header class="page-head">
+    <h1>From evidence to implementation</h1>
+    <div class="reading-meta"><span><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-time"/></svg> 3 min read</span><span>December 2026 edition</span><a href="reassessment.html">Read the 35 decisions <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a></div>
+  </header>
+  <div class="reading-grid">
+    <aside class="rail">
+  <nav aria-label="In this study" class="contents">
+    <h2><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-list"/></svg> In this study</h2>
+    <ol>
+<li><a href="#first-reconcile-conflicting-presentations">First, reconcile conflicting presentations</a></li><li><a href="#then-test-how-readers-make-the-decision">Then test how readers make the decision</a></li><li><a href="#coordinate-where-evidence-crosses-institutional-boundaries">Coordinate where evidence crosses institutional boundaries</a></li><li><a href="#reserve-parliamentary-time-for-demonstrated-improvements">Reserve parliamentary time for demonstrated improvements</a></li><li><a href="#what-would-change-the-order">What would change the order?</a></li><li><a href="#leave-the-compensation-amendment-in-place">Leave the compensation amendment in place</a></li><li><a href="#programme">Programme by proposal</a></li>    </ol>
+  </nav>
+<div class="other-links"><a href="downloads/actions.json">Download the 35 tasks <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a><a href="report.html">Report contents <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a></div></aside>
+
+    <div class="article-body">
+      <div class="prose"><p>Legal confidence and implementation priority answer different questions. The difference between two thresholds can be certain while the value of redrafting either remains unknown. Give priority to interventions with a verifiable failure mode, a reversible trial and a named institution able to maintain the result. The <a href="reassessment.html">December review</a> says which parts of each proposal to keep. The programme below sets out the next step for those parts.</p>
+<h2 id="first-reconcile-conflicting-presentations">First, reconcile conflicting presentations</h2>
 <p>HMRC could reproduce the exact-equality example in TX-01, compare manual wording with the two amending instruments and audit the treatment in relevant public examples before changing anything. For CJ-01, the rules team and publishers could trace the specified insertion from the amending regulation to each consolidated edition. Record the version examined, obtain editorial confirmation and keep the correction history. These checks can proceed independently. They do not require a new tax Act or changes to service rights. A discrepancy should be verified afresh before any external report.</p>
-<h2>Then test how readers make the decision</h2>
-<p>Prioritise HOU-01, INF-02, CON-01 and LX-IMM-01 for controlled task comparisons. Each has a distinguishable trigger and a concrete false shortcut. Include people whose cases span two payments, administrations, procedures or generations of a rule. For DAT-01 or INF-01, minimise sensitive data in pilots; success requires correct disclosure and confidentiality as well as speed. The appropriate authority can usually test a paper aid before buying an information system. Use the impact chapter's observable outcomes. A pilot that fails to improve correct results or increases serious errors should end.</p>
-<h2>Coordinate where evidence crosses institutional boundaries</h2>
-<p>PR-01 depends on retaining a notice event in a procurement file; the publisher and contracting authority must agree which event, timestamp and evidence are being recorded. FIN-01 needs an independent route to a regulator; identical company names are not enough. ENV-02 needs project-specific judgment even when underlying emissions evidence is reusable. A single shared data store could enlarge the consequences of a mistaken match. Test provenance and the ability to correct a record before connecting systems. Authorities in devolved systems should control their own adoption and vocabulary.</p>
-<h2>Reserve parliamentary time for demonstrated improvements</h2>
+<h2 id="then-test-how-readers-make-the-decision">Then test how readers make the decision</h2>
+<p>Prioritise HOU-01, INF-02, CON-01 and LX-IMM-01 for controlled task comparisons. Each has a distinguishable trigger and a concrete false shortcut. Include people whose cases span two payments, administrations, procedures or generations of a rule. For DAT-01 or INF-01, minimise sensitive data in pilots. Success requires correct disclosure and confidentiality as well as speed. The appropriate authority can usually test a paper aid before buying an information system. Use the impact chapter's observable outcomes. A pilot that fails to improve correct results or increases serious errors should end.</p>
+<h2 id="coordinate-where-evidence-crosses-institutional-boundaries">Coordinate where evidence crosses institutional boundaries</h2>
+<p>PR-01 depends on retaining a notice event in a procurement file. The publisher and contracting authority must agree which event, timestamp and evidence are being recorded. FIN-01 needs an independent route to a regulator. Identical company names are not enough. ENV-02 needs project-specific judgment even when underlying emissions evidence is reusable. A single shared data store could enlarge the consequences of a mistaken match. Test provenance and the ability to correct a record before connecting systems. Authorities in devolved systems should control their own adoption and vocabulary.</p>
+<h2 id="reserve-parliamentary-time-for-demonstrated-improvements">Reserve parliamentary time for demonstrated improvements</h2>
 <p>The exposure drafts illustrate narrow moves and their transition costs. Obtain current legal instructions, delegated-power and territorial analysis, bilingual drafting where appropriate, rights scrutiny, a table of origins, a search for applying instruments and a record of cases that gave a different result. Select the competent legislature and procedure only after checking what power is being exercised. A cross-reference to a regulation is not a power to amend it. Where a real difference in legal effect emerges, cost it and seek an explicit policy decision. Maintain historical editions and test pending appeals and accrued entitlements through commencement.</p>
-<h2>What would change the order?</h2>
+<h2 id="what-would-change-the-order">What would change the order?</h2>
 <p>If independent audit finds operational misapplication at the tax boundary, correction and redress take precedence over a drafting trial. If errors are rare and editorial links work, leave the primary law alone. If the objective gives greater weight to avoided harm to people at risk of exclusion than to aggregate time, mixed information requests and decisions restricting access to personal data rise above high-volume low-consequence tasks. If implementation capacity is the binding constraint, favour a local trial with a funded owner over a uniform UK mandate. No weighting of these values can be inferred from the citation graph.</p>
-<h2>A repeal for a suitable legislative vehicle</h2>
-<p>REP-01 meets a narrower test than a claim that the whole underlying rule is obsolete. The draft preserves earlier law and confines the repeal territorially. Add it to an existing revision programme only after checking the current status of the instruction and its successors, assessment practice and pending claims. If an annotation already solves the navigation problem, the remaining case for consuming legislative time is weak. <a href="repeal.html">Scope and savings</a></p>
-<div class="sectiontop"><h2>Programme by proposal</h2></div><h3>Reconcile evidence now</h3><p>Two independent representations conflict, or a date can be read in two ways. Retrieve both sources, demonstrate the boundary, log the correction and check any affected operational process.</p><ul><li><a class="" href="TX-01.html">TX-01 · Publish and test both payments-on-account thresholds together</a></li><li><a class="" href="CJ-01.html">CJ-01 · Separate valid service, completion of the step and deemed date</a></li><li><a class="" href="DAT-02.html">DAT-02 · Distinguish effective dates from publication dates in historical law</a></li><li><a class="" href="HOU-02.html">HOU-02 · Test deposit advice against four separate clocks</a></li><li><a class="" href="PR-01.html">PR-01 · Keep the statutory transition trigger with the procurement file</a></li></ul><h3>Pilot with users</h3><p>The legal distinction can be specified and adverse cases can be tested without changing rights. Compare current materials with the proposed aid and retain a non-digital route.</p><ul><li><a class="" href="INF-01.html">INF-01 · Route mixed information requests item by item</a></li><li><a class="" href="INF-02.html">INF-02 · Make both environmental review deadlines visible</a></li><li><a class="" href="INF-03.html">INF-03 · Measure corrections separately from lateness</a></li><li><a class="" href="INF-04.html">INF-04 · Keep a route to the Commissioner during overdue reviews</a></li><li><a class="" href="HOU-03.html">HOU-03 · Distinguish deposit protection from proof that people were informed</a></li><li><a class="" href="CON-01.html">CON-01 · Show how attempted repair changes the rejection period</a></li><li><a class="" href="CON-02.html">CON-02 · Separate cancellation from claims for defective goods</a></li><li><a class="" href="CO-01.html">CO-01 · Anchor size guidance to the accounting year and purpose</a></li><li><a class="" href="EM-02.html">EM-02 · Test a rest-break guide against actual rota arrangements</a></li><li><a class="" href="LX-IMM-01.html">LX-IMM-01 · Record which event selects each version of an immigration rule</a></li><li><a class="" href="LX-CRIM-01.html">LX-CRIM-01 · Keep mixed-date sentencing cases in consolidation tests</a></li><li><a class="" href="PLN-02.html">PLN-02 · Keep historic Welsh consents discoverable across the code change</a></li><li><a class="" href="SS-01.html">SS-01 · Make payroll attribution decisions intelligible to claimants</a></li><li><a class="" href="TRA-01.html">TRA-01 · Test digital road closures against their legal expiry and renewal rules</a></li></ul><h3>Coordinate with affected institutions</h3><p>Delivery requires joint ownership, safe handling of evidence, a named corrections process or an accountable decision-maker. Agree these before technical procurement.</p><ul><li><a class="" href="DAT-01.html">DAT-01 · Audit the reasons for immigration data restrictions</a></li><li><a class="" href="EM-01.html">EM-01 · Let workers reuse facts across status enquiries</a></li><li><a class="" href="ENV-01.html">ENV-01 · Retain the original permission in biodiversity gain decisions</a></li><li><a class="" href="ENV-02.html">ENV-02 · Reuse emissions evidence while retaining project-specific assessment</a></li><li><a class="" href="FIN-01.html">FIN-01 · Test company and financial-register links against impersonation</a></li><li><a class="" href="FIN-02.html">FIN-02 · Record the cash price and financing chain in purchase complaints</a></li><li><a class="" href="LOC-01.html">LOC-01 · Use the statutory exception to duplicate decision records</a></li><li><a class="" href="LX-MAINT-01.html">LX-MAINT-01 · Require a residual-use file before advancing a repeal candidate</a></li><li><a class="" href="LX-MAINT-02.html">LX-MAINT-02 · Pilot a legal-effect statement for consolidation amendments</a></li><li><a class="" href="PLN-03.html">PLN-03 · Record why an unusual listed object qualifies for protection</a></li><li><a class="" href="PR-02.html">PR-02 · Reuse published award facts while retaining decision reasons</a></li><li><a class="" href="RG-01.html">RG-01 · Distinguish absent requirements from missing register data</a></li><li><a class="" href="RG-02.html">RG-02 · Route inter-regulator evidence requests by purpose</a></li></ul><h3>Reserve for a suitable Bill</h3><p>First trial the less intrusive editorial alternative. Refresh the law, consult affected administrations and rights-holders, and identify every surviving application before allocating drafting time.</p><ul><li><a class="" href="HOU-01.html">HOU-01 · Put the effective deposit receipt date beside the duties it triggers</a></li><li><a class="" href="PLN-01.html">PLN-01 · Name the effective recording body in English demolition consent law</a></li><li><a class="" href="REP-01.html">REP-01 · Retire a superseded instruction without erasing historic compensation law</a></li></ul></div></div></main>
-<footer><a class="footbrand" href="index.html">Project Lexfold</a><p>Independent, AI-assisted research on UK legislation. Historical law at 1 January 2025. Draft clauses are proposals.</p><div><a href="method.html">Methodology</a> <a href="review.html">Critical review</a> <a href="downloads.html">Downloads</a></div></footer>
-</body></html>
+<h2 id="leave-the-compensation-amendment-in-place">Leave the compensation amendment in place</h2>
+<p>The original repeal proposal kept the Scottish provision and saved the results of earlier amendments. The remaining problem is the value of repeal itself. A reader still needs to know whether a decision on entitlement was made before 1 December 2008. An annotation can explain that and preserve access to the old material. Review the continuing effects before returning to the question of repeal. <a href="REP-01.html#reassessment">December decision</a> · <a href="repeal.html">Scope and savings</a></p>
+</div>
+      <section id="programme" class="supplement">
+        <h2>Programme by proposal</h2>
+        <p>Each entry links to the case and the sources behind it. These are suggestions for the organisations named. The tests have yet to be run with readers.</p>
+        <details id="phase-reconcile" class="work-programme" open>
+          <summary>Resolve a discrepancy <small>9</small></summary><p>Compare the two instructions on the same file. Record their dates and intended audiences. Check with the publisher before recommending a correction.</p>
+          <div id="task-CJ-01" class="programme-entry">
+            <span class="row-tag">CJ-01 · England and Wales</span>
+            <h3><a href="CJ-01.html#reassessment">When does an emailed court document count as served?</a></h3>
+            <p>Check the Money Claim Online guide’s two deadlines and certificate filing address against Practice Direction 7C.</p>
+            <a class="more" href="CJ-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-CO-01" class="programme-entry">
+            <span class="row-tag">CO-01 · United Kingdom</span>
+            <h3><a href="CO-01.html#reassessment">Which year’s company size thresholds apply?</a></h3>
+            <p>Add the share class test beside the suggested audit exemption declaration in the GOV.UK guide.</p>
+            <a class="more" href="CO-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-DAT-02" class="programme-entry">
+            <span class="row-tag">DAT-02 · United Kingdom</span>
+            <h3><a href="DAT-02.html#reassessment">Can a later Act appear in an earlier version of the law?</a></h3>
+            <p>Look up UK GDPR Article 15(1A) for 1 January 2025 in contemporary sources and a reconstruction of the law.</p>
+            <a class="more" href="DAT-02.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-ENV-01" class="programme-entry">
+            <span class="row-tag">ENV-01 · England</span>
+            <h3><a href="ENV-01.html#reassessment">Which permission starts the biodiversity gain enquiry?</a></h3>
+            <p>Check the national guidance and Dartmoor checklist against the 5 April 2024 application to vary a planning condition.</p>
+            <a class="more" href="ENV-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-HOU-01" class="programme-entry">
+            <span class="row-tag">HOU-01 · England</span>
+            <h3><a href="HOU-01.html#reassessment">When does a holding deposit become a tenancy deposit?</a></h3>
+            <p>Show when each mydeposits insured rulebook took effect and mark the older download as historical.</p>
+            <a class="more" href="HOU-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-INF-04" class="programme-entry">
+            <span class="row-tag">INF-04 · UK comparison</span>
+            <h3><a href="INF-04.html#reassessment">Must a requester wait indefinitely for an internal review?</a></h3>
+            <p>Reconcile the complaint page’s six-week advice with its invitation to complain after 40 working days of silence.</p>
+            <a class="more" href="INF-04.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-PLN-02" class="programme-entry">
+            <span class="row-tag">PLN-02 · Wales</span>
+            <h3><a href="PLN-02.html#reassessment">How do you read an old Welsh consent after consolidation?</a></h3>
+            <p>Check the Drafters’ Notes against both official tables for the Welsh demolition rule formerly in section 8(2).</p>
+            <a class="more" href="PLN-02.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-RG-01" class="programme-entry">
+            <span class="row-tag">RG-01 · United Kingdom</span>
+            <h3><a href="RG-01.html#reassessment">What does a blank entry on a professional register mean?</a></h3>
+            <p>Link both solicitor recognition routes in the UK register to the dated examination fee schedule for England and Wales.</p>
+            <a class="more" href="RG-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-TX-01" class="programme-entry">
+            <span class="row-tag">TX-01 · United Kingdom</span>
+            <h3><a href="TX-01.html#reassessment">Is exactly £1,000 enough for payments on account?</a></h3>
+            <p>Reconcile HMRC manuals SAM1010 and SAM121490 using the £5,000 assessment with exactly £4,000 deducted.</p>
+            <a class="more" href="TX-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+        </details>
+        <details id="phase-pilot" class="work-programme">
+          <summary>Try it with readers <small>21</small></summary><p>Give different readers the same case using the current material or a proposed aid. Count mistakes and requests for help as well as time. Keep an accessible route on paper.</p>
+          <div id="task-CON-01" class="programme-entry">
+            <span class="row-tag">CON-01 · United Kingdom</span>
+            <h3><a href="CON-01.html#reassessment">How much time is left after a repair fails?</a></h3>
+            <p>Try a repair record that captures what the buyer requested or agreed, when and with whom.</p>
+            <a class="more" href="CON-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-CON-02" class="programme-entry">
+            <span class="row-tag">CON-02 · United Kingdom</span>
+            <h3><a href="CON-02.html#reassessment">What if bespoke goods arrive faulty?</a></h3>
+            <p>Try returning a bespoke fireplace by phone and online, changing only the reason for return.</p>
+            <a class="more" href="CON-02.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-EM-01" class="programme-entry">
+            <span class="row-tag">EM-01 · Great Britain and UK tax</span>
+            <h3><a href="EM-01.html#reassessment">Can a tax status check decide a worker’s rights?</a></h3>
+            <p>Give employment advisers separate worker and hirer accounts of substitution, varying when they see the tax result.</p>
+            <a class="more" href="EM-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-EM-02" class="programme-entry">
+            <span class="row-tag">EM-02 · Great Britain</span>
+            <h3><a href="EM-02.html#reassessment">Does a break on the rota count?</a></h3>
+            <p>Run the same 12-hour shift twice, changing whether a colleague can take the calls during a break.</p>
+            <a class="more" href="EM-02.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-ENV-02" class="programme-entry">
+            <span class="row-tag">ENV-02 · England</span>
+            <h3><a href="ENV-02.html#reassessment">Can one environmental assessment do the work of another?</a></h3>
+            <p>Give residents a chart linking the Wressle emissions estimates to the study version, scenario, wells and products.</p>
+            <a class="more" href="ENV-02.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-FIN-01" class="programme-entry">
+            <span class="row-tag">FIN-01 · United Kingdom</span>
+            <h3><a href="FIN-01.html#reassessment">Does the company number identify the caller?</a></h3>
+            <p>Compare a Companies House link to FCA Firm Checker with finding the checker independently in a simulated investment offer.</p>
+            <a class="more" href="FIN-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-FIN-02" class="programme-entry">
+            <span class="row-tag">FIN-02 · United Kingdom</span>
+            <h3><a href="FIN-02.html#reassessment">Which price matters for a claim against a card issuer?</a></h3>
+            <p>Ask complaints handlers to identify the seller in each £300 fridge agreement dated 15 July 2026.</p>
+            <a class="more" href="FIN-02.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-HOU-02" class="programme-entry">
+            <span class="row-tag">HOU-02 · UK comparison</span>
+            <h3><a href="HOU-02.html#reassessment">Does a landlord always have a month to protect a deposit?</a></h3>
+            <p>Try the four countries’ deposit examples with advisers, recording registration and payment to the scheme separately.</p>
+            <a class="more" href="HOU-02.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-HOU-03" class="programme-entry">
+            <span class="row-tag">HOU-03 · England</span>
+            <h3><a href="HOU-03.html#reassessment">What does a deposit certificate actually prove?</a></h3>
+            <p>Add a delivery record for each recipient to a sample English deposit pack.</p>
+            <a class="more" href="HOU-03.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-INF-01" class="programme-entry">
+            <span class="row-tag">INF-01 · UK comparison</span>
+            <h3><a href="INF-01.html#reassessment">Whose information is the requester asking for?</a></h3>
+            <p>Ask caseworkers to follow the seven-part London request from receipt through the delayed review, item by item.</p>
+            <a class="more" href="INF-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-INF-02" class="programme-entry">
+            <span class="row-tag">INF-02 · UK comparison</span>
+            <h3><a href="INF-02.html#reassessment">Whose 40 working days are running?</a></h3>
+            <p>Test the refusal letter and review acknowledgement with someone who discovers missing environmental records later.</p>
+            <a class="more" href="INF-02.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-LX-CRIM-01" class="programme-entry">
+            <span class="row-tag">LX-CRIM-01 · England and Wales</span>
+            <h3><a href="LX-CRIM-01.html#reassessment">Can two offences at one hearing fall under different codes?</a></h3>
+            <p>Record both consecutive sentences at one hearing and change one of two six-month terms to seven months.</p>
+            <a class="more" href="LX-CRIM-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-LX-IMM-01" class="programme-entry">
+            <span class="row-tag">LX-IMM-01 · United Kingdom</span>
+            <h3><a href="LX-IMM-01.html#reassessment">Whose date selects the immigration rules?</a></h3>
+            <p>Trace each Private Life amendment for a settlement application made on 28 July 2025 and still pending the following day.</p>
+            <a class="more" href="LX-IMM-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-LX-MAINT-02" class="programme-entry">
+            <span class="row-tag">LX-MAINT-02 · Comparative</span>
+            <h3><a href="LX-MAINT-02.html#reassessment">How can a committee tell whether a rewrite changes the law?</a></h3>
+            <p>Test the prospective Welsh planning rules in both languages using plans adopted on 3 and 4 January 2016.</p>
+            <a class="more" href="LX-MAINT-02.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-PLN-01" class="programme-entry">
+            <span class="row-tag">PLN-01 · England</span>
+            <h3><a href="PLN-01.html#reassessment">Who must be told before a listed building is demolished?</a></h3>
+            <p>Test Bassetlaw’s model demolition condition with separate records for notice, council acknowledgement and Historic England’s reply or access.</p>
+            <a class="more" href="PLN-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-PLN-03" class="programme-entry">
+            <span class="row-tag">PLN-03 · England</span>
+            <h3><a href="PLN-03.html#reassessment">Does listing an object settle whether it is a building?</a></h3>
+            <p>Ask a second assessor to identify the whole structure in each Dartington list entry.</p>
+            <a class="more" href="PLN-03.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-PR-01" class="programme-entry">
+            <span class="row-tag">PR-01 · Public Contracts Regulations 2015</span>
+            <h3><a href="PR-01.html#reassessment">Which event keeps a procurement under the old rules?</a></h3>
+            <p>Ask an NHS buyer to review the dynamic purchasing system using its original record and the January 2026 notice.</p>
+            <a class="more" href="PR-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-PR-02" class="programme-entry">
+            <span class="row-tag">PR-02 · Public Contracts Regulations 2015</span>
+            <h3><a href="PR-02.html#reassessment">Can an award notice replace a procurement report?</a></h3>
+            <p>Link each correction to the field it changes in a sample report where the 2015 procurement rules still apply.</p>
+            <a class="more" href="PR-02.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-RG-02" class="programme-entry">
+            <span class="row-tag">RG-02 · United Kingdom</span>
+            <h3><a href="RG-02.html#reassessment">How much of a professional record should follow someone?</a></h3>
+            <p>Replace the proposed form with a trial receipt for certificates of good standing sent directly, including a warning about expiry.</p>
+            <a class="more" href="RG-02.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-SS-01" class="programme-entry">
+            <span class="row-tag">SS-01 · Great Britain</span>
+            <h3><a href="SS-01.html#reassessment">Why did two wages fall in one assessment period?</a></h3>
+            <p>Offer a sample Universal Credit breakdown on request showing pay, counted earnings, assessment period and the threshold crossed.</p>
+            <a class="more" href="SS-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-TRA-01" class="programme-entry">
+            <span class="row-tag">TRA-01 · Great Britain</span>
+            <h3><a href="TRA-01.html#reassessment">When does a temporary road closure expire?</a></h3>
+            <p>Simulate two closures for an English council’s own roadworks ending a minute apart on 3 October 2028.</p>
+            <a class="more" href="TRA-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+        </details>
+        <details id="phase-coordinate" class="work-programme">
+          <summary>Agree who checks what <small>4</small></summary><p>Settle who can inspect the evidence, how to select files and what to do when the record is incomplete. Start with fictional files if access is sensitive.</p>
+          <div id="task-DAT-01" class="programme-entry">
+            <span class="row-tag">DAT-01 · United Kingdom</span>
+            <h3><a href="DAT-01.html#reassessment">Can one decision restrict every data right?</a></h3>
+            <p>Agree how authorised reviewers will sample immigration access requests independently of the exemption log.</p>
+            <a class="more" href="DAT-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-INF-03" class="programme-entry">
+            <span class="row-tag">INF-03 · Monitored UK bodies</span>
+            <h3><a href="INF-03.html#reassessment">Does a timely reply mean the authority got it right?</a></h3>
+            <p>Agree which requests to sample by date of receipt and when to check those same files again.</p>
+            <a class="more" href="INF-03.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-LOC-01" class="programme-entry">
+            <span class="row-tag">LOC-01 · England</span>
+            <h3><a href="LOC-01.html#reassessment">Must a council record the same decision twice?</a></h3>
+            <p>Agree which records can stand in for a written account of an officer’s delegated planning decision.</p>
+            <a class="more" href="LOC-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+          <div id="task-LX-MAINT-01" class="programme-entry">
+            <span class="row-tag">LX-MAINT-01 · UK comparison</span>
+            <h3><a href="LX-MAINT-01.html#reassessment">Can a law with no incoming links be safely repealed?</a></h3>
+            <p>Agree who will check each territorial version and surviving use of the compensation amendment before recommending any repeal.</p>
+            <a class="more" href="LX-MAINT-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+        </details>
+        <details id="phase-hold" class="work-programme">
+          <summary>Leave the provision in place <small>1</small></summary><p>Keep the law and its history accessible. Reopen the proposal only if the evidence addresses the remaining difficulty.</p>
+          <div id="task-REP-01" class="programme-entry">
+            <span class="row-tag">REP-01 · UK comparison</span>
+            <h3><a href="REP-01.html#reassessment">Has the amendment to compensation law finished its work?</a></h3>
+            <p>Leave section 28 of the Criminal Appeal Act 1995 in place with a note on Scotland and older compensation claims.</p>
+            <a class="more" href="REP-01.html#priority">Who could try it and what to check <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          </div>
+        </details>
+      </section>
+      <aside class="companion">
+        <p>Read the case for each decision and the practical test that could change it.</p>
+        <a href="reassessment.html" class="more">Read the 35 decisions <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+      </aside>
+      <div class="continue"><span>Next in the report</span><a class="row" href="review.html">
+  <div><h2>What changed under scrutiny?</h2></div>
+  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a></div>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="page-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div>
+        <a href="index.html" class="brand"><img src="assets/mark.svg" width="30" height="30" alt="">Lexfold</a>
+        <p>Independent, AI-assisted research on UK legislation. The studies use the law at <strong>1 January 2025</strong> unless a later date is given. This is research, not legal advice.</p>
+      </div>
+      <nav aria-label="About the research">
+        <a href="method.html">How we work</a>
+        <a href="updates.html">Later developments</a>
+        <a href="review.html">Critical review</a>
+        <a href="downloads.html#credits">Credits and reuse</a>
+      </nav>
+      <nav aria-label="Research materials">
+        <a href="proof-library.html">The proof library</a>
+        <a href="downloads.html">Data and downloads</a>
+        <a href="sources.html">Source library</a>
+        <a href="search.html">Search the publication</a>
+      </nav>
+    </div>
+    <div class="colophon"><span>December 2026 edition</span><a href="#top">Back to top <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-top"/></svg></a></div>
+  </div>
+</footer>
+<dialog id="quick-search" aria-labelledby="quick-title">
+  <div class="modal-head"><h2 id="quick-title">Search Lexfold</h2><button type="button" data-close aria-label="Close search"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button></div>
+  <form action="search.html" method="get" role="search" data-search-form>
+    <label class="search-box"><svg class="icon" width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><input type="search" name="q" aria-label="Search all research" placeholder="Try a case, Act or question" autocomplete="off"></label>
+    <p role="status" class="search-status"></p>
+    <div class="results"></div>
+    <button class="more-results" type="submit">Open full search <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></button>
+  </form>
+</dialog>
+</body>
+</html>

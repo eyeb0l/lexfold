@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, row %}
+{% block main %}
+{{ intro('Draft legislation', 'Seven exercises in rewriting a rule. A second reading found two clauses we would amend and five more cases to test. The original drafts remain beside the source law so you can check our judgement. None has legal force.') }}
+<div class="subnav"><a href="downloads/draft-legislation.md" download>{{ icon('download',16) }} All clauses and notes</a><a href="proofs.html">Worked cases and proofs</a><a href="calendar.html">Compare dates</a><a href="comparison.html#evidence">Check for later amendments</a></div>
+<div class="collection">
+  {% for draft in drafts %}
+  {{ row(draft.id + '.html',draft.title, tag=draft.id,description=second[draft.id].title, side=second[draft.id].finding) }}
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,148 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% macro pins(r, entries) -%}
+  {%- for n, page in entries -%}
+    <a class="dir-pin" href="{{ r.pdf }}#page={{ page }}">[{{ n }}] <small>p {{ page }}</small></a>
+  {%- endfor -%}
+{%- endmacro %}
+{% block main %}
+{{ intro(title, 'Explore 1,378 references in UK Supreme Court judgments. See what two readers made of the difficult ones.', [('report','Research'), ('follow',chapters.follow.title)]) }}
+<div class="dir-examples">
+  <div>
+    <h2>Two references on one page</h2>
+    <p>In <em>Kolicaj</em>, both point to 26(ii). Can you find the answer to both questions there?</p>
+  </div>
+  <div class="dir-pair">
+    <a href="#dir-25-49-80-1"><span>[80]</span><strong>Was advance warning required?</strong>{{ icon('east',18) }}</a>
+    <a href="#dir-25-49-82-1"><span>[82]</span><strong>What had the parties agreed?</strong>{{ icon('east',18) }}</a>
+  </div>
+</div>
+<nav class="subnav" aria-label="Working with the references">
+  <a href="#register">Search {{ icon('down',15) }}</a>
+  <a href="follow.html">Read the findings</a>
+  <a href="#method">What counts?</a>
+  <a href="paragraphs.html">Find a paragraph</a>
+  <a href="downloads/follow.tsv" download>{{ icon('download',16) }} Download the readings</a>
+</nav>
+<section class="dir-register" id="register" aria-labelledby="find-reference">
+  <h2 id="find-reference">Search the register</h2>
+  <p>The arrow leads from the paragraph to the number it gives online. Page links open the Court’s PDF, counting the cover as page 1.</p>
+  <nav hidden data-filter-link="directions-list" aria-label="Selections from the register" class="dir-quick">
+    <a href="directions.html?answer=miss&amp;pattern=primary#register">21 main misses</a>
+    <a href="directions.html?check=change#register">9 changed answers</a>
+    <a href="directions.html?answer=other&amp;pattern=primary#register">24 leads into other texts</a>
+    <a href="directions.html?check=editions#register">4 differences in print</a>
+  </nav>
+  {{ filters('directions-list','Case, citation or words',options,'Perry or full stop') }}
+  <noscript><p>All 1,378 entries follow in case order. Use Find in your browser for a party or citation.</p></noscript>
+  <div id="directions-list" data-page-size="25">
+  {% for r in rows %}
+    <details id="{{ r.id }}" class="dir" data-item data-case="{{ r.case }}" data-answer="{{ r.answer }}" data-pattern="{{ r.pattern }}" data-check="{{ r.flags|join('|') }}">
+      <summary>
+        <span class="dir-law">{{ r.cite }}<small>{{ r.name }}</small></span>
+        <span class="dir-route"><span>[{{ r.source }}]</span> {{ icon('east', 17) }} <span class="sr">points to </span><span>{{ r.address }} {{ r.points }}{% if r.several %}<small>{{ 'Direction' if r.reverse else 'Number' }} first · Match {{ r.ordinal }}</small>{% endif %}</span></span>
+        <span class="dir-first">{{ labels[r.answer] }}{% if 'change' in r.flags %}<small>Second reading differs</small>{% elif r.pdf_address %}<small>PDF number differs</small>{% elif r.reverse %}<small>Direction first</small>{% endif %}</span>
+      </summary>
+      <div class="dir-body">
+        <div class="dir-opens">
+          <div>
+            <h3>Where to start</h3>
+            <a href="{{ r.pdf }}#page={{ r.page }}">[{{ r.source }}] on PDF page {{ r.page }}{% if r.end != r.page %}–{{ r.end }}{% endif %}</a>
+            <p>{{ 'Direction' if r.reverse else 'Number' }} first · Match {{ r.ordinal }} in [{{ r.source }}]</p>
+          </div>
+          <div>
+            {% if r.other %}
+            <h3>Where the numbering changes</h3>
+            <p>{{ r.other.owner }}</p>
+            {% else %}
+            <h3>Where the web text points</h3>
+            <div class="dir-pins">{{ pins(r,r.targets) }}</div>
+            {% if r.pdf_address %}<p>The PDF gives {{ r.pdf_address }} instead.</p>{{ pins(r,r.pdf_targets) }}{% endif %}
+            {% endif %}
+          </div>
+        </div>
+        {% if r.warning %}
+        <p class="dir-flag">The number check flags this reference. {% if 'absent' in r.warning %}The surrounding judgment has no such main paragraph.{% elif 'opposite' in r.warning %}At least one number is in the opposite direction in the surrounding judgment.{% else %}One number points to the paragraph containing the direction.{% endif %}</p>
+        {% endif %}
+        <div class="dir-read">
+          <div><h3>First reading <span>{{ labels[r.answer] }}</span></h3>
+            <p>{{ r.why }}</p>
+            {% if r.extra and not r.aid %}<div class="dir-pins">See also {{ pins(r,r.extra) }}</div>{% endif %}
+          </div>
+          {% if r.second and r.second[0] != r.answer %}
+          <div><h3>Second reading <span>{{ labels[r.second[0]] }}</span></h3>
+            <p>{{ r.second[2] }}</p>
+            {% if r.second_pins and r.second_pins != r.extra %}<div class="dir-pins">See also {{ pins(r,r.second_pins) }}</div>{% endif %}
+          </div>
+          {% endif %}
+        </div>
+        {% if r.aid %}
+        <div class="dir-aids">
+          <h3>Page to try</h3>
+          {% for p in r.aid %}<a href="{{ r.pdf }}#page={{ p.page }}">{{ p.label }} · p {{ p.page }}</a>{% endfor %}
+        </div>
+        {% endif %}
+        {% if r.second and r.second[0] == r.answer %}
+        <details class="dir-confirm">
+          <summary>Second reading reached the same answer</summary>
+          <p>{{ r.second[2] }}</p>
+          {% if r.second_pins and r.second_pins != r.extra %}<div class="dir-pins">See also {{ pins(r,r.second_pins) }}</div>{% endif %}
+        </details>
+        {% endif %}
+        {% if r.editorial %}
+        <div class="dir-after">
+          <h3>Editorial assessment <span>{{ labels[r.editorial.view] }}</span></h3>
+          <p>{{ r.editorial.explanation }}</p>
+          {% if r.editorial_pins %}<div class="dir-pins">See also {{ pins(r,r.editorial_pins) }}</div>{% endif %}
+        </div>
+        {% endif %}
+        {% if r.other %}
+        <div class="dir-after">
+          <h3>{{ r.other.from }} → {{ r.other.to }} <span>{{ labels[r.other.status] }}</span></h3>
+          <p>{{ r.other.explanation }}</p>
+          <ul class="dir-docs">
+          {% for u, label, note in r.other.sources %}<li><a href="{{ u }}">{{ label }}</a> <span>{{ note }}</span></li>{% endfor %}
+          </ul>
+        </div>
+        {% endif %}
+        {% if r.later %}
+        <div class="dir-after">
+          <h3>{{ r.later.title }}</h3>
+          <p>{{ r.later.body }}</p>
+          <div class="dir-links">{% for u,label in r.later.sources %}<a href="{{ u }}">{{ label }}</a>{% endfor %}</div>
+        </div>
+        {% endif %}
+        {% if r.also %}
+        <div class="dir-links dir-related">Same destination
+          {% for id,n,j,label in r.also %}<a href="#{{ id }}">[{{ n }}] · Match {{ j }} · {{ label }}</a>{% endfor %}
+        </div>
+        {% endif %}
+        <div class="dir-links dir-meta">
+          <a href="{{ r.html }}">Court web text</a>
+          <a href="paragraphs.html#book-{{ r.case }}">Page index</a>
+          <a href="#{{ r.id }}">Link to this reference</a>
+          <small>{{ r.key }}{% if r.previous %} · First study · {{ labels[r.previous] }}{% endif %}</small>
+        </div>
+      </div>
+    </details>
+  {% endfor %}
+  </div>
+</section>
+<section class="dir-method" id="method">
+  <h2>What counts?</h2>
+  <div>
+    <p>Of 130 judgments from 2024 to 1 December 2026, 116 supplied at least one of the 1,364 main matches. The supplementary search found another 14 with the direction first. The match number starts afresh for each word order in each paragraph.</p>
+    <p>Read a range through to its end. Only numbers that appear in the direction get links. A destination opens where the paragraph begins. <strong>Page to try</strong> opens where we found the particular passage. Suggestions are editorial and may refer to just one part of an argument.</p>
+    <p>The first AI reading distinguishes a complete answer, a partial answer, a miss and a reference using another numbering scheme. A second reading covered all 72 partial answers and misses and a selection of the rest. An editorial assessment leaves the earlier readings intact.</p>
+    <p>Of the 1,340 main directions within the same judgment, 151 destinations recur. Compare the 12 that received different first answers. We group by judgment, exact address and direction, including the subdivision. The same paragraph can be useful for one purpose and useless for another.</p>
+    <div class="dir-links">
+      <a href="downloads/follow.json" download>All readings</a>
+      <a href="downloads/follow-test.json" download>Number checks</a>
+      <a href="downloads/follow-others.json" download>Changes of speaker</a>
+      <a href="downloads/follow-pages.json" download>Suggested pages</a>
+      <a href="downloads/follow-review.json" download>Disagreements</a>
+      <a href="downloads/follow-notes.json" download>Further checks</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

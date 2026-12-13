@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, contents, sources, row %}
+{% block main %}
+{{ intro(area.name, '' if area.proposals else area.analysis, parent=[('areas','Areas of law')]) }}
+<div class="reading-grid">
+  {% set links=[('catalogue.html?area=' + (area.name|urlencode),'Filter the catalogue')] if area.proposals else [] %}
+  {% for key,name in area.get('tools',[]) %}{% set _ = links.append((key|url,name)) %}{% endfor %}
+  {{ contents(outline, links) }}
+  <div class="article-body">
+    {% if area.proposals %}
+    <section class="prose" id="context">
+      <h2>The legal setting</h2>
+      <p class="baseline-mark">Original study <span>Law at {{ baseline }}</span></p>
+      {{ area.analysis|paragraphs }}
+    </section>
+    <section class="supplement" id="questions">
+      <h2>Questions and proposals</h2>
+      {% for d in area.proposals %}{{ row(d.id + '.html',guide[d.id].question,description=notes[d.id].title,side=decisions[notes[d.id].action][0],heading='h3') }}{% endfor %}
+    </section>
+    {% endif %}
+    {% if area.studies %}
+    <section class="supplement" id="studies">
+      <h2>Research</h2>
+      {% for chapter in area.studies %}
+      {{ row(chapter.key + '.html',chapter.title,description=chapter.description,side=chapter.minutes|string + ' min',heading='h3') }}
+      {% endfor %}
+    </section>
+    {% endif %}
+    {% if readings %}<section class="supplement" id="further"><h2>Further reading</h2>{% for href, name in readings %}{{ row(href, name, heading='h3') }}{% endfor %}</section>{% endif %}
+    {% if area.get('sources') %}
+    <section class="supplement" id="sources">
+      <h2>Primary reading</h2>{{ sources(area.sources,registry) }}
+    </section>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

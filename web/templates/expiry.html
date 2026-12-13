@@ -1,0 +1,30 @@
+<figure class="filing" id="change-the-dates" data-choice="dates">
+  <figcaption>Can the studio rely on the interim?</figcaption>
+  <div class="expiry-options" hidden>
+    {% for field, caption, month, options, selected in [('begin','Period begins','Oct 2024',['30','31'],'30'),('claim','Claim filed','Mar 2025',['19','20'],'20')] %}
+    <fieldset>
+      <legend>{{ caption }}</legend>
+      <div>
+        {% for item in options %}
+        <label><input type="radio" name="{{ field }}" value="{{ item }}"{% if item==selected %} checked{% endif %}><span>{{ item }} {{ month }}</span></label>
+        {% endfor %}
+      </div>
+    </fieldset>
+    {% endfor %}
+  </div>
+  <p class="sr" role="status"></p>
+  <div class="expiry-track">
+    <div><b>Period ends</b><span>31 Dec 2024</span><strong>In force</strong></div>
+    <div><b>Form sent</b><span>15 Jan 2025</span><strong>In force</strong></div>
+    <div><b>Expiry</b><span>31 Jan 2025</span><strong>Last day</strong></div>
+    <div><b>Claim filed</b><span data-filing-day>19 or 20 Mar</span><strong>Expired</strong></div>
+  </div>
+  {% for row in data %}
+  <section class="expiry-result" data-option="{{ row.key }}">
+    <h3>{{ row.start }} October start · Filed {{ row.filed }} March</h3>
+    <p class="filing-rule">{{ row.title }}</p>
+    <p class="filing-verdict">{{ row.outcome }}</p>
+    <p class="filing-why">{{ row.reason }}</p>
+  </section>
+  {% endfor %}
+</figure>

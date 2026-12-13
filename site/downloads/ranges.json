@@ -1,0 +1,70 @@
+[
+  {
+    "code": "range-ukpga-18-1125",
+    "case": "endpoints",
+    "key": "ukpga/2025/18/enacted",
+    "index": 1125,
+    "label": "(3)",
+    "href": "#section-126-3",
+    "source": "https://www.legislation.gov.uk/ukpga/2025/18/enacted",
+    "provision": "https://www.legislation.gov.uk/ukpga/2025/18/section/127/2/enacted",
+    "kind": "context",
+    "reason": "Section 127(3) begins the amendments to section 18A, but this link jumps to section 126(3), which opens a different amendment to section 18E.",
+    "suggested": "https://www.legislation.gov.uk/ukpga/2025/18/enacted#section-127-3",
+    "evidence": [
+      "https://www.legislation.gov.uk/ukpga/2025/18/pdfs/ukpga_20250018_en.pdf#page=171",
+      "https://www.legislation.gov.uk/ukpga/2025/18/section/127/enacted"
+    ]
+  },
+  {
+    "code": "range-ukpga-28-372",
+    "case": "endpoints",
+    "key": "ukpga/2025/28/enacted",
+    "index": 372,
+    "label": "(2)",
+    "href": "#section-75-2",
+    "source": "https://www.legislation.gov.uk/ukpga/2025/28/enacted",
+    "provision": "https://www.legislation.gov.uk/ukpga/2025/28/section/78/1/enacted",
+    "kind": "context",
+    "reason": "The instruction names amendments to social security legislation that begin in section 78(2), while this link leads to a regulation-making power in section 75.",
+    "suggested": "https://www.legislation.gov.uk/ukpga/2025/28/enacted#section-78-2",
+    "evidence": [
+      "https://www.legislation.gov.uk/ukpga/2025/28/pdfs/ukpga_20250028_en.pdf#page=53",
+      "https://www.legislation.gov.uk/ukpga/2025/28/section/78/enacted"
+    ]
+  },
+  {
+    "code": "range-ukpga-28-373",
+    "case": "endpoints",
+    "key": "ukpga/2025/28/enacted",
+    "index": 373,
+    "label": "(4)",
+    "href": "#section-75-4",
+    "source": "https://www.legislation.gov.uk/ukpga/2025/28/enacted",
+    "provision": "https://www.legislation.gov.uk/ukpga/2025/28/section/78/1/enacted",
+    "kind": "context",
+    "reason": "Section 78(4) supplies the last amendment in this range, but the link leads to section 75 on regulations.",
+    "suggested": "https://www.legislation.gov.uk/ukpga/2025/28/enacted#section-78-4",
+    "evidence": [
+      "https://www.legislation.gov.uk/ukpga/2025/28/pdfs/ukpga_20250028_en.pdf#page=53",
+      "https://www.legislation.gov.uk/ukpga/2025/28/section/78/enacted"
+    ]
+  },
+  {
+    "code": "range-ukpga-28-550",
+    "case": "endpoints",
+    "key": "ukpga/2025/28/enacted",
+    "index": 550,
+    "label": "subsections (2)",
+    "href": "#section-99-2",
+    "source": "https://www.legislation.gov.uk/ukpga/2025/28/enacted",
+    "provision": "https://www.legislation.gov.uk/ukpga/2025/28/section/102/1/enacted",
+    "kind": "context",
+    "reason": "Section 102(2) begins the amendments to section 115A, but this link leads to a change to section 71ZE in section 99(2).",
+    "suggested": "https://www.legislation.gov.uk/ukpga/2025/28/enacted#section-102-2",
+    "evidence": [
+      "https://www.legislation.gov.uk/ukpga/2025/28/pdfs/ukpga_20250028_en.pdf#page=73",
+      "https://www.legislation.gov.uk/ukpga/2025/28/section/102/enacted"
+    ]
+  }
+]

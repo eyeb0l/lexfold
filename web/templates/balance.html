@@ -1,0 +1,34 @@
+<figure class="response-sheet day-trial" id="two-endpoints">
+  <figcaption><strong>The original dates</strong><span>Leave on day 1 · Release on day 5 · Expiry on day 8</span></figcaption>
+  <fieldset>
+    <legend>When does custody resume?</legend>
+    <div>
+      {% for row in data %}
+      <label><input type="radio" name="return" value="{{ loop.index }}"{% if loop.index==2 %} checked{% endif %}><span>Day {{ row.back }}</span></label>
+      {% endfor %}
+    </div>
+  </fieldset>
+  <div aria-live="polite" aria-atomic="true">
+    {% for row in data %}
+    <section class="received trial-{{ loop.index }}" aria-label="Custody resumes on day {{ row.back }}">
+      <p class="receipt-label">Back on day {{ row.back }} · {{ row.balance }} days left · {{ row.delay }} whole days away</p>
+      <table class="endpoint-table">
+        <caption class="sr">Outcomes for a return on day {{ row.back }}</caption>
+        <thead><tr><th scope="col">Rule</th><th scope="col">Release</th><th scope="col">Expiry</th></tr></thead>
+        <tbody>
+        {% for name,dates in [('Balance',row.capped),('Delay',row.deferred)] %}
+          <tr>
+            <th scope="row">{{ name }}</th>
+            {% for day in dates %}
+            <td{% if row.capped[loop.index0] != row.deferred[loop.index0] %} class="differs"{% endif %}>Day {{ day }}</td>
+            {% endfor %}
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p class="test-conclusion">{% if row.capped == row.deferred %}Both dates agree. No whole day has passed outside custody.{% elif row.capped[0] == row.deferred[0] %}Release is the same. Expiry moves by {{ row.delay }} days under the delay rule.{% else %}Both dates differ. The balance runs to day {{ row.candidate }}, but the cap stops it at day {{ row.capped[1] }}.{% endif %}</p>
+    </section>
+    {% endfor %}
+  </div>
+  <p class="test-caveat">These are invented dates. The comparison assumes a single term with no adjustment for other events.</p>
+</figure>

@@ -1,0 +1,19 @@
+<figure id="and-or-to" class="scope-pair">
+  <figcaption>Read the word between the numbers</figcaption>
+  <p>Each opening links to its own (2) and (4). Which one also tells you to use (3) when amending the Housing Act?</p>
+  {% for row in pair %}
+  <div class="scope-row">
+    <div class="scope-start">
+      <a href="{{ row.url }}1">Section {{ row.section }}(1)</a>
+      <span>(2) <strong>{{ row.join }}</strong> (4)</span>
+    </div>
+    {% for n in (2,3,4) %}
+    <a class="scope-member{% if n not in row.members %} outside{% endif %}" href="{{ row.url }}{{ n }}">
+      <span><span class="sr">Section {{ row.section }}</span>({{ n }})</span>
+      <small>{{ 'Amendment' if n in row.members else 'Saving' }}</small>
+    </a>
+    {% endfor %}
+  </div>
+  {% endfor %}
+  <p>Open either (3) in the text. Section 62(3) keeps regulations in effect. Section 105(3) adds words to the Housing Act.</p>
+</figure>

@@ -1,0 +1,2610 @@
+{
+  "baseline": "2025-01-01",
+  "comparison": "2026-12-01",
+  "contrasts": {
+    "control": {
+      "anchor": "regulation-13-6",
+      "earlier_sha256": "8df650b4f852133b8b433fec0560b3db2423e4308f33b5e21ba8e95d3191fa04",
+      "earlier_words": "In determining for the purposes of this regulation whether the lawfulness principle in Article 5(1)(a) of the UK GDPR would be contravened by the disclosure of information, Article 6(1) of the UK GDPR (lawfulness) is to be read as if the second sub-paragraph (disapplying the legitimate interests gateway in relation to public authorities) were omitted.",
+      "later_sha256": "e4ccb55279a7e34baaed1402733e34a63b950ba25f17447c3bdf474234a0732a",
+      "later_text": "instructed",
+      "later_words": "In determining for the purposes of this regulation whether the lawfulness principle in Article 5(1)(a) of the UK GDPR would be contravened by the disclosure of information, Article 6(1) of the UK GDPR (lawfulness) is to be read as if the second sub-paragraph (disapplying the legitimate interests gateways in relation to public authorities) disapplied only the gateway in point (ea) (recognised legitimate interests).",
+      "replacements": [
+        {
+          "new": "gateways",
+          "old": "gateway"
+        },
+        {
+          "new": "disapplied only the gateway in point (ea) (recognised legitimate interests)",
+          "old": "were omitted"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "anchor": "section-59A-1-a",
+        "earlier_sha256": "f5d9ddb51ba5bb6b191397d0d3139639e40d3bb94b75541143dacd866eecedc1",
+        "earlier_words": "he is assessed to income tax under section 9 of this Act in any amount, and",
+        "later_sha256": "f5d9ddb51ba5bb6b191397d0d3139639e40d3bb94b75541143dacd866eecedc1",
+        "later_text": "earlier",
+        "later_words": "he is assessed to income tax under section 9 of this Act in any amount, and",
+        "ordinal": 1,
+        "replacements": [
+          {
+            "new": "section 8 or 8A",
+            "old": "section 9"
+          }
+        ]
+      },
+      {
+        "anchor": "section-59A-4A-a",
+        "earlier_sha256": "12b0394a6c43a89de9455a49eea5286c7c5548515c1c147d85b8e75ebd18e064",
+        "earlier_words": "the taxpayer is assessed to income tax under section 9 of this Act after the date on or before which either payment on account is required to be made, or",
+        "later_sha256": "12b0394a6c43a89de9455a49eea5286c7c5548515c1c147d85b8e75ebd18e064",
+        "later_text": "earlier",
+        "later_words": "the taxpayer is assessed to income tax under section 9 of this Act after the date on or before which either payment on account is required to be made, or",
+        "ordinal": 2,
+        "replacements": [
+          {
+            "new": "section 8 or 8A",
+            "old": "section 9"
+          }
+        ]
+      },
+      {
+        "anchor": "section-230-6",
+        "earlier_sha256": "00edcfbef5d5f826dd3ea2702bb2f418783a134347950e081f13ba6aa0e0873f",
+        "earlier_words": "This section has effect subject to sections 43K , 47B(3) and 49B(10); and for the purposes of Part XIII so far as relating to Part IVA or section 47B, “ worker ”, “ worker’s contract ” and, in relation to a worker, “ employer ”, “ employment ” and “ employed ” have the extended meaning given by section 43K.",
+        "later_sha256": "00edcfbef5d5f826dd3ea2702bb2f418783a134347950e081f13ba6aa0e0873f",
+        "later_text": "earlier",
+        "later_words": "This section has effect subject to sections 43K , 47B(3) and 49B(10); and for the purposes of Part XIII so far as relating to Part IVA or section 47B, “ worker ”, “ worker’s contract ” and, in relation to a worker, “ employer ”, “ employment ” and “ employed ” have the extended meaning given by section 43K.",
+        "ordinal": 11,
+        "replacements": [
+          {
+            "new": ", 49B(10) and 49C(12)",
+            "old": "and 49B(10)"
+          }
+        ]
+      },
+      {
+        "anchor": "regulation-13-3A-b",
+        "earlier_sha256": "8fbe8031a4bb584c386ea6017cab29604b72309da7eb9f69f7e0e238bdb18393",
+        "earlier_words": "on a request under section 45(1)(b) of that Act (law enforcement processing: right of access by the data subject), the information would be withheld in reliance on subsection (4) of that section, or",
+        "later_sha256": "8fbe8031a4bb584c386ea6017cab29604b72309da7eb9f69f7e0e238bdb18393",
+        "later_text": "earlier",
+        "later_words": "on a request under section 45(1)(b) of that Act (law enforcement processing: right of access by the data subject), the information would be withheld in reliance on subsection (4) of that section, or",
+        "ordinal": 16,
+        "replacements": [
+          {
+            "new": "section 45(4) or 78A of that Act",
+            "old": "subsection (4) of that section"
+          }
+        ]
+      },
+      {
+        "anchor": "regulation-13-5B-d",
+        "earlier_sha256": "0dd4ad76fbbef450678c8554275b20789aa5ba0f12889268d20eb77ced84676f",
+        "earlier_words": "on a request under section 45(1)(a) of the Data Protection Act 2018 (law enforcement processing: right of access by the data subject), the information would be withheld in reliance on subsection (4) of that section;",
+        "later_sha256": "0dd4ad76fbbef450678c8554275b20789aa5ba0f12889268d20eb77ced84676f",
+        "later_text": "earlier",
+        "later_words": "on a request under section 45(1)(a) of the Data Protection Act 2018 (law enforcement processing: right of access by the data subject), the information would be withheld in reliance on subsection (4) of that section;",
+        "ordinal": 17,
+        "replacements": [
+          {
+            "new": "section 45(4) or 78A of that Act",
+            "old": "subsection (4) of that section"
+          }
+        ]
+      }
+    ]
+  },
+  "controls": {
+    "appearances": 1150,
+    "effect_ids": 475,
+    "effect_uris": 480,
+    "late": [
+      {
+        "locators": [
+          "ukpga/2000/8/section/19",
+          "ukpga/2000/8/section/22",
+          "ukpga/2000/8/section/347",
+          "ukpga/2000/8/section/39"
+        ],
+        "modified": "2026-12-07",
+        "target": "s. 204A(2)(ad)",
+        "uri": "http://www.legislation.gov.uk/id/effect/key-5025b3e852fc76fe9eedc7fe1b9bcdc5"
+      },
+      {
+        "locators": [
+          "ukpga/2000/8/section/19",
+          "ukpga/2000/8/section/22",
+          "ukpga/2000/8/section/347",
+          "ukpga/2000/8/section/39"
+        ],
+        "modified": "2026-12-07",
+        "target": "s. 204A(6)(ad)",
+        "uri": "http://www.legislation.gov.uk/id/effect/key-6bd6e98c3908cd99d6cf632804c77097"
+      },
+      {
+        "locators": [
+          "ukpga/2000/8/section/19",
+          "ukpga/2000/8/section/22",
+          "ukpga/2000/8/section/347",
+          "ukpga/2000/8/section/39"
+        ],
+        "modified": "2026-12-07",
+        "target": "s. 1A(6)(cze)",
+        "uri": "http://www.legislation.gov.uk/id/effect/key-76ca7603da84712fb6ef0ea8db65a440"
+      },
+      {
+        "locators": [
+          "asp/2002/13/section/21"
+        ],
+        "modified": "2026-12-07",
+        "target": "sch. 1 para. 61D",
+        "uri": "http://www.legislation.gov.uk/id/effect/key-8f85fba229ac8b1eaae7527474e0b9e8"
+      },
+      {
+        "locators": [
+          "ukpga/2000/8/section/19",
+          "ukpga/2000/8/section/22",
+          "ukpga/2000/8/section/347",
+          "ukpga/2000/8/section/39"
+        ],
+        "modified": "2026-12-07",
+        "target": "s. 137FBD",
+        "uri": "http://www.legislation.gov.uk/id/effect/key-ba9491021804fa202f736a2045969fd2"
+      }
+    ],
+    "repeated_ids": [
+      {
+        "id": "key-034b6bacf3333a392ad045b41bdc603f",
+        "locators": [
+          "uksi/2013/376/regulation/21",
+          "uksi/2013/376/regulation/61"
+        ],
+        "records": [
+          {
+            "Modified": "2026-11-02T12:33:12Z",
+            "Row": "12",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-034b6bacf3333a392ad045b41bdc603f"
+          },
+          {
+            "Modified": "2021-07-06T15:44:13Z",
+            "Row": "6",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-dece2ac68943875fe1f735d382a80b8c"
+          }
+        ],
+        "target": "Table of Contents"
+      },
+      {
+        "id": "key-472c21291a42b9cc01d3bb99c5389aae",
+        "locators": [
+          "uksi/2013/376/regulation/21",
+          "uksi/2013/376/regulation/61"
+        ],
+        "records": [
+          {
+            "Modified": "2026-11-02T12:33:12Z",
+            "Row": "15",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-472c21291a42b9cc01d3bb99c5389aae"
+          },
+          {
+            "Modified": "2021-07-06T15:44:13Z",
+            "Row": "9",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-9dc0dd850a228c7a5fd2cd79b91835b2"
+          }
+        ],
+        "target": "Table of Contents"
+      },
+      {
+        "id": "key-58923684027b62ca69312b66db403778",
+        "locators": [
+          "uksi/2013/376/regulation/21",
+          "uksi/2013/376/regulation/61"
+        ],
+        "records": [
+          {
+            "Modified": "2026-11-02T12:33:12Z",
+            "Row": "14",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-58923684027b62ca69312b66db403778"
+          },
+          {
+            "Modified": "2021-07-06T15:44:13Z",
+            "Row": "8",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-b874f72bd541671eecd6c8a5d7a36916"
+          }
+        ],
+        "target": "Table of Contents"
+      },
+      {
+        "id": "key-a2c2ea9db4496b3d311b0f0961a7b032",
+        "locators": [
+          "uksi/2013/376/regulation/21",
+          "uksi/2013/376/regulation/61"
+        ],
+        "records": [
+          {
+            "Modified": "2026-11-02T12:33:12Z",
+            "Row": "13",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-a2c2ea9db4496b3d311b0f0961a7b032"
+          },
+          {
+            "Modified": "2021-07-06T15:44:13Z",
+            "Row": "7",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-f992fc30d3d35a10a0b9e55e07a6390b"
+          }
+        ],
+        "target": "Table of Contents"
+      },
+      {
+        "id": "key-d8f79d3b9d8eda2a95d629146c960ea2",
+        "locators": [
+          "uksi/2013/376/regulation/21",
+          "uksi/2013/376/regulation/61"
+        ],
+        "records": [
+          {
+            "Modified": "2021-07-06T15:44:13Z",
+            "Row": "5",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-2aeca822ee81d34adb530deb3f1eb2f8"
+          },
+          {
+            "Modified": "2026-11-02T12:33:12Z",
+            "Row": "11",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-d8f79d3b9d8eda2a95d629146c960ea2"
+          }
+        ],
+        "target": "Table of Contents"
+      }
+    ],
+    "stamped_uris": 468,
+    "uri_dates_after_baseline": 382,
+    "uri_suffix_differs": 20,
+    "with_notices": 73
+  },
+  "notices": [
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2017/32",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-3917812f94c330315f7d35607799c9d3",
+      "endpoints": [
+        {
+          "Ref": "section-59A-1-a",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1970/9/section/59A/1/a",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-3917812f94c330315f7d35607799c9d3",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "ukpga/1970/9/section/59A",
+      "modified": "2026-03-30T14:12:22Z",
+      "ordinal": 1,
+      "provision": "Sch. 14 para. 23(2)",
+      "publisher": {
+        "AffectingEffectsExtent": "E+W+S+N.I."
+      },
+      "ranges": [],
+      "reading": 1,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "section-59A-1-a",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1970/9/section/59A/1/a",
+            "text": "s. 59A(1)(a)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "schedule-14",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2017/32/schedule/14",
+            "text": "Sch. 14 "
+          },
+          {
+            "Ref": "schedule-14-paragraph-23-2",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2017/32/schedule/14/paragraph/23/2",
+            "text": "para. 23(2)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-61-6",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2017/32/section/61/6",
+            "text": "s. 61(6)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Finance (No. 2) Act 2017",
+      "target": "s. 59A(1)(a)",
+      "target_title": "Taxes Management Act 1970",
+      "type": "words substituted",
+      "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2017/32",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-06dd811308c4f825f69a00d9fe4d1efa",
+      "endpoints": [
+        {
+          "Ref": "section-59A-4A-a",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1970/9/section/59A/4A/a",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-06dd811308c4f825f69a00d9fe4d1efa",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "ukpga/1970/9/section/59A",
+      "modified": "2026-03-30T14:12:22Z",
+      "ordinal": 2,
+      "provision": "Sch. 14 para. 23(3)",
+      "publisher": {
+        "AffectingEffectsExtent": "E+W+S+N.I."
+      },
+      "ranges": [],
+      "reading": 1,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "section-59A-4A-a",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1970/9/section/59A/4A/a",
+            "text": "s. 59A(4A)(a)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "schedule-14",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2017/32/schedule/14",
+            "text": "Sch. 14 "
+          },
+          {
+            "Ref": "schedule-14-paragraph-23-3",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2017/32/schedule/14/paragraph/23/3",
+            "text": "para. 23(3)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-61-6",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2017/32/section/61/6",
+            "text": "s. 61(6)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Finance (No. 2) Act 2017",
+      "target": "s. 59A(4A)(a)",
+      "target_title": "Taxes Management Act 1970",
+      "type": "words substituted",
+      "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2015/5",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-cad0da4b510e28ee5e537d5862c87bff",
+      "endpoints": [
+        {
+          "Ref": "section-59A",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1970/9/section/59A",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-cad0da4b510e28ee5e537d5862c87bff",
+      "in_force": [
+        {
+          "Date": "2015-02-12",
+          "OtherQualification": "Sch. 1 para. 35",
+          "Qualification": "with effect in accordance with"
+        }
+      ],
+      "locator": "ukpga/1970/9/section/59A",
+      "modified": "2025-05-13T22:30:37Z",
+      "ordinal": 3,
+      "provision": "Sch. 1 para. 3",
+      "publisher": {
+        "AffectedExtent": "E+W+S+N.I.",
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D",
+        "Comments": "Not really an exclusion on its own &amp; needs to be read with the application of Pt VA, so have removed this note and amended the Pt VA note accordingly. - Not really an exclusion on its own &amp; needs to be read with the application of Pt VA, so have removed this note and amended the Pt VA note accordingly."
+      },
+      "ranges": [],
+      "reading": 3,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "section-59A",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1970/9/section/59A",
+            "text": "s. 59A"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "schedule-1",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2015/5/schedule/1",
+            "text": "Sch. 1 "
+          },
+          {
+            "Ref": "schedule-1-paragraph-3",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2015/5/schedule/1/paragraph/3",
+            "text": "para. 3"
+          }
+        ],
+        "CommencementAuthority": [],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "false",
+      "source_title": "National Insurance Contributions Act 2015",
+      "target": "s. 59A",
+      "target_title": "Taxes Management Act 1970",
+      "type": "excluded by 1992 c. 4, s. 11A(2)(3) (as inserted)",
+      "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2015/5",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-fe8b2f30a1767eb35e3069abdd5776d8",
+      "endpoints": [
+        {
+          "Ref": "section-59A",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1970/9/section/59A",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-fe8b2f30a1767eb35e3069abdd5776d8",
+      "in_force": [
+        {
+          "Date": "2015-02-12",
+          "OtherQualification": "Sch. 1 para. 35",
+          "Qualification": "with effect in accordance with"
+        }
+      ],
+      "locator": "ukpga/1970/9/section/59A",
+      "modified": "2025-05-13T22:30:37Z",
+      "ordinal": 4,
+      "provision": "Sch. 1 para. 12",
+      "publisher": {
+        "AffectedExtent": "E+W+S+N.I.",
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D",
+        "Comments": "Not really an exclusion on its own &amp; needs to be read with the application of Pt VA, so have removed this note and amended the Pt VA note accordingly. - Not really an exclusion on its own &amp; needs to be read with the application of Pt VA, so have removed this note and amended the Pt VA note accordingly."
+      },
+      "ranges": [],
+      "reading": 3,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "section-59A",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1970/9/section/59A",
+            "text": "s. 59A"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "schedule-1",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2015/5/schedule/1",
+            "text": "Sch. 1 "
+          },
+          {
+            "Ref": "schedule-1-paragraph-12",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2015/5/schedule/1/paragraph/12",
+            "text": "para. 12"
+          }
+        ],
+        "CommencementAuthority": [],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "false",
+      "source_title": "National Insurance Contributions Act 2015",
+      "target": "s. 59A",
+      "target_title": "Taxes Management Act 1970",
+      "type": "excluded by 1992 c. 7 (N.I.), s. 11A(2)(3) (as inserted)",
+      "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2023/37",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-cee84a29baad11bebe6c0c73baf776a2",
+      "endpoints": [
+        {
+          "Ref": "section-16-1",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1978/30/section/16/1",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-cee84a29baad11bebe6c0c73baf776a2",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "ukpga/1978/30/section/16",
+      "modified": "2023-09-18T10:34:15Z",
+      "ordinal": 5,
+      "provision": "s. 26(7)",
+      "publisher": {
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D"
+      },
+      "ranges": [],
+      "reading": 5,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "section-16-1",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1978/30/section/16/1",
+            "text": "s. 16(1)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "section-26-7",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2023/37/section/26/7",
+            "text": "s. 26(7)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-68-1",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2023/37/section/68/1",
+            "text": "s. 68(1)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Illegal Migration Act 2023",
+      "target": "s. 16(1)",
+      "target_title": "Interpretation Act 1978",
+      "type": "applied",
+      "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/asc/2026/7",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/1990/8/schedule/7A/paragraph/13/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-500419f33072853890a101c18f17656f",
+      "endpoints": [
+        {
+          "Ref": "schedule-7A-paragraph-13-1",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1990/8/schedule/7A/paragraph/13/1",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-500419f33072853890a101c18f17656f",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "ukpga/1990/8/schedule/7A/paragraph/13",
+      "modified": "2026-09-08T09:50:59Z",
+      "ordinal": 6,
+      "provision": "Sch. 1 para. 191(4)",
+      "publisher": {
+        "AffectingEffectsExtent": "E+W",
+        "AffectingTerritorialApplication": "W"
+      },
+      "ranges": [],
+      "reading": 6,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "schedule-7A",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1990/8/schedule/7A",
+            "text": "Sch. 7A "
+          },
+          {
+            "Ref": "schedule-7A-paragraph-13-1",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1990/8/schedule/7A/paragraph/13/1",
+            "text": "para. 13(1)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "schedule-1",
+            "URI": "http://www.legislation.gov.uk/id/asc/2026/7/schedule/1",
+            "text": "Sch. 1 "
+          },
+          {
+            "Ref": "schedule-1-paragraph-191-4",
+            "URI": "http://www.legislation.gov.uk/id/asc/2026/7/schedule/1/paragraph/191/4",
+            "text": "para. 191(4)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-5-2",
+            "URI": "http://www.legislation.gov.uk/id/asc/2026/7/section/5/2",
+            "text": "s. 5(2)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Planning (Consequential Provisions) (Wales) Act 2026",
+      "target": "Sch. 7A para. 13(1)",
+      "target_title": "Town and Country Planning Act 1990",
+      "type": "words omitted",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/8/schedule/7A/paragraph/13/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/1990/8/schedule/7A/paragraph/13/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/asc/2023/3",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-4b3bae066229de36c4f325e7c35ca506",
+      "endpoints": [
+        {
+          "Ref": "section-93-6",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1990/9/section/93/6",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-4b3bae066229de36c4f325e7c35ca506",
+      "in_force": [
+        {
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "ukpga/1990/9/section/93",
+      "modified": "2024-10-30T11:59:08Z",
+      "ordinal": 7,
+      "provision": "Sch. 13 para. 155(f)",
+      "publisher": {
+        "AffectingEffectsExtent": "E+W",
+        "AffectingTerritorialApplication": "W",
+        "Notes": "This amendment not applied to legislation.gov.uk. Sch. 13 para. 155(f) omitted (3.11.2024) before it comes into force by virtue of S.I. 2024/1061, arts. 1(2), 18"
+      },
+      "ranges": [],
+      "reading": 7,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "section-93-6",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1990/9/section/93/6",
+            "text": "s. 93(6)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "schedule-13",
+            "URI": "http://www.legislation.gov.uk/id/asc/2023/3/schedule/13",
+            "text": "Sch. 13 "
+          },
+          {
+            "Ref": "schedule-13-paragraph-155-f",
+            "URI": "http://www.legislation.gov.uk/id/asc/2023/3/schedule/13/paragraph/155/f",
+            "text": "para. 155(f)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-212-2",
+            "URI": "http://www.legislation.gov.uk/id/asc/2023/3/section/212/2",
+            "text": "s. 212(2)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "false",
+      "source_title": "Historic Environment (Wales) Act 2023",
+      "target": "s. 93(6)",
+      "target_title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "type": "words omitted",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2013/24",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-ad9cbc42b1b7f0d2fd6b16c4d75c1c58",
+      "endpoints": [
+        {
+          "FoundRef": "section-93",
+          "Ref": "section-93-5A",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1990/9/section/93/5A",
+          "earlier": false,
+          "later": false
+        }
+      ],
+      "id": "key-ad9cbc42b1b7f0d2fd6b16c4d75c1c58",
+      "in_force": [
+        {
+          "Prospective": "true",
+          "Qualification": ""
+        },
+        {
+          "CommencingClass": "UnitedKingdomStatutoryInstrument",
+          "CommencingNumber": "416",
+          "CommencingURI": "http://www.legislation.gov.uk/id/uksi/2014/416",
+          "CommencingYear": "2014",
+          "Date": "2014-04-06",
+          "Qualification": "wholly in force"
+        }
+      ],
+      "locator": "ukpga/1990/9/section/93",
+      "modified": "2021-12-20T09:24:59Z",
+      "ordinal": 8,
+      "provision": "Sch. 17 para. 18(3)",
+      "publisher": {
+        "AffectedExtent": "E+W",
+        "AffectingEffectsExtent": "E+W",
+        "Comments": "Edit not required - cannot apply this effect because the insertion of s. 93(5A) by 2008 c. 29, Sch. 10 has not come into force yet."
+      },
+      "ranges": [],
+      "reading": 8,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "FoundRef": "section-93",
+            "Ref": "section-93-5A",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1990/9/section/93/5A",
+            "text": "s. 93(5A)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "schedule-17",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2013/24/schedule/17",
+            "text": "Sch. 17 "
+          },
+          {
+            "Ref": "schedule-17-paragraph-18-3",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2013/24/schedule/17/paragraph/18/3",
+            "text": "para. 18(3)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-103-3",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2013/24/section/103/3",
+            "text": "s. 103(3)"
+          }
+        ],
+        "CommencingProvisions": [
+          {
+            "Ref": "article-3-e",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2014/416/article/3/e",
+            "text": "art. 3(e)"
+          }
+        ]
+      },
+      "requires_applied": "false",
+      "source_title": "Enterprise and Regulatory Reform Act 2013",
+      "target": "s. 93(5A)",
+      "target_title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "type": "words inserted",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2008/29",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-50ac5cbe51be607411d99776b82d84e5",
+      "endpoints": [
+        {
+          "Ref": "section-93-4",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1990/9/section/93/4",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-50ac5cbe51be607411d99776b82d84e5",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "ukpga/1990/9/section/93",
+      "modified": "2024-04-16T10:50:45Z",
+      "ordinal": 9,
+      "provision": "Sch. 10 para. 23(2)",
+      "publisher": {
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D"
+      },
+      "ranges": [],
+      "reading": 9,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "section-93-4",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1990/9/section/93/4",
+            "text": "s. 93(4)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "schedule-10",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2008/29/schedule/10",
+            "text": "Sch. 10 "
+          },
+          {
+            "Ref": "schedule-10-paragraph-23-2",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2008/29/schedule/10/paragraph/23/2",
+            "text": "para. 23(2)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-241-8",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2008/29/section/241/8",
+            "text": "s. 241(8)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Planning Act 2008",
+      "target": "s. 93(4)",
+      "target_title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "type": "word inserted",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2008/29",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-74d8cfa7686c83d65beac2214a705566",
+      "endpoints": [
+        {
+          "FoundRef": "section-93",
+          "Ref": "section-93-5A",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1990/9/section/93/5A",
+          "earlier": false,
+          "later": false
+        }
+      ],
+      "id": "key-74d8cfa7686c83d65beac2214a705566",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "ukpga/1990/9/section/93",
+      "modified": "2024-04-16T10:50:45Z",
+      "ordinal": 10,
+      "provision": "Sch. 10 para. 23(3)",
+      "publisher": {
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D"
+      },
+      "ranges": [],
+      "reading": 9,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "FoundRef": "section-93",
+            "Ref": "section-93-5A",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1990/9/section/93/5A",
+            "text": "s. 93(5A)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "schedule-10",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2008/29/schedule/10",
+            "text": "Sch. 10 "
+          },
+          {
+            "Ref": "schedule-10-paragraph-23-3",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2008/29/schedule/10/paragraph/23/3",
+            "text": "para. 23(3)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-241-8",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2008/29/section/241/8",
+            "text": "s. 241(8)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Planning Act 2008",
+      "target": "s. 93(5A)",
+      "target_title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "type": "inserted",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2017/16",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/1996/18/section/230/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-a2f94736e6c939d768d703e92449ca2f",
+      "endpoints": [
+        {
+          "Ref": "section-230-6",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1996/18/section/230/6",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-a2f94736e6c939d768d703e92449ca2f",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "ukpga/1996/18/section/230",
+      "modified": "2026-09-28T13:40:32Z",
+      "ordinal": 11,
+      "provision": "s. 32(5)",
+      "publisher": {
+        "AffectedExtent": "E+W+S",
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D"
+      },
+      "ranges": [],
+      "reading": 11,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "section-230-6",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1996/18/section/230/6",
+            "text": "s. 230(6)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "section-32-5",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2017/16/section/32/5",
+            "text": "s. 32(5)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-70-2",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2017/16/section/70/2",
+            "text": "s. 70(2)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Children and Social Work Act 2017",
+      "target": "s. 230(6)",
+      "target_title": "Employment Rights Act 1996",
+      "type": "words substituted",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/230/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/1996/18/section/230/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2003/39",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/1997/12/section/2/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-8f45eb796d8dd0cb942f68b9e81eb4ee",
+      "endpoints": [
+        {
+          "Ref": "section-2-6",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1997/12/section/2/6",
+          "earlier": true,
+          "later": true
+        },
+        {
+          "Ref": "section-2-8",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1997/12/section/2/8",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-8f45eb796d8dd0cb942f68b9e81eb4ee",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "ukpga/1997/12/section/2",
+      "modified": "2024-02-05T14:13:16Z",
+      "ordinal": 12,
+      "provision": "s. 85(1) Sch. 10",
+      "publisher": {
+        "AffectedExtent": "E+W",
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D"
+      },
+      "ranges": [
+        {
+          "End": "section-2-8",
+          "Start": "section-2-6",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/1997/12/section/2/6",
+          "UpTo": "http://www.legislation.gov.uk/id/ukpga/1997/12/section/2/8"
+        }
+      ],
+      "reading": 12,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "section-2-6",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1997/12/section/2/6",
+            "text": "s. 2(6)"
+          },
+          {
+            "Ref": "section-2-8",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1997/12/section/2/8",
+            "text": "(8)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "section-85-1",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2003/39/section/85/1",
+            "text": "s. 85(1)"
+          },
+          {
+            "Ref": "schedule-10",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2003/39/schedule/10",
+            "text": "Sch. 10"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-110-1",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2003/39/section/110/1",
+            "text": "s. 110(1)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Courts Act 2003",
+      "target": "s. 2(6)-(8)",
+      "target_title": "Civil Procedure Act 1997",
+      "type": "repealed",
+      "url": "https://www.legislation.gov.uk/ukpga/1997/12/section/2/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/1997/12/section/2/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2012/5",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/2005/11/section/5/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-ed95e123a539a212e1bac53e7027a95b",
+      "endpoints": [
+        {
+          "Ref": "section-5-1",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/2005/11/section/5/1",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-ed95e123a539a212e1bac53e7027a95b",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "ukpga/2005/11/section/5",
+      "modified": "2026-05-11T11:54:32Z",
+      "ordinal": 13,
+      "provision": "Sch. 3 para. 20",
+      "publisher": {
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D",
+        "AppliedModified": "2012-10-22T16:06:57.637+01:00"
+      },
+      "ranges": [],
+      "reading": 13,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "section-5-1",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2005/11/section/5/1",
+            "text": "s. 5(1)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "schedule-3",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2012/5/schedule/3",
+            "text": "Sch. 3 "
+          },
+          {
+            "Ref": "schedule-3-paragraph-20",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2012/5/schedule/3/paragraph/20",
+            "text": "para. 20"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Extent": "E+W+S+N.I.",
+            "ExtentStatus": "Inherited",
+            "Ref": "section-150-3",
+            "StartDate": "2012-03-08",
+            "StartDateStatus": "Inherited",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2012/5/section/150/3",
+            "text": "s. 150(3)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Welfare Reform Act 2012",
+      "target": "s. 5(1)",
+      "target_title": "Commissioners for Revenue and Customs Act 2005",
+      "type": "word inserted",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/11/section/5/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/2005/11/section/5/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2012/5",
+      "comparison": "same",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/2005/11/section/5/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-90775f056279bd49449094c5668aea89",
+      "endpoints": [
+        {
+          "Ref": "section-5-1-c",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/2005/11/section/5/1/c",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-90775f056279bd49449094c5668aea89",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "ukpga/2005/11/section/5",
+      "modified": "2026-05-11T11:54:32Z",
+      "ordinal": 14,
+      "provision": "Sch. 14 Pt. 1",
+      "publisher": {
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D",
+        "AppliedModified": "2012-10-22T16:06:57.637+01:00"
+      },
+      "ranges": [],
+      "reading": 13,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "section-5-1-c",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2005/11/section/5/1/c",
+            "text": "s. 5(1)(c)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "schedule-14",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2012/5/schedule/14",
+            "text": "Sch. 14 "
+          },
+          {
+            "Ref": "schedule-14-part-1",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2012/5/schedule/14/part/1",
+            "text": "Pt. 1"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Extent": "E+W+S+N.I.",
+            "ExtentStatus": "Inherited",
+            "Ref": "section-150-3",
+            "StartDate": "2012-03-08",
+            "StartDateStatus": "Inherited",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2012/5/section/150/3",
+            "text": "s. 150(3)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Welfare Reform Act 2012",
+      "target": "s. 5(1)(c) and word",
+      "target_title": "Commissioners for Revenue and Customs Act 2005",
+      "type": "repealed",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/11/section/5/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/2005/11/section/5/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2024/22",
+      "comparison": "changed",
+      "earlier_xml_url": "https://www.legislation.gov.uk/ukpga/2019/4/section/28/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-d957e9378e494a97e3d1f66055311b2e",
+      "endpoints": [
+        {
+          "Ref": "section-28-1",
+          "URI": "http://www.legislation.gov.uk/id/ukpga/2019/4/section/28/1",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-d957e9378e494a97e3d1f66055311b2e",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "ukpga/2019/4/section/28",
+      "modified": "2026-11-03T13:03:17Z",
+      "ordinal": 15,
+      "provision": "Sch. 9 para. 18",
+      "publisher": {
+        "AffectingEffectsExtent": "E+W"
+      },
+      "ranges": [],
+      "reading": 15,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "section-28-1",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2019/4/section/28/1",
+            "text": "s. 28(1)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "schedule-9",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2024/22/schedule/9",
+            "text": "Sch. 9 "
+          },
+          {
+            "Ref": "schedule-9-paragraph-18",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2024/22/schedule/9/paragraph/18",
+            "text": "para. 18"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-124-3",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2024/22/section/124/3",
+            "text": "s. 124(3)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Leasehold and Freehold Reform Act 2024",
+      "target": "s. 28(1)",
+      "target_title": "Tenant Fees Act 2019",
+      "type": "words omitted",
+      "url": "https://www.legislation.gov.uk/ukpga/2019/4/section/28/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/ukpga/2019/4/section/28/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2025/18",
+      "comparison": "changed",
+      "earlier_xml_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/13/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-34a978558c182795a55425d54cbd8beb",
+      "endpoints": [
+        {
+          "Ref": "regulation-13-3A-b",
+          "URI": "http://www.legislation.gov.uk/id/uksi/2004/3391/regulation/13/3A/b",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-34a978558c182795a55425d54cbd8beb",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "uksi/2004/3391/regulation/13",
+      "modified": "2026-02-04T11:14:28Z",
+      "ordinal": 16,
+      "provision": "s. 88(11)(12)",
+      "publisher": {
+        "AffectingEffectsExtent": "E+W+S+N.I."
+      },
+      "ranges": [],
+      "reading": 16,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "regulation-13-3A-b",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2004/3391/regulation/13/3A/b",
+            "text": "reg. 13(3A)(b)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "section-88-11",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2025/18/section/88/11",
+            "text": "s. 88(11)"
+          },
+          {
+            "Ref": "section-88-12",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2025/18/section/88/12",
+            "text": "(12)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-142-1",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2025/18/section/142/1",
+            "text": "s. 142(1)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Data (Use and Access) Act 2025",
+      "target": "reg. 13(3A)(b)",
+      "target_title": "The Environmental Information Regulations 2004",
+      "type": "words substituted",
+      "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/13/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/13/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2025/18",
+      "comparison": "changed",
+      "earlier_xml_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/13/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-6ff495ab67cafcc424628bc4bd0d70ec",
+      "endpoints": [
+        {
+          "Ref": "regulation-13-5B-d",
+          "URI": "http://www.legislation.gov.uk/id/uksi/2004/3391/regulation/13/5B/d",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-6ff495ab67cafcc424628bc4bd0d70ec",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        }
+      ],
+      "locator": "uksi/2004/3391/regulation/13",
+      "modified": "2026-02-04T11:14:28Z",
+      "ordinal": 17,
+      "provision": "s. 88(11)(12)",
+      "publisher": {
+        "AffectingEffectsExtent": "E+W+S+N.I."
+      },
+      "ranges": [],
+      "reading": 16,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "regulation-13-5B-d",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2004/3391/regulation/13/5B/d",
+            "text": "reg. 13(5B)(d)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "section-88-11",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2025/18/section/88/11",
+            "text": "s. 88(11)"
+          },
+          {
+            "Ref": "section-88-12",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2025/18/section/88/12",
+            "text": "(12)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "section-142-1",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2025/18/section/142/1",
+            "text": "s. 142(1)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "Data (Use and Access) Act 2025",
+      "target": "reg. 13(5B)(d)",
+      "target_title": "The Environmental Information Regulations 2004",
+      "type": "words substituted",
+      "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/13/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/13/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/uksi/2019/560",
+      "comparison": "unresolved",
+      "earlier_xml_url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-6e3257324a4407543103aef1224f8f91",
+      "endpoints": [
+        {
+          "Ref": "regulation-84-4",
+          "URI": "http://www.legislation.gov.uk/id/uksi/2015/102/regulation/84/4",
+          "earlier": true,
+          "later": false
+        }
+      ],
+      "id": "key-6e3257324a4407543103aef1224f8f91",
+      "in_force": [
+        {
+          "Date": "2020-12-31",
+          "Qualification": "wholly in force"
+        }
+      ],
+      "locator": "uksi/2015/102/regulation/84",
+      "modified": "2024-01-25T09:57:28Z",
+      "ordinal": 18,
+      "provision": "reg. 5(55)(a)",
+      "publisher": {
+        "AffectingEffectsExtent": "E+W+S+N.I.",
+        "AppendedCommentary": "2020 c. 1, Sch. 5 para. 1(1)",
+        "Comments": "IP completion day",
+        "Notes": "This amendment not applied to legislation.gov.uk. Affecting Regulations revoked (20.11.2020) by S.I. 2020/1319, regs. 1(3), 2(a)"
+      },
+      "ranges": [],
+      "reading": 18,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "regulation-84-4",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2015/102/regulation/84/4",
+            "text": "reg. 84(4)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "regulation-5-55-a",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/560/regulation/5/55/a",
+            "text": "reg. 5(55)(a)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "regulation-1-2",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/560/regulation/1/2",
+            "text": "reg. 1(2)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "false",
+      "source_title": "The Public Procurement (Amendment etc.) (EU Exit) Regulations 2019 (revoked)",
+      "target": "reg. 84(4)",
+      "target_title": "The Public Contracts Regulations 2015",
+      "type": "substituted",
+      "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/uksi/2019/560",
+      "comparison": "unresolved",
+      "earlier_xml_url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-9e72ac8ee0db65992e7f5a8029407b0c",
+      "endpoints": [
+        {
+          "Ref": "regulation-84-5",
+          "URI": "http://www.legislation.gov.uk/id/uksi/2015/102/regulation/84/5",
+          "earlier": true,
+          "later": false
+        }
+      ],
+      "id": "key-9e72ac8ee0db65992e7f5a8029407b0c",
+      "in_force": [
+        {
+          "Date": "2020-12-31",
+          "Qualification": "wholly in force"
+        }
+      ],
+      "locator": "uksi/2015/102/regulation/84",
+      "modified": "2024-01-25T09:57:28Z",
+      "ordinal": 19,
+      "provision": "reg. 5(55)(b)",
+      "publisher": {
+        "AffectingEffectsExtent": "E+W+S+N.I.",
+        "AppendedCommentary": "2020 c. 1, Sch. 5 para. 1(1)",
+        "Comments": "IP completion day",
+        "Notes": "This amendment not applied to legislation.gov.uk. Affecting Regulations revoked (20.11.2020) by S.I. 2020/1319, regs. 1(3), 2(a)"
+      },
+      "ranges": [],
+      "reading": 18,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "regulation-84-5",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2015/102/regulation/84/5",
+            "text": "reg. 84(5)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "regulation-5-55-b",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/560/regulation/5/55/b",
+            "text": "reg. 5(55)(b)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "regulation-1-2",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/560/regulation/1/2",
+            "text": "reg. 1(2)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "false",
+      "source_title": "The Public Procurement (Amendment etc.) (EU Exit) Regulations 2019 (revoked)",
+      "target": "reg. 84(5)",
+      "target_title": "The Public Contracts Regulations 2015",
+      "type": "omitted",
+      "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/uksi/2019/560",
+      "comparison": "unresolved",
+      "earlier_xml_url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-e32bf0f046d4f35b59d5e54be275a0d8",
+      "endpoints": [
+        {
+          "Ref": "regulation-84-6",
+          "URI": "http://www.legislation.gov.uk/id/uksi/2015/102/regulation/84/6",
+          "earlier": true,
+          "later": false
+        }
+      ],
+      "id": "key-e32bf0f046d4f35b59d5e54be275a0d8",
+      "in_force": [
+        {
+          "Date": "2020-12-31",
+          "Qualification": "wholly in force"
+        }
+      ],
+      "locator": "uksi/2015/102/regulation/84",
+      "modified": "2024-01-25T09:57:28Z",
+      "ordinal": 20,
+      "provision": "reg. 5(55)(c)",
+      "publisher": {
+        "AffectingEffectsExtent": "E+W+S+N.I.",
+        "AppendedCommentary": "2020 c. 1, Sch. 5 para. 1(1)",
+        "Comments": "IP completion day",
+        "Notes": "This amendment not applied to legislation.gov.uk. Affecting Regulations revoked (20.11.2020) by S.I. 2020/1319, regs. 1(3), 2(a)"
+      },
+      "ranges": [],
+      "reading": 18,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "regulation-84-6",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2015/102/regulation/84/6",
+            "text": "reg. 84(6)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "regulation-5-55-c",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/560/regulation/5/55/c",
+            "text": "reg. 5(55)(c)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "regulation-1-2",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/560/regulation/1/2",
+            "text": "reg. 1(2)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "false",
+      "source_title": "The Public Procurement (Amendment etc.) (EU Exit) Regulations 2019 (revoked)",
+      "target": "reg. 84(6) and cross-heading",
+      "target_title": "The Public Contracts Regulations 2015",
+      "type": "omitted",
+      "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/uksi/2026/360",
+      "comparison": "changed",
+      "earlier_xml_url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-d1f6baa8151d078e4c936fd82c6fb846",
+      "endpoints": [
+        {
+          "Ref": "regulation-5-1",
+          "URI": "http://www.legislation.gov.uk/id/uksi/2024/716/regulation/5/1",
+          "earlier": true,
+          "later": true
+        }
+      ],
+      "id": "key-d1f6baa8151d078e4c936fd82c6fb846",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Date": "2027-05-01",
+          "Qualification": "wholly in force"
+        }
+      ],
+      "locator": "uksi/2024/716/regulation/5",
+      "modified": "2026-10-05T17:00:45Z",
+      "ordinal": 21,
+      "provision": "reg. 5(a)",
+      "publisher": {
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D",
+        "AppendedCommentary": "(as amended by S.I. 2026/746, regs. 1(2), 2)"
+      },
+      "ranges": [],
+      "reading": 21,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "Ref": "regulation-5-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2024/716/regulation/5/1",
+            "text": "reg. 5(1)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "regulation-5-a",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2026/360/regulation/5/a",
+            "text": "reg. 5(a)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "regulation-1-4",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2026/360/regulation/1/4",
+            "text": "reg. 1(4)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "The Procurement (Amendment) Regulations 2026",
+      "target": "reg. 5(1)",
+      "target_title": "The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2024",
+      "type": "words substituted",
+      "url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/uksi/2026/360",
+      "comparison": "changed",
+      "earlier_xml_url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-b2da06e321df70fb0c41af88e68026d8",
+      "endpoints": [
+        {
+          "FoundRef": "regulation-5",
+          "Ref": "regulation-5-4-aa",
+          "URI": "http://www.legislation.gov.uk/id/uksi/2024/716/regulation/5/4/aa",
+          "earlier": false,
+          "later": false
+        }
+      ],
+      "id": "key-b2da06e321df70fb0c41af88e68026d8",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Date": "2027-05-01",
+          "Qualification": "wholly in force"
+        }
+      ],
+      "locator": "uksi/2024/716/regulation/5",
+      "modified": "2026-10-05T17:00:45Z",
+      "ordinal": 22,
+      "provision": "reg. 5(b)",
+      "publisher": {
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D",
+        "AppendedCommentary": "(as amended by S.I. 2026/746, regs. 1(2), 2)"
+      },
+      "ranges": [],
+      "reading": 21,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "FoundRef": "regulation-5",
+            "Ref": "regulation-5-4-aa",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2024/716/regulation/5/4/aa",
+            "text": "reg. 5(4)(aa)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "regulation-5-b",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2026/360/regulation/5/b",
+            "text": "reg. 5(b)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "regulation-1-4",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2026/360/regulation/1/4",
+            "text": "reg. 1(4)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "The Procurement (Amendment) Regulations 2026",
+      "target": "reg. 5(4)(aa)",
+      "target_title": "The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2024",
+      "type": "inserted",
+      "url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01/data.xml"
+    },
+    {
+      "authority": "http://www.legislation.gov.uk/id/uksi/2026/360",
+      "comparison": "changed",
+      "earlier_xml_url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01/data.xml",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-22d3b4581316781196e80f3eb43c6937",
+      "endpoints": [
+        {
+          "FoundRef": "regulation-5",
+          "Ref": "regulation-5-4-ba",
+          "URI": "http://www.legislation.gov.uk/id/uksi/2024/716/regulation/5/4/ba",
+          "earlier": false,
+          "later": false
+        },
+        {
+          "FoundRef": "regulation-5",
+          "Ref": "regulation-5-4-bc",
+          "URI": "http://www.legislation.gov.uk/id/uksi/2024/716/regulation/5/4/bc",
+          "earlier": false,
+          "later": false
+        }
+      ],
+      "id": "key-22d3b4581316781196e80f3eb43c6937",
+      "in_force": [
+        {
+          "Applied": "false",
+          "Date": "2027-05-01",
+          "Qualification": "wholly in force"
+        }
+      ],
+      "locator": "uksi/2024/716/regulation/5",
+      "modified": "2026-10-05T17:00:45Z",
+      "ordinal": 23,
+      "provision": "reg. 5(c)",
+      "publisher": {
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D",
+        "AppendedCommentary": "(as amended by S.I. 2026/746, regs. 1(2), 2)"
+      },
+      "ranges": [
+        {
+          "End": "regulation-5-4-bc",
+          "FoundEnd": "regulation-5",
+          "FoundStart": "regulation-5",
+          "MissingEnd": "true",
+          "Start": "regulation-5-4-ba",
+          "URI": "http://www.legislation.gov.uk/id/uksi/2024/716/regulation/5/4/ba",
+          "UpTo": "http://www.legislation.gov.uk/id/uksi/2024/716/regulation/5/4/bc"
+        }
+      ],
+      "reading": 21,
+      "references": {
+        "AffectedProvisions": [
+          {
+            "FoundRef": "regulation-5",
+            "Ref": "regulation-5-4-ba",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2024/716/regulation/5/4/ba",
+            "text": "reg. 5(4)(ba)"
+          },
+          {
+            "FoundRef": "regulation-5",
+            "Ref": "regulation-5-4-bc",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2024/716/regulation/5/4/bc",
+            "text": "(bc)"
+          }
+        ],
+        "AffectingProvisions": [
+          {
+            "Ref": "regulation-5-c",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2026/360/regulation/5/c",
+            "text": "reg. 5(c)"
+          }
+        ],
+        "CommencementAuthority": [
+          {
+            "Ref": "regulation-1-4",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2026/360/regulation/1/4",
+            "text": "reg. 1(4)"
+          }
+        ],
+        "CommencingProvisions": []
+      },
+      "requires_applied": "true",
+      "source_title": "The Procurement (Amendment) Regulations 2026",
+      "target": "reg. 5(4)(ba)-(bc)",
+      "target_title": "The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2024",
+      "type": "inserted",
+      "url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01",
+      "xml_url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01/data.xml"
+    }
+  ],
+  "observed": "2026-12-13",
+  "readings": [
+    {
+      "conclusion": "Both tax provisions still refer to section 9. The substitutions lost their statutory basis on 18 March 2026, before the deferred start on 6 April.",
+      "ordinals": [
+        1,
+        2
+      ],
+      "reason": "Paragraph 23 would have referred instead to section 8 or 8A, both in the test for payments on account and in the rule for assessment after a payment fell due. The Treasury appointed 6 April 2024 and then moved the start to 6 April 2026. Parliament repealed the whole Schedule and removed it from the appointment power. The deferral in section 258(8) covers subsections (2) to (5) only. The repeal in (6) took effect on Royal Assent. SI 2026/356 revoked both earlier instruments and appointed 1 April for other provisions.",
+      "related": [
+        3
+      ],
+      "setting": "Repealed before the deferred start",
+      "sources": [
+        {
+          "label": "Taxes Management Act 1970, s 59A(1)(a) and (4A)(a)",
+          "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01"
+        },
+        {
+          "label": "Finance (No. 2) Act 2017, Sch 14 para 23(1)–(3) as enacted",
+          "url": "https://www.legislation.gov.uk/ukpga/2017/32/schedule/14/paragraph/23/enacted"
+        },
+        {
+          "label": "2017 Act, s 61(3) and (6)–(7) as enacted",
+          "url": "https://www.legislation.gov.uk/ukpga/2017/32/section/61/enacted"
+        },
+        {
+          "label": "SI 2021/1079, reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2021/1079/made"
+        },
+        {
+          "label": "SI 2024/422, reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2024/422/made"
+        },
+        {
+          "label": "Finance Act 2026, s 258(6)–(8)",
+          "url": "https://www.legislation.gov.uk/ukpga/2026/11/section/258/enacted#section-258-6"
+        },
+        {
+          "label": "Interpretation Act 1978, s 4(b)",
+          "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/4/2025-01-01"
+        },
+        {
+          "label": "1978 Act, s 16(1)(b)",
+          "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2025-01-01"
+        },
+        {
+          "label": "SI 2026/356, regs 2–3",
+          "url": "https://www.legislation.gov.uk/uksi/2026/356/made"
+        },
+        {
+          "label": "2017 Act, Sch 14 and para 23 in the December XML",
+          "url": "https://www.legislation.gov.uk/ukpga/2017/32/schedule/14/2026-12-01/data.xml"
+        },
+        {
+          "label": "2017 Act, s 61(3) and (6)–(7) in December",
+          "url": "https://www.legislation.gov.uk/ukpga/2017/32/section/61/2026-12-01"
+        }
+      ],
+      "test": "Check any earlier appointment or saving for paragraph 23 itself. An earlier operation could survive repeal. Here the December Schedule is marked repealed while its empty paragraph 23 still carries a prospective label. The 1 April appointment leaves the Schedule out.",
+      "title": "Repealed before the appointed day"
+    },
+    {
+      "conclusion": "Neither notice calls for a change to the words of section 59A. Both point to a former Class 2 rule. Section 11A in each of the two 1992 Acts now deals with tax returns.",
+      "ordinals": [
+        3,
+        4
+      ],
+      "reason": "The notices give 12 February 2015, the date of Royal Assent. Paragraph 35 makes the changes effective from the tax year 2015–16. In both Great Britain and Northern Ireland, section 11A applied income tax rules to Class 2 contributions due under section 11(2). Subsection (2) excluded payments on account. Subsection (3) gave priority to any contrary provision in regulations under Schedule 1. On 6 April 2024 Parliament removed the underlying liability and omitted section 11A from both Acts. Regulations immediately reused that number. From 2024–25 the new provisions apply the returns rules to establish whether profits reach the small profits threshold.",
+      "related": [
+        1
+      ],
+      "setting": "Historical exclusions",
+      "sources": [
+        {
+          "label": "Taxes Management Act 1970, s 59A",
+          "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01"
+        },
+        {
+          "label": "National Insurance Contributions Act 2015, Sch 1 paras 1, 3, 10, 12 and 35–37",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/5/schedule/1/enacted#schedule-1-paragraph-12"
+        },
+        {
+          "label": "Printed Schedule, PDF pages 15–20",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/5/pdfs/ukpga_20150005_en.pdf#page=19"
+        },
+        {
+          "label": "Great Britain, former s 11A on 5 April 2024",
+          "url": "https://www.legislation.gov.uk/ukpga/1992/4/section/11A/2024-04-05"
+        },
+        {
+          "label": "Northern Ireland, former s 11A on 5 April 2024",
+          "url": "https://www.legislation.gov.uk/ukpga/1992/7/section/11A/2024-04-05"
+        },
+        {
+          "label": "National Insurance Contributions (Reduction in Rates) Act 2023, s 3",
+          "url": "https://www.legislation.gov.uk/ukpga/2023/57/section/3/enacted"
+        },
+        {
+          "label": "2023 Act, Sch para 4(1), (2) and (7)",
+          "url": "https://www.legislation.gov.uk/ukpga/2023/57/schedule/enacted"
+        },
+        {
+          "label": "SI 2024/377, regs 1(2), (4), 9 and 10",
+          "url": "https://www.legislation.gov.uk/uksi/2024/377/made"
+        },
+        {
+          "label": "Social Security Contributions and Benefits Act 1992, replacement s 11A",
+          "url": "https://www.legislation.gov.uk/ukpga/1992/4/section/11An1/2026-12-01"
+        },
+        {
+          "label": "Social Security Contributions and Benefits (Northern Ireland) Act 1992, s 11A",
+          "url": "https://www.legislation.gov.uk/ukpga/1992/7/section/11A/2026-12-01"
+        },
+        {
+          "label": "HMRC, National Insurance Manual, NIM70450, including the Autumn Statement 2023 note",
+          "url": "https://www.gov.uk/hmrc-internal-manuals/national-insurance-manual/nim70450"
+        }
+      ],
+      "test": "Follow HMRC’s reference to section 11A(2) for 2015–16 in NIM70450. The former subsection gives the exclusion. The replacement defines relevant profits. Check the destination as well as the date. In paragraph 12 of the 2015 Schedule as enacted, the link on “(2)” at the end of the Northern Ireland exclusion leads to paragraph 3, the Great Britain version.",
+      "title": "The same subsection number, a different rule"
+    },
+    {
+      "conclusion": "No words were to change in section 16. Parliament repealed the provision that would have applied it.",
+      "ordinals": [
+        5
+      ],
+      "reason": "Section 26(7) of the Illegal Migration Act 2023 would have treated suspension of a provision of sections 22–25 as repeal for the purposes of section 16(1) of the Interpretation Act. The two years in section 26(1) ran from commencement of each provision. Section 68(4)(h) enabled regulations under section 24, but section 26(2) excluded section 24(9) from automatic suspension. We found no appointment of section 26. On 2 December 2025 the Border Security, Asylum and Immigration Act repealed sections 16–28, including the UK-wide section 26. The 1978 Act still protects accrued rights unless a contrary intention appears.",
+      "related": [],
+      "setting": "Application provision repealed",
+      "sources": [
+        {
+          "label": "Interpretation Act 1978, s 16(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2026-12-01"
+        },
+        {
+          "label": "Illegal Migration Act 2023, s 26(1)–(9)",
+          "url": "https://www.legislation.gov.uk/ukpga/2023/37/section/26/enacted"
+        },
+        {
+          "label": "2023 Act, s 67(1)–(4)",
+          "url": "https://www.legislation.gov.uk/ukpga/2023/37/section/67/enacted"
+        },
+        {
+          "label": "2023 Act, s 68(1)–(5)",
+          "url": "https://www.legislation.gov.uk/ukpga/2023/37/section/68/enacted"
+        },
+        {
+          "label": "SI 2023/989, reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2023/989/regulation/2/made"
+        },
+        {
+          "label": "SI 2024/586, reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2024/586/regulation/2/made"
+        },
+        {
+          "label": "Border Security, Asylum and Immigration Act 2025, s 41(1)(d)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/31/section/41/enacted"
+        },
+        {
+          "label": "2025 Act, s 64(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/31/section/64/enacted"
+        },
+        {
+          "label": "2025 Act, s 65(3)(a), (5)–(7)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/31/section/65/enacted"
+        }
+      ],
+      "test": "An earlier appointment and a qualifying suspension could matter for a past case. Check also for savings under sections 26(8) and 68(5) of the 2023 Act or section 65(5) of the 2025 Act. None of these would turn section 26(7) into an instruction to edit section 16.",
+      "title": "A rule for suspension, since repealed"
+    },
+    {
+      "conclusion": "Paragraph 13(1) still says “land in England”. We found no order appointing the omission by 1 December 2026.",
+      "ordinals": [
+        6
+      ],
+      "reason": "Schedule 1, paragraph 191(4) would remove “in England” from the biodiversity gain condition. Sub-paragraphs (2) and (3) make matching changes to the heading and paragraph 1(1). Paragraph 9(a) adds “in England” to section 57(1), where the requirement for permission still ends with “development of land”. The companion Act makes separate provision for land in Wales in section 43. Both Acts reserved these changes for commencement by order. The Welsh Government anticipated October 2027 for the new framework. That timetable does not appoint a day under section 5(2).",
+      "related": [],
+      "setting": "No appointment found",
+      "sources": [
+        {
+          "label": "Town and Country Planning Act 1990, Sch 7A para 13",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/8/schedule/7A/paragraph/13/2026-12-01"
+        },
+        {
+          "label": "Planning (Consequential Provisions) (Wales) Act 2026, Sch 1 para 191",
+          "url": "https://www.legislation.gov.uk/asc/2026/7/schedule/1/paragraph/191/enacted"
+        },
+        {
+          "label": "1990 Act, s 57(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/57/2026-12-01"
+        },
+        {
+          "label": "Sch 1 para 9(a)",
+          "url": "https://www.legislation.gov.uk/asc/2026/7/schedule/1/paragraph/9/enacted"
+        },
+        {
+          "label": "Commencement, s 5(1)–(4)",
+          "url": "https://www.legislation.gov.uk/asc/2026/7/section/5/enacted"
+        },
+        {
+          "label": "Savings, Sch 5 paras 1–9 and 13",
+          "url": "https://www.legislation.gov.uk/asc/2026/7/schedule/5/enacted"
+        },
+        {
+          "label": "Planning (Wales) Act 2026, s 43",
+          "url": "https://www.legislation.gov.uk/asc/2026/6/section/43/enacted"
+        },
+        {
+          "label": "Companion commencement, s 409",
+          "url": "https://www.legislation.gov.uk/asc/2026/6/section/409/enacted"
+        },
+        {
+          "label": "Welsh Government implementation plan, paras 1.7–1.8, 2.5 and 6.1",
+          "url": "https://www.gov.wales/implementation-planning-wales-act-2026-and-planning-consequential-provisions-wales-act-2026-html"
+        }
+      ],
+      "test": "Check any order for paragraph 191(4) itself and for any saving or repeal under section 5(3)–(4). Deleting two words in isolation would be poor evidence that the English condition now governs Welsh permissions.",
+      "title": "Why a Welsh Act would delete “in England”"
+    },
+    {
+      "conclusion": "Both the words to be omitted and the instruction to omit them had gone by 4 November 2024.",
+      "ordinals": [
+        7
+      ],
+      "reason": "Paragraph 155(f) targeted “or (as the case may be) the Welsh Ministers” in section 93(6). The words were there on 25 December 2023. The next day section 130(4) of the Levelling-up and Regeneration Act replaced the entire subsection. Welsh regulations then removed paragraph 155(f) on 3 November 2024. The commencement order brought the surviving provisions into force on 4 November. The December text of subsection (6) contains the replacement power to make consequential and other provision.",
+      "related": [
+        8,
+        9
+      ],
+      "setting": "Instruction deleted before commencement",
+      "sources": [
+        {
+          "label": "Historic Environment (Wales) Act 2023, Sch 13 para 155 as enacted",
+          "url": "https://www.legislation.gov.uk/asc/2023/3/schedule/13/paragraph/155/enacted"
+        },
+        {
+          "label": "Planning (Listed Buildings and Conservation Areas) Act 1990, former s 93(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2023-12-25"
+        },
+        {
+          "label": "Levelling-up and Regeneration Act 2023, s 130(4)",
+          "url": "https://www.legislation.gov.uk/ukpga/2023/55/section/130/enacted"
+        },
+        {
+          "label": "Commencement, s 255(3)(a)",
+          "url": "https://www.legislation.gov.uk/ukpga/2023/55/section/255/enacted"
+        },
+        {
+          "label": "SI 2024/1061 (W 177), regs 1(2), 2 and 18",
+          "url": "https://www.legislation.gov.uk/wsi/2024/1061/made"
+        },
+        {
+          "label": "SI 2024/860, art 3(d)",
+          "url": "https://www.legislation.gov.uk/wsi/2024/860/article/3/made"
+        },
+        {
+          "label": "Revised para 155(d)–(f)",
+          "url": "https://www.legislation.gov.uk/asc/2023/3/schedule/13/paragraph/155/2026-12-01"
+        },
+        {
+          "label": "Revised s 93(4)–(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01"
+        }
+      ],
+      "test": "Compare the enacted and revised paragraph 155(f). Then try paragraph 155(d)(ii) as a control. That direction survived and the reference to section 88E disappeared from section 93(4). A date for the paragraph as a whole cannot be assigned to the deleted limb.",
+      "title": "The instruction was deleted a day before the rest took effect"
+    },
+    {
+      "conclusion": "The notice pairs an undated prospective entry with “wholly in force” on 6 April 2014. The appointment is real. Subsection (5A) is missing from the returned section.",
+      "ordinals": [
+        8
+      ],
+      "reason": "Article 3(e) of the 2014 Order includes all of paragraph 18. Sub-paragraph (2) put “26C,” in section 93(4), making the Secretary of State’s listed building consent orders statutory instruments. Sub-paragraph (3) adds “26C or” after “section” in subsection (5A). The text jumps from (5) to (6). The publisher’s comment says the edit cannot be made because the 2008 insertion in notice 10 has yet to take effect. Together the instructions would require both Houses to approve a draft before an order under section 26C or 88D(8) could be made.",
+      "related": [
+        7,
+        9
+      ],
+      "setting": "Commenced, destination disputed",
+      "sources": [
+        {
+          "label": "Enterprise and Regulatory Reform Act 2013, Sch 17 para 18",
+          "url": "https://www.legislation.gov.uk/ukpga/2013/24/schedule/17/paragraph/18/2026-12-01"
+        },
+        {
+          "label": "2013 Act, s 103(1)(i), (3)",
+          "url": "https://www.legislation.gov.uk/ukpga/2013/24/section/103/enacted"
+        },
+        {
+          "label": "SI 2014/416, art 3(a), (e)",
+          "url": "https://www.legislation.gov.uk/uksi/2014/416/article/3/made"
+        },
+        {
+          "label": "1990 Act, s 26C(1) and annotations (live page)",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/26C"
+        },
+        {
+          "label": "1990 Act, s 93(4)–(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01"
+        },
+        {
+          "label": "Source XML, comment on Sch 17 para 18(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01/data.xml"
+        },
+        {
+          "label": "Planning Act 2008, Sch 10 para 23(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/2008/29/schedule/10/paragraph/23/enacted"
+        },
+        {
+          "label": "Lords debate, 27 October 2025, amendment 111 (not moved)",
+          "url": "https://hansard.parliament.uk/lords/2025-10-27/debates/6E2463AE-D5F2-4B75-A190-E591B8EE3EF2/PlanningAndInfrastructureBill"
+        },
+        {
+          "label": "Historic England evidence, 6 January 2026, Q208–209",
+          "url": "https://committees.parliament.uk/oralevidence/16971/html"
+        }
+      ],
+      "test": "Try both edits against the numbered subsections. If the 2008 insertion took effect automatically, the 2013 direction has a place to operate despite the gap online. If it did not, the 2014 appointment alone cannot supply subsection (5A). Section 93(5) as returned also omits section 26C from the orders subject to annulment.",
+      "title": "A commenced instruction with no subsection on the page"
+    },
+    {
+      "conclusion": "Both insertions are absent. There is a strong case that they took effect on 26 November 2008. The publisher marks the source paragraph prospective. This needs legal review.",
+      "ordinals": [
+        9,
+        10
+      ],
+      "reason": "Paragraph 23(2) adds “, 88D(8)” after “75(7)” in section 93(4), requiring a statutory instrument. Paragraph 23(3) adds the draft approval rule in (5A). Section 88D(8) lets the Secretary of State change the list of proceedings in (7). This neither grants nor varies development consent. Section 241(1)(a) starts Part 9 order powers and requirements for their exercise on passage. Section 196(4) in Part 9 introduces Schedule 10. The express exception for a paragraph of Schedule 7 supports including Schedules in that rule. On that reading the later edit in notice 8 also has a destination.",
+      "related": [
+        7,
+        8
+      ],
+      "setting": "Commencement disputed",
+      "sources": [
+        {
+          "label": "Planning Act 2008, Sch 10 para 23(2)–(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/2008/29/schedule/10/paragraph/23/enacted"
+        },
+        {
+          "label": "Part 9, s 196(2), (4)",
+          "url": "https://www.legislation.gov.uk/ukpga/2008/29/section/196/enacted"
+        },
+        {
+          "label": "1990 Act, s 88D(7)–(9) and annotations",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/88D/2026-12-01"
+        },
+        {
+          "label": "Commencement, s 241(1)(a), (8)–(10)",
+          "url": "https://www.legislation.gov.uk/ukpga/2008/29/section/241/enacted"
+        },
+        {
+          "label": "English application, s 203(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2008/29/section/203/enacted"
+        },
+        {
+          "label": "Parallel provision, Sch 10 para 13",
+          "url": "https://www.legislation.gov.uk/ukpga/2008/29/schedule/10/paragraph/13/2026-12-01"
+        },
+        {
+          "label": "Publisher’s prospective para 23",
+          "url": "https://www.legislation.gov.uk/ukpga/2008/29/schedule/10/paragraph/23/2026-12-01"
+        },
+        {
+          "label": "SI 2009/400, arts 3(j) and 6(2)",
+          "url": "https://www.legislation.gov.uk/uksi/2009/400/made"
+        },
+        {
+          "label": "SI 2024/452, reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2024/452/regulation/2/made"
+        },
+        {
+          "label": "Returned s 93(4)–(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01"
+        }
+      ],
+      "test": "Both notices cite section 241(8), which requires an appointment for remaining provisions. The 2009 and 2024 instruments cover the parallel paragraph 13 for specified planning appeals. Neither names paragraph 23. Check for authority excluding these procedural requirements from section 241(1)(a)(ii) or a separate appointment. An undated notice cannot decide between the readings.",
+      "title": "Did the order procedure start at Royal Assent?"
+    },
+    {
+      "conclusion": "The list in section 230(6) still ends in “and 49B(10)”. We found no appointment for the extra reference to section 49C(12).",
+      "ordinals": [
+        11
+      ],
+      "reason": "Section 32(5) of the Children and Social Work Act 2017 would replace that ending with “, 49B(10) and 49C(12)”. Section 32(4) would insert section 49C. Its subsection (12) uses the extended meanings of worker and employer in section 43K when attributing discrimination under subsection (5)(a). Regulations under subsection (1) would still be needed to protect applicants for children’s social care posts against discrimination over a perceived protected disclosure. The amendment follows the Great Britain extent of section 230. Section 70(2)–(3) requires appointment and permits different days. The earlier commencements listed with SI 2019/1436 include sections 31 and 33. Its own regulation 2 concerns Part 2. Neither identifies section 32.",
+      "related": [],
+      "setting": "No appointment found",
+      "sources": [
+        {
+          "label": "Employment Rights Act 1996, s 230(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/230/2026-12-01"
+        },
+        {
+          "label": "Children and Social Work Act 2017, s 32(4)–(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/2017/16/section/32/2026-12-01"
+        },
+        {
+          "label": "2017 Act, ss 65, 69(2) and 70",
+          "url": "https://www.legislation.gov.uk/ukpga/2017/16/part/3/2026-12-01"
+        },
+        {
+          "label": "SI 2019/1436, regs 2–3 and earlier commencements",
+          "url": "https://www.legislation.gov.uk/uksi/2019/1436/made"
+        }
+      ],
+      "test": "Look for regulations appointing section 32(5) by 1 December, including an appointment for limited purposes. Check section 32(4) and any regulations under the new power separately.",
+      "title": "A cross-reference to a power to protect job applicants"
+    },
+    {
+      "conclusion": "The rule-making requirements for England and Wales survived both general appointments of the repeal Schedule. We found no separate appointment of the direct omission.",
+      "ordinals": [
+        12
+      ],
+      "reason": "The Courts Act 2003 addresses section 2(6)–(8) twice, in section 85(1) and Schedule 10. Section 110 allows separate dates. SI 2005/910, article 3(aa)(ix), excepted both repeals in the Civil Procedure Act row on 1 April 2005. SI 2010/2921, article 3(c), excepted only section 2(6)–(8) in that row on 6 April 2011. December still shows consultation in (6)(a), a meeting unless inexpedient in (6)(b), the aim of simplicity in (7), and at least eight signatures and submission to the Lord Chancellor in (8). The committee expressly invoked (6) when making rules in July 2026.",
+      "related": [],
+      "setting": "Excepted from two orders",
+      "sources": [
+        {
+          "label": "Civil Procedure Act 1997, s 2(6)–(9)",
+          "url": "https://www.legislation.gov.uk/ukpga/1997/12/section/2/2026-12-01"
+        },
+        {
+          "label": "Courts Act 2003, s 85(1)–(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/39/section/85/2026-12-01"
+        },
+        {
+          "label": "2003 Act, Sch 10, Civil Procedure Act row",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/39/schedule/10/2026-12-01"
+        },
+        {
+          "label": "2003 Act, s 110",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/39/section/110/2026-12-01"
+        },
+        {
+          "label": "SI 2005/910, art 3(aa)(ix) and (bb)",
+          "url": "https://www.legislation.gov.uk/uksi/2005/910/article/3/made"
+        },
+        {
+          "label": "SI 2010/2921, art 3(a) and (c) and earlier commencements",
+          "url": "https://www.legislation.gov.uk/uksi/2010/2921/made"
+        },
+        {
+          "label": "SI 2026/817, opening recital",
+          "url": "https://www.legislation.gov.uk/uksi/2026/817/introduction/made"
+        }
+      ],
+      "test": "Check for an order covering section 85(1) or the exact Schedule 10 entry. The separate repeal of Schedule 2 paragraph 3 in the same row would not suffice.",
+      "title": "Two orders expressly leave out the same repeal"
+    },
+    {
+      "conclusion": "These are two parts of one revision. We found an appointment abolishing tax credits subject to savings, but none for either edit to the Commissioners’ duties.",
+      "ordinals": [
+        13,
+        14
+      ],
+      "reason": "Schedule 3 paragraph 20 would add “and” after section 5(1)(a). Schedule 14 Part 1 would remove (c), on payment and management of tax credits, and the “and” after (b). December retains that “and” and (c). Both edits follow the UK extent of section 5 and require appointment under section 150(3). SI 2019/167, article 2, appointed 1 February 2019 for section 33(1)(f) and the repeal of Part 1 of the Tax Credits Act 2002 except Schedules 1 and 3. Article 3(10) limits the award saving to periods ending before 6 April 2025. SI 2013/983 separately selects paragraphs 22–26 and the repeal rows in its own Schedule 3. Neither order selects paragraph 20 or the Commissioners Act row.",
+      "related": [],
+      "setting": "No appointment found",
+      "sources": [
+        {
+          "label": "Commissioners for Revenue and Customs Act 2005, s 5(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/2005/11/section/5/2026-12-01"
+        },
+        {
+          "label": "Welfare Reform Act 2012, Sch 3 para 20",
+          "url": "https://www.legislation.gov.uk/ukpga/2012/5/schedule/3/paragraph/20/2026-12-01"
+        },
+        {
+          "label": "2012 Act, Sch 14 Pt 1, Tax Credits Act and Commissioners Act entries",
+          "url": "https://www.legislation.gov.uk/ukpga/2012/5/schedule/14/part/1/2026-12-01"
+        },
+        {
+          "label": "2012 Act, ss 147, 149(4) and 150",
+          "url": "https://www.legislation.gov.uk/ukpga/2012/5/part/7/2026-12-01"
+        },
+        {
+          "label": "SI 2019/167, arts 2–3B and 4(5)–(7)",
+          "url": "https://www.legislation.gov.uk/uksi/2019/167/2026-12-01"
+        },
+        {
+          "label": "SI 2025/3, regs 1(3) and 7(2)",
+          "url": "https://www.legislation.gov.uk/uksi/2025/3/made"
+        },
+        {
+          "label": "SI 2013/983, art 4(1)(b)–(c)",
+          "url": "https://www.legislation.gov.uk/uksi/2013/983/article/4/2026-12-01"
+        },
+        {
+          "label": "SI 2013/983, Sch 3, selected repeals",
+          "url": "https://www.legislation.gov.uk/uksi/2013/983/schedule/3/2026-12-01"
+        }
+      ],
+      "test": "Match the enactment and row in any further Schedule 14 appointment. Independently check whether it or another order reaches Schedule 3 paragraph 20. The award end date alone settles neither.",
+      "title": "Ending tax credits and changing HMRC’s functions"
+    },
+    {
+      "conclusion": "Where the 2025 amendment applies, the earlier instruction has no remaining words to remove. The December file also preserves the old definition. We found no appointment of the 2024 instruction.",
+      "ordinals": [
+        15
+      ],
+      "reason": "The fees prohibitions concern housing in England. The 2024 Act targets only the “or” and paragraph (b) of “long lease”, the shared ownership test assuming a 100% share. It needs appointment under section 124(3). Section 27(3)(b) of the Renters’ Rights Act 2025 omits the entire definition. Paragraphs (a) and (c) replace the shorthold definition with “assured tenancy” and exclude social housing from the first limb of “tenancy”. SI 2026/421, regulation 2(a), brought these changes into effect on 1 May 2026 only for assured tenancies outside the social housing category in section 145(8). Schedule 6 paragraph 12 excludes existing assured tenancies that were not shortholds immediately before commencement. The file marks both limbs of “long lease” as retained text under the 2025 omission.",
+      "related": [],
+      "setting": "Later omission for some tenancies",
+      "sources": [
+        {
+          "label": "Tenant Fees Act 2019, s 28(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/2019/4/section/28/2026-12-01"
+        },
+        {
+          "label": "Source XML, retained definition of “long lease”",
+          "url": "https://www.legislation.gov.uk/ukpga/2019/4/section/28/2026-12-01/data.xml"
+        },
+        {
+          "label": "Leasehold and Freehold Reform Act 2024, Sch 9 para 18",
+          "url": "https://www.legislation.gov.uk/ukpga/2024/22/schedule/9/paragraph/18/2026-12-01"
+        },
+        {
+          "label": "2024 Act, s 124(3)–(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/2024/22/section/124/2026-12-01"
+        },
+        {
+          "label": "SI 2026/1128, regs 2–6 and earlier commencements",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1128/made"
+        },
+        {
+          "label": "Renters’ Rights Act 2025, s 27(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/27/2026-12-01"
+        },
+        {
+          "label": "2025 Act, s 145(1)–(2), (7)–(8)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/145/2026-12-01"
+        },
+        {
+          "label": "SI 2026/421, reg 2(a)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/421/regulation/2/made"
+        },
+        {
+          "label": "2025 Act, Sch 6 paras 1, 3–4, 12 and 16–17",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/26/schedule/6/2026-12-01"
+        }
+      ],
+      "test": "Check the omission’s source and the tenancy’s commencement date and savings before treating the surviving “or” as an error. An appointment under section 124(3) reaching paragraph 18 would require a fresh comparison.",
+      "title": "A later Act removes the whole definition for some purposes"
+    },
+    {
+      "conclusion": "Section 88 commenced on 5 September 2025. Both paragraphs still give only the old reference to section 45(4). For a new case outside the savings, the amendment adds the national security exemption in section 78A.",
+      "ordinals": [
+        16,
+        17
+      ],
+      "reason": "Paragraph (3A)(b) concerns access to personal data and (5B)(d) concerns confirmation of processing. The Act gives both the same replacement. The commencement instrument names the whole section. Regulation 4 preserves specified earlier cases, including certain data subject requests and certificates. Neither an environmental information request nor the date of publication alone decides those questions.",
+      "related": [],
+      "setting": "Commenced, earlier wording still shown",
+      "sources": [
+        {
+          "label": "Environmental Information Regulations 2004, reg 13(3A)(b), (5B)(d) and (6)",
+          "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/13/2026-12-01"
+        },
+        {
+          "label": "Data (Use and Access) Act 2025, s 88(4), (7) and (11)–(12)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/88/enacted"
+        },
+        {
+          "label": "2025 Act, s 142(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/142/enacted"
+        },
+        {
+          "label": "SI 2025/996, regs 1, 2(1)(b) and 4",
+          "url": "https://www.legislation.gov.uk/uksi/2025/996/made"
+        },
+        {
+          "label": "Data Protection Act 2018, s 45(1) and (4)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/45/2026-12-01"
+        },
+        {
+          "label": "2018 Act, s 78A(1) and (2)(b)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/78A/2026-12-01"
+        },
+        {
+          "label": "2025 Act, s 70(8) and (9)(c)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/70/enacted"
+        },
+        {
+          "label": "SI 2026/82, reg 2(c)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/82/made"
+        }
+      ],
+      "test": "Apply section 88(11) separately at both destinations in (12)(c). As a control, apply the two changes made by section 70(8) to regulation 13(6). Both of those later changes, in force on 5 February 2026, appear in full. A change to regulation 13 as a whole cannot tell the two instructions apart.",
+      "title": "An earlier amendment missing from an updated regulation"
+    },
+    {
+      "conclusion": "The 2019 instructions never took effect. A different instrument made the same changes to regulation 84 at 11 pm on 31 December 2020, subject to savings.",
+      "ordinals": [
+        18,
+        19,
+        20
+      ],
+      "reason": "The entries say “wholly in force” on 31 December. Each also records that the source was revoked on 20 November and sets RequiresApplied to false. Parliament had deferred commencement tied to exit day. SI 2020/1319 then revoked both 2019 instruments before their deferred starts. Its own regulation 6(55) replaced the Commission request in paragraph (4) with requests by the Cabinet Office and, for the relevant devolved authorities, Welsh Ministers or a Northern Ireland department. It removed the separate reporting routes in (5) and (6) and the heading before (6). The record-keeping duties in (7)–(9) remained.",
+      "related": [
+        21
+      ],
+      "setting": "Same changes by a different instrument",
+      "sources": [
+        {
+          "label": "Public Contracts Regulations 2015, reg 84 and the three XML notes",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01/data.xml"
+        },
+        {
+          "label": "SI 2019/560, regs 1(2), 5(54)–(55), pp 1 and 13",
+          "url": "https://www.legislation.gov.uk/uksi/2019/560/pdfs/uksi_20190560_en.pdf#page=13"
+        },
+        {
+          "label": "SI 2019/623, regs 1 and 2(1)–(3)",
+          "url": "https://www.legislation.gov.uk/uksi/2019/623/made"
+        },
+        {
+          "label": "European Union (Withdrawal Agreement) Act 2020, Sch 5 para 1",
+          "url": "https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/2026-12-01"
+        },
+        {
+          "label": "SI 2020/75, reg 3(b)",
+          "url": "https://www.legislation.gov.uk/uksi/2020/75/made"
+        },
+        {
+          "label": "2020 Act, s 39(1)–(5)",
+          "url": "https://www.legislation.gov.uk/ukpga/2020/1/section/39/enacted"
+        },
+        {
+          "label": "SI 2020/1319, regs 1–2 and notes (a)–(b), p 3",
+          "url": "https://www.legislation.gov.uk/uksi/2020/1319/pdfs/uksi_20201319_en.pdf#page=3"
+        },
+        {
+          "label": "Replacement instructions, reg 6(54)–(55), p 15",
+          "url": "https://www.legislation.gov.uk/uksi/2020/1319/pdfs/uksi_20201319_en.pdf#page=15"
+        },
+        {
+          "label": "SI 2020/1319, Sch paras 1–5",
+          "url": "https://www.legislation.gov.uk/uksi/2020/1319/schedule/2026-12-01"
+        },
+        {
+          "label": "Reporting before the change, reg 84(4)–(6)",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2020-12-30"
+        },
+        {
+          "label": "Reporting afterwards, reg 84 and annotations",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2021-01-01"
+        },
+        {
+          "label": "Control for attribution, reg 83(1)",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/83/2021-01-01"
+        },
+        {
+          "label": "Reg 84 immediately before revocation",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-02-23"
+        },
+        {
+          "label": "SI 2024/716, reg 5(1)–(5)",
+          "url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01"
+        }
+      ],
+      "test": "Regulation 84 alone cannot distinguish the two sources. Compare their different substitutions in regulation 83(1)(a). On 1 January 2021 it shows £884,720 from the 2020 instrument, against £820,370 in the 2019 instrument. Check launch and finalisation at the 2020 boundary, then the 2025 savings. The December 2026 repeal dots cannot answer either question.",
+      "title": "The same three instructions, made twice"
+    },
+    {
+      "conclusion": "The three changes to the saving provision were due on 1 May 2027. Their absence on 1 December 2026 is consistent with the revised timetable.",
+      "ordinals": [
+        21,
+        22,
+        23
+      ],
+      "reason": "SI 2026/746 changed the start date on 1 July 2026, three months before the original 1 October date. SI 2026/360, regulation 5(a) would widen the list of modifications, (b) would import the definition of the central digital platform and (c) would change how the saved 2015 Regulations are read. Regulation 106 would fall away. Regulation 108 would lose the trigger for submitting an award notice but keep the trigger for awarding a contract under a framework. That remaining duty and the separate below-threshold duty in regulation 112 would use the platform. The three entries describe one postponement.",
+      "related": [
+        18
+      ],
+      "setting": "Postponed beyond the comparison date",
+      "sources": [
+        {
+          "label": "SI 2024/716, reg 5(1) and (4) before the delayed changes",
+          "url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01"
+        },
+        {
+          "label": "SI 2026/360, regs 1–2 and 5–6, pp 1 and 4–5",
+          "url": "https://www.legislation.gov.uk/uksi/2026/360/pdfs/uksi_20260360_en.pdf#page=4"
+        },
+        {
+          "label": "SI 2026/746, regs 1(2)–(3) and 2",
+          "url": "https://www.legislation.gov.uk/uksi/2026/746/pdfs/uksi_20260746_en.pdf#page=1"
+        },
+        {
+          "label": "Revised commencement, reg 1(2)–(4)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/360/regulation/1/2026-12-01"
+        },
+        {
+          "label": "Procurement Regulations 2024, reg 5(2), (3)(pa) and (5)",
+          "url": "https://www.legislation.gov.uk/uksi/2024/692/regulation/5/2026-12-01"
+        },
+        {
+          "label": "Public Contracts Regulations 2015, reg 1(7)–(9)",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01"
+        },
+        {
+          "label": "Framework awards, reg 33(7)–(8)",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/33/2025-02-23"
+        },
+        {
+          "label": "Individual reports, reg 84(1)–(2)",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-02-23"
+        },
+        {
+          "label": "Scope and exceptions, reg 105",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/105/2025-02-23"
+        },
+        {
+          "label": "Contract notices, reg 106",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/106/2025-02-23"
+        },
+        {
+          "label": "Publication after award, reg 108(1)–(9)",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/108/2025-02-23"
+        },
+        {
+          "label": "Below-threshold scope, reg 109",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/109/2025-02-23"
+        },
+        {
+          "label": "Below-threshold awards, reg 112",
+          "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/112/2025-02-23"
+        }
+      ],
+      "test": "Take a qualifying English council award under a saved single-supplier framework. Regulation 84(2) can excuse the individual report while regulation 108(1)(b) still requires publication, subject to exceptions. At the cut-off the named service was Contracts Finder. Check for a further change before applying the May date. The separate changes already visible in regulation 5 of SI 2024/692 concern a different instrument.",
+      "title": "What still goes on Contracts Finder?"
+    }
+  ],
+  "summary": {
+    "dated": 9,
+    "dated_and_prospective": 1,
+    "distinct_endpoints": 23,
+    "earlier_endpoints": 19,
+    "endpoint_visits": 25,
+    "explicit_unapplied": 16,
+    "instructions_from": 14,
+    "later_endpoints": 16,
+    "matched_notice_sequences": 125,
+    "modified_after_baseline": 14,
+    "notices": 23,
+    "pairs": 125,
+    "prospective": 15,
+    "requires_applied": {
+      "false": 7,
+      "true": 16
+    },
+    "source_urls": 124,
+    "target_comparisons": {
+      "changed": 3,
+      "same": 7,
+      "unresolved": 1
+    },
+    "targets": 11
+  }
+}

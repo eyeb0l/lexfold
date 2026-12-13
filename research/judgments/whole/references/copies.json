@@ -1,0 +1,424 @@
+{
+  "plan": "19759673d006ef37e479661f882358fe67dc0724b91618d0ca5d5b0d73218d91",
+  "judgments": 23,
+  "pages": 31,
+  "primary": 480,
+  "reverse": 2,
+  "directions": 883,
+  "different_articles": 3,
+  "copies": [
+    {
+      "citation": "[2024] UKSC 1",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2022-0038",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2022-0044",
+      "same_article": true,
+      "paragraphs": 256,
+      "primary": 29,
+      "reverse": 0,
+      "directions": 46,
+      "blocks": [],
+      "sha256": "974982f6612fb0a29c321a36fef670cf3b6a66fa956d1de02b6e576a114dbb3c"
+    },
+    {
+      "citation": "[2024] UKSC 1",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2022-0038",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2022-0049",
+      "same_article": true,
+      "paragraphs": 256,
+      "primary": 29,
+      "reverse": 0,
+      "directions": 46,
+      "blocks": [],
+      "sha256": "974982f6612fb0a29c321a36fef670cf3b6a66fa956d1de02b6e576a114dbb3c"
+    },
+    {
+      "citation": "[2024] UKSC 7",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2022-0144",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2022-0145",
+      "same_article": true,
+      "paragraphs": 83,
+      "primary": 0,
+      "reverse": 0,
+      "directions": 16,
+      "blocks": [],
+      "sha256": "ec3e515d1c9c39a9948d0c52d53b7b7b752b74c3fdb548dceba6806e34cc0d37"
+    },
+    {
+      "citation": "[2024] UKSC 17",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2021-0147",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2021-0150",
+      "same_article": true,
+      "paragraphs": 182,
+      "primary": 12,
+      "reverse": 0,
+      "directions": 22,
+      "blocks": [],
+      "sha256": "1ff3e1bca0bf3bac299c6a04cf9e64a653441914b90c8a4102b28fd445571d9d"
+    },
+    {
+      "citation": "[2024] UKSC 41",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2023-0075",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2023-0076",
+      "same_article": true,
+      "paragraphs": 153,
+      "primary": 15,
+      "reverse": 0,
+      "directions": 27,
+      "blocks": [],
+      "sha256": "9636bdaeb34d02d0cc28af70b40fd9e8ac90695d1be10f20661a27cb25737ae5"
+    },
+    {
+      "citation": "[2024] UKSC 41",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2023-0075",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2023-0077",
+      "same_article": true,
+      "paragraphs": 153,
+      "primary": 15,
+      "reverse": 0,
+      "directions": 27,
+      "blocks": [],
+      "sha256": "9636bdaeb34d02d0cc28af70b40fd9e8ac90695d1be10f20661a27cb25737ae5"
+    },
+    {
+      "citation": "[2024] UKSC 42",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2023-0043",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2023-0044",
+      "same_article": true,
+      "paragraphs": 55,
+      "primary": 0,
+      "reverse": 0,
+      "directions": 5,
+      "blocks": [],
+      "sha256": "cb371f9f44d90c05ee2efed405089a522d289da7d0f7ad8c1df30af6786a106c"
+    },
+    {
+      "citation": "[2025] UKSC 6",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2023-0133",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2023-0165",
+      "same_article": true,
+      "paragraphs": 94,
+      "primary": 8,
+      "reverse": 0,
+      "directions": 19,
+      "blocks": [],
+      "sha256": "a493e3b68a6af8c6374296e7583366e24bcfc2ac5086b09b5e8bb275f9dea59c"
+    },
+    {
+      "citation": "[2025] UKSC 15",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2023-0052",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2023-0053",
+      "same_article": true,
+      "paragraphs": 203,
+      "primary": 22,
+      "reverse": 1,
+      "directions": 49,
+      "blocks": [],
+      "sha256": "1f4c67b0c0089a1b847c3b479e0824d48e066d4e98c7f86363e3ab4a7cd87a7c"
+    },
+    {
+      "citation": "[2025] UKSC 17",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2024-0057",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2024-0058",
+      "same_article": false,
+      "paragraphs": 36,
+      "primary": 3,
+      "reverse": 0,
+      "directions": 5,
+      "blocks": [],
+      "sha256": "f4ff3397d7e6c2f20a92e0c2b6bfabc9e759083ae91e6dbac77d32f7dd0611f1"
+    },
+    {
+      "citation": "[2025] UKSC 18",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2023-0033",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2023-0034",
+      "same_article": true,
+      "paragraphs": 86,
+      "primary": 10,
+      "reverse": 0,
+      "directions": 28,
+      "blocks": [],
+      "sha256": "128f02db28cf06096a0e06ec88fe01a4b2fcb6a069d676ec5be33d253e79fbf4"
+    },
+    {
+      "citation": "[2025] UKSC 29",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2024-0087",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2024-0088",
+      "same_article": false,
+      "paragraphs": 235,
+      "primary": 24,
+      "reverse": 0,
+      "directions": 32,
+      "blocks": [
+        [
+          212,
+          389,
+          388
+        ],
+        [
+          214,
+          392,
+          391
+        ],
+        [
+          216,
+          395,
+          394
+        ],
+        [
+          217,
+          396,
+          395
+        ],
+        [
+          218,
+          397,
+          396
+        ],
+        [
+          221,
+          401,
+          400
+        ],
+        [
+          225,
+          406,
+          405
+        ],
+        [
+          229,
+          414,
+          413
+        ]
+      ],
+      "sha256": "7d6a9327975e8d8bc57c5d0b5153d89da28a28993284345193b1a3a07f3f703c"
+    },
+    {
+      "citation": "[2025] UKSC 30",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2024-0045",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2024-0055",
+      "same_article": true,
+      "paragraphs": 324,
+      "primary": 19,
+      "reverse": 1,
+      "directions": 67,
+      "blocks": [],
+      "sha256": "2f52292c25e5100249279f599d4114676bbc1bafba81ccc8f939d0f15a48debb"
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2024-0157",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2024-0158",
+      "same_article": true,
+      "paragraphs": 340,
+      "primary": 42,
+      "reverse": 0,
+      "directions": 69,
+      "blocks": [],
+      "sha256": "8b874a362353d546890f457fe73d3d5d887b5f442dad18848c63fb0b5b3176ae"
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2024-0157",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2024-0159",
+      "same_article": true,
+      "paragraphs": 340,
+      "primary": 42,
+      "reverse": 0,
+      "directions": 69,
+      "blocks": [],
+      "sha256": "8b874a362353d546890f457fe73d3d5d887b5f442dad18848c63fb0b5b3176ae"
+    },
+    {
+      "citation": "[2025] UKSC 38",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2023-0107",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2023-0123",
+      "same_article": true,
+      "paragraphs": 192,
+      "primary": 26,
+      "reverse": 0,
+      "directions": 37,
+      "blocks": [],
+      "sha256": "19b585ad80149d31c56782461c68ca9977a6a99b97779cdfdc28e751917b7306"
+    },
+    {
+      "citation": "[2025] UKSC 43",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2024-0075",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2024-0076",
+      "same_article": true,
+      "paragraphs": 129,
+      "primary": 14,
+      "reverse": 0,
+      "directions": 34,
+      "blocks": [],
+      "sha256": "22ed102a1d91ff136ed962f7e26970a723eacb03fe1e17aaf6f0a84bb93fa546"
+    },
+    {
+      "citation": "[2025] UKSC 48",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2023-0172",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2023-0173",
+      "same_article": true,
+      "paragraphs": 170,
+      "primary": 13,
+      "reverse": 0,
+      "directions": 15,
+      "blocks": [],
+      "sha256": "461d5306d1fdf4bf124f3e051bcb7e21c3e47f4c0f9f14718ab1d906dd124614"
+    },
+    {
+      "citation": "[2025] UKSC 48",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2023-0172",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2023-0174",
+      "same_article": true,
+      "paragraphs": 170,
+      "primary": 13,
+      "reverse": 0,
+      "directions": 15,
+      "blocks": [],
+      "sha256": "461d5306d1fdf4bf124f3e051bcb7e21c3e47f4c0f9f14718ab1d906dd124614"
+    },
+    {
+      "citation": "[2025] UKSC 48",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2023-0172",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2023-0175",
+      "same_article": true,
+      "paragraphs": 170,
+      "primary": 13,
+      "reverse": 0,
+      "directions": 15,
+      "blocks": [],
+      "sha256": "461d5306d1fdf4bf124f3e051bcb7e21c3e47f4c0f9f14718ab1d906dd124614"
+    },
+    {
+      "citation": "[2025] UKSC 48",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2023-0172",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2023-0176",
+      "same_article": true,
+      "paragraphs": 170,
+      "primary": 13,
+      "reverse": 0,
+      "directions": 15,
+      "blocks": [],
+      "sha256": "461d5306d1fdf4bf124f3e051bcb7e21c3e47f4c0f9f14718ab1d906dd124614"
+    },
+    {
+      "citation": "[2025] UKSC 48",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2023-0172",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2023-0177",
+      "same_article": true,
+      "paragraphs": 170,
+      "primary": 13,
+      "reverse": 0,
+      "directions": 15,
+      "blocks": [],
+      "sha256": "461d5306d1fdf4bf124f3e051bcb7e21c3e47f4c0f9f14718ab1d906dd124614"
+    },
+    {
+      "citation": "[2026] UKSC 2",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2024-0039",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2024-0040",
+      "same_article": true,
+      "paragraphs": 172,
+      "primary": 14,
+      "reverse": 0,
+      "directions": 29,
+      "blocks": [],
+      "sha256": "e7a974917dff348d208d7bc71b096a009992d38cbc594598ac8ccfd0c84156e3"
+    },
+    {
+      "citation": "[2026] UKSC 2",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2024-0039",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2024-0043",
+      "same_article": true,
+      "paragraphs": 172,
+      "primary": 14,
+      "reverse": 0,
+      "directions": 29,
+      "blocks": [],
+      "sha256": "e7a974917dff348d208d7bc71b096a009992d38cbc594598ac8ccfd0c84156e3"
+    },
+    {
+      "citation": "[2026] UKSC 8",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2025-0059",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2025-0079",
+      "same_article": true,
+      "paragraphs": 140,
+      "primary": 27,
+      "reverse": 0,
+      "directions": 35,
+      "blocks": [],
+      "sha256": "345dcbf17d98a232afbb9ce141cf3a61dd6c008fee6da64534f37e41742dd54f"
+    },
+    {
+      "citation": "[2026] UKSC 9",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2024-0155",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2024-0156",
+      "same_article": true,
+      "paragraphs": 146,
+      "primary": 5,
+      "reverse": 0,
+      "directions": 17,
+      "blocks": [],
+      "sha256": "1516de0f48e52a1de743c23bae5da24b13167443573cc4db89c3656b382f6800"
+    },
+    {
+      "citation": "[2026] UKSC 10",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2024-0102",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2024-0103",
+      "same_article": true,
+      "paragraphs": 95,
+      "primary": 5,
+      "reverse": 0,
+      "directions": 8,
+      "blocks": [],
+      "sha256": "130aefd7dab217919abca6bc0db8617975dba6410541c805ce97d0e512205225"
+    },
+    {
+      "citation": "[2026] UKSC 14",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2025-0067",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2025-0068",
+      "same_article": true,
+      "paragraphs": 161,
+      "primary": 14,
+      "reverse": 0,
+      "directions": 32,
+      "blocks": [],
+      "sha256": "7fb0b5ad4fd943e6ad5cf7249ec5cb11355322db2971f22f9754e880f025ff56"
+    },
+    {
+      "citation": "[2026] UKSC 17",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2024-0122",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2024-0123",
+      "same_article": true,
+      "paragraphs": 131,
+      "primary": 6,
+      "reverse": 0,
+      "directions": 24,
+      "blocks": [],
+      "sha256": "bccbff73953f6415ec9fd0e2779b219555a3eca203ac6d03a723fff6ccfa9dff"
+    },
+    {
+      "citation": "[2026] UKSC 27",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2025-0058",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2025-0058-a",
+      "same_article": true,
+      "paragraphs": 220,
+      "primary": 12,
+      "reverse": 0,
+      "directions": 23,
+      "blocks": [],
+      "sha256": "50d08855ef38463d0eca1f4f2674f380639fe1f83e8896a354f45d49423deaf0"
+    },
+    {
+      "citation": "[2026] UKSC 32",
+      "chosen": "https://supremecourt.uk/cases/judgments/uksc-2026-0074",
+      "other": "https://supremecourt.uk/cases/judgments/uksc-2026-0080",
+      "same_article": false,
+      "paragraphs": 131,
+      "primary": 8,
+      "reverse": 0,
+      "directions": 13,
+      "blocks": [],
+      "sha256": "02ac799eb4f2a331785257efdc4eb16d9a185d9f421f0a49c309c05968adc23f"
+    }
+  ]
+}

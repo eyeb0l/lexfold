@@ -1,0 +1,2980 @@
+{
+  "application": {
+    "14": "The amendments made by this section have effect in relation to claims made on or after the day on which this Act is passed.",
+    "15": "In relation to an accounting period beginning on or before 30 October 2024, sections 1179DJ(8) and 1179FC(8) of CTA 2009 (as inserted by subsections (6) and (11)) have effect as if they read as follows— (8) For the purposes of this section, a certificate is valid if— (a) it has effect on the day on which the production company’s company tax return is submitted, or (b) it had effect on the last day of the accounting period to which the return relates."
+  },
+  "applications": {
+    "mapping": {
+      "1179DK": "1179FD",
+      "1179DL": "1179FE",
+      "1179DM": "1179FF",
+      "1179DY": "1179FQ",
+      "1179EB": "1179FS",
+      "film or programme": "video game",
+      "film or television programme": "video game",
+      "production activities": "development activities",
+      "production company": "development company",
+      "programme": "video game",
+      "television programme": "video game"
+    },
+    "neighbours": [
+      {
+        "comparison": "9b53fec61df262e24247dd11de6e455430e2a5e6cae61f1b19ac5e276e8e1cfc",
+        "matches": true,
+        "number": 1,
+        "original": "87fe1513c6691bf7a0c488a32d9fb5b1d89d7791b8844633bfa87d3c0e3a3099",
+        "received": "9b53fec61df262e24247dd11de6e455430e2a5e6cae61f1b19ac5e276e8e1cfc",
+        "same": false,
+        "source": "1179DK",
+        "substitutions": {
+          "programme": 1,
+          "television programme": 1
+        },
+        "target": "1179FD"
+      },
+      {
+        "comparison": "bfac61f520f3929fe35325b526bf45a33844b76a65bab6b0f6adcfbef5254634",
+        "matches": true,
+        "number": 2,
+        "original": "6db908d0d41449acea73e4ff4f3d696a04c841d27d52ea283313ba6353e9b0b6",
+        "received": "bfac61f520f3929fe35325b526bf45a33844b76a65bab6b0f6adcfbef5254634",
+        "same": false,
+        "source": "1179DK",
+        "substitutions": {
+          "programme": 4
+        },
+        "target": "1179FD"
+      },
+      {
+        "comparison": "7ecc01b5d6ba791a5da8bfc107c857893f7bf3742b92c444ceb359bffb22d1d0",
+        "matches": false,
+        "number": 1,
+        "original": "215c99c253d6997cd81375454cece8b3010c5abc4c209bf43b4efe16aeee1f13",
+        "received": "9328a5878ebb37eaa2d11e4f65a0385cc29da9da806fd3c2b01a2d7db1134a66",
+        "same": false,
+        "source": "1179DL",
+        "substitutions": {
+          "1179DM": 1,
+          "production company": 1,
+          "programme": 1,
+          "television programme": 1
+        },
+        "target": "1179FE"
+      },
+      {
+        "comparison": "ae93df7ac197678417aa009856e6493b34efad41429bf36218b4e8841e08bdff",
+        "matches": true,
+        "number": 2,
+        "original": "ae93df7ac197678417aa009856e6493b34efad41429bf36218b4e8841e08bdff",
+        "received": "ae93df7ac197678417aa009856e6493b34efad41429bf36218b4e8841e08bdff",
+        "same": true,
+        "source": "1179DL",
+        "substitutions": {},
+        "target": "1179FE"
+      },
+      {
+        "comparison": "ab486f2c8d2139aa521f85f2dedb4f70e6a5810d1a1b7a02b4551e7ae823563f",
+        "matches": true,
+        "number": 3,
+        "original": "21843f702846dc6f340cd23635be79fc8fc362c5b185d7047aa22de9e49f156b",
+        "received": "ab486f2c8d2139aa521f85f2dedb4f70e6a5810d1a1b7a02b4551e7ae823563f",
+        "same": false,
+        "source": "1179DL",
+        "substitutions": {
+          "1179EB": 1,
+          "programme": 3
+        },
+        "target": "1179FE"
+      },
+      {
+        "comparison": "3be49b0d93f2654082e6337b28fe561da73f1d7226da6ed337b1301607e19c11",
+        "matches": true,
+        "number": 4,
+        "original": "b7856f1f9af45e7e4a402041ac096e29d4bd45011b0d7b19b07cd97ac510ba5b",
+        "received": "3be49b0d93f2654082e6337b28fe561da73f1d7226da6ed337b1301607e19c11",
+        "same": false,
+        "source": "1179DL",
+        "substitutions": {
+          "programme": 3
+        },
+        "target": "1179FE"
+      },
+      {
+        "comparison": "b959da79895a91f01d3fb437bd9a675495ec9342d7aa08f53ddfaf2cef54c84a",
+        "matches": true,
+        "number": 5,
+        "original": "b959da79895a91f01d3fb437bd9a675495ec9342d7aa08f53ddfaf2cef54c84a",
+        "received": "b959da79895a91f01d3fb437bd9a675495ec9342d7aa08f53ddfaf2cef54c84a",
+        "same": true,
+        "source": "1179DL",
+        "substitutions": {},
+        "target": "1179FE"
+      },
+      {
+        "comparison": "e08be359cb15d05bfb322313d168aa4773937e06b146e7ce6188daf60fd5ab8b",
+        "matches": true,
+        "number": 6,
+        "original": "e08be359cb15d05bfb322313d168aa4773937e06b146e7ce6188daf60fd5ab8b",
+        "received": "e08be359cb15d05bfb322313d168aa4773937e06b146e7ce6188daf60fd5ab8b",
+        "same": true,
+        "source": "1179DL",
+        "substitutions": {},
+        "target": "1179FE"
+      },
+      {
+        "comparison": "c7d19d01abb1107f5c75271f4771799d86522b3e62ff761ae92db72a783fbfef",
+        "matches": true,
+        "number": 7,
+        "original": "e7a9d54a3721194cc88061c8080e1d21cb2db1ef2dd4811b9d8e6c220af34f6e",
+        "received": "c7d19d01abb1107f5c75271f4771799d86522b3e62ff761ae92db72a783fbfef",
+        "same": false,
+        "source": "1179DL",
+        "substitutions": {
+          "1179DK": 1,
+          "programme": 1
+        },
+        "target": "1179FE"
+      },
+      {
+        "comparison": "732bf1ba1ed5cb19b9426851f9a89ab9860f92b0c3219d6c7bc57589f4a46f96",
+        "matches": true,
+        "number": 1,
+        "original": "08e7ea9a426b47f103a8fbb50048b47292b3cb8bca27016a6c2db5b05e915d3c",
+        "received": "732bf1ba1ed5cb19b9426851f9a89ab9860f92b0c3219d6c7bc57589f4a46f96",
+        "same": false,
+        "source": "1179DM",
+        "substitutions": {
+          "1179DK": 1,
+          "1179DL": 1,
+          "programme": 1,
+          "television programme": 1
+        },
+        "target": "1179FF"
+      },
+      {
+        "comparison": "78ce4ad6d5fb2370b4e7428e0ceafe6b37398b107371c3256cdfad52006b8d35",
+        "matches": true,
+        "number": 2,
+        "original": "78ce4ad6d5fb2370b4e7428e0ceafe6b37398b107371c3256cdfad52006b8d35",
+        "received": "78ce4ad6d5fb2370b4e7428e0ceafe6b37398b107371c3256cdfad52006b8d35",
+        "same": true,
+        "source": "1179DM",
+        "substitutions": {},
+        "target": "1179FF"
+      },
+      {
+        "comparison": "6d35c5e26928b071fabbbab559c6dfe6c66ee63182f4d727839c284ae7dfb6a1",
+        "matches": true,
+        "number": 3,
+        "original": "4a7489f780bfa04c36bd0698647688156535cfbae23ad2debd6f83131fe460bd",
+        "received": "6d35c5e26928b071fabbbab559c6dfe6c66ee63182f4d727839c284ae7dfb6a1",
+        "same": false,
+        "source": "1179DM",
+        "substitutions": {
+          "film or television programme": 1
+        },
+        "target": "1179FF"
+      },
+      {
+        "comparison": "ed02c5de7fac51b47a10af81ba6e2ef66bb9ceb13704720a6efe59beb52c088d",
+        "matches": true,
+        "number": 4,
+        "original": "ed02c5de7fac51b47a10af81ba6e2ef66bb9ceb13704720a6efe59beb52c088d",
+        "received": "ed02c5de7fac51b47a10af81ba6e2ef66bb9ceb13704720a6efe59beb52c088d",
+        "same": true,
+        "source": "1179DM",
+        "substitutions": {},
+        "target": "1179FF"
+      },
+      {
+        "comparison": "adbdc334a369c8fdb660ff6dfebf9e02bf776661f1740cede14ca03c7eebf8c4",
+        "matches": true,
+        "number": 1,
+        "original": "6e73bbaccb8bed823ea2b3ad84ff97f9f8797167d4fb94a54bcf2d379b6fa9cf",
+        "received": "adbdc334a369c8fdb660ff6dfebf9e02bf776661f1740cede14ca03c7eebf8c4",
+        "same": false,
+        "source": "1179DY",
+        "substitutions": {
+          "film or programme": 1,
+          "film or television programme": 1,
+          "production company": 1
+        },
+        "target": "1179FQ"
+      },
+      {
+        "comparison": "d99692f594955d25a3ba48a4571714e1772b4a7317c770b77665c67a636b9673",
+        "matches": true,
+        "number": 2,
+        "original": "7fb5fd9d220114dbb54e2cab1cd3c7fbc2b8d0879e0a8fbf18fc24663ded2116",
+        "received": "d99692f594955d25a3ba48a4571714e1772b4a7317c770b77665c67a636b9673",
+        "same": false,
+        "source": "1179DY",
+        "substitutions": {
+          "1179EB": 1,
+          "film or programme": 2,
+          "film or television programme": 1,
+          "production activities": 1,
+          "production company": 1
+        },
+        "target": "1179FQ"
+      },
+      {
+        "comparison": "3f6d1f2ce5b437c8467d629da6227b0062787464fec57567a3c19cdebb19fab6",
+        "matches": true,
+        "number": 3,
+        "original": "c3bc4cd0c51abc82b180f93f00bc7752fd3d1198b961f3983614bc0d9fbed08f",
+        "received": "3f6d1f2ce5b437c8467d629da6227b0062787464fec57567a3c19cdebb19fab6",
+        "same": false,
+        "source": "1179DY",
+        "substitutions": {
+          "film or television programme": 1,
+          "production company": 1
+        },
+        "target": "1179FQ"
+      },
+      {
+        "comparison": "76f080cf693ee6963f15ff4f3aab93a5b7809601a377c9472de906dbc69105a1",
+        "matches": true,
+        "number": 4,
+        "original": "2836eb00e1ae3f0e0e3416238b1e85e9a485401d4f1813cf6fbae3ff03857424",
+        "received": "76f080cf693ee6963f15ff4f3aab93a5b7809601a377c9472de906dbc69105a1",
+        "same": false,
+        "source": "1179DY",
+        "substitutions": {
+          "film or programme": 1,
+          "film or television programme": 1
+        },
+        "target": "1179FQ"
+      },
+      {
+        "comparison": "6f64e1288ee66884e02d7d71eda344e790dfb7a17fe8b88e7f07fc3c0df66b3f",
+        "matches": true,
+        "number": 5,
+        "original": "49bcbc67bb140c9ffb80b7eb6f8b6f9bfcf5f984e3fd5b76cf2033f9831cfe31",
+        "received": "6f64e1288ee66884e02d7d71eda344e790dfb7a17fe8b88e7f07fc3c0df66b3f",
+        "same": false,
+        "source": "1179DY",
+        "substitutions": {
+          "film or television programme": 1,
+          "production company": 2
+        },
+        "target": "1179FQ"
+      }
+    ],
+    "note": {
+      "passage": "77ee5fd0657e2a9f5ebf1efaabdc3c05c1b19fc241375774b531fda6d7958259",
+      "sha256": "b8bbfcf7d94205a5dcb4941a0ee717fec63a3f9cd79534e45617a6a052ff4183"
+    },
+    "prints": {
+      "act": {
+        "extent": 337,
+        "pages": [
+          94,
+          105
+        ],
+        "projected": {
+          "game": "9328a5878ebb37eaa2d11e4f65a0385cc29da9da806fd3c2b01a2d7db1134a66",
+          "television": "215c99c253d6997cd81375454cece8b3010c5abc4c209bf43b4efe16aeee1f13"
+        },
+        "sha256": "9e998f76e8088227c6e7fd8db5b592e9a2102d4d2ff99ddf9df44d0419a46a3a"
+      },
+      "draft.pdf": {
+        "extent": 64,
+        "pages": [
+          22,
+          32
+        ],
+        "projected": {
+          "game": "9328a5878ebb37eaa2d11e4f65a0385cc29da9da806fd3c2b01a2d7db1134a66",
+          "television": "215c99c253d6997cd81375454cece8b3010c5abc4c209bf43b4efe16aeee1f13"
+        },
+        "sha256": "6b8e0c041ad985abbbbbfc8ed7102fe9c26bb1b670e3a3f56911698182f5ef30"
+      },
+      "print.pdf": {
+        "extent": 338,
+        "pages": [
+          94,
+          105
+        ],
+        "projected": {
+          "game": "9328a5878ebb37eaa2d11e4f65a0385cc29da9da806fd3c2b01a2d7db1134a66",
+          "television": "215c99c253d6997cd81375454cece8b3010c5abc4c209bf43b4efe16aeee1f13"
+        },
+        "sha256": "979688a5bd408c5d4f84e6137397e54314e33d1334c2dcdd52a890846f117dcd"
+      }
+    }
+  },
+  "bill": {
+    "extract": "22a20efc56f5ea3acd07ee399be7b1997a78579d1bf648ea1eea31fd9aaf351c",
+    "full": "2496b684ecb2b57f186a95c6d4f1a80ae32be54f94bba5c1301328344ecd36e7",
+    "refs": {
+      "10": [
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_6",
+          "label": "subsection (6)",
+          "status": "valid"
+        }
+      ],
+      "11": [
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_7",
+          "label": "subsections (7)",
+          "status": "valid"
+        }
+      ],
+      "12": [
+        {
+          "href": "#sec_1179DJA",
+          "label": "section 1179DJA",
+          "status": "ignore"
+        },
+        {
+          "href": "#sec_1179DJA__subsec_1",
+          "label": "(9)",
+          "status": "ignore"
+        },
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4",
+          "label": "CTA 2009",
+          "status": "valid"
+        }
+      ],
+      "14": [
+        {
+          "href": "#sec_80",
+          "label": "this section",
+          "status": "valid"
+        }
+      ],
+      "3": [
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_2",
+          "label": "subsection (2)",
+          "status": "valid"
+        },
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_2__para_a",
+          "label": "paragraphs (a)",
+          "status": "valid"
+        },
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_2__para_b",
+          "label": "(b)",
+          "status": "valid"
+        }
+      ],
+      "4": [
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_3",
+          "label": "subsection (3)",
+          "status": "valid"
+        },
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_3__para_a",
+          "label": "paragraphs (a)",
+          "status": "valid"
+        },
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_3__para_b",
+          "label": "(b)",
+          "status": "valid"
+        }
+      ],
+      "5": [
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_6",
+          "label": "subsection (6)",
+          "status": "valid"
+        }
+      ],
+      "6": [
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_7",
+          "label": "subsections (7)",
+          "status": "valid"
+        }
+      ],
+      "8": [
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_2",
+          "label": "subsection (2)",
+          "status": "valid"
+        },
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_2__para_a",
+          "label": "paragraphs (a)",
+          "status": "valid"
+        },
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_2__para_b",
+          "label": "(b)",
+          "status": "valid"
+        }
+      ],
+      "9": [
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_3",
+          "label": "subsection (3)",
+          "status": "valid"
+        },
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_3__para_a",
+          "label": "paragraphs (a)",
+          "status": "valid"
+        },
+        {
+          "href": "https://www.legislation.gov.uk/ukpga/2009/4#sec_1179FC__subsec_3__para_b",
+          "label": "(b)",
+          "status": "valid"
+        }
+      ]
+    },
+    "subsections": {
+      "1": {
+        "literal_match": false,
+        "text_sha256": "337a986783446bfc35d07eace92e0e01940357e7e92d11439c95905840c24ec6"
+      },
+      "10": {
+        "literal_match": true,
+        "text_sha256": "93b10738e88431b5cda8ea735d29c384ea5d15af433fe44110a44a264d3530ef"
+      },
+      "11": {
+        "literal_match": true,
+        "text_sha256": "e5109932e833b9ebbd57ccd42a756c277e2629b24c5ca279e43c5888a7bb64bd"
+      },
+      "12": {
+        "literal_match": true,
+        "text_sha256": "2fd5ef2a53cb92b074bd7b8d69e6e14d5947e53beebe3ca0d154edea94597cd9"
+      },
+      "13": {
+        "literal_match": false,
+        "text_sha256": "484c385d7c3a338d7f0bf40fa09c54cb8fc5cbd5bbd336d6000401148f63e3de"
+      },
+      "14": {
+        "literal_match": true,
+        "text_sha256": "95cecd0313754620ea63e5293aee30bfc0da2da9b8563d443394ca3bbdf37820"
+      },
+      "15": {
+        "literal_match": true,
+        "text_sha256": "1a4b8939209d1031258f8c681d73e683283458e21d16e822685f5302ddcd8f88"
+      },
+      "2": {
+        "literal_match": true,
+        "text_sha256": "1da1c80ecc13e3d328373a6394e49a1a15e5916f4afa59a3798461678e476846"
+      },
+      "3": {
+        "literal_match": true,
+        "text_sha256": "83f8e849d9b86cbd9cb3ef9be19526195f914fbe4b19ae84b5fdf8ee34e81e04"
+      },
+      "4": {
+        "literal_match": true,
+        "text_sha256": "7337ef229784ec4bc4fedbfd9a62270cf6449e04fa960e13810162ca383693cf"
+      },
+      "5": {
+        "literal_match": true,
+        "text_sha256": "12f8a944d54a209b6259439b7cb189222bb5e4ab2b898944b2084d60685dcee7"
+      },
+      "6": {
+        "literal_match": true,
+        "text_sha256": "a3a86cc1dbc185bdbc91917c306ab64fbb78287449e94c1edf3cc5f32aadd52d"
+      },
+      "7": {
+        "literal_match": true,
+        "text_sha256": "f4085035ef1dc15edabb6669c0a539d07152da7c2784e1327fc2afc3735a4766"
+      },
+      "8": {
+        "literal_match": true,
+        "text_sha256": "134055cd21ef30d67874c263712163e0146db636c6e6289b49433be56429b8c3"
+      },
+      "9": {
+        "literal_match": true,
+        "text_sha256": "9b57b57e4a2de0530520aa9dff13427a6f5d95df28feaff9768d29f599d2b306"
+      }
+    },
+    "uri": "https://bills-api.parliament.uk/api/v1/Publications/59354/Documents/6126/Download"
+  },
+  "changes": {
+    "assent": {
+      "added": [
+        "1179EC"
+      ],
+      "changed_text": [
+        "1179AA",
+        "1179AE",
+        "1179DJ",
+        "1179DJA",
+        "1179DT",
+        "1179DX",
+        "1179FC",
+        "1179FL",
+        "1179FP"
+      ],
+      "removed": []
+    },
+    "later": {
+      "added": [],
+      "changed_text": [
+        "1179CE",
+        "1179EC"
+      ],
+      "removed": []
+    },
+    "prior": {
+      "added": [
+        "1179DJA"
+      ],
+      "changed_text": [
+        "1179DN",
+        "1179DR",
+        "1179DT",
+        "1179DV",
+        "1179FL"
+      ],
+      "removed": []
+    }
+  },
+  "chapters": {
+    "assent": {
+      "chapters": {
+        "1": {
+          "sections": 6,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 1,
+            "production company": 0
+          }
+        },
+        "2": {
+          "sections": 8,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 0,
+            "production company": 0
+          }
+        },
+        "3": {
+          "sections": 10,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 0,
+            "production company": 0
+          }
+        },
+        "4": {
+          "sections": 32,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 5,
+            "production company": 33
+          }
+        },
+        "5": {
+          "sections": 20,
+          "terms": {
+            "development activities": 3,
+            "development company": 17,
+            "production activities": 1,
+            "production company": 6
+          }
+        }
+      },
+      "headings": {
+        "development activities": 1,
+        "development companies": 1,
+        "development company": 1,
+        "production activities": 1,
+        "production companies": 1,
+        "production company": 1
+      },
+      "sections": {
+        "1179A": {
+          "chapter": 1,
+          "digest": "58b9c70145c7713610ab482ef0a2873fc2e7aeb9d1590b43ad4df556405c9a7b",
+          "runs": 9,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179AA": {
+          "chapter": 1,
+          "digest": "245a2ddb89722b4d798952774aa0bbd0af990a7ccc3c8e3fa8b077eae569c702",
+          "runs": 16,
+          "terms": {}
+        },
+        "1179AB": {
+          "chapter": 1,
+          "digest": "3e88ba30e748f7411e8e110846744353dc99f238eee8fee25af43260aef8657e",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179AC": {
+          "chapter": 1,
+          "digest": "7a5616b0e7e7c8d67dc36ea5382e3c7ad89d71fd507851bc36869361be50c0f4",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179AD": {
+          "chapter": 1,
+          "digest": "bb07234a582016d16ccc35b7bd8fc5ea91f35191e14dacdb7c665e8bc536ff3c",
+          "runs": 1,
+          "terms": {}
+        },
+        "1179AE": {
+          "chapter": 1,
+          "digest": "220092a5def4283fbfb6feb202206480a6b7d0579caaf284a6e8c62dd0cc0767",
+          "runs": 3,
+          "terms": {}
+        },
+        "1179B": {
+          "chapter": 2,
+          "digest": "f675f2cb42917a2a9129bac89aa6fdd033dd38e9625dd2f84317f3b7d4f24136",
+          "runs": 5,
+          "terms": {}
+        },
+        "1179BA": {
+          "chapter": 2,
+          "digest": "40f0cee712a4d6bfe1e5425d1c8069e7121ee12760d37612feb753153bb6586f",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179BB": {
+          "chapter": 2,
+          "digest": "5040203c9269c07fcabf8ecaa71de0dbbc9b2645c4b97ce99673b7600e1d0114",
+          "runs": 26,
+          "terms": {}
+        },
+        "1179BC": {
+          "chapter": 2,
+          "digest": "69edc1a62d4ac3b599b733125540cf63f01471dee3405a3f4c5285b8f37b4335",
+          "runs": 6,
+          "terms": {}
+        },
+        "1179BD": {
+          "chapter": 2,
+          "digest": "2e6979d49da4a799561c804a26147924eb6c5a381764b6ed3dfbf19bf10953e8",
+          "runs": 3,
+          "terms": {}
+        },
+        "1179BE": {
+          "chapter": 2,
+          "digest": "1512c43ee9f7d320044137ac68783c3b7d0f2a5701e9cffc0ba5df22d39bcc3a",
+          "runs": 10,
+          "terms": {}
+        },
+        "1179BF": {
+          "chapter": 2,
+          "digest": "90aa72d4751df6e7e47ad7065b47bb11f2fd5ece4a644cad28f31a2bf891ac72",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179BG": {
+          "chapter": 2,
+          "digest": "bc95b07a127aab3338437e48aa9e58a67c8ae7a0f10d189ced035f02e83b4a7d",
+          "runs": 18,
+          "terms": {}
+        },
+        "1179C": {
+          "chapter": 3,
+          "digest": "c7eb18aaeab9f960da35b57cc26a8c7bc09da8e870b705c9a1e662d1e04a6528",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179CA": {
+          "chapter": 3,
+          "digest": "a9367f02b1b1ed3cb868a40dff0d80c81c0bcfb88983b2bd1fbbcd2f3e6ff3ab",
+          "runs": 21,
+          "terms": {}
+        },
+        "1179CB": {
+          "chapter": 3,
+          "digest": "58d0e99e3aed19c65d7da6cc4a7eea23454addf5cd62df2bb3e0cd764e90bb67",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179CC": {
+          "chapter": 3,
+          "digest": "0c4d28d074bb4f3fc71d1ef0824cc89ea10c399fb869720aaaa94ff923779c8c",
+          "runs": 19,
+          "terms": {}
+        },
+        "1179CD": {
+          "chapter": 3,
+          "digest": "a4dfc078b405669a75348c4bb14c2a7ce0ffaff33c3a5a928577ef36ec65ebde",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179CE": {
+          "chapter": 3,
+          "digest": "65bf0b398d098cd044e5d32e4e61b137ba37afadc749eef983fc5236332393bc",
+          "runs": 20,
+          "terms": {}
+        },
+        "1179CF": {
+          "chapter": 3,
+          "digest": "27036e6b2a29f235c8bb139bcc33975f1168b36d6bd83d8a8ebc9f2e422061e3",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179CG": {
+          "chapter": 3,
+          "digest": "42d0223d4174d4484872daaf4024c9a02c86a2ca05e9427783244140ebd6049c",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179CH": {
+          "chapter": 3,
+          "digest": "96d989293f1d46c596670719a31079f9ec8759e131c3a3f927d4b3f470003c85",
+          "runs": 17,
+          "terms": {}
+        },
+        "1179CI": {
+          "chapter": 3,
+          "digest": "177487323c7ad1fdc4a393b2fb8341e5a790193db27e4b04a144d60ce5bb8fce",
+          "runs": 16,
+          "terms": {}
+        },
+        "1179D": {
+          "chapter": 4,
+          "digest": "b8681965d97ae3cdd492b521c5a7c123feb0ac7aa84493b74a3474676ba024c6",
+          "runs": 5,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DA": {
+          "chapter": 4,
+          "digest": "b6352ef3e40859e985ecb85f9498e5065da26ef10e560a11ba2fd98f3b1d7adb",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179DB": {
+          "chapter": 4,
+          "digest": "bcb9fdbd131ba736517a30227e4f2f46e86e043995bbf64c74d6467203cb3eaf",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DC": {
+          "chapter": 4,
+          "digest": "a566236a1e45e57d030f5e29e124f6b8a8189dc3c208270f3139db1bfa2c1db2",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DD": {
+          "chapter": 4,
+          "digest": "616c29ea4798085d25897f4b3fcbc28a4cc142c94331c2a7b8f40dc11649d6c0",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DE": {
+          "chapter": 4,
+          "digest": "f288128a799c1a098b4eab1fae33276a463f474d0def0be6c406e8cc1d80434b",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179DF": {
+          "chapter": 4,
+          "digest": "cb6c28717f0e823802c1382cbdd2ce8549a5596b5ff1d8a7da92e1b11a1790ac",
+          "runs": 16,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179DG": {
+          "chapter": 4,
+          "digest": "c1d60b113f6271f15e6dbaa60c66af4cda565489e93b305c43c945172a480278",
+          "runs": 13,
+          "terms": {}
+        },
+        "1179DH": {
+          "chapter": 4,
+          "digest": "7e64f8db9a8abfb68cbd8d60685213a9d5b168c4736deac624b7d7057f85306a",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DI": {
+          "chapter": 4,
+          "digest": "575b81d77a16153d8e5ea04560b14aac0ca5b1a67515839abcb3e95252617408",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DJ": {
+          "chapter": 4,
+          "digest": "1aa49517bf8a732eff25f17315eb8d031d60cfdab591e2f5302bac8f70ed55bb",
+          "runs": 12,
+          "terms": {
+            "production activities": 1,
+            "production company": 6
+          }
+        },
+        "1179DJA": {
+          "chapter": 4,
+          "digest": "4b2bf15e056dac6c887a9d7d166563bbe3d558dcea92fc7135d497f6de8fc59b",
+          "runs": 23,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179DK": {
+          "chapter": 4,
+          "digest": "a6d2783db26b3cab6e9ac0e65039f2d12a4f5b8ab0d59de1c90bad8c8c19a0e7",
+          "runs": 5,
+          "terms": {}
+        },
+        "1179DL": {
+          "chapter": 4,
+          "digest": "94f3529fbeb12a48c7eee570e6dd6618950c5363ae440db5495e3a5bcdd86d73",
+          "runs": 14,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DM": {
+          "chapter": 4,
+          "digest": "6ff76393fc8eb44a7ea3933c8807daad703fbdbd4a422237329ee0f919999806",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179DN": {
+          "chapter": 4,
+          "digest": "7b2608fecfa496fa99f670a54788e8d9da628bb6771678f786bb2ce475d13817",
+          "runs": 15,
+          "terms": {}
+        },
+        "1179DO": {
+          "chapter": 4,
+          "digest": "7bef0d0432669186f6ee901876b263d477c9fdcaa2eb90331d5de30f4fb90ecf",
+          "runs": 17,
+          "terms": {
+            "production company": 3
+          }
+        },
+        "1179DP": {
+          "chapter": 4,
+          "digest": "99acc58178b8c81e88b3fcae909b02f8837bb038abcb47b4866df4bd1cf39b81",
+          "runs": 14,
+          "terms": {
+            "production company": 3
+          }
+        },
+        "1179DQ": {
+          "chapter": 4,
+          "digest": "4a21e531f9fce9113e604f1e9d88bca2292d1b9d756c401fe0e18a7ec82b596d",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DR": {
+          "chapter": 4,
+          "digest": "e372de6b8aa09c7ebd961f1551879e14917c64de469ee19b84b50fd9d3e457a6",
+          "runs": 6,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179DS": {
+          "chapter": 4,
+          "digest": "387fdea240e800e16ebb83d8eb6d292fd9bfd7ce7f3ba9a3e284cdd256e0f3bf",
+          "runs": 1,
+          "terms": {}
+        },
+        "1179DT": {
+          "chapter": 4,
+          "digest": "0171f631dc3e22823fb22c902bcc7a0d5a3fd6fdaed86ca2685e5b49e025ad2c",
+          "runs": 4,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DU": {
+          "chapter": 4,
+          "digest": "8b1a9365fe75e3e21b7e5d5f8e79fad63683096b763d266758c2855c4852e098",
+          "runs": 15,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179DV": {
+          "chapter": 4,
+          "digest": "e645d6dd0a3bc2e0c5e15abc7fe0a62391ca0f4aecef099e47124ac92572162c",
+          "runs": 13,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DW": {
+          "chapter": 4,
+          "digest": "d203e63c5bf1f31caa1a9a2b5186569e437a89f7b2efe4fe83a5c74db6f7d43b",
+          "runs": 3,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DX": {
+          "chapter": 4,
+          "digest": "74f60b1449c704763cfc57ce7bf3071e3cf027d98fc21f0234cec9ff19f1d56f",
+          "runs": 10,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179DY": {
+          "chapter": 4,
+          "digest": "d58f143bebb9dbe24f4a83cc672174f76e96482a15086e4ac3aade55ed4ec569",
+          "runs": 7,
+          "terms": {
+            "production activities": 1,
+            "production company": 5
+          }
+        },
+        "1179DZ": {
+          "chapter": 4,
+          "digest": "70303f76909113b376044c513b6d949f025cfbf42d8c46d743dabd7f5ea523c5",
+          "runs": 8,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179E": {
+          "chapter": 4,
+          "digest": "eac80318966a737751636d27af1adae18ff649395a2941b53c2512a110e194d3",
+          "runs": 6,
+          "terms": {}
+        },
+        "1179EA": {
+          "chapter": 4,
+          "digest": "defe6111959dba47ad1976ccdc8749604cd767af503a90bdc0f0a9fb1387ff26",
+          "runs": 5,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179EB": {
+          "chapter": 4,
+          "digest": "cb168d842987291d54e8681c30cf8a608873b7505227be40666bf1addc5d7b80",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179EC": {
+          "chapter": 4,
+          "digest": "55ec73a86765b611e73e2f1c1acbb7be1e142a8c71c1ab85d1c6d9780e458c9b",
+          "runs": 39,
+          "terms": {
+            "production company": 3
+          }
+        },
+        "1179F": {
+          "chapter": 5,
+          "digest": "69b5d5ffeb920d0bd0626f38c57dae00fc1b0fbd2cbbf301db8d96903fa86505",
+          "runs": 5,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FA": {
+          "chapter": 5,
+          "digest": "1645d9bb9e6a8d8e2bd402f6ff015bf069def9e2ffc3b20039bb2ee3db779faf",
+          "runs": 8,
+          "terms": {}
+        },
+        "1179FB": {
+          "chapter": 5,
+          "digest": "a4ab5c68e0a20ebf452be5060e0aee882ee67b17fbf6b344716797f2c9f7028a",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179FC": {
+          "chapter": 5,
+          "digest": "8e11b68514578e8cc79d30b1193d81e14c3f62368f25279239c6c3b81322f95b",
+          "runs": 10,
+          "terms": {
+            "production activities": 1,
+            "production company": 6
+          }
+        },
+        "1179FD": {
+          "chapter": 5,
+          "digest": "a8839f8d8f7ca211d3f5a6f5075cd98f5d42e1113a72baffafe259bb379b92b3",
+          "runs": 5,
+          "terms": {}
+        },
+        "1179FE": {
+          "chapter": 5,
+          "digest": "5a66a02324225cd6f9e788d5c1b994acb34c12beb8372b8debc4ab8b84e4c50c",
+          "runs": 14,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FF": {
+          "chapter": 5,
+          "digest": "8d3a20b861368552c6b227f0421a2d1e1d35f0efa21451a53712c5f081c4f481",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179FG": {
+          "chapter": 5,
+          "digest": "49daaa5d669e93bcdf163966ed480f592b0141d3ea579003138ab6a35372c8d3",
+          "runs": 1,
+          "terms": {}
+        },
+        "1179FH": {
+          "chapter": 5,
+          "digest": "edcd955167e52d09fb0ae5e28f1b66deda1bda9d3e77384b45a805f4647d519c",
+          "runs": 15,
+          "terms": {
+            "development company": 3
+          }
+        },
+        "1179FI": {
+          "chapter": 5,
+          "digest": "a3a21d71165443a6548f4af8fe4004ce2aebbf97a5f388cbd44bea884914f8f3",
+          "runs": 6,
+          "terms": {
+            "development company": 2
+          }
+        },
+        "1179FJ": {
+          "chapter": 5,
+          "digest": "b63fec7d4798bf4db0c5629ef8ea61ec65d43b32835f77ae92e7430d6835e318",
+          "runs": 3,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FK": {
+          "chapter": 5,
+          "digest": "6527376271536f2707a04eb985d5080467b95e191cbb0316bb18f36903016433",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179FL": {
+          "chapter": 5,
+          "digest": "ea7928ac07c854f7e9e2b3f46aa34ab8dc92c6dcf2d1bf1f7b448417e2818e68",
+          "runs": 4,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FM": {
+          "chapter": 5,
+          "digest": "0ec64d4eccf76dd00879352e7b2a4ca1117293a88cd07074deb7b8e6f5037404",
+          "runs": 15,
+          "terms": {
+            "development company": 2
+          }
+        },
+        "1179FN": {
+          "chapter": 5,
+          "digest": "faf2d74ea300d085d529161d8f29975f87cf2f9aecceadd4af5ae1d24e5de4d2",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179FO": {
+          "chapter": 5,
+          "digest": "768c6d51d211812d4cccc289bbf46911551f6563c30a6d18f69f02b097c7878a",
+          "runs": 3,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FP": {
+          "chapter": 5,
+          "digest": "48ed56bba14064352d46119d03f692f904601369a58d1a5822543bdbb227c3e8",
+          "runs": 10,
+          "terms": {
+            "development activities": 1
+          }
+        },
+        "1179FQ": {
+          "chapter": 5,
+          "digest": "204e9375fcc1994a228f8dce47e6a0aa6db7929ee2d8d91cc1b21babf097d79b",
+          "runs": 7,
+          "terms": {
+            "development activities": 1,
+            "development company": 5
+          }
+        },
+        "1179FR": {
+          "chapter": 5,
+          "digest": "4e7a50a486a29e97a35a873a89e24c28fc453bd0deaf15b58d711f8327fa9a0b",
+          "runs": 1,
+          "terms": {
+            "development activities": 1
+          }
+        },
+        "1179FS": {
+          "chapter": 5,
+          "digest": "d09f705579e5b835385502b519624eeb6764ea4a79e608dfb73d1b51e3150c10",
+          "runs": 1,
+          "terms": {}
+        }
+      },
+      "total": 76
+    },
+    "insert": {
+      "chapters": {
+        "1": {
+          "sections": 6,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 1,
+            "production company": 0
+          }
+        },
+        "2": {
+          "sections": 8,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 0,
+            "production company": 0
+          }
+        },
+        "3": {
+          "sections": 10,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 0,
+            "production company": 0
+          }
+        },
+        "4": {
+          "sections": 30,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 5,
+            "production company": 24
+          }
+        },
+        "5": {
+          "sections": 20,
+          "terms": {
+            "development activities": 4,
+            "development company": 20,
+            "production activities": 0,
+            "production company": 0
+          }
+        }
+      },
+      "headings": {
+        "development activities": 1,
+        "development companies": 1,
+        "development company": 1,
+        "production activities": 1,
+        "production companies": 1,
+        "production company": 1
+      },
+      "sections": {
+        "1179A": {
+          "chapter": 1,
+          "digest": "58b9c70145c7713610ab482ef0a2873fc2e7aeb9d1590b43ad4df556405c9a7b",
+          "runs": 9,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179AA": {
+          "chapter": 1,
+          "digest": "9a999b344351c042d17fb8f046eeb91f4b3759a921d6956a4d7b29b82d3ed872",
+          "runs": 14,
+          "terms": {}
+        },
+        "1179AB": {
+          "chapter": 1,
+          "digest": "3e88ba30e748f7411e8e110846744353dc99f238eee8fee25af43260aef8657e",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179AC": {
+          "chapter": 1,
+          "digest": "7a5616b0e7e7c8d67dc36ea5382e3c7ad89d71fd507851bc36869361be50c0f4",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179AD": {
+          "chapter": 1,
+          "digest": "bb07234a582016d16ccc35b7bd8fc5ea91f35191e14dacdb7c665e8bc536ff3c",
+          "runs": 1,
+          "terms": {}
+        },
+        "1179AE": {
+          "chapter": 1,
+          "digest": "e2597762c2565d3c86ce60910bd46d1cbee6dc9ab8a3a5b781e2cff509dfa789",
+          "runs": 3,
+          "terms": {}
+        },
+        "1179B": {
+          "chapter": 2,
+          "digest": "f675f2cb42917a2a9129bac89aa6fdd033dd38e9625dd2f84317f3b7d4f24136",
+          "runs": 5,
+          "terms": {}
+        },
+        "1179BA": {
+          "chapter": 2,
+          "digest": "40f0cee712a4d6bfe1e5425d1c8069e7121ee12760d37612feb753153bb6586f",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179BB": {
+          "chapter": 2,
+          "digest": "5040203c9269c07fcabf8ecaa71de0dbbc9b2645c4b97ce99673b7600e1d0114",
+          "runs": 26,
+          "terms": {}
+        },
+        "1179BC": {
+          "chapter": 2,
+          "digest": "69edc1a62d4ac3b599b733125540cf63f01471dee3405a3f4c5285b8f37b4335",
+          "runs": 6,
+          "terms": {}
+        },
+        "1179BD": {
+          "chapter": 2,
+          "digest": "2e6979d49da4a799561c804a26147924eb6c5a381764b6ed3dfbf19bf10953e8",
+          "runs": 3,
+          "terms": {}
+        },
+        "1179BE": {
+          "chapter": 2,
+          "digest": "1512c43ee9f7d320044137ac68783c3b7d0f2a5701e9cffc0ba5df22d39bcc3a",
+          "runs": 10,
+          "terms": {}
+        },
+        "1179BF": {
+          "chapter": 2,
+          "digest": "90aa72d4751df6e7e47ad7065b47bb11f2fd5ece4a644cad28f31a2bf891ac72",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179BG": {
+          "chapter": 2,
+          "digest": "bc95b07a127aab3338437e48aa9e58a67c8ae7a0f10d189ced035f02e83b4a7d",
+          "runs": 18,
+          "terms": {}
+        },
+        "1179C": {
+          "chapter": 3,
+          "digest": "c7eb18aaeab9f960da35b57cc26a8c7bc09da8e870b705c9a1e662d1e04a6528",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179CA": {
+          "chapter": 3,
+          "digest": "a9367f02b1b1ed3cb868a40dff0d80c81c0bcfb88983b2bd1fbbcd2f3e6ff3ab",
+          "runs": 21,
+          "terms": {}
+        },
+        "1179CB": {
+          "chapter": 3,
+          "digest": "58d0e99e3aed19c65d7da6cc4a7eea23454addf5cd62df2bb3e0cd764e90bb67",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179CC": {
+          "chapter": 3,
+          "digest": "0c4d28d074bb4f3fc71d1ef0824cc89ea10c399fb869720aaaa94ff923779c8c",
+          "runs": 19,
+          "terms": {}
+        },
+        "1179CD": {
+          "chapter": 3,
+          "digest": "a4dfc078b405669a75348c4bb14c2a7ce0ffaff33c3a5a928577ef36ec65ebde",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179CE": {
+          "chapter": 3,
+          "digest": "65bf0b398d098cd044e5d32e4e61b137ba37afadc749eef983fc5236332393bc",
+          "runs": 20,
+          "terms": {}
+        },
+        "1179CF": {
+          "chapter": 3,
+          "digest": "27036e6b2a29f235c8bb139bcc33975f1168b36d6bd83d8a8ebc9f2e422061e3",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179CG": {
+          "chapter": 3,
+          "digest": "42d0223d4174d4484872daaf4024c9a02c86a2ca05e9427783244140ebd6049c",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179CH": {
+          "chapter": 3,
+          "digest": "96d989293f1d46c596670719a31079f9ec8759e131c3a3f927d4b3f470003c85",
+          "runs": 17,
+          "terms": {}
+        },
+        "1179CI": {
+          "chapter": 3,
+          "digest": "177487323c7ad1fdc4a393b2fb8341e5a790193db27e4b04a144d60ce5bb8fce",
+          "runs": 16,
+          "terms": {}
+        },
+        "1179D": {
+          "chapter": 4,
+          "digest": "b8681965d97ae3cdd492b521c5a7c123feb0ac7aa84493b74a3474676ba024c6",
+          "runs": 5,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DA": {
+          "chapter": 4,
+          "digest": "b6352ef3e40859e985ecb85f9498e5065da26ef10e560a11ba2fd98f3b1d7adb",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179DB": {
+          "chapter": 4,
+          "digest": "bcb9fdbd131ba736517a30227e4f2f46e86e043995bbf64c74d6467203cb3eaf",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DC": {
+          "chapter": 4,
+          "digest": "a566236a1e45e57d030f5e29e124f6b8a8189dc3c208270f3139db1bfa2c1db2",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DD": {
+          "chapter": 4,
+          "digest": "616c29ea4798085d25897f4b3fcbc28a4cc142c94331c2a7b8f40dc11649d6c0",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DE": {
+          "chapter": 4,
+          "digest": "f288128a799c1a098b4eab1fae33276a463f474d0def0be6c406e8cc1d80434b",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179DF": {
+          "chapter": 4,
+          "digest": "cb6c28717f0e823802c1382cbdd2ce8549a5596b5ff1d8a7da92e1b11a1790ac",
+          "runs": 16,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179DG": {
+          "chapter": 4,
+          "digest": "c1d60b113f6271f15e6dbaa60c66af4cda565489e93b305c43c945172a480278",
+          "runs": 13,
+          "terms": {}
+        },
+        "1179DH": {
+          "chapter": 4,
+          "digest": "7e64f8db9a8abfb68cbd8d60685213a9d5b168c4736deac624b7d7057f85306a",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DI": {
+          "chapter": 4,
+          "digest": "575b81d77a16153d8e5ea04560b14aac0ca5b1a67515839abcb3e95252617408",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DJ": {
+          "chapter": 4,
+          "digest": "0b0ebb6f51d170d158474300708b5641869c8e85a558e3924bee2f3e7d73d48b",
+          "runs": 16,
+          "terms": {
+            "production activities": 1,
+            "production company": 3
+          }
+        },
+        "1179DK": {
+          "chapter": 4,
+          "digest": "a6d2783db26b3cab6e9ac0e65039f2d12a4f5b8ab0d59de1c90bad8c8c19a0e7",
+          "runs": 5,
+          "terms": {}
+        },
+        "1179DL": {
+          "chapter": 4,
+          "digest": "94f3529fbeb12a48c7eee570e6dd6618950c5363ae440db5495e3a5bcdd86d73",
+          "runs": 14,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DM": {
+          "chapter": 4,
+          "digest": "6ff76393fc8eb44a7ea3933c8807daad703fbdbd4a422237329ee0f919999806",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179DN": {
+          "chapter": 4,
+          "digest": "c71fd2a3bebb93ecf61fefb101fcddbd6d10ad86e4aa1add702467829df2a6b3",
+          "runs": 15,
+          "terms": {}
+        },
+        "1179DO": {
+          "chapter": 4,
+          "digest": "7bef0d0432669186f6ee901876b263d477c9fdcaa2eb90331d5de30f4fb90ecf",
+          "runs": 17,
+          "terms": {
+            "production company": 3
+          }
+        },
+        "1179DP": {
+          "chapter": 4,
+          "digest": "99acc58178b8c81e88b3fcae909b02f8837bb038abcb47b4866df4bd1cf39b81",
+          "runs": 14,
+          "terms": {
+            "production company": 3
+          }
+        },
+        "1179DQ": {
+          "chapter": 4,
+          "digest": "4a21e531f9fce9113e604f1e9d88bca2292d1b9d756c401fe0e18a7ec82b596d",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DR": {
+          "chapter": 4,
+          "digest": "b9b39efa054ee736a486cacc56c8f3a6f843e5738ecce0afda30f0c22a093add",
+          "runs": 3,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DS": {
+          "chapter": 4,
+          "digest": "387fdea240e800e16ebb83d8eb6d292fd9bfd7ce7f3ba9a3e284cdd256e0f3bf",
+          "runs": 1,
+          "terms": {}
+        },
+        "1179DT": {
+          "chapter": 4,
+          "digest": "488a7c4a607eb5bbc0d31c091f4618ac277ce0c86155b71797e82e9d612b3d62",
+          "runs": 3,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DU": {
+          "chapter": 4,
+          "digest": "8b1a9365fe75e3e21b7e5d5f8e79fad63683096b763d266758c2855c4852e098",
+          "runs": 15,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179DV": {
+          "chapter": 4,
+          "digest": "8651cda5a29c4b6fc24a3a04cd91a0f1d40645f0e84410363a8f0d614eda1a9f",
+          "runs": 12,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DW": {
+          "chapter": 4,
+          "digest": "d203e63c5bf1f31caa1a9a2b5186569e437a89f7b2efe4fe83a5c74db6f7d43b",
+          "runs": 3,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DX": {
+          "chapter": 4,
+          "digest": "dbb0b28822056778c03b101a51c2bff2b8e846a51e80c4833b7b83d2e27613ce",
+          "runs": 10,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179DY": {
+          "chapter": 4,
+          "digest": "d58f143bebb9dbe24f4a83cc672174f76e96482a15086e4ac3aade55ed4ec569",
+          "runs": 7,
+          "terms": {
+            "production activities": 1,
+            "production company": 5
+          }
+        },
+        "1179DZ": {
+          "chapter": 4,
+          "digest": "70303f76909113b376044c513b6d949f025cfbf42d8c46d743dabd7f5ea523c5",
+          "runs": 8,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179E": {
+          "chapter": 4,
+          "digest": "eac80318966a737751636d27af1adae18ff649395a2941b53c2512a110e194d3",
+          "runs": 6,
+          "terms": {}
+        },
+        "1179EA": {
+          "chapter": 4,
+          "digest": "defe6111959dba47ad1976ccdc8749604cd767af503a90bdc0f0a9fb1387ff26",
+          "runs": 5,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179EB": {
+          "chapter": 4,
+          "digest": "cb168d842987291d54e8681c30cf8a608873b7505227be40666bf1addc5d7b80",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179F": {
+          "chapter": 5,
+          "digest": "69b5d5ffeb920d0bd0626f38c57dae00fc1b0fbd2cbbf301db8d96903fa86505",
+          "runs": 5,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FA": {
+          "chapter": 5,
+          "digest": "1645d9bb9e6a8d8e2bd402f6ff015bf069def9e2ffc3b20039bb2ee3db779faf",
+          "runs": 8,
+          "terms": {}
+        },
+        "1179FB": {
+          "chapter": 5,
+          "digest": "a4ab5c68e0a20ebf452be5060e0aee882ee67b17fbf6b344716797f2c9f7028a",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179FC": {
+          "chapter": 5,
+          "digest": "b9d8f296b1258bcd69f0139bec37b15cf648438adf1f6b0159ab98f31148b35d",
+          "runs": 14,
+          "terms": {
+            "development activities": 1,
+            "development company": 3
+          }
+        },
+        "1179FD": {
+          "chapter": 5,
+          "digest": "a8839f8d8f7ca211d3f5a6f5075cd98f5d42e1113a72baffafe259bb379b92b3",
+          "runs": 5,
+          "terms": {}
+        },
+        "1179FE": {
+          "chapter": 5,
+          "digest": "5a66a02324225cd6f9e788d5c1b994acb34c12beb8372b8debc4ab8b84e4c50c",
+          "runs": 14,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FF": {
+          "chapter": 5,
+          "digest": "8d3a20b861368552c6b227f0421a2d1e1d35f0efa21451a53712c5f081c4f481",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179FG": {
+          "chapter": 5,
+          "digest": "49daaa5d669e93bcdf163966ed480f592b0141d3ea579003138ab6a35372c8d3",
+          "runs": 1,
+          "terms": {}
+        },
+        "1179FH": {
+          "chapter": 5,
+          "digest": "edcd955167e52d09fb0ae5e28f1b66deda1bda9d3e77384b45a805f4647d519c",
+          "runs": 15,
+          "terms": {
+            "development company": 3
+          }
+        },
+        "1179FI": {
+          "chapter": 5,
+          "digest": "a3a21d71165443a6548f4af8fe4004ce2aebbf97a5f388cbd44bea884914f8f3",
+          "runs": 6,
+          "terms": {
+            "development company": 2
+          }
+        },
+        "1179FJ": {
+          "chapter": 5,
+          "digest": "b63fec7d4798bf4db0c5629ef8ea61ec65d43b32835f77ae92e7430d6835e318",
+          "runs": 3,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FK": {
+          "chapter": 5,
+          "digest": "6527376271536f2707a04eb985d5080467b95e191cbb0316bb18f36903016433",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179FL": {
+          "chapter": 5,
+          "digest": "a15f62f14536ab3c1324c2d06db5aeb470977ac76929f9740e41895fd9b3fcac",
+          "runs": 3,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FM": {
+          "chapter": 5,
+          "digest": "0ec64d4eccf76dd00879352e7b2a4ca1117293a88cd07074deb7b8e6f5037404",
+          "runs": 15,
+          "terms": {
+            "development company": 2
+          }
+        },
+        "1179FN": {
+          "chapter": 5,
+          "digest": "faf2d74ea300d085d529161d8f29975f87cf2f9aecceadd4af5ae1d24e5de4d2",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179FO": {
+          "chapter": 5,
+          "digest": "768c6d51d211812d4cccc289bbf46911551f6563c30a6d18f69f02b097c7878a",
+          "runs": 3,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FP": {
+          "chapter": 5,
+          "digest": "f7b87e532f0af193da6eb750f189f5b8315ff0031407a5f879e51775d9f0e121",
+          "runs": 10,
+          "terms": {
+            "development activities": 1
+          }
+        },
+        "1179FQ": {
+          "chapter": 5,
+          "digest": "204e9375fcc1994a228f8dce47e6a0aa6db7929ee2d8d91cc1b21babf097d79b",
+          "runs": 7,
+          "terms": {
+            "development activities": 1,
+            "development company": 5
+          }
+        },
+        "1179FR": {
+          "chapter": 5,
+          "digest": "4e7a50a486a29e97a35a873a89e24c28fc453bd0deaf15b58d711f8327fa9a0b",
+          "runs": 1,
+          "terms": {
+            "development activities": 1
+          }
+        },
+        "1179FS": {
+          "chapter": 5,
+          "digest": "d09f705579e5b835385502b519624eeb6764ea4a79e608dfb73d1b51e3150c10",
+          "runs": 1,
+          "terms": {}
+        }
+      },
+      "total": 74
+    },
+    "later": {
+      "chapters": {
+        "1": {
+          "sections": 6,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 1,
+            "production company": 0
+          }
+        },
+        "2": {
+          "sections": 8,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 0,
+            "production company": 0
+          }
+        },
+        "3": {
+          "sections": 10,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 0,
+            "production company": 0
+          }
+        },
+        "4": {
+          "sections": 32,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 5,
+            "production company": 34
+          }
+        },
+        "5": {
+          "sections": 20,
+          "terms": {
+            "development activities": 3,
+            "development company": 17,
+            "production activities": 1,
+            "production company": 6
+          }
+        }
+      },
+      "headings": {
+        "development activities": 1,
+        "development companies": 1,
+        "development company": 1,
+        "production activities": 1,
+        "production companies": 1,
+        "production company": 1
+      },
+      "sections": {
+        "1179A": {
+          "chapter": 1,
+          "digest": "58b9c70145c7713610ab482ef0a2873fc2e7aeb9d1590b43ad4df556405c9a7b",
+          "runs": 9,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179AA": {
+          "chapter": 1,
+          "digest": "245a2ddb89722b4d798952774aa0bbd0af990a7ccc3c8e3fa8b077eae569c702",
+          "runs": 16,
+          "terms": {}
+        },
+        "1179AB": {
+          "chapter": 1,
+          "digest": "3e88ba30e748f7411e8e110846744353dc99f238eee8fee25af43260aef8657e",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179AC": {
+          "chapter": 1,
+          "digest": "7a5616b0e7e7c8d67dc36ea5382e3c7ad89d71fd507851bc36869361be50c0f4",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179AD": {
+          "chapter": 1,
+          "digest": "bb07234a582016d16ccc35b7bd8fc5ea91f35191e14dacdb7c665e8bc536ff3c",
+          "runs": 1,
+          "terms": {}
+        },
+        "1179AE": {
+          "chapter": 1,
+          "digest": "220092a5def4283fbfb6feb202206480a6b7d0579caaf284a6e8c62dd0cc0767",
+          "runs": 3,
+          "terms": {}
+        },
+        "1179B": {
+          "chapter": 2,
+          "digest": "f675f2cb42917a2a9129bac89aa6fdd033dd38e9625dd2f84317f3b7d4f24136",
+          "runs": 5,
+          "terms": {}
+        },
+        "1179BA": {
+          "chapter": 2,
+          "digest": "40f0cee712a4d6bfe1e5425d1c8069e7121ee12760d37612feb753153bb6586f",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179BB": {
+          "chapter": 2,
+          "digest": "5040203c9269c07fcabf8ecaa71de0dbbc9b2645c4b97ce99673b7600e1d0114",
+          "runs": 26,
+          "terms": {}
+        },
+        "1179BC": {
+          "chapter": 2,
+          "digest": "69edc1a62d4ac3b599b733125540cf63f01471dee3405a3f4c5285b8f37b4335",
+          "runs": 6,
+          "terms": {}
+        },
+        "1179BD": {
+          "chapter": 2,
+          "digest": "2e6979d49da4a799561c804a26147924eb6c5a381764b6ed3dfbf19bf10953e8",
+          "runs": 3,
+          "terms": {}
+        },
+        "1179BE": {
+          "chapter": 2,
+          "digest": "1512c43ee9f7d320044137ac68783c3b7d0f2a5701e9cffc0ba5df22d39bcc3a",
+          "runs": 10,
+          "terms": {}
+        },
+        "1179BF": {
+          "chapter": 2,
+          "digest": "90aa72d4751df6e7e47ad7065b47bb11f2fd5ece4a644cad28f31a2bf891ac72",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179BG": {
+          "chapter": 2,
+          "digest": "bc95b07a127aab3338437e48aa9e58a67c8ae7a0f10d189ced035f02e83b4a7d",
+          "runs": 18,
+          "terms": {}
+        },
+        "1179C": {
+          "chapter": 3,
+          "digest": "c7eb18aaeab9f960da35b57cc26a8c7bc09da8e870b705c9a1e662d1e04a6528",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179CA": {
+          "chapter": 3,
+          "digest": "a9367f02b1b1ed3cb868a40dff0d80c81c0bcfb88983b2bd1fbbcd2f3e6ff3ab",
+          "runs": 21,
+          "terms": {}
+        },
+        "1179CB": {
+          "chapter": 3,
+          "digest": "58d0e99e3aed19c65d7da6cc4a7eea23454addf5cd62df2bb3e0cd764e90bb67",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179CC": {
+          "chapter": 3,
+          "digest": "0c4d28d074bb4f3fc71d1ef0824cc89ea10c399fb869720aaaa94ff923779c8c",
+          "runs": 19,
+          "terms": {}
+        },
+        "1179CD": {
+          "chapter": 3,
+          "digest": "a4dfc078b405669a75348c4bb14c2a7ce0ffaff33c3a5a928577ef36ec65ebde",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179CE": {
+          "chapter": 3,
+          "digest": "0d779bf9b27b96b280317083b30a817f1fcc3acf48c5ea97e76c66ad43922374",
+          "runs": 26,
+          "terms": {}
+        },
+        "1179CF": {
+          "chapter": 3,
+          "digest": "27036e6b2a29f235c8bb139bcc33975f1168b36d6bd83d8a8ebc9f2e422061e3",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179CG": {
+          "chapter": 3,
+          "digest": "42d0223d4174d4484872daaf4024c9a02c86a2ca05e9427783244140ebd6049c",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179CH": {
+          "chapter": 3,
+          "digest": "96d989293f1d46c596670719a31079f9ec8759e131c3a3f927d4b3f470003c85",
+          "runs": 17,
+          "terms": {}
+        },
+        "1179CI": {
+          "chapter": 3,
+          "digest": "177487323c7ad1fdc4a393b2fb8341e5a790193db27e4b04a144d60ce5bb8fce",
+          "runs": 16,
+          "terms": {}
+        },
+        "1179D": {
+          "chapter": 4,
+          "digest": "b8681965d97ae3cdd492b521c5a7c123feb0ac7aa84493b74a3474676ba024c6",
+          "runs": 5,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DA": {
+          "chapter": 4,
+          "digest": "b6352ef3e40859e985ecb85f9498e5065da26ef10e560a11ba2fd98f3b1d7adb",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179DB": {
+          "chapter": 4,
+          "digest": "bcb9fdbd131ba736517a30227e4f2f46e86e043995bbf64c74d6467203cb3eaf",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DC": {
+          "chapter": 4,
+          "digest": "a566236a1e45e57d030f5e29e124f6b8a8189dc3c208270f3139db1bfa2c1db2",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DD": {
+          "chapter": 4,
+          "digest": "616c29ea4798085d25897f4b3fcbc28a4cc142c94331c2a7b8f40dc11649d6c0",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DE": {
+          "chapter": 4,
+          "digest": "f288128a799c1a098b4eab1fae33276a463f474d0def0be6c406e8cc1d80434b",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179DF": {
+          "chapter": 4,
+          "digest": "cb6c28717f0e823802c1382cbdd2ce8549a5596b5ff1d8a7da92e1b11a1790ac",
+          "runs": 16,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179DG": {
+          "chapter": 4,
+          "digest": "c1d60b113f6271f15e6dbaa60c66af4cda565489e93b305c43c945172a480278",
+          "runs": 13,
+          "terms": {}
+        },
+        "1179DH": {
+          "chapter": 4,
+          "digest": "7e64f8db9a8abfb68cbd8d60685213a9d5b168c4736deac624b7d7057f85306a",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DI": {
+          "chapter": 4,
+          "digest": "575b81d77a16153d8e5ea04560b14aac0ca5b1a67515839abcb3e95252617408",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DJ": {
+          "chapter": 4,
+          "digest": "1aa49517bf8a732eff25f17315eb8d031d60cfdab591e2f5302bac8f70ed55bb",
+          "runs": 12,
+          "terms": {
+            "production activities": 1,
+            "production company": 6
+          }
+        },
+        "1179DJA": {
+          "chapter": 4,
+          "digest": "4b2bf15e056dac6c887a9d7d166563bbe3d558dcea92fc7135d497f6de8fc59b",
+          "runs": 23,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179DK": {
+          "chapter": 4,
+          "digest": "a6d2783db26b3cab6e9ac0e65039f2d12a4f5b8ab0d59de1c90bad8c8c19a0e7",
+          "runs": 5,
+          "terms": {}
+        },
+        "1179DL": {
+          "chapter": 4,
+          "digest": "94f3529fbeb12a48c7eee570e6dd6618950c5363ae440db5495e3a5bcdd86d73",
+          "runs": 14,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DM": {
+          "chapter": 4,
+          "digest": "6ff76393fc8eb44a7ea3933c8807daad703fbdbd4a422237329ee0f919999806",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179DN": {
+          "chapter": 4,
+          "digest": "7b2608fecfa496fa99f670a54788e8d9da628bb6771678f786bb2ce475d13817",
+          "runs": 15,
+          "terms": {}
+        },
+        "1179DO": {
+          "chapter": 4,
+          "digest": "7bef0d0432669186f6ee901876b263d477c9fdcaa2eb90331d5de30f4fb90ecf",
+          "runs": 17,
+          "terms": {
+            "production company": 3
+          }
+        },
+        "1179DP": {
+          "chapter": 4,
+          "digest": "99acc58178b8c81e88b3fcae909b02f8837bb038abcb47b4866df4bd1cf39b81",
+          "runs": 14,
+          "terms": {
+            "production company": 3
+          }
+        },
+        "1179DQ": {
+          "chapter": 4,
+          "digest": "4a21e531f9fce9113e604f1e9d88bca2292d1b9d756c401fe0e18a7ec82b596d",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DR": {
+          "chapter": 4,
+          "digest": "e372de6b8aa09c7ebd961f1551879e14917c64de469ee19b84b50fd9d3e457a6",
+          "runs": 6,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179DS": {
+          "chapter": 4,
+          "digest": "387fdea240e800e16ebb83d8eb6d292fd9bfd7ce7f3ba9a3e284cdd256e0f3bf",
+          "runs": 1,
+          "terms": {}
+        },
+        "1179DT": {
+          "chapter": 4,
+          "digest": "0171f631dc3e22823fb22c902bcc7a0d5a3fd6fdaed86ca2685e5b49e025ad2c",
+          "runs": 4,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DU": {
+          "chapter": 4,
+          "digest": "8b1a9365fe75e3e21b7e5d5f8e79fad63683096b763d266758c2855c4852e098",
+          "runs": 15,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179DV": {
+          "chapter": 4,
+          "digest": "e645d6dd0a3bc2e0c5e15abc7fe0a62391ca0f4aecef099e47124ac92572162c",
+          "runs": 13,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DW": {
+          "chapter": 4,
+          "digest": "d203e63c5bf1f31caa1a9a2b5186569e437a89f7b2efe4fe83a5c74db6f7d43b",
+          "runs": 3,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DX": {
+          "chapter": 4,
+          "digest": "74f60b1449c704763cfc57ce7bf3071e3cf027d98fc21f0234cec9ff19f1d56f",
+          "runs": 10,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179DY": {
+          "chapter": 4,
+          "digest": "d58f143bebb9dbe24f4a83cc672174f76e96482a15086e4ac3aade55ed4ec569",
+          "runs": 7,
+          "terms": {
+            "production activities": 1,
+            "production company": 5
+          }
+        },
+        "1179DZ": {
+          "chapter": 4,
+          "digest": "70303f76909113b376044c513b6d949f025cfbf42d8c46d743dabd7f5ea523c5",
+          "runs": 8,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179E": {
+          "chapter": 4,
+          "digest": "eac80318966a737751636d27af1adae18ff649395a2941b53c2512a110e194d3",
+          "runs": 6,
+          "terms": {}
+        },
+        "1179EA": {
+          "chapter": 4,
+          "digest": "defe6111959dba47ad1976ccdc8749604cd767af503a90bdc0f0a9fb1387ff26",
+          "runs": 5,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179EB": {
+          "chapter": 4,
+          "digest": "cb168d842987291d54e8681c30cf8a608873b7505227be40666bf1addc5d7b80",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179EC": {
+          "chapter": 4,
+          "digest": "65b070e7fb76ce68305788f8de59bbcf3d710baace11c291ed9fb41368b8738a",
+          "runs": 46,
+          "terms": {
+            "production company": 4
+          }
+        },
+        "1179F": {
+          "chapter": 5,
+          "digest": "69b5d5ffeb920d0bd0626f38c57dae00fc1b0fbd2cbbf301db8d96903fa86505",
+          "runs": 5,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FA": {
+          "chapter": 5,
+          "digest": "1645d9bb9e6a8d8e2bd402f6ff015bf069def9e2ffc3b20039bb2ee3db779faf",
+          "runs": 8,
+          "terms": {}
+        },
+        "1179FB": {
+          "chapter": 5,
+          "digest": "a4ab5c68e0a20ebf452be5060e0aee882ee67b17fbf6b344716797f2c9f7028a",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179FC": {
+          "chapter": 5,
+          "digest": "8e11b68514578e8cc79d30b1193d81e14c3f62368f25279239c6c3b81322f95b",
+          "runs": 10,
+          "terms": {
+            "production activities": 1,
+            "production company": 6
+          }
+        },
+        "1179FD": {
+          "chapter": 5,
+          "digest": "a8839f8d8f7ca211d3f5a6f5075cd98f5d42e1113a72baffafe259bb379b92b3",
+          "runs": 5,
+          "terms": {}
+        },
+        "1179FE": {
+          "chapter": 5,
+          "digest": "5a66a02324225cd6f9e788d5c1b994acb34c12beb8372b8debc4ab8b84e4c50c",
+          "runs": 14,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FF": {
+          "chapter": 5,
+          "digest": "8d3a20b861368552c6b227f0421a2d1e1d35f0efa21451a53712c5f081c4f481",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179FG": {
+          "chapter": 5,
+          "digest": "49daaa5d669e93bcdf163966ed480f592b0141d3ea579003138ab6a35372c8d3",
+          "runs": 1,
+          "terms": {}
+        },
+        "1179FH": {
+          "chapter": 5,
+          "digest": "edcd955167e52d09fb0ae5e28f1b66deda1bda9d3e77384b45a805f4647d519c",
+          "runs": 15,
+          "terms": {
+            "development company": 3
+          }
+        },
+        "1179FI": {
+          "chapter": 5,
+          "digest": "a3a21d71165443a6548f4af8fe4004ce2aebbf97a5f388cbd44bea884914f8f3",
+          "runs": 6,
+          "terms": {
+            "development company": 2
+          }
+        },
+        "1179FJ": {
+          "chapter": 5,
+          "digest": "b63fec7d4798bf4db0c5629ef8ea61ec65d43b32835f77ae92e7430d6835e318",
+          "runs": 3,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FK": {
+          "chapter": 5,
+          "digest": "6527376271536f2707a04eb985d5080467b95e191cbb0316bb18f36903016433",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179FL": {
+          "chapter": 5,
+          "digest": "ea7928ac07c854f7e9e2b3f46aa34ab8dc92c6dcf2d1bf1f7b448417e2818e68",
+          "runs": 4,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FM": {
+          "chapter": 5,
+          "digest": "0ec64d4eccf76dd00879352e7b2a4ca1117293a88cd07074deb7b8e6f5037404",
+          "runs": 15,
+          "terms": {
+            "development company": 2
+          }
+        },
+        "1179FN": {
+          "chapter": 5,
+          "digest": "faf2d74ea300d085d529161d8f29975f87cf2f9aecceadd4af5ae1d24e5de4d2",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179FO": {
+          "chapter": 5,
+          "digest": "768c6d51d211812d4cccc289bbf46911551f6563c30a6d18f69f02b097c7878a",
+          "runs": 3,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FP": {
+          "chapter": 5,
+          "digest": "48ed56bba14064352d46119d03f692f904601369a58d1a5822543bdbb227c3e8",
+          "runs": 10,
+          "terms": {
+            "development activities": 1
+          }
+        },
+        "1179FQ": {
+          "chapter": 5,
+          "digest": "204e9375fcc1994a228f8dce47e6a0aa6db7929ee2d8d91cc1b21babf097d79b",
+          "runs": 7,
+          "terms": {
+            "development activities": 1,
+            "development company": 5
+          }
+        },
+        "1179FR": {
+          "chapter": 5,
+          "digest": "4e7a50a486a29e97a35a873a89e24c28fc453bd0deaf15b58d711f8327fa9a0b",
+          "runs": 1,
+          "terms": {
+            "development activities": 1
+          }
+        },
+        "1179FS": {
+          "chapter": 5,
+          "digest": "d09f705579e5b835385502b519624eeb6764ea4a79e608dfb73d1b51e3150c10",
+          "runs": 1,
+          "terms": {}
+        }
+      },
+      "total": 76
+    },
+    "prior": {
+      "chapters": {
+        "1": {
+          "sections": 6,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 1,
+            "production company": 0
+          }
+        },
+        "2": {
+          "sections": 8,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 0,
+            "production company": 0
+          }
+        },
+        "3": {
+          "sections": 10,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 0,
+            "production company": 0
+          }
+        },
+        "4": {
+          "sections": 31,
+          "terms": {
+            "development activities": 0,
+            "development company": 0,
+            "production activities": 5,
+            "production company": 26
+          }
+        },
+        "5": {
+          "sections": 20,
+          "terms": {
+            "development activities": 4,
+            "development company": 20,
+            "production activities": 0,
+            "production company": 0
+          }
+        }
+      },
+      "headings": {
+        "development activities": 1,
+        "development companies": 1,
+        "development company": 1,
+        "production activities": 1,
+        "production companies": 1,
+        "production company": 1
+      },
+      "sections": {
+        "1179A": {
+          "chapter": 1,
+          "digest": "58b9c70145c7713610ab482ef0a2873fc2e7aeb9d1590b43ad4df556405c9a7b",
+          "runs": 9,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179AA": {
+          "chapter": 1,
+          "digest": "9a999b344351c042d17fb8f046eeb91f4b3759a921d6956a4d7b29b82d3ed872",
+          "runs": 14,
+          "terms": {}
+        },
+        "1179AB": {
+          "chapter": 1,
+          "digest": "3e88ba30e748f7411e8e110846744353dc99f238eee8fee25af43260aef8657e",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179AC": {
+          "chapter": 1,
+          "digest": "7a5616b0e7e7c8d67dc36ea5382e3c7ad89d71fd507851bc36869361be50c0f4",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179AD": {
+          "chapter": 1,
+          "digest": "bb07234a582016d16ccc35b7bd8fc5ea91f35191e14dacdb7c665e8bc536ff3c",
+          "runs": 1,
+          "terms": {}
+        },
+        "1179AE": {
+          "chapter": 1,
+          "digest": "e2597762c2565d3c86ce60910bd46d1cbee6dc9ab8a3a5b781e2cff509dfa789",
+          "runs": 3,
+          "terms": {}
+        },
+        "1179B": {
+          "chapter": 2,
+          "digest": "f675f2cb42917a2a9129bac89aa6fdd033dd38e9625dd2f84317f3b7d4f24136",
+          "runs": 5,
+          "terms": {}
+        },
+        "1179BA": {
+          "chapter": 2,
+          "digest": "40f0cee712a4d6bfe1e5425d1c8069e7121ee12760d37612feb753153bb6586f",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179BB": {
+          "chapter": 2,
+          "digest": "5040203c9269c07fcabf8ecaa71de0dbbc9b2645c4b97ce99673b7600e1d0114",
+          "runs": 26,
+          "terms": {}
+        },
+        "1179BC": {
+          "chapter": 2,
+          "digest": "69edc1a62d4ac3b599b733125540cf63f01471dee3405a3f4c5285b8f37b4335",
+          "runs": 6,
+          "terms": {}
+        },
+        "1179BD": {
+          "chapter": 2,
+          "digest": "2e6979d49da4a799561c804a26147924eb6c5a381764b6ed3dfbf19bf10953e8",
+          "runs": 3,
+          "terms": {}
+        },
+        "1179BE": {
+          "chapter": 2,
+          "digest": "1512c43ee9f7d320044137ac68783c3b7d0f2a5701e9cffc0ba5df22d39bcc3a",
+          "runs": 10,
+          "terms": {}
+        },
+        "1179BF": {
+          "chapter": 2,
+          "digest": "90aa72d4751df6e7e47ad7065b47bb11f2fd5ece4a644cad28f31a2bf891ac72",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179BG": {
+          "chapter": 2,
+          "digest": "bc95b07a127aab3338437e48aa9e58a67c8ae7a0f10d189ced035f02e83b4a7d",
+          "runs": 18,
+          "terms": {}
+        },
+        "1179C": {
+          "chapter": 3,
+          "digest": "c7eb18aaeab9f960da35b57cc26a8c7bc09da8e870b705c9a1e662d1e04a6528",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179CA": {
+          "chapter": 3,
+          "digest": "a9367f02b1b1ed3cb868a40dff0d80c81c0bcfb88983b2bd1fbbcd2f3e6ff3ab",
+          "runs": 21,
+          "terms": {}
+        },
+        "1179CB": {
+          "chapter": 3,
+          "digest": "58d0e99e3aed19c65d7da6cc4a7eea23454addf5cd62df2bb3e0cd764e90bb67",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179CC": {
+          "chapter": 3,
+          "digest": "0c4d28d074bb4f3fc71d1ef0824cc89ea10c399fb869720aaaa94ff923779c8c",
+          "runs": 19,
+          "terms": {}
+        },
+        "1179CD": {
+          "chapter": 3,
+          "digest": "a4dfc078b405669a75348c4bb14c2a7ce0ffaff33c3a5a928577ef36ec65ebde",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179CE": {
+          "chapter": 3,
+          "digest": "65bf0b398d098cd044e5d32e4e61b137ba37afadc749eef983fc5236332393bc",
+          "runs": 20,
+          "terms": {}
+        },
+        "1179CF": {
+          "chapter": 3,
+          "digest": "27036e6b2a29f235c8bb139bcc33975f1168b36d6bd83d8a8ebc9f2e422061e3",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179CG": {
+          "chapter": 3,
+          "digest": "42d0223d4174d4484872daaf4024c9a02c86a2ca05e9427783244140ebd6049c",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179CH": {
+          "chapter": 3,
+          "digest": "96d989293f1d46c596670719a31079f9ec8759e131c3a3f927d4b3f470003c85",
+          "runs": 17,
+          "terms": {}
+        },
+        "1179CI": {
+          "chapter": 3,
+          "digest": "177487323c7ad1fdc4a393b2fb8341e5a790193db27e4b04a144d60ce5bb8fce",
+          "runs": 16,
+          "terms": {}
+        },
+        "1179D": {
+          "chapter": 4,
+          "digest": "b8681965d97ae3cdd492b521c5a7c123feb0ac7aa84493b74a3474676ba024c6",
+          "runs": 5,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DA": {
+          "chapter": 4,
+          "digest": "b6352ef3e40859e985ecb85f9498e5065da26ef10e560a11ba2fd98f3b1d7adb",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179DB": {
+          "chapter": 4,
+          "digest": "bcb9fdbd131ba736517a30227e4f2f46e86e043995bbf64c74d6467203cb3eaf",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DC": {
+          "chapter": 4,
+          "digest": "a566236a1e45e57d030f5e29e124f6b8a8189dc3c208270f3139db1bfa2c1db2",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DD": {
+          "chapter": 4,
+          "digest": "616c29ea4798085d25897f4b3fcbc28a4cc142c94331c2a7b8f40dc11649d6c0",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DE": {
+          "chapter": 4,
+          "digest": "f288128a799c1a098b4eab1fae33276a463f474d0def0be6c406e8cc1d80434b",
+          "runs": 7,
+          "terms": {}
+        },
+        "1179DF": {
+          "chapter": 4,
+          "digest": "cb6c28717f0e823802c1382cbdd2ce8549a5596b5ff1d8a7da92e1b11a1790ac",
+          "runs": 16,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179DG": {
+          "chapter": 4,
+          "digest": "c1d60b113f6271f15e6dbaa60c66af4cda565489e93b305c43c945172a480278",
+          "runs": 13,
+          "terms": {}
+        },
+        "1179DH": {
+          "chapter": 4,
+          "digest": "7e64f8db9a8abfb68cbd8d60685213a9d5b168c4736deac624b7d7057f85306a",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DI": {
+          "chapter": 4,
+          "digest": "575b81d77a16153d8e5ea04560b14aac0ca5b1a67515839abcb3e95252617408",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DJ": {
+          "chapter": 4,
+          "digest": "0b0ebb6f51d170d158474300708b5641869c8e85a558e3924bee2f3e7d73d48b",
+          "runs": 16,
+          "terms": {
+            "production activities": 1,
+            "production company": 3
+          }
+        },
+        "1179DJA": {
+          "chapter": 4,
+          "digest": "92bd0a5fe46c95c71c4b846d7105a366b1a8804babc9a97c69faa8dca70e840f",
+          "runs": 23,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DK": {
+          "chapter": 4,
+          "digest": "a6d2783db26b3cab6e9ac0e65039f2d12a4f5b8ab0d59de1c90bad8c8c19a0e7",
+          "runs": 5,
+          "terms": {}
+        },
+        "1179DL": {
+          "chapter": 4,
+          "digest": "94f3529fbeb12a48c7eee570e6dd6618950c5363ae440db5495e3a5bcdd86d73",
+          "runs": 14,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DM": {
+          "chapter": 4,
+          "digest": "6ff76393fc8eb44a7ea3933c8807daad703fbdbd4a422237329ee0f919999806",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179DN": {
+          "chapter": 4,
+          "digest": "7b2608fecfa496fa99f670a54788e8d9da628bb6771678f786bb2ce475d13817",
+          "runs": 15,
+          "terms": {}
+        },
+        "1179DO": {
+          "chapter": 4,
+          "digest": "7bef0d0432669186f6ee901876b263d477c9fdcaa2eb90331d5de30f4fb90ecf",
+          "runs": 17,
+          "terms": {
+            "production company": 3
+          }
+        },
+        "1179DP": {
+          "chapter": 4,
+          "digest": "99acc58178b8c81e88b3fcae909b02f8837bb038abcb47b4866df4bd1cf39b81",
+          "runs": 14,
+          "terms": {
+            "production company": 3
+          }
+        },
+        "1179DQ": {
+          "chapter": 4,
+          "digest": "4a21e531f9fce9113e604f1e9d88bca2292d1b9d756c401fe0e18a7ec82b596d",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179DR": {
+          "chapter": 4,
+          "digest": "e372de6b8aa09c7ebd961f1551879e14917c64de469ee19b84b50fd9d3e457a6",
+          "runs": 6,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179DS": {
+          "chapter": 4,
+          "digest": "387fdea240e800e16ebb83d8eb6d292fd9bfd7ce7f3ba9a3e284cdd256e0f3bf",
+          "runs": 1,
+          "terms": {}
+        },
+        "1179DT": {
+          "chapter": 4,
+          "digest": "a1e6dd92ca0dec4d6c74ed5caa38bb7faeab05fdecb21975fa3b2ca972afaae0",
+          "runs": 3,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DU": {
+          "chapter": 4,
+          "digest": "8b1a9365fe75e3e21b7e5d5f8e79fad63683096b763d266758c2855c4852e098",
+          "runs": 15,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179DV": {
+          "chapter": 4,
+          "digest": "e645d6dd0a3bc2e0c5e15abc7fe0a62391ca0f4aecef099e47124ac92572162c",
+          "runs": 13,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DW": {
+          "chapter": 4,
+          "digest": "d203e63c5bf1f31caa1a9a2b5186569e437a89f7b2efe4fe83a5c74db6f7d43b",
+          "runs": 3,
+          "terms": {
+            "production company": 1
+          }
+        },
+        "1179DX": {
+          "chapter": 4,
+          "digest": "dbb0b28822056778c03b101a51c2bff2b8e846a51e80c4833b7b83d2e27613ce",
+          "runs": 10,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179DY": {
+          "chapter": 4,
+          "digest": "d58f143bebb9dbe24f4a83cc672174f76e96482a15086e4ac3aade55ed4ec569",
+          "runs": 7,
+          "terms": {
+            "production activities": 1,
+            "production company": 5
+          }
+        },
+        "1179DZ": {
+          "chapter": 4,
+          "digest": "70303f76909113b376044c513b6d949f025cfbf42d8c46d743dabd7f5ea523c5",
+          "runs": 8,
+          "terms": {
+            "production company": 2
+          }
+        },
+        "1179E": {
+          "chapter": 4,
+          "digest": "eac80318966a737751636d27af1adae18ff649395a2941b53c2512a110e194d3",
+          "runs": 6,
+          "terms": {}
+        },
+        "1179EA": {
+          "chapter": 4,
+          "digest": "defe6111959dba47ad1976ccdc8749604cd767af503a90bdc0f0a9fb1387ff26",
+          "runs": 5,
+          "terms": {
+            "production activities": 1
+          }
+        },
+        "1179EB": {
+          "chapter": 4,
+          "digest": "cb168d842987291d54e8681c30cf8a608873b7505227be40666bf1addc5d7b80",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179F": {
+          "chapter": 5,
+          "digest": "69b5d5ffeb920d0bd0626f38c57dae00fc1b0fbd2cbbf301db8d96903fa86505",
+          "runs": 5,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FA": {
+          "chapter": 5,
+          "digest": "1645d9bb9e6a8d8e2bd402f6ff015bf069def9e2ffc3b20039bb2ee3db779faf",
+          "runs": 8,
+          "terms": {}
+        },
+        "1179FB": {
+          "chapter": 5,
+          "digest": "a4ab5c68e0a20ebf452be5060e0aee882ee67b17fbf6b344716797f2c9f7028a",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179FC": {
+          "chapter": 5,
+          "digest": "b9d8f296b1258bcd69f0139bec37b15cf648438adf1f6b0159ab98f31148b35d",
+          "runs": 14,
+          "terms": {
+            "development activities": 1,
+            "development company": 3
+          }
+        },
+        "1179FD": {
+          "chapter": 5,
+          "digest": "a8839f8d8f7ca211d3f5a6f5075cd98f5d42e1113a72baffafe259bb379b92b3",
+          "runs": 5,
+          "terms": {}
+        },
+        "1179FE": {
+          "chapter": 5,
+          "digest": "5a66a02324225cd6f9e788d5c1b994acb34c12beb8372b8debc4ab8b84e4c50c",
+          "runs": 14,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FF": {
+          "chapter": 5,
+          "digest": "8d3a20b861368552c6b227f0421a2d1e1d35f0efa21451a53712c5f081c4f481",
+          "runs": 9,
+          "terms": {}
+        },
+        "1179FG": {
+          "chapter": 5,
+          "digest": "49daaa5d669e93bcdf163966ed480f592b0141d3ea579003138ab6a35372c8d3",
+          "runs": 1,
+          "terms": {}
+        },
+        "1179FH": {
+          "chapter": 5,
+          "digest": "edcd955167e52d09fb0ae5e28f1b66deda1bda9d3e77384b45a805f4647d519c",
+          "runs": 15,
+          "terms": {
+            "development company": 3
+          }
+        },
+        "1179FI": {
+          "chapter": 5,
+          "digest": "a3a21d71165443a6548f4af8fe4004ce2aebbf97a5f388cbd44bea884914f8f3",
+          "runs": 6,
+          "terms": {
+            "development company": 2
+          }
+        },
+        "1179FJ": {
+          "chapter": 5,
+          "digest": "b63fec7d4798bf4db0c5629ef8ea61ec65d43b32835f77ae92e7430d6835e318",
+          "runs": 3,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FK": {
+          "chapter": 5,
+          "digest": "6527376271536f2707a04eb985d5080467b95e191cbb0316bb18f36903016433",
+          "runs": 4,
+          "terms": {}
+        },
+        "1179FL": {
+          "chapter": 5,
+          "digest": "c1a604c1cce2e02c480a19bd8782792b5fc257f7099cccb393d1de38790eaa4a",
+          "runs": 3,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FM": {
+          "chapter": 5,
+          "digest": "0ec64d4eccf76dd00879352e7b2a4ca1117293a88cd07074deb7b8e6f5037404",
+          "runs": 15,
+          "terms": {
+            "development company": 2
+          }
+        },
+        "1179FN": {
+          "chapter": 5,
+          "digest": "faf2d74ea300d085d529161d8f29975f87cf2f9aecceadd4af5ae1d24e5de4d2",
+          "runs": 2,
+          "terms": {}
+        },
+        "1179FO": {
+          "chapter": 5,
+          "digest": "768c6d51d211812d4cccc289bbf46911551f6563c30a6d18f69f02b097c7878a",
+          "runs": 3,
+          "terms": {
+            "development company": 1
+          }
+        },
+        "1179FP": {
+          "chapter": 5,
+          "digest": "f7b87e532f0af193da6eb750f189f5b8315ff0031407a5f879e51775d9f0e121",
+          "runs": 10,
+          "terms": {
+            "development activities": 1
+          }
+        },
+        "1179FQ": {
+          "chapter": 5,
+          "digest": "204e9375fcc1994a228f8dce47e6a0aa6db7929ee2d8d91cc1b21babf097d79b",
+          "runs": 7,
+          "terms": {
+            "development activities": 1,
+            "development company": 5
+          }
+        },
+        "1179FR": {
+          "chapter": 5,
+          "digest": "4e7a50a486a29e97a35a873a89e24c28fc453bd0deaf15b58d711f8327fa9a0b",
+          "runs": 1,
+          "terms": {
+            "development activities": 1
+          }
+        },
+        "1179FS": {
+          "chapter": 5,
+          "digest": "d09f705579e5b835385502b519624eeb6764ea4a79e608dfb73d1b51e3150c10",
+          "runs": 1,
+          "terms": {}
+        }
+      },
+      "total": 75
+    }
+  },
+  "comparisons": {
+    "1179AA": {
+      "earlier": "(7) Subsections (5) and (6) are subject to any provision of this Part that provides for a production no longer to be regarded as a qualifying production in an accounting period as a result of events after the end of that period.",
+      "received": "(7) Subsections (5) and (6) are subject to any provision of this Part that provides for— (a) a production no longer to be regarded as a qualifying production in an accounting period as a result of events after the end of that period ; (b) the submission of a film, television programme or video game certificate after the end of an accounting period."
+    },
+    "1179DJ": {
+      "changed": [
+        "2",
+        "3",
+        "6",
+        "7",
+        "8"
+      ],
+      "earlier": {
+        "1": "(1) In this section, references to a certificate are to be read— (a) in relation to a film, as references to a certificate under Schedule 1 to the Films Act 1985, and (b) in relation to a television programme, as references to a certificate under section 1179DM.",
+        "2": "(2) A film or television programme meets the British certification condition in a pre-completion period (see section 1179DY) if— (a) an interim certificate has effect in relation to it at the end of that period, and (b) the production company’s company tax return for that period is accompanied by the certificate.",
+        "3": "(3) A film or television programme meets the British certification condition in the completion period (see section 1179DY) and any subsequent accounting period if— (a) at the end of the completion period, either— (i) a final certificate has effect in relation to the film or programme, or (ii) the production company has abandoned production activities in relation to the film or programme and an interim certificate has effect in relation to it, and (b) the production company’s company tax return for that period is accompanied by the certificate.",
+        "4": "(4) Subsections (2) and (3) are subject to subsections (5) and (6).",
+        "5": "(5) If a film or television programme does not meet the British certification condition in the completion period, it is no longer to be regarded as having met the condition (nor, therefore, as being a qualifying film or qualifying television programme) in any pre-completion period.",
+        "6": "(6) If, after the end of an accounting period, a certificate ceases to have effect in respect of that period, the film or programme in question is no longer to be regarded as having met the British certification condition (nor, therefore, as being a qualifying film or qualifying television programme) in that period in reliance on that certificate.",
+        "7": "(7) Subsection (6) does not apply where an interim certificate ceases to have effect on being superseded by a final certificate.",
+        "8": "(8) For the purposes of subsection (6), a certificate that ceases to have effect so ceases in respect of all accounting periods, except to the extent that a direction under paragraph 3 of Schedule 1 to the Films Act 1985 or section 1179DM provides otherwise."
+      },
+      "received": {
+        "1": "(1) In this section, references to a certificate are to be read— (a) in relation to a film, as references to a certificate under Schedule 1 to the Films Act 1985, and (b) in relation to a television programme, as references to a certificate under section 1179DM.",
+        "2": "(2) A film or television programme meets the British certification condition in a pre-completion period (see section 1179DY) if the production company’s company tax return for the period is accompanied by a valid interim certificate.",
+        "3": "(3) A film or television programme meets the British certification condition in the completion period (see section 1179DY) and any subsequent accounting period if— (a) the production company’s company tax return for the completion period is accompanied by a valid final certificate, or (b) the production company has abandoned production activities in relation to the film or programme and the production company’s company tax return for the completion period is accompanied by a valid interim certificate.",
+        "4": "(4) Subsections (2) and (3) are subject to subsections (5) and (6).",
+        "5": "(5) If a film or television programme does not meet the British certification condition in the completion period, it is no longer to be regarded as having met the condition (nor, therefore, as being a qualifying film or qualifying television programme) in any pre-completion period.",
+        "6": "(6) If a certificate is revoked after the production company’s company tax return for a period is submitted, the film or programme in question is no longer to be regarded as having met the British certification condition (nor, therefore, as being a qualifying film or qualifying television programme) in that period in reliance on that certificate.",
+        "7": "(7) Subsection (6) does not apply to the extent that a direction under paragraph 3 of Schedule 1 to the Films Act 1985 or section 1179DM provides that the certificate is to be treated as having effect.",
+        "8": "(8) For the purposes of this section, a certificate is valid if it has effect on the day on which the production company’s company tax return is submitted."
+      }
+    },
+    "1179DJA": {
+      "earlier": "(9) A film is a “certified low-budget film” in relation to an accounting period if a low-budget certificate has effect in relation to it at the end of the period.",
+      "received": "(9) A film is a “certified low-budget film” in relation to an accounting period if the production company’s company tax return for the period is accompanied by a low-budget certificate which has effect on that day the return is submitted."
+    },
+    "1179FC": {
+      "changed": [
+        "2",
+        "3",
+        "6",
+        "7",
+        "8"
+      ],
+      "earlier": {
+        "1": "(1) In this section, references to a certificate are to a certificate under section 1179FF.",
+        "2": "(2) A video game meets the British certification condition in a pre-completion period (see section 1179FQ) if— (a) an interim certificate has effect in relation to it at the end of that period, and (b) the development company’s company tax return for that period is accompanied by the certificate.",
+        "3": "(3) A video game meets the British certification condition in the completion period (see section 1179FQ) and any subsequent accounting period if— (a) at the end of the completion period, either— (i) a final certificate has effect in relation to the video game, or (ii) the development company has abandoned development activities in relation to the video game and an interim certificate has effect in relation to it, and (b) the development company’s company tax return for that period is accompanied by the certificate.",
+        "4": "(4) Subsections (2) and (3) are subject to subsections (5) and (6).",
+        "5": "(5) If a video game does not meet the British certification condition in the completion period, it is no longer to be regarded as having done so (nor, therefore, as being a qualifying video game) in any pre-completion period.",
+        "6": "(6) If, after the end of an accounting period, a certificate ceases to have effect in respect of that period, the video game in question is no longer to be regarded as having met the British certification condition (nor, therefore, as being a qualifying video game) in that period in reliance on that certificate.",
+        "7": "(7) Subsection (6) does not apply where an interim certificate ceases to have effect on being superseded by a final certificate.",
+        "8": "(8) For the purposes of subsection (6), a certificate that ceases to have effect so ceases in respect of all accounting periods, except to the extent that a direction under section 1179FF provides otherwise."
+      },
+      "received": {
+        "1": "(1) In this section, references to a certificate are to a certificate under section 1179FF.",
+        "2": "(2) A video game meets the British certification condition in a pre-completion period (see section 1179FQ) if the production company’s company tax return for the period is accompanied by a valid interim certificate.",
+        "3": "(3) A video game meets the British certification condition in the completion period (see section 1179FQ) and any subsequent accounting period if— (a) the production company’s company tax return for the completion period is accompanied by a valid final certificate, or (b) the production company has abandoned production activities in relation to the video game and the production company’s company tax return for the completion period is accompanied by a valid interim certificate.",
+        "4": "(4) Subsections (2) and (3) are subject to subsections (5) and (6).",
+        "5": "(5) If a video game does not meet the British certification condition in the completion period, it is no longer to be regarded as having done so (nor, therefore, as being a qualifying video game) in any pre-completion period.",
+        "6": "(6) If a certificate is revoked after the production company’s company tax return for a period is submitted, the video game in question is no longer to be regarded as having met the British certification condition (nor, therefore, as being a qualifying video game) in that period in reliance on that certificate.",
+        "7": "(7) Subsection (6) does not apply to the extent that a direction under section 1179FF provides that the certificate is to be treated as having effect.",
+        "8": "(8) For the purposes of this section, a certificate is valid if it has effect on the day on which the production company’s company tax return is submitted."
+      }
+    }
+  },
+  "omission": {
+    "other_sha256": "8e183fa5b173ba7d697c0f662bed032d19fde368d98bc073f499acaf38fe0406",
+    "removed": "(8) If a low-budget certificate is granted to a company— (a) after an accounting period of the company ends on or after 1 April 2024, and (b) further to an application made within the period of 6 months beginning with the day appointed for the purposes of subsection (4), the company may, for the purposes of its company tax return for the accounting period, treat the certificate as having had effect at the end of that period."
+  },
+  "printed": {
+    "act": {
+      "extent": 297,
+      "pages": [
+        27,
+        28,
+        29
+      ],
+      "projected": {
+        "count": 885,
+        "token_sha256": "c1202052f412e5499d23408ef27c8a282ab9e43aa36e8d42e24cfe4e73dffc48"
+      },
+      "sha256": "09e3310a18d3699e2b8c8691fce3fbda823f44d554b863dccbe56ffb1ff63b60"
+    },
+    "first": {
+      "extent": 1,
+      "pages": [
+        1
+      ],
+      "projected": {
+        "contents": false,
+        "date": "December 2025",
+        "locators": [
+          "Schedule 8",
+          "Section 38"
+        ]
+      },
+      "sha256": "bdf14892799bfa4c6bcf0f6425e7eeb13934512245673d8a586e905e54f6588f"
+    },
+    "second": {
+      "extent": 1,
+      "pages": [
+        1
+      ],
+      "projected": {
+        "contents": true,
+        "date": "November 2026",
+        "locators": [
+          "Section 82"
+        ]
+      },
+      "sha256": "32c9cccec7b181125b8151f5f86ff21cdc0cfc7d2d8705a9f3a1c59af4531868"
+    }
+  },
+  "source_hashes": {
+    "assent": "995b210a9cfdd7f567370aa550f3690085a16ca357eb18c903bbcc71a0ff69be",
+    "insert": "5f9bcf68cde8b817b71555ca0df4c635f1cfefd1a362220bf402f79bc83d393c",
+    "later": "2c7013d462f1af78b8810638950f77560fc4e9893859a214d459c488a9f93e73",
+    "prior": "adf20e26cc4eb7719a7f913c68154cd2066aacda51f8a240e3b7a3f35bd104e7"
+  },
+  "terminology": {
+    "manual": {
+      "crec010200": {
+        "page": "dec6d8b2f860db50fd593b76bde761ad7265a36fbdcd66b1a1e2e1b4cc046f31",
+        "sentence": "11ad0c693e2730e9e6de16eb0a0c7ce1641fbb7ab41ff90416d121b02a5dbecd"
+      },
+      "crec033000": {
+        "page": "e9f6686371736d67d2982134598942a82f5998e405a292993d437c4c8022b05e",
+        "sentence": "d56ec70ed22c8d1ea19c5645022c734f8673af739d03805dc17759c9866fb85d"
+      }
+    },
+    "statute": {
+      "1179DP": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DP/2025-01-01#section-1179DP",
+      "1179EA": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179EA/2025-01-01#section-1179EA-1",
+      "1179FI": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FI/2025-01-01#section-1179FI",
+      "1179FR": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FR/2025-01-01#section-1179FR"
+    }
+  },
+  "urls": {
+    "assent": "ukpga/2009/4/part/14A/2025-03-20/data.xml",
+    "insert": "ukpga/2024/3/schedule/2/paragraph/1/enacted/data.xml",
+    "later": "ukpga/2009/4/part/14A/2026-12-01/data.xml",
+    "prior": "ukpga/2009/4/part/14A/2025-03-19/data.xml"
+  }
+}

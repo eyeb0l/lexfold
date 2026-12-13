@@ -1,0 +1,43 @@
+<figure id="eight-conflicts" class="report-pairs">
+  <figcaption>Which eight entries would you leave out?</figcaption>
+  <p>The {{ data.count }} entries in these groups account for all the conflicts. Each group gives two answers to one question. Some answers appear more than once.</p>
+  <div class="pair-experiment" hidden>
+    <p>Set aside one of the first two entries in each group. The others stay. Can you keep {{ "{:,}".format(data.maximum) }} entries without a conflict?</p>
+    <div class="pair-buttons">
+      <button type="button" data-solve>Show a consistent index</button>
+      <button type="button" data-reset>Start again</button>
+    </div>
+    <p class="pair-score" role="status" aria-atomic="true"></p>
+  </div>
+  {% for g in data.groups %}
+  <details class="report-pair" id="pair-{{ g.code }}"{% if loop.first %} open{% endif %}>
+    <summary>
+      <span>{{ g.title }}<small>{{ g.label }}</small></span>
+      <b hidden></b>
+    </summary>
+    <fieldset>
+      <legend>Which {{ 'judgment' if g.from_report else 'report reference' }} goes with {{ g.label }}?</legend>
+      {% for r in g.rows %}
+      <div class="pair-line" data-id="{{ r.code }}" data-value="{{ r.value }}">
+        <div>
+          <strong>{{ r.value }}</strong>
+          <a href="{{ r.pdf_link }}">{{ r.case }} [{{ r.pin }}]<span class="sr"> on PDF page {{ r.page }}</span></a>
+        </div>
+        {% if loop.index <= 2 %}
+        <label hidden>
+          <input type="radio" name="drop-{{ g.code }}" value="{{ r.code }}"{% if loop.first %} checked{% endif %}>
+          <span>Leave out<span class="sr"> {{ r.case }} paragraph {{ r.pin }}, {{ r.value }}</span></span>
+        </label>
+        {% else %}
+        <small hidden>Stays</small>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </fieldset>
+    <p class="pair-result" hidden></p>
+    <p class="pair-reading">{{ g.reason }}</p>
+    {% for s in g.sources %}<p class="pair-source"><a href="{{ s.url }}">{{ s.label }}</a></p>{% endfor %}
+  </details>
+  {% endfor %}
+  <p>In four groups, leaving out the less frequent answer is the only way to keep the other entries. In four you can go either way. That gives {{ data.solutions }} ways to keep {{ "{:,}".format(data.maximum) }} entries. <a href="downloads/report-index.json">See the full count</a>.</p>
+</figure>

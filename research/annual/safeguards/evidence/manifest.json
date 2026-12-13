@@ -1,0 +1,43 @@
+{
+  "contents.xml": {
+    "file": "contents.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:52:03+00:00",
+    "sha256": "4a0df199c911046ddb21fc88aa92e861d0aed380b6daae4442900e00070d218d",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/contents/2026-12-01/data.xml"
+  },
+  "december.xml": {
+    "file": "december.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:51:48+00:00",
+    "sha256": "0aeb00fd66ef783ae7ee6bf265da42a80e0b653d4917ee69b0c8e07d60b994c9",
+    "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/9/2026-12-01/data.xml"
+  },
+  "later.xml": {
+    "file": "later.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:50:52+00:00",
+    "sha256": "40f96ef184661aeeef193da1c65c1a484839eb67594181c9842897c7812c13fb",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/132/2026-12-01/data.xml"
+  },
+  "notes.xml": {
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T07:51:53+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/notes/data.xml"
+  },
+  "part9.xml": {
+    "file": "part9.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:51:40+00:00",
+    "sha256": "73684266ceef62323ba1a652ec1696a7752d85e08378bfa877e5e5c3dd57129c",
+    "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/9/2025-10-27/data.xml"
+  },
+  "territory.xml": {
+    "file": "territory.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:51:24+00:00",
+    "sha256": "0a2aba7f9a2f185eac9cb5944c9dc665ce2a6b904a63a0257b95e69f1ceb122e",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/144/2026-12-01/data.xml"
+  }
+}

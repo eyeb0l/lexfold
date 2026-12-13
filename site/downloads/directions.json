@@ -1,0 +1,6457 @@
+{
+  "sha256": {
+    "protocol": "b9d3d7144a5d8a281a1d9b5633ee9a47e6dd4fec31ad07ee5f788012735621b6",
+    "supplement": "9f03ad40bed51b99060ba20ee38e657eaf94ad7bac5b91d3a4bb874d774a6ea7",
+    "readings": "f7a63c327521816d16275ec4fb377a0ae31bc544a5fb7557d4626f9fc143629d",
+    "review": "647042c8b5c7e60cd19642b3f4451b02bc7744050d166820ca39d3d662b3d14b",
+    "phrases": "edfce1c4bc6704e7ecfa5d707bccf345e5ca5f037723dd9d14d5ea79372383df",
+    "editions": "21b5da60a31e06938a5a9c0dd9d777dfaa89358dfc41ab94d7b95a30fd9272c5"
+  },
+  "groups": {
+    "all": {
+      "judgments": 130,
+      "paragraphs": 16672,
+      "directions": {
+        "html": 2814,
+        "pdfium": 2814,
+        "pypdf": 2813
+      },
+      "unmatched_tails": {
+        "html": 65,
+        "pdfium": 65,
+        "pypdf": 90
+      },
+      "primary": {
+        "html": {
+          "judgments": 116,
+          "phrases": 1364,
+          "multiple": 344,
+          "above": 1235,
+          "below": 129,
+          "numbers": 1766,
+          "pairs": 1740,
+          "flagged": 8,
+          "as_stated": 1757,
+          "same": 2,
+          "opposite": 4,
+          "absent": 3
+        },
+        "pdfium": {
+          "judgments": 116,
+          "phrases": 1364,
+          "multiple": 344,
+          "above": 1235,
+          "below": 129,
+          "numbers": 1766,
+          "pairs": 1740,
+          "flagged": 8,
+          "as_stated": 1757,
+          "same": 2,
+          "opposite": 4,
+          "absent": 3
+        },
+        "pypdf": {
+          "judgments": 116,
+          "phrases": 1338,
+          "multiple": 328,
+          "above": 1214,
+          "below": 124,
+          "numbers": 1720,
+          "pairs": 1697,
+          "flagged": 7,
+          "as_stated": 1713,
+          "same": 2,
+          "opposite": 2,
+          "absent": 3
+        },
+        "edition_changes": 3,
+        "judgments_changed": 1,
+        "edition_spacing": 12,
+        "reader_spacing": 18,
+        "reader_missing": 26,
+        "missing_spans": 25,
+        "reader_breaks": {
+          "digits": 18,
+          "label": 7,
+          "direction": 1
+        }
+      },
+      "reverse": {
+        "html": {
+          "judgments": 9,
+          "phrases": 14,
+          "multiple": 8,
+          "above": 11,
+          "below": 3,
+          "numbers": 22,
+          "pairs": 22,
+          "flagged": 0,
+          "as_stated": 22,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "pdfium": {
+          "judgments": 9,
+          "phrases": 14,
+          "multiple": 8,
+          "above": 11,
+          "below": 3,
+          "numbers": 22,
+          "pairs": 22,
+          "flagged": 0,
+          "as_stated": 22,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "pypdf": {
+          "judgments": 9,
+          "phrases": 14,
+          "multiple": 8,
+          "above": 11,
+          "below": 3,
+          "numbers": 22,
+          "pairs": 22,
+          "flagged": 0,
+          "as_stated": 22,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "edition_changes": 1,
+        "judgments_changed": 1,
+        "edition_spacing": 1,
+        "reader_spacing": 2,
+        "reader_missing": 0,
+        "missing_spans": 0,
+        "reader_breaks": {}
+      },
+      "first": {
+        "phrases": 116,
+        "numbers": 141,
+        "outcomes": {
+          "supported": 108,
+          "external": 7,
+          "wrong": 1
+        }
+      },
+      "quotation": {
+        "phrases": 28,
+        "external": 24,
+        "insertion": 4
+      },
+      "forward": 13,
+      "tails": {
+        "issue": 4,
+        "section": 57,
+        "form_point": 2,
+        "year": 1,
+        "bracketed_label": 1
+      }
+    },
+    "2024": {
+      "judgments": 43,
+      "paragraphs": 5616,
+      "directions": {
+        "html": 888,
+        "pdfium": 888,
+        "pypdf": 888
+      },
+      "unmatched_tails": {
+        "html": 18,
+        "pdfium": 18,
+        "pypdf": 18
+      },
+      "primary": {
+        "html": {
+          "judgments": 36,
+          "phrases": 455,
+          "multiple": 94,
+          "above": 428,
+          "below": 27,
+          "numbers": 562,
+          "pairs": 555,
+          "flagged": 2,
+          "as_stated": 560,
+          "same": 1,
+          "opposite": 1,
+          "absent": 0
+        },
+        "pdfium": {
+          "judgments": 36,
+          "phrases": 455,
+          "multiple": 94,
+          "above": 428,
+          "below": 27,
+          "numbers": 562,
+          "pairs": 555,
+          "flagged": 2,
+          "as_stated": 560,
+          "same": 1,
+          "opposite": 1,
+          "absent": 0
+        },
+        "pypdf": {
+          "judgments": 36,
+          "phrases": 455,
+          "multiple": 94,
+          "above": 428,
+          "below": 27,
+          "numbers": 562,
+          "pairs": 555,
+          "flagged": 2,
+          "as_stated": 560,
+          "same": 1,
+          "opposite": 1,
+          "absent": 0
+        },
+        "edition_changes": 0,
+        "judgments_changed": 0,
+        "edition_spacing": 5,
+        "reader_spacing": 1,
+        "reader_missing": 0,
+        "missing_spans": 0,
+        "reader_breaks": {}
+      },
+      "reverse": {
+        "html": {
+          "judgments": 0,
+          "phrases": 0,
+          "multiple": 0,
+          "above": 0,
+          "below": 0,
+          "numbers": 0,
+          "pairs": 0,
+          "flagged": 0,
+          "as_stated": 0,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "pdfium": {
+          "judgments": 0,
+          "phrases": 0,
+          "multiple": 0,
+          "above": 0,
+          "below": 0,
+          "numbers": 0,
+          "pairs": 0,
+          "flagged": 0,
+          "as_stated": 0,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "pypdf": {
+          "judgments": 0,
+          "phrases": 0,
+          "multiple": 0,
+          "above": 0,
+          "below": 0,
+          "numbers": 0,
+          "pairs": 0,
+          "flagged": 0,
+          "as_stated": 0,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "edition_changes": 0,
+        "judgments_changed": 0,
+        "edition_spacing": 0,
+        "reader_spacing": 0,
+        "reader_missing": 0,
+        "missing_spans": 0,
+        "reader_breaks": {}
+      },
+      "first": {
+        "phrases": 36,
+        "numbers": 43,
+        "outcomes": {
+          "supported": 34,
+          "external": 1,
+          "wrong": 1
+        }
+      },
+      "quotation": {
+        "phrases": 3,
+        "external": 3,
+        "insertion": 0
+      },
+      "forward": 6,
+      "tails": {
+        "issue": 3,
+        "section": 12,
+        "form_point": 2,
+        "year": 1
+      }
+    },
+    "2025": {
+      "judgments": 49,
+      "paragraphs": 6123,
+      "directions": {
+        "html": 1029,
+        "pdfium": 1029,
+        "pypdf": 1029
+      },
+      "unmatched_tails": {
+        "html": 28,
+        "pdfium": 28,
+        "pypdf": 39
+      },
+      "primary": {
+        "html": {
+          "judgments": 45,
+          "phrases": 493,
+          "multiple": 139,
+          "above": 448,
+          "below": 45,
+          "numbers": 651,
+          "pairs": 640,
+          "flagged": 2,
+          "as_stated": 649,
+          "same": 0,
+          "opposite": 0,
+          "absent": 2
+        },
+        "pdfium": {
+          "judgments": 45,
+          "phrases": 493,
+          "multiple": 139,
+          "above": 448,
+          "below": 45,
+          "numbers": 651,
+          "pairs": 640,
+          "flagged": 2,
+          "as_stated": 649,
+          "same": 0,
+          "opposite": 0,
+          "absent": 2
+        },
+        "pypdf": {
+          "judgments": 45,
+          "phrases": 482,
+          "multiple": 132,
+          "above": 439,
+          "below": 43,
+          "numbers": 633,
+          "pairs": 622,
+          "flagged": 2,
+          "as_stated": 631,
+          "same": 0,
+          "opposite": 0,
+          "absent": 2
+        },
+        "edition_changes": 0,
+        "judgments_changed": 0,
+        "edition_spacing": 0,
+        "reader_spacing": 10,
+        "reader_missing": 11,
+        "missing_spans": 11,
+        "reader_breaks": {
+          "digits": 9,
+          "label": 2
+        }
+      },
+      "reverse": {
+        "html": {
+          "judgments": 5,
+          "phrases": 6,
+          "multiple": 4,
+          "above": 6,
+          "below": 0,
+          "numbers": 10,
+          "pairs": 10,
+          "flagged": 0,
+          "as_stated": 10,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "pdfium": {
+          "judgments": 5,
+          "phrases": 6,
+          "multiple": 4,
+          "above": 6,
+          "below": 0,
+          "numbers": 10,
+          "pairs": 10,
+          "flagged": 0,
+          "as_stated": 10,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "pypdf": {
+          "judgments": 5,
+          "phrases": 6,
+          "multiple": 4,
+          "above": 6,
+          "below": 0,
+          "numbers": 10,
+          "pairs": 10,
+          "flagged": 0,
+          "as_stated": 10,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "edition_changes": 0,
+        "judgments_changed": 0,
+        "edition_spacing": 1,
+        "reader_spacing": 0,
+        "reader_missing": 0,
+        "missing_spans": 0,
+        "reader_breaks": {}
+      },
+      "first": {
+        "phrases": 45,
+        "numbers": 53,
+        "outcomes": {
+          "supported": 41,
+          "external": 4
+        }
+      },
+      "quotation": {
+        "phrases": 12,
+        "external": 10,
+        "insertion": 2
+      },
+      "forward": 2,
+      "tails": {
+        "section": 27,
+        "issue": 1
+      }
+    },
+    "2026": {
+      "judgments": 38,
+      "paragraphs": 4933,
+      "directions": {
+        "html": 897,
+        "pdfium": 897,
+        "pypdf": 896
+      },
+      "unmatched_tails": {
+        "html": 19,
+        "pdfium": 19,
+        "pypdf": 33
+      },
+      "primary": {
+        "html": {
+          "judgments": 35,
+          "phrases": 416,
+          "multiple": 111,
+          "above": 359,
+          "below": 57,
+          "numbers": 553,
+          "pairs": 545,
+          "flagged": 4,
+          "as_stated": 548,
+          "same": 1,
+          "opposite": 3,
+          "absent": 1
+        },
+        "pdfium": {
+          "judgments": 35,
+          "phrases": 416,
+          "multiple": 111,
+          "above": 359,
+          "below": 57,
+          "numbers": 553,
+          "pairs": 545,
+          "flagged": 4,
+          "as_stated": 548,
+          "same": 1,
+          "opposite": 3,
+          "absent": 1
+        },
+        "pypdf": {
+          "judgments": 35,
+          "phrases": 401,
+          "multiple": 102,
+          "above": 347,
+          "below": 54,
+          "numbers": 525,
+          "pairs": 520,
+          "flagged": 3,
+          "as_stated": 522,
+          "same": 1,
+          "opposite": 1,
+          "absent": 1
+        },
+        "edition_changes": 3,
+        "judgments_changed": 1,
+        "edition_spacing": 7,
+        "reader_spacing": 7,
+        "reader_missing": 15,
+        "missing_spans": 14,
+        "reader_breaks": {
+          "direction": 1,
+          "digits": 9,
+          "label": 5
+        }
+      },
+      "reverse": {
+        "html": {
+          "judgments": 4,
+          "phrases": 8,
+          "multiple": 4,
+          "above": 5,
+          "below": 3,
+          "numbers": 12,
+          "pairs": 12,
+          "flagged": 0,
+          "as_stated": 12,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "pdfium": {
+          "judgments": 4,
+          "phrases": 8,
+          "multiple": 4,
+          "above": 5,
+          "below": 3,
+          "numbers": 12,
+          "pairs": 12,
+          "flagged": 0,
+          "as_stated": 12,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "pypdf": {
+          "judgments": 4,
+          "phrases": 8,
+          "multiple": 4,
+          "above": 5,
+          "below": 3,
+          "numbers": 12,
+          "pairs": 12,
+          "flagged": 0,
+          "as_stated": 12,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "edition_changes": 1,
+        "judgments_changed": 1,
+        "edition_spacing": 0,
+        "reader_spacing": 2,
+        "reader_missing": 0,
+        "missing_spans": 0,
+        "reader_breaks": {}
+      },
+      "first": {
+        "phrases": 35,
+        "numbers": 45,
+        "outcomes": {
+          "supported": 33,
+          "external": 2
+        }
+      },
+      "quotation": {
+        "phrases": 13,
+        "external": 11,
+        "insertion": 2
+      },
+      "forward": 5,
+      "tails": {
+        "section": 18,
+        "bracketed_label": 1
+      }
+    },
+    "without_known": {
+      "judgments": 129,
+      "paragraphs": 16535,
+      "directions": {
+        "html": 2779,
+        "pdfium": 2779,
+        "pypdf": 2778
+      },
+      "unmatched_tails": {
+        "html": 63,
+        "pdfium": 63,
+        "pypdf": 88
+      },
+      "primary": {
+        "html": {
+          "judgments": 115,
+          "phrases": 1351,
+          "multiple": 341,
+          "above": 1228,
+          "below": 123,
+          "numbers": 1750,
+          "pairs": 1724,
+          "flagged": 7,
+          "as_stated": 1742,
+          "same": 1,
+          "opposite": 4,
+          "absent": 3
+        },
+        "pdfium": {
+          "judgments": 115,
+          "phrases": 1351,
+          "multiple": 341,
+          "above": 1228,
+          "below": 123,
+          "numbers": 1750,
+          "pairs": 1724,
+          "flagged": 7,
+          "as_stated": 1742,
+          "same": 1,
+          "opposite": 4,
+          "absent": 3
+        },
+        "pypdf": {
+          "judgments": 115,
+          "phrases": 1325,
+          "multiple": 325,
+          "above": 1207,
+          "below": 118,
+          "numbers": 1704,
+          "pairs": 1681,
+          "flagged": 6,
+          "as_stated": 1698,
+          "same": 1,
+          "opposite": 2,
+          "absent": 3
+        },
+        "edition_changes": 0,
+        "judgments_changed": 0,
+        "edition_spacing": 12,
+        "reader_spacing": 18,
+        "reader_missing": 26,
+        "missing_spans": 25,
+        "reader_breaks": {
+          "digits": 18,
+          "label": 7,
+          "direction": 1
+        }
+      },
+      "reverse": {
+        "html": {
+          "judgments": 8,
+          "phrases": 12,
+          "multiple": 8,
+          "above": 10,
+          "below": 2,
+          "numbers": 20,
+          "pairs": 20,
+          "flagged": 0,
+          "as_stated": 20,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "pdfium": {
+          "judgments": 8,
+          "phrases": 12,
+          "multiple": 8,
+          "above": 10,
+          "below": 2,
+          "numbers": 20,
+          "pairs": 20,
+          "flagged": 0,
+          "as_stated": 20,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "pypdf": {
+          "judgments": 8,
+          "phrases": 12,
+          "multiple": 8,
+          "above": 10,
+          "below": 2,
+          "numbers": 20,
+          "pairs": 20,
+          "flagged": 0,
+          "as_stated": 20,
+          "same": 0,
+          "opposite": 0,
+          "absent": 0
+        },
+        "edition_changes": 0,
+        "judgments_changed": 0,
+        "edition_spacing": 1,
+        "reader_spacing": 2,
+        "reader_missing": 0,
+        "missing_spans": 0,
+        "reader_breaks": {}
+      },
+      "first": {
+        "phrases": 115,
+        "numbers": 139,
+        "outcomes": {
+          "supported": 107,
+          "external": 7,
+          "wrong": 1
+        }
+      },
+      "quotation": {
+        "phrases": 28,
+        "external": 24,
+        "insertion": 4
+      },
+      "forward": 13,
+      "tails": {
+        "issue": 4,
+        "section": 55,
+        "form_point": 2,
+        "year": 1,
+        "bracketed_label": 1
+      }
+    }
+  },
+  "cases": [
+    {
+      "citation": "[2024] UKSC 1",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0038",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0038_0044_0049_judgment_128806ffb7.pdf",
+      "paragraphs": 256,
+      "primary": 29,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 2",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0009",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0009_judgment_d71917e30c.pdf",
+      "paragraphs": 100,
+      "primary": 5,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 3",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0130",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0130_judgment_eaf206470d.pdf",
+      "paragraphs": 144,
+      "primary": 13,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 4",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0078",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0078_judgment_7768b491e7.pdf",
+      "paragraphs": 149,
+      "primary": 15,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 5",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0019",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0019_judgment_4d8f0dc475.pdf",
+      "paragraphs": 86,
+      "primary": 6,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 6",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0100",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0100_judgment_a19c01ff70.pdf",
+      "paragraphs": 79,
+      "primary": 8,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 7",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0144",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0144_0145_judgment_22ed5a4c4e.pdf",
+      "paragraphs": 83,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 8",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0108",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0108_judgment_8e5b8c5117.pdf",
+      "paragraphs": 90,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 9",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0103",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0103_judgment_63692e0200.pdf",
+      "paragraphs": 59,
+      "primary": 7,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 10",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0127",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0127_judgment_862d7a6031.pdf",
+      "paragraphs": 68,
+      "primary": 8,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 11",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0025",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0025_judgment_e465324e55.pdf",
+      "paragraphs": 54,
+      "primary": 23,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 12",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0080",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0080_judgment_afb6472910.pdf",
+      "paragraphs": 121,
+      "primary": 2,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 13",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0113",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0113_judgment_1ad6b5b94b.pdf",
+      "paragraphs": 118,
+      "primary": 12,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 14",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0029",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0029_judgment_6533bde5a6.pdf",
+      "paragraphs": 123,
+      "primary": 2,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 15",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0028",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0028_judgment_fd47ac9089.pdf",
+      "paragraphs": 87,
+      "primary": 7,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 16",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0162",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0162_judgment_c101fea5e4.pdf",
+      "paragraphs": 119,
+      "primary": 5,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 17",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0147",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0147_0150_judgment_e07b3b6f6a.pdf",
+      "paragraphs": 182,
+      "primary": 12,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 18",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0172",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0172_judgment_beff15c6bd.pdf",
+      "paragraphs": 103,
+      "primary": 9,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 19",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0147",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0147_judgment_59496a85b5.pdf",
+      "paragraphs": 238,
+      "primary": 16,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 20",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0064",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0064_judgment_c3d44bb244.pdf",
+      "paragraphs": 333,
+      "primary": 43,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 21",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0135",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0135_judgment_24c72d7594.pdf",
+      "paragraphs": 124,
+      "primary": 31,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 22",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0121",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0121_judgment_56527e29ff.pdf",
+      "paragraphs": 137,
+      "primary": 42,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 23",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0124",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0124_judgment_ee8d81c237.pdf",
+      "paragraphs": 85,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 24",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0098",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0098_judgment_ded1ff9c77.pdf",
+      "paragraphs": 245,
+      "primary": 25,
+      "reverse": 0,
+      "headings": [
+        [
+          2,
+          52,
+          99,
+          107,
+          17
+        ],
+        [
+          3,
+          52,
+          409,
+          111,
+          17
+        ],
+        [
+          4,
+          52,
+          1781,
+          128,
+          19
+        ],
+        [
+          5,
+          53,
+          136,
+          138,
+          20
+        ],
+        [
+          6,
+          54,
+          140,
+          147,
+          20
+        ],
+        [
+          16,
+          58,
+          82,
+          184,
+          24
+        ]
+      ]
+    },
+    {
+      "citation": "[2024] UKSC 25",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0183",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0183_judgment_e2e7868afe.pdf",
+      "paragraphs": 90,
+      "primary": 3,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 26",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0181",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0181_judgment_ad5bc87722.pdf",
+      "paragraphs": 121,
+      "primary": 29,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 27",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0047",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0047_judgment_000f38a34e.pdf",
+      "paragraphs": 106,
+      "primary": 5,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 28",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0133",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0133_judgment_1c3393923c.pdf",
+      "paragraphs": 153,
+      "primary": 17,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 29",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0220",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0220_judgment_8b42e07d93.pdf",
+      "paragraphs": 93,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 30",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0015",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0015_judgment_117c893794.pdf",
+      "paragraphs": 113,
+      "primary": 7,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 31",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0092",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0092_judgment_a1c5bfb7ea.pdf",
+      "paragraphs": 66,
+      "primary": 3,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 32",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0056",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0056_judgment_00903f0c66.pdf",
+      "paragraphs": 106,
+      "primary": 17,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 33",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0059",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0059_judgment_869376f90e.pdf",
+      "paragraphs": 89,
+      "primary": 9,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 34",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0115",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0115_judgment_ae0d6f946a.pdf",
+      "paragraphs": 87,
+      "primary": 1,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 35",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0006",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0006_judgment_cc630de503.pdf",
+      "paragraphs": 92,
+      "primary": 4,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 36",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0181",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0181_judgment_updated_3_Dec2024_eaf8c576ea.pdf",
+      "paragraphs": 514,
+      "primary": 5,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 37",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0180",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0180_judgment_2272e77888.pdf",
+      "paragraphs": 94,
+      "primary": 5,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 38",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0085",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0085_judgment_updated_3_Dec2024_a5c1ebfaef.pdf",
+      "paragraphs": 127,
+      "primary": 1,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 39",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0037",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0037_judgment_b2ea23ba65.pdf",
+      "paragraphs": 112,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 40",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0174",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0174_judgment_6e0d636f68.pdf",
+      "paragraphs": 162,
+      "primary": 14,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 41",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0075",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0075_0076_0077_judgment_78b5359c30.pdf",
+      "paragraphs": 153,
+      "primary": 15,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 42",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0043",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0043_0044_judgment_a6baa5ca62.pdf",
+      "paragraphs": 55,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2024] UKSC 43",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0015",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0015_judgment_c4635a07b1.pdf",
+      "paragraphs": 100,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 1",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0111",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0111_judgment_updated_b9c7054703.pdf",
+      "paragraphs": 99,
+      "primary": 11,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 2",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0101",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0101_judgment_92d3643255.pdf",
+      "paragraphs": 145,
+      "primary": 1,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 3",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0127",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0127_judgment_5c217fbde6.pdf",
+      "paragraphs": 84,
+      "primary": 6,
+      "reverse": 1
+    },
+    {
+      "citation": "[2025] UKSC 4",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0080",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0080_judgment_e830de1af1.pdf",
+      "paragraphs": 76,
+      "primary": 1,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 5",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0184",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0184_judgment_adc6f1aa30.pdf",
+      "paragraphs": 58,
+      "primary": 6,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 6",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0133",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0133_0165_judgment_66015586cc.pdf",
+      "paragraphs": 94,
+      "primary": 8,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 7",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0044",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0044_judgment_updated_6_march_2025_237329f8bf.pdf",
+      "paragraphs": 45,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 8",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0088",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0088_judgment_updated_562562ec3b.pdf",
+      "paragraphs": 103,
+      "primary": 16,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 9",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0061",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0061_judgment_c32395bf9f.pdf",
+      "paragraphs": 77,
+      "primary": 7,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 10",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0062",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0062_judgment_a35adc34ac.pdf",
+      "paragraphs": 335,
+      "primary": 17,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 11",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0121",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0121_judgment_1ce2c22ed8.pdf",
+      "paragraphs": 92,
+      "primary": 14,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 12",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0154",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0154_judgment_updated_7b247873a2.pdf",
+      "paragraphs": 96,
+      "primary": 1,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 13",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0068",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0068_judgment_bd16e35d13.pdf",
+      "paragraphs": 59,
+      "primary": 1,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 14",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0131",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0131_judgment_9d318a2ee5.pdf",
+      "paragraphs": 166,
+      "primary": 4,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 15",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0052",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0052_0053_judgment_updated_May_20f91d06e1.pdf",
+      "paragraphs": 203,
+      "primary": 22,
+      "reverse": 1
+    },
+    {
+      "citation": "[2025] UKSC 16",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0042",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0042_judgment_updated_16f5d72e76.pdf",
+      "paragraphs": 268,
+      "primary": 13,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 17",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0057",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0058_judgment_e88f8be5b6.pdf",
+      "paragraphs": 36,
+      "primary": 3,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 18",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0033",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0033_0034_judgment_d7c4a2d210.pdf",
+      "paragraphs": 86,
+      "primary": 10,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 19",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0145",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0145_judgment_updated_f4b6504896.pdf",
+      "paragraphs": 109,
+      "primary": 11,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 20",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0126",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0126_judgment_03167171c8.pdf",
+      "paragraphs": 60,
+      "primary": 10,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 21",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0110",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0110_judgment_updated_1f47885f41.pdf",
+      "paragraphs": 305,
+      "primary": 25,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 22",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0066",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0066_judgment_4efe50db51.pdf",
+      "paragraphs": 67,
+      "primary": 2,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 23",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0109",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0109_judgment_626d2bf0f2.pdf",
+      "paragraphs": 84,
+      "primary": 18,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 24",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0016",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0016_judgment_6f5629052c.pdf",
+      "paragraphs": 43,
+      "primary": 3,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 25",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0032",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0032_judgment_c96eb195e2.pdf",
+      "paragraphs": 116,
+      "primary": 7,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 26",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0089",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0089_judgment_8c95f0cffe.pdf",
+      "paragraphs": 65,
+      "primary": 5,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 27",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0178",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0178_judgment_ef067de0eb.pdf",
+      "paragraphs": 103,
+      "primary": 8,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 28",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0142",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0142_judgment_u_128b421352.pdf",
+      "paragraphs": 140,
+      "primary": 8,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 29",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0087",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0087_0088_judgment_f9b6ff1bb1.pdf",
+      "paragraphs": 235,
+      "primary": 24,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 30",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0045",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0045_0055_judgment_b490db4480.pdf",
+      "paragraphs": 324,
+      "primary": 19,
+      "reverse": 1
+    },
+    {
+      "citation": "[2025] UKSC 31",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0119",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0119_judgment_7b081941dd.pdf",
+      "paragraphs": 37,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 32",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0081",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0081_judgment_e0926fe53f.pdf",
+      "paragraphs": 103,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0157",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0157_0158_0159_judgment_updated_3rd_Sept_4a120f2cfa.pdf",
+      "paragraphs": 340,
+      "primary": 42,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 34",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0065",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0065_judgment_3adb73afbc.pdf",
+      "paragraphs": 157,
+      "primary": 1,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 35",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0108",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0108_judgment_f0d130452c.pdf",
+      "paragraphs": 73,
+      "primary": 4,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 36",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0117",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0117_judgment_87dad5b653.pdf",
+      "paragraphs": 31,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 37",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0048",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0048_judgment_72442336b6.pdf",
+      "paragraphs": 134,
+      "primary": 5,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 38",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0107",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0107_0123_judgment_e1f6f46776.pdf",
+      "paragraphs": 192,
+      "primary": 26,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 39",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0106",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0106_judgment_updated_7ceea2730b.pdf",
+      "paragraphs": 126,
+      "primary": 19,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 40",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0095",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0095_judgment_074a604162.pdf",
+      "paragraphs": 140,
+      "primary": 12,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 41",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0093",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0093_judgment_737d5d3571.pdf",
+      "paragraphs": 85,
+      "primary": 1,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 42",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0152",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0152_judgment_6ae4ed1945.pdf",
+      "paragraphs": 160,
+      "primary": 12,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 43",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0075",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0075_0076_judgment_beb05d4339.pdf",
+      "paragraphs": 129,
+      "primary": 14,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 44",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0116",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0116_judgment_d65354b237.pdf",
+      "paragraphs": 64,
+      "primary": 22,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 45",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0002",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0002_judgment_10cb1af9c3.pdf",
+      "paragraphs": 29,
+      "primary": 1,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 46",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0086",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0086_judgment_123f7658da.pdf",
+      "paragraphs": 125,
+      "primary": 4,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 47",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0083",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0083_judgment_43083780fd.pdf",
+      "paragraphs": 166,
+      "primary": 14,
+      "reverse": 2
+    },
+    {
+      "citation": "[2025] UKSC 48",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0172",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0172_0177_judgment_f5229abd4f.pdf",
+      "paragraphs": 170,
+      "primary": 13,
+      "reverse": 0
+    },
+    {
+      "citation": "[2025] UKSC 49",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0043",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0043_judgment_9526f1bffd.pdf",
+      "paragraphs": 89,
+      "primary": 22,
+      "reverse": 1
+    },
+    {
+      "citation": "[2026] UKSC 1",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0130",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0130_judgment_4957afaf10.pdf",
+      "paragraphs": 39,
+      "primary": 3,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 2",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0039",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0043_judgment_6b574c28a3.pdf",
+      "paragraphs": 172,
+      "primary": 14,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 3",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0131",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0131_judgment_1da6c10a83.pdf",
+      "paragraphs": 118,
+      "primary": 15,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 4",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0004",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0004_judgment_572bb19e57.pdf",
+      "paragraphs": 44,
+      "primary": 6,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 5",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0111",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0111_judgment_bcc0527041.pdf",
+      "paragraphs": 205,
+      "primary": 11,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 6",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0047",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0047_judgment_5ab10b6bdc.pdf",
+      "paragraphs": 241,
+      "primary": 22,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 7",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0135",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0135_judgment_6c590ddc02.pdf",
+      "paragraphs": 38,
+      "primary": 2,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 8",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0059",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0059_0079_judgment_b1b1beab96.pdf",
+      "paragraphs": 140,
+      "primary": 27,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 9",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0155",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0155_0156_judgment_bf1a2df59f.pdf",
+      "paragraphs": 146,
+      "primary": 5,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 10",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0102",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0102_0103_judgment_41f8f8bc67.pdf",
+      "paragraphs": 95,
+      "primary": 5,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 11",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0114",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0114_judgment_b06648d630.pdf",
+      "paragraphs": 84,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 12",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0069",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0069_judgment_0e963e932d.pdf",
+      "paragraphs": 100,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 13",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0039",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0039_judgment_47d06d9e8a.pdf",
+      "paragraphs": 137,
+      "primary": 13,
+      "reverse": 2
+    },
+    {
+      "citation": "[2026] UKSC 14",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0067",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0067_0068_judgment_e21e2e373c.pdf",
+      "paragraphs": 161,
+      "primary": 14,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 15",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0013",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0013_0013_A_judgment_8710a48910.pdf",
+      "paragraphs": 250,
+      "primary": 59,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 16",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0042",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0042_judgment_4f54653cf4.pdf",
+      "paragraphs": 209,
+      "primary": 48,
+      "reverse": 2
+    },
+    {
+      "citation": "[2026] UKSC 17",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0122",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0122_0123_judgment_218d13ab88.pdf",
+      "paragraphs": 131,
+      "primary": 6,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 18",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0028",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0028_judgment_2466ebefe8.pdf",
+      "paragraphs": 137,
+      "primary": 5,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 19",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0090",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0090_judgment_d66ed0ec10.pdf",
+      "paragraphs": 62,
+      "primary": 6,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 20",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0165",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0165_judgment_b6bfe48ec6.pdf",
+      "paragraphs": 122,
+      "primary": 12,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 21",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0149",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0149_judgment_068a722678.pdf",
+      "paragraphs": 66,
+      "primary": 1,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 22",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0050",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0050_judgment_3718316373.pdf",
+      "paragraphs": 111,
+      "primary": 4,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 23",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0178",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0178_judgment_0348b8fee4.pdf",
+      "paragraphs": 99,
+      "primary": 6,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 24",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0005",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0005_judgment_1290d984e4.pdf",
+      "paragraphs": 232,
+      "primary": 9,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 25",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0152",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0152_judgment_a1ae6cd3a5.pdf",
+      "paragraphs": 359,
+      "primary": 30,
+      "reverse": 1
+    },
+    {
+      "citation": "[2026] UKSC 26",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0024",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0024_judgment_aad126c9e2.pdf",
+      "paragraphs": 59,
+      "primary": 9,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 27",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0058",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0058_A_judgment_a699d61279.pdf",
+      "paragraphs": 220,
+      "primary": 12,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 28",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0070",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0070_judgment_a233ab3043.pdf",
+      "paragraphs": 68,
+      "primary": 2,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 29",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0094",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0094_judgment_1a17f9cdd1.pdf",
+      "paragraphs": 97,
+      "primary": 2,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 30",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0122",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0122_judgment_f8eb0f1fbd.pdf",
+      "paragraphs": 87,
+      "primary": 2,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 31",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0170",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf",
+      "paragraphs": 81,
+      "primary": 2,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 32",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2026-0074",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2026_0074_0080_judgment_updated_30_Nov_baa765d35e.pdf",
+      "paragraphs": 131,
+      "primary": 8,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 33",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0081",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0081_judgment_81fecab561.pdf",
+      "paragraphs": 47,
+      "primary": 0,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 34",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0138",
+      "pdf": "https://supremecourt.uk/uploads/UKSC_2025_0138_judgment_302742f86f.pdf",
+      "paragraphs": 145,
+      "primary": 6,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 35",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0047",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0047_judgment_1f9e8d6c9f.pdf",
+      "paragraphs": 100,
+      "primary": 4,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 36",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0034",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0034_judgment_3d8636752f.pdf",
+      "paragraphs": 155,
+      "primary": 17,
+      "reverse": 0
+    },
+    {
+      "citation": "[2026] UKSC 37",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0119",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0119_judgment_88b16de17a.pdf",
+      "paragraphs": 161,
+      "primary": 20,
+      "reverse": 3
+    },
+    {
+      "citation": "[2026] UKSC 38",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0164",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0164_judgment_d5c1ba506a.pdf",
+      "paragraphs": 84,
+      "primary": 9,
+      "reverse": 0
+    }
+  ],
+  "checks": {
+    "primary": {
+      "24.1.51.1": {
+        "source": 51,
+        "direction": "above",
+        "html": [
+          40
+        ],
+        "pdfium": [
+          40
+        ],
+        "block": 75,
+        "pages": [
+          16,
+          16
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.1.199.1": {
+        "source": 199,
+        "direction": "above",
+        "html": [
+          154,
+          155,
+          158,
+          160,
+          167,
+          169
+        ],
+        "pdfium": [
+          154,
+          155,
+          158,
+          160,
+          167,
+          169
+        ],
+        "block": 314,
+        "pages": [
+          62,
+          62
+        ],
+        "tags": [
+          "edition_space"
+        ]
+      },
+      "24.2.28.1": {
+        "source": 28,
+        "direction": "above",
+        "html": [
+          4
+        ],
+        "pdfium": [
+          4
+        ],
+        "block": 43,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.3.20.1": {
+        "source": 20,
+        "direction": "above",
+        "html": [
+          10
+        ],
+        "pdfium": [
+          10
+        ],
+        "block": 30,
+        "pages": [
+          7,
+          7
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.4.1.1": {
+        "source": 1,
+        "direction": "below",
+        "html": [
+          58
+        ],
+        "pdfium": [
+          58
+        ],
+        "block": 3,
+        "pages": [
+          3,
+          3
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.5.40.1": {
+        "source": 40,
+        "direction": "below",
+        "html": [
+          49,
+          50
+        ],
+        "pdfium": [
+          49,
+          50
+        ],
+        "block": 81,
+        "pages": [
+          18,
+          18
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.5.67.1": {
+        "source": 67,
+        "direction": "above",
+        "html": [
+          25
+        ],
+        "pdfium": [
+          25
+        ],
+        "block": 128,
+        "pages": [
+          29,
+          29
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "24.5.68.1": {
+        "source": 68,
+        "direction": "above",
+        "html": [
+          44
+        ],
+        "pdfium": [
+          44
+        ],
+        "block": 130,
+        "pages": [
+          30,
+          30
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "24.6.27.1": {
+        "source": 27,
+        "direction": "above",
+        "html": [
+          20
+        ],
+        "pdfium": [
+          20
+        ],
+        "block": 37,
+        "pages": [
+          9,
+          9
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.6.47.1": {
+        "source": 47,
+        "direction": "above",
+        "html": [
+          29,
+          30
+        ],
+        "pdfium": [
+          29,
+          30
+        ],
+        "block": 69,
+        "pages": [
+          15,
+          15
+        ],
+        "tags": [
+          "edition_space"
+        ]
+      },
+      "24.9.21.1": {
+        "source": 21,
+        "direction": "above",
+        "html": [
+          6
+        ],
+        "pdfium": [
+          6
+        ],
+        "block": 84,
+        "pages": [
+          14,
+          14
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.10.16.1": {
+        "source": 16,
+        "direction": "below",
+        "html": [
+          34
+        ],
+        "pdfium": [
+          34
+        ],
+        "block": 37,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.10.20.1": {
+        "source": 20,
+        "direction": "below",
+        "html": [
+          21
+        ],
+        "pdfium": [
+          21
+        ],
+        "block": 58,
+        "pages": [
+          11,
+          11
+        ],
+        "tags": [
+          "forward"
+        ]
+      },
+      "24.10.21.1": {
+        "source": 21,
+        "direction": "below",
+        "html": [
+          30
+        ],
+        "pdfium": [
+          30
+        ],
+        "block": 84,
+        "pages": [
+          14,
+          14
+        ],
+        "tags": [
+          "forward"
+        ]
+      },
+      "24.11.27.1": {
+        "source": 27,
+        "direction": "above",
+        "html": [
+          9
+        ],
+        "pdfium": [
+          9
+        ],
+        "block": 80,
+        "pages": [
+          11,
+          11
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.12.75.1": {
+        "source": 75,
+        "direction": "above",
+        "html": [
+          84
+        ],
+        "pdfium": [
+          84
+        ],
+        "block": 135,
+        "pages": [
+          28,
+          28
+        ],
+        "tags": [
+          "first",
+          "external",
+          "flag"
+        ]
+      },
+      "24.13.25.1": {
+        "source": 25,
+        "direction": "above",
+        "html": [
+          6
+        ],
+        "pdfium": [
+          6
+        ],
+        "block": 32,
+        "pages": [
+          7,
+          7
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.14.8.1": {
+        "source": 8,
+        "direction": "below",
+        "html": [
+          81
+        ],
+        "pdfium": [
+          81
+        ],
+        "block": 15,
+        "pages": [
+          4,
+          4
+        ],
+        "tags": [
+          "first",
+          "forward"
+        ]
+      },
+      "24.15.3.1": {
+        "source": 3,
+        "direction": "below",
+        "html": [
+          33
+        ],
+        "pdfium": [
+          33
+        ],
+        "block": 10,
+        "pages": [
+          4,
+          4
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.16.83.1": {
+        "source": 83,
+        "direction": "above",
+        "html": [
+          47,
+          49
+        ],
+        "pdfium": [
+          47,
+          49
+        ],
+        "block": 188,
+        "pages": [
+          35,
+          35
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.17.50.1": {
+        "source": 50,
+        "direction": "above",
+        "html": [
+          46
+        ],
+        "pdfium": [
+          46
+        ],
+        "block": 83,
+        "pages": [
+          18,
+          18
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.18.11.1": {
+        "source": 11,
+        "direction": "above",
+        "html": [
+          7
+        ],
+        "pdfium": [
+          7
+        ],
+        "block": 29,
+        "pages": [
+          6,
+          6
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.19.45.1": {
+        "source": 45,
+        "direction": "above",
+        "html": [
+          18,
+          19
+        ],
+        "pdfium": [
+          18,
+          19
+        ],
+        "block": 75,
+        "pages": [
+          14,
+          14
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.19.135.1": {
+        "source": 135,
+        "direction": "below",
+        "html": [
+          138
+        ],
+        "pdfium": [
+          138
+        ],
+        "block": 218,
+        "pages": [
+          39,
+          39
+        ],
+        "tags": [
+          "forward"
+        ]
+      },
+      "24.20.22.1": {
+        "source": 22,
+        "direction": "above",
+        "html": [
+          16
+        ],
+        "pdfium": [
+          16
+        ],
+        "block": 57,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.21.19.1": {
+        "source": 19,
+        "direction": "above",
+        "html": [
+          11
+        ],
+        "pdfium": [
+          11
+        ],
+        "block": 30,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.22.29.1": {
+        "source": 29,
+        "direction": "above",
+        "html": [
+          24
+        ],
+        "pdfium": [
+          24
+        ],
+        "block": 59,
+        "pages": [
+          14,
+          14
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.22.50.1": {
+        "source": 50,
+        "direction": "above",
+        "html": [
+          50
+        ],
+        "pdfium": [
+          50
+        ],
+        "block": 102,
+        "pages": [
+          24,
+          24
+        ],
+        "tags": [
+          "equal",
+          "flag"
+        ]
+      },
+      "24.22.135.1": {
+        "source": 135,
+        "direction": "above",
+        "html": [
+          82,
+          90,
+          95,
+          105
+        ],
+        "pdfium": [
+          82,
+          90,
+          95,
+          105
+        ],
+        "block": 241,
+        "pages": [
+          52,
+          53
+        ],
+        "tags": [
+          "edition_space"
+        ]
+      },
+      "24.24.18.1": {
+        "source": 18,
+        "direction": "below",
+        "html": [
+          53,
+          58
+        ],
+        "pdfium": [
+          53,
+          58
+        ],
+        "block": 32,
+        "pages": [
+          7,
+          7
+        ],
+        "tags": [
+          "first",
+          "forward"
+        ]
+      },
+      "24.24.89.1": {
+        "source": 89,
+        "direction": "above",
+        "html": [
+          52
+        ],
+        "pdfium": [
+          52
+        ],
+        "block": 239,
+        "pages": [
+          34,
+          34
+        ],
+        "tags": [
+          "control"
+        ]
+      },
+      "24.24.100.1": {
+        "source": 100,
+        "direction": "above",
+        "html": [
+          53
+        ],
+        "pdfium": [
+          53
+        ],
+        "block": 250,
+        "pages": [
+          37,
+          37
+        ],
+        "tags": [
+          "control"
+        ]
+      },
+      "24.24.102.1": {
+        "source": 102,
+        "direction": "above",
+        "html": [
+          83,
+          86
+        ],
+        "pdfium": [
+          83,
+          86
+        ],
+        "block": 252,
+        "pages": [
+          38,
+          38
+        ],
+        "tags": [
+          "edition_space"
+        ]
+      },
+      "24.25.52.1": {
+        "source": 52,
+        "direction": "above",
+        "html": [
+          18
+        ],
+        "pdfium": [
+          18
+        ],
+        "block": 101,
+        "pages": [
+          21,
+          21
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.26.6.1": {
+        "source": 6,
+        "direction": "below",
+        "html": [
+          26
+        ],
+        "pdfium": [
+          26
+        ],
+        "block": 18,
+        "pages": [
+          5,
+          5
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.27.66.1": {
+        "source": 66,
+        "direction": "above",
+        "html": [
+          64
+        ],
+        "pdfium": [
+          64
+        ],
+        "block": 183,
+        "pages": [
+          28,
+          28
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.28.5.1": {
+        "source": 5,
+        "direction": "below",
+        "html": [
+          20,
+          29
+        ],
+        "pdfium": [
+          20,
+          29
+        ],
+        "block": 7,
+        "pages": [
+          4,
+          4
+        ],
+        "tags": [
+          "first",
+          "forward"
+        ]
+      },
+      "24.30.18.1": {
+        "source": 18,
+        "direction": "above",
+        "html": [
+          3
+        ],
+        "pdfium": [
+          3
+        ],
+        "block": 28,
+        "pages": [
+          6,
+          6
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.31.29.1": {
+        "source": 29,
+        "direction": "above",
+        "html": [
+          25
+        ],
+        "pdfium": [
+          25
+        ],
+        "block": 35,
+        "pages": [
+          11,
+          11
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.32.9.1": {
+        "source": 9,
+        "direction": "above",
+        "html": [
+          8
+        ],
+        "pdfium": [
+          8
+        ],
+        "block": 46,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.33.19.1": {
+        "source": 19,
+        "direction": "below",
+        "html": [
+          79
+        ],
+        "pdfium": [
+          79
+        ],
+        "block": 38,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.34.49.1": {
+        "source": 49,
+        "direction": "above",
+        "html": [
+          2,
+          3
+        ],
+        "pdfium": [
+          2,
+          3
+        ],
+        "block": 75,
+        "pages": [
+          12,
+          12
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.35.59.1": {
+        "source": 59,
+        "direction": "above",
+        "html": [
+          1
+        ],
+        "pdfium": [
+          1
+        ],
+        "block": 165,
+        "pages": [
+          21,
+          21
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.36.128.1": {
+        "source": 128,
+        "direction": "above",
+        "html": [
+          110
+        ],
+        "pdfium": [
+          110
+        ],
+        "block": 345,
+        "pages": [
+          40,
+          40
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.36.315.1": {
+        "source": 315,
+        "direction": "above",
+        "html": [
+          245,
+          258,
+          259,
+          263
+        ],
+        "pdfium": [
+          245,
+          258,
+          259,
+          263
+        ],
+        "block": 627,
+        "pages": [
+          86,
+          86
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "24.37.27.1": {
+        "source": 27,
+        "direction": "above",
+        "html": [
+          4
+        ],
+        "pdfium": [
+          4
+        ],
+        "block": 42,
+        "pages": [
+          9,
+          9
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.38.88.1": {
+        "source": 88,
+        "direction": "above",
+        "html": [
+          65
+        ],
+        "pdfium": [
+          65
+        ],
+        "block": 149,
+        "pages": [
+          25,
+          25
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.40.12.1": {
+        "source": 12,
+        "direction": "below",
+        "html": [
+          108,
+          124
+        ],
+        "pdfium": [
+          108,
+          124
+        ],
+        "block": 21,
+        "pages": [
+          6,
+          6
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.41.31.1": {
+        "source": 31,
+        "direction": "below",
+        "html": [
+          36
+        ],
+        "pdfium": [
+          36
+        ],
+        "block": 55,
+        "pages": [
+          12,
+          12
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "24.41.96.1": {
+        "source": 96,
+        "direction": "above",
+        "html": [
+          48,
+          50
+        ],
+        "pdfium": [
+          48,
+          50
+        ],
+        "block": 148,
+        "pages": [
+          32,
+          32
+        ],
+        "tags": [
+          "edition_space"
+        ]
+      },
+      "25.1.19.1": {
+        "source": 19,
+        "direction": "below",
+        "html": [
+          24,
+          28
+        ],
+        "pdfium": [
+          24,
+          28
+        ],
+        "block": 28,
+        "pages": [
+          7,
+          7
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.2.107.1": {
+        "source": 107,
+        "direction": "above",
+        "html": [
+          11
+        ],
+        "pdfium": [
+          11
+        ],
+        "block": 192,
+        "pages": [
+          32,
+          32
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.3.51.1": {
+        "source": 51,
+        "direction": "above",
+        "html": [
+          30
+        ],
+        "pdfium": [
+          30
+        ],
+        "block": 99,
+        "pages": [
+          18,
+          18
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.4.11.1": {
+        "source": 11,
+        "direction": "below",
+        "html": [
+          26
+        ],
+        "pdfium": [
+          26
+        ],
+        "block": 19,
+        "pages": [
+          5,
+          5
+        ],
+        "tags": [
+          "first",
+          "forward"
+        ]
+      },
+      "25.5.34.1": {
+        "source": 34,
+        "direction": "below",
+        "html": [
+          36
+        ],
+        "pdfium": [
+          36
+        ],
+        "block": 53,
+        "pages": [
+          11,
+          11
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.6.44.1": {
+        "source": 44,
+        "direction": "below",
+        "html": [
+          69
+        ],
+        "pdfium": [
+          69
+        ],
+        "block": 97,
+        "pages": [
+          16,
+          16
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.8.35.1": {
+        "source": 35,
+        "direction": "below",
+        "html": [
+          41
+        ],
+        "pdfium": [
+          41
+        ],
+        "block": 69,
+        "pages": [
+          14,
+          14
+        ],
+        "tags": [
+          "first",
+          "insertion"
+        ]
+      },
+      "25.8.44.1": {
+        "source": 44,
+        "direction": "above",
+        "html": [
+          17,
+          21
+        ],
+        "pdfium": [
+          17,
+          21
+        ],
+        "block": 81,
+        "pages": [
+          17,
+          17
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "25.9.4.1": {
+        "source": 4,
+        "direction": "below",
+        "html": [
+          28
+        ],
+        "pdfium": [
+          28
+        ],
+        "block": 7,
+        "pages": [
+          3,
+          3
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.10.22.1": {
+        "source": 22,
+        "direction": "above",
+        "html": [
+          6
+        ],
+        "pdfium": [
+          6
+        ],
+        "block": 37,
+        "pages": [
+          11,
+          11
+        ],
+        "tags": [
+          "first",
+          "external"
+        ]
+      },
+      "25.10.22.2": {
+        "source": 22,
+        "direction": "above",
+        "html": [
+          14
+        ],
+        "pdfium": [
+          14
+        ],
+        "block": 37,
+        "pages": [
+          11,
+          11
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "25.11.35.1": {
+        "source": 35,
+        "direction": "above",
+        "html": [
+          9
+        ],
+        "pdfium": [
+          9
+        ],
+        "block": 53,
+        "pages": [
+          11,
+          11
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.12.51.1": {
+        "source": 51,
+        "direction": "above",
+        "html": [
+          49
+        ],
+        "pdfium": [
+          49
+        ],
+        "block": 109,
+        "pages": [
+          17,
+          17
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.13.26.1": {
+        "source": 26,
+        "direction": "above",
+        "html": [
+          23
+        ],
+        "pdfium": [
+          23
+        ],
+        "block": 72,
+        "pages": [
+          11,
+          11
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.14.67.1": {
+        "source": 67,
+        "direction": "above",
+        "html": [
+          61
+        ],
+        "pdfium": [
+          61
+        ],
+        "block": 135,
+        "pages": [
+          19,
+          19
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.15.29.1": {
+        "source": 29,
+        "direction": "above",
+        "html": [
+          12
+        ],
+        "pdfium": [
+          12
+        ],
+        "block": 39,
+        "pages": [
+          10,
+          10
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.16.23.1": {
+        "source": 23,
+        "direction": "above",
+        "html": [
+          20
+        ],
+        "pdfium": [
+          20
+        ],
+        "block": 43,
+        "pages": [
+          10,
+          10
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.16.161.2": {
+        "source": 161,
+        "direction": "below",
+        "html": [
+          210,
+          246
+        ],
+        "pdfium": [
+          210,
+          246
+        ],
+        "block": 289,
+        "pages": [
+          49,
+          49
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "25.17.13.1": {
+        "source": 13,
+        "direction": "above",
+        "html": [
+          7
+        ],
+        "pdfium": [
+          7
+        ],
+        "block": 21,
+        "pages": [
+          6,
+          6
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.17.20.1": {
+        "source": 20,
+        "direction": "above",
+        "html": [
+          72
+        ],
+        "pdfium": [
+          72
+        ],
+        "block": 65,
+        "pages": [
+          10,
+          10
+        ],
+        "tags": [
+          "external",
+          "flag"
+        ]
+      },
+      "25.18.33.1": {
+        "source": 33,
+        "direction": "above",
+        "html": [
+          31
+        ],
+        "pdfium": [
+          31
+        ],
+        "block": 57,
+        "pages": [
+          12,
+          12
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.18.46.3": {
+        "source": 46,
+        "direction": "above",
+        "html": [
+          40,
+          43
+        ],
+        "pdfium": [
+          40,
+          43
+        ],
+        "block": 80,
+        "pages": [
+          18,
+          18
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "25.19.46.1": {
+        "source": 46,
+        "direction": "above",
+        "html": [
+          20
+        ],
+        "pdfium": [
+          20
+        ],
+        "block": 71,
+        "pages": [
+          15,
+          15
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.19.64.1": {
+        "source": 64,
+        "direction": "above",
+        "html": [
+          43,
+          49
+        ],
+        "pdfium": [
+          43,
+          49
+        ],
+        "block": 95,
+        "pages": [
+          21,
+          21
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "25.20.17.1": {
+        "source": 17,
+        "direction": "above",
+        "html": [
+          8,
+          9
+        ],
+        "pdfium": [
+          8,
+          9
+        ],
+        "block": 27,
+        "pages": [
+          7,
+          7
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.20.32.1": {
+        "source": 32,
+        "direction": "above",
+        "html": [
+          17,
+          26
+        ],
+        "pdfium": [
+          17,
+          26
+        ],
+        "block": 92,
+        "pages": [
+          15,
+          15
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "label"
+        ]
+      },
+      "25.20.33.1": {
+        "source": 33,
+        "direction": "above",
+        "html": [
+          17,
+          26
+        ],
+        "pdfium": [
+          17,
+          26
+        ],
+        "block": 93,
+        "pages": [
+          16,
+          16
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "25.21.19.1": {
+        "source": 19,
+        "direction": "above",
+        "html": [
+          13,
+          14
+        ],
+        "pdfium": [
+          13,
+          14
+        ],
+        "block": 27,
+        "pages": [
+          6,
+          6
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.21.53.1": {
+        "source": 53,
+        "direction": "below",
+        "html": [
+          55,
+          61
+        ],
+        "pdfium": [
+          55,
+          61
+        ],
+        "block": 75,
+        "pages": [
+          15,
+          15
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "25.22.25.1": {
+        "source": 25,
+        "direction": "above",
+        "html": [
+          21
+        ],
+        "pdfium": [
+          21
+        ],
+        "block": 38,
+        "pages": [
+          10,
+          10
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.23.15.1": {
+        "source": 15,
+        "direction": "below",
+        "html": [
+          31,
+          43
+        ],
+        "pdfium": [
+          31,
+          43
+        ],
+        "block": 31,
+        "pages": [
+          6,
+          6
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.24.34.1": {
+        "source": 34,
+        "direction": "above",
+        "html": [
+          12
+        ],
+        "pdfium": [
+          12
+        ],
+        "block": 70,
+        "pages": [
+          13,
+          13
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.25.25.1": {
+        "source": 25,
+        "direction": "below",
+        "html": [
+          67
+        ],
+        "pdfium": [
+          67
+        ],
+        "block": 56,
+        "pages": [
+          10,
+          10
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.25.75.1": {
+        "source": 75,
+        "direction": "above",
+        "html": [
+          17
+        ],
+        "pdfium": [
+          17
+        ],
+        "block": 168,
+        "pages": [
+          28,
+          28
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "25.26.48.1": {
+        "source": 48,
+        "direction": "below",
+        "html": [
+          68
+        ],
+        "pdfium": [
+          68
+        ],
+        "block": 86,
+        "pages": [
+          15,
+          15
+        ],
+        "tags": [
+          "first",
+          "external",
+          "flag"
+        ]
+      },
+      "25.27.16.1": {
+        "source": 16,
+        "direction": "above",
+        "html": [
+          1
+        ],
+        "pdfium": [
+          1
+        ],
+        "block": 121,
+        "pages": [
+          14,
+          14
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.28.27.1": {
+        "source": 27,
+        "direction": "above",
+        "html": [
+          26
+        ],
+        "pdfium": [
+          26
+        ],
+        "block": 48,
+        "pages": [
+          11,
+          11
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.29.40.1": {
+        "source": 40,
+        "direction": "above",
+        "html": [
+          5
+        ],
+        "pdfium": [
+          5
+        ],
+        "block": 61,
+        "pages": [
+          13,
+          13
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.29.90.1": {
+        "source": 90,
+        "direction": "above",
+        "html": [
+          62,
+          64
+        ],
+        "pdfium": [
+          62,
+          64
+        ],
+        "block": 157,
+        "pages": [
+          28,
+          28
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "25.30.145.1": {
+        "source": 145,
+        "direction": "above",
+        "html": [
+          118
+        ],
+        "pdfium": [
+          118
+        ],
+        "block": 233,
+        "pages": [
+          41,
+          41
+        ],
+        "tags": [
+          "first",
+          "insertion"
+        ]
+      },
+      "25.30.291.1": {
+        "source": 291,
+        "direction": "above",
+        "html": [
+          259,
+          262
+        ],
+        "pdfium": [
+          259,
+          262
+        ],
+        "block": 436,
+        "pages": [
+          79,
+          79
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "25.33.86.1": {
+        "source": 86,
+        "direction": "below",
+        "html": [
+          101,
+          104
+        ],
+        "pdfium": [
+          101,
+          104
+        ],
+        "block": 208,
+        "pages": [
+          29,
+          29
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.33.174.1": {
+        "source": 174,
+        "direction": "above",
+        "html": [
+          118
+        ],
+        "pdfium": [
+          118
+        ],
+        "block": 364,
+        "pages": [
+          58,
+          58
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "25.33.196.1": {
+        "source": 196,
+        "direction": "above",
+        "html": [
+          179,
+          181
+        ],
+        "pdfium": [
+          179,
+          181
+        ],
+        "block": 398,
+        "pages": [
+          65,
+          65
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "25.33.257.1": {
+        "source": 257,
+        "direction": "below",
+        "html": [
+          258,
+          260
+        ],
+        "pdfium": [
+          258,
+          260
+        ],
+        "block": 500,
+        "pages": [
+          82,
+          82
+        ],
+        "tags": [
+          "forward"
+        ]
+      },
+      "25.33.315.1": {
+        "source": 315,
+        "direction": "below",
+        "html": [
+          336
+        ],
+        "pdfium": [
+          336
+        ],
+        "block": 615,
+        "pages": [
+          100,
+          100
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "25.33.337.1": {
+        "source": 337,
+        "direction": "above",
+        "html": [
+          311,
+          312
+        ],
+        "pdfium": [
+          311,
+          312
+        ],
+        "block": 670,
+        "pages": [
+          109,
+          109
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "25.34.117.1": {
+        "source": 117,
+        "direction": "above",
+        "html": [
+          90
+        ],
+        "pdfium": [
+          90
+        ],
+        "block": 218,
+        "pages": [
+          36,
+          36
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.35.45.1": {
+        "source": 45,
+        "direction": "above",
+        "html": [
+          17
+        ],
+        "pdfium": [
+          17
+        ],
+        "block": 101,
+        "pages": [
+          19,
+          19
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.37.65.1": {
+        "source": 65,
+        "direction": "above",
+        "html": [
+          16,
+          17
+        ],
+        "pdfium": [
+          16,
+          17
+        ],
+        "block": 141,
+        "pages": [
+          22,
+          22
+        ],
+        "tags": [
+          "first",
+          "external"
+        ]
+      },
+      "25.37.121.1": {
+        "source": 121,
+        "direction": "above",
+        "html": [
+          20
+        ],
+        "pdfium": [
+          20
+        ],
+        "block": 238,
+        "pages": [
+          41,
+          41
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "25.37.121.2": {
+        "source": 121,
+        "direction": "above",
+        "html": [
+          27
+        ],
+        "pdfium": [
+          27
+        ],
+        "block": 238,
+        "pages": [
+          41,
+          41
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "25.37.123.1": {
+        "source": 123,
+        "direction": "above",
+        "html": [
+          26,
+          27
+        ],
+        "pdfium": [
+          26,
+          27
+        ],
+        "block": 244,
+        "pages": [
+          43,
+          43
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "25.38.22.1": {
+        "source": 22,
+        "direction": "above",
+        "html": [
+          19
+        ],
+        "pdfium": [
+          19
+        ],
+        "block": 41,
+        "pages": [
+          10,
+          10
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.38.106.1": {
+        "source": 106,
+        "direction": "above",
+        "html": [
+          39,
+          40
+        ],
+        "pdfium": [
+          39,
+          40
+        ],
+        "block": 180,
+        "pages": [
+          37,
+          37
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "label"
+        ]
+      },
+      "25.38.158.1": {
+        "source": 158,
+        "direction": "above",
+        "html": [
+          71,
+          72
+        ],
+        "pdfium": [
+          71,
+          72
+        ],
+        "block": 252,
+        "pages": [
+          53,
+          53
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "25.39.20.1": {
+        "source": 20,
+        "direction": "above",
+        "html": [
+          3
+        ],
+        "pdfium": [
+          3
+        ],
+        "block": 40,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.39.60.1": {
+        "source": 60,
+        "direction": "below",
+        "html": [
+          70,
+          99
+        ],
+        "pdfium": [
+          70,
+          99
+        ],
+        "block": 109,
+        "pages": [
+          21,
+          21
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "25.39.62.1": {
+        "source": 62,
+        "direction": "above",
+        "html": [
+          23
+        ],
+        "pdfium": [
+          23
+        ],
+        "block": 112,
+        "pages": [
+          21,
+          21
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "25.39.65.1": {
+        "source": 65,
+        "direction": "above",
+        "html": [
+          16
+        ],
+        "pdfium": [
+          16
+        ],
+        "block": 115,
+        "pages": [
+          22,
+          22
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "25.39.124.1": {
+        "source": 124,
+        "direction": "above",
+        "html": [
+          93,
+          95
+        ],
+        "pdfium": [
+          93,
+          95
+        ],
+        "block": 217,
+        "pages": [
+          39,
+          39
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "25.40.16.1": {
+        "source": 16,
+        "direction": "below",
+        "html": [
+          54
+        ],
+        "pdfium": [
+          54
+        ],
+        "block": 23,
+        "pages": [
+          6,
+          6
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.40.130.1": {
+        "source": 130,
+        "direction": "above",
+        "html": [
+          28,
+          30,
+          108
+        ],
+        "pdfium": [
+          28,
+          30,
+          108
+        ],
+        "block": 209,
+        "pages": [
+          38,
+          38
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "25.41.64.1": {
+        "source": 64,
+        "direction": "above",
+        "html": [
+          35
+        ],
+        "pdfium": [
+          35
+        ],
+        "block": 176,
+        "pages": [
+          25,
+          25
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.42.81.1": {
+        "source": 81,
+        "direction": "above",
+        "html": [
+          75
+        ],
+        "pdfium": [
+          75
+        ],
+        "block": 145,
+        "pages": [
+          28,
+          28
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.43.10.1": {
+        "source": 10,
+        "direction": "above",
+        "html": [
+          8
+        ],
+        "pdfium": [
+          8
+        ],
+        "block": 23,
+        "pages": [
+          5,
+          5
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.44.14.1": {
+        "source": 14,
+        "direction": "below",
+        "html": [
+          17
+        ],
+        "pdfium": [
+          17
+        ],
+        "block": 34,
+        "pages": [
+          7,
+          7
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.45.20.1": {
+        "source": 20,
+        "direction": "above",
+        "html": [
+          8
+        ],
+        "pdfium": [
+          8
+        ],
+        "block": 54,
+        "pages": [
+          9,
+          9
+        ],
+        "tags": [
+          "first",
+          "external"
+        ]
+      },
+      "25.46.46.1": {
+        "source": 46,
+        "direction": "above",
+        "html": [
+          12
+        ],
+        "pdfium": [
+          12
+        ],
+        "block": 93,
+        "pages": [
+          18,
+          18
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.47.18.1": {
+        "source": 18,
+        "direction": "below",
+        "html": [
+          22,
+          23
+        ],
+        "pdfium": [
+          22,
+          23
+        ],
+        "block": 26,
+        "pages": [
+          7,
+          7
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.47.129.1": {
+        "source": 129,
+        "direction": "above",
+        "html": [
+          35,
+          39
+        ],
+        "pdfium": [
+          35,
+          39
+        ],
+        "block": 190,
+        "pages": [
+          35,
+          35
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "25.48.34.1": {
+        "source": 34,
+        "direction": "below",
+        "html": [
+          41,
+          43
+        ],
+        "pdfium": [
+          41,
+          43
+        ],
+        "block": 49,
+        "pages": [
+          11,
+          11
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "25.49.15.1": {
+        "source": 15,
+        "direction": "above",
+        "html": [
+          1
+        ],
+        "pdfium": [
+          1
+        ],
+        "block": 52,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.1.8.1": {
+        "source": 8,
+        "direction": "above",
+        "html": [
+          6
+        ],
+        "pdfium": [
+          6
+        ],
+        "block": 38,
+        "pages": [
+          7,
+          7
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.2.31.1": {
+        "source": 31,
+        "direction": "below",
+        "html": [
+          71,
+          80
+        ],
+        "pdfium": [
+          71,
+          80
+        ],
+        "block": 61,
+        "pages": [
+          10,
+          10
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.2.168.1": {
+        "source": 168,
+        "direction": "above",
+        "html": [
+          87
+        ],
+        "pdfium": [
+          87
+        ],
+        "block": 311,
+        "pages": [
+          56,
+          56
+        ],
+        "tags": [
+          "insertion"
+        ]
+      },
+      "26.3.20.1": {
+        "source": 20,
+        "direction": "below",
+        "html": [
+          25,
+          67
+        ],
+        "pdfium": [
+          25,
+          67
+        ],
+        "block": 35,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first",
+          "forward"
+        ]
+      },
+      "26.3.23.1": {
+        "source": 23,
+        "direction": "below",
+        "html": [
+          68,
+          96
+        ],
+        "pdfium": [
+          68,
+          96
+        ],
+        "block": 38,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "forward"
+        ]
+      },
+      "26.4.22.1": {
+        "source": 22,
+        "direction": "above",
+        "html": [
+          56
+        ],
+        "pdfium": [
+          56
+        ],
+        "block": 87,
+        "pages": [
+          12,
+          12
+        ],
+        "tags": [
+          "first",
+          "external",
+          "flag"
+        ]
+      },
+      "26.4.35.1": {
+        "source": 35,
+        "direction": "below",
+        "html": [
+          38,
+          43
+        ],
+        "pdfium": [
+          38,
+          43
+        ],
+        "block": 102,
+        "pages": [
+          15,
+          15
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "direction"
+        ]
+      },
+      "26.5.34.1": {
+        "source": 34,
+        "direction": "above",
+        "html": [
+          32,
+          33
+        ],
+        "pdfium": [
+          32,
+          33
+        ],
+        "block": 60,
+        "pages": [
+          12,
+          12
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.5.148.1": {
+        "source": 148,
+        "direction": "above",
+        "html": [
+          86,
+          89
+        ],
+        "pdfium": [
+          86,
+          89
+        ],
+        "block": 228,
+        "pages": [
+          40,
+          40
+        ],
+        "tags": [
+          "edition_space"
+        ]
+      },
+      "26.6.20.1": {
+        "source": 20,
+        "direction": "above",
+        "html": [
+          13
+        ],
+        "pdfium": [
+          13
+        ],
+        "block": 51,
+        "pages": [
+          9,
+          9
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.6.110.1": {
+        "source": 110,
+        "direction": "above",
+        "html": [
+          53,
+          56
+        ],
+        "pdfium": [
+          53,
+          56
+        ],
+        "block": 181,
+        "pages": [
+          34,
+          34
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "26.6.118.1": {
+        "source": 118,
+        "direction": "below",
+        "html": [
+          119,
+          123
+        ],
+        "pdfium": [
+          119,
+          123
+        ],
+        "block": 190,
+        "pages": [
+          36,
+          36
+        ],
+        "tags": [
+          "forward",
+          "edition_space"
+        ]
+      },
+      "26.6.118.2": {
+        "source": 118,
+        "direction": "below",
+        "html": [
+          124,
+          128
+        ],
+        "pdfium": [
+          124,
+          128
+        ],
+        "block": 190,
+        "pages": [
+          36,
+          36
+        ],
+        "tags": [
+          "forward"
+        ]
+      },
+      "26.6.235.1": {
+        "source": 235,
+        "direction": "above",
+        "html": [
+          126
+        ],
+        "pdfium": [
+          126
+        ],
+        "block": 380,
+        "pages": [
+          69,
+          69
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "26.7.11.1": {
+        "source": 11,
+        "direction": "above",
+        "html": [
+          6
+        ],
+        "pdfium": [
+          6
+        ],
+        "block": 29,
+        "pages": [
+          6,
+          6
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.8.17.1": {
+        "source": 17,
+        "direction": "above",
+        "html": [
+          1
+        ],
+        "pdfium": [
+          1
+        ],
+        "block": 40,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.8.47.1": {
+        "source": 47,
+        "direction": "above",
+        "html": [
+          33
+        ],
+        "pdfium": [
+          33
+        ],
+        "block": 115,
+        "pages": [
+          20,
+          20
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "26.8.103.1": {
+        "source": 103,
+        "direction": "above",
+        "html": [
+          35,
+          36,
+          40,
+          44,
+          53,
+          55
+        ],
+        "pdfium": [
+          35,
+          36,
+          40,
+          44,
+          53,
+          55
+        ],
+        "block": 215,
+        "pages": [
+          36,
+          36
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "26.8.108.1": {
+        "source": 108,
+        "direction": "above",
+        "html": [
+          22,
+          24
+        ],
+        "pdfium": [
+          22,
+          24
+        ],
+        "block": 220,
+        "pages": [
+          37,
+          37
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "26.8.136.1": {
+        "source": 136,
+        "direction": "above",
+        "html": [
+          82
+        ],
+        "pdfium": [
+          82
+        ],
+        "block": 250,
+        "pages": [
+          45,
+          45
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "26.9.64.1": {
+        "source": 64,
+        "direction": "above",
+        "html": [
+          47
+        ],
+        "pdfium": [
+          47
+        ],
+        "block": 146,
+        "pages": [
+          23,
+          23
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.10.64.1": {
+        "source": 64,
+        "direction": "above",
+        "html": [
+          51
+        ],
+        "pdfium": [
+          51
+        ],
+        "block": 129,
+        "pages": [
+          18,
+          18
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.10.88.2": {
+        "source": 88,
+        "direction": "above",
+        "html": [
+          29,
+          32
+        ],
+        "pdfium": [
+          29,
+          32
+        ],
+        "block": 163,
+        "pages": [
+          25,
+          25
+        ],
+        "tags": [
+          "edition_space"
+        ]
+      },
+      "26.13.49.1": {
+        "source": 49,
+        "direction": "below",
+        "html": [
+          74,
+          77
+        ],
+        "pdfium": [
+          74,
+          77
+        ],
+        "block": 87,
+        "pages": [
+          17,
+          17
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.13.79.1": {
+        "source": 79,
+        "direction": "below",
+        "html": [
+          79,
+          85
+        ],
+        "pdfium": [
+          79,
+          85
+        ],
+        "block": 133,
+        "pages": [
+          28,
+          28
+        ],
+        "tags": [
+          "equal",
+          "flag"
+        ]
+      },
+      "26.13.90.1": {
+        "source": 90,
+        "direction": "below",
+        "html": [
+          116
+        ],
+        "pdfium": [
+          117
+        ],
+        "block": 148,
+        "pages": [
+          31,
+          31
+        ],
+        "tags": [
+          "edition"
+        ]
+      },
+      "26.13.108.1": {
+        "source": 108,
+        "direction": "below",
+        "html": [
+          116
+        ],
+        "pdfium": [
+          117
+        ],
+        "block": 172,
+        "pages": [
+          35,
+          35
+        ],
+        "tags": [
+          "edition"
+        ]
+      },
+      "26.13.120.1": {
+        "source": 120,
+        "direction": "above",
+        "html": [
+          116
+        ],
+        "pdfium": [
+          117
+        ],
+        "block": 189,
+        "pages": [
+          39,
+          39
+        ],
+        "tags": [
+          "edition"
+        ]
+      },
+      "26.14.26.1": {
+        "source": 26,
+        "direction": "above",
+        "html": [
+          24
+        ],
+        "pdfium": [
+          24
+        ],
+        "block": 50,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.15.24.1": {
+        "source": 24,
+        "direction": "below",
+        "html": [
+          57
+        ],
+        "pdfium": [
+          57
+        ],
+        "block": 29,
+        "pages": [
+          9,
+          9
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.15.69.1": {
+        "source": 69,
+        "direction": "below",
+        "html": [
+          107
+        ],
+        "pdfium": [
+          107
+        ],
+        "block": 96,
+        "pages": [
+          21,
+          21
+        ],
+        "tags": [
+          "forward"
+        ]
+      },
+      "26.15.72.1": {
+        "source": 72,
+        "direction": "above",
+        "html": [
+          41,
+          49
+        ],
+        "pdfium": [
+          41,
+          49
+        ],
+        "block": 107,
+        "pages": [
+          22,
+          22
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "label"
+        ]
+      },
+      "26.15.72.2": {
+        "source": 72,
+        "direction": "above",
+        "html": [
+          54,
+          57
+        ],
+        "pdfium": [
+          54,
+          57
+        ],
+        "block": 107,
+        "pages": [
+          22,
+          22
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "label"
+        ]
+      },
+      "26.15.78.2": {
+        "source": 78,
+        "direction": "above",
+        "html": [
+          65,
+          67
+        ],
+        "pdfium": [
+          65,
+          67
+        ],
+        "block": 117,
+        "pages": [
+          24,
+          24
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "26.15.93.1": {
+        "source": 93,
+        "direction": "above",
+        "html": [
+          46,
+          48
+        ],
+        "pdfium": [
+          46,
+          48
+        ],
+        "block": 142,
+        "pages": [
+          30,
+          30
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "26.15.155.1": {
+        "source": 155,
+        "direction": "above",
+        "html": [
+          62
+        ],
+        "pdfium": [
+          62
+        ],
+        "block": 283,
+        "pages": [
+          51,
+          51
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "26.15.195.1": {
+        "source": 195,
+        "direction": "above",
+        "html": [
+          166,
+          175
+        ],
+        "pdfium": [
+          166,
+          175
+        ],
+        "block": 345,
+        "pages": [
+          63,
+          63
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "26.15.197.1": {
+        "source": 197,
+        "direction": "above",
+        "html": [
+          86
+        ],
+        "pdfium": [
+          86
+        ],
+        "block": 347,
+        "pages": [
+          64,
+          64
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "26.16.7.1": {
+        "source": 7,
+        "direction": "below",
+        "html": [
+          152,
+          156
+        ],
+        "pdfium": [
+          152,
+          156
+        ],
+        "block": 21,
+        "pages": [
+          5,
+          5
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.16.85.1": {
+        "source": 85,
+        "direction": "below",
+        "html": [
+          170,
+          172
+        ],
+        "pdfium": [
+          170,
+          172
+        ],
+        "block": 127,
+        "pages": [
+          31,
+          31
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "26.16.85.2": {
+        "source": 85,
+        "direction": "below",
+        "html": [
+          142,
+          164,
+          167,
+          171,
+          176
+        ],
+        "pdfium": [
+          142,
+          164,
+          167,
+          171,
+          176
+        ],
+        "block": 127,
+        "pages": [
+          31,
+          31
+        ],
+        "tags": [
+          "edition_space"
+        ]
+      },
+      "26.16.158.1": {
+        "source": 158,
+        "direction": "above",
+        "html": [
+          145
+        ],
+        "pdfium": [
+          145
+        ],
+        "block": 227,
+        "pages": [
+          56,
+          56
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "label"
+        ]
+      },
+      "26.16.178.1": {
+        "source": 178,
+        "direction": "above",
+        "html": [
+          79
+        ],
+        "pdfium": [
+          79
+        ],
+        "block": 247,
+        "pages": [
+          62,
+          62
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "26.17.71.1": {
+        "source": 71,
+        "direction": "above",
+        "html": [
+          30
+        ],
+        "pdfium": [
+          30
+        ],
+        "block": 135,
+        "pages": [
+          23,
+          23
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.18.29.1": {
+        "source": 29,
+        "direction": "below",
+        "html": [
+          47,
+          48
+        ],
+        "pdfium": [
+          47,
+          48
+        ],
+        "block": 98,
+        "pages": [
+          14,
+          14
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.18.51.1": {
+        "source": 51,
+        "direction": "below",
+        "html": [
+          52
+        ],
+        "pdfium": [
+          52
+        ],
+        "block": 124,
+        "pages": [
+          19,
+          19
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "26.19.12.1": {
+        "source": 12,
+        "direction": "above",
+        "html": [
+          6
+        ],
+        "pdfium": [
+          6
+        ],
+        "block": 27,
+        "pages": [
+          6,
+          6
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.20.17.1": {
+        "source": 17,
+        "direction": "above",
+        "html": [
+          13
+        ],
+        "pdfium": [
+          13
+        ],
+        "block": 50,
+        "pages": [
+          9,
+          9
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.21.57.1": {
+        "source": 57,
+        "direction": "above",
+        "html": [
+          45
+        ],
+        "pdfium": [
+          45
+        ],
+        "block": 104,
+        "pages": [
+          19,
+          19
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.22.15.1": {
+        "source": 15,
+        "direction": "below",
+        "html": [
+          39
+        ],
+        "pdfium": [
+          39
+        ],
+        "block": 48,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.23.4.1": {
+        "source": 4,
+        "direction": "below",
+        "html": [
+          20
+        ],
+        "pdfium": [
+          20
+        ],
+        "block": 8,
+        "pages": [
+          3,
+          3
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.24.36.1": {
+        "source": 36,
+        "direction": "below",
+        "html": [
+          80,
+          103
+        ],
+        "pdfium": [
+          80,
+          103
+        ],
+        "block": 56,
+        "pages": [
+          12,
+          12
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.25.62.1": {
+        "source": 62,
+        "direction": "above",
+        "html": [
+          16
+        ],
+        "pdfium": [
+          16
+        ],
+        "block": 135,
+        "pages": [
+          20,
+          20
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.25.130.1": {
+        "source": 130,
+        "direction": "above",
+        "html": [
+          101,
+          106
+        ],
+        "pdfium": [
+          101,
+          106
+        ],
+        "block": 291,
+        "pages": [
+          51,
+          51
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "26.25.281.1": {
+        "source": 281,
+        "direction": "below",
+        "html": [
+          286,
+          290
+        ],
+        "pdfium": [
+          286,
+          290
+        ],
+        "block": 532,
+        "pages": [
+          91,
+          91
+        ],
+        "tags": [
+          "edition_space"
+        ]
+      },
+      "26.25.319.1": {
+        "source": 319,
+        "direction": "above",
+        "html": [
+          288,
+          290
+        ],
+        "pdfium": [
+          288,
+          290
+        ],
+        "block": 583,
+        "pages": [
+          101,
+          101
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "label"
+        ]
+      },
+      "26.26.24.1": {
+        "source": 24,
+        "direction": "above",
+        "html": [
+          3
+        ],
+        "pdfium": [
+          3
+        ],
+        "block": 54,
+        "pages": [
+          9,
+          9
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.27.130.1": {
+        "source": 130,
+        "direction": "above",
+        "html": [
+          43
+        ],
+        "pdfium": [
+          43
+        ],
+        "block": 184,
+        "pages": [
+          32,
+          32
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.27.192.1": {
+        "source": 192,
+        "direction": "above",
+        "html": [
+          167
+        ],
+        "pdfium": [
+          167
+        ],
+        "block": 304,
+        "pages": [
+          50,
+          50
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "26.27.192.2": {
+        "source": 192,
+        "direction": "above",
+        "html": [
+          206,
+          212
+        ],
+        "pdfium": [
+          206,
+          212
+        ],
+        "block": 304,
+        "pages": [
+          51,
+          51
+        ],
+        "tags": [
+          "external",
+          "flag",
+          "gaps"
+        ],
+        "breaks": [
+          "label"
+        ]
+      },
+      "26.27.219.3": {
+        "source": 219,
+        "direction": "above",
+        "html": [
+          43,
+          44
+        ],
+        "pdfium": [
+          43,
+          44
+        ],
+        "block": 350,
+        "pages": [
+          58,
+          58
+        ],
+        "tags": [
+          "reader_space"
+        ]
+      },
+      "26.28.51.1": {
+        "source": 51,
+        "direction": "above",
+        "html": [
+          28,
+          44
+        ],
+        "pdfium": [
+          28,
+          44
+        ],
+        "block": 144,
+        "pages": [
+          24,
+          24
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.29.43.1": {
+        "source": 43,
+        "direction": "above",
+        "html": [
+          42
+        ],
+        "pdfium": [
+          42
+        ],
+        "block": 91,
+        "pages": [
+          13,
+          13
+        ],
+        "tags": [
+          "first",
+          "insertion"
+        ]
+      },
+      "26.30.63.1": {
+        "source": 63,
+        "direction": "above",
+        "html": [
+          51
+        ],
+        "pdfium": [
+          51
+        ],
+        "block": 108,
+        "pages": [
+          23,
+          23
+        ],
+        "tags": [
+          "first",
+          "external"
+        ]
+      },
+      "26.31.15.1": {
+        "source": 15,
+        "direction": "above",
+        "html": [
+          9
+        ],
+        "pdfium": [
+          9
+        ],
+        "block": 30,
+        "pages": [
+          7,
+          7
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.32.4.1": {
+        "source": 4,
+        "direction": "below",
+        "html": [
+          85
+        ],
+        "pdfium": [
+          85
+        ],
+        "block": 13,
+        "pages": [
+          4,
+          4
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.32.128.1": {
+        "source": 128,
+        "direction": "above",
+        "html": [
+          35
+        ],
+        "pdfium": [
+          35
+        ],
+        "block": 206,
+        "pages": [
+          36,
+          36
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "26.34.3.1": {
+        "source": 3,
+        "direction": "below",
+        "html": [
+          4,
+          7
+        ],
+        "pdfium": [
+          4,
+          7
+        ],
+        "block": 6,
+        "pages": [
+          4,
+          4
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.34.64.1": {
+        "source": 64,
+        "direction": "above",
+        "html": [
+          69
+        ],
+        "pdfium": [
+          69
+        ],
+        "block": 177,
+        "pages": [
+          30,
+          30
+        ],
+        "tags": [
+          "external",
+          "flag"
+        ]
+      },
+      "26.35.82.1": {
+        "source": 82,
+        "direction": "above",
+        "html": [
+          45,
+          49
+        ],
+        "pdfium": [
+          45,
+          49
+        ],
+        "block": 146,
+        "pages": [
+          26,
+          26
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.36.25.1": {
+        "source": 25,
+        "direction": "above",
+        "html": [
+          2
+        ],
+        "pdfium": [
+          2
+        ],
+        "block": 34,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.37.21.1": {
+        "source": 21,
+        "direction": "above",
+        "html": [
+          2
+        ],
+        "pdfium": [
+          2
+        ],
+        "block": 40,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.37.21.2": {
+        "source": 21,
+        "direction": "above",
+        "html": [
+          1,
+          2
+        ],
+        "pdfium": [
+          1,
+          2
+        ],
+        "block": 40,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "26.37.22.1": {
+        "source": 22,
+        "direction": "above",
+        "html": [
+          1
+        ],
+        "pdfium": [
+          1
+        ],
+        "block": 42,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "26.37.22.2": {
+        "source": 22,
+        "direction": "above",
+        "html": [
+          1,
+          2,
+          3
+        ],
+        "pdfium": [
+          1,
+          2,
+          3
+        ],
+        "block": 42,
+        "pages": [
+          8,
+          8
+        ],
+        "tags": [
+          "external"
+        ]
+      },
+      "26.37.87.1": {
+        "source": 87,
+        "direction": "below",
+        "html": [
+          132,
+          142
+        ],
+        "pdfium": [
+          132,
+          142
+        ],
+        "block": 171,
+        "pages": [
+          28,
+          28
+        ],
+        "tags": [
+          "gaps"
+        ],
+        "breaks": [
+          "digits"
+        ]
+      },
+      "26.37.152.1": {
+        "source": 152,
+        "direction": "above",
+        "html": [
+          117,
+          124
+        ],
+        "pdfium": [
+          117,
+          124
+        ],
+        "block": 249,
+        "pages": [
+          46,
+          46
+        ],
+        "tags": [
+          "edition_space"
+        ]
+      },
+      "26.38.39.1": {
+        "source": 39,
+        "direction": "above",
+        "html": [
+          2
+        ],
+        "pdfium": [
+          2
+        ],
+        "block": 54,
+        "pages": [
+          12,
+          12
+        ],
+        "tags": [
+          "first"
+        ]
+      },
+      "26.38.81.1": {
+        "source": 81,
+        "direction": "above",
+        "html": [
+          70,
+          73
+        ],
+        "pdfium": [
+          70,
+          73
+        ],
+        "block": 124,
+        "pages": [
+          25,
+          25
+        ],
+        "tags": [
+          "edition_space",
+          "reader_space"
+        ]
+      }
+    },
+    "reverse": {
+      "25.3.69.1": {
+        "source": 69,
+        "direction": "above",
+        "html": [
+          41,
+          42
+        ],
+        "pdfium": [
+          41,
+          42
+        ],
+        "block": 119,
+        "pages": [
+          23,
+          23
+        ],
+        "tags": [
+          "reverse"
+        ]
+      },
+      "25.15.71.1": {
+        "source": 71,
+        "direction": "above",
+        "html": [
+          55
+        ],
+        "pdfium": [
+          55
+        ],
+        "block": 108,
+        "pages": [
+          25,
+          25
+        ],
+        "tags": [
+          "reverse"
+        ]
+      },
+      "25.30.197.1": {
+        "source": 197,
+        "direction": "above",
+        "html": [
+          191,
+          192
+        ],
+        "pdfium": [
+          191,
+          192
+        ],
+        "block": 302,
+        "pages": [
+          57,
+          57
+        ],
+        "tags": [
+          "reverse"
+        ]
+      },
+      "25.47.60.1": {
+        "source": 60,
+        "direction": "above",
+        "html": [
+          38,
+          39
+        ],
+        "pdfium": [
+          38,
+          39
+        ],
+        "block": 91,
+        "pages": [
+          19,
+          19
+        ],
+        "tags": [
+          "reverse"
+        ]
+      },
+      "25.47.163.1": {
+        "source": 163,
+        "direction": "above",
+        "html": [
+          35,
+          39
+        ],
+        "pdfium": [
+          35,
+          39
+        ],
+        "block": 249,
+        "pages": [
+          45,
+          46
+        ],
+        "tags": [
+          "reverse",
+          "edition_space"
+        ]
+      },
+      "25.49.87.1": {
+        "source": 87,
+        "direction": "above",
+        "html": [
+          2
+        ],
+        "pdfium": [
+          2
+        ],
+        "block": 152,
+        "pages": [
+          30,
+          30
+        ],
+        "tags": [
+          "reverse"
+        ]
+      },
+      "26.13.25.1": {
+        "source": 25,
+        "direction": "below",
+        "html": [
+          116
+        ],
+        "pdfium": [
+          117
+        ],
+        "block": 56,
+        "pages": [
+          11,
+          11
+        ],
+        "tags": [
+          "reverse",
+          "edition"
+        ]
+      },
+      "26.13.74.1": {
+        "source": 74,
+        "direction": "above",
+        "html": [
+          28
+        ],
+        "pdfium": [
+          28
+        ],
+        "block": 125,
+        "pages": [
+          26,
+          26
+        ],
+        "tags": [
+          "reverse"
+        ]
+      },
+      "26.16.52.1": {
+        "source": 52,
+        "direction": "below",
+        "html": [
+          126
+        ],
+        "pdfium": [
+          126
+        ],
+        "block": 72,
+        "pages": [
+          19,
+          19
+        ],
+        "tags": [
+          "reverse"
+        ]
+      },
+      "26.16.161.1": {
+        "source": 161,
+        "direction": "above",
+        "html": [
+          152,
+          156
+        ],
+        "pdfium": [
+          152,
+          156
+        ],
+        "block": 230,
+        "pages": [
+          57,
+          57
+        ],
+        "tags": [
+          "reverse"
+        ]
+      },
+      "26.25.131.1": {
+        "source": 131,
+        "direction": "above",
+        "html": [
+          72,
+          78
+        ],
+        "pdfium": [
+          72,
+          78
+        ],
+        "block": 292,
+        "pages": [
+          51,
+          51
+        ],
+        "tags": [
+          "reverse",
+          "reader_space"
+        ]
+      },
+      "26.37.29.1": {
+        "source": 29,
+        "direction": "below",
+        "html": [
+          33,
+          45
+        ],
+        "pdfium": [
+          33,
+          45
+        ],
+        "block": 50,
+        "pages": [
+          10,
+          10
+        ],
+        "tags": [
+          "reverse",
+          "reader_space"
+        ]
+      },
+      "26.37.103.1": {
+        "source": 103,
+        "direction": "above",
+        "html": [
+          51
+        ],
+        "pdfium": [
+          51
+        ],
+        "block": 190,
+        "pages": [
+          32,
+          32
+        ],
+        "tags": [
+          "reverse"
+        ]
+      },
+      "26.37.155.1": {
+        "source": 155,
+        "direction": "above",
+        "html": [
+          51,
+          103
+        ],
+        "pdfium": [
+          51,
+          103
+        ],
+        "block": 253,
+        "pages": [
+          47,
+          47
+        ],
+        "tags": [
+          "reverse"
+        ]
+      }
+    }
+  },
+  "tails": [
+    {
+      "span": "24.5.44",
+      "ordinal": 1,
+      "block": 85,
+      "page": 19,
+      "type": "issue"
+    },
+    {
+      "span": "24.7.36",
+      "ordinal": 1,
+      "block": 82,
+      "page": 16,
+      "type": "section"
+    },
+    {
+      "span": "24.7.36",
+      "ordinal": 2,
+      "block": 85,
+      "page": 17,
+      "type": "section"
+    },
+    {
+      "span": "24.7.36",
+      "ordinal": 3,
+      "block": 89,
+      "page": 17,
+      "type": "section"
+    },
+    {
+      "span": "24.7.44",
+      "ordinal": 1,
+      "block": 116,
+      "page": 21,
+      "type": "section"
+    },
+    {
+      "span": "24.9.6",
+      "ordinal": 1,
+      "block": 25,
+      "page": 6,
+      "type": "form_point"
+    },
+    {
+      "span": "24.10.30",
+      "ordinal": 1,
+      "block": 111,
+      "page": 18,
+      "type": "form_point"
+    },
+    {
+      "span": "24.16.34",
+      "ordinal": 1,
+      "block": 82,
+      "page": 15,
+      "type": "section"
+    },
+    {
+      "span": "24.16.37",
+      "ordinal": 1,
+      "block": 90,
+      "page": 16,
+      "type": "section"
+    },
+    {
+      "span": "24.16.37",
+      "ordinal": 2,
+      "block": 92,
+      "page": 16,
+      "type": "section"
+    },
+    {
+      "span": "24.16.37",
+      "ordinal": 3,
+      "block": 93,
+      "page": 16,
+      "type": "section"
+    },
+    {
+      "span": "24.16.101",
+      "ordinal": 1,
+      "block": 216,
+      "page": 40,
+      "type": "issue"
+    },
+    {
+      "span": "24.19.185",
+      "ordinal": 1,
+      "block": 320,
+      "page": 56,
+      "type": "issue"
+    },
+    {
+      "span": "24.22.61",
+      "ordinal": 1,
+      "block": 128,
+      "page": 29,
+      "type": "section"
+    },
+    {
+      "span": "24.22.61",
+      "ordinal": 2,
+      "block": 128,
+      "page": 29,
+      "type": "section"
+    },
+    {
+      "span": "24.22.62",
+      "ordinal": 1,
+      "block": 132,
+      "page": 29,
+      "type": "section"
+    },
+    {
+      "span": "24.22.116",
+      "ordinal": 1,
+      "block": 217,
+      "page": 46,
+      "type": "section"
+    },
+    {
+      "span": "24.24.100",
+      "ordinal": 1,
+      "block": 250,
+      "page": 37,
+      "type": "year"
+    },
+    {
+      "span": "25.1.36",
+      "ordinal": 1,
+      "block": 49,
+      "page": 11,
+      "type": "section"
+    },
+    {
+      "span": "25.1.95",
+      "ordinal": 1,
+      "block": 120,
+      "page": 27,
+      "type": "section"
+    },
+    {
+      "span": "25.6.57",
+      "ordinal": 1,
+      "block": 117,
+      "page": 19,
+      "type": "section"
+    },
+    {
+      "span": "25.9.30",
+      "ordinal": 1,
+      "block": 70,
+      "page": 11,
+      "type": "section"
+    },
+    {
+      "span": "25.9.34",
+      "ordinal": 1,
+      "block": 80,
+      "page": 12,
+      "type": "section"
+    },
+    {
+      "span": "25.9.34",
+      "ordinal": 2,
+      "block": 81,
+      "page": 12,
+      "type": "section"
+    },
+    {
+      "span": "25.13.25",
+      "ordinal": 1,
+      "block": 69,
+      "page": 10,
+      "type": "section"
+    },
+    {
+      "span": "25.21.214",
+      "ordinal": 1,
+      "block": 376,
+      "page": 62,
+      "type": "section"
+    },
+    {
+      "span": "25.30.78",
+      "ordinal": 1,
+      "block": 133,
+      "page": 22,
+      "type": "section"
+    },
+    {
+      "span": "25.30.119",
+      "ordinal": 1,
+      "block": 194,
+      "page": 31,
+      "type": "section"
+    },
+    {
+      "span": "25.30.119",
+      "ordinal": 2,
+      "block": 195,
+      "page": 31,
+      "type": "section"
+    },
+    {
+      "span": "25.30.119",
+      "ordinal": 3,
+      "block": 196,
+      "page": 31,
+      "type": "section"
+    },
+    {
+      "span": "25.30.119",
+      "ordinal": 4,
+      "block": 197,
+      "page": 32,
+      "type": "section"
+    },
+    {
+      "span": "25.30.119",
+      "ordinal": 5,
+      "block": 198,
+      "page": 32,
+      "type": "section"
+    },
+    {
+      "span": "25.30.119",
+      "ordinal": 6,
+      "block": 199,
+      "page": 32,
+      "type": "section"
+    },
+    {
+      "span": "25.30.119",
+      "ordinal": 7,
+      "block": 200,
+      "page": 32,
+      "type": "section"
+    },
+    {
+      "span": "25.30.119",
+      "ordinal": 8,
+      "block": 201,
+      "page": 32,
+      "type": "section"
+    },
+    {
+      "span": "25.30.119",
+      "ordinal": 9,
+      "block": 202,
+      "page": 32,
+      "type": "section"
+    },
+    {
+      "span": "25.30.130",
+      "ordinal": 1,
+      "block": 216,
+      "page": 36,
+      "type": "section"
+    },
+    {
+      "span": "25.30.141",
+      "ordinal": 1,
+      "block": 228,
+      "page": 40,
+      "type": "section"
+    },
+    {
+      "span": "25.34.157",
+      "ordinal": 1,
+      "block": 296,
+      "page": 49,
+      "type": "section"
+    },
+    {
+      "span": "25.34.157",
+      "ordinal": 2,
+      "block": 297,
+      "page": 49,
+      "type": "section"
+    },
+    {
+      "span": "25.34.157",
+      "ordinal": 3,
+      "block": 301,
+      "page": 49,
+      "type": "section"
+    },
+    {
+      "span": "25.34.157",
+      "ordinal": 4,
+      "block": 303,
+      "page": 49,
+      "type": "section"
+    },
+    {
+      "span": "25.34.157",
+      "ordinal": 5,
+      "block": 305,
+      "page": 50,
+      "type": "section"
+    },
+    {
+      "span": "25.34.157",
+      "ordinal": 6,
+      "block": 308,
+      "page": 50,
+      "type": "section"
+    },
+    {
+      "span": "25.34.157",
+      "ordinal": 7,
+      "block": 329,
+      "page": 51,
+      "type": "section"
+    },
+    {
+      "span": "25.35.43",
+      "ordinal": 1,
+      "block": 99,
+      "page": 18,
+      "type": "issue"
+    },
+    {
+      "span": "26.9.24",
+      "ordinal": 1,
+      "block": 39,
+      "page": 9,
+      "type": "section"
+    },
+    {
+      "span": "26.9.28",
+      "ordinal": 1,
+      "block": 52,
+      "page": 10,
+      "type": "section"
+    },
+    {
+      "span": "26.13.49",
+      "ordinal": 1,
+      "block": 87,
+      "page": 17,
+      "type": "section"
+    },
+    {
+      "span": "26.13.123",
+      "ordinal": 1,
+      "block": 199,
+      "page": 41,
+      "type": "section"
+    },
+    {
+      "span": "26.16.41",
+      "ordinal": 1,
+      "block": 60,
+      "page": 16,
+      "type": "section"
+    },
+    {
+      "span": "26.16.50",
+      "ordinal": 1,
+      "block": 69,
+      "page": 19,
+      "type": "section"
+    },
+    {
+      "span": "26.16.53",
+      "ordinal": 1,
+      "block": 79,
+      "page": 21,
+      "type": "section"
+    },
+    {
+      "span": "26.16.53",
+      "ordinal": 2,
+      "block": 79,
+      "page": 21,
+      "type": "section"
+    },
+    {
+      "span": "26.16.53",
+      "ordinal": 3,
+      "block": 80,
+      "page": 21,
+      "type": "section"
+    },
+    {
+      "span": "26.18.6",
+      "ordinal": 1,
+      "block": 17,
+      "page": 4,
+      "type": "section"
+    },
+    {
+      "span": "26.22.96",
+      "ordinal": 1,
+      "block": 181,
+      "page": 33,
+      "type": "section"
+    },
+    {
+      "span": "26.29.25",
+      "ordinal": 1,
+      "block": 37,
+      "page": 6,
+      "type": "section"
+    },
+    {
+      "span": "26.29.76",
+      "ordinal": 1,
+      "block": 147,
+      "page": 21,
+      "type": "section"
+    },
+    {
+      "span": "26.34.41",
+      "ordinal": 1,
+      "block": 88,
+      "page": 18,
+      "type": "section"
+    },
+    {
+      "span": "26.34.46",
+      "ordinal": 1,
+      "block": 103,
+      "page": 21,
+      "type": "section"
+    },
+    {
+      "span": "26.36.83",
+      "ordinal": 1,
+      "block": 125,
+      "page": 23,
+      "type": "bracketed_label"
+    },
+    {
+      "span": "26.38.32",
+      "ordinal": 1,
+      "block": 45,
+      "page": 9,
+      "type": "section"
+    },
+    {
+      "span": "26.38.76",
+      "ordinal": 1,
+      "block": 118,
+      "page": 24,
+      "type": "section"
+    },
+    {
+      "span": "26.38.77",
+      "ordinal": 1,
+      "block": 119,
+      "page": 25,
+      "type": "section"
+    }
+  ]
+}

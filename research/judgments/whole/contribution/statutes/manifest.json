@@ -1,0 +1,107 @@
+{
+  "1.pdf": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T16:07:46+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1963/47/pdfs/ukpga_19630047_en.pdf"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1963/47/pdfs/ukpga_19630047_en.pdf",
+    "file": "1.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T16:07:46+00:00",
+    "sha256": "5a7f92762a720e233a43b9d89b7e99cb111f7233db6f53b644aaa5876b0c6188",
+    "url": "https://www.legislation.gov.uk/ukpga/1963/47/pdfs/ukpga_19630047_en.pdf"
+  },
+  "2.pdf": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T16:07:53+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1978/47/pdfs/ukpga_19780047_en.pdf"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1978/47/pdfs/ukpga_19780047_en.pdf",
+    "file": "2.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T16:07:53+00:00",
+    "sha256": "0a98c92485425f5a431fc6d44642d8e08bf340698b4e383c4e8192b676095d6f",
+    "url": "https://www.legislation.gov.uk/ukpga/1978/47/pdfs/ukpga_19780047_en.pdf"
+  },
+  "3.pdf": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T16:07:59+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1980/58/pdfs/ukpga_19800058_en.pdf"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1980/58/pdfs/ukpga_19800058_en.pdf",
+    "file": "3.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T16:07:59+00:00",
+    "sha256": "65946b75d44453c5c8bc7409f06e89648e67b1759162f13d827b493fb2088ccb",
+    "url": "https://www.legislation.gov.uk/ukpga/1980/58/pdfs/ukpga_19800058_en.pdf"
+  },
+  "4.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T16:08:06+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/10"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1980/58/section/10",
+    "file": "4.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T16:08:06+00:00",
+    "sha256": "1564f6a8ea12380063443c7899974e3a650061f73c712c520b6a0a8a43e53437",
+    "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/10"
+  },
+  "5.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T16:08:12+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1978/47/section/1"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1978/47/section/1",
+    "file": "5.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T16:08:12+00:00",
+    "sha256": "c0bf2ff9ab625e9a14f7e9d76f686264929e49663a4cec7d9df682e71a2c15a9",
+    "url": "https://www.legislation.gov.uk/ukpga/1978/47/section/1"
+  },
+  "6.pdf": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T16:23:59+00:00",
+        "url": "https://assets.publishing.service.gov.uk/media/5a7cddefed915d71e1e4e1db/0181.pdf"
+      }
+    ],
+    "effective": "https://assets.publishing.service.gov.uk/media/5a7cddefed915d71e1e4e1db/0181.pdf",
+    "file": "6.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T16:23:59+00:00",
+    "sha256": "a148b5370983934bf6d9187b34eb67cc6ee69ddb79c1bae632a273808ee8f3ef",
+    "url": "https://assets.publishing.service.gov.uk/media/5a7cddefed915d71e1e4e1db/0181.pdf"
+  },
+  "7.pdf": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T16:46:39+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1975/54/pdfs/ukpga_19750054_en.pdf"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1975/54/pdfs/ukpga_19750054_en.pdf",
+    "file": "7.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T16:46:39+00:00",
+    "sha256": "790399224fe9e651a0b12a1397a7a502564f3123c3184ba80eddad316480c13c",
+    "url": "https://www.legislation.gov.uk/ukpga/1975/54/pdfs/ukpga_19750054_en.pdf"
+  }
+}

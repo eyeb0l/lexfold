@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro %}
+{% block main %}
+{{ intro('Search Lexfold', 'Search the report, case histories, proposals, draft clauses, instruments, defined terms and source records. Results stay on this device.') }}
+<form class="full-search" action="search.html" method="get" role="search" data-search-form hidden>
+  <div class="search-controls">
+    <label class="search-box">{{ icon('search',22) }}<input name="q" type="search" aria-label="Search all research" placeholder="Try a case, Act or question" autocomplete="off"></label>
+    <label class="kind-control"><span class="sr">Search within</span><select name="kind">
+      <option value="">All collections</option>
+      {% for kind in kinds %}<option value="{{ kind }}">{{ kind }}</option>{% endfor %}
+    </select></label>
+    <button type="reset">Clear</button>
+  </div>
+  <p class="search-status" role="status"></p>
+  <div class="results"></div>
+  <button type="button" class="button more-results" hidden>Show more results</button>
+</form>
+<div id="directory">
+  <h2>Browse by collection</h2>
+  <ul>{% for key, label in sections %}<li><a href="{{ key }}.html">{{ label }}</a></li>{% endfor %}</ul>
+</div>
+{% endblock %}

@@ -1,0 +1,310 @@
+{
+  "sources": {
+    "made": "uksi/2024/320/made",
+    "before": "uksi/2024/320/2025-03-19",
+    "first": "uksi/2025/383/made",
+    "amended": "uksi/2024/320/2025-04-15",
+    "second": "uksi/2026/249/made",
+    "december": "uksi/2024/320/2026-12-01"
+  },
+  "dates": {
+    "made": {
+      "made": "2024-03-05",
+      "commencement": "2024-04-01"
+    },
+    "first": {
+      "made": "2025-03-24",
+      "commencement": "2025-04-15",
+      "claims_made_from": "2025-04-15"
+    },
+    "second": {
+      "made": "2026-03-09",
+      "commencement": "2026-04-01",
+      "claims_made_from": "2026-04-06"
+    }
+  },
+  "first_claim_examples": {
+    "2025-03-20": "before",
+    "2025-04-14": "before",
+    "2025-04-15": "amended",
+    "2026-03-31": "amended",
+    "2026-04-01": "amended",
+    "2026-04-05": "amended",
+    "2026-04-06": "december",
+    "2026-12-01": "december"
+  },
+  "schedule_title": "Additional information to be provided in relation to creative claims",
+  "caption": "Table 1 – Required information relating to all creative claims under Parts 14A to 15E of the Corporation Tax Act 2009.",
+  "regulation_2_1": "A claim under Parts 14A-15E of the Corporation Tax Act 2009 is invalid unless the information specified in Table 1 of the Schedule (Required information relating to all creative sector relief claims) is provided to an officer of Revenue and Customs not later than the date on which the claim is made or amended by the company in accordance with paragraph 83W of Schedule 18 of the Finance Act 1998;",
+  "snapshots": {
+    "made": {
+      "table_path": "ScheduleBody/P1[@id='schedule-paragraph-2']/P1para/Tabular[1]",
+      "topic_sizes": {
+        "The company": 11,
+        "Agent(s) or tax adviser(s)": 7,
+        "Details of claim(s)": 2,
+        "Complete for every individual production": 19,
+        "Per relief type – cultural and existing Audio-visual reliefs": 6,
+        "Per relief type – for each strand of Audio-visual Expenditure Credit separately and Video Games Expenditure Credit": 4,
+        "At company level for claims including the Audio-visual Expenditure Credit and/or Video Games Expenditure Credit": 11
+      },
+      "production_h": {
+        "h": "for expenditure credits, Film Tax Relief, High-End Television Tax Relief, Children’s Television Tax Relief and Video Games Tax Relief.",
+        "h.i": "British Film Institute certificate reference number,",
+        "h.ii": "British Film Institute certificate(s), and",
+        "h.iii": "reason why the production name does not match the name on the certificate, where applicable."
+      }
+    },
+    "before": {
+      "table_path": "ScheduleBody/Tabular[1]",
+      "topic_sizes": {
+        "The company": 11,
+        "Agent(s) or tax adviser(s)": 7,
+        "Details of claim(s)": 2,
+        "Complete for every individual production": 19,
+        "Per relief type – cultural and existing Audio-visual reliefs": 6,
+        "Per relief type – for each strand of Audio-visual Expenditure Credit separately and Video Games Expenditure Credit": 4,
+        "At company level for claims including the Audio-visual Expenditure Credit and/or Video Games Expenditure Credit": 11
+      },
+      "production_h": {
+        "h": "for expenditure credits, Film Tax Relief, High-End Television Tax Relief, Children’s Television Tax Relief and Video Games Tax Relief.",
+        "h.i": "British Film Institute certificate reference number,",
+        "h.ii": "British Film Institute certificate(s), and",
+        "h.iii": "reason why the production name does not match the name on the certificate, where applicable."
+      }
+    },
+    "amended": {
+      "table_path": "ScheduleBody/P/Tabular[1]",
+      "topic_sizes": {
+        "The company": 11,
+        "Agent(s) or tax adviser(s)": 7,
+        "Details of claim(s)": 1,
+        "Complete for every individual production": 36,
+        "Claims for additional credit for visual effects under section 1179EC Corporation Tax Act 2009": 7,
+        "At company level for claims including the Audio-visual Expenditure Credit and/or Video Games Expenditure Credit": 11
+      },
+      "production_h": {
+        "h": "for films, television programmes and video games:",
+        "h.i": "British Film Institute certificate reference number,",
+        "h.ii": "British Film Institute certificate(s),"
+      }
+    },
+    "december": {
+      "table_path": "ScheduleBody/P/Tabular[1]",
+      "topic_sizes": {
+        "The company": 11,
+        "Agent(s) or tax adviser(s)": 7,
+        "Details of claim(s)": 10,
+        "Complete for every individual production": 36,
+        "Claims for additional credit for visual effects under section 1179EC Corporation Tax Act 2009": 7
+      },
+      "production_h": {
+        "h": "for films, television programmes and video games:",
+        "h.i": "British Film Institute certificate reference number,",
+        "h.ii": "British Film Institute certificate(s),"
+      }
+    }
+  },
+  "non_literal_alignments_in_2025": [
+    {
+      "provision": "4(d) and (e)",
+      "original": "Part 15E of the Corporation Tax Act 2009 for Museums and Galleries Exhibition Tax Relief.",
+      "both_instructions": "Part 15E of the Corporation Tax Act 2009 for Museums and Galleries Exhibition Tax Relief; and; and",
+      "revised": "Part 15E of the Corporation Tax Act 2009 for Museums and Galleries Exhibition Tax Relief; and"
+    },
+    {
+      "provision": "6(3)(e)(ii)",
+      "original": "whether a touring rate is being claimed.",
+      "literal_append": "whether a touring rate is being claimed., and",
+      "revised": "whether a touring rate is being claimed, and"
+    },
+    {
+      "provision": "6(3)(f)(i)",
+      "original": "expenditure credits, Film Tax Relief, High-End Television Tax Relief, Children’s Television Tax Relief and Video Games Tax Relief.",
+      "quoted": "expenditure credits, Film Tax Relief, High-End Television Tax Relief, Children’s Television Relief and Video Games Tax Relief.",
+      "literal_matches": 0,
+      "revised": "for films, television programmes and video games:"
+    },
+    {
+      "provision": "6(5)(a)",
+      "original": "Per relief type – cultural and existing Audio-visual reliefs",
+      "quoted": "Per relief type - cultural and existing Audio-visual reliefs",
+      "literal_matches": 0,
+      "revised": null
+    },
+    {
+      "provision": "6(5)(b)",
+      "original": "Per relief type – for each strand of Audio-visual Expenditure Credit separately and Video Games Expenditure Credit",
+      "quoted": "Per relief type - for each strand of Audio-visual Expenditure Credit separately and Video Games Expenditure Credit",
+      "literal_matches": 0,
+      "revised": null
+    }
+  ],
+  "original_table": {
+    "The company": {
+      "a": "accounting period start and end date,",
+      "b": "registered name,",
+      "c": "unique taxpayer reference number,",
+      "d": "VAT registration number (if registered for VAT),",
+      "e": "employer’s PAYE reference, within the meaning of regulation 2(1) of the Income Tax (Pay as you Earn) Regulations 2003 where applicable",
+      "f": "foreign Entertainers Unit reference number where applicable, and",
+      "g": "details of responsible officer:",
+      "g.i": "full name,",
+      "g.ii": "telephone number,",
+      "g.iii": "e-mail address, and",
+      "g.iv": "role in company"
+    },
+    "Agent(s) or tax adviser(s)": {
+      "a": "name (or, if the agent or adviser is a registered company, its registered name),",
+      "b": "office address,",
+      "c": "additional information required when the form is completed by the agent;",
+      "c.i": "full name,",
+      "c.ii": "telephone number,",
+      "c.iii": "e-mail address; and",
+      "c.iv": "third party authorisation form or other letter of authority in cases in which this has not already been provided to HM Revenue and Customs."
+    },
+    "Details of claim(s)": {
+      "a": "type or types of relief claimed, and",
+      "b": "number of productions claimed per relief type."
+    },
+    "Complete for every individual production": {
+      "a": "name of production,",
+      "b": "start date of pre-production,",
+      "c": "date of abandonment if applicable,",
+      "d": "full relief and/or credit computation expenditure breakdown.",
+      "e": "for Theatrical productions:",
+      "e.i": "date of first paid public performance,",
+      "e.ii": "whether a touring rate is being claimed,",
+      "e.iii": "touring information, to include the number, date(s) and location(s) of performance(s).",
+      "f": "for Orchestral productions:",
+      "f.i": "date of opening night,",
+      "f.ii": "whether a concert series election has been made and if so, the date of the election.",
+      "g": "for Museums and Galleries Exhibitions:",
+      "g.i": "date of opening day,",
+      "g.ii": "confirmation of whether the claimant is the primary or secondary production company, and",
+      "g.iii": "whether a touring rate is being claimed.",
+      "h": "for expenditure credits, Film Tax Relief, High-End Television Tax Relief, Children’s Television Tax Relief and Video Games Tax Relief.",
+      "h.i": "British Film Institute certificate reference number,",
+      "h.ii": "British Film Institute certificate(s), and",
+      "h.iii": "reason why the production name does not match the name on the certificate, where applicable."
+    },
+    "Per relief type – cultural and existing Audio-visual reliefs": {
+      "a": "core expenditure for the period,",
+      "b": "UK or EEA core expenditure for the period,",
+      "c": "total expenditure for the period,",
+      "d": "qualifying expenditure for the period",
+      "e": "amount of loss surrendered for the period,",
+      "f": "amount of tax credit claimed."
+    },
+    "Per relief type – for each strand of Audio-visual Expenditure Credit separately and Video Games Expenditure Credit": {
+      "a": "core expenditure for the period,",
+      "b": "UK core expenditure for the period,",
+      "c": "total expenditure for the period; and",
+      "d": "qualifying expenditure for the period."
+    },
+    "At company level for claims including the Audio-visual Expenditure Credit and/or Video Games Expenditure Credit": {
+      "a": "total combined Audio-Visual Expenditure Credit and Video Games Expenditure Credit credits for the period;",
+      "b": "amount of Step 2 brought forward credit in the previous period under section 1179CD(3) Corporation Tax Act 2009 and surrendered Audio-Visual Expenditure Credit and/or Video Games Expenditure Credit received from a company in the same group under Step 4 of section 1179CC, section 1179CD(2) or (5) of the Corporation Tax Act 2009 and used to discharge Corporation Tax liabilities,",
+      "c": "Steps to be followed;",
+      "c.i": "Step 1: Amount of credit used to discharge Corporation Tax liabilities,",
+      "c.ii": "Step 2: Amount withheld (if any),",
+      "c.iii": "Step 3: Amount used to discharge corporation tax liability of another accounting period,",
+      "c.iv": "Step 4: Credit surrendered to group member,",
+      "c.v": "Step 5: Amount used to discharge any other company liabilities,",
+      "c.vi": "Step 6: Credit payable.",
+      "d": "Amount withheld at Step 2 and surrendered to other group companies,",
+      "e": "Expenditure credit redemption calculation."
+    }
+  },
+  "changes_from_previous_version": {
+    "first": {
+      "regulations": {
+        "2.4.a": "“connected party expenditure” means the amount of total qualifying expenditure which represents a payment made to a person who is connected with the company within the meaning of section 1316 of the Corporation Tax Act 2009;",
+        "2.4.b": "“total qualifying expenditure” has the same meaning as “relevant global expenditure” in Step 1 of section 1179CA, Part 14A of the Corporation Tax Act 2009 in relation to Audio-Visual Expenditure Credit and Video Games Expenditure Credit, section 1217JA, Part 15C of the Corporation Tax Act 2009 for Theatre Tax Relief, section 1217RF, Part 15D of the Corporation Tax Act 2009 for Orchestra Tax Relief and section 1218ZCG, Part 15E of the Corporation Tax Act 2009 for Museums and Galleries Exhibition Tax Relief; and",
+        "1A": "Expressions used in these Regulations, unless otherwise provided, have the same meaning as in Parts 14A to 15E of the Corporation Tax Act 2009.",
+        "2.4.aa": "“tax adviser” means a person appointed to give advice about the tax affairs of another person (whether appointed directly by that person or by another tax adviser of that person);",
+        "2.4.c": "“visual effects vendor” means any person who provides relevant visual effects work to the company."
+      },
+      "schedule": {
+        "2": "A claim under Part 14A, 15C, 15D or 15E of the Corporation Tax Act 2009 which includes “connected party expenditure” must, in addition to the information specified in Table 1 (required information relating to all creative claims under Parts 14A to 15E of the Corporation Tax Act 2009), also include the information specified in Table 2 (required information relating to connected party transactions)."
+      },
+      "table": {
+        "Details of claim(s)": {
+          "b": null
+        },
+        "Complete for every individual production": {
+          "d": "full relief and/or credit computation and expenditure breakdown.",
+          "e.i": "date of first public performance,",
+          "f": "for Orchestral concerts and concert series:",
+          "f.i": "date of first public performance,",
+          "g.ii": "confirmation of whether the claimant is the primary or secondary production company,",
+          "g.iii": "whether a touring rate is being claimed, and",
+          "h": "for films, television programmes and video games:",
+          "h.ii": "British Film Institute certificate(s),",
+          "h.iii": null,
+          "ba": "confirmation whether a production is in progress, has been completed or has been abandoned,",
+          "g.iv": "touring information, to include the number, date(s) and location(s) of venue(s),",
+          "i": "for productions subject to a claim under Part 14A of the Corporation Tax Act 2009:",
+          "i.i": "relevant global expenditure for all accounting periods up to and including the accounting period to which the claim relates,",
+          "i.ii": "relevant global expenditure for the accounting period to which the claim relates,",
+          "i.iii": "where the relevant global expenditure in sub-paragraph (i) includes UK expenditure, the amount of that expenditure,",
+          "i.iv": "whether an amount of expenditure credit has been claimed, or an additional deduction has been made, for any previous accounting periods, and if so, the amount of qualifying expenditure to date in the accounting period for which the company was last entitled, and claimed an expenditure credit, or made an additional deduction, and",
+          "i.v": "total expenditure credit claimed for the accounting period to which the claim relates, including any additional credit for relevant visual effects expenditure.",
+          "j": "for productions subject to a claim under Parts 15 to 15E of the Corporation Tax Act 2009:",
+          "j.i": "core expenditure for all accounting periods up to and including the accounting period to which the claim relates,",
+          "j.ii": "core expenditure for the accounting period to which the claim relates,",
+          "j.iii": "where core expenditure in sub-paragraph (i) was incurred on goods or services that were used or consumed in the UK and the claim for relief relates to that expenditure, the amount of that expenditure,",
+          "j.iv": "where core expenditure in sub-paragraph (i) was incurred on goods or services that were provided from within the United Kingdom and/or the European Economic Area and the claim for relief relates to that expenditure, the amount of that expenditure,",
+          "j.v": "whether an additional deduction has been claimed in a previous accounting period or periods, and, if so, the value of the additional deduction(s) previously claimed,",
+          "j.vi": "the amount of surrenderable loss surrendered for the accounting period to which the claim relates, and",
+          "j.vii": "the amount of film tax credit, television tax credit, video game tax credit, theatre tax credit, orchestra tax credit, or museums and galleries exhibition tax credit claimed for the accounting period to which the claim relates.",
+          "k": "for Certified low-budget films:",
+          "k.i": "the amount of relevant production expenditure that is excluded from the claim by section 1179DR(2)(a) of the Corporation Tax Act 2009."
+        },
+        "Per relief type – cultural and existing Audio-visual reliefs": null,
+        "Per relief type – for each strand of Audio-visual Expenditure Credit separately and Video Games Expenditure Credit": null,
+        "Claims for additional credit for visual effects under section 1179EC Corporation Tax Act 2009": {
+          "a": "total additional credit for relevant visual effects expenditure claimed,",
+          "b": "calculation showing how the number in paragraph (a) was reached,",
+          "c": "number of visual effects vendors engaged by the company to provide the relevant visual effects work,",
+          "d": "name and company reference number of each visual effects vendor engaged by the company to provide the relevant visual effects work,",
+          "e": "separate description of relevant visual effects expenditure incurred with respect to each visual effects vendor listed in paragraph (d),",
+          "f": "value of relevant visual effects expenditure incurred with respect to each visual effects vendor listed in paragraph (d), and",
+          "g": "number of individuals engaged by each visual effects vendor listed in paragraph (d) to provide relevant visual effects work."
+        }
+      }
+    },
+    "second": {
+      "regulations": {},
+      "schedule": {
+        "1.5": "information relating to individual productions where—",
+        "1.5.a": "for the purpose of a claim under Parts 14A to 15B of the Corporation Tax Act 2009, “production” has the same meaning as in section 1179AA of the Corporation Tax Act 2009, and",
+        "1.5.b": "for the purpose of a claim under Parts 15C to 15E of the Corporation Tax Act 2009—",
+        "1.5.b.i": "“production” means theatrical production, orchestral concert or exhibition, and",
+        "1.5.b.ii": "“the highest value productions” means—",
+        "1.5.b.ii.aa": "where a claim relates to 11 or more productions, the 10 productions within the claim for which the largest amounts of additional deduction are claimed, or",
+        "1.5.b.ii.bb": "where a claim relates to 10 or fewer productions, each of the productions."
+      },
+      "table": {
+        "Details of claim(s)": {
+          "aa": "for claims under Parts 14A to 15E, of the Corporation Tax Act 2009, whether the company:",
+          "aa.i": "has made any previous claims for relief under Parts 14A to 15E of the Corporation Tax Act 2009, in respect of any earlier accounting periods, and",
+          "aa.ii": "intends to make a claim for relief under Part 13 of the Corporation Tax Act 2009, in respect of the accounting period to which this claim relates,",
+          "ab": "for all claims under Parts 15C to 15E of the Corporation Tax Act 2009, the total number of productions included in the claim, and",
+          "ac": "for claims under Parts 15C to 15E of the Corporation Tax Act 2009, which relate to 11 or more productions, in respect of productions that are not the highest value productions:",
+          "ac.i": "the total amount of theatre tax credit, orchestra tax credit, or museums and galleries exhibition tax credit claimed at each rate,",
+          "ac.ii": "for Theatrical productions, touring information, to include the number, date(s), and location(s) of performance(s),",
+          "ac.iii": "for Orchestral concerts and concert series, whether a concert series election has been made in respect of any of these productions, and",
+          "ac.iv": "for Museums and Galleries Exhibitions, touring information, to include the date(s) of the tour, number of tours and location(s) of venue(s)."
+        },
+        "Complete for every individual production": {
+          "e": "for Theatrical productions, with respect to each of the highest value productions:",
+          "f": "for Orchestral concerts and concert series, with respect to each of the highest value productions:",
+          "g": "for Museums and Galleries Exhibitions, with respect to each of the highest value productions:",
+          "j": "for productions subject to a claim under Parts 15 to 15B, or each of the highest value productions subject to a claim under Parts 15C to 15E of the Corporation Tax Act 2009:"
+        },
+        "At company level for claims including the Audio-visual Expenditure Credit and/or Video Games Expenditure Credit": null
+      }
+    }
+  }
+}

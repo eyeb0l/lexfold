@@ -1,0 +1,112 @@
+[
+  {
+    "change": "Use the original £500 cash amount",
+    "from": "100000 ≤ assessed - deducted",
+    "to": "50000 ≤ assessed - deducted",
+    "caught_by": "Tax.restatement",
+    "witness": "Tax.source 200000 150000",
+    "before": "false",
+    "after": "true"
+  },
+  {
+    "change": "Keep the original one-quarter proportion",
+    "from": "assessed - deducted ∧\n          assessed ≤ 5 * (assessed - deducted)",
+    "to": "assessed - deducted ∧\n          assessed ≤ 4 * (assessed - deducted)",
+    "caught_by": "Tax.restatement",
+    "witness": "Tax.source 500000 400000",
+    "before": "true",
+    "after": "false"
+  },
+  {
+    "change": "Require more than £1,000",
+    "from": "100000 ≤ assessed - deducted",
+    "to": "100000 < assessed - deducted",
+    "caught_by": "Tax.deductionTest",
+    "witness": "Tax.source 100000 0",
+    "before": "true",
+    "after": "false"
+  },
+  {
+    "change": "Round one fifth down to a whole penny",
+    "from": "((assessed + 4) / 5)",
+    "to": "(assessed / 5)",
+    "caught_by": "Tax.restatement",
+    "witness": "Tax.draft 500001 400001",
+    "before": "false",
+    "after": "true"
+  },
+  {
+    "change": "Set Stage 13 to zero at equality",
+    "from": "if total > 5 * balance",
+    "to": "if total ≥ 5 * balance",
+    "caught_by": "Tax.stageComparison",
+    "specialise": "500000 400000",
+    "witness": "Tax.stage13 100000 500000",
+    "before": "true",
+    "after": "false"
+  },
+  {
+    "change": "Quietly replace the literal label with the formula",
+    "from": "if total = 5 * balance",
+    "to": "if total > 5 * balance",
+    "caught_by": "Tax.labelGap",
+    "witness": "Tax.worksheetLabel 100000 500000",
+    "before": "false",
+    "after": "true"
+  },
+  {
+    "change": "Omit one end of the waiting period",
+    "from": "receipt + 1 - request",
+    "to": "receipt - request",
+    "caught_by": "Repair.restatement",
+    "witness": "Repair.draft 30 3 5",
+    "before": "33",
+    "after": "32"
+  },
+  {
+    "change": "Take the earlier date",
+    "from": "max (receipt + 7)",
+    "to": "min (receipt + 7)",
+    "caught_by": "Repair.restatement",
+    "witness": "Repair.draft 30 3 5",
+    "before": "33",
+    "after": "12"
+  },
+  {
+    "change": "Count only six days after receipt",
+    "from": "max (receipt + 7)",
+    "to": "max (receipt + 6)",
+    "caught_by": "Repair.restatement",
+    "witness": "Repair.draft 30 29 32",
+    "before": "39",
+    "after": "38"
+  },
+  {
+    "change": "Give an open wait a fixed deadline",
+    "from": "| none => .pending",
+    "to": "| none => .deadline limit",
+    "caught_by": "Repair.pendingOnly",
+    "witness": "Repair.check 30 5 none",
+    "before": ".pending",
+    "after": ".deadline 30"
+  },
+  {
+    "change": "Exclude a same-day response",
+    "from": "if request ≤ t then",
+    "to": "if request < t then",
+    "caught_by": "Repair.completeOnly",
+    "specialise": "30 24 (some 24) 31",
+    "witness": "Repair.check 30 24 (some 24)",
+    "before": ".deadline 31",
+    "after": ".outside"
+  },
+  {
+    "change": "Accept a 31-day original period",
+    "from": "request ≤ limit ∧ limit ≤ 30",
+    "to": "request ≤ limit ∧ limit ≤ 31",
+    "caught_by": "Repair.pendingOnly",
+    "witness": "Repair.check 31 1 none",
+    "before": ".outside",
+    "after": ".pending"
+  }
+]

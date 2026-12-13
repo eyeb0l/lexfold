@@ -1,0 +1,344 @@
+{
+  "archive": {
+    "bodies": 304,
+    "by_initial_segment": {
+      "asc": {
+        "official": 10
+      },
+      "asp": {
+        "official": 71
+      },
+      "changes": {
+        "absent": 5
+      },
+      "nia": {
+        "deleted-/ni": 6
+      },
+      "ukcm": {
+        "absent": 2,
+        "official": 6
+      },
+      "ukla": {
+        "absent": 2
+      },
+      "ukpga": {
+        "absent": 36,
+        "official": 168
+      },
+      "uksi": {
+        "absent": 9
+      }
+    },
+    "by_route": {
+      "changes": {
+        "absent": 5
+      },
+      "dated": {
+        "official": 107
+      },
+      "enacted": {
+        "absent": 2,
+        "deleted-/ni": 6,
+        "official": 143
+      },
+      "enacted-welsh": {
+        "official": 5
+      },
+      "made": {
+        "absent": 4
+      },
+      "notes": {
+        "absent": 2
+      },
+      "plain": {
+        "absent": 31
+      },
+      "resources": {
+        "absent": 10
+      }
+    },
+    "canonical": {
+      "absent": 54,
+      "deleted-/ni": 6,
+      "official": 255
+    },
+    "canonical_once_per_route": {
+      "absent": 49,
+      "deleted-/ni": 6,
+      "official": 249
+    },
+    "captures": 315,
+    "chains": {
+      "0": 218,
+      "1": 75,
+      "2": 18,
+      "3": 4
+    },
+    "edition_in_canonical": {
+      "omitted": 261
+    },
+    "first_utc": "2026-12-13T03:38:49+00:00",
+    "last_utc": "2026-12-13T13:41:54+00:00",
+    "ni_paths": [
+      {
+        "canonical": "deleted-/ni",
+        "canonical_path": "/2025/1",
+        "chain_steps": 0,
+        "edition": "omitted",
+        "file": "annual/display/evidence/nia-2025-1-enacted.html.gz",
+        "group": "archive",
+        "host_extension": "a",
+        "observed": "2026-12-13T06:33:27+00:00",
+        "request": "/nia/2025/1/enacted",
+        "route": "enacted",
+        "route_key": "/nia/2025/1/enacted",
+        "series": "nia",
+        "sha256": "34bc9fa8bad664a7b8386caead83dd9a951ec8862dbeb3439b718d3aeb84f0f2",
+        "xml": "same-path"
+      },
+      {
+        "canonical": "deleted-/ni",
+        "canonical_path": "/2025/2",
+        "chain_steps": 0,
+        "edition": "omitted",
+        "file": "annual/display/evidence/nia-2025-2-enacted.html.gz",
+        "group": "archive",
+        "host_extension": "a",
+        "observed": "2026-12-13T06:33:33+00:00",
+        "request": "/nia/2025/2/enacted",
+        "route": "enacted",
+        "route_key": "/nia/2025/2/enacted",
+        "series": "nia",
+        "sha256": "69091eb3e60e50485c0a1afdf2427e896c42fdae945bb19b8e54802716847fb1",
+        "xml": "same-path"
+      },
+      {
+        "canonical": "deleted-/ni",
+        "canonical_path": "/2025/3",
+        "chain_steps": 0,
+        "edition": "omitted",
+        "file": "annual/display/evidence/nia-2025-3-enacted.html.gz",
+        "group": "archive",
+        "host_extension": "a",
+        "observed": "2026-12-13T06:33:40+00:00",
+        "request": "/nia/2025/3/enacted",
+        "route": "enacted",
+        "route_key": "/nia/2025/3/enacted",
+        "series": "nia",
+        "sha256": "80cf6f9907ede79effde72e76d218f6a6b73ff2a53aec0781cbcfbb0eea8b9cb",
+        "xml": "same-path"
+      },
+      {
+        "canonical": "deleted-/ni",
+        "canonical_path": "/2025/4",
+        "chain_steps": 0,
+        "edition": "omitted",
+        "file": "annual/display/evidence/nia-2025-4-enacted.html.gz",
+        "group": "archive",
+        "host_extension": "a",
+        "observed": "2026-12-13T06:33:53+00:00",
+        "request": "/nia/2025/4/enacted",
+        "route": "enacted",
+        "route_key": "/nia/2025/4/enacted",
+        "series": "nia",
+        "sha256": "e88ee812661f725cfedb2494e23f877efbfd86b8bfd00015c17fec991d313480",
+        "xml": "same-path"
+      },
+      {
+        "canonical": "deleted-/ni",
+        "canonical_path": "/2025/5",
+        "chain_steps": 0,
+        "edition": "omitted",
+        "file": "annual/display/evidence/nia-2025-5-enacted.html.gz",
+        "group": "archive",
+        "host_extension": "a",
+        "observed": "2026-12-13T06:33:58+00:00",
+        "request": "/nia/2025/5/enacted",
+        "route": "enacted",
+        "route_key": "/nia/2025/5/enacted",
+        "series": "nia",
+        "sha256": "738c5cbbcaa24e87865a57121b541a62d1183e90e9b4cc4e78611d353094a894",
+        "xml": "same-path"
+      },
+      {
+        "canonical": "deleted-/ni",
+        "canonical_path": "/2025/6",
+        "chain_steps": 0,
+        "edition": "omitted",
+        "file": "annual/display/evidence/nia-2025-6-enacted.html.gz",
+        "group": "archive",
+        "host_extension": "a",
+        "observed": "2026-12-13T06:34:04+00:00",
+        "request": "/nia/2025/6/enacted",
+        "route": "enacted",
+        "route_key": "/nia/2025/6/enacted",
+        "series": "nia",
+        "sha256": "7b66da8820e44037994eceeeab91d2065e636abd26d03b34076343dc5eb6d0a3",
+        "xml": "same-path"
+      }
+    ],
+    "repeats": {
+      "/ukpga/1973/26/section/33D/2025-01-01": {
+        "bodies": 1,
+        "captures": 2,
+        "observed": [
+          "2026-12-13T07:48:26+00:00",
+          "2026-12-13T07:48:36+00:00"
+        ]
+      },
+      "/ukpga/1988/50/section/25": {
+        "bodies": 1,
+        "captures": 2,
+        "observed": [
+          "2026-12-13T07:26:39+00:00",
+          "2026-12-13T07:26:49+00:00"
+        ]
+      },
+      "/ukpga/2002/40/section/126/2025-01-01": {
+        "bodies": 1,
+        "captures": 2,
+        "observed": [
+          "2026-12-13T13:15:55+00:00",
+          "2026-12-13T13:21:44+00:00"
+        ]
+      },
+      "/ukpga/2009/4/section/1179DJ": {
+        "bodies": 1,
+        "captures": 3,
+        "observed": [
+          "2026-12-13T07:20:21+00:00",
+          "2026-12-13T08:55:10+00:00",
+          "2026-12-13T08:56:16+00:00"
+        ]
+      },
+      "/ukpga/2009/4/section/1179FC": {
+        "bodies": 1,
+        "captures": 3,
+        "observed": [
+          "2026-12-13T07:20:27+00:00",
+          "2026-12-13T08:56:58+00:00",
+          "2026-12-13T08:57:14+00:00"
+        ]
+      },
+      "/ukpga/2025/18/section/124/enacted": {
+        "bodies": 1,
+        "captures": 2,
+        "observed": [
+          "2026-12-13T06:14:23+00:00",
+          "2026-12-13T08:12:58+00:00"
+        ]
+      },
+      "/ukpga/2025/8/section/27/enacted": {
+        "bodies": 1,
+        "captures": 4,
+        "observed": [
+          "2026-12-13T04:10:42+00:00",
+          "2026-12-13T07:20:16+00:00",
+          "2026-12-13T07:20:48+00:00",
+          "2026-12-13T07:20:59+00:00"
+        ]
+      }
+    },
+    "routes": 304,
+    "xml": {
+      "absent": 6,
+      "same-path": 299,
+      "without-resources": 10
+    }
+  },
+  "excluded_overlap": [
+    "verification/sameday/substitution/evidence/historical.html.gz",
+    "verification/twin/edition/section.html.gz",
+    "verification/twin/redirect/1.html.gz",
+    "verification/twin/redirect/2.html.gz"
+  ],
+  "nisr": {
+    "bodies": 2,
+    "by_initial_segment": {
+      "nisr": {
+        "deleted-/ni": 2
+      }
+    },
+    "by_route": {
+      "made": {
+        "deleted-/ni": 2
+      }
+    },
+    "canonical": {
+      "deleted-/ni": 2
+    },
+    "canonical_once_per_route": {
+      "deleted-/ni": 2
+    },
+    "captures": 2,
+    "chains": {
+      "1": 2
+    },
+    "edition_in_canonical": {
+      "omitted": 1,
+      "retained": 1
+    },
+    "first_utc": "2026-12-13T14:40:25+00:00",
+    "last_utc": "2026-12-13T14:40:31+00:00",
+    "ni_paths": [
+      {
+        "canonical": "deleted-/ni",
+        "canonical_path": "/2017/190",
+        "chain_steps": 1,
+        "edition": "omitted",
+        "file": "verification/pinpoints/reading/canonical/nisr/1.html.gz",
+        "group": "nisr",
+        "host_extension": "sr",
+        "observed": "2026-12-13T14:40:25+00:00",
+        "request": "/nisr/2017/190/made",
+        "route": "made",
+        "route_key": "/nisr/2017/190/made",
+        "series": "nisr",
+        "sha256": "01a8e1d85b98a596371f0eaef313b6e5c9e0605fdce838bbde7b9b7ef6885f79",
+        "xml": "same-path"
+      },
+      {
+        "canonical": "deleted-/ni",
+        "canonical_path": "/2022/132/made",
+        "chain_steps": 1,
+        "edition": "retained",
+        "file": "verification/pinpoints/reading/canonical/nisr/2.html.gz",
+        "group": "nisr",
+        "host_extension": "sr",
+        "observed": "2026-12-13T14:40:31+00:00",
+        "request": "/nisr/2022/132/made",
+        "route": "made",
+        "route_key": "/nisr/2022/132/made",
+        "series": "nisr",
+        "sha256": "d61758ff877e847fe070c44194bdd832b05496c520f072a5b2bd3bf67c44679b",
+        "xml": "same-path"
+      }
+    ],
+    "repeats": {},
+    "routes": 2,
+    "xml": {
+      "same-path": 2
+    }
+  },
+  "whole_2025_enacted": {
+    "asc": {
+      "official": 10
+    },
+    "asp": {
+      "official": 15
+    },
+    "nia": {
+      "deleted-/ni": 6
+    },
+    "ukcm": {
+      "official": 4
+    },
+    "ukla": {
+      "absent": 2
+    },
+    "ukpga": {
+      "official": 36
+    }
+  },
+  "whole_2025_instruments": 68
+}

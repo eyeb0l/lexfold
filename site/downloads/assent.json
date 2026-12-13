@@ -1,0 +1,688 @@
+{
+  "citation": "[2025] UKSC 10",
+  "html": {
+    "observed": "2026-12-13T02:03:06+00:00",
+    "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0062",
+    "http": 200,
+    "sha256": "261fa3c607533171cf2a12e2a0dbd0cb71f4d3b184e691b5a5bab2d62b6fa81c",
+    "file": "uksc-2023-0062.html"
+  },
+  "pdf": {
+    "url": "https://supremecourt.uk/uploads/uksc_2023_0062_judgment_a35adc34ac.pdf",
+    "http": 200,
+    "observed": "2026-12-13T02:13:23+00:00",
+    "file": "uksc-2023-0062.pdf",
+    "sha256": "0b43a400c1b2181aad764ba2a88af7bbaffdf14505b761208408d952caa08dce"
+  },
+  "sequence_sha256": "f5d29059c76783ebd727883ca8d9405cc52ab896150ebb57f249d5dea4561e19",
+  "characters": 236356,
+  "trial_numbers": {
+    "13": 2018,
+    "241": 2918,
+    "265": 2918,
+    "314": 2918
+  },
+  "pages": {
+    "bylines": {
+      "Lord Briggs": 3,
+      "Lord Leggatt": 32,
+      "Lord Burrows": 84,
+      "Lady Rose": 102
+    },
+    "paragraphs": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 4,
+      "6": 4,
+      "7": 4,
+      "8": 5,
+      "9": 5,
+      "10": 5,
+      "11": 5,
+      "12": 6,
+      "13": 6,
+      "14": 6,
+      "15": 7,
+      "16": 7,
+      "17": 8,
+      "18": 9,
+      "19": 9,
+      "20": 10,
+      "21": 10,
+      "22": 10,
+      "23": 11,
+      "24": 12,
+      "25": 13,
+      "26": 13,
+      "27": 14,
+      "28": 15,
+      "29": 15,
+      "30": 16,
+      "31": 16,
+      "32": 16,
+      "33": 17,
+      "34": 17,
+      "35": 17,
+      "36": 18,
+      "37": 18,
+      "38": 18,
+      "39": 19,
+      "40": 19,
+      "41": 20,
+      "42": 20,
+      "43": 20,
+      "44": 21,
+      "45": 21,
+      "46": 22,
+      "47": 23,
+      "48": 23,
+      "49": 24,
+      "50": 24,
+      "51": 24,
+      "52": 25,
+      "53": 25,
+      "54": 25,
+      "55": 25,
+      "56": 26,
+      "57": 26,
+      "58": 27,
+      "59": 27,
+      "60": 27,
+      "61": 28,
+      "62": 28,
+      "63": 28,
+      "64": 29,
+      "65": 29,
+      "66": 29,
+      "67": 29,
+      "68": 30,
+      "69": 30,
+      "70": 30,
+      "71": 30,
+      "72": 30,
+      "73": 31,
+      "74": 31,
+      "75": 31,
+      "76": 31,
+      "77": 32,
+      "78": 32,
+      "79": 32,
+      "80": 33,
+      "81": 33,
+      "82": 33,
+      "83": 33,
+      "84": 34,
+      "85": 34,
+      "86": 34,
+      "87": 35,
+      "88": 35,
+      "89": 35,
+      "90": 36,
+      "91": 36,
+      "92": 37,
+      "93": 37,
+      "94": 37,
+      "95": 38,
+      "96": 38,
+      "97": 39,
+      "98": 39,
+      "99": 39,
+      "100": 40,
+      "101": 41,
+      "102": 41,
+      "103": 41,
+      "104": 42,
+      "105": 42,
+      "106": 42,
+      "107": 43,
+      "108": 43,
+      "109": 43,
+      "110": 44,
+      "111": 44,
+      "112": 44,
+      "113": 44,
+      "114": 45,
+      "115": 45,
+      "116": 45,
+      "117": 46,
+      "118": 46,
+      "119": 46,
+      "120": 47,
+      "121": 47,
+      "122": 48,
+      "123": 48,
+      "124": 48,
+      "125": 48,
+      "126": 48,
+      "127": 49,
+      "128": 49,
+      "129": 49,
+      "130": 50,
+      "131": 50,
+      "132": 50,
+      "133": 51,
+      "134": 51,
+      "135": 51,
+      "136": 52,
+      "137": 52,
+      "138": 52,
+      "139": 53,
+      "140": 53,
+      "141": 54,
+      "142": 54,
+      "143": 54,
+      "144": 54,
+      "145": 55,
+      "146": 55,
+      "147": 55,
+      "148": 56,
+      "149": 56,
+      "150": 56,
+      "151": 56,
+      "152": 57,
+      "153": 57,
+      "154": 57,
+      "155": 58,
+      "156": 58,
+      "157": 58,
+      "158": 59,
+      "159": 59,
+      "160": 59,
+      "161": 59,
+      "162": 60,
+      "163": 60,
+      "164": 60,
+      "165": 60,
+      "166": 61,
+      "167": 61,
+      "168": 61,
+      "169": 62,
+      "170": 62,
+      "171": 62,
+      "172": 63,
+      "173": 63,
+      "174": 64,
+      "175": 64,
+      "176": 64,
+      "177": 65,
+      "178": 65,
+      "179": 65,
+      "180": 66,
+      "181": 66,
+      "182": 66,
+      "183": 67,
+      "184": 67,
+      "185": 67,
+      "186": 67,
+      "187": 68,
+      "188": 68,
+      "189": 68,
+      "190": 69,
+      "191": 69,
+      "192": 69,
+      "193": 70,
+      "194": 70,
+      "195": 70,
+      "196": 70,
+      "197": 71,
+      "198": 71,
+      "199": 71,
+      "200": 71,
+      "201": 72,
+      "202": 72,
+      "203": 72,
+      "204": 72,
+      "205": 72,
+      "206": 73,
+      "207": 73,
+      "208": 73,
+      "209": 74,
+      "210": 74,
+      "211": 74,
+      "212": 74,
+      "213": 75,
+      "214": 75,
+      "215": 75,
+      "216": 76,
+      "217": 76,
+      "218": 77,
+      "219": 77,
+      "220": 77,
+      "221": 78,
+      "222": 78,
+      "223": 78,
+      "224": 78,
+      "225": 79,
+      "226": 79,
+      "227": 80,
+      "228": 80,
+      "229": 80,
+      "230": 80,
+      "231": 81,
+      "232": 81,
+      "233": 81,
+      "234": 81,
+      "235": 82,
+      "236": 82,
+      "237": 82,
+      "238": 83,
+      "239": 84,
+      "240": 84,
+      "241": 85,
+      "242": 85,
+      "243": 86,
+      "244": 86,
+      "245": 86,
+      "246": 86,
+      "247": 87,
+      "248": 87,
+      "249": 87,
+      "250": 88,
+      "251": 88,
+      "252": 88,
+      "253": 89,
+      "254": 89,
+      "255": 89,
+      "256": 89,
+      "257": 90,
+      "258": 90,
+      "259": 90,
+      "260": 91,
+      "261": 91,
+      "262": 91,
+      "263": 92,
+      "264": 92,
+      "265": 93,
+      "266": 93,
+      "267": 93,
+      "268": 93,
+      "269": 93,
+      "270": 94,
+      "271": 94,
+      "272": 94,
+      "273": 95,
+      "274": 95,
+      "275": 95,
+      "276": 95,
+      "277": 95,
+      "278": 96,
+      "279": 96,
+      "280": 96,
+      "281": 96,
+      "282": 97,
+      "283": 97,
+      "284": 97,
+      "285": 97,
+      "286": 98,
+      "287": 98,
+      "288": 98,
+      "289": 99,
+      "290": 99,
+      "291": 99,
+      "292": 99,
+      "293": 100,
+      "294": 100,
+      "295": 100,
+      "296": 100,
+      "297": 101,
+      "298": 101,
+      "299": 101,
+      "300": 102,
+      "301": 102,
+      "302": 102,
+      "303": 102,
+      "304": 102,
+      "305": 103,
+      "306": 103,
+      "307": 104,
+      "308": 104,
+      "309": 104,
+      "310": 105,
+      "311": 105,
+      "312": 105,
+      "313": 106,
+      "314": 107,
+      "315": 107,
+      "316": 107,
+      "317": 108,
+      "318": 108,
+      "319": 108,
+      "320": 109,
+      "321": 109,
+      "322": 110,
+      "323": 110,
+      "324": 110,
+      "325": 110,
+      "326": 111,
+      "327": 111,
+      "328": 111,
+      "329": 112,
+      "330": 112,
+      "331": 112,
+      "332": 113,
+      "333": 113,
+      "334": 113,
+      "335": 113
+    },
+    "subdivisions": {
+      "238(i)": 83,
+      "238(ii)": 83,
+      "238(iii)": 83,
+      "238(iv)": 83,
+      "238(v)": 83,
+      "238(vi)": 84,
+      "238(vii)": 84,
+      "238(viii)": 84,
+      "238(ix)": 84
+    }
+  },
+  "writers": [
+    "Lord Briggs",
+    "Lord Leggatt",
+    "Lord Burrows",
+    "Lady Rose"
+  ],
+  "joiners": [
+    "Lord Reed",
+    "Lord Hodge",
+    "Lord Richards"
+  ],
+  "majority": 4,
+  "readings": 52,
+  "pins": 184,
+  "distinct_paragraphs": 116,
+  "support": {
+    "order": {
+      "writers": {
+        "yes": 4
+      },
+      "panel": {
+        "yes": 7
+      }
+    },
+    "departure": {
+      "writers": {
+        "yes": 4
+      },
+      "panel": {
+        "yes": 7
+      }
+    },
+    "duty": {
+      "writers": {
+        "yes": 1,
+        "no": 2,
+        "reserved": 1
+      },
+      "panel": {
+        "yes": 4,
+        "no": 2,
+        "reserved": 1
+      }
+    },
+    "remedial-effect": {
+      "writers": {
+        "yes": 3,
+        "reserved": 1
+      },
+      "panel": {
+        "yes": 6,
+        "reserved": 1
+      }
+    },
+    "connection": {
+      "writers": {
+        "yes": 4
+      },
+      "panel": {
+        "yes": 7
+      }
+    },
+    "causal-role": {
+      "writers": {
+        "yes": 3,
+        "qualified": 1
+      },
+      "panel": {
+        "yes": 6,
+        "qualified": 1
+      }
+    },
+    "but-for": {
+      "writers": {
+        "yes": 1,
+        "no": 1,
+        "qualified": 2
+      },
+      "panel": {
+        "yes": 1,
+        "no": 4,
+        "qualified": 2
+      }
+    },
+    "consent": {
+      "writers": {
+        "yes": 4
+      },
+      "panel": {
+        "yes": 7
+      }
+    },
+    "profit-share": {
+      "writers": {
+        "yes": 2,
+        "inferred": 2
+      },
+      "panel": {
+        "yes": 2,
+        "inferred": 5
+      }
+    },
+    "murad": {
+      "writers": {
+        "yes": 1,
+        "silent": 3
+      },
+      "panel": {
+        "yes": 1,
+        "silent": 6
+      }
+    },
+    "allowance": {
+      "writers": {
+        "yes": 3,
+        "silent": 1
+      },
+      "panel": {
+        "yes": 6,
+        "silent": 1
+      }
+    },
+    "rate": {
+      "writers": {
+        "no": 3,
+        "silent": 1
+      },
+      "panel": {
+        "no": 6,
+        "silent": 1
+      }
+    },
+    "directors": {
+      "writers": {
+        "no": 2,
+        "silent": 2
+      },
+      "panel": {
+        "no": 2,
+        "silent": 5
+      }
+    }
+  },
+  "known_joins": {
+    "0": {
+      "enforcement": 1,
+      "remedy": 7,
+      "neither": 19
+    },
+    "1": {
+      "enforcement": 1,
+      "remedy": 1,
+      "neither": 7
+    },
+    "2": {
+      "enforcement": 1,
+      "remedy": 0,
+      "neither": 2
+    },
+    "3": {
+      "enforcement": 1,
+      "remedy": 0,
+      "neither": 0
+    }
+  },
+  "misread_condition": {
+    "no": 6,
+    "reserved": 1
+  },
+  "with_inference": {
+    "yes": 7
+  },
+  "profit_share": [
+    {
+      "infer_from": [],
+      "support": 2
+    },
+    {
+      "infer_from": [
+        "Lady Rose"
+      ],
+      "support": 3
+    },
+    {
+      "infer_from": [
+        "Lord Briggs"
+      ],
+      "support": 6
+    },
+    {
+      "infer_from": [
+        "Lord Briggs",
+        "Lady Rose"
+      ],
+      "support": 7
+    }
+  ],
+  "contradicted_if_all_yes": [
+    "duty",
+    "but-for",
+    "rate",
+    "directors"
+  ],
+  "unsupported_unanimity": [
+    "duty",
+    "remedial-effect",
+    "causal-role",
+    "but-for",
+    "profit-share",
+    "murad",
+    "allowance",
+    "rate",
+    "directors"
+  ],
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "claims": [
+      {
+        "name": "guaranteed",
+        "line": 51,
+        "claim": "Exactly when every completion gives a strict majority."
+      },
+      {
+        "name": "possible",
+        "line": 62,
+        "claim": "Exactly when some completion gives a strict majority."
+      },
+      {
+        "name": "exhaustive",
+        "line": 111,
+        "claim": "Every assignment to the three seats appears once."
+      },
+      {
+        "name": "distribution",
+        "line": 120,
+        "claim": "Of 27 assignments, 1 favours enforcement, 7 favour a remedy and 19 give neither."
+      },
+      {
+        "name": "identification",
+        "line": 124,
+        "claim": "Enforcement has a majority only in the recorded assignment, and does then."
+      },
+      {
+        "name": "insufficient",
+        "line": 131,
+        "claim": "The order and four writers’ preferences alone cannot classify every assignment."
+      },
+      {
+        "name": "each_join_matters",
+        "line": 139,
+        "claim": "Every remaining completion favours enforcement exactly when all three joins are known."
+      },
+      {
+        "name": "reported",
+        "line": 149,
+        "claim": "Selected panel counts follow from the entered opinions and agreements."
+      },
+      {
+        "name": "reversal",
+        "line": 161,
+        "claim": "Reading paragraph 48 as adopting the alternative reverses the preference."
+      },
+      {
+        "name": "profit_share",
+        "line": 170,
+        "claim": "Counting applications inferred from more general statements takes two to seven."
+      },
+      {
+        "name": "decisive_application",
+        "line": 182,
+        "claim": "Only the inference from Briggs determines whether that support reaches four."
+      }
+    ],
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "controls": [
+      "Reverse Briggs’s preference and prove the changed count.",
+      "Add an extra premise to the panel theorem."
+    ],
+    "observations": 46,
+    "trace_sha256": "4b5b66c4affa0c8c958595bd505c53ae7d1b804aa52c084bccfd912bce4c8ab0",
+    "inputs": {
+      "protocol.md": "afa495a8a29d0979ca4e11ae7dacce3453f323d7e761a1beebcb034b8576095e",
+      "positions.json": "bbe8143508b644385d1e4e76aa6f15a3d5b5a722f38da349297929772e4fda78",
+      "lengths.json": "89aae7917f21abb98f43ff56c1707001c60fbc99d102c62a6f36b91d9de27e9b",
+      "ledger.py": "aa2fb36cdb505d7e88c7aea2f988808be861c419b7c6f4e2a908ea6381a4ed38",
+      "page_map.py": "28fe9e6eefcbb1808955d6e5a7a726069d9024ceb7c67c9a241be0c21ac8780d",
+      "verify.py": "3477b6ff287777e285664e2f30356ec2a7f4192b03a63a086702561f2bc47f37",
+      "test_issues.py": "649b01be4ef080d609f371d1939dc917e31748d4d08c34bdd0993b76598025d5",
+      "../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92",
+      "Assent.lean": "9b86523c85267e1f02a87f70c6ae52ac919466972d0d696484c516e28622f87c",
+      "Statements.lean": "51a251a9f155395e74ce52954a7d123f6101b01bf135565266e3e0befad85d7a",
+      "Trace.lean": "044691970a538216014901d2e927b1ac3fbf27603548039e0576a195ab17de10"
+    }
+  }
+}

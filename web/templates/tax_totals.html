@@ -1,0 +1,40 @@
+{% macro money(n) -%}£{{ '{:,}'.format(n) }}{%- endmacro %}
+<figure class="tax" id="range-of-answers" data-tax="totals">
+  <figcaption>Which figures would settle it?</figcaption>
+  <p>Keep the four template amounts fixed. Reveal a fact about the studio and see which answers remain possible.</p>
+  <p class="tax-note">The two figures you can reveal are £600,000 of current UK spending and £900,000 of earlier European spending.</p>
+  <fieldset class="tax-control" hidden>
+    <legend>Give the reader more information</legend>
+    <label><input type="checkbox" name="current" checked>Current UK spending was £600,000</label>
+    <label><input type="checkbox" name="earlier">Earlier European spending was £900,000</label>
+    <label><input type="checkbox" name="within">Earlier UK use could not exceed earlier European spending</label>
+  </fieldset>
+  <span class="sr" role="status"></span>
+  {% for item in data %}
+  <details class="tax-item" data-value="{{ item.key }}"{% if item.key=='100' %} open{% endif %}>
+    <summary>{{ 'Both amounts' if item.uk and item.europe else 'Current UK only' if item.uk else 'Earlier European only' if item.europe else 'Neither amount' }} · {{ 'Earlier UK limited to European' if item.subset else 'Independent measures' }}</summary>
+    <div class="tax-sheet">
+      <p class="tax-kicker">Qualifying expenditure under the revised rule</p>
+      <p class="tax-result">{{ money(item.low) }}{% if item.low!=item.high %} to {{ money(item.high) }}{% endif %}</p>
+      <div class="range-plot" aria-hidden="true">
+        <div><span style="left:{{ item.left }}%;width:{{ item.width }}%"></span></div>
+        <span>£0</span><span>£400,000</span><span>£800,000</span>
+      </div>
+      <p>The earlier rule gives £400,000. {% if item.low<=400000<=item.high %}That answer is also possible here.{% else %}Here that answer can be ruled out.{% endif %}</p>
+      <table>
+        <caption>{{ 'Two histories at the limits' if item.low!=item.high else 'One possible history' }}</caption>
+        <thead>
+          <tr><th scope="col">Which spending?</th>{% if item.low!=item.high %}<th scope="col">At the low end</th><th scope="col">At the high end</th>{% else %}<th scope="col">Amount</th>{% endif %}</tr>
+        </thead>
+        <tbody>
+        {% for i,field in [(1,'Earlier European'),(2,'Earlier UK'),(3,'Current UK'),(0,'Result')] %}
+          <tr{% if not i %} class="tax-answer"{% endif %}><th scope="row">{{ field }}</th>
+            {% for amounts in item.witnesses %}<td>{{ money(amounts[i]) }}</td>{% endfor %}
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </details>
+  {% endfor %}
+</figure>

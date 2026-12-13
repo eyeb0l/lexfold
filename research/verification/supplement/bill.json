@@ -1,0 +1,43 @@
+{
+  "commencement": "The amendments made by this section are to be treated as having come into force on 1 January 2024.",
+  "comparison": {
+    "matches": 3,
+    "printed": [
+      91,
+      92
+    ],
+    "provision": 102,
+    "start": 101
+  },
+  "date": "2024-10-23",
+  "head": "78 Searches in response to data subjects’ requests",
+  "pages": 262,
+  "receipts": {
+    "https://bills-api.parliament.uk/api/v1/Bills/3825/Publications": {
+      "bytes": 119705,
+      "file": "publications.json",
+      "http": 200,
+      "observed": "2026-12-13T08:42:54+00:00",
+      "sha256": "5091d1393e62b0fe1fccbd5f38853bd64646bda39929a09b7c444b7f0407be44",
+      "url": "https://bills-api.parliament.uk/api/v1/Bills/3825/Publications"
+    },
+    "https://bills-api.parliament.uk/api/v1/Publications/56527/Documents/5211/Download": {
+      "bytes": 12814268,
+      "file": "5211.pdf",
+      "http": 200,
+      "observed": "2026-12-13T08:42:58+00:00",
+      "sha256": "97cf5622c4de5e138e67bf497dc855822f94b86de5affc28ed51be4f2b603bbe",
+      "url": "https://bills-api.parliament.uk/api/v1/Publications/56527/Documents/5211/Download"
+    },
+    "https://bills-api.parliament.uk/api/v1/Publications/56527/Documents/5212/Download": {
+      "bytes": 5067323,
+      "file": "5212.html",
+      "http": 200,
+      "observed": "2026-12-13T08:43:02+00:00",
+      "sha256": "f5a5d3feca9d5e7238276321fe9d756b308472bea46e5775ea3686733167a442",
+      "url": "https://bills-api.parliament.uk/api/v1/Publications/56527/Documents/5212/Download"
+    }
+  },
+  "search": "based on a reasonable and proportionate search for the personal data and other information",
+  "title": "HL Bill 40 (as introduced)"
+}

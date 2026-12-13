@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, contents, row %}
+{% block main %}
+{{ intro(title, 'We returned to each proposal with a case, a document or a change in the law that could alter our recommendation. Open a finding to read the evidence and see what we would try next.', parent=[('catalogue','Proposals')]) }}
+<div class="reading-grid">
+  {{ contents(outline, [('roadmap.html','Order of work'),('downloads/reassessment.json','Download the evidence')], 'December 2026') }}
+  <div>
+    {% for key, label, explanation, items in groups %}
+    <section class="reading-group decisions" id="{{ key }}">
+      <h2>{{ label }} <small>{{ items|length }}</small></h2>
+      <p>{{ explanation }}</p>
+      {% for item in items %}
+      {{ row(item.id + '.html#reassessment', item.note.title, tag=item.id, description=guide[item.id].question, heading='h3') }}
+      {% endfor %}
+    </section>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

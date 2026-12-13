@@ -1,0 +1,4495 @@
+{
+  "observations_sha256": "21b5da60a31e06938a5a9c0dd9d777dfaa89358dfc41ab94d7b95a30fd9272c5",
+  "pages": 5392,
+  "groups": {
+    "all": {
+      "judgments": 130,
+      "spans": 16672,
+      "exact": 16548,
+      "agreed_breaks": 16421,
+      "same_tokens": 14735,
+      "list_labels": 87,
+      "other": 37,
+      "body": 23,
+      "kinds": {
+        "annex": 2,
+        "footnote": 3,
+        "heading": 2,
+        "list": 87,
+        "mobile": 3,
+        "redline": 1,
+        "reference": 8,
+        "same": 16548,
+        "table": 3,
+        "wording": 15
+      },
+      "judgments_with_difference": 39,
+      "judgments_with_body_difference": 13,
+      "boundary_positions": 173,
+      "boundary_spans": 133,
+      "engine_positions": 2167,
+      "engine_actions": {
+        "pdfium_break": 1,
+        "pdfium_join": 25,
+        "pypdf_break": 2141
+      },
+      "engine_spans": 1726,
+      "search_starts": 320,
+      "search_spans": 271
+    },
+    "selected": {
+      "judgments": 130,
+      "spans": 1085,
+      "exact": 1075,
+      "agreed_breaks": 1065,
+      "same_tokens": 953,
+      "list_labels": 6,
+      "other": 4,
+      "body": 1,
+      "kinds": {
+        "heading": 1,
+        "list": 6,
+        "mobile": 2,
+        "reference": 1,
+        "same": 1075
+      },
+      "judgments_with_difference": 10,
+      "judgments_with_body_difference": 1,
+      "boundary_positions": 16,
+      "boundary_spans": 12,
+      "engine_positions": 167,
+      "engine_actions": {
+        "pdfium_join": 1,
+        "pypdf_break": 166
+      },
+      "engine_spans": 115,
+      "search_starts": 58,
+      "search_spans": 49
+    },
+    "outside": {
+      "judgments": 130,
+      "spans": 15587,
+      "exact": 15473,
+      "agreed_breaks": 15356,
+      "same_tokens": 13782,
+      "list_labels": 81,
+      "other": 33,
+      "body": 22,
+      "kinds": {
+        "annex": 2,
+        "footnote": 3,
+        "heading": 1,
+        "list": 81,
+        "mobile": 1,
+        "redline": 1,
+        "reference": 7,
+        "same": 15473,
+        "table": 3,
+        "wording": 15
+      },
+      "judgments_with_difference": 35,
+      "judgments_with_body_difference": 13,
+      "boundary_positions": 157,
+      "boundary_spans": 121,
+      "engine_positions": 2000,
+      "engine_actions": {
+        "pdfium_break": 1,
+        "pdfium_join": 24,
+        "pypdf_break": 1975
+      },
+      "engine_spans": 1611,
+      "search_starts": 262,
+      "search_spans": 222
+    },
+    "both": {
+      "judgments": 122,
+      "spans": 508,
+      "exact": 504,
+      "agreed_breaks": 500,
+      "same_tokens": 447,
+      "list_labels": 2,
+      "other": 2,
+      "body": 0,
+      "kinds": {
+        "heading": 1,
+        "list": 2,
+        "mobile": 1,
+        "same": 504
+      },
+      "judgments_with_difference": 4,
+      "judgments_with_body_difference": 0,
+      "boundary_positions": 6,
+      "boundary_spans": 5,
+      "engine_positions": 80,
+      "engine_actions": {
+        "pypdf_break": 80
+      },
+      "engine_spans": 54,
+      "search_starts": 35,
+      "search_spans": 34
+    },
+    "paper": {
+      "judgments": 106,
+      "spans": 268,
+      "exact": 266,
+      "agreed_breaks": 263,
+      "same_tokens": 234,
+      "list_labels": 2,
+      "other": 0,
+      "body": 0,
+      "kinds": {
+        "list": 2,
+        "same": 266
+      },
+      "judgments_with_difference": 2,
+      "judgments_with_body_difference": 0,
+      "boundary_positions": 4,
+      "boundary_spans": 3,
+      "engine_positions": 46,
+      "engine_actions": {
+        "pdfium_join": 1,
+        "pypdf_break": 45
+      },
+      "engine_spans": 30,
+      "search_starts": 12,
+      "search_spans": 8
+    },
+    "web": {
+      "judgments": 117,
+      "spans": 309,
+      "exact": 305,
+      "agreed_breaks": 302,
+      "same_tokens": 272,
+      "list_labels": 2,
+      "other": 2,
+      "body": 1,
+      "kinds": {
+        "list": 2,
+        "mobile": 1,
+        "reference": 1,
+        "same": 305
+      },
+      "judgments_with_difference": 4,
+      "judgments_with_body_difference": 1,
+      "boundary_positions": 6,
+      "boundary_spans": 4,
+      "engine_positions": 41,
+      "engine_actions": {
+        "pypdf_break": 41
+      },
+      "engine_spans": 31,
+      "search_starts": 11,
+      "search_spans": 7
+    },
+    "paper_focus": {
+      "judgments": 130,
+      "spans": 130,
+      "exact": 130,
+      "agreed_breaks": 129,
+      "same_tokens": 116,
+      "list_labels": 0,
+      "other": 0,
+      "body": 0,
+      "kinds": {
+        "same": 130
+      },
+      "judgments_with_difference": 0,
+      "judgments_with_body_difference": 0,
+      "boundary_positions": 1,
+      "boundary_spans": 1,
+      "engine_positions": 21,
+      "engine_actions": {
+        "pypdf_break": 21
+      },
+      "engine_spans": 13,
+      "search_starts": 14,
+      "search_spans": 13
+    },
+    "web_focus": {
+      "judgments": 130,
+      "spans": 130,
+      "exact": 130,
+      "agreed_breaks": 130,
+      "same_tokens": 115,
+      "list_labels": 0,
+      "other": 0,
+      "body": 0,
+      "kinds": {
+        "same": 130
+      },
+      "judgments_with_difference": 0,
+      "judgments_with_body_difference": 0,
+      "boundary_positions": 0,
+      "boundary_spans": 0,
+      "engine_positions": 18,
+      "engine_actions": {
+        "pypdf_break": 18
+      },
+      "engine_spans": 15,
+      "search_starts": 13,
+      "search_spans": 13
+    },
+    "focus": {
+      "judgments": 130,
+      "spans": 170,
+      "exact": 170,
+      "agreed_breaks": 169,
+      "same_tokens": 152,
+      "list_labels": 0,
+      "other": 0,
+      "body": 0,
+      "kinds": {
+        "same": 170
+      },
+      "judgments_with_difference": 0,
+      "judgments_with_body_difference": 0,
+      "boundary_positions": 1,
+      "boundary_spans": 1,
+      "engine_positions": 25,
+      "engine_actions": {
+        "pypdf_break": 25
+      },
+      "engine_spans": 17,
+      "search_starts": 15,
+      "search_spans": 14
+    },
+    "search": {
+      "judgments": 67,
+      "spans": 271,
+      "exact": 270,
+      "agreed_breaks": 268,
+      "same_tokens": 243,
+      "list_labels": 1,
+      "other": 0,
+      "body": 0,
+      "kinds": {
+        "list": 1,
+        "same": 270
+      },
+      "judgments_with_difference": 1,
+      "judgments_with_body_difference": 0,
+      "boundary_positions": 3,
+      "boundary_spans": 2,
+      "engine_positions": 30,
+      "engine_actions": {
+        "pypdf_break": 30
+      },
+      "engine_spans": 25,
+      "search_starts": 320,
+      "search_spans": 271
+    },
+    "2024_all": {
+      "judgments": 43,
+      "spans": 5616,
+      "exact": 5595,
+      "agreed_breaks": 5474,
+      "same_tokens": 5109,
+      "list_labels": 5,
+      "other": 16,
+      "body": 11,
+      "kinds": {
+        "annex": 1,
+        "list": 5,
+        "mobile": 3,
+        "reference": 4,
+        "same": 5595,
+        "table": 1,
+        "wording": 7
+      },
+      "judgments_with_difference": 9,
+      "judgments_with_body_difference": 5,
+      "boundary_positions": 161,
+      "boundary_spans": 126,
+      "engine_positions": 571,
+      "engine_actions": {
+        "pdfium_break": 1,
+        "pdfium_join": 1,
+        "pypdf_break": 569
+      },
+      "engine_spans": 385,
+      "search_starts": 117,
+      "search_spans": 93
+    },
+    "2024_selected": {
+      "judgments": 43,
+      "spans": 394,
+      "exact": 390,
+      "agreed_breaks": 381,
+      "same_tokens": 354,
+      "list_labels": 1,
+      "other": 3,
+      "body": 1,
+      "kinds": {
+        "list": 1,
+        "mobile": 2,
+        "reference": 1,
+        "same": 390
+      },
+      "judgments_with_difference": 4,
+      "judgments_with_body_difference": 1,
+      "boundary_positions": 15,
+      "boundary_spans": 11,
+      "engine_positions": 57,
+      "engine_actions": {
+        "pypdf_break": 57
+      },
+      "engine_spans": 29,
+      "search_starts": 24,
+      "search_spans": 19
+    },
+    "2025_all": {
+      "judgments": 49,
+      "spans": 6123,
+      "exact": 6044,
+      "agreed_breaks": 6041,
+      "same_tokens": 5300,
+      "list_labels": 71,
+      "other": 8,
+      "body": 5,
+      "kinds": {
+        "footnote": 1,
+        "heading": 1,
+        "list": 71,
+        "redline": 1,
+        "same": 6044,
+        "wording": 5
+      },
+      "judgments_with_difference": 20,
+      "judgments_with_body_difference": 5,
+      "boundary_positions": 5,
+      "boundary_spans": 3,
+      "engine_positions": 868,
+      "engine_actions": {
+        "pdfium_join": 10,
+        "pypdf_break": 858
+      },
+      "engine_spans": 758,
+      "search_starts": 98,
+      "search_spans": 81
+    },
+    "2025_selected": {
+      "judgments": 49,
+      "spans": 384,
+      "exact": 379,
+      "agreed_breaks": 379,
+      "same_tokens": 331,
+      "list_labels": 5,
+      "other": 0,
+      "body": 0,
+      "kinds": {
+        "list": 5,
+        "same": 379
+      },
+      "judgments_with_difference": 5,
+      "judgments_with_body_difference": 0,
+      "boundary_positions": 0,
+      "boundary_spans": 0,
+      "engine_positions": 54,
+      "engine_actions": {
+        "pdfium_join": 1,
+        "pypdf_break": 53
+      },
+      "engine_spans": 49,
+      "search_starts": 12,
+      "search_spans": 9
+    },
+    "2026_all": {
+      "judgments": 38,
+      "spans": 4933,
+      "exact": 4909,
+      "agreed_breaks": 4906,
+      "same_tokens": 4326,
+      "list_labels": 11,
+      "other": 13,
+      "body": 7,
+      "kinds": {
+        "annex": 1,
+        "footnote": 2,
+        "heading": 1,
+        "list": 11,
+        "reference": 4,
+        "same": 4909,
+        "table": 2,
+        "wording": 3
+      },
+      "judgments_with_difference": 10,
+      "judgments_with_body_difference": 3,
+      "boundary_positions": 7,
+      "boundary_spans": 4,
+      "engine_positions": 728,
+      "engine_actions": {
+        "pdfium_join": 14,
+        "pypdf_break": 714
+      },
+      "engine_spans": 583,
+      "search_starts": 105,
+      "search_spans": 97
+    },
+    "2026_selected": {
+      "judgments": 38,
+      "spans": 307,
+      "exact": 306,
+      "agreed_breaks": 305,
+      "same_tokens": 268,
+      "list_labels": 0,
+      "other": 1,
+      "body": 0,
+      "kinds": {
+        "heading": 1,
+        "same": 306
+      },
+      "judgments_with_difference": 1,
+      "judgments_with_body_difference": 0,
+      "boundary_positions": 1,
+      "boundary_spans": 1,
+      "engine_positions": 56,
+      "engine_actions": {
+        "pypdf_break": 56
+      },
+      "engine_spans": 37,
+      "search_starts": 22,
+      "search_spans": 21
+    }
+  },
+  "labels": 385,
+  "ties": [
+    [
+      "[2024] UKSC 36",
+      476,
+      894,
+      994
+    ],
+    [
+      "[2025] UKSC 15",
+      1,
+      3,
+      4
+    ],
+    [
+      "[2026] UKSC 16",
+      4,
+      12,
+      14
+    ],
+    [
+      "[2026] UKSC 16",
+      5,
+      13,
+      19
+    ]
+  ],
+  "changed_openings": [
+    [
+      "[2024] UKSC 3",
+      120
+    ],
+    [
+      "[2024] UKSC 10",
+      21
+    ],
+    [
+      "[2024] UKSC 36",
+      378
+    ]
+  ],
+  "heading_case": [
+    "[2025] UKSC 43"
+  ],
+  "differences": [
+    {
+      "citation": "[2024] UKSC 3",
+      "n": 43,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        74,
+        74
+      ],
+      "pages": [
+        14,
+        14
+      ],
+      "lengths": [
+        3,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 3",
+      "n": 45,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        78,
+        78
+      ],
+      "pages": [
+        15,
+        15
+      ],
+      "lengths": [
+        3,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 3",
+      "n": 66,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        119,
+        119
+      ],
+      "pages": [
+        23,
+        23
+      ],
+      "lengths": [
+        2,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 3",
+      "n": 71,
+      "by": null,
+      "kind": "reference",
+      "blocks": [
+        126,
+        126
+      ],
+      "pages": [
+        24,
+        24
+      ],
+      "lengths": [
+        1,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 3",
+      "n": 101,
+      "by": null,
+      "kind": "reference",
+      "blocks": [
+        171,
+        171
+      ],
+      "pages": [
+        33,
+        33
+      ],
+      "lengths": [
+        1,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 3",
+      "n": 110,
+      "by": "web",
+      "kind": "reference",
+      "blocks": [
+        183,
+        183
+      ],
+      "pages": [
+        35,
+        35
+      ],
+      "lengths": [
+        1,
+        1
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 3",
+      "n": 111,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        185,
+        192
+      ],
+      "pages": [
+        35,
+        36
+      ],
+      "lengths": [
+        1508,
+        1526
+      ],
+      "labels": 8,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 3",
+      "n": 120,
+      "by": null,
+      "kind": "reference",
+      "blocks": [
+        204,
+        204
+      ],
+      "pages": [
+        39,
+        39
+      ],
+      "lengths": [
+        1,
+        1
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 5",
+      "n": 86,
+      "by": "web",
+      "kind": "mobile",
+      "blocks": [
+        158,
+        158
+      ],
+      "pages": [
+        37,
+        37
+      ],
+      "lengths": [
+        55,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 7",
+      "n": 83,
+      "by": "both",
+      "kind": "mobile",
+      "blocks": [
+        182,
+        182
+      ],
+      "pages": [
+        35,
+        35
+      ],
+      "lengths": [
+        55,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 9",
+      "n": 26,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        95,
+        95
+      ],
+      "pages": [
+        16,
+        16
+      ],
+      "lengths": [
+        3,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 10",
+      "n": 21,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        61,
+        61
+      ],
+      "pages": [
+        11,
+        11
+      ],
+      "lengths": [
+        1,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 11",
+      "n": 23,
+      "by": null,
+      "kind": "mobile",
+      "blocks": [
+        53,
+        53
+      ],
+      "pages": [
+        9,
+        9
+      ],
+      "lengths": [
+        55,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 23",
+      "n": 5,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        9,
+        13
+      ],
+      "pages": [
+        4,
+        4
+      ],
+      "lengths": [
+        502,
+        507
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 36",
+      "n": 110,
+      "by": null,
+      "kind": "table",
+      "blocks": [
+        295,
+        297
+      ],
+      "pages": [
+        35,
+        35
+      ],
+      "lengths": [
+        82,
+        82
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 36",
+      "n": 378,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        707,
+        707
+      ],
+      "pages": [
+        98,
+        98
+      ],
+      "lengths": [
+        0,
+        2
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 36",
+      "n": 475,
+      "by": null,
+      "kind": "annex",
+      "blocks": [
+        894,
+        924
+      ],
+      "pages": [
+        124,
+        127
+      ],
+      "lengths": [
+        6476,
+        6475
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 38",
+      "n": 34,
+      "by": "web",
+      "kind": "list",
+      "blocks": [
+        67,
+        73
+      ],
+      "pages": [
+        11,
+        12
+      ],
+      "lengths": [
+        1026,
+        1033
+      ],
+      "labels": 7,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 38",
+      "n": 68,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        118,
+        119
+      ],
+      "pages": [
+        20,
+        20
+      ],
+      "lengths": [
+        965,
+        967
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 38",
+      "n": 90,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        152,
+        155
+      ],
+      "pages": [
+        26,
+        26
+      ],
+      "lengths": [
+        848,
+        852
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2024] UKSC 38",
+      "n": 116,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        210,
+        210
+      ],
+      "pages": [
+        36,
+        36
+      ],
+      "lengths": [
+        5,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 3",
+      "n": 10,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        14,
+        17
+      ],
+      "pages": [
+        4,
+        4
+      ],
+      "lengths": [
+        290,
+        294
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 3",
+      "n": 83,
+      "by": "paper",
+      "kind": "list",
+      "blocks": [
+        142,
+        147
+      ],
+      "pages": [
+        27,
+        27
+      ],
+      "lengths": [
+        1131,
+        1137
+      ],
+      "labels": 6,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 8",
+      "n": 23,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        53,
+        53
+      ],
+      "pages": [
+        11,
+        11
+      ],
+      "lengths": [
+        175,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 9",
+      "n": 12,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        34,
+        37
+      ],
+      "pages": [
+        6,
+        7
+      ],
+      "lengths": [
+        973,
+        977
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 9",
+      "n": 35,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        86,
+        88
+      ],
+      "pages": [
+        13,
+        13
+      ],
+      "lengths": [
+        241,
+        244
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 9",
+      "n": 60,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        136,
+        137
+      ],
+      "pages": [
+        21,
+        22
+      ],
+      "lengths": [
+        204,
+        206
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 9",
+      "n": 73,
+      "by": "paper",
+      "kind": "list",
+      "blocks": [
+        158,
+        166
+      ],
+      "pages": [
+        26,
+        27
+      ],
+      "lengths": [
+        2527,
+        2536
+      ],
+      "labels": 9,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 12",
+      "n": 7,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        11,
+        14
+      ],
+      "pages": [
+        4,
+        4
+      ],
+      "lengths": [
+        252,
+        256
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 12",
+      "n": 23,
+      "by": "both",
+      "kind": "list",
+      "blocks": [
+        43,
+        48
+      ],
+      "pages": [
+        7,
+        8
+      ],
+      "lengths": [
+        1711,
+        1717
+      ],
+      "labels": 6,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 12",
+      "n": 24,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        51,
+        55
+      ],
+      "pages": [
+        9,
+        9
+      ],
+      "lengths": [
+        1085,
+        1090
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 12",
+      "n": 27,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        62,
+        70
+      ],
+      "pages": [
+        10,
+        11
+      ],
+      "lengths": [
+        1460,
+        1469
+      ],
+      "labels": 9,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 12",
+      "n": 28,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        72,
+        76
+      ],
+      "pages": [
+        11,
+        12
+      ],
+      "lengths": [
+        998,
+        1003
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 12",
+      "n": 58,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        125,
+        127
+      ],
+      "pages": [
+        20,
+        21
+      ],
+      "lengths": [
+        292,
+        295
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 12",
+      "n": 67,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        138,
+        140
+      ],
+      "pages": [
+        22,
+        22
+      ],
+      "lengths": [
+        122,
+        125
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 14",
+      "n": 29,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        34,
+        37
+      ],
+      "pages": [
+        7,
+        7
+      ],
+      "lengths": [
+        318,
+        322
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 14",
+      "n": 57,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        101,
+        105
+      ],
+      "pages": [
+        14,
+        14
+      ],
+      "lengths": [
+        405,
+        410
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 14",
+      "n": 62,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        119,
+        124
+      ],
+      "pages": [
+        16,
+        17
+      ],
+      "lengths": [
+        1910,
+        1916
+      ],
+      "labels": 6,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 14",
+      "n": 64,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        128,
+        130
+      ],
+      "pages": [
+        18,
+        18
+      ],
+      "lengths": [
+        751,
+        754
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 14",
+      "n": 89,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        165,
+        166
+      ],
+      "pages": [
+        24,
+        24
+      ],
+      "lengths": [
+        106,
+        108
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 14",
+      "n": 102,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        191,
+        194
+      ],
+      "pages": [
+        27,
+        28
+      ],
+      "lengths": [
+        393,
+        397
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 14",
+      "n": 107,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        203,
+        204
+      ],
+      "pages": [
+        29,
+        29
+      ],
+      "lengths": [
+        353,
+        355
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 14",
+      "n": 129,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        235,
+        238
+      ],
+      "pages": [
+        34,
+        35
+      ],
+      "lengths": [
+        770,
+        774
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 15",
+      "n": 36,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        47,
+        49
+      ],
+      "pages": [
+        12,
+        12
+      ],
+      "lengths": [
+        653,
+        656
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 15",
+      "n": 37,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        51,
+        53
+      ],
+      "pages": [
+        13,
+        13
+      ],
+      "lengths": [
+        1036,
+        1039
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 15",
+      "n": 182,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        253,
+        271
+      ],
+      "pages": [
+        58,
+        61
+      ],
+      "lengths": [
+        5615,
+        5644
+      ],
+      "labels": 19,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 17",
+      "n": 27,
+      "by": "both",
+      "kind": "list",
+      "blocks": [
+        84,
+        85
+      ],
+      "pages": [
+        13,
+        13
+      ],
+      "lengths": [
+        123,
+        125
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 18",
+      "n": 79,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        133,
+        137
+      ],
+      "pages": [
+        27,
+        28
+      ],
+      "lengths": [
+        629,
+        634
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 21",
+      "n": 86,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        122,
+        125
+      ],
+      "pages": [
+        24,
+        25
+      ],
+      "lengths": [
+        1064,
+        1068
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 23",
+      "n": 39,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        92,
+        96
+      ],
+      "pages": [
+        18,
+        19
+      ],
+      "lengths": [
+        355,
+        360
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 23",
+      "n": 40,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        98,
+        100
+      ],
+      "pages": [
+        19,
+        19
+      ],
+      "lengths": [
+        818,
+        821
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 23",
+      "n": 47,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        112,
+        113
+      ],
+      "pages": [
+        21,
+        21
+      ],
+      "lengths": [
+        394,
+        396
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 23",
+      "n": 54,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        121,
+        123
+      ],
+      "pages": [
+        24,
+        24
+      ],
+      "lengths": [
+        313,
+        316
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 23",
+      "n": 55,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        126,
+        128
+      ],
+      "pages": [
+        24,
+        24
+      ],
+      "lengths": [
+        234,
+        237
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 23",
+      "n": 60,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        134,
+        135
+      ],
+      "pages": [
+        25,
+        25
+      ],
+      "lengths": [
+        155,
+        157
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 28",
+      "n": 1,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        4,
+        5
+      ],
+      "pages": [
+        3,
+        3
+      ],
+      "lengths": [
+        228,
+        230
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 28",
+      "n": 9,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        15,
+        17
+      ],
+      "pages": [
+        5,
+        5
+      ],
+      "lengths": [
+        826,
+        829
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 28",
+      "n": 26,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        44,
+        46
+      ],
+      "pages": [
+        10,
+        10
+      ],
+      "lengths": [
+        134,
+        137
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 28",
+      "n": 74,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        110,
+        110
+      ],
+      "pages": [
+        23,
+        23
+      ],
+      "lengths": [
+        25,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 28",
+      "n": 100,
+      "by": "web",
+      "kind": "list",
+      "blocks": [
+        141,
+        147
+      ],
+      "pages": [
+        31,
+        31
+      ],
+      "lengths": [
+        1735,
+        1742
+      ],
+      "labels": 7,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 29",
+      "n": 63,
+      "by": null,
+      "kind": "redline",
+      "blocks": [
+        102,
+        102
+      ],
+      "pages": [
+        20,
+        20
+      ],
+      "lengths": [
+        38,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 30",
+      "n": 20,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        28,
+        30
+      ],
+      "pages": [
+        7,
+        7
+      ],
+      "lengths": [
+        391,
+        394
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 30",
+      "n": 34,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        47,
+        52
+      ],
+      "pages": [
+        10,
+        11
+      ],
+      "lengths": [
+        888,
+        894
+      ],
+      "labels": 6,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 30",
+      "n": 46,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        83,
+        86
+      ],
+      "pages": [
+        14,
+        15
+      ],
+      "lengths": [
+        786,
+        790
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 30",
+      "n": 48,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        89,
+        91
+      ],
+      "pages": [
+        15,
+        15
+      ],
+      "lengths": [
+        481,
+        484
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 30",
+      "n": 56,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        102,
+        104
+      ],
+      "pages": [
+        17,
+        17
+      ],
+      "lengths": [
+        377,
+        380
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 30",
+      "n": 58,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        107,
+        109
+      ],
+      "pages": [
+        17,
+        18
+      ],
+      "lengths": [
+        515,
+        518
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 30",
+      "n": 119,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        194,
+        202
+      ],
+      "pages": [
+        31,
+        32
+      ],
+      "lengths": [
+        740,
+        749
+      ],
+      "labels": 9,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 30",
+      "n": 267,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        400,
+        401
+      ],
+      "pages": [
+        73,
+        73
+      ],
+      "lengths": [
+        110,
+        112
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 30",
+      "n": 305,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        455,
+        458
+      ],
+      "pages": [
+        83,
+        83
+      ],
+      "lengths": [
+        690,
+        694
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 31",
+      "n": 9,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        11,
+        11
+      ],
+      "pages": [
+        4,
+        4
+      ],
+      "lengths": [
+        0,
+        2
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 32",
+      "n": 47,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        74,
+        79
+      ],
+      "pages": [
+        11,
+        12
+      ],
+      "lengths": [
+        1710,
+        1716
+      ],
+      "labels": 6,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 32",
+      "n": 49,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        83,
+        86
+      ],
+      "pages": [
+        12,
+        13
+      ],
+      "lengths": [
+        654,
+        658
+      ],
+      "labels": 4,
+      "search_starts": 1
+    },
+    {
+      "citation": "[2025] UKSC 32",
+      "n": 50,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        88,
+        91
+      ],
+      "pages": [
+        13,
+        13
+      ],
+      "lengths": [
+        718,
+        722
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 5,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        46,
+        50
+      ],
+      "pages": [
+        7,
+        8
+      ],
+      "lengths": [
+        624,
+        629
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 15,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        63,
+        67
+      ],
+      "pages": [
+        10,
+        11
+      ],
+      "lengths": [
+        447,
+        452
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 19,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        72,
+        75
+      ],
+      "pages": [
+        11,
+        11
+      ],
+      "lengths": [
+        226,
+        230
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 20,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        77,
+        81
+      ],
+      "pages": [
+        11,
+        12
+      ],
+      "lengths": [
+        446,
+        451
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 25,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        88,
+        92
+      ],
+      "pages": [
+        13,
+        13
+      ],
+      "lengths": [
+        200,
+        205
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 29,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        102,
+        106
+      ],
+      "pages": [
+        14,
+        14
+      ],
+      "lengths": [
+        265,
+        270
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 35,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        115,
+        117
+      ],
+      "pages": [
+        15,
+        15
+      ],
+      "lengths": [
+        231,
+        234
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 41,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        125,
+        129
+      ],
+      "pages": [
+        17,
+        17
+      ],
+      "lengths": [
+        290,
+        295
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 47,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        141,
+        145
+      ],
+      "pages": [
+        18,
+        19
+      ],
+      "lengths": [
+        561,
+        566
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 51,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        151,
+        153
+      ],
+      "pages": [
+        19,
+        19
+      ],
+      "lengths": [
+        133,
+        136
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 66,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        178,
+        184
+      ],
+      "pages": [
+        23,
+        24
+      ],
+      "lengths": [
+        1183,
+        1190
+      ],
+      "labels": 7,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 71,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        192,
+        192
+      ],
+      "pages": [
+        25,
+        25
+      ],
+      "lengths": [
+        8,
+        10
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 139,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        306,
+        312
+      ],
+      "pages": [
+        48,
+        49
+      ],
+      "lengths": [
+        1933,
+        1940
+      ],
+      "labels": 7,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 292,
+      "by": null,
+      "kind": "heading",
+      "blocks": [
+        547,
+        547
+      ],
+      "pages": [
+        91,
+        91
+      ],
+      "lengths": [
+        1,
+        1
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 299,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        570,
+        576
+      ],
+      "pages": [
+        94,
+        94
+      ],
+      "lengths": [
+        1260,
+        1267
+      ],
+      "labels": 7,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 306,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        597,
+        599
+      ],
+      "pages": [
+        97,
+        97
+      ],
+      "lengths": [
+        177,
+        180
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 315,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        611,
+        616
+      ],
+      "pages": [
+        99,
+        100
+      ],
+      "lengths": [
+        1741,
+        1747
+      ],
+      "labels": 6,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "n": 337,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        671,
+        674
+      ],
+      "pages": [
+        109,
+        110
+      ],
+      "lengths": [
+        770,
+        774
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 34",
+      "n": 19,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        51,
+        53
+      ],
+      "pages": [
+        8,
+        8
+      ],
+      "lengths": [
+        0,
+        1
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 34",
+      "n": 130,
+      "by": null,
+      "kind": "footnote",
+      "blocks": [
+        239,
+        241
+      ],
+      "pages": [
+        40,
+        40
+      ],
+      "lengths": [
+        802,
+        1080
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 38",
+      "n": 15,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        28,
+        30
+      ],
+      "pages": [
+        8,
+        8
+      ],
+      "lengths": [
+        487,
+        490
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 38",
+      "n": 19,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        35,
+        38
+      ],
+      "pages": [
+        9,
+        9
+      ],
+      "lengths": [
+        562,
+        566
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 41",
+      "n": 40,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        145,
+        147
+      ],
+      "pages": [
+        20,
+        20
+      ],
+      "lengths": [
+        262,
+        265
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 41",
+      "n": 83,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        200,
+        201
+      ],
+      "pages": [
+        30,
+        30
+      ],
+      "lengths": [
+        498,
+        500
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 43",
+      "n": 4,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        8,
+        11
+      ],
+      "pages": [
+        3,
+        4
+      ],
+      "lengths": [
+        562,
+        566
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2025] UKSC 43",
+      "n": 8,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        17,
+        20
+      ],
+      "pages": [
+        4,
+        5
+      ],
+      "lengths": [
+        189,
+        193
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 2",
+      "n": 20,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        27,
+        42
+      ],
+      "pages": [
+        6,
+        7
+      ],
+      "lengths": [
+        970,
+        993
+      ],
+      "labels": 16,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 2",
+      "n": 26,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        50,
+        51
+      ],
+      "pages": [
+        8,
+        8
+      ],
+      "lengths": [
+        58,
+        60
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 2",
+      "n": 52,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        101,
+        104
+      ],
+      "pages": [
+        18,
+        18
+      ],
+      "lengths": [
+        187,
+        191
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 2",
+      "n": 140,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        264,
+        268
+      ],
+      "pages": [
+        49,
+        49
+      ],
+      "lengths": [
+        188,
+        193
+      ],
+      "labels": 5,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 2",
+      "n": 148,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        278,
+        280
+      ],
+      "pages": [
+        51,
+        51
+      ],
+      "lengths": [
+        707,
+        710
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 2",
+      "n": 151,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        284,
+        286
+      ],
+      "pages": [
+        52,
+        52
+      ],
+      "lengths": [
+        510,
+        513
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 2",
+      "n": 162,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        300,
+        302
+      ],
+      "pages": [
+        54,
+        54
+      ],
+      "lengths": [
+        131,
+        134
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 5",
+      "n": 7,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        13,
+        16
+      ],
+      "pages": [
+        4,
+        4
+      ],
+      "lengths": [
+        646,
+        650
+      ],
+      "labels": 4,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 13",
+      "n": 25,
+      "by": null,
+      "kind": "reference",
+      "blocks": [
+        56,
+        56
+      ],
+      "pages": [
+        11,
+        11
+      ],
+      "lengths": [
+        1,
+        1
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 13",
+      "n": 35,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        70,
+        70
+      ],
+      "pages": [
+        13,
+        13
+      ],
+      "lengths": [
+        8,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 13",
+      "n": 90,
+      "by": null,
+      "kind": "reference",
+      "blocks": [
+        148,
+        148
+      ],
+      "pages": [
+        31,
+        31
+      ],
+      "lengths": [
+        1,
+        1
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 13",
+      "n": 108,
+      "by": null,
+      "kind": "reference",
+      "blocks": [
+        172,
+        172
+      ],
+      "pages": [
+        35,
+        35
+      ],
+      "lengths": [
+        1,
+        1
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 13",
+      "n": 120,
+      "by": null,
+      "kind": "reference",
+      "blocks": [
+        189,
+        189
+      ],
+      "pages": [
+        39,
+        39
+      ],
+      "lengths": [
+        1,
+        1
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 15",
+      "n": 103,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        157,
+        158
+      ],
+      "pages": [
+        32,
+        32
+      ],
+      "lengths": [
+        117,
+        119
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 15",
+      "n": 142,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        258,
+        260
+      ],
+      "pages": [
+        47,
+        48
+      ],
+      "lengths": [
+        1369,
+        1372
+      ],
+      "labels": 3,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 15",
+      "n": 149,
+      "by": null,
+      "kind": "list",
+      "blocks": [
+        272,
+        273
+      ],
+      "pages": [
+        49,
+        49
+      ],
+      "lengths": [
+        308,
+        310
+      ],
+      "labels": 2,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 16",
+      "n": 209,
+      "by": null,
+      "kind": "table",
+      "blocks": [
+        368,
+        411
+      ],
+      "pages": [
+        79,
+        82
+      ],
+      "lengths": [
+        4741,
+        4741
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 24",
+      "n": 5,
+      "by": null,
+      "kind": "footnote",
+      "blocks": [
+        9,
+        9
+      ],
+      "pages": [
+        4,
+        4
+      ],
+      "lengths": [
+        0,
+        1
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 24",
+      "n": 8,
+      "by": null,
+      "kind": "footnote",
+      "blocks": [
+        12,
+        12
+      ],
+      "pages": [
+        4,
+        4
+      ],
+      "lengths": [
+        0,
+        85
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 24",
+      "n": 232,
+      "by": null,
+      "kind": "table",
+      "blocks": [
+        506,
+        508
+      ],
+      "pages": [
+        71,
+        71
+      ],
+      "lengths": [
+        128,
+        128
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 27",
+      "n": 23,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        34,
+        34
+      ],
+      "pages": [
+        8,
+        8
+      ],
+      "lengths": [
+        0,
+        2
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 30",
+      "n": 78,
+      "by": "both",
+      "kind": "heading",
+      "blocks": [
+        128,
+        128
+      ],
+      "pages": [
+        28,
+        28
+      ],
+      "lengths": [
+        0,
+        3
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 32",
+      "n": 104,
+      "by": null,
+      "kind": "wording",
+      "blocks": [
+        175,
+        175
+      ],
+      "pages": [
+        30,
+        30
+      ],
+      "lengths": [
+        9,
+        0
+      ],
+      "labels": 0,
+      "search_starts": 0
+    },
+    {
+      "citation": "[2026] UKSC 38",
+      "n": 84,
+      "by": null,
+      "kind": "annex",
+      "blocks": [
+        130,
+        130
+      ],
+      "pages": [
+        27,
+        27
+      ],
+      "lengths": [
+        15,
+        10
+      ],
+      "labels": 0,
+      "search_starts": 0
+    }
+  ],
+  "boundaries": [
+    [
+      "[2024] UKSC 1",
+      33,
+      45,
+      10,
+      110,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 1",
+      60,
+      88,
+      19,
+      71,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 1",
+      66,
+      98,
+      21,
+      187,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 1",
+      82,
+      124,
+      26,
+      1607,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 1",
+      90,
+      135,
+      28,
+      26,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 1",
+      147,
+      220,
+      45,
+      584,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 1",
+      147,
+      220,
+      45,
+      645,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 1",
+      171,
+      251,
+      50,
+      585,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 1",
+      178,
+      278,
+      55,
+      731,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 1",
+      181,
+      287,
+      56,
+      104,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 1",
+      198,
+      313,
+      61,
+      279,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 1",
+      246,
+      377,
+      74,
+      274,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 2",
+      48,
+      81,
+      16,
+      379,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 2",
+      60,
+      107,
+      20,
+      437,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 3",
+      21,
+      36,
+      8,
+      964,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 3",
+      123,
+      207,
+      40,
+      533,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 3",
+      130,
+      217,
+      42,
+      328,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 3",
+      130,
+      217,
+      42,
+      341,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 5",
+      45,
+      87,
+      19,
+      1226,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 5",
+      86,
+      160,
+      37,
+      774,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 6",
+      60,
+      93,
+      19,
+      705,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 6",
+      61,
+      94,
+      19,
+      392,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 7",
+      83,
+      183,
+      35,
+      346,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 7",
+      83,
+      183,
+      35,
+      382,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 9",
+      26,
+      93,
+      16,
+      58,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 9",
+      31,
+      114,
+      19,
+      145,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 9",
+      53,
+      151,
+      28,
+      486,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 10",
+      1,
+      3,
+      3,
+      391,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 10",
+      1,
+      3,
+      3,
+      632,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 10",
+      17,
+      44,
+      9,
+      1464,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 11",
+      15,
+      24,
+      6,
+      282,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 11",
+      23,
+      54,
+      9,
+      830,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 11",
+      28,
+      81,
+      11,
+      536,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 11",
+      38,
+      112,
+      16,
+      360,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 11",
+      38,
+      112,
+      16,
+      368,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 12",
+      50,
+      91,
+      19,
+      303,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 12",
+      69,
+      128,
+      26,
+      895,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 12",
+      75,
+      135,
+      28,
+      770,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 13",
+      59,
+      131,
+      22,
+      2439,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 13",
+      113,
+      195,
+      42,
+      155,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 14",
+      50,
+      104,
+      14,
+      1700,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 15",
+      45,
+      69,
+      14,
+      231,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 15",
+      61,
+      96,
+      19,
+      12,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      2,
+      5,
+      3,
+      288,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      3,
+      6,
+      3,
+      25,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      14,
+      19,
+      5,
+      30,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      14,
+      19,
+      5,
+      100,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      17,
+      29,
+      6,
+      358,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      17,
+      29,
+      7,
+      564,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      17,
+      29,
+      7,
+      569,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      50,
+      127,
+      21,
+      82,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      51,
+      130,
+      22,
+      18,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      51,
+      130,
+      22,
+      109,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      51,
+      131,
+      22,
+      344,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      51,
+      131,
+      22,
+      641,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      51,
+      131,
+      22,
+      646,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      52,
+      132,
+      22,
+      23,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      53,
+      134,
+      23,
+      824,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      53,
+      134,
+      23,
+      840,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      54,
+      135,
+      23,
+      55,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      54,
+      135,
+      23,
+      233,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      55,
+      136,
+      23,
+      28,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      56,
+      137,
+      23,
+      55,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      56,
+      137,
+      23,
+      180,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      71,
+      165,
+      29,
+      1208,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      80,
+      183,
+      34,
+      32,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      80,
+      183,
+      34,
+      190,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      80,
+      183,
+      34,
+      259,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      80,
+      183,
+      34,
+      595,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      85,
+      190,
+      35,
+      67,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      86,
+      192,
+      35,
+      27,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      87,
+      193,
+      36,
+      32,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      89,
+      195,
+      36,
+      220,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      89,
+      195,
+      36,
+      348,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      90,
+      196,
+      36,
+      989,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      112,
+      231,
+      43,
+      729,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 16",
+      113,
+      232,
+      43,
+      335,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 17",
+      47,
+      77,
+      17,
+      374,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 17",
+      48,
+      79,
+      17,
+      71,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 17",
+      51,
+      84,
+      18,
+      118,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 17",
+      58,
+      97,
+      21,
+      144,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 17",
+      91,
+      156,
+      32,
+      811,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 17",
+      156,
+      260,
+      52,
+      611,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 18",
+      27,
+      53,
+      10,
+      107,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 18",
+      27,
+      54,
+      11,
+      691,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 18",
+      27,
+      57,
+      11,
+      1039,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 18",
+      28,
+      63,
+      12,
+      838,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 18",
+      28,
+      65,
+      12,
+      1400,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 18",
+      70,
+      128,
+      22,
+      34,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 19",
+      149,
+      249,
+      44,
+      470,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 19",
+      168,
+      287,
+      50,
+      758,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 19",
+      168,
+      287,
+      50,
+      779,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 19",
+      187,
+      325,
+      57,
+      391,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 19",
+      191,
+      330,
+      58,
+      297,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 21",
+      35,
+      50,
+      12,
+      229,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 21",
+      35,
+      53,
+      13,
+      1007,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 21",
+      50,
+      80,
+      18,
+      290,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 21",
+      61,
+      98,
+      21,
+      54,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 21",
+      64,
+      105,
+      22,
+      457,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 21",
+      78,
+      131,
+      27,
+      54,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 21",
+      79,
+      133,
+      28,
+      674,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 21",
+      99,
+      162,
+      35,
+      328,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 21",
+      99,
+      162,
+      35,
+      455,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 23",
+      24,
+      54,
+      9,
+      381,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 23",
+      70,
+      158,
+      22,
+      696,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 25",
+      12,
+      20,
+      7,
+      1815,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 25",
+      23,
+      41,
+      10,
+      950,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 25",
+      31,
+      56,
+      13,
+      1123,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 25",
+      68,
+      126,
+      25,
+      41,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 26",
+      31,
+      99,
+      15,
+      19,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 26",
+      97,
+      202,
+      35,
+      483,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 27",
+      49,
+      162,
+      22,
+      2457,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 27",
+      51,
+      166,
+      23,
+      287,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 28",
+      5,
+      7,
+      4,
+      579,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 28",
+      5,
+      7,
+      4,
+      1271,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 28",
+      53,
+      119,
+      21,
+      1294,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 28",
+      53,
+      119,
+      21,
+      1383,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      17,
+      22,
+      5,
+      194,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      23,
+      29,
+      7,
+      441,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      24,
+      30,
+      7,
+      33,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      34,
+      40,
+      9,
+      130,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      34,
+      40,
+      9,
+      134,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      39,
+      47,
+      10,
+      515,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      41,
+      51,
+      11,
+      320,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      41,
+      51,
+      11,
+      331,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      43,
+      53,
+      11,
+      658,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      55,
+      75,
+      15,
+      363,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      56,
+      76,
+      16,
+      44,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      56,
+      76,
+      16,
+      469,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      62,
+      85,
+      18,
+      266,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      64,
+      89,
+      19,
+      598,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      67,
+      94,
+      20,
+      779,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      70,
+      97,
+      20,
+      810,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      73,
+      100,
+      21,
+      495,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 29",
+      76,
+      103,
+      22,
+      64,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 33",
+      7,
+      12,
+      4,
+      355,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 33",
+      14,
+      21,
+      6,
+      357,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 33",
+      14,
+      21,
+      6,
+      703,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 33",
+      14,
+      21,
+      6,
+      760,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 33",
+      22,
+      46,
+      10,
+      15,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 33",
+      24,
+      52,
+      11,
+      40,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 33",
+      26,
+      55,
+      11,
+      55,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 33",
+      39,
+      83,
+      15,
+      66,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 33",
+      47,
+      100,
+      18,
+      399,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 33",
+      50,
+      103,
+      19,
+      275,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 36",
+      110,
+      285,
+      35,
+      252,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      19,
+      23,
+      5,
+      99,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      19,
+      23,
+      5,
+      137,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      23,
+      27,
+      7,
+      658,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      24,
+      28,
+      7,
+      381,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      42,
+      59,
+      12,
+      284,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      46,
+      64,
+      14,
+      735,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      53,
+      73,
+      15,
+      820,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      80,
+      105,
+      21,
+      193,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      80,
+      105,
+      21,
+      215,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      83,
+      109,
+      21,
+      142,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      85,
+      113,
+      22,
+      535,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      85,
+      113,
+      22,
+      547,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 39",
+      109,
+      145,
+      29,
+      434,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 40",
+      70,
+      101,
+      22,
+      234,
+      "pdf"
+    ],
+    [
+      "[2024] UKSC 40",
+      144,
+      218,
+      48,
+      96,
+      "pdf"
+    ],
+    [
+      "[2025] UKSC 3",
+      29,
+      72,
+      11,
+      907,
+      "html"
+    ],
+    [
+      "[2025] UKSC 3",
+      29,
+      72,
+      11,
+      1058,
+      "html"
+    ],
+    [
+      "[2025] UKSC 3",
+      30,
+      74,
+      12,
+      694,
+      "html"
+    ],
+    [
+      "[2025] UKSC 3",
+      30,
+      74,
+      12,
+      844,
+      "html"
+    ],
+    [
+      "[2025] UKSC 3",
+      31,
+      75,
+      12,
+      528,
+      "html"
+    ],
+    [
+      "[2026] UKSC 13",
+      23,
+      50,
+      10,
+      759,
+      "pdf"
+    ],
+    [
+      "[2026] UKSC 24",
+      232,
+      431,
+      68,
+      2192,
+      "html"
+    ],
+    [
+      "[2026] UKSC 24",
+      232,
+      437,
+      68,
+      2392,
+      "html"
+    ],
+    [
+      "[2026] UKSC 24",
+      232,
+      456,
+      69,
+      2979,
+      "html"
+    ],
+    [
+      "[2026] UKSC 25",
+      76,
+      174,
+      28,
+      577,
+      "html"
+    ],
+    [
+      "[2026] UKSC 25",
+      76,
+      174,
+      28,
+      859,
+      "html"
+    ],
+    [
+      "[2026] UKSC 38",
+      48,
+      67,
+      15,
+      396,
+      "html"
+    ]
+  ],
+  "digit_checks": 18646,
+  "digit_changes": [
+    [
+      "[2024] UKSC 3",
+      101,
+      290,
+      289
+    ],
+    [
+      "[2026] UKSC 16",
+      209,
+      9223,
+      9223
+    ]
+  ],
+  "four_digit_runs": {
+    "totals": {
+      "html": 18900,
+      "pdfium": 18900,
+      "pypdf": 18889
+    },
+    "spans": 7424,
+    "disagreements": [
+      [
+        "[2024] UKSC 3",
+        110,
+        2,
+        2,
+        2,
+        "html"
+      ],
+      [
+        "[2024] UKSC 3",
+        120,
+        1,
+        1,
+        1,
+        "html"
+      ],
+      [
+        "[2024] UKSC 33",
+        80,
+        1,
+        1,
+        0,
+        "pypdf"
+      ],
+      [
+        "[2024] UKSC 37",
+        59,
+        4,
+        4,
+        3,
+        "pypdf"
+      ],
+      [
+        "[2025] UKSC 1",
+        57,
+        1,
+        1,
+        0,
+        "pypdf"
+      ],
+      [
+        "[2025] UKSC 29",
+        19,
+        3,
+        3,
+        2,
+        "pypdf"
+      ],
+      [
+        "[2025] UKSC 33",
+        201,
+        1,
+        1,
+        0,
+        "pypdf"
+      ],
+      [
+        "[2025] UKSC 40",
+        72,
+        8,
+        8,
+        7,
+        "pypdf"
+      ],
+      [
+        "[2025] UKSC 48",
+        65,
+        2,
+        2,
+        1,
+        "pypdf"
+      ],
+      [
+        "[2026] UKSC 6",
+        119,
+        4,
+        4,
+        3,
+        "pypdf"
+      ],
+      [
+        "[2026] UKSC 7",
+        9,
+        1,
+        1,
+        0,
+        "pypdf"
+      ],
+      [
+        "[2026] UKSC 23",
+        37,
+        4,
+        4,
+        3,
+        "pypdf"
+      ],
+      [
+        "[2026] UKSC 37",
+        155,
+        1,
+        1,
+        0,
+        "pypdf"
+      ]
+    ]
+  }
+}

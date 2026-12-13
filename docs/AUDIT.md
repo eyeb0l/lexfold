@@ -1,4 +1,6 @@
-# Acceptance audit
+# Acceptance audit of the November 2026 edition
+
+For the December research, current validation and remaining work, see the [continuation note](STATE.md).
 
 The release separates verified observations, proposed interventions and the tests still needed before anyone acts on a proposal. The legal baseline is 1 January 2025. The later source observations are dated separately.
 

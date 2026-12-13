@@ -1,0 +1,1210 @@
+{
+  "atlas_duplicates": {
+    "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2025-01-01#section-25-2A-b": {
+      "html": "repeated",
+      "html_distinct_lines": 2,
+      "xml_distinct_texts": 2,
+      "xml_occurrences": 2
+    },
+    "https://www.legislation.gov.uk/ukpga/1972/70/section/79/2025-01-01#section-79-2B-a": {
+      "html": "repeated",
+      "html_distinct_lines": 1,
+      "xml_distinct_texts": 1,
+      "xml_occurrences": 2
+    },
+    "https://www.legislation.gov.uk/ukpga/1972/70/section/79/2025-01-01#section-79-2C": {
+      "html": "repeated",
+      "html_distinct_lines": 1,
+      "xml_distinct_texts": 1,
+      "xml_occurrences": 2
+    },
+    "https://www.legislation.gov.uk/ukpga/1984/27/section/55/2025-01-01#section-55-8": {
+      "html": "repeated",
+      "html_distinct_lines": 1,
+      "xml_distinct_texts": 1,
+      "xml_occurrences": 2
+    }
+  },
+  "atlas_sha256": "66e75666ff877a0bd73aad69c859a3dbf88a1670616a5abd11a2d8ab55293d67",
+  "destinations": 8617,
+  "distinct": {
+    "bill-copy": 5,
+    "counted-pages": 5839,
+    "former": 16,
+    "id": 2620,
+    "missing": 2,
+    "nested": 54,
+    "provision": 41,
+    "repeated": 9,
+    "reported-pages": 29,
+    "unchecked-pdf": 59
+  },
+  "documents": 2264,
+  "inventory_sha256": "30203336b81b8d16c129c1a2c9623a72c68f52927fffd00815df183201b35d4e",
+  "observations": 2220,
+  "observations_sha256": "1f779f078ef11a24984a9fc5e42d507a838d7635ff429cae8858ce4f7344dc2b",
+  "occurrences": {
+    "editorial": {
+      "bill-copy": 9,
+      "counted-pages": 16093,
+      "id": 3086,
+      "nested": 59,
+      "repeated": 10,
+      "reported-pages": 37,
+      "unchecked-pdf": 98
+    },
+    "provision": {
+      "former": 16,
+      "provision": 50
+    },
+    "publisher": {
+      "id": 245,
+      "missing": 4,
+      "nested": 2
+    }
+  },
+  "provision_fallbacks": 57,
+  "review": [
+    {
+      "alternative": "https://bills-api.parliament.uk/api/v1/Publications/56527/Documents/5212/Download",
+      "pages": [
+        "sources"
+      ],
+      "result": "bill-copy",
+      "url": "https://bills.parliament.uk/publications/56527/documents/5212#sec_78"
+    },
+    {
+      "alternative": "https://bills-api.parliament.uk/api/v1/Publications/56544/Documents/5217/Download",
+      "pages": [
+        "football",
+        "sources"
+      ],
+      "result": "bill-copy",
+      "url": "https://bills.parliament.uk/publications/56544/documents/5217#sched_2__para_16__subpara_5"
+    },
+    {
+      "alternative": "https://bills-api.parliament.uk/api/v1/Publications/57769/Documents/5630/Download",
+      "pages": [
+        "football",
+        "sources"
+      ],
+      "result": "bill-copy",
+      "url": "https://bills.parliament.uk/publications/57769/documents/5630#sched_2__para_16__subpara_5"
+    },
+    {
+      "alternative": "https://bills-api.parliament.uk/api/v1/Publications/59797/Documents/6229/Download",
+      "pages": [
+        "football",
+        "sources"
+      ],
+      "result": "bill-copy",
+      "url": "https://bills.parliament.uk/publications/59797/documents/6229#sched_2__para_17__subpara_5"
+    },
+    {
+      "alternative": "https://bills-api.parliament.uk/api/v1/Publications/63460/Documents/7319/Download",
+      "pages": [
+        "references",
+        "sources"
+      ],
+      "result": "bill-copy",
+      "url": "https://bills.parliament.uk/publications/63460/documents/7319#sec_47"
+    },
+    {
+      "pages": [
+        "immigration"
+      ],
+      "readings": [],
+      "result": "unchecked-pdf",
+      "url": "https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2025/12/Home-Office-response-to-Law-Commission-Immigration-Rules.pdf#page=18"
+    },
+    {
+      "pages": [
+        "paperwork",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://committees.parliament.uk/publications/45509/documents/225376/default/"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://committees.parliament.uk/publications/45509/documents/225376/default/#page=5"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://committees.parliament.uk/publications/45509/documents/225376/default/"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://committees.parliament.uk/publications/45509/documents/225376/default/#page=8"
+    },
+    {
+      "pages": [
+        "conversion",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://committees.parliament.uk/publications/45511/documents/225524/default/"
+        },
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://committees.parliament.uk/publications/48427/documents/253519/default/"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://committees.parliament.uk/publications/45511/documents/225524/default/#page=19"
+    },
+    {
+      "pages": [
+        "conversion",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://committees.parliament.uk/publications/45511/documents/225524/default/"
+        },
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://committees.parliament.uk/publications/48427/documents/253519/default/"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://committees.parliament.uk/publications/48427/documents/253519/default/#page=9"
+    },
+    {
+      "pages": [
+        "directions"
+      ],
+      "readings": [
+        {
+          "match": "document",
+          "outcome": "indexed-text",
+          "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=celex%3A62015CJ0272"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=celex%3A62015CJ0272#page=7"
+    },
+    {
+      "pages": [
+        "directions"
+      ],
+      "readings": [
+        {
+          "match": "document",
+          "outcome": "indexed-text",
+          "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2000%3A691"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2000%3A691#page=9"
+    },
+    {
+      "pages": [
+        "directions"
+      ],
+      "readings": [
+        {
+          "match": "document",
+          "outcome": "indexed-text",
+          "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2021%3A602"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2021%3A602#page=17"
+    },
+    {
+      "pages": [
+        "directions"
+      ],
+      "readings": [
+        {
+          "match": "document",
+          "outcome": "indexed-text",
+          "source": "https://eur-lex.europa.eu/legal-content/fr/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2016%3A993"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://eur-lex.europa.eu/legal-content/fr/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2016%3A993#page=7"
+    },
+    {
+      "pages": [
+        "directions"
+      ],
+      "readings": [
+        {
+          "match": "document",
+          "outcome": "indexed-text",
+          "source": "https://hudoc.echr.coe.int/app/conversion/docx/pdf?filename=CASE+OF+SAADI+v.+THE+UNITED+KINGDOM.pdf&id=001-84709&library=ECHR"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/pdf?filename=CASE+OF+SAADI+v.+THE+UNITED+KINGDOM.pdf&id=001-84709&library=ECHR#page=28"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/58-04/0004/amend/renters_rm_pbc_1115.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0004/amend/renters_rm_pbc_1115.pdf#page=1"
+    },
+    {
+      "pages": [
+        "safeguards",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/58-04/0004/amend/renters_rm_pbc_1115.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0004/amend/renters_rm_pbc_1115.pdf#page=70"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/58-04/0004/amend/renters_rm_pbc_1115.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0004/amend/renters_rm_pbc_1115.pdf#page=71"
+    },
+    {
+      "pages": [
+        "sources",
+        "switch"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/58-04/0014/230014.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0014/230014.pdf#page=121"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/58-04/0015/230015.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0015/230015.pdf#page=110"
+    },
+    {
+      "pages": [
+        "safeguards",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/58-04/0015/230015.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0015/230015.pdf#page=111"
+    },
+    {
+      "pages": [
+        "conversion",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/58-04/0179/230179.pdf"
+        },
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/58-04/0179/en/230179en.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0179/230179.pdf#page=16"
+    },
+    {
+      "pages": [
+        "conversion",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/58-04/0179/230179.pdf"
+        },
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/58-04/0179/en/230179en.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0179/en/230179en.pdf#page=25"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/59-01/0008/240008lp.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0008/240008lp.pdf#page=339"
+    },
+    {
+      "pages": [
+        "safeguards",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/59-01/0008/240008lp.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0008/240008lp.pdf#page=341"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/59-01/0125/en/240125en.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0125/en/240125en.pdf#page=85"
+    },
+    {
+      "pages": [
+        "certificates",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/59-01/0125/en/240125en.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0125/en/240125en.pdf#page=86"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/59-01/0127/240127.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0127/240127.pdf#page=150"
+    },
+    {
+      "pages": [
+        "safeguards",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/59-01/0127/240127.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0127/240127.pdf#page=151"
+    },
+    {
+      "pages": [
+        "references"
+      ],
+      "readings": [
+        {
+          "match": "document",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/59-01/0205/240205.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0205/240205.pdf#page=41"
+    },
+    {
+      "pages": [
+        "references",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/59-01/0332/240332.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0332/240332.pdf#page=10"
+    },
+    {
+      "pages": [
+        "sources",
+        "switch"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/59-01/0342/en/240342en.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0342/en/240342en.pdf#page=67"
+    },
+    {
+      "pages": [
+        "appeal",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/bills/cbill/59-02/0012/260012lp.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-02/0012/260012lp.pdf#page=51"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://publications.parliament.uk/pa/ld200607/ldjudgmt/jd071031/lloyds-1.htm"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/ld200607/ldjudgmt/jd071031/lloyds.pdf#page=3"
+    },
+    {
+      "pages": [
+        "reports",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/ld200708/ldjudgmt/jd081022/banc.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/ld200708/ldjudgmt/jd081022/banc.pdf#page=1"
+    },
+    {
+      "pages": [
+        "LX-IMM-01",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/ld200809/ldjudgmt/jd090520/odelol.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/ld200809/ldjudgmt/jd090520/odelol.pdf#page=4"
+    },
+    {
+      "pages": [
+        "reports",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://publications.parliament.uk/pa/ld200809/ldjudgmt/jd090701/chart.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://publications.parliament.uk/pa/ld200809/ldjudgmt/jd090701/chart.pdf#page=1"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://researchbriefings.files.parliament.uk/documents/SN07156/SN07156.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://researchbriefings.files.parliament.uk/documents/SN07156/SN07156.pdf#page=14"
+    },
+    {
+      "pages": [
+        "assent"
+      ],
+      "readings": [],
+      "result": "unchecked-pdf",
+      "url": "https://supremecourt.uk/uploads/uksc_2023_0101_press_summary_updated_8c88335044.pdf#page=2"
+    },
+    {
+      "pages": [
+        "assent"
+      ],
+      "readings": [],
+      "result": "unchecked-pdf",
+      "url": "https://supremecourt.uk/uploads/uksc_2023_0101_press_summary_updated_8c88335044.pdf#page=3"
+    },
+    {
+      "pages": [
+        "contribution"
+      ],
+      "readings": [],
+      "result": "unchecked-pdf",
+      "url": "https://supremecourt.uk/uploads/uksc_2023_0110_judgment_225bb619df.pdf#page=77"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://unece.org/DAM/env/pp/Publications/Aarhus_Implementation_Guide_interactive_eng.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://unece.org/DAM/env/pp/Publications/Aarhus_Implementation_Guide_interactive_eng.pdf#page=191"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://unece.org/DAM/env/pp/Publications/Aarhus_Implementation_Guide_interactive_eng.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://unece.org/DAM/env/pp/Publications/Aarhus_Implementation_Guide_interactive_eng.pdf#page=2"
+    },
+    {
+      "pages": [
+        "reports",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://unece.org/fileadmin/DAM/env/pp/compliance/C2018-156/Correspondence_with_the_Party_concerned/frPartyC156_22.10.2019/6_Squire.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://unece.org/fileadmin/DAM/env/pp/compliance/C2018-156/Correspondence_with_the_Party_concerned/frPartyC156_22.10.2019/6_Squire.pdf#page=1"
+    },
+    {
+      "pages": [
+        "ENV-01",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://www.dartmoor.gov.uk/__data/assets/pdf_file/0033/193767/2025-Local-Validation-Checklist-final-Updated-4-11-26.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.dartmoor.gov.uk/__data/assets/pdf_file/0033/193767/2025-Local-Validation-Checklist-final-Updated-4-11-26.pdf#page=59"
+    },
+    {
+      "pages": [
+        "reports",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://www.devereuxchambers.co.uk/assets/docs/general/Marshall_v_Schembri_2020_PIQR_P16.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.devereuxchambers.co.uk/assets/docs/general/Marshall_v_Schembri_2020_PIQR_P16.pdf#page=2"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://www.find-tender.service.gov.uk/Notice/000595-2026/PDF"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.find-tender.service.gov.uk/Notice/000595-2026/PDF#page=1"
+    },
+    {
+      "pages": [
+        "PR-01",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://www.find-tender.service.gov.uk/Notice/000595-2026/PDF"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.find-tender.service.gov.uk/Notice/000595-2026/PDF#page=2"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://www.find-tender.service.gov.uk/Notice/000595-2026/PDF"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.find-tender.service.gov.uk/Notice/000595-2026/PDF#page=3"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://www.find-tender.service.gov.uk/Notice/005237-2025/PDF"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.find-tender.service.gov.uk/Notice/005237-2025/PDF#page=1"
+    },
+    {
+      "pages": [
+        "PR-02",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://www.find-tender.service.gov.uk/Notice/005237-2025/PDF"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.find-tender.service.gov.uk/Notice/005237-2025/PDF#page=3"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://www.find-tender.service.gov.uk/Notice/005238-2025/PDF"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.find-tender.service.gov.uk/Notice/005238-2025/PDF#page=1"
+    },
+    {
+      "pages": [
+        "PR-02",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://www.find-tender.service.gov.uk/Notice/005238-2025/PDF"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.find-tender.service.gov.uk/Notice/005238-2025/PDF#page=3"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://www.find-tender.service.gov.uk/Notice/080117-2025/PDF"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.find-tender.service.gov.uk/Notice/080117-2025/PDF#page=1"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://www.find-tender.service.gov.uk/Notice/080117-2025/PDF"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.find-tender.service.gov.uk/Notice/080117-2025/PDF#page=2"
+    },
+    {
+      "pages": [
+        "PR-02",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://www.find-tender.service.gov.uk/Notice/080117-2025/PDF"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.find-tender.service.gov.uk/Notice/080117-2025/PDF#page=3"
+    },
+    {
+      "pages": [
+        "reports",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://www.judiciary.uk/wp-content/uploads/2019/03/Recovery-Partners-Summary.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2019/03/Recovery-Partners-Summary.pdf#page=1"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "result": "repeated",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06#6.5"
+    },
+    {
+      "pages": [
+        "atlas-ukpga-1971-77"
+      ],
+      "positions": [
+        {
+          "container": "p",
+          "opening": "(b) a person who is a British subject by virtue of Part 4 of the British Nationality Act 1981 and…",
+          "text_sha256": "280179b482bc7bc6ae3ce8da1d08a005274db6cf11d0fccf36ab6b0dc2bfd9aa"
+        },
+        {
+          "container": "p",
+          "opening": "(b) a person who is a British overseas territories citizen by virtue of a connection with…",
+          "text_sha256": "38e71cd09a55315c165d484eadb0a217c96117389adb42f914ba237a661fb063"
+        }
+      ],
+      "result": "repeated",
+      "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2025-01-01#section-25-2A-b"
+    },
+    {
+      "pages": [
+        "atlas-ukpga-1972-70"
+      ],
+      "positions": [
+        {
+          "container": "p",
+          "opening": "(a) is not a person who requires leave under the Immigration Act 1971 to enter or remain in the…",
+          "text_sha256": "15b1da9ca519b2e9afcdc5b18996dee6c5d49729c8ed0c7399734dc5f21659a2"
+        },
+        {
+          "container": "p",
+          "opening": "(a) is not a person who requires leave under the Immigration Act 1971 to enter or remain in the…",
+          "text_sha256": "15b1da9ca519b2e9afcdc5b18996dee6c5d49729c8ed0c7399734dc5f21659a2"
+        }
+      ],
+      "result": "repeated",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/70/section/79/2025-01-01#section-79-2B-a"
+    },
+    {
+      "pages": [
+        "atlas-ukpga-1972-70"
+      ],
+      "positions": [
+        {
+          "container": "p",
+          "opening": "(2C) But a person is not a qualifying Commonwealth citizen by virtue of subsection (2B)(a) if he…",
+          "text_sha256": "7c61632f086365b6e6393acd2cc7c9a39f76dccc3f8fd856ba61286198042cdb"
+        },
+        {
+          "container": "p",
+          "opening": "(2C) But a person is not a qualifying Commonwealth citizen by virtue of subsection (2B)(a) if he…",
+          "text_sha256": "7c61632f086365b6e6393acd2cc7c9a39f76dccc3f8fd856ba61286198042cdb"
+        }
+      ],
+      "result": "repeated",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/70/section/79/2025-01-01#section-79-2C"
+    },
+    {
+      "pages": [
+        "atlas-ukpga-1984-27"
+      ],
+      "positions": [
+        {
+          "container": "p",
+          "opening": "[ F17 (8) For the purpose of enabling Transport for London and any other London authorities to…",
+          "text_sha256": "a225cbcba39caf73d66f9676900814feb6fd393c4b0664d0e9e37b88b0dd0080"
+        },
+        {
+          "container": "p",
+          "opening": "[ F17 (8) For the purpose of enabling Transport for London and any other London authorities to…",
+          "text_sha256": "a225cbcba39caf73d66f9676900814feb6fd393c4b0664d0e9e37b88b0dd0080"
+        }
+      ],
+      "result": "repeated",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/27/section/55/2025-01-01#section-55-8"
+    },
+    {
+      "pages": [
+        "act-ukpga-26",
+        "annotations"
+      ],
+      "result": "missing",
+      "url": "https://www.legislation.gov.uk/ukpga/2016/25/contents#pt_1"
+    },
+    {
+      "pages": [
+        "safeguards"
+      ],
+      "positions": [
+        {
+          "container": "h5",
+          "opening": "261 Telecommunications definitions U.K.",
+          "text_sha256": "52a7c5f9b9d18f77cc6ca0f931396c76acdff245fd9c75c8b269b503ac05b419"
+        },
+        {
+          "container": "h6",
+          "opening": "Communication",
+          "text_sha256": "3981a2b9c1ef7fce8dbf5e3d44fefc58746dee11b3de35655e166c25142612ba"
+        },
+        {
+          "container": "h6",
+          "opening": "Entity data",
+          "text_sha256": "fb62cd29d9a61b290c0f9c62f876958fd4f6947f8fbe77e88c27319b71d04375"
+        },
+        {
+          "container": "h6",
+          "opening": "Events data",
+          "text_sha256": "0cf083eec5eeff2307bb2e7fb535751011c9f1022b356b904d6878e92e79ec7a"
+        },
+        {
+          "container": "h6",
+          "opening": "Communications data",
+          "text_sha256": "0e65175e647a6749f13a60f8a86c62fad4e85f2b706a15d13fb3c841ffa2d000"
+        },
+        {
+          "container": "h6",
+          "opening": "Content of a communication",
+          "text_sha256": "1acd8b486763b1b547626c7baaec75281d6cf2a1940606bbab02a44e2084add2"
+        },
+        {
+          "container": "h6",
+          "opening": "Other definitions",
+          "text_sha256": "806d85ab9411a325bacdd33e49902058c5a3cfce0e64945ff62dd3ead21494aa"
+        }
+      ],
+      "result": "repeated",
+      "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/9/2026-12-01#section-261"
+    },
+    {
+      "pages": [
+        "safeguards"
+      ],
+      "positions": [
+        {
+          "container": "h5",
+          "opening": "262 Postal definitions U.K.",
+          "text_sha256": "8641a528b2cbbdb7e07a1f80c126d4c05e4368a98cd17bf75b77dace5162bfe0"
+        },
+        {
+          "container": "h6",
+          "opening": "Communication",
+          "text_sha256": "3981a2b9c1ef7fce8dbf5e3d44fefc58746dee11b3de35655e166c25142612ba"
+        },
+        {
+          "container": "h6",
+          "opening": "Communications data",
+          "text_sha256": "0e65175e647a6749f13a60f8a86c62fad4e85f2b706a15d13fb3c841ffa2d000"
+        },
+        {
+          "container": "h6",
+          "opening": "Postal data",
+          "text_sha256": "83e0295988b746d2323d88b0cf96a6294f7b6eb07883112eaa126545362cdd66"
+        },
+        {
+          "container": "h6",
+          "opening": "Other definitions",
+          "text_sha256": "806d85ab9411a325bacdd33e49902058c5a3cfce0e64945ff62dd3ead21494aa"
+        }
+      ],
+      "result": "repeated",
+      "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/9/2026-12-01#section-262"
+    },
+    {
+      "pages": [
+        "safeguards"
+      ],
+      "positions": [
+        {
+          "container": "h5",
+          "opening": "264 General definitions: “journalistic material” etc. U.K.",
+          "text_sha256": "12d30054db3a69d38876ca206a9e4f1faf6a6430b4a7059c460ad46abce33d6d"
+        },
+        {
+          "container": "h6",
+          "opening": "Journalistic material",
+          "text_sha256": "808aef8d25332392e4beb31e58ca3fc6b288f9995cd9bf0cd59d93406e042a14"
+        },
+        {
+          "container": "h6",
+          "opening": "Confidential journalistic material",
+          "text_sha256": "e3a2f2bfcbda67ccf029e723758f345c2d3e729c6223d476b1730fd54504abba"
+        }
+      ],
+      "result": "repeated",
+      "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/9/2026-12-01#section-264"
+    },
+    {
+      "pages": [
+        "act-ukpga-26",
+        "annotations"
+      ],
+      "result": "missing",
+      "url": "https://www.legislation.gov.uk/ukpga/2018/12/#sec_3__subsec_4"
+    },
+    {
+      "pages": [
+        "convictions"
+      ],
+      "positions": [
+        {
+          "container": "h4",
+          "opening": "80 Order for conditional discharge E+W",
+          "text_sha256": "4f96920d73ddc6c2cf4a07d9e216ef55828955ddb2f30b09add129f35d1ec0aa"
+        },
+        {
+          "container": "h5",
+          "opening": "Availability",
+          "text_sha256": "12f67f8539c46701e62d1c50254cf025c22a992b06fea6d4c0e19705f21f4cac"
+        },
+        {
+          "container": "h5",
+          "opening": "Exercise of power to make order for conditional discharge",
+          "text_sha256": "5cb7f94c35376321cb927fbc14bf254d823c768a3d29071466399c6613f4b33e"
+        },
+        {
+          "container": "h5",
+          "opening": "Effect on other orders",
+          "text_sha256": "d2a30054d3cb78fbd201dbf26a74a045791422a3b25add18d5865b388859b85d"
+        }
+      ],
+      "result": "repeated",
+      "url": "https://www.legislation.gov.uk/ukpga/2020/17/2025-01-01#section-80"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://www.legislation.govt.nz/act/public/2017/5/en/2017-03-01/sections/DLM7067810/"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.legislation.govt.nz/act/public/2017/5/en/2017-07-14.pdf#page=136"
+    },
+    {
+      "pages": [
+        "history",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://www.legislation.govt.nz/act/public/2019/58/en/2024-06-30.pdf"
+        },
+        {
+          "match": "link",
+          "outcome": "adjacent-editions",
+          "source": "https://www.legislation.govt.nz/act/public/2019/58/en/2024-07-01.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.legislation.govt.nz/act/public/2019/58/en/2024-06-30.pdf#page=47"
+    },
+    {
+      "pages": [
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://www.legislation.govt.nz/act/public/2019/58/en/2024-06-30.pdf"
+        },
+        {
+          "match": "link",
+          "outcome": "adjacent-editions",
+          "source": "https://www.legislation.govt.nz/act/public/2019/58/en/2024-07-01.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.legislation.govt.nz/act/public/2019/58/en/2025-11-13.pdf#page=47"
+    },
+    {
+      "pages": [
+        "history",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://www.legislation.govt.nz/act/public/2019/58/en/2026-11-02.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.legislation.govt.nz/act/public/2019/58/en/2026-11-02.pdf#page=60"
+    },
+    {
+      "pages": [
+        "history",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "adjacent-editions",
+          "source": "https://www.legislation.govt.nz/act/public/2019/58/en/2024-07-01.pdf"
+        },
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://www.legislation.govt.nz/act/public/2026/7/en/2026-03-16B.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.legislation.govt.nz/act/public/2026/7/en/2026-03-16B.pdf#page=25"
+    },
+    {
+      "pages": [
+        "history",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-text",
+          "source": "https://www.legislation.govt.nz/bill/government/2016/134/en/2016-12-14.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www.legislation.govt.nz/bill/government/2016/134/en/2016-12-14.pdf#page=2"
+    },
+    {
+      "pages": [
+        "certificates",
+        "sources"
+      ],
+      "readings": [
+        {
+          "match": "link",
+          "outcome": "indexed-extract",
+          "source": "https://www2.bfi.org.uk/sites/bfi.org.uk/files/downloads/bfi-british-film-certification-cultural-test-for-video-games-guidance-notes-2014-04-01_1.pdf"
+        }
+      ],
+      "result": "unchecked-pdf",
+      "url": "https://www2.bfi.org.uk/sites/bfi.org.uk/files/downloads/bfi-british-film-certification-cultural-test-for-video-games-guidance-notes-2014-04-01_1.pdf#page=5"
+    }
+  ]
+}

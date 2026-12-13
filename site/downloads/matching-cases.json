@@ -1,0 +1,696 @@
+{
+  "readings_sha256": "8b07d49938773feebaac460e93547143f8ea43d7dd8ef9651e2638416489c934",
+  "inputs_sha256": "db65bcb4574a64545212a9cbf73e6d2dce6e202585fe6261138f145666792919",
+  "review_sha256": "b656ee116da1192123a25fa8a55d64697f9216a6cb93252e2e7758e9a89c66a8",
+  "summary": {
+    "2024": {
+      "both_yes": 24,
+      "same_point": 22,
+      "shared_target": 22,
+      "both_held": 23,
+      "same_shared": 21,
+      "same_held": 21,
+      "shared_held": 21,
+      "all_three": 20,
+      "bounds": [
+        20,
+        21
+      ]
+    },
+    "2025": {
+      "both_yes": 18,
+      "same_point": 15,
+      "shared_target": 15,
+      "both_held": 16,
+      "same_shared": 15,
+      "same_held": 14,
+      "shared_held": 14,
+      "all_three": 14,
+      "bounds": [
+        14,
+        14
+      ]
+    },
+    "2026": {
+      "both_yes": 15,
+      "same_point": 14,
+      "shared_target": 13,
+      "both_held": 15,
+      "same_shared": 13,
+      "same_held": 14,
+      "shared_held": 13,
+      "all_three": 13,
+      "bounds": [
+        13,
+        13
+      ]
+    },
+    "all": {
+      "both_yes": 57,
+      "same_point": 51,
+      "shared_target": 50,
+      "both_held": 54,
+      "same_shared": 49,
+      "same_held": 49,
+      "shared_held": 48,
+      "all_three": 47,
+      "bounds": [
+        47,
+        49
+      ]
+    }
+  },
+  "stratified_bounds": [
+    47,
+    48
+  ],
+  "records": [
+    {
+      "citation": "[2024] UKSC 1",
+      "case": "Paul v Royal Wolverhampton NHS Trust and linked appeals",
+      "overlap": "distinct",
+      "authority": "line",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 122,
+      "paper_focus": 121,
+      "review_id": "objections-2024-1"
+    },
+    {
+      "citation": "[2024] UKSC 2",
+      "case": "Herculito Maritime v Gunvor",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 42,
+      "paper_focus": 42,
+      "review_id": "objections-2024-2"
+    },
+    {
+      "citation": "[2024] UKSC 3",
+      "case": "Potanina v Potanin",
+      "overlap": "same",
+      "authority": "line",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 98,
+      "paper_focus": 98,
+      "review_id": "objections-2024-3"
+    },
+    {
+      "citation": "[2024] UKSC 4",
+      "case": "Re Hilland",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 37,
+      "paper_focus": 37,
+      "review_id": "objections-2024-4"
+    },
+    {
+      "citation": "[2024] UKSC 6",
+      "case": "Armstead v Royal & Sun Alliance",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 64,
+      "paper_focus": 64,
+      "review_id": "objections-2024-6"
+    },
+    {
+      "citation": "[2024] UKSC 7",
+      "case": "Re RM (Northern Ireland)",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 82,
+      "paper_focus": 82,
+      "review_id": "objections-2024-7"
+    },
+    {
+      "citation": "[2024] UKSC 9",
+      "case": "Bertino v Public Prosecutor’s Office, Italy",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 56,
+      "paper_focus": 56,
+      "review_id": "objections-2024-9"
+    },
+    {
+      "citation": "[2024] UKSC 10",
+      "case": "Merticariu v Judecatoria Arad, Romania",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 51,
+      "paper_focus": 51,
+      "review_id": "objections-2024-10"
+    },
+    {
+      "citation": "[2024] UKSC 13",
+      "case": "R (AM (Belarus)) v Home Secretary",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 64,
+      "paper_focus": 64,
+      "review_id": "objections-2024-13"
+    },
+    {
+      "citation": "[2024] UKSC 17",
+      "case": "Lifestyle Equities v Ahmed",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 109,
+      "paper_focus": 109,
+      "review_id": "objections-2024-17"
+    },
+    {
+      "citation": "[2024] UKSC 19",
+      "case": "George v Cannell",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "open",
+      "paper": "open",
+      "web_focus": 103,
+      "paper_focus": 103,
+      "review_id": "objections-2024-19"
+    },
+    {
+      "citation": "[2024] UKSC 20",
+      "case": "R (Finch) v Surrey County Council",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 118,
+      "paper_focus": 118,
+      "review_id": "objections-2024-20"
+    },
+    {
+      "citation": "[2024] UKSC 22",
+      "case": "Manchester Ship Canal v United Utilities (No 2)",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 96,
+      "paper_focus": 95,
+      "review_id": "objections-2024-22"
+    },
+    {
+      "citation": "[2024] UKSC 23",
+      "case": "Abbey Healthcare v Augusta 2008",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 81,
+      "paper_focus": 81,
+      "review_id": "objections-2024-23"
+    },
+    {
+      "citation": "[2024] UKSC 24",
+      "case": "Lipton v BA Cityflyer",
+      "overlap": "distinct",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 66,
+      "paper_focus": 80,
+      "review_id": "objections-2024-24"
+    },
+    {
+      "citation": "[2024] UKSC 26",
+      "case": "QX v Home Secretary",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 85,
+      "paper_focus": 85,
+      "review_id": "objections-2024-26"
+    },
+    {
+      "citation": "[2024] UKSC 27",
+      "case": "A1 Properties v Tudor Studios RTM",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 67,
+      "paper_focus": 67,
+      "review_id": "objections-2024-27"
+    },
+    {
+      "citation": "[2024] UKSC 30",
+      "case": "UniCredit Bank v RusChemAlliance",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 59,
+      "paper_focus": 59,
+      "review_id": "objections-2024-30"
+    },
+    {
+      "citation": "[2024] UKSC 31",
+      "case": "Re McAleenon",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 57,
+      "paper_focus": 57,
+      "review_id": "objections-2024-31"
+    },
+    {
+      "citation": "[2024] UKSC 32",
+      "case": "CAO v Home Secretary",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 53,
+      "paper_focus": 64,
+      "review_id": "objections-2024-32"
+    },
+    {
+      "citation": "[2024] UKSC 33",
+      "case": "Tindall v Chief Constable of Thames Valley Police",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 57,
+      "paper_focus": 57,
+      "review_id": "objections-2024-33"
+    },
+    {
+      "citation": "[2024] UKSC 37",
+      "case": "RMT v Nexus",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 67,
+      "paper_focus": 67,
+      "review_id": "objections-2024-37"
+    },
+    {
+      "citation": "[2024] UKSC 38",
+      "case": "Fimbank v KCH Shipping",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 107,
+      "paper_focus": 107,
+      "review_id": "objections-2024-38"
+    },
+    {
+      "citation": "[2024] UKSC 39",
+      "case": "Kireeva v Bedzhamov",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 73,
+      "paper_focus": 73,
+      "review_id": "objections-2024-39"
+    },
+    {
+      "citation": "[2025] UKSC 1",
+      "case": "The Father v Worcestershire County Council",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 97,
+      "paper_focus": 97,
+      "review_id": "objections-2025-1"
+    },
+    {
+      "citation": "[2025] UKSC 3",
+      "case": "El-Khouri v United States",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 82,
+      "paper_focus": 82,
+      "review_id": "objections-2025-3"
+    },
+    {
+      "citation": "[2025] UKSC 7",
+      "case": "Brown v Ridley",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 41,
+      "paper_focus": 41,
+      "review_id": "objections-2025-7"
+    },
+    {
+      "citation": "[2025] UKSC 10",
+      "case": "Rukhadze v Recovery Partners",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 66,
+      "paper_focus": 66,
+      "review_id": "objections-2025-10"
+    },
+    {
+      "citation": "[2025] UKSC 12",
+      "case": "R v Layden",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 95,
+      "paper_focus": 95,
+      "review_id": "objections-2025-12"
+    },
+    {
+      "citation": "[2025] UKSC 14",
+      "case": "The MSC Flaminia",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 164,
+      "paper_focus": 164,
+      "review_id": "objections-2025-14"
+    },
+    {
+      "citation": "[2025] UKSC 21",
+      "case": "URS Corporation v BDW Trading",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 225,
+      "paper_focus": 223,
+      "review_id": "objections-2025-21"
+    },
+    {
+      "citation": "[2025] UKSC 23",
+      "case": "Andrysiewicz v Circuit Court in Lodz, Poland",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 72,
+      "paper_focus": 72,
+      "review_id": "objections-2025-23"
+    },
+    {
+      "citation": "[2025] UKSC 26",
+      "case": "Standish v Standish",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 49,
+      "paper_focus": 49,
+      "review_id": "objections-2025-26"
+    },
+    {
+      "citation": "[2025] UKSC 29",
+      "case": "R v Hayes and R v Palombo",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 148,
+      "paper_focus": 148,
+      "review_id": "objections-2025-29"
+    },
+    {
+      "citation": "[2025] UKSC 33",
+      "case": "Hopcraft v Close Brothers and linked appeals",
+      "overlap": "distinct",
+      "authority": "line",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 199,
+      "paper_focus": 225,
+      "review_id": "objections-2025-33"
+    },
+    {
+      "citation": "[2025] UKSC 34",
+      "case": "Prudential Assurance v HMRC",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 82,
+      "paper_focus": 82,
+      "review_id": "objections-2025-34"
+    },
+    {
+      "citation": "[2025] UKSC 36",
+      "case": "Process & Industrial Developments v Nigeria",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 24,
+      "paper_focus": 24,
+      "review_id": "objections-2025-36"
+    },
+    {
+      "citation": "[2025] UKSC 38",
+      "case": "Daly and Keir v HM Advocate",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 181,
+      "paper_focus": 180,
+      "review_id": "objections-2025-38"
+    },
+    {
+      "citation": "[2025] UKSC 39",
+      "case": "King Crude Carriers v Ridgebury November",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 61,
+      "paper_focus": 63,
+      "review_id": "objections-2025-39"
+    },
+    {
+      "citation": "[2025] UKSC 42",
+      "case": "R (Jwanczuk) v Work and Pensions Secretary",
+      "overlap": "distinct",
+      "authority": "line",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 84,
+      "paper_focus": 81,
+      "review_id": "objections-2025-42"
+    },
+    {
+      "citation": "[2025] UKSC 47",
+      "case": "Re Secretary of State for Northern Ireland",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "open",
+      "paper": "open",
+      "web_focus": 130,
+      "paper_focus": 130,
+      "review_id": "objections-2025-47"
+    },
+    {
+      "citation": "[2025] UKSC 48",
+      "case": "Evans v Barclays Bank",
+      "overlap": "distinct",
+      "authority": "different",
+      "web": "open",
+      "paper": "holds",
+      "web_focus": 152,
+      "paper_focus": 102,
+      "review_id": "objections-2025-48"
+    },
+    {
+      "citation": "[2026] UKSC 2",
+      "case": "Lewis-Ranwell v G4S Health Services",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 165,
+      "paper_focus": 165,
+      "review_id": "objections-2026-2"
+    },
+    {
+      "citation": "[2026] UKSC 3",
+      "case": "Emotional Perception AI v Comptroller General of Patents",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 64,
+      "paper_focus": 64,
+      "review_id": "objections-2026-3"
+    },
+    {
+      "citation": "[2026] UKSC 5",
+      "case": "CCC v Sheffield Teaching Hospitals NHS Foundation Trust",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 64,
+      "paper_focus": 64,
+      "review_id": "objections-2026-5"
+    },
+    {
+      "citation": "[2026] UKSC 6",
+      "case": "THG v Zedra Trust Company",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 155,
+      "paper_focus": 155,
+      "review_id": "objections-2026-6"
+    },
+    {
+      "citation": "[2026] UKSC 9",
+      "case": "Spain v Infrastructure Services Luxembourg and Zimbabwe v Border Timbers",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 142,
+      "paper_focus": 142,
+      "review_id": "objections-2026-9"
+    },
+    {
+      "citation": "[2026] UKSC 13",
+      "case": "Re X and Y (Adoption Order)",
+      "overlap": "same",
+      "authority": "line",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 50,
+      "paper_focus": 86,
+      "review_id": "objections-2026-13"
+    },
+    {
+      "citation": "[2026] UKSC 16",
+      "case": "Reference by the Attorney General for Northern Ireland (deprivation of liberty)",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 207,
+      "paper_focus": 207,
+      "review_id": "objections-2026-16"
+    },
+    {
+      "citation": "[2026] UKSC 22",
+      "case": "R (Bano) v Waltham Forest",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 104,
+      "paper_focus": 104,
+      "review_id": "objections-2026-22"
+    },
+    {
+      "citation": "[2026] UKSC 23",
+      "case": "Great Asia Maritime v Orion Shipping and Trading",
+      "overlap": "part",
+      "authority": "line",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 89,
+      "paper_focus": 92,
+      "review_id": "objections-2026-23"
+    },
+    {
+      "citation": "[2026] UKSC 30",
+      "case": "Augustine v Data Cars",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 87,
+      "paper_focus": 87,
+      "review_id": "objections-2026-30"
+    },
+    {
+      "citation": "[2026] UKSC 31",
+      "case": "Avon Freeholds v Cresta Court E RTM",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 75,
+      "paper_focus": 75,
+      "review_id": "objections-2026-31"
+    },
+    {
+      "citation": "[2026] UKSC 33",
+      "case": "Forthwell v Pontegadea",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 39,
+      "paper_focus": 39,
+      "review_id": "objections-2026-33"
+    },
+    {
+      "citation": "[2026] UKSC 36",
+      "case": "Spain v London Steam-Ship Owners’ Mutual Insurance Association (No 2)",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 84,
+      "paper_focus": 84,
+      "review_id": "objections-2026-36"
+    },
+    {
+      "citation": "[2026] UKSC 37",
+      "case": "R (Foodrise) v HM Treasury",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 152,
+      "paper_focus": 152,
+      "review_id": "objections-2026-37"
+    },
+    {
+      "citation": "[2026] UKSC 38",
+      "case": "Stenner v Teignbridge District Council",
+      "overlap": "same",
+      "authority": "shared",
+      "web": "holds",
+      "paper": "holds",
+      "web_focus": 83,
+      "paper_focus": 74,
+      "review_id": "objections-2026-38"
+    }
+  ]
+}

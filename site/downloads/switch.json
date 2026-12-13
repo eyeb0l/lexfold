@@ -1,0 +1,104 @@
+{
+  "derived": {
+    "combined": 700000,
+    "combined_step5": 238000,
+    "current_only": 600000,
+    "current_step5": 204000,
+    "previous": 800000
+  },
+  "ordinary_steps": "19011e88a9335a6f4c4c030030ebf7aaed96d410779a356d60d79254b7a7bf26",
+  "paragraph21": "c60ac1aafdc7c7ea3ddb92b75193c8827ebd4c3976353197b5ab443429742d60",
+  "parts": [
+    {
+      "actual": "15",
+      "match": true,
+      "printed": "15",
+      "relief": "film",
+      "section": "1195",
+      "source": "https://www.legislation.gov.uk/ukpga/2009/4/part/15/2026-12-01/data.xml"
+    },
+    {
+      "actual": "15A",
+      "match": true,
+      "printed": "15A",
+      "relief": "television",
+      "section": "1216C",
+      "source": "https://www.legislation.gov.uk/ukpga/2009/4/part/15A/2026-12-01/data.xml"
+    },
+    {
+      "actual": "15B",
+      "match": false,
+      "printed": "15",
+      "relief": "video games",
+      "section": "1217C",
+      "source": "https://www.legislation.gov.uk/ukpga/2009/4/part/15B/2026-12-01/data.xml"
+    }
+  ],
+  "published": {
+    "first": 2000000,
+    "new_uk": 600000,
+    "new_world": 1000000,
+    "old_europe": 900000,
+    "old_uk": null,
+    "old_world": 1000000,
+    "second": 1500000
+  },
+  "versions": [
+    {
+      "internal_links": 81,
+      "paragraph18": "24",
+      "paragraph24A": false,
+      "url": "https://www.legislation.gov.uk/ukpga/2024/3/schedule/2/part/5/enacted/data.xml",
+      "valid": null,
+      "version": "enacted"
+    },
+    {
+      "internal_links": 81,
+      "paragraph18": "24",
+      "paragraph24A": false,
+      "url": "https://www.legislation.gov.uk/ukpga/2024/3/schedule/2/part/5/2025-03-20/data.xml",
+      "valid": "2025-03-20",
+      "version": "2025-03-20"
+    },
+    {
+      "internal_links": 81,
+      "paragraph18": "24",
+      "paragraph24A": false,
+      "url": "https://www.legislation.gov.uk/ukpga/2024/3/schedule/2/part/5/2025-11-25/data.xml",
+      "valid": "2025-03-20",
+      "version": "2025-11-25"
+    },
+    {
+      "internal_links": 81,
+      "paragraph18": "24",
+      "paragraph24A": false,
+      "url": "https://www.legislation.gov.uk/ukpga/2024/3/schedule/2/part/5/2025-11-26/data.xml",
+      "valid": "2025-03-20",
+      "version": "2025-11-26"
+    },
+    {
+      "internal_links": 81,
+      "paragraph18": "24",
+      "paragraph24A": false,
+      "url": "https://www.legislation.gov.uk/ukpga/2024/3/schedule/2/part/5/2026-03-17/data.xml",
+      "valid": "2025-03-20",
+      "version": "2026-03-17"
+    },
+    {
+      "internal_links": 0,
+      "paragraph18": "24A",
+      "paragraph24A": true,
+      "url": "https://www.legislation.gov.uk/ukpga/2024/3/schedule/2/part/5/2026-03-18/data.xml",
+      "valid": "2026-03-18",
+      "version": "2026-03-18"
+    },
+    {
+      "internal_links": 0,
+      "paragraph18": "24A",
+      "paragraph24A": true,
+      "url": "https://www.legislation.gov.uk/ukpga/2024/3/schedule/2/part/5/2026-12-01/data.xml",
+      "valid": "2026-06-25",
+      "version": "2026-12-01"
+    }
+  ]
+}

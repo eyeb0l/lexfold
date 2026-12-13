@@ -1,0 +1,3394 @@
+{
+  "baseline": "2025-01-01",
+  "instruments": 61,
+  "counts": {
+    "DocumentURI": 248870,
+    "IdURI": 248870,
+    "P1": 36086,
+    "P2": 109125,
+    "P3": 118140,
+    "P4": 14869,
+    "P5": 149,
+    "P6": 0,
+    "P7": 0,
+    "Primary": 220776,
+    "Secondary": 26743,
+    "Versions": 1352,
+    "embedded": 29498,
+    "embedded_with_id": 1418,
+    "empty_numbers": 58,
+    "id": 250289,
+    "linked_alternatives": 70,
+    "linked_locations": 69,
+    "linked_versions.different_p1": 1018,
+    "linked_versions.mixed": 1,
+    "linked_versions.no_p1": 2,
+    "main.different_p1": 4,
+    "main.no_p1": 1,
+    "main.one_p1": 17,
+    "nodes": 278369,
+    "occurrences_DocumentURI": 48,
+    "occurrences_IdURI": 2125,
+    "occurrences_id": 2125,
+    "occurrences_shortId": 1302,
+    "repeated_DocumentURI": 23,
+    "repeated_IdURI": 1043,
+    "repeated_id": 1043,
+    "repeated_shortId": 227,
+    "same_number.distinct_ids": 115,
+    "same_number.missing_id": 3,
+    "same_number.one_id": 7,
+    "same_number.partial": 1,
+    "shortId": 1460,
+    "within.common_numbered_parent.different_number": 2,
+    "within.common_numbered_parent.same_number": 2,
+    "within.siblings.different_number": 6,
+    "within.siblings.same_number": 8,
+    "within_p1": 18
+  },
+  "cases": [
+    {
+      "instrument": "ukpga/1971/77",
+      "positions": [
+        552,
+        553
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": true,
+      "neighbour": {
+        "position": 551,
+        "path": "./Primary[1]/Body[1]/Part[4]/P1group[4]/P1[1]/P1para[1]/P2[3]/P2para[1]/P3[1]",
+        "scope": "Primary",
+        "p1": 541,
+        "parent": 550,
+        "numbers": [
+          "25",
+          "2A",
+          "a"
+        ],
+        "number": "a",
+        "id": "section-25-2A-a",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/1971/77/section/25/2A/a",
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/a/2025-01-01",
+        "content": "words",
+        "opening": "a British citizen;",
+        "body_sha256": "fbcf61cb308c8b4a4632eae606fef076cdbe837e433133667d87bf814ace84ea",
+        "RestrictExtent": {
+          "value": "E+W+S+N.I.",
+          "up": 5
+        },
+        "RestrictStartDate": {
+          "value": "2022-06-28",
+          "up": 5
+        },
+        "RestrictEndDate": {
+          "value": "2025-10-15",
+          "up": 6
+        }
+      },
+      "occurrences": [
+        {
+          "position": 552,
+          "path": "./Primary[1]/Body[1]/Part[4]/P1group[4]/P1[1]/P1para[1]/P2[3]/P2para[1]/P3[2]",
+          "scope": "Primary",
+          "p1": 541,
+          "parent": 550,
+          "numbers": [
+            "25",
+            "2A",
+            "b"
+          ],
+          "number": "b",
+          "id": "section-25-2A-b",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1971/77/section/25/2A/b",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/b/2025-01-01",
+          "content": "words",
+          "opening": "a person who is a British subject by virtue of Part 4 of the British Nationality Act 1981 and who has the right of abode in the United Kingdom;…",
+          "body_sha256": "fdbd9a077ceab798adc9ef5a34aabed8dc88560f9ed1410c674e2860713926c3",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2022-06-28",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-10-15",
+            "up": 6
+          },
+          "same_number_siblings": [
+            553
+          ],
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "d29p2036",
+              "CommentaryRef": "c9589821"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "key-be8a28a90e8d1c44482f8413c5dfb16f-1633078795994",
+              "CommentaryRef": "key-be8a28a90e8d1c44482f8413c5dfb16f"
+            }
+          ],
+          "subtree_notes": [
+            "c9589821",
+            "key-be8a28a90e8d1c44482f8413c5dfb16f"
+          ]
+        },
+        {
+          "position": 553,
+          "path": "./Primary[1]/Body[1]/Part[4]/P1group[4]/P1[1]/P1para[1]/P2[3]/P2para[1]/P3[3]",
+          "scope": "Primary",
+          "p1": 541,
+          "parent": 550,
+          "numbers": [
+            "25",
+            "2A",
+            "b"
+          ],
+          "number": "b",
+          "id": "section-25-2A-b",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1971/77/section/25/2A/b",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/b/2025-01-01",
+          "content": "words",
+          "opening": "a person who is a British overseas territories citizen by virtue of a connection with Gibraltar.",
+          "body_sha256": "b45d01be8c2101cd251891578c4363ae2e5dcdec1a30c06706d3b26e9204eefd",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2022-06-28",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-10-15",
+            "up": 6
+          },
+          "same_number_siblings": [
+            552
+          ],
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "d29p2036",
+              "CommentaryRef": "c9589821"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "key-be8a28a90e8d1c44482f8413c5dfb16f-1633078795994",
+              "CommentaryRef": "key-be8a28a90e8d1c44482f8413c5dfb16f"
+            }
+          ],
+          "subtree_notes": [
+            "c9589821",
+            "key-be8a28a90e8d1c44482f8413c5dfb16f"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/2025-01-01"
+    },
+    {
+      "instrument": "ukpga/1988/50",
+      "positions": [
+        2115,
+        2126
+      ],
+      "p1": "no_p1",
+      "relation": "other",
+      "same_number": true,
+      "occurrences": [
+        {
+          "position": 2115,
+          "path": "./Primary[1]/Schedules[1]/Schedule[2]/ScheduleBody[1]/Part[1]/Pblock[9]/P1group[1]/P[7]/P3[2]",
+          "scope": "Primary",
+          "p1": null,
+          "parent": null,
+          "numbers": [
+            "aa"
+          ],
+          "number": "aa",
+          "id": "schedule-2-paragraph-aa",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1988/50/schedule/2/paragraph/aa",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1988/50/schedule/2/paragraph/aa/2025-01-01",
+          "content": "words",
+          "opening": "an Irish citizen, or",
+          "body_sha256": "915124ca68f71b0a7a193da9ce60d0dc708ea805593328f56b42fd52635db667",
+          "heading": "Ground 7B",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 4
+          },
+          "RestrictStartDate": {
+            "value": "2020-12-31",
+            "up": 2
+          },
+          "RestrictEndDate": {
+            "value": "2026-05-01",
+            "up": 4
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-97c8bd0536e938c623473068c04b194f-1489431162440",
+              "CommentaryRef": "key-97c8bd0536e938c623473068c04b194f"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "key-f7c46f53831a004524ffe2e65a3ef13e-1624629621172",
+              "CommentaryRef": "key-f7c46f53831a004524ffe2e65a3ef13e"
+            }
+          ],
+          "subtree_notes": [
+            "key-97c8bd0536e938c623473068c04b194f",
+            "key-f7c46f53831a004524ffe2e65a3ef13e"
+          ]
+        },
+        {
+          "position": 2126,
+          "path": "./Primary[1]/Schedules[1]/Schedule[2]/ScheduleBody[1]/Part[2]/Pblock[6]/P1group[1]/P[1]/P3[2]",
+          "scope": "Primary",
+          "p1": null,
+          "parent": null,
+          "numbers": [
+            "aa"
+          ],
+          "number": "aa",
+          "id": "schedule-2-paragraph-aa",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1988/50/schedule/2/paragraph/aa",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1988/50/schedule/2/paragraph/aa/2025-01-01",
+          "content": "words",
+          "opening": "has been guilty of conduct causing or likely to cause a nuisance or annoyance to the landlord of the dwelling-house, or a person employed…",
+          "body_sha256": "f59b9bb1caa3ced3aed71ce2043f950f75092eeac7f34ea3f20fc039bb33e901",
+          "heading": "Ground 14",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 2
+          },
+          "RestrictStartDate": {
+            "value": "2014-05-13",
+            "up": 2
+          },
+          "RestrictEndDate": {
+            "value": "2026-05-01",
+            "up": 4
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "d29p13183",
+              "CommentaryRef": "c12875441"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "key-755ea7aa037302ddc7c28145c9599653-1484832560824",
+              "CommentaryRef": "key-755ea7aa037302ddc7c28145c9599653"
+            }
+          ],
+          "subtree_notes": [
+            "c12875441",
+            "key-755ea7aa037302ddc7c28145c9599653"
+          ]
+        }
+      ]
+    },
+    {
+      "instrument": "ukpga/1988/52",
+      "positions": [
+        201,
+        202
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": true,
+      "neighbour": {
+        "position": 203,
+        "path": "./Primary[1]/Body[1]/Part[1]/Pblock[2]/P1group[8]/P1[1]/P1para[1]/P2[6]",
+        "scope": "Primary",
+        "p1": 193,
+        "parent": 193,
+        "numbers": [
+          "6D",
+          "3"
+        ],
+        "number": "3",
+        "id": "section-6D-3",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/1988/52/section/6D/3",
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/1988/52/section/6D/3/2025-01-01",
+        "content": "words",
+        "opening": "A person may not be arrested under this section while at a hospital as a patient.",
+        "body_sha256": "2f6012d2cbf89d05d3c37c37f2b616edef4542398b761b8e16535d38087ef4ed",
+        "heading": "Motor vehicles: drink and drugs",
+        "RestrictExtent": {
+          "value": "E+W+S+N.I.",
+          "up": 3
+        },
+        "RestrictStartDate": {
+          "value": "2018-03-01",
+          "up": 3
+        },
+        "RestrictEndDate": {
+          "value": "2025-11-27",
+          "up": 5
+        }
+      },
+      "occurrences": [
+        {
+          "position": 201,
+          "path": "./Primary[1]/Body[1]/Part[1]/Pblock[2]/P1group[8]/P1[1]/P1para[1]/P2[4]",
+          "scope": "Primary",
+          "p1": 193,
+          "parent": 193,
+          "numbers": [
+            "6D",
+            "2A"
+          ],
+          "number": "2A",
+          "id": "section-6D-2A",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1988/52/section/6D/2A",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1988/52/section/6D/2A/2025-01-01",
+          "content": "words",
+          "opening": "A person arrested under this section may, instead of being taken to a police station, be detained at or near the place where the preliminary…",
+          "body_sha256": "227082ba393f6d56384e8bb0cf1147c6a208dff2d1e9ebca1f68c1f119b7e22b",
+          "heading": "Motor vehicles: drink and drugs",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 3
+          },
+          "RestrictStartDate": {
+            "value": "2018-03-01",
+            "up": 3
+          },
+          "RestrictEndDate": {
+            "value": "2025-11-27",
+            "up": 5
+          },
+          "same_number_siblings": [
+            202
+          ],
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "d29p555",
+              "CommentaryRef": "c19117571"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "d29p805",
+              "CommentaryRef": "c19219291"
+            }
+          ],
+          "subtree_notes": [
+            "c19117571",
+            "c19219291"
+          ]
+        },
+        {
+          "position": 202,
+          "path": "./Primary[1]/Body[1]/Part[1]/Pblock[2]/P1group[8]/P1[1]/P1para[1]/P2[5]",
+          "scope": "Primary",
+          "p1": 193,
+          "parent": 193,
+          "numbers": [
+            "6D",
+            "2A"
+          ],
+          "number": "2A",
+          "id": "section-6D-2A",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1988/52/section/6D/2A",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1988/52/section/6D/2A/2025-01-01",
+          "content": "words",
+          "opening": "Instead of, or before, arresting a person under this section, a constable may detain the person at or near the place where the preliminary test…",
+          "body_sha256": "c717baea20a74897e63fcd488861b9ed6257708df05f7965be3f2ae621b2b719",
+          "heading": "Motor vehicles: drink and drugs",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 3
+          },
+          "RestrictStartDate": {
+            "value": "2018-03-01",
+            "up": 3
+          },
+          "RestrictEndDate": {
+            "value": "2025-11-27",
+            "up": 5
+          },
+          "same_number_siblings": [
+            201
+          ],
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "d29p555",
+              "CommentaryRef": "c19117571"
+            },
+            {
+              "type": "Substitution",
+              "ChangeId": "key-b7b68a55474f4e0bc7d79e367fdfcbfa-1538429157775",
+              "CommentaryRef": "key-b7b68a55474f4e0bc7d79e367fdfcbfa"
+            }
+          ],
+          "subtree_notes": [
+            "c19117571",
+            "key-b7b68a55474f4e0bc7d79e367fdfcbfa"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/ukpga/1988/52/section/6D/2025-01-01"
+    },
+    {
+      "instrument": "ukpga/1990/43",
+      "positions": [
+        3754,
+        3755
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": true,
+      "neighbour": {
+        "position": 3753,
+        "path": "./Primary[1]/Body[1]/Part[9]/Pblock[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[14]",
+        "scope": "Primary",
+        "p1": 3738,
+        "parent": 3739,
+        "numbers": [
+          "153",
+          "1",
+          "m"
+        ],
+        "number": "m",
+        "id": "section-153-1-m",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/153/1/m",
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/m/2025-01-01",
+        "content": "words",
+        "opening": "the programme known as the special grants programme so far as it relates to the protection, improvement or better understanding of the…",
+        "body_sha256": "986a2bfd0bc9b7ab358f5bf14617ddf17278c9e7a1e5108e63a3e7bd8b03281e",
+        "heading": "Environmental expenditure",
+        "RestrictExtent": {
+          "value": "E+W+S+N.I.",
+          "up": 5
+        },
+        "RestrictStartDate": {
+          "value": "2022-11-17",
+          "up": 5
+        },
+        "RestrictEndDate": {
+          "value": "2025-02-06",
+          "up": 5
+        },
+        "same_number_siblings": [
+          3824
+        ]
+      },
+      "occurrences": [
+        {
+          "position": 3754,
+          "path": "./Primary[1]/Body[1]/Part[9]/Pblock[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[15]",
+          "scope": "Primary",
+          "p1": 3738,
+          "parent": 3739,
+          "numbers": [
+            "153",
+            "1",
+            "n"
+          ],
+          "number": "n",
+          "id": "section-153-1-n",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/153/1/n",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/n/2025-01-01",
+          "content": "words",
+          "opening": "the programmes of regional and islands councils in Scotland, as local authorities exercising functions under the Sewerage (Scotland) Act 1968,…",
+          "body_sha256": "acbac6e27d96bf809d2ce52b9ec92527f4628732f2c4dac984a32add7b258ab6",
+          "heading": "Environmental expenditure",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2022-11-17",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-06",
+            "up": 5
+          },
+          "same_number_siblings": [
+            3755,
+            3825
+          ],
+          "number_markup": [
+            {
+              "type": "Repeal",
+              "ChangeId": "key-a2f1a2bb44eaced7d8dcefbea279ef33-1538059999499",
+              "CommentaryRef": "key-a2f1a2bb44eaced7d8dcefbea279ef33",
+              "RetainText": "true",
+              "SubstitutionRef": "key-a2f1a2bb44eaced7d8dcefbea279ef33-1538059999500",
+              "Extent": "E+W"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "d29p24555",
+              "CommentaryRef": "c13751061"
+            }
+          ],
+          "subtree_notes": [
+            "key-a2f1a2bb44eaced7d8dcefbea279ef33",
+            "c13751061",
+            "c13751071",
+            "c13751081"
+          ]
+        },
+        {
+          "position": 3755,
+          "path": "./Primary[1]/Body[1]/Part[9]/Pblock[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[16]",
+          "scope": "Primary",
+          "p1": 3738,
+          "parent": 3739,
+          "numbers": [
+            "153",
+            "1",
+            "n"
+          ],
+          "number": "n",
+          "id": "section-153-1-n",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/153/1/n",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/n/2025-01-01",
+          "content": "words",
+          "opening": "the Royal Society for the Encouragement of Arts, Manufactures and Commerce so far as its activities relate to the protection, improvement or…",
+          "body_sha256": "aae3d8d0396bb175ac90f3b02fdfb94aff779978440f3f88bd2291377109a2d7",
+          "heading": "Environmental expenditure",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2022-11-17",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-06",
+            "up": 5
+          },
+          "same_number_siblings": [
+            3754,
+            3825
+          ],
+          "number_markup": [
+            {
+              "type": "Repeal",
+              "ChangeId": "key-a2f1a2bb44eaced7d8dcefbea279ef33-1538059999499",
+              "CommentaryRef": "key-a2f1a2bb44eaced7d8dcefbea279ef33",
+              "RetainText": "true",
+              "SubstitutionRef": "key-a2f1a2bb44eaced7d8dcefbea279ef33-1538059999500",
+              "Extent": "E+W"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "c13751091-1538059570814",
+              "CommentaryRef": "c13751091"
+            }
+          ],
+          "subtree_notes": [
+            "key-a2f1a2bb44eaced7d8dcefbea279ef33",
+            "c13751091"
+          ]
+        }
+      ],
+      "other_occurrences": [
+        {
+          "position": 3825,
+          "path": "./Primary[1]/Body[1]/Part[9]/Pblock[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[80]",
+          "scope": "Primary",
+          "p1": 3738,
+          "parent": 3739,
+          "numbers": [
+            "153",
+            "1",
+            "n"
+          ],
+          "number": "n",
+          "id": "section-153-1-nn2",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/153/1/nn2",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/nn2/2025-01-01",
+          "content": "words",
+          "opening": "the Royal Society for the Encouragement of Arts, Manufactures and Commerce so far as its activities relate to the protection, improvement or…",
+          "body_sha256": "4bacc589d682b6672f15cecc68c4a8f670c23ad3bb3adfc63d4bb525ae4275e9",
+          "heading": "Environmental expenditure",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2022-11-17",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-06",
+            "up": 5
+          },
+          "same_number_siblings": [
+            3754,
+            3755
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/2025-01-01"
+    },
+    {
+      "instrument": "ukpga/1990/43",
+      "positions": [
+        3785,
+        3786
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": true,
+      "neighbour": {
+        "position": 3784,
+        "path": "./Primary[1]/Body[1]/Part[9]/Pblock[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[45]",
+        "scope": "Primary",
+        "p1": 3738,
+        "parent": 3739,
+        "numbers": [
+          "153",
+          "1",
+          "qq"
+        ],
+        "number": "qq",
+        "id": "section-153-1-qq",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/153/1/qq",
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/qq/2025-01-01",
+        "content": "words",
+        "opening": "the fund known as the Aggregates Levy Sustainability Fund;",
+        "body_sha256": "6bf8b2c1b8cb11303deb4f461c8558759054d2816a6b5b850f9f8609d21543ed",
+        "heading": "Environmental expenditure",
+        "RestrictExtent": {
+          "value": "E+W+S+N.I.",
+          "up": 5
+        },
+        "RestrictStartDate": {
+          "value": "2022-11-17",
+          "up": 5
+        },
+        "RestrictEndDate": {
+          "value": "2025-02-06",
+          "up": 5
+        }
+      },
+      "occurrences": [
+        {
+          "position": 3785,
+          "path": "./Primary[1]/Body[1]/Part[9]/Pblock[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[46]",
+          "scope": "Primary",
+          "p1": 3738,
+          "parent": 3739,
+          "numbers": [
+            "153",
+            "1",
+            "rr"
+          ],
+          "number": "rr",
+          "id": "section-153-1-rr",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/153/1/rr",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/rr/2025-01-01",
+          "shortId": "section-153-n-rr",
+          "content": "dots",
+          "opening": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+          "body_sha256": "4104160301d5ce1896907f4922bf36c39c58e1470d0815fb69d617cf87f0fdde",
+          "heading": "Environmental expenditure",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2022-11-17",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-06",
+            "up": 5
+          },
+          "same_number_siblings": [
+            3786
+          ],
+          "number_markup": [
+            {
+              "type": "Repeal",
+              "ChangeId": "key-a2f1a2bb44eaced7d8dcefbea279ef33-1538059999499",
+              "CommentaryRef": "key-a2f1a2bb44eaced7d8dcefbea279ef33",
+              "RetainText": "true",
+              "SubstitutionRef": "key-a2f1a2bb44eaced7d8dcefbea279ef33-1538059999500",
+              "Extent": "E+W"
+            }
+          ],
+          "subtree_notes": [
+            "key-a2f1a2bb44eaced7d8dcefbea279ef33",
+            "c18925981"
+          ]
+        },
+        {
+          "position": 3786,
+          "path": "./Primary[1]/Body[1]/Part[9]/Pblock[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[47]",
+          "scope": "Primary",
+          "p1": 3738,
+          "parent": 3739,
+          "numbers": [
+            "153",
+            "1",
+            "rr"
+          ],
+          "number": "rr",
+          "id": "section-153-1-rr",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/153/1/rr",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/rr/2025-01-01",
+          "shortId": "section-153-n-rr",
+          "content": "words",
+          "opening": "any scheme or programme for the purpose of preventing or reducing waste, or of promoting resource efficiency, including (without prejudice to…",
+          "body_sha256": "70296f2dd59193326e28de2e2422d2ce1aeb2c5299d7c7ccf2a465cd5cbc66be",
+          "heading": "Environmental expenditure",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2022-11-17",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-06",
+            "up": 5
+          },
+          "same_number_siblings": [
+            3785
+          ],
+          "number_markup": [
+            {
+              "type": "Repeal",
+              "ChangeId": "key-a2f1a2bb44eaced7d8dcefbea279ef33-1538059999499",
+              "CommentaryRef": "key-a2f1a2bb44eaced7d8dcefbea279ef33",
+              "RetainText": "true",
+              "SubstitutionRef": "key-a2f1a2bb44eaced7d8dcefbea279ef33-1538059999500",
+              "Extent": "E+W"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "d29p24801",
+              "CommentaryRef": "c18925741"
+            },
+            {
+              "type": "Substitution",
+              "ChangeId": "key-1342fe256f53886b3c02879ce8919e5d-1535557263548",
+              "CommentaryRef": "key-1342fe256f53886b3c02879ce8919e5d"
+            }
+          ],
+          "subtree_notes": [
+            "key-a2f1a2bb44eaced7d8dcefbea279ef33",
+            "c18925741",
+            "key-1342fe256f53886b3c02879ce8919e5d"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/2025-01-01"
+    },
+    {
+      "instrument": "ukpga/1990/43",
+      "positions": [
+        3789,
+        3790
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": true,
+      "neighbour": {
+        "position": 3788,
+        "path": "./Primary[1]/Body[1]/Part[9]/Pblock[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[49]",
+        "scope": "Primary",
+        "p1": 3738,
+        "parent": 3739,
+        "numbers": [
+          "153",
+          "1",
+          "tt"
+        ],
+        "number": "tt",
+        "id": "section-153-1-tt",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/153/1/tt",
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/tt/2025-01-01",
+        "content": "words",
+        "opening": "any scheme for the regulation of emissions from motor vehicles.",
+        "body_sha256": "0d68d8b26bda4b55616926943eb00470d9767e59b3d965d73f8009038090258a",
+        "heading": "Environmental expenditure",
+        "RestrictExtent": {
+          "value": "E+W+S+N.I.",
+          "up": 5
+        },
+        "RestrictStartDate": {
+          "value": "2022-11-17",
+          "up": 5
+        },
+        "RestrictEndDate": {
+          "value": "2025-02-06",
+          "up": 5
+        }
+      },
+      "occurrences": [
+        {
+          "position": 3789,
+          "path": "./Primary[1]/Body[1]/Part[9]/Pblock[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[50]",
+          "scope": "Primary",
+          "p1": 3738,
+          "parent": 3739,
+          "numbers": [
+            "153",
+            "1",
+            "uu"
+          ],
+          "number": "uu",
+          "id": "section-153-1-uu",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/153/1/uu",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/uu/2025-01-01",
+          "shortId": "section-153-n-uu",
+          "content": "words",
+          "opening": "the scheme known as the Bio-energy Infrastructure Scheme for Scotland.",
+          "body_sha256": "e035922e29128033c7ee53d6f463c71a8365b54d29394793b5d703a0a951a0d7",
+          "heading": "Environmental expenditure",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2022-11-17",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-06",
+            "up": 5
+          },
+          "same_number_siblings": [
+            3790
+          ],
+          "number_markup": [
+            {
+              "type": "Repeal",
+              "ChangeId": "key-a2f1a2bb44eaced7d8dcefbea279ef33-1538059999499",
+              "CommentaryRef": "key-a2f1a2bb44eaced7d8dcefbea279ef33",
+              "RetainText": "true",
+              "SubstitutionRef": "key-a2f1a2bb44eaced7d8dcefbea279ef33-1538059999500",
+              "Extent": "E+W"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "d29p24821",
+              "CommentaryRef": "c18925891"
+            }
+          ],
+          "subtree_notes": [
+            "key-a2f1a2bb44eaced7d8dcefbea279ef33",
+            "c18925891"
+          ]
+        },
+        {
+          "position": 3790,
+          "path": "./Primary[1]/Body[1]/Part[9]/Pblock[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[51]",
+          "scope": "Primary",
+          "p1": 3738,
+          "parent": 3739,
+          "numbers": [
+            "153",
+            "1",
+            "uu"
+          ],
+          "number": "uu",
+          "id": "section-153-1-uu",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/153/1/uu",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/uu/2025-01-01",
+          "shortId": "section-153-n-uu",
+          "content": "words",
+          "opening": "the International Sustainable Development Fund;",
+          "body_sha256": "5bf2d2acec2c2a4e1037111730c21611cf856ea8e3a5fcb3316cfac106f17c32",
+          "heading": "Environmental expenditure",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2022-11-17",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-06",
+            "up": 5
+          },
+          "same_number_siblings": [
+            3789
+          ],
+          "number_markup": [
+            {
+              "type": "Repeal",
+              "ChangeId": "key-a2f1a2bb44eaced7d8dcefbea279ef33-1538059999499",
+              "CommentaryRef": "key-a2f1a2bb44eaced7d8dcefbea279ef33",
+              "RetainText": "true",
+              "SubstitutionRef": "key-a2f1a2bb44eaced7d8dcefbea279ef33-1538059999500",
+              "Extent": "E+W"
+            },
+            {
+              "type": "Substitution",
+              "ChangeId": "d29p24830",
+              "CommentaryRef": "c19497921"
+            }
+          ],
+          "subtree_notes": [
+            "key-a2f1a2bb44eaced7d8dcefbea279ef33",
+            "c19497921"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/ukpga/1990/43/section/153/1/2025-01-01"
+    },
+    {
+      "instrument": "ukpga/1990/43",
+      "positions": [
+        5207,
+        5208
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": false,
+      "neighbour": {
+        "position": 5206,
+        "path": "./Versions[1]/Version[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[3]",
+        "scope": "Versions",
+        "p1": 5202,
+        "parent": 5203,
+        "numbers": [
+          "34",
+          "1",
+          "ab"
+        ],
+        "number": "ab",
+        "id": "section-34-1-ab",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/34/1/ab",
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/34/1/ab/scotland/2025-01-01",
+        "content": "words",
+        "opening": "to prevent any contravention by any other person of subsection (2A), (2E), (2F), (2I) or (2K);",
+        "body_sha256": "1e7cd2aa6a92cf64caa045b53f9ded4b6193ca97ee487dd173e9209793ae026b",
+        "version": "v00094",
+        "description": "S",
+        "RestrictExtent": {
+          "value": "S",
+          "up": 5
+        },
+        "RestrictStartDate": {
+          "value": "2020-12-04",
+          "up": 5
+        },
+        "RestrictEndDate": {
+          "value": "2025-02-04",
+          "up": 8
+        }
+      },
+      "occurrences": [
+        {
+          "position": 5207,
+          "path": "./Versions[1]/Version[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[4]",
+          "scope": "Versions",
+          "p1": 5202,
+          "parent": 5203,
+          "numbers": [
+            "34",
+            "1",
+            "b"
+          ],
+          "number": "b",
+          "id": "section-34-1-b",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/34/1/b",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/34/1/b/scotland/2025-01-01",
+          "content": "words",
+          "opening": "to prevent the escape of the waste from his control or that of any other person; ...",
+          "body_sha256": "8820e88976638bcf6c2abec5dfc2c3483162161f3d269c031d7de66221ab3ff7",
+          "version": "v00094",
+          "description": "S",
+          "RestrictExtent": {
+            "value": "S",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2020-12-04",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-04",
+            "up": 8
+          },
+          "subtree_notes": [
+            "key-7f23cb56bcfd4fca8bf2f7c8fc5628e1"
+          ]
+        },
+        {
+          "position": 5208,
+          "path": "./Versions[1]/Version[5]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[5]",
+          "scope": "Versions",
+          "p1": 5202,
+          "parent": 5203,
+          "numbers": [
+            "34",
+            "1",
+            "ba"
+          ],
+          "number": "ba",
+          "id": "section-34-1-b",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/34/1/b",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/34/1/b/scotland/2025-01-01",
+          "content": "words",
+          "opening": "on the transfer of any waste oil, to ensure that it is collected separately from other types of waste so as to facilitate a specific treatment,…",
+          "body_sha256": "0cd1bef986010e8c21119c1ede8a19f274853805e6da05d49974e9d6775d2d2b",
+          "version": "v00094",
+          "description": "S",
+          "RestrictExtent": {
+            "value": "S",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2020-12-04",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-04",
+            "up": 8
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-c2fb324f819aff53b9b5a0c247293160-1531487387211",
+              "CommentaryRef": "key-c2fb324f819aff53b9b5a0c247293160"
+            }
+          ],
+          "subtree_notes": [
+            "key-c2fb324f819aff53b9b5a0c247293160",
+            "key-9a2f584fbf531a1ad1fb8d43cc95a5b9",
+            "key-67d20c4a9344a6f78c4c5e898546164f"
+          ]
+        }
+      ],
+      "other_occurrences": [
+        {
+          "position": 579,
+          "path": "./Primary[1]/Body[1]/Part[2]/Pblock[3]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[3]",
+          "scope": "Primary",
+          "p1": 575,
+          "parent": 576,
+          "numbers": [
+            "34",
+            "1",
+            "b"
+          ],
+          "number": "b",
+          "id": "section-34-1-b",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/34/1/b",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/34/1/b/england+wales/2025-01-01",
+          "content": "words",
+          "opening": "to prevent the escape of the waste from his control or that of any other person; and",
+          "body_sha256": "ed2745c5e322aa46e35aa46d905900bc777d5d7b39fa4136b2910ea8723980bd",
+          "heading": "Duty of care etc. as respects waste",
+          "alternative_refs": [
+            "v00094"
+          ],
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2020-12-04",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-08-01",
+            "up": 5
+          }
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/ukpga/1990/43/section/34/1/scotland/2025-01-01"
+    },
+    {
+      "instrument": "ukpga/2006/46",
+      "positions": [
+        1257,
+        1259
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": false,
+      "neighbour": {
+        "position": 1258,
+        "path": "./Primary[1]/Body[1]/Part[8]/Chapter[1]/P1group[1]/P1[1]/P1para[1]/P2[2]",
+        "scope": "Primary",
+        "p1": 1256,
+        "parent": 1256,
+        "numbers": [
+          "112",
+          "2"
+        ],
+        "number": "2",
+        "id": "section-112-2",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2006/46/section/112/2",
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2006/46/section/112/2/2025-01-01",
+        "content": "words",
+        "opening": "Every other person who agrees to become a member of a company, and whose name is entered in its register of members, is a member of the company.",
+        "body_sha256": "3c8ae902a074a2bf4e24f4ed6e4de14bc3435eb555fad90801e9109b32f56370",
+        "RestrictExtent": {
+          "value": "E+W+S+N.I.",
+          "up": 3
+        },
+        "RestrictStartDate": {
+          "value": "2023-10-26",
+          "up": 3
+        },
+        "RestrictEndDate": {
+          "value": "2026-01-26",
+          "up": 3
+        }
+      },
+      "occurrences": [
+        {
+          "position": 1257,
+          "path": "./Primary[1]/Body[1]/Part[8]/Chapter[1]/P1group[1]/P1[1]/P1para[1]/P2[1]",
+          "scope": "Primary",
+          "p1": 1256,
+          "parent": 1256,
+          "numbers": [
+            "112",
+            "1"
+          ],
+          "number": "1",
+          "id": "section-112-1",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/2006/46/section/112/1",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/2006/46/section/112/1/2025-01-01",
+          "content": "words",
+          "opening": "The subscribers of a company's memorandum are deemed to have agreed to become members of the company, and on its registration become members and…",
+          "body_sha256": "4d905fca35735fe31c1e7a5f24e54b87517991375cb1f95d91ad37ceacec6990",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 3
+          },
+          "RestrictStartDate": {
+            "value": "2023-10-26",
+            "up": 3
+          },
+          "RestrictEndDate": {
+            "value": "2026-01-26",
+            "up": 3
+          },
+          "number_markup": [
+            {
+              "type": "CommentaryRef",
+              "Ref": "c20589021"
+            },
+            {
+              "type": "CommentaryRef",
+              "Ref": "c20614941"
+            }
+          ],
+          "subtree_notes": [
+            "c20589021",
+            "c20614941"
+          ]
+        },
+        {
+          "position": 1259,
+          "path": "./Primary[1]/Body[1]/Part[8]/Chapter[1]/P1group[1]/P1[1]/P1para[1]/P2[3]",
+          "scope": "Primary",
+          "p1": 1256,
+          "parent": 1256,
+          "numbers": [
+            "112",
+            "3"
+          ],
+          "number": "3",
+          "id": "section-112-1",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/2006/46/section/112/1",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/2006/46/section/112/1/2025-01-01",
+          "content": "words",
+          "opening": "Where an election under section 128B is in force in respect of a company— a the requirement in subsection (1) to enter particulars of members in…",
+          "body_sha256": "c88f43c17547fbc8b32d874f66fa36fe5580593f2a1918b17dc81f41e5b91bef",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 3
+          },
+          "RestrictStartDate": {
+            "value": "2023-10-26",
+            "up": 3
+          },
+          "RestrictEndDate": {
+            "value": "2026-01-26",
+            "up": 3
+          },
+          "number_markup": [
+            {
+              "type": "Repeal",
+              "ChangeId": "key-6bcf754715ced3e9daa80e4178592faa-1704795904683",
+              "CommentaryRef": "key-6bcf754715ced3e9daa80e4178592faa",
+              "RetainText": "true"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "M_F_99d218da-4c4f-44e5-d7a1-cbf09a66d043-1654694362665",
+              "CommentaryRef": "M_F_99d218da-4c4f-44e5-d7a1-cbf09a66d043"
+            }
+          ],
+          "subtree_notes": [
+            "key-6bcf754715ced3e9daa80e4178592faa",
+            "M_F_99d218da-4c4f-44e5-d7a1-cbf09a66d043"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/ukpga/2006/46/section/112/2025-01-01"
+    },
+    {
+      "instrument": "ukpga/2007/3",
+      "positions": [
+        17587,
+        17600
+      ],
+      "p1": "different_p1",
+      "relation": "other",
+      "same_number": true,
+      "occurrences": [
+        {
+          "position": 17587,
+          "path": "./Primary[1]/Schedules[1]/Schedule[1]/ScheduleBody[1]/Part[2]/Pblock[2]/P1[22]/P1para[1]/P3[1]",
+          "scope": "Primary",
+          "p1": 17586,
+          "parent": 17586,
+          "numbers": [
+            "263",
+            "a"
+          ],
+          "number": "a",
+          "id": "schedule-1-paragraph-272-a",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/2007/3/schedule/1/paragraph/272/a",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/a/2025-01-01",
+          "content": "dots",
+          "opening": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+          "body_sha256": "4104160301d5ce1896907f4922bf36c39c58e1470d0815fb69d617cf87f0fdde",
+          "heading": "Taxes Management Act 1970 (c. 9)",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 2
+          },
+          "RestrictStartDate": {
+            "value": "2010-04-01",
+            "up": 2
+          },
+          "RestrictEndDate": {
+            "value": "2025-03-20",
+            "up": 4
+          },
+          "number_markup": [
+            {
+              "type": "CommentaryRef",
+              "Ref": "key-4106f3cbdcabd2ee6e39d7a3a5d3c2da"
+            }
+          ],
+          "subtree_notes": [
+            "key-4106f3cbdcabd2ee6e39d7a3a5d3c2da"
+          ]
+        },
+        {
+          "position": 17600,
+          "path": "./Primary[1]/Schedules[1]/Schedule[1]/ScheduleBody[1]/Part[2]/Pblock[7]/P1[1]/P1para[1]/P3[1]",
+          "scope": "Primary",
+          "p1": 17599,
+          "parent": 17599,
+          "numbers": [
+            "272",
+            "a"
+          ],
+          "number": "a",
+          "id": "schedule-1-paragraph-272-a",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/2007/3/schedule/1/paragraph/272/a",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/a/2025-01-01",
+          "content": "dots",
+          "opening": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+          "body_sha256": "4104160301d5ce1896907f4922bf36c39c58e1470d0815fb69d617cf87f0fdde",
+          "heading": "Administration of Justice Act 1985 (c. 61)",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 2
+          },
+          "RestrictStartDate": {
+            "value": "2010-04-01",
+            "up": 2
+          },
+          "RestrictEndDate": {
+            "value": "2025-03-20",
+            "up": 4
+          },
+          "number_markup": [
+            {
+              "type": "CommentaryRef",
+              "Ref": "key-bc169f8ba75bd4a6ee6c440bcf815a1d"
+            }
+          ],
+          "subtree_notes": [
+            "key-bc169f8ba75bd4a6ee6c440bcf815a1d"
+          ]
+        }
+      ]
+    },
+    {
+      "instrument": "ukpga/2007/3",
+      "positions": [
+        17588,
+        17601
+      ],
+      "p1": "different_p1",
+      "relation": "other",
+      "same_number": true,
+      "occurrences": [
+        {
+          "position": 17588,
+          "path": "./Primary[1]/Schedules[1]/Schedule[1]/ScheduleBody[1]/Part[2]/Pblock[2]/P1[22]/P1para[1]/P3[2]",
+          "scope": "Primary",
+          "p1": 17586,
+          "parent": 17586,
+          "numbers": [
+            "263",
+            "b"
+          ],
+          "number": "b",
+          "id": "schedule-1-paragraph-272-b",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/2007/3/schedule/1/paragraph/272/b",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/b/2025-01-01",
+          "content": "words",
+          "opening": "after the definition of “ITTOIA 2005” insert—",
+          "body_sha256": "36c959030f9ea18ef16ad2347e826699770350bac7177e963aa10902f88f8a92",
+          "heading": "Taxes Management Act 1970 (c. 9)",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 2
+          },
+          "RestrictStartDate": {
+            "value": "2010-04-01",
+            "up": 2
+          },
+          "RestrictEndDate": {
+            "value": "2025-03-20",
+            "up": 4
+          }
+        },
+        {
+          "position": 17601,
+          "path": "./Primary[1]/Schedules[1]/Schedule[1]/ScheduleBody[1]/Part[2]/Pblock[7]/P1[1]/P1para[1]/P3[2]",
+          "scope": "Primary",
+          "p1": 17599,
+          "parent": 17599,
+          "numbers": [
+            "272",
+            "b"
+          ],
+          "number": "b",
+          "id": "schedule-1-paragraph-272-b",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/2007/3/schedule/1/paragraph/272/b",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/2007/3/schedule/1/paragraph/272/b/2025-01-01",
+          "content": "words",
+          "opening": "after “1988” insert .",
+          "body_sha256": "f61bd6a10820fc0e362cb408efa58bb3f77515f01aa9ea0feca3774acf99bd61",
+          "heading": "Administration of Justice Act 1985 (c. 61)",
+          "RestrictExtent": {
+            "value": "E+W+S+N.I.",
+            "up": 2
+          },
+          "RestrictStartDate": {
+            "value": "2010-04-01",
+            "up": 2
+          },
+          "RestrictEndDate": {
+            "value": "2025-03-20",
+            "up": 4
+          }
+        }
+      ]
+    },
+    {
+      "instrument": "ukpga/2020/17",
+      "positions": [
+        2034,
+        2036
+      ],
+      "p1": "one_p1",
+      "relation": "common_numbered_parent",
+      "same_number": false,
+      "neighbour": {
+        "position": 2033,
+        "path": "./Primary[1]/Body[1]/Group[3]/Part[5]/Chapter[1]/Pblock[4]/P1group[2]/P1[1]/P1para[1]/P2group[2]/P2[1]",
+        "scope": "Primary",
+        "p1": 2031,
+        "parent": 2031,
+        "numbers": [
+          "185",
+          "2"
+        ],
+        "number": "2",
+        "id": "section-185-2",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/section/185/2",
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/section/185/2/2025-01-01",
+        "content": "words",
+        "opening": "An unpaid work requirement is not available for a youth rehabilitation order in respect of an offence unless the offender is aged 16 or 17 when…",
+        "body_sha256": "b5274da37923806c7feed1c1f3ced4536d3b58be7c93d3da3a651201282f1024",
+        "heading": "Unpaid work requirement",
+        "RestrictExtent": {
+          "value": "E+W",
+          "up": 6
+        },
+        "RestrictStartDate": {
+          "value": "2023-07-03",
+          "up": 4
+        },
+        "RestrictEndDate": {
+          "value": "2026-06-29",
+          "up": 6
+        }
+      },
+      "occurrences": [
+        {
+          "position": 2034,
+          "path": "./Primary[1]/Body[1]/Group[3]/Part[5]/Chapter[1]/Pblock[4]/P1group[2]/P1[1]/P1para[1]/P2group[3]/P2[1]",
+          "scope": "Primary",
+          "p1": 2031,
+          "parent": 2031,
+          "numbers": [
+            "185",
+            "3"
+          ],
+          "number": "3",
+          "id": "section-185-3",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/section/185/3",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/section/185/3/2025-01-01",
+          "content": "words",
+          "opening": "A fostering requirement is not available for a youth rehabilitation order other than a youth rehabilitation order with fostering.",
+          "body_sha256": "3c9dc3ee09bb1d970dd333d4051dbf73780ebcc2c6f24397ce5fa0f251de32d1",
+          "heading": "Fostering requirement",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 6
+          },
+          "RestrictStartDate": {
+            "value": "2023-07-03",
+            "up": 4
+          },
+          "RestrictEndDate": {
+            "value": "2026-06-29",
+            "up": 6
+          }
+        },
+        {
+          "position": 2036,
+          "path": "./Primary[1]/Body[1]/Group[3]/Part[5]/Chapter[1]/Pblock[4]/P1group[2]/P1[1]/P1para[1]/P2group[5]/P2[1]",
+          "scope": "Primary",
+          "p1": 2031,
+          "parent": 2031,
+          "numbers": [
+            "185",
+            "5"
+          ],
+          "number": "5",
+          "id": "section-185-3",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/section/185/3",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/section/185/3/2025-01-01",
+          "content": "words",
+          "opening": "An electronic whereabouts monitoring requirement is not available for a youth rehabilitation order in respect of an offence unless the offender…",
+          "body_sha256": "834e70a601c2516271b0762daf6a5caca0ba912eef6c31c5452d9c83467632f5",
+          "heading": "",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 6
+          },
+          "RestrictStartDate": {
+            "value": "2023-07-03",
+            "up": 4
+          },
+          "RestrictEndDate": {
+            "value": "2026-06-29",
+            "up": 6
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-cff76abc866a64430a65c65c07c63722-1658834692501",
+              "CommentaryRef": "key-cff76abc866a64430a65c65c07c63722"
+            }
+          ],
+          "subtree_notes": [
+            "key-cff76abc866a64430a65c65c07c63722"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/ukpga/2020/17/section/185/2025-01-01"
+    },
+    {
+      "instrument": "ukpga/2020/17",
+      "positions": [
+        2185,
+        2186
+      ],
+      "p1": "one_p1",
+      "relation": "common_numbered_parent",
+      "same_number": false,
+      "neighbour": {
+        "position": 2182,
+        "path": "./Primary[1]/Body[1]/Group[3]/Part[5]/Chapter[2]/Pblock[4]/P1group[2]/P1[1]/P1para[1]/P2group[2]/P2[1]",
+        "scope": "Primary",
+        "p1": 2179,
+        "parent": 2179,
+        "numbers": [
+          "207",
+          "3"
+        ],
+        "number": "3",
+        "id": "section-207-3",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/section/207/3",
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/section/207/3/2025-01-01",
+        "content": "words",
+        "opening": "An attendance centre requirement is not an available requirement unless — a the offender was convicted of the offence before the day on which…",
+        "body_sha256": "a8dadca1bb5abac951525c5f35e1c762f26d152ddaa620e07efa3deba7dd4e99",
+        "heading": "Attendance centre requirement",
+        "RestrictExtent": {
+          "value": "E+W",
+          "up": 4
+        },
+        "RestrictStartDate": {
+          "value": "2022-06-28",
+          "up": 4
+        },
+        "RestrictEndDate": {
+          "value": "2026-10-01",
+          "up": 4
+        }
+      },
+      "occurrences": [
+        {
+          "position": 2185,
+          "path": "./Primary[1]/Body[1]/Group[3]/Part[5]/Chapter[2]/Pblock[4]/P1group[2]/P1[1]/P1para[1]/P2group[3]/P2[1]",
+          "scope": "Primary",
+          "p1": 2179,
+          "parent": 2179,
+          "numbers": [
+            "207",
+            "3A"
+          ],
+          "number": "3A",
+          "id": "section-207-4",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/section/207/4",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/section/207/4/2025-01-01",
+          "content": "words",
+          "opening": "A drug testing requirement is not an available requirement if the offender was convicted of the offence before the day on which section 154 of…",
+          "body_sha256": "3993678bc7db217015181d94dd521277607ddacdbaa279a41931cf0083af8b0c",
+          "heading": "Drug testing requirement",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 4
+          },
+          "RestrictStartDate": {
+            "value": "2022-06-28",
+            "up": 4
+          },
+          "RestrictEndDate": {
+            "value": "2026-10-01",
+            "up": 4
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-4033242612f04656971bf2ffcebc299e-1660032940941",
+              "CommentaryRef": "key-4033242612f04656971bf2ffcebc299e"
+            }
+          ],
+          "subtree_notes": [
+            "key-4033242612f04656971bf2ffcebc299e"
+          ]
+        },
+        {
+          "position": 2186,
+          "path": "./Primary[1]/Body[1]/Group[3]/Part[5]/Chapter[2]/Pblock[4]/P1group[2]/P1[1]/P1para[1]/P2group[4]/P2[1]",
+          "scope": "Primary",
+          "p1": 2179,
+          "parent": 2179,
+          "numbers": [
+            "207",
+            "4"
+          ],
+          "number": "4",
+          "id": "section-207-4",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/section/207/4",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/section/207/4/2025-01-01",
+          "content": "words",
+          "opening": "An electronic compliance monitoring requirement is not an available requirement in relation to a community order unless the community order…",
+          "body_sha256": "20fa60ad2344eab25d4fd2a441cdf3235c94b204352b4509c9ba8a962d9ecda7",
+          "heading": "Electronic compliance monitoring requirement",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 4
+          },
+          "RestrictStartDate": {
+            "value": "2022-06-28",
+            "up": 4
+          },
+          "RestrictEndDate": {
+            "value": "2026-10-01",
+            "up": 4
+          }
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/ukpga/2020/17/section/207/2025-01-01"
+    },
+    {
+      "instrument": "uksi/1998/3132",
+      "positions": [
+        48,
+        49,
+        50
+      ],
+      "p1": "different_p1",
+      "relation": "common_numbered_parent",
+      "same_number": false,
+      "occurrences": [
+        {
+          "position": 48,
+          "path": "./Secondary[1]/Body[1]/Part[2]/P1group[1]/P1[1]/P1para[1]/P2[2]/P2para[1]/Tabular[1]/x:table[1]/x:tbody[1]/x:tr[5]/x:td[1]/P1[1]",
+          "scope": "Secondary",
+          "p1": 48,
+          "parent": 43,
+          "numbers": [
+            "2.1",
+            "2",
+            "5"
+          ],
+          "number": "5",
+          "id": "rule-2.1-5-2",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/2.1/5/2",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/5/2/2025-01-01",
+          "content": "words",
+          "opening": "Family proceedings",
+          "body_sha256": "da5229f0b69a335186d17d3ea4bf714f7c3217cb81544ac4d92de968bf39fb0a",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 10
+          },
+          "RestrictStartDate": {
+            "value": "1999-04-26",
+            "up": 0
+          },
+          "RestrictEndDate": {
+            "value": "2026-09-07",
+            "up": 10
+          }
+        },
+        {
+          "position": 49,
+          "path": "./Secondary[1]/Body[1]/Part[2]/P1group[1]/P1[1]/P1para[1]/P2[2]/P2para[1]/Tabular[1]/x:table[1]/x:tbody[1]/x:tr[6]/x:td[1]/P1[1]",
+          "scope": "Secondary",
+          "p1": 49,
+          "parent": 43,
+          "numbers": [
+            "2.1",
+            "2",
+            "6"
+          ],
+          "number": "6",
+          "id": "rule-2.1-5-2",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/2.1/5/2",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/5/2/2025-01-01",
+          "content": "words",
+          "opening": "Adoption proceedings",
+          "body_sha256": "556d4b14efa756c6e006801d9f5ec60a9675a6570db6b240c203afdd74d77290",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 10
+          },
+          "RestrictStartDate": {
+            "value": "1999-04-26",
+            "up": 0
+          },
+          "RestrictEndDate": {
+            "value": "2026-09-07",
+            "up": 10
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-f25855e09fbecb6c4483e6ed946ebb6f-1663952608878",
+              "CommentaryRef": "key-f25855e09fbecb6c4483e6ed946ebb6f"
+            }
+          ],
+          "subtree_notes": [
+            "key-f25855e09fbecb6c4483e6ed946ebb6f"
+          ]
+        },
+        {
+          "position": 50,
+          "path": "./Secondary[1]/Body[1]/Part[2]/P1group[1]/P1[1]/P1para[1]/P2[2]/P2para[1]/Tabular[1]/x:table[1]/x:tbody[1]/x:tr[7]/x:td[1]/P1[1]",
+          "scope": "Secondary",
+          "p1": 50,
+          "parent": 43,
+          "numbers": [
+            "2.1",
+            "2",
+            "7"
+          ],
+          "number": "7",
+          "id": "rule-2.1-5-2",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/2.1/5/2",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/5/2/2025-01-01",
+          "content": "words",
+          "opening": "Election petitions in the High Court",
+          "body_sha256": "7e47c9bd59769bb3f9b6c5151fd00f64ab443181809260253fb361d2508a91e7",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 10
+          },
+          "RestrictStartDate": {
+            "value": "2003-06-02",
+            "up": 0
+          },
+          "RestrictEndDate": {
+            "value": "2026-09-07",
+            "up": 10
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-1f5c9b365e8b51e6900417c29e4cd678-1673258849137",
+              "CommentaryRef": "key-1f5c9b365e8b51e6900417c29e4cd678"
+            }
+          ],
+          "subtree_notes": [
+            "key-1f5c9b365e8b51e6900417c29e4cd678"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/2/2025-01-01"
+    },
+    {
+      "instrument": "uksi/1998/3132",
+      "positions": [
+        2284,
+        2285
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": false,
+      "neighbour": {
+        "position": 2283,
+        "path": "./Secondary[1]/Body[1]/Part[25]/Pblock[1]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[14]",
+        "scope": "Secondary",
+        "p1": 2260,
+        "parent": 2261,
+        "numbers": [
+          "25.1",
+          "1",
+          "n"
+        ],
+        "number": "n",
+        "id": "rule-25.1-1-n",
+        "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/25.1/1/n",
+        "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/25.1/1/n/2025-01-01",
+        "content": "words",
+        "opening": "an order directing a party to prepare and file accounts relating to the dispute ;",
+        "body_sha256": "4da55a438c34fb4709e16ca62c3b39e2378962385175d4889798256a6dc96a14",
+        "RestrictExtent": {
+          "value": "E+W",
+          "up": 5
+        },
+        "RestrictStartDate": {
+          "value": "2007-10-01",
+          "up": 5
+        },
+        "RestrictEndDate": {
+          "value": "2025-04-06",
+          "up": 5
+        }
+      },
+      "occurrences": [
+        {
+          "position": 2284,
+          "path": "./Secondary[1]/Body[1]/Part[25]/Pblock[1]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[15]",
+          "scope": "Secondary",
+          "p1": 2260,
+          "parent": 2261,
+          "numbers": [
+            "25.1",
+            "1",
+            "o"
+          ],
+          "number": "o",
+          "id": "rule-25.1-1-o",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/25.1/1/o",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/25.1/1/o/2025-01-01",
+          "content": "words",
+          "opening": "an order directing any account to be taken or inquiry to be made by the court ; and",
+          "body_sha256": "3c357faac301d3f05689df67de2a97f76d36ef40243a89d084eb632c47e88a1a",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2007-10-01",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 5
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-ee5c1f0c5c383b53652b54ade78bf51b-1670508713431",
+              "CommentaryRef": "key-ee5c1f0c5c383b53652b54ade78bf51b"
+            }
+          ],
+          "subtree_notes": [
+            "key-ee5c1f0c5c383b53652b54ade78bf51b",
+            "key-14049f3718f9bf87c77a97d92a7074f6"
+          ]
+        },
+        {
+          "position": 2285,
+          "path": "./Secondary[1]/Body[1]/Part[25]/Pblock[1]/P1group[1]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[16]",
+          "scope": "Secondary",
+          "p1": 2260,
+          "parent": 2261,
+          "numbers": [
+            "25.1",
+            "1",
+            "p"
+          ],
+          "number": "p",
+          "id": "rule-25.1-1-o",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/25.1/1/o",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/25.1/1/o/2025-01-01",
+          "content": "words",
+          "opening": "an order under Article 9 of Council Directive (EC) 2004/48 on the enforcement of intellectual property rights (order in intellectual property…",
+          "body_sha256": "4e79a7176ee18c036826fa8b0dc8202b045a2ebae822e112fc448b2e83a1ab75",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2007-10-01",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 5
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-14049f3718f9bf87c77a97d92a7074f6-1677759325456",
+              "CommentaryRef": "key-14049f3718f9bf87c77a97d92a7074f6"
+            }
+          ],
+          "subtree_notes": [
+            "key-14049f3718f9bf87c77a97d92a7074f6"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/uksi/1998/3132/rule/25.1/1/2025-01-01"
+    },
+    {
+      "instrument": "uksi/1998/3132",
+      "positions": [
+        2928,
+        2933
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": false,
+      "neighbour": {
+        "position": 2927,
+        "path": "./Secondary[1]/Body[1]/Part[30]/P1group[3]/P1[1]/P1para[1]/P2[2]/P2para[1]/P3[5]",
+        "scope": "Secondary",
+        "p1": 2917,
+        "parent": 2922,
+        "numbers": [
+          "30.3",
+          "2",
+          "e"
+        ],
+        "number": "e",
+        "id": "rule-30.3-2-e",
+        "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/30.3/2/e",
+        "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/30.3/2/e/2025-01-01",
+        "content": "words",
+        "opening": "the importance of the outcome of the claim to the public in general;",
+        "body_sha256": "eff68225496d06573638ae8496855a84f2d5dbb97813341ae7252af13e4c0526",
+        "RestrictExtent": {
+          "value": "E+W",
+          "up": 5
+        },
+        "RestrictStartDate": {
+          "value": "2015-04-06",
+          "up": 5
+        },
+        "RestrictEndDate": {
+          "value": "2025-10-01",
+          "up": 6
+        }
+      },
+      "occurrences": [
+        {
+          "position": 2928,
+          "path": "./Secondary[1]/Body[1]/Part[30]/P1group[3]/P1[1]/P1para[1]/P2[2]/P2para[1]/P3[6]",
+          "scope": "Secondary",
+          "p1": 2917,
+          "parent": 2922,
+          "numbers": [
+            "30.3",
+            "2",
+            "f"
+          ],
+          "number": "f",
+          "id": "rule-30.3-2-f",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/30.3/2/f",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/30.3/2/f/2025-01-01",
+          "content": "words",
+          "opening": "the facilities available to the court at which the claim is being dealt with, particularly in relation to— i any disabilities of a party or…",
+          "body_sha256": "2d1bee9c775e04615a734082c392bd8efe52e54e628cf851c091551579b50a66",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2015-04-06",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-10-01",
+            "up": 6
+          },
+          "number_markup": [
+            {
+              "type": "Substitution",
+              "ChangeId": "key-dd275bd244e033f8e1b332dfe93ebea8-1683124418052",
+              "CommentaryRef": "key-dd275bd244e033f8e1b332dfe93ebea8"
+            }
+          ],
+          "subtree_notes": [
+            "key-dd275bd244e033f8e1b332dfe93ebea8"
+          ]
+        },
+        {
+          "position": 2933,
+          "path": "./Secondary[1]/Body[1]/Part[30]/P1group[3]/P1[1]/P1para[1]/P2[2]/P2para[1]/P3[8]",
+          "scope": "Secondary",
+          "p1": 2917,
+          "parent": 2922,
+          "numbers": [
+            "30.3",
+            "2",
+            "h"
+          ],
+          "number": "h",
+          "id": "rule-30.3-2-f",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/30.3/2/f",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/30.3/2/f/2025-01-01",
+          "content": "words",
+          "opening": "in the case of civil proceedings by or against the Crown, as defined in rule 66.1(2), the location of the relevant government department or…",
+          "body_sha256": "07099935b91f897c15396c89a5741b97fecef5bec0f7c171325764c1af8bdd7c",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2015-04-06",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-10-01",
+            "up": 6
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-ca8a4733e9bb980a3518aacbda19dbc7-1677507972511",
+              "CommentaryRef": "key-ca8a4733e9bb980a3518aacbda19dbc7"
+            }
+          ],
+          "subtree_notes": [
+            "key-ca8a4733e9bb980a3518aacbda19dbc7"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/uksi/1998/3132/rule/30.3/2/2025-01-01"
+    },
+    {
+      "instrument": "uksi/1998/3132",
+      "positions": [
+        4811,
+        4812
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": true,
+      "neighbour": {
+        "position": 4813,
+        "path": "./Secondary[1]/Body[1]/Part[45]/Pblock[4]/P1group[11]/P1[1]/P1para[1]/P3[2]",
+        "scope": "Secondary",
+        "p1": 4809,
+        "parent": 4809,
+        "numbers": [
+          "45.37",
+          "b"
+        ],
+        "number": "b",
+        "id": "rule-45.37-b",
+        "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/45.37/b",
+        "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/45.37/b/2025-01-01",
+        "content": "words",
+        "opening": "any Stage 3 disbursements allowed in accordance with Section IX of this Part.",
+        "body_sha256": "b087a066d2d9f8dda1348ca1230e5ca2375b575196e27c37f01f027f98460da2",
+        "heading": "The Pre-Action Protocols for Low Value Personal Injury Claims in Road Traffic Accidents and Low Value Personal Injury (Employers’ Liability and…",
+        "RestrictExtent": {
+          "value": "E+W",
+          "up": 5
+        },
+        "RestrictStartDate": {
+          "value": "2024-04-06",
+          "up": 3
+        },
+        "RestrictEndDate": {
+          "value": "2025-04-06",
+          "up": 5
+        }
+      },
+      "occurrences": [
+        {
+          "position": 4811,
+          "path": "./Secondary[1]/Body[1]/Part[45]/Pblock[4]/P1group[11]/P1[1]/P1para[1]/P3[1]/P3para[1]/P4[1]",
+          "scope": "Secondary",
+          "p1": 4809,
+          "parent": 4810,
+          "numbers": [
+            "45.37",
+            "a",
+            "i"
+          ],
+          "number": "i",
+          "id": "rule-45.37-a-i",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/45.37/a/i",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/45.37/a/i/2025-01-01",
+          "content": "words",
+          "opening": "on the papers, Stage 3 Type A fixed costs; or",
+          "body_sha256": "e67969e2f645253f123b72feefc6889c2e5217cbce70e8f734ae66cac85c7492",
+          "heading": "The Pre-Action Protocols for Low Value Personal Injury Claims in Road Traffic Accidents and Low Value Personal Injury (Employers’ Liability and…",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 7
+          },
+          "RestrictStartDate": {
+            "value": "2024-04-06",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 7
+          },
+          "same_number_siblings": [
+            4812
+          ],
+          "number_markup": [
+            {
+              "type": "Substitution",
+              "ChangeId": "key-8ed78e3eff468fc080a342c5659897de-1700488297690",
+              "CommentaryRef": "key-8ed78e3eff468fc080a342c5659897de"
+            }
+          ],
+          "subtree_notes": [
+            "key-8ed78e3eff468fc080a342c5659897de"
+          ]
+        },
+        {
+          "position": 4812,
+          "path": "./Secondary[1]/Body[1]/Part[45]/Pblock[4]/P1group[11]/P1[1]/P1para[1]/P3[1]/P3para[1]/P4[2]",
+          "scope": "Secondary",
+          "p1": 4809,
+          "parent": 4810,
+          "numbers": [
+            "45.37",
+            "a",
+            "i"
+          ],
+          "number": "i",
+          "id": "rule-45.37-a-i",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/45.37/a/i",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/45.37/a/i/2025-01-01",
+          "content": "words",
+          "opening": "at a hearing, Stage 3 Type A and B fixed costs;",
+          "body_sha256": "edbf2dcd582fd19dacb1a12447e5bc19581559016cd2c90315455e1602b258f9",
+          "heading": "The Pre-Action Protocols for Low Value Personal Injury Claims in Road Traffic Accidents and Low Value Personal Injury (Employers’ Liability and…",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 7
+          },
+          "RestrictStartDate": {
+            "value": "2024-04-06",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 7
+          },
+          "same_number_siblings": [
+            4811
+          ],
+          "number_markup": [
+            {
+              "type": "Substitution",
+              "ChangeId": "key-8ed78e3eff468fc080a342c5659897de-1700488297690",
+              "CommentaryRef": "key-8ed78e3eff468fc080a342c5659897de"
+            }
+          ],
+          "subtree_notes": [
+            "key-8ed78e3eff468fc080a342c5659897de"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/uksi/1998/3132/rule/45.37/a/2025-01-01"
+    },
+    {
+      "instrument": "uksi/1998/3132",
+      "positions": [
+        6070,
+        6071
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": false,
+      "neighbour": {
+        "position": 6069,
+        "path": "./Secondary[1]/Body[1]/Part[55]/P1group[2]/P1[1]/P1para[1]/P3[6]",
+        "scope": "Secondary",
+        "p1": 6063,
+        "parent": 6063,
+        "numbers": [
+          "55.1",
+          "f"
+        ],
+        "number": "f",
+        "id": "rule-55.1-f",
+        "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/55.1/f",
+        "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/55.1/f/2025-01-01",
+        "content": "words",
+        "opening": "“a demotion claim” means a claim made by a landlord for an order under section 82A of the 1985 Act or section 6A of the 1988 Act (“a demotion…",
+        "body_sha256": "9a90d76e895a822c86a0dd59b4fa916a1bea7ffc71a02e9481ae70e96c650494",
+        "RestrictExtent": {
+          "value": "E+W",
+          "up": 5
+        },
+        "RestrictStartDate": {
+          "value": "2007-10-01",
+          "up": 3
+        },
+        "RestrictEndDate": {
+          "value": "2025-04-06",
+          "up": 5
+        }
+      },
+      "occurrences": [
+        {
+          "position": 6070,
+          "path": "./Secondary[1]/Body[1]/Part[55]/P1group[2]/P1[1]/P1para[1]/P3[7]",
+          "scope": "Secondary",
+          "p1": 6063,
+          "parent": 6063,
+          "numbers": [
+            "55.1",
+            "g"
+          ],
+          "number": "g",
+          "id": "rule-55.1-g",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/55.1/g",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/55.1/g/2025-01-01",
+          "content": "words",
+          "opening": "“a demoted tenancy” means a tenancy created by virtue of a demotion order ; and",
+          "body_sha256": "89388078043fa1863702ed6407bea2ee5756fa63769736b012ecc1913c9c23a0",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2007-10-01",
+            "up": 3
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 5
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-6d372728ca614d30331c2a6aa037d325-1668090295158",
+              "CommentaryRef": "key-6d372728ca614d30331c2a6aa037d325"
+            },
+            {
+              "type": "Substitution",
+              "ChangeId": "key-538d947ed2c3eb2d6d0aec5bff8beed8-1674132545751",
+              "CommentaryRef": "key-538d947ed2c3eb2d6d0aec5bff8beed8"
+            }
+          ],
+          "subtree_notes": [
+            "key-6d372728ca614d30331c2a6aa037d325",
+            "key-538d947ed2c3eb2d6d0aec5bff8beed8",
+            "key-51c09a57e698eed65ef60c531c0425fa"
+          ]
+        },
+        {
+          "position": 6071,
+          "path": "./Secondary[1]/Body[1]/Part[55]/P1group[2]/P1[1]/P1para[1]/P3[8]",
+          "scope": "Secondary",
+          "p1": 6063,
+          "parent": 6063,
+          "numbers": [
+            "55.1",
+            "h"
+          ],
+          "number": "h",
+          "id": "rule-55.1-g",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/55.1/g",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/55.1/g/2025-01-01",
+          "content": "words",
+          "opening": "“a suspension claim” means a claim made by a landlord for an order under section 121A of the 1985 Act.",
+          "body_sha256": "a0babbae802e83d81e10e1cea6af1f456d76b72a28f1557f623d532352db5cdb",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 5
+          },
+          "RestrictStartDate": {
+            "value": "2007-10-01",
+            "up": 3
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 5
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-6d372728ca614d30331c2a6aa037d325-1668090295158",
+              "CommentaryRef": "key-6d372728ca614d30331c2a6aa037d325"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "key-51c09a57e698eed65ef60c531c0425fa-1677509802327",
+              "CommentaryRef": "key-51c09a57e698eed65ef60c531c0425fa"
+            }
+          ],
+          "subtree_notes": [
+            "key-6d372728ca614d30331c2a6aa037d325",
+            "key-51c09a57e698eed65ef60c531c0425fa"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/uksi/1998/3132/rule/55.1/2025-01-01"
+    },
+    {
+      "instrument": "uksi/1998/3132",
+      "positions": [
+        7788,
+        7794,
+        7795
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": false,
+      "neighbour": {
+        "position": 7787,
+        "path": "./Secondary[1]/Body[1]/Part[67]/Pblock[3]/P1group[1]/P1[1]/P1para[1]/P2[2]/P2para[1]/P3[2]",
+        "scope": "Secondary",
+        "p1": 7779,
+        "parent": 7785,
+        "numbers": [
+          "65.11",
+          "2",
+          "a"
+        ],
+        "number": "a",
+        "id": "rule-65.11-2-a",
+        "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/65.11/2/a",
+        "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/65.11/2/a/2025-01-01",
+        "content": "words",
+        "opening": "“a demotion claim” means a claim made by a landlord for a demotion order; ...",
+        "body_sha256": "e1a9daf6ec7fbcb3e814979015814fcac5695a7a48e644613986bfcf2f6aead7",
+        "RestrictExtent": {
+          "value": "E+W",
+          "up": 7
+        },
+        "RestrictStartDate": {
+          "value": "2022-12-01",
+          "up": 5
+        },
+        "RestrictEndDate": {
+          "value": "2025-04-06",
+          "up": 7
+        }
+      },
+      "occurrences": [
+        {
+          "position": 7788,
+          "path": "./Secondary[1]/Body[1]/Part[67]/Pblock[3]/P1group[1]/P1[1]/P1para[1]/P2[2]/P2para[1]/P3[3]",
+          "scope": "Secondary",
+          "p1": 7779,
+          "parent": 7785,
+          "numbers": [
+            "65.11",
+            "2",
+            "b"
+          ],
+          "number": "b",
+          "id": "rule-65.11-2-b",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/65.11/2/b",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/65.11/2/b/2025-01-01",
+          "content": "words",
+          "opening": "“a demoted tenancy” means a tenancy created by virtue of a demotion order ;",
+          "body_sha256": "734b82c30d742d90a1a2b5287d9c7017f5ae06f61e3feb3f23afb7ba470679b4",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 7
+          },
+          "RestrictStartDate": {
+            "value": "2022-12-01",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 7
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-fe983083cb3d124dd305ab0b59611da3-1674136664300",
+              "CommentaryRef": "key-fe983083cb3d124dd305ab0b59611da3"
+            }
+          ],
+          "subtree_notes": [
+            "key-fe983083cb3d124dd305ab0b59611da3"
+          ]
+        },
+        {
+          "position": 7794,
+          "path": "./Secondary[1]/Body[1]/Part[67]/Pblock[3]/P1group[1]/P1[1]/P1para[1]/P2[2]/P2para[1]/P3[9]",
+          "scope": "Secondary",
+          "p1": 7779,
+          "parent": 7785,
+          "numbers": [
+            "65.11",
+            "2",
+            "c"
+          ],
+          "number": "c",
+          "id": "rule-65.11-2-b",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/65.11/2/b",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/65.11/2/b/2025-01-01",
+          "content": "words",
+          "opening": "“suspension claim” means a claim made by a landlord for a suspension order; and",
+          "body_sha256": "5bd7b683c3ea6c5d219d7266692f9f5b368bd877fc9c96a834e56f41757ca817",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 7
+          },
+          "RestrictStartDate": {
+            "value": "2022-12-01",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 7
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-fe983083cb3d124dd305ab0b59611da3-1674136664300",
+              "CommentaryRef": "key-fe983083cb3d124dd305ab0b59611da3"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "key-688f5de8c320e7bc7c30d96d7d1c1ea4-1677514593865",
+              "CommentaryRef": "key-688f5de8c320e7bc7c30d96d7d1c1ea4"
+            }
+          ],
+          "subtree_notes": [
+            "key-fe983083cb3d124dd305ab0b59611da3",
+            "key-688f5de8c320e7bc7c30d96d7d1c1ea4"
+          ]
+        },
+        {
+          "position": 7795,
+          "path": "./Secondary[1]/Body[1]/Part[67]/Pblock[3]/P1group[1]/P1[1]/P1para[1]/P2[2]/P2para[1]/P3[10]",
+          "scope": "Secondary",
+          "p1": 7779,
+          "parent": 7785,
+          "numbers": [
+            "65.11",
+            "2",
+            "d"
+          ],
+          "number": "d",
+          "id": "rule-65.11-2-b",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/65.11/2/b",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/65.11/2/b/2025-01-01",
+          "content": "words",
+          "opening": "“suspension period” means the period during which the suspension order suspends the right to buy in relation to the dwelling house.",
+          "body_sha256": "5e761c5bc3f6d46a21360141b359404d033d5c5c4dac7231b48cb079f9eccd24",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 7
+          },
+          "RestrictStartDate": {
+            "value": "2022-12-01",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 7
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-fe983083cb3d124dd305ab0b59611da3-1674136664300",
+              "CommentaryRef": "key-fe983083cb3d124dd305ab0b59611da3"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "key-688f5de8c320e7bc7c30d96d7d1c1ea4-1677514593865",
+              "CommentaryRef": "key-688f5de8c320e7bc7c30d96d7d1c1ea4"
+            }
+          ],
+          "subtree_notes": [
+            "key-fe983083cb3d124dd305ab0b59611da3",
+            "key-688f5de8c320e7bc7c30d96d7d1c1ea4"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/uksi/1998/3132/rule/65.11/2/2025-01-01"
+    },
+    {
+      "instrument": "uksi/1998/3132",
+      "positions": [
+        8531,
+        8582
+      ],
+      "p1": "different_p1",
+      "relation": "other",
+      "same_number": true,
+      "occurrences": [
+        {
+          "position": 8531,
+          "path": "./Secondary[1]/Body[1]/Part[75]/Pblock[1]/P1group[2]/P1[1]/P1para[1]/P2[6]",
+          "scope": "Secondary",
+          "p1": 8523,
+          "parent": 8523,
+          "numbers": [
+            "73.3",
+            "8"
+          ],
+          "number": "8",
+          "id": "rule-73.3-8",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/73.3/8",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/73.3/8/2025-01-01",
+          "content": "dots",
+          "opening": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+          "body_sha256": "4104160301d5ce1896907f4922bf36c39c58e1470d0815fb69d617cf87f0fdde",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 3
+          },
+          "RestrictStartDate": {
+            "value": "2023-08-14",
+            "up": 3
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 6
+          },
+          "number_markup": [
+            {
+              "type": "CommentaryRef",
+              "Ref": "M_F_d438d960-ac27-4edf-b316-206a2a57895e"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "key-2c19800aed515831ce1f85e551322f5f-1669721190041",
+              "CommentaryRef": "key-2c19800aed515831ce1f85e551322f5f"
+            },
+            {
+              "type": "Substitution",
+              "ChangeId": "key-fdbca829a1eadd8b270e2bd2b8a32cf5-1691600772430",
+              "CommentaryRef": "key-fdbca829a1eadd8b270e2bd2b8a32cf5"
+            }
+          ],
+          "subtree_notes": [
+            "M_F_d438d960-ac27-4edf-b316-206a2a57895e",
+            "key-2c19800aed515831ce1f85e551322f5f",
+            "key-fdbca829a1eadd8b270e2bd2b8a32cf5"
+          ]
+        },
+        {
+          "position": 8582,
+          "path": "./Secondary[1]/Body[1]/Part[75]/Pblock[1]/P1group[6]/P1[1]/P1para[1]/P2[8]",
+          "scope": "Secondary",
+          "p1": 8558,
+          "parent": 8558,
+          "numbers": [
+            "73.7",
+            "8"
+          ],
+          "number": "8",
+          "id": "rule-73.3-8",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/73.3/8",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/73.3/8/2025-01-01",
+          "content": "words",
+          "opening": "Where paragraph (1) or (5) requires service of the application notice, interim charging order and any documents filed in support of the…",
+          "body_sha256": "5751b799a7ec6f45c314cf71f29f8071c1f9b4ca2493cf59f5a17aa85a35a660",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 6
+          },
+          "RestrictStartDate": {
+            "value": "2023-08-14",
+            "up": 3
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 6
+          },
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-2c19800aed515831ce1f85e551322f5f-1669721190041",
+              "CommentaryRef": "key-2c19800aed515831ce1f85e551322f5f"
+            },
+            {
+              "type": "Substitution",
+              "ChangeId": "key-fdbca829a1eadd8b270e2bd2b8a32cf5-1691600772430",
+              "CommentaryRef": "key-fdbca829a1eadd8b270e2bd2b8a32cf5"
+            },
+            {
+              "type": "Addition",
+              "ChangeId": "key-a715bc1b34096d2a516f401c925efba7-1699892985954",
+              "CommentaryRef": "key-a715bc1b34096d2a516f401c925efba7"
+            }
+          ],
+          "subtree_notes": [
+            "key-2c19800aed515831ce1f85e551322f5f",
+            "key-fdbca829a1eadd8b270e2bd2b8a32cf5",
+            "key-a715bc1b34096d2a516f401c925efba7"
+          ]
+        }
+      ]
+    },
+    {
+      "instrument": "uksi/1998/3132",
+      "positions": [
+        10263,
+        10266
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": true,
+      "neighbour": {
+        "position": 10262,
+        "path": "./Secondary[1]/Body[1]/Part[84]/Pblock[3]/P1group[5]/P1[1]/P1para[1]/P2[2]",
+        "scope": "Secondary",
+        "p1": 10257,
+        "parent": 10257,
+        "numbers": [
+          "82.23",
+          "2"
+        ],
+        "number": "2",
+        "id": "rule-82.23-2",
+        "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/82.23/2",
+        "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/82.23/2/2025-01-01",
+        "content": "words",
+        "opening": "Any directions hearing shall take place in the absence of the specially represented party and the specially represented party’s legal…",
+        "body_sha256": "37ba4a2fda83693719fd193c96519ea66c367520483e33f28bc1a828f2c7fc99",
+        "heading": "Applications under section 6(2) of the Act",
+        "RestrictExtent": {
+          "value": "E+W",
+          "up": 3
+        },
+        "RestrictStartDate": {
+          "value": "2013-06-27",
+          "up": 3
+        },
+        "RestrictEndDate": {
+          "value": "2025-04-06",
+          "up": 3
+        }
+      },
+      "occurrences": [
+        {
+          "position": 10263,
+          "path": "./Secondary[1]/Body[1]/Part[84]/Pblock[3]/P1group[5]/P1[1]/P1para[1]/P2[3]",
+          "scope": "Secondary",
+          "p1": 10257,
+          "parent": 10257,
+          "numbers": [
+            "82.23",
+            "3"
+          ],
+          "number": "3",
+          "id": "rule-82.23-3",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/82.23/3",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/82.23/3/2025-01-01",
+          "content": "words",
+          "opening": "At the directions hearing the court must give directions— a for the hearing of the application; and b specifying a date and time by which the…",
+          "body_sha256": "72c0ea62bb37c25d9543267bf4bb296deede9c8de1f4590f6c27c29e45a62304",
+          "heading": "Applications under section 6(2) of the Act",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 3
+          },
+          "RestrictStartDate": {
+            "value": "2013-06-27",
+            "up": 3
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 3
+          },
+          "same_number_siblings": [
+            10266
+          ],
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-c2b447dcce072522f2e795ce120ccaaf-1686129317414",
+              "CommentaryRef": "key-c2b447dcce072522f2e795ce120ccaaf"
+            }
+          ],
+          "subtree_notes": [
+            "key-c2b447dcce072522f2e795ce120ccaaf"
+          ]
+        },
+        {
+          "position": 10266,
+          "path": "./Secondary[1]/Body[1]/Part[84]/Pblock[3]/P1group[5]/P1[1]/P1para[1]/P2[4]",
+          "scope": "Secondary",
+          "p1": 10257,
+          "parent": 10257,
+          "numbers": [
+            "82.23",
+            "3"
+          ],
+          "number": "3",
+          "id": "rule-82.23-3",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/82.23/3",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/82.23/3/2025-01-01",
+          "content": "words",
+          "opening": "The hearing of the application shall take place in the absence of the specially represented party and the specially represented party’s legal…",
+          "body_sha256": "e8f37b204d05588052eb90437734f65b8fc0404d537edba5ad20e2203593729e",
+          "heading": "Applications under section 6(2) of the Act",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 3
+          },
+          "RestrictStartDate": {
+            "value": "2013-06-27",
+            "up": 3
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 3
+          },
+          "same_number_siblings": [
+            10263
+          ],
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "key-c2b447dcce072522f2e795ce120ccaaf-1686129317414",
+              "CommentaryRef": "key-c2b447dcce072522f2e795ce120ccaaf"
+            }
+          ],
+          "subtree_notes": [
+            "key-c2b447dcce072522f2e795ce120ccaaf"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/uksi/1998/3132/rule/82.23/2025-01-01"
+    },
+    {
+      "instrument": "uksi/1998/3132",
+      "positions": [
+        10935,
+        10936
+      ],
+      "p1": "one_p1",
+      "relation": "siblings",
+      "same_number": true,
+      "neighbour": {
+        "position": 10934,
+        "path": "./Secondary[1]/Body[1]/Part[87]/Pblock[1]/P1group[2]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[21]/P3para[1]/P4[5]",
+        "scope": "Secondary",
+        "p1": 10893,
+        "parent": 10929,
+        "numbers": [
+          "85.2",
+          "1",
+          "u",
+          "v"
+        ],
+        "number": "v",
+        "id": "rule-85.2-1-u-v",
+        "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/85.2/1/u/v",
+        "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/85.2/1/u/v/2025-01-01",
+        "content": "words",
+        "opening": "“interest”;",
+        "body_sha256": "b2e83ea1ca9f709e41396827049055acd256f6aac42c0cc1cb219cf6aff308d3",
+        "heading": "Scope and Interpretation",
+        "RestrictExtent": {
+          "value": "E+W",
+          "up": 10
+        },
+        "RestrictStartDate": {
+          "value": "2014-04-06",
+          "up": 7
+        },
+        "RestrictEndDate": {
+          "value": "2025-04-06",
+          "up": 10
+        }
+      },
+      "occurrences": [
+        {
+          "position": 10935,
+          "path": "./Secondary[1]/Body[1]/Part[87]/Pblock[1]/P1group[2]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[21]/P3para[1]/P4[6]",
+          "scope": "Secondary",
+          "p1": 10893,
+          "parent": 10929,
+          "numbers": [
+            "85.2",
+            "1",
+            "u",
+            "vi"
+          ],
+          "number": "vi",
+          "id": "rule-85.2-1-u-vi",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/85.2/1/u/vi",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/85.2/1/u/vi/2025-01-01",
+          "content": "words",
+          "opening": "“money”;",
+          "body_sha256": "c0fa3db7c9254692db67df88713bf558f011d539f1ee50d140b339a8f1d6af4b",
+          "heading": "Scope and Interpretation",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 10
+          },
+          "RestrictStartDate": {
+            "value": "2014-04-06",
+            "up": 7
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 10
+          },
+          "same_number_siblings": [
+            10936
+          ],
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "M_F_ebb82624-0035-4429-b79d-70a59c1c9cb2-1687173890517",
+              "CommentaryRef": "M_F_ebb82624-0035-4429-b79d-70a59c1c9cb2"
+            }
+          ],
+          "subtree_notes": [
+            "M_F_ebb82624-0035-4429-b79d-70a59c1c9cb2"
+          ]
+        },
+        {
+          "position": 10936,
+          "path": "./Secondary[1]/Body[1]/Part[87]/Pblock[1]/P1group[2]/P1[1]/P1para[1]/P2[1]/P2para[1]/P3[21]/P3para[1]/P4[7]",
+          "scope": "Secondary",
+          "p1": 10893,
+          "parent": 10929,
+          "numbers": [
+            "85.2",
+            "1",
+            "u",
+            "vi"
+          ],
+          "number": "vi",
+          "id": "rule-85.2-1-u-vi",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/85.2/1/u/vi",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/85.2/1/u/vi/2025-01-01",
+          "content": "words",
+          "opening": "“premises”;",
+          "body_sha256": "b5e19e80cf001f5aa8ce5943121c481e6732a5a219822b8d321266b7829da221",
+          "heading": "Scope and Interpretation",
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 10
+          },
+          "RestrictStartDate": {
+            "value": "2014-04-06",
+            "up": 7
+          },
+          "RestrictEndDate": {
+            "value": "2025-04-06",
+            "up": 10
+          },
+          "same_number_siblings": [
+            10935
+          ],
+          "number_markup": [
+            {
+              "type": "Addition",
+              "ChangeId": "M_F_ebb82624-0035-4429-b79d-70a59c1c9cb2-1687173890517",
+              "CommentaryRef": "M_F_ebb82624-0035-4429-b79d-70a59c1c9cb2"
+            }
+          ],
+          "subtree_notes": [
+            "M_F_ebb82624-0035-4429-b79d-70a59c1c9cb2"
+          ]
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/uksi/1998/3132/rule/85.2/1/u/2025-01-01"
+    },
+    {
+      "instrument": "uksi/2013/376",
+      "positions": [
+        1255,
+        1257
+      ],
+      "p1": "one_p1",
+      "relation": "common_numbered_parent",
+      "same_number": true,
+      "neighbour": {
+        "position": 1252,
+        "path": "./Secondary[1]/Body[1]/Part[8]/Chapter[2]/Pblock[2]/P1group[4]/P1[1]/P1para[1]/P2[2]/P2para[1]/P3[2]",
+        "scope": "Secondary",
+        "p1": 1243,
+        "parent": 1250,
+        "numbers": [
+          "109",
+          "2",
+          "b"
+        ],
+        "number": "b",
+        "id": "regulation-109-2-b",
+        "IdURI": "http://www.legislation.gov.uk/id/uksi/2013/376/regulation/109/2/b",
+        "DocumentURI": "http://www.legislation.gov.uk/uksi/2013/376/regulation/109/2/b/2025-01-01",
+        "content": "words",
+        "opening": "where that date falls outside a period of entitlement to universal credit, from the beginning of the first assessment period in relation to any…",
+        "body_sha256": "e99f19d7887e443a927f5b132fb8a719987476089051b957052565336db0823e",
+        "heading": "When reduction to have effect",
+        "RestrictExtent": {
+          "value": "E+W+S",
+          "up": 5
+        },
+        "RestrictStartDate": {
+          "value": "2016-07-25",
+          "up": 5
+        },
+        "RestrictEndDate": {
+          "value": "2025-02-28",
+          "up": 9
+        }
+      },
+      "occurrences": [
+        {
+          "position": 1255,
+          "path": "./Secondary[1]/Body[1]/Part[8]/Chapter[2]/Pblock[3]/P1group[1]/P1[1]/P1para[1]/P2group[1]/P2para[2]/P3[1]",
+          "scope": "Secondary",
+          "p1": 1254,
+          "parent": 1254,
+          "numbers": [
+            "110",
+            "a"
+          ],
+          "number": "a",
+          "id": "regulation-110-a",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/2013/376/regulation/110/a",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/2013/376/regulation/110/a/2025-01-01",
+          "content": "words",
+          "opening": "in the assessment period; or",
+          "body_sha256": "569f31391dfd309e1c9a7547566322e36dc36f77be679c16e5ad4ee9e0f7a14a",
+          "heading": "Step 1",
+          "RestrictExtent": {
+            "value": "E+W+S",
+            "up": 9
+          },
+          "RestrictStartDate": {
+            "value": "2013-04-29",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-28",
+            "up": 9
+          }
+        },
+        {
+          "position": 1257,
+          "path": "./Secondary[1]/Body[1]/Part[8]/Chapter[2]/Pblock[3]/P1group[1]/P1[1]/P1para[1]/P2group[3]/P2para[2]/P3[1]",
+          "scope": "Secondary",
+          "p1": 1254,
+          "parent": 1254,
+          "numbers": [
+            "110",
+            "a"
+          ],
+          "number": "a",
+          "id": "regulation-110-a",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/2013/376/regulation/110/a",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/2013/376/regulation/110/a/2025-01-01",
+          "content": "words",
+          "opening": "the amount of the standard allowance applicable to the award; or",
+          "body_sha256": "91825831f9b2d9884425bcd24dd3ea4d2a8441b1cae686e7951a18c058b1bfc2",
+          "heading": "Step 3",
+          "RestrictExtent": {
+            "value": "E+W+S",
+            "up": 9
+          },
+          "RestrictStartDate": {
+            "value": "2013-04-29",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-28",
+            "up": 9
+          }
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/uksi/2013/376/regulation/110/2025-01-01"
+    },
+    {
+      "instrument": "uksi/2013/376",
+      "positions": [
+        1256,
+        1258
+      ],
+      "p1": "one_p1",
+      "relation": "common_numbered_parent",
+      "same_number": true,
+      "neighbour": {
+        "position": 1252,
+        "path": "./Secondary[1]/Body[1]/Part[8]/Chapter[2]/Pblock[2]/P1group[4]/P1[1]/P1para[1]/P2[2]/P2para[1]/P3[2]",
+        "scope": "Secondary",
+        "p1": 1243,
+        "parent": 1250,
+        "numbers": [
+          "109",
+          "2",
+          "b"
+        ],
+        "number": "b",
+        "id": "regulation-109-2-b",
+        "IdURI": "http://www.legislation.gov.uk/id/uksi/2013/376/regulation/109/2/b",
+        "DocumentURI": "http://www.legislation.gov.uk/uksi/2013/376/regulation/109/2/b/2025-01-01",
+        "content": "words",
+        "opening": "where that date falls outside a period of entitlement to universal credit, from the beginning of the first assessment period in relation to any…",
+        "body_sha256": "e99f19d7887e443a927f5b132fb8a719987476089051b957052565336db0823e",
+        "heading": "When reduction to have effect",
+        "RestrictExtent": {
+          "value": "E+W+S",
+          "up": 5
+        },
+        "RestrictStartDate": {
+          "value": "2016-07-25",
+          "up": 5
+        },
+        "RestrictEndDate": {
+          "value": "2025-02-28",
+          "up": 9
+        }
+      },
+      "occurrences": [
+        {
+          "position": 1256,
+          "path": "./Secondary[1]/Body[1]/Part[8]/Chapter[2]/Pblock[3]/P1group[1]/P1[1]/P1para[1]/P2group[1]/P2para[2]/P3[2]",
+          "scope": "Secondary",
+          "p1": 1254,
+          "parent": 1254,
+          "numbers": [
+            "110",
+            "b"
+          ],
+          "number": "b",
+          "id": "regulation-110-b",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/2013/376/regulation/110/b",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/2013/376/regulation/110/b/2025-01-01",
+          "content": "words",
+          "opening": "if lower, in the total outstanding reduction period,",
+          "body_sha256": "7457522133f0eec2a91c4807e4d8af407207f4e6192c175408687bd9b6fc54a7",
+          "heading": "Step 1",
+          "RestrictExtent": {
+            "value": "E+W+S",
+            "up": 9
+          },
+          "RestrictStartDate": {
+            "value": "2013-04-29",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-28",
+            "up": 9
+          }
+        },
+        {
+          "position": 1258,
+          "path": "./Secondary[1]/Body[1]/Part[8]/Chapter[2]/Pblock[3]/P1group[1]/P1[1]/P1para[1]/P2group[3]/P2para[2]/P3[2]",
+          "scope": "Secondary",
+          "p1": 1254,
+          "parent": 1254,
+          "numbers": [
+            "110",
+            "b"
+          ],
+          "number": "b",
+          "id": "regulation-110-b",
+          "IdURI": "http://www.legislation.gov.uk/id/uksi/2013/376/regulation/110/b",
+          "DocumentURI": "http://www.legislation.gov.uk/uksi/2013/376/regulation/110/b/2025-01-01",
+          "content": "words",
+          "opening": "in the case of a joint claim where a determination under section 26 or 27 of the Act applies only in relation to one claimant, half the amount…",
+          "body_sha256": "38e2d2c754fd3111854d7dbe87eefd4be07005cc404df9e0971da9d19b861bed",
+          "heading": "Step 3",
+          "RestrictExtent": {
+            "value": "E+W+S",
+            "up": 9
+          },
+          "RestrictStartDate": {
+            "value": "2013-04-29",
+            "up": 5
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-28",
+            "up": 9
+          }
+        }
+      ],
+      "parent": "http://www.legislation.gov.uk/uksi/2013/376/regulation/110/2025-01-01"
+    }
+  ],
+  "version_controls": [
+    {
+      "instrument": "ukpga/1972/70",
+      "positions": [
+        705,
+        4078
+      ],
+      "p1": "different_p1",
+      "source": "linked_versions",
+      "occurrences": [
+        {
+          "position": 705,
+          "path": "./Primary[1]/Body[1]/Part[5]/Pblock[1]/P1group[1]/P1[1]",
+          "scope": "Primary",
+          "p1": 705,
+          "parent": null,
+          "numbers": [
+            "79"
+          ],
+          "number": "79",
+          "id": "section-79",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1972/70/section/79",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1972/70/section/79/england/2025-01-01",
+          "content": "words",
+          "opening": "1 A person shall, unless disqualified by virtue of this Act or any other enactment, be qualified to be elected and to be a member of a local…",
+          "body_sha256": "9206cd23c4fbd7fc5621c95165838330ca00927dca7ad02b45ed1a85aab331a4",
+          "heading": "Qualifications and disqualifications",
+          "alternative_refs": [
+            "v10001"
+          ],
+          "RestrictExtent": {
+            "value": "E",
+            "up": 1
+          },
+          "RestrictStartDate": {
+            "value": "2024-05-07",
+            "up": 1
+          },
+          "RestrictEndDate": {
+            "value": "2026-10-05",
+            "up": 2
+          }
+        },
+        {
+          "position": 4078,
+          "path": "./Versions[1]/Version[1]/P1group[1]/P1[1]",
+          "scope": "Versions",
+          "p1": 4078,
+          "parent": null,
+          "numbers": [
+            "79"
+          ],
+          "number": "79",
+          "id": "section-79",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1972/70/section/79",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1972/70/section/79/wales/2025-01-01",
+          "content": "words",
+          "opening": "1 A person shall, unless disqualified by virtue of this Act or any other enactment, be qualified to be elected and to be a member of a local…",
+          "body_sha256": "7fb77f7cc177d1d129343cf1e937ff47d53813e81567bd4993d409daa15c4248",
+          "version": "v10001",
+          "description": "W",
+          "RestrictExtent": {
+            "value": "W",
+            "up": 1
+          },
+          "RestrictStartDate": {
+            "value": "2024-05-07",
+            "up": 1
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-05",
+            "up": 4
+          }
+        }
+      ]
+    },
+    {
+      "instrument": "ukpga/1984/27",
+      "positions": [
+        845,
+        2523
+      ],
+      "p1": "different_p1",
+      "source": "linked_versions",
+      "occurrences": [
+        {
+          "position": 845,
+          "path": "./Primary[1]/Body[1]/Part[4]/Pblock[3]/P1group[12]/P1[1]",
+          "scope": "Primary",
+          "p1": 845,
+          "parent": null,
+          "numbers": [
+            "55"
+          ],
+          "number": "55",
+          "id": "section-55",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1984/27/section/55",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1984/27/section/55/england+wales/2025-01-01",
+          "content": "words",
+          "opening": "1 A local authority shall keep an account of their income and expenditure in respect of parking places for which they are the local authority…",
+          "body_sha256": "b0b886b8f7a41b5e0cbcef16ad2c890454140171014a75c5ada032a58218a256",
+          "heading": "Parking on highways for payment",
+          "alternative_refs": [
+            "v00106"
+          ],
+          "RestrictExtent": {
+            "value": "E+W",
+            "up": 1
+          },
+          "RestrictStartDate": {
+            "value": "2022-05-31",
+            "up": 1
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-15",
+            "up": 4
+          }
+        },
+        {
+          "position": 2523,
+          "path": "./Versions[1]/Version[2]/P1group[1]/P1[1]",
+          "scope": "Versions",
+          "p1": 2523,
+          "parent": null,
+          "numbers": [
+            "55"
+          ],
+          "number": "55",
+          "id": "section-55",
+          "IdURI": "http://www.legislation.gov.uk/id/ukpga/1984/27/section/55",
+          "DocumentURI": "http://www.legislation.gov.uk/ukpga/1984/27/section/55/scotland/2025-01-01",
+          "content": "words",
+          "opening": "1 A local authority shall keep an account of their income and expenditure in respect of parking places for which they are the local authority…",
+          "body_sha256": "e63e46a6b8486914dbac1193061fc4fe12f2ae26296cdbeaa966497d04b18b10",
+          "version": "v00106",
+          "description": "S",
+          "RestrictExtent": {
+            "value": "S",
+            "up": 1
+          },
+          "RestrictStartDate": {
+            "value": "2022-05-31",
+            "up": 1
+          },
+          "RestrictEndDate": {
+            "value": "2025-02-15",
+            "up": 4
+          }
+        }
+      ]
+    }
+  ],
+  "notes": {
+    "ukpga/1971/77": {
+      "c9589821": [
+        "Ss. 25-25C substituted (10.2.2003) for s. 25 by 2002 c. 41, s. 143 (with s. 159); S.I. 2003/1, art. 2, Sch."
+      ],
+      "key-be8a28a90e8d1c44482f8413c5dfb16f": [
+        "S. 25(2A) inserted (31.12.2020) by The Immigration, Nationality and Asylum (EU Exit) Regulations 2019 (S.I. 2019/745), regs. 1(2), 4(3)(d); 2020 c. 1, Sch. 5 para. 1(1)"
+      ]
+    },
+    "ukpga/1988/50": {
+      "key-97c8bd0536e938c623473068c04b194f": [
+        "Sch. 2 Ground 7B inserted (1.12.2016) by Immigration Act 2016 (c. 19), ss. 41(2), 94(1) (with s. 41(7)); S.I. 2016/1037, reg. 5(e)"
+      ],
+      "key-f7c46f53831a004524ffe2e65a3ef13e": [
+        "Words in Sch. 2 Ground 7B inserted (31.12.2020) by The Immigration and Social Security Co-ordination (EU Withdrawal) Act 2020 (Consequential, Saving, Transitional and Transitory Provisions) (EU Exit) Regulations 2020 (S.I. 2020/1309),…"
+      ],
+      "c12875441": [
+        "Sch. 2 Pt. II Ground 14 substituted (28.2.1997) by 1996 c. 52, s. 148; S.I. 1997/225, art. 2 (with Sch.)"
+      ],
+      "key-755ea7aa037302ddc7c28145c9599653": [
+        "Sch. 2 Pt. II Ground 14(aa) inserted (13.5.2014 for E., 13.5.2014 for W.) by Anti-social Behaviour, Crime and Policing Act 2014 (c. 12), ss. 98(2), 185(1), (2)(c), (3)(a) (with ss. 21, 33, 42, 58, 75, 93); S.I. 2014/949, art. 2(a); S.I.…"
+      ]
+    },
+    "ukpga/1988/52": {
+      "c19117571": [
+        "Ss. 6-6E substituted (29.3.2004 for certain purposes and 30.3.2004 otherwise) for s. 6 by Railways and Transport Safety Act 2003 (c. 20), ss. 107, 120, Sch. 7 para. 1; S.I. 2004/827, arts. 2, 3"
+      ],
+      "c19219291": [
+        "S. 6D(2A) inserted (1.7.2005) by Serious Organised Crime and Police Act 2005 (c. 15), ss. 154(3), 178; S.I. 2005/1521, art. 3(1) (subject to art. 3(4)(5))"
+      ],
+      "key-b7b68a55474f4e0bc7d79e367fdfcbfa": [
+        "S. 6D(2A) substituted (S.) (25.1.2018) by Criminal Justice (Scotland) Act 2016 (asp 1), s. 117(2), sch. 2 para. 36; S.S.I. 2017/345, art. 3, sch. (with art. 4)"
+      ]
+    },
+    "ukpga/1990/43": {
+      "key-a2f1a2bb44eaced7d8dcefbea279ef33": [
+        "S. 153(1)(a)-(nn) substituted for s. 153(1)(a)-(aaa) (E.W.) (1.4.2015) by The Financial Assistance for Environmental Purposes (England and Wales) Order 2015 (S.I. 2015/479), arts. 1(c), 2"
+      ],
+      "c13751061": [
+        "S. 153(1) varied (S.) by the addition of s. 153(1)(n) (beginning \"the programmes\") by S.I. 1991/146, art. 2 (made 26.1.1991 and coming into force 1.3.1991)"
+      ],
+      "c13751071": [
+        "1968 c.47 (100:2)."
+      ],
+      "c13751081": [
+        "1974 c.40 (46:4)."
+      ],
+      "c13751091": [
+        "S. 153(1)(n) (beginning \"the Royal Society\") added (15.4.1991) by S.I. 1992/682, art. 2."
+      ],
+      "c18925981": [
+        "S. 153(1)(rr) (which was inserted by S.I. 2003/714, art. 2) repealed (1.1.2006) by Clean Neighbourhoods and Environment Act 2005 (c. 16), s. 107, Sch. 5 Pt. 8; S.I. 2005/3439, art. 2"
+      ],
+      "c18925741": [
+        "S. 153(1)(rr)-(tt) added (S.) (1.4.2003) by The Financial Assistance for Environmental Purposes (Scotland) Order 2003 (S.S.I. 2003/173), art. 2"
+      ],
+      "key-1342fe256f53886b3c02879ce8919e5d": [
+        "S. 153(1)(rr) substituted (1.4.2013) by The Financial Assistance for Environmental Purposes (Scotland) Order 2013 (S.S.I. 2013/74), arts. 1(1), 2(d)"
+      ],
+      "c18925891": [
+        "S. 153(1)(uu) added (S.) (1.7.2005) by The Financial Assistance for Environmental Purposes (Scotland) Order 2005 (S.S.I. 2005/324), art. 2"
+      ],
+      "c19497921": [
+        "S. 153(1)(uu) substituted (E.W.) (9.7.2007) by The Financial Assistance for Environmental Purposes Order 2007 (S.I. 2007/1671), art. 3(a)"
+      ],
+      "key-7f23cb56bcfd4fca8bf2f7c8fc5628e1": [
+        "Word in s. 34(1) omitted (S.) (27.3.2011) by virtue of The Waste (Scotland) Regulations 2011 (S.S.I. 2011/226), regs. 1(1), 2(4)(a)(ii)"
+      ],
+      "key-c2fb324f819aff53b9b5a0c247293160": [
+        "S. 34(1)(ba) inserted (S.) (27.3.2011) by The Waste (Scotland) Regulations 2011 (S.S.I. 2011/226), regs. 1(1), 2(4)(a)(ii)"
+      ],
+      "key-9a2f584fbf531a1ad1fb8d43cc95a5b9": [
+        "Words in s. 34(1)(ba) substituted (S.) (17.5.2012) by The Waste (Scotland) Regulations 2012 (S.S.I. 2012/148), regs. 1(1), 2(3)(a)(iii)"
+      ],
+      "key-67d20c4a9344a6f78c4c5e898546164f": [
+        "Words in s. 34(1)(ba) substituted (S.) (4.12.2020) by The Waste (Miscellaneous Amendments) (Scotland) Regulations 2020 (S.S.I. 2020/314), regs. 1(1), 2(3)(a)"
+      ]
+    },
+    "ukpga/2006/46": {
+      "c20589021": [
+        "S. 112(1) applied by Commonhold and Leasehold Reform Act 2002 (c. 15), Sch. 3 para. 15(1) (as substituted) (1.10.2009) by The Companies Act 2006 (Consequential Amendments, Transitional Provisions and Savings) Order 2009 (S.I. 2009/1941),…"
+      ],
+      "c20614941": [
+        "S. 112(1) excluded by The European Public Limited-Liability Company Regulations 2004 (S.I. 2004/2326), Sch. 4 para. 7 (as amended (1.10.2009) by The European Public Limited-Liability Company (Amendment) Regulations 2009 (S.I. 2009/2400),…"
+      ],
+      "key-6bcf754715ced3e9daa80e4178592faa": [
+        "S. 112(3) omitted (26.10.2023 but only so far as it confers a power to make regulations or relates to the exercise of the power, otherwise prosp.) by virtue of Economic Crime and Corporate Transparency Act 2023 (c. 56), s. 219(1)(2)(b),…"
+      ],
+      "M_F_99d218da-4c4f-44e5-d7a1-cbf09a66d043": [
+        "S. 112(3) inserted (30.6.2016) by Small Business, Enterprise and Employment Act 2015 (c. 26), s. 164(1), Sch. 5 para. 13; S.I. 2016/321, reg. 6(c)"
+      ]
+    },
+    "ukpga/2007/3": {
+      "key-4106f3cbdcabd2ee6e39d7a3a5d3c2da": [
+        "Sch. 1 para. 263(a) repealed (with effect in accordance with s. 1184(1) of the amending Act) by Corporation Tax Act 2010 (c. 4), s. 1184(1), Sch. 3 Pt. 1 (with Sch. 2)"
+      ],
+      "key-bc169f8ba75bd4a6ee6c440bcf815a1d": [
+        "Sch. 1 para. 272(a) repealed (with effect in accordance with s. 1184(1) of the amending Act) by Corporation Tax Act 2010 (c. 4), s. 1184(1), Sch. 3 Pt. 1 (with Sch. 2)"
+      ]
+    },
+    "ukpga/2020/17": {
+      "key-cff76abc866a64430a65c65c07c63722": [
+        "S. 185(5) inserted (28.4.2022 for specified purposes) by Police, Crime, Sentencing and Courts Act 2022 (c. 32), ss. 161, 208(4)(r), Sch. 17 para. 6(4)"
+      ],
+      "key-4033242612f04656971bf2ffcebc299e": [
+        "S. 207(3A) and heading inserted (28.6.2022) by Police, Crime, Sentencing and Courts Act 2022 (c. 32), s. 208(5)(s), Sch. 15 para. 3"
+      ]
+    },
+    "uksi/1998/3132": {
+      "key-f25855e09fbecb6c4483e6ed946ebb6f": [
+        "Words in rule 2.1 Table inserted (26.4.1999) by The Civil Procedure (Amendment) Rules 1999 (S.I. 1999/1008), rules 1, 3(a)"
+      ],
+      "key-1f5c9b365e8b51e6900417c29e4cd678": [
+        "Words in rule 2.1 Table inserted (2.6.2003) by The Civil Procedure (Amendment No. 2) Rules 2003 (S.I. 2003/1242), rules 1, 3(a)"
+      ],
+      "key-ee5c1f0c5c383b53652b54ade78bf51b": [
+        "Rule 25.1(1)(o) inserted (2.12.2002) by The Civil Procedure (Amendment) Rules 2002 (S.I. 2002/2058), rules 1(b), 7(b)"
+      ],
+      "key-14049f3718f9bf87c77a97d92a7074f6": [
+        "Rule 25.1(p) and word inserted (6.4.2006) by The Civil Procedure (Amendment No.4) Rules 2005 (S.I. 2005/3515), rules 1, 7(a)(ii)"
+      ],
+      "key-dd275bd244e033f8e1b332dfe93ebea8": [
+        "Rule 30.3(2)(f) substituted (31.1.2011) by The Civil Procedure (Amendment No.2) Rules 2010 (S.I. 2010/1953), rules 1(3), 3; S.I. 2010/2988, art. 2"
+      ],
+      "key-ca8a4733e9bb980a3518aacbda19dbc7": [
+        "Rule 30.3(2)(h) inserted (1.10.2005) by The Civil Procedure (Amendment No.3) Rules 2005 (S.I. 2005/2292), rules 1(c), 34"
+      ],
+      "key-8ed78e3eff468fc080a342c5659897de": [
+        "Pt. 45 substituted (1.10.2023) by The Civil Procedure (Amendment No. 2) Rules 2023 (S.I. 2023/572), rule 1(1), Sch. 3 (with rule 2)"
+      ],
+      "key-6d372728ca614d30331c2a6aa037d325": [
+        "Pt. 55 inserted (15.10.2001) by The Civil Procedure (Amendment) Rules 2001 (S.I. 2001/256), rule 1(d), Sch. 1 (with rule 31)"
+      ],
+      "key-538d947ed2c3eb2d6d0aec5bff8beed8": [
+        "Rules 55.1(d)-(g) substituted for rule 55.1(d) (30.6.2004) by The Civil Procedure (Amendment) Rules 2004 (S.I. 2004/1306), rules 1(b), 10(b)"
+      ],
+      "key-51c09a57e698eed65ef60c531c0425fa": [
+        "Rule 55.1(h) and word inserted (1.10.2005) by The Civil Procedure (Amendment No.3) Rules 2005 (S.I. 2005/2292), rules 1(c), 42(b)"
+      ],
+      "key-fe983083cb3d124dd305ab0b59611da3": [
+        "Pt. 65 inserted (30.6.2004) by The Civil Procedure (Amendment) Rules 2004 (S.I. 2004/1306), rule 1(b), Sch. 2 (with rule 20(2)(a))"
+      ],
+      "key-688f5de8c320e7bc7c30d96d7d1c1ea4": [
+        "Rule 65.11(2)(c)(d) inserted (1.10.2005) by The Civil Procedure (Amendment No.3) Rules 2005 (S.I. 2005/2292), rules 1(c), 48(c)(ii)"
+      ],
+      "M_F_d438d960-ac27-4edf-b316-206a2a57895e": [
+        "Rule 73.3(8) moved to become rule 73.7(8) (6.4.2023) by The Civil Procedure (Amendment) Rules 2023 (S.I. 2023/105), rules 1(1), 36"
+      ],
+      "key-2c19800aed515831ce1f85e551322f5f": [
+        "Pt. 73 inserted (25.3.2002) by The Civil Procedure (Amendment No. 4) Rules 2001 (S.I. 2001/2792), rule 1(c), Sch. 4 (with savings in rule 24 and S.I. 2001/4015, rule 43(2))"
+      ],
+      "key-fdbca829a1eadd8b270e2bd2b8a32cf5": [
+        "Rules 73.1-73.10C substituted for rules 73.1-73.10 (6.4.2016) by The Civil Procedure (Amendment) Rules 2016 (S.I. 2016/234), rules 2, 14, Sch. 1 (with rule 24)"
+      ],
+      "key-a715bc1b34096d2a516f401c925efba7": [
+        "Rule 73.3(8) moved to become rule 73.7(8) (6.4.2023) by The Civil Procedure (Amendment) Rules 2023 (S.I. 2023/105), rules 1(1), 36"
+      ],
+      "key-c2b447dcce072522f2e795ce120ccaaf": [
+        "Pt. 82 inserted (27.6.2013) by The Civil Procedure (Amendment No. 5) Rules 2013 (S.I. 2013/1571), rule 1, Sch."
+      ],
+      "M_F_ebb82624-0035-4429-b79d-70a59c1c9cb2": [
+        "Pt. 85 inserted (6.4.2014) by The Civil Procedure (Amendment) Rules 2014 (S.I. 2014/407), rule 2(3), Sch. (with rule 41)"
+      ]
+    }
+  }
+}

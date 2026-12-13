@@ -1,0 +1,36 @@
+{% from 'icons.html' import icon %}
+<section id="variants" aria-label="Differences between the editions">
+  {% for r in notes %}
+  <details class="variant" id="variant-{{ r.slug }}"{% if loop.first %} open{% endif %}>
+    <summary>
+      <span class="var-title">{{ r.title }}<small>{{ r.name }} · {{ r.citation }} {% for pin in r.marked %}[{{ pin.n }}]{% if not loop.last %}, {% endif %}{% endfor %}</small></span>
+      <span class="var-label">{{ r.label }}</span>
+    </summary>
+    <div class="variant-body">
+      <div class="edition-pair">
+        <div><a href="{{ r.html }}">Court HTML {{ icon('leave',14) }}</a><strong>{{ r.web }}</strong></div>
+        <div><a href="{{ r.pdf }}#page={{ r.marked[0].page }}">Court PDF {{ icon('leave',14) }}</a><strong>{{ r.paper }}</strong></div>
+      </div>
+      {% if r.slug == '2025-33-71' %}<p>The earlier case was <em>Attorney General for Hong Kong v Reid</em>. The land was in New Zealand. Which law was the Privy Council applying?</p>{% endif %}
+      <p class="why">{% if r.support %}<b>{{ 'Web text' if r.support == 'Web' else 'PDF' }} favoured here.</b> {% endif %}{{ r.why }}</p>
+      <p>{{ r.limit }}</p>
+      <div class="variant-pages">
+        {% for pin in r.marked %}
+        <a href="{{ r.pdf }}#page={{ pin.page }}">[{{ pin.n }}] · PDF page {{ pin.page }}</a>
+        {% if pin.page != pin.start %}<a href="{{ r.pdf }}#page={{ pin.start }}">Start of [{{ pin.n }}] · page {{ pin.start }}</a>{% endif %}
+        {% endfor %}
+      </div>
+      {% if r.evidence %}
+      <h3>Check the source</h3>
+      <ul class="variant-sources">
+        {% for e in r.evidence %}
+        <li><a href="{{ e.url }}">{{ e.title }} {{ icon('leave',14) }}</a><small>{{ e.pin }}{% if e.access == 'indexed' %} · Indexed extract{% endif %}{% if e.note|default(false) %} · {{ e.note }}{% endif %}</small></li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      <p class="variant-foot"><a href="{{ r.listing }}">Case listing</a> marked as updated on {{ r.date }} · <a href="#variant-{{ r.slug }}">Link to this note</a></p>
+    </div>
+  </details>
+  {% endfor %}
+  <p class="small">The two columns summarise the difference. The PDF links open the page with the disputed words. In the web copy, find the paragraph by number.</p>
+</section>

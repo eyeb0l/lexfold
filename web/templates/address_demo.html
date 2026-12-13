@@ -1,0 +1,32 @@
+{% from "icons.html" import icon %}
+<figure class="address-demo" id="three-links">
+  <figcaption>Dogs (Protection of Livestock) (Amendment) Act 2025 <span>Schedule, paragraph 1(7)</span></figcaption>
+  <fieldset>
+    <legend>Choose a number to check the link</legend>
+    <div class="split-citation">
+      <span>section</span>
+      {% for row in data %}
+      {% if loop.last %}<span>and</span>{% endif %}
+      <label><input type="radio" name="chosen-address" value="{{ row.order }}" {% if loop.first %}checked{% endif %}>
+        <span>{{ row.label }}</span>
+      </label>
+      {% endfor %}
+    </div>
+  </fieldset>
+  <div aria-live="polite">
+    {% for row in data %}
+    <div class="address-result" data-mark="{{ row.order }}">
+      <strong>{{ row.destination }}</strong>
+      <dl>
+        <div><dt>Address requested</dt><dd><code>#{{ row.ref }}</code></dd></div>
+        <div><dt>On the published page</dt><dd>{{ 'One match' if row.linked else 'No match' }}</dd></div>
+        <div><dt>In the reading copy</dt><dd>{{ 'Original address' if row.linked else 'Address restored' }}</dd></div>
+      </dl>
+      <div class="address-path">
+        <a href="act-ukpga-32.html#ref-{{ row.order }}">Start in the Schedule {{ icon('east',15) }}</a>
+        <a href="act-ukpga-32.html#{{ row.ref }}">Go to {{ row.destination|lower }} {{ icon('east',15) }}</a>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</figure>

@@ -1,0 +1,62 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:42:33+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/12/section/4/enacted"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/12/section/4/enacted",
+    "file": "1.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:42:33+00:00",
+    "sha256": "92379a0b5f023f861e3679500abeff8617a95f1224a15b69bee0f584a0a62f08",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/12/section/4/enacted"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:42:39+00:00",
+        "url": "https://www.legislation.gov.uk/ukcm/2025/4/section/21/enacted"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukcm/2025/4/section/21/enacted",
+    "file": "2.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:42:39+00:00",
+    "sha256": "0b144f768970fc9f5658181500a255ba14782d2461d8d2303332269e24f89e47",
+    "url": "https://www.legislation.gov.uk/ukcm/2025/4/section/21/enacted"
+  },
+  "3.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:42:44+00:00",
+        "url": "https://www.legislation.gov.uk/ukcm/2025/4/section/29/enacted"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukcm/2025/4/section/29/enacted",
+    "file": "3.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:42:44+00:00",
+    "sha256": "8dc5f9aafa4ae6c03129b903a12e69e6a3cb7b6ad9667a5b144aa028381442e7",
+    "url": "https://www.legislation.gov.uk/ukcm/2025/4/section/29/enacted"
+  },
+  "4.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:42:50+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/1"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2016/25/part/1",
+    "file": "4.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:42:50+00:00",
+    "sha256": "79c26f89f7a27de1c45484401696db8e8cdeb6af78eccaf3deaf85b11ec4aba5",
+    "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/1"
+  }
+}

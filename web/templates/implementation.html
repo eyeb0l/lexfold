@@ -1,0 +1,101 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% macro dated(b) %}{% if b.scope=='missing' %}No matching list{% elif b.date %}{{ b.date|date }}{% if b.clock %} · {{ b.clock }}{% if b.zone %} {{ b.zone }}{% endif %}{% endif %}{% else %}Treaty enters into force{% endif %}{% endmacro %}
+{% block main %}
+{{ intro(title, 'Find a numbered change and read the instructions about when to apply it. The index covers the fourteen statements published from 2024 to 1 December 2026.', [('report','Research'),('immigration',chapters.immigration.title)]) }}
+<div class="subnav">
+  <a href="immigration.html">One application, two editions {{ icon('east',15) }}</a>
+  <a href="omissions.html">The nine missing changes {{ icon('east',15) }}</a>
+  <a href="#editions">Before and after {{ icon('down',15) }}</a>
+  <a href="downloads/implementation.json" download>{{ icon('download',15) }} Full index</a>
+</div>
+<div class="measurements">
+  <a href="#instructions"><strong>{{ data.totals.changes|num }}</strong><span>Numbered changes {{ icon('down',14) }}</span></a>
+  <a href="?trigger=variant#instructions"><strong>{{ data.totals.variant }}</strong><span>Different labels {{ icon('down',14) }}</span></a>
+  <a href="?trigger=missing#instructions"><strong>{{ data.totals.unnamed }}</strong><span>Missing from lists {{ icon('down',14) }}</span></a>
+</div>
+<div class="explainer">
+  <p>Start with the number of the statement. A label such as APP PL5 identifies a change within one statement. The same label can mean something else in another.</p>
+  <p class="small">We grouped the changes by their published timing instructions. Some preserve earlier Rules for particular applications. This index cannot decide which law applies to a person.</p>
+</div>
+<section id="instructions" class="decisions">
+  <h2>Implementation instructions</h2>
+  <p class="small">Try <a href="?paper=hc836&amp;q=PL5#instructions">Private Life in July 2025</a>, <a href="?trigger=certificate#instructions">a sponsorship certificate</a> or <a href="#hc584-missing">a missing start date</a>.</p>
+  {{ filters('directions','Find a change',options,'Label, date or words from a clause') }}
+  <div id="directions" class="collection" data-page-size="12">
+  {% for item in rows %}
+    {% set p=item.p %}{% set b=item.r %}
+    <details id="{{ item.anchor }}" data-item data-search="{{ item.search }}" data-paper="{{ p.key }}" data-trigger="{{ item.categories }}">
+      <summary>
+        <span class="cite">{{ p.name }}<small>{{ p.date|date }}</small></span>
+        <span class="case-name">{{ dated(b) }}<small>{% if b.scope=='missing' %}{{ item.entries|map(attribute='label')|join(', ') }}{% else %}Group {{ b.order }} · {{ kinds[item.kind] }}{% endif %}</small></span>
+        <span class="outcome{% if b.scope=='missing' %} split{% endif %}">{{ item.entries|length }} {{ 'change' if item.entries|length==1 else 'changes' }}
+          <small>{% if item.variants %}{{ item.variants }} {{ 'label differs' if item.variants==1 else 'labels differ' }}{% elif b.scope=='other' %}Remaining instructions{% elif b.scope=='all' %}Whole statement{% elif b.scope=='missing' %}Check the archive{% else %}{{ b.lists|length }} {{ 'entry' if b.lists|length==1 else 'entries' }} on the list{% endif %}</small>
+        </span>
+      </summary>
+      <div class="case-detail">
+        <div>
+          {% if b.scope=='missing' %}
+            <h3>What is missing?</h3>
+            <p>The numbered instructions are in the statement. We could not assign them to an implementation group using the words on the lists. The next archive includes the changes.</p>
+            <p><a href="omissions.html">Read the evidence for the dates {{ icon('east',14) }}</a></p>
+          {% else %}
+            <h3>The timing clause</h3>
+            <blockquote class="rule-clause">{{ b.heading }}</blockquote>
+            {% if b.lists %}<h3>Entries as printed in the accessible text</h3>
+            <ul class="instruction-list">
+              {% for entry in b.lists %}<li{% if entry.gap %} class="unusual"{% endif %}>{{ entry.text }}</li>{% endfor %}
+            </ul>{% endif %}
+          {% endif %}
+          {% if item.variants %}<h3>Proposed matches</h3>
+          <p class="small">These labels differ after removing spaces. The left side is our reading of the list, the right side the label in the body.</p>
+          <ul class="instruction-list">{% for c in item.entries if c.match=='variant' %}<li>{{ c.listed }}{% if c.range_text %} (from the range){% endif %} → {{ c.label }}</li>{% endfor %}</ul>
+          {% endif %}
+        </div>
+        <div class="court-files">
+          <h3>Read {{ p.name }}</h3>
+          <a href="{{ p.text }}#implementation">All the groups {{ icon('leave',14) }}</a>
+          <a href="{{ p.pdf }}#page={{ p.implementation_pages[0] }}">Implementation in PDF {{ icon('leave',14) }}</a>
+          <a href="{{ p.url }}">Statement and updates {{ icon('leave',14) }}</a>
+          <a href="#{{ item.anchor }}">Link to this group</a>
+        </div>
+      </div>
+      <h3 class="rubric">Find the change in the PDF</h3>
+      {% if item.inferred %}<p class="small">An asterisk marks a change inside a range. Its number does not appear separately on the implementation list.</p>{% endif %}
+      <ul class="instruction-pages">
+        {% for c in item.entries %}<li id="{{ p.key }}-{{ c.code|slug }}"><a href="{{ p.pdf }}#page={{ c.page }}"{% if c.range_text %} title="Inside {{ c.range_text }}"{% endif %}><span>{{ c.label }}{% if c.range_text %}<sup aria-hidden="true">*</sup><span class="sr"> · inside {{ c.range_text }}</span>{% endif %}</span> <span>p. {{ c.page }} {{ icon('leave',12) }}</span></a></li>{% endfor %}
+      </ul>
+    </details>
+  {% endfor %}
+  </div>
+  <p class="small">The <a href="{{ data.index }}">official collection {{ icon('leave',13) }}</a> is arranged by statement. A group here is one timing clause with its list, if any. We found 73 groups. Three additional rows hold the nine changes we could not place.</p>
+</section>
+<section id="editions" class="decisions">
+  <h2>Before and after</h2>
+  <p class="small">The dates come from the Home Office <a href="{{ data.followup.updates }}">update history {{ icon('leave',13) }}</a>. Compare the text in <a href="{{ data.followup.archive }}">the archive {{ icon('leave',13) }}</a> on either side. This shows what the publisher did. A pending application may involve another date.</p>
+  <div class="collection">
+  {% for example in examples %}
+    <details id="edition-{{ example.id }}">
+      <summary><span>{{ example.caption }} · {{ example.event.date }}</span></summary>
+      <div class="link-editions">
+        {% for when,label in [(example.start,'Before'), (example.end,'After')] %}
+          <div><h3>{{ label }}</h3><a href="{{ when.url }}">{{ when.label }} {{ icon('leave',13) }}</a></div>
+        {% endfor %}
+      </div>
+      {% for c in example.rows %}
+      <div class="edition-line">
+        <strong>{{ c.rule }}<small>{{ c.change }}</small></strong>
+        {% for v,pages,word in [(example.start,c.before,'Before'),(example.end,c.after,'After')] %}
+          <span><span class="sr">{{ word }} · </span>{% for page in pages %}<a href="{{ v.pdf }}#page={{ page }}">Page {{ page|num }} {{ icon('leave',12) }}</a>{{ ', ' if not loop.last }}{% endfor %}</span>
+        {% endfor %}
+      </div>
+      {% endfor %}
+      <div class="subnav"><a href="?paper={{ example.key }}#instructions">All groups in {{ example.event.paper }} {{ icon('east',15) }}</a>
+        <a href="{{ example.memo.url }}">Explanatory memorandum {{ icon('leave',15) }}</a>
+        {% if example.id=='ia' %}<a href="{{ data.followup.guide }}#page=14">Sponsor guidance {{ icon('leave',15) }}</a>{% endif %}
+      </div>
+    </details>
+  {% endfor %}
+  </div>
+</section>
+{% endblock %}

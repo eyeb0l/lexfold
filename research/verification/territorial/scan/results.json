@@ -1,0 +1,546 @@
+{
+  "F": 38548,
+  "challenge": {
+    "counts": {
+      "F": 5413,
+      "compared": 3979,
+      "documents": 35,
+      "documents_by_result": {
+        "inside": 35,
+        "outside": 3,
+        "section_disagrees": 1,
+        "subsection_disagrees": 1
+      },
+      "excluded": {
+        "address": 27,
+        "marker": 527,
+        "non_body": 124,
+        "section": 3,
+        "subsection": 15,
+        "unresolved": 160,
+        "variant": 578
+      },
+      "marks": {
+        "inside": 5174,
+        "outside": 87,
+        "section_disagrees": 1,
+        "subsection_disagrees": 3
+      },
+      "notes": {
+        "inside": 3939,
+        "outside": 37,
+        "section_disagrees": 1,
+        "subsection_disagrees": 2
+      },
+      "operations": {
+        "inserted": 1052,
+        "omitted": 470,
+        "substituted": 2457
+      }
+    },
+    "from_exclusion": {
+      "citation": 3173,
+      "wording": 2240
+    },
+    "protocol_sha256": "ae422ab01d17a1c093a1f97b8a413fcb0eb6923c4f078c055712d4ea0676b134",
+    "review": [
+      {
+        "instrument": "ukpga/1990/8",
+        "note": "c14030001",
+        "operation": "inserted",
+        "result": "subsection_disagrees",
+        "section": "286",
+        "sites": [
+          [
+            "286",
+            "1",
+            "inside",
+            1
+          ]
+        ],
+        "subsection": "2"
+      },
+      {
+        "instrument": "ukpga/1990/8",
+        "note": "c19216001",
+        "operation": "substituted",
+        "result": "subsection_disagrees",
+        "section": "318",
+        "sites": [
+          [
+            "318",
+            "2",
+            "inside",
+            2
+          ]
+        ],
+        "subsection": "5"
+      },
+      {
+        "instrument": "ukpga/2007/3",
+        "note": "M_F_a03623c3-63f0-46d3-84f8-8bad93122186",
+        "operation": "inserted",
+        "result": "section_disagrees",
+        "section": "55B",
+        "sites": [
+          [
+            "55C",
+            "1",
+            "inside",
+            1
+          ]
+        ],
+        "subsection": "3"
+      }
+    ]
+  },
+  "documents": 61,
+  "edition": "2025-01-01",
+  "independent": {
+    "F": 38543,
+    "compared": 799,
+    "documents": 31,
+    "documents_by_result": {
+      "inside": 31,
+      "mixed": 1,
+      "outside": 2
+    },
+    "excluded": {
+      "address": 5,
+      "citation": 3173,
+      "marker": 44,
+      "non_body": 26,
+      "section": 2,
+      "subsection": 8,
+      "unresolved": 27,
+      "variant": 122,
+      "wording": 34337
+    },
+    "marks": {
+      "inside": 1116,
+      "mixed": 15,
+      "outside": 37
+    },
+    "notes": {
+      "inside": 784,
+      "mixed": 2,
+      "outside": 13
+    },
+    "operations": {
+      "inserted": 324,
+      "omitted": 93,
+      "substituted": 382
+    }
+  },
+  "protocol_sha256": "b6ec43495e135eb42c0ca84f0e55d4b1e16daeaf222e6cb4fd4a4e53452c167d",
+  "readings": {
+    "116": {
+      "archive": {
+        "directed_3": "This section does not apply to section 124A or 138 (automatic car for a disabled employee).",
+        "observed_3": "This section does not apply to section 124A or 138 (automatic car or van for a disabled employee)."
+      },
+      "latest": {
+        "directed_3": "This section does not apply to section 124A or 138 (automatic car for a disabled employee).",
+        "observed_3": "This section does not apply to section 124A or 138 (automatic car or van for a disabled employee)."
+      },
+      "repeat": {
+        "directed_3": "This section does not apply to section 124A or 138 (automatic car for a disabled employee).",
+        "observed_3": "This section does not apply to section 124A or 138 (automatic car or van for a disabled employee)."
+      },
+      "revised": {
+        "directed_3": "This section does not apply to section 138 (automatic car for a disabled employee).",
+        "observed_3": "This section does not apply to section 138 (automatic car or van for a disabled employee)."
+      }
+    },
+    "286": {
+      "linked_in_1c": "a certificate under section 191 or 192",
+      "without_link_in_2": "or a breach of condition notice under section 187A"
+    },
+    "318": {
+      "note_in_5": "c18954631"
+    },
+    "55B": {
+      "cited": "http://www.legislation.gov.uk/id/ukpga/2016/24",
+      "linked_in_55C": "the default basic rate, the savings basic rate,",
+      "pinpoint": "http://www.legislation.gov.uk/id/ukpga/2015/11/section/6/16/24"
+    },
+    "688": {
+      "common_change_id": "key-5890b747ef4f2f6ff9cd457c08daf109-1588791152351"
+    }
+  },
+  "review": [
+    {
+      "direction": "ukpga/2014/26/section/17/4/a",
+      "instrument": "ukpga/2003/1",
+      "note": "key-1887f9772451a42fbed5ce0834c97b24",
+      "operation": "inserted",
+      "result": "outside",
+      "section": "688",
+      "sites": [
+        [
+          "688",
+          "3",
+          "outside",
+          3
+        ]
+      ],
+      "subsection": "3"
+    },
+    {
+      "direction": "ukpga/2014/19/schedule/12/paragraph/45",
+      "instrument": "ukpga/2003/1",
+      "note": "key-2076db25c0bffa8a087f60de3917846d",
+      "operation": "inserted",
+      "result": "outside",
+      "section": "577",
+      "sites": [
+        [
+          "577",
+          "2",
+          "outside",
+          1
+        ]
+      ],
+      "subsection": "2"
+    },
+    {
+      "direction": "uksi/2005/3229/regulation/164/a",
+      "instrument": "ukpga/2003/1",
+      "note": "key-2b93f6a2797504215185e6a2864ecbff",
+      "operation": "substituted",
+      "result": "outside",
+      "section": "669",
+      "sites": [
+        [
+          "669",
+          "1",
+          "outside",
+          3
+        ]
+      ],
+      "subsection": "1"
+    },
+    {
+      "direction": "uksi/2003/1361/article/3",
+      "instrument": "ukpga/2003/1",
+      "note": "key-52d633878c9261dea96ea6a9530d57e3",
+      "operation": "substituted",
+      "result": "outside",
+      "section": "323",
+      "sites": [
+        [
+          "323",
+          "2",
+          "outside",
+          1
+        ]
+      ],
+      "subsection": "2"
+    },
+    {
+      "direction": "ukpga/2014/26/section/16/10",
+      "instrument": "ukpga/2003/1",
+      "note": "key-5890b747ef4f2f6ff9cd457c08daf109",
+      "operation": "substituted",
+      "result": "mixed",
+      "section": "688",
+      "sites": [
+        [
+          "688",
+          "3",
+          "inside",
+          1
+        ],
+        [
+          "688",
+          "3",
+          "outside",
+          9
+        ]
+      ],
+      "subsection": "3"
+    },
+    {
+      "direction": "ukpga/2004/12/schedule/14/paragraph/3",
+      "instrument": "ukpga/2003/1",
+      "note": "key-5e5632c1717002c17a23c9fb6384e39e",
+      "operation": "inserted",
+      "result": "mixed",
+      "section": "116",
+      "sites": [
+        [
+          "116",
+          "2",
+          "inside",
+          4
+        ],
+        [
+          "116",
+          "3",
+          "inside",
+          1
+        ]
+      ],
+      "subsection": "2"
+    },
+    {
+      "direction": "ukpga/2003/14/schedule/22/paragraph/15/3",
+      "instrument": "ukpga/2003/1",
+      "note": "key-6bf33ed477b6b7e87ee2ad2796552d1d",
+      "operation": "inserted",
+      "result": "outside",
+      "section": "702",
+      "sites": [
+        [
+          "702",
+          "6",
+          "outside",
+          7
+        ]
+      ],
+      "subsection": "6"
+    },
+    {
+      "direction": "ukpga/2012/14/schedule/37/paragraph/4/4/b",
+      "instrument": "ukpga/2003/1",
+      "note": "key-9f08a9118a1491ae260dea060efee625",
+      "operation": "inserted",
+      "result": "outside",
+      "section": "303",
+      "sites": [
+        [
+          "303",
+          "6",
+          "outside",
+          8
+        ]
+      ],
+      "subsection": "6"
+    },
+    {
+      "direction": "ukpga/2004/12/schedule/17/paragraph/9/4/a",
+      "instrument": "ukpga/2003/1",
+      "note": "key-b4c5ea648280ee283f9ac83a7ba70f3a",
+      "operation": "substituted",
+      "result": "outside",
+      "section": "577",
+      "sites": [
+        [
+          "577",
+          "2",
+          "outside",
+          1
+        ]
+      ],
+      "subsection": "2"
+    },
+    {
+      "direction": "uksi/2009/1890/article/4/1/g",
+      "instrument": "ukpga/2003/1",
+      "note": "key-b599cdc053a77b0be2b23491bc56bdc9",
+      "operation": "substituted",
+      "result": "outside",
+      "section": "86",
+      "sites": [
+        [
+          "86",
+          "3",
+          "outside",
+          1
+        ]
+      ],
+      "subsection": "3"
+    },
+    {
+      "direction": "ukpga/2014/26/section/17/4/b",
+      "instrument": "ukpga/2003/1",
+      "note": "key-bf3cc220eed2914eb4801375674773a2",
+      "operation": "inserted",
+      "result": "outside",
+      "section": "688",
+      "sites": [
+        [
+          "688",
+          "3",
+          "outside",
+          6
+        ]
+      ],
+      "subsection": "3"
+    },
+    {
+      "direction": "uksi/2009/1890/article/4/1/g",
+      "instrument": "ukpga/2003/1",
+      "note": "key-c8e3fc08c188808ab059199f5ab2c705",
+      "operation": "substituted",
+      "result": "outside",
+      "section": "86",
+      "sites": [
+        [
+          "86",
+          "3",
+          "outside",
+          1
+        ]
+      ],
+      "subsection": "3"
+    },
+    {
+      "direction": "ukpga/2012/14/schedule/37/paragraph/4/4/a",
+      "instrument": "ukpga/2003/1",
+      "note": "key-ce7c090d0984d3d4c8657b126e1f4095",
+      "operation": "omitted",
+      "result": "outside",
+      "section": "303",
+      "sites": [
+        [
+          "303",
+          "6",
+          "outside",
+          1
+        ]
+      ],
+      "subsection": "6"
+    },
+    {
+      "direction": "uksi/2005/3229/regulation/164/b",
+      "instrument": "ukpga/2003/1",
+      "note": "key-e4c81e09c2a082d4f38eeb17fd978ad8",
+      "operation": "substituted",
+      "result": "outside",
+      "section": "669",
+      "sites": [
+        [
+          "669",
+          "2",
+          "outside",
+          3
+        ]
+      ],
+      "subsection": "2"
+    },
+    {
+      "direction": "uksi/2008/912/schedule/1/paragraph/19/16/a",
+      "instrument": "ukpga/2003/44",
+      "note": "c20173421",
+      "operation": "inserted",
+      "result": "outside",
+      "section": "325",
+      "sites": [
+        [
+          "325",
+          "1",
+          "outside",
+          1
+        ]
+      ],
+      "subsection": "1"
+    }
+  ],
+  "rows_sha256": "201ce1d23318c5ec9456e18c4bf96233e30d4edfdc72a52896f08b777eedc557",
+  "seed": {
+    "F": 5,
+    "compared": 4,
+    "documents": 1,
+    "documents_by_result": {
+      "outside": 1,
+      "subsection_disagrees": 1
+    },
+    "excluded": {
+      "wording": 1
+    },
+    "marks": {
+      "outside": 6,
+      "subsection_disagrees": 4
+    },
+    "notes": {
+      "outside": 2,
+      "subsection_disagrees": 2
+    },
+    "operations": {
+      "inserted": 1,
+      "omitted": 1,
+      "substituted": 2
+    }
+  },
+  "seed_rows": [
+    {
+      "direction": "uksi/2005/3229/regulation/167/b",
+      "instrument": "ukpga/2003/1",
+      "note": "key-1c9f486e65a4db6bad900abfeb190ad9",
+      "operation": "substituted",
+      "result": "outside",
+      "section": "675",
+      "seed": true,
+      "sites": [
+        [
+          "675",
+          "2",
+          "outside",
+          3
+        ]
+      ],
+      "subsection": "2"
+    },
+    {
+      "direction": "uksi/2005/3229/regulation/167/a",
+      "instrument": "ukpga/2003/1",
+      "note": "key-2b36d22cb03b6109b7d1d78b3054b3cc",
+      "operation": "substituted",
+      "result": "outside",
+      "section": "675",
+      "seed": true,
+      "sites": [
+        [
+          "675",
+          "1",
+          "outside",
+          3
+        ]
+      ],
+      "subsection": "1"
+    },
+    {
+      "excluded": "wording",
+      "instrument": "ukpga/2003/1",
+      "note": "key-548cf9cc84216d0c001fa10fd6e80d76",
+      "seed": true
+    },
+    {
+      "direction": "nisr/2016/236/regulation/12/3/a",
+      "instrument": "ukpga/2003/1",
+      "note": "key-74e8c4af965d7774c9750e942ee1240c",
+      "operation": "omitted",
+      "result": "subsection_disagrees",
+      "section": "675",
+      "seed": true,
+      "sites": [
+        [
+          "675",
+          "1",
+          "outside",
+          2
+        ]
+      ],
+      "subsection": "2"
+    },
+    {
+      "direction": "nisr/2016/236/regulation/12/3/b",
+      "instrument": "ukpga/2003/1",
+      "note": "key-d064abecb5b66e3f856715fcbfbb23b8",
+      "operation": "inserted",
+      "result": "subsection_disagrees",
+      "section": "675",
+      "seed": true,
+      "sites": [
+        [
+          "675",
+          "1",
+          "outside",
+          2
+        ]
+      ],
+      "subsection": "2"
+    }
+  ]
+}

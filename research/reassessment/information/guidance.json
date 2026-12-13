@@ -1,0 +1,17 @@
+{
+  "govuk-audit.json.gz": {
+    "url": "https://www.gov.uk/api/content/audit-exemptions-for-private-limited-companies",
+    "observed": "2026-12-13T02:51:38+00:00",
+    "http": 200,
+    "file": "govuk-audit.json.gz",
+    "sha256": "4dca6e0f3eedd5d546504ae225bb0c80e0ed9fa9c98e74de64c424f4eba6fdd0"
+  },
+  "webfiling-exclusions.html.gz": {
+    "url": "https://ewf.companieshouse.gov.uk/help/en/stdwf/microExclusions.html",
+    "observed": "2026-12-13T02:51:38+00:00",
+    "http": 200,
+    "file": "webfiling-exclusions.html.gz",
+    "sha256": "69d93f8b19003dec2eb86e47cb2bb22dff1e642208147dc9a7baf43465d4a1e5",
+    "last_modified": "Thu, 03 Dec 2026 10:40:59 GMT"
+  }
+}

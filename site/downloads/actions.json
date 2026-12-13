@@ -1,0 +1,247 @@
+{
+  "HOU-01": {
+    "next": "Show when each mydeposits insured rulebook took effect and mark the older download as historical.",
+    "why": "Both books say ‘ninth edition’, but one points to the full £420 and the other to instalments as received.",
+    "test": "For the September 2026 letting, readers pair the converted £120 with the agreement date and the remaining £300 with its later receipt date.",
+    "owner": "mydeposits insured scheme editors",
+    "phase": "reconcile"
+  },
+  "HOU-02": {
+    "next": "Try the four countries’ deposit examples with advisers, recording registration and payment to the scheme separately.",
+    "why": "The Scottish agent registered on the last day, but the £550 reached the scheme four working days late.",
+    "test": "Advisers distinguish the late payment from timely registration and seek specialist advice on a lump sum first due months into a tenancy.",
+    "owner": "Tenancy advice teams in each UK nation",
+    "phase": "pilot"
+  },
+  "HOU-03": {
+    "next": "Add a delivery record for each recipient to a sample English deposit pack.",
+    "why": "Naming a parent who paid the deposit says nothing about whether the parent received the information.",
+    "test": "With identical signed forms, reviewers can tell which file contains evidence that the parent also received the pack.",
+    "owner": "Deposit Protection Service forms team",
+    "phase": "pilot"
+  },
+  "PLN-01": {
+    "next": "Test Bassetlaw’s model demolition condition with separate records for notice, council acknowledgement and Historic England’s reply or access.",
+    "why": "An owner can have the council’s written acknowledgement and only a telephone call declining to record the building.",
+    "test": "Without a month of qualifying access, readers accept the authorised officer’s written decision to forgo recording and reject a call alone.",
+    "owner": "English council conservation officers",
+    "phase": "pilot"
+  },
+  "PLN-02": {
+    "next": "Check the Drafters’ Notes against both official tables for the Welsh demolition rule formerly in section 8(2).",
+    "why": "Following the note to section 89(2) takes an owner planning demolition to the rule for works already carried out.",
+    "test": "In both languages, the old citation leads to sections 89(1) and 97(5)–(6), while the original consent and date remain visible.",
+    "owner": "Welsh Government historic environment editors",
+    "phase": "reconcile"
+  },
+  "PLN-03": {
+    "next": "Ask a second assessor to identify the whole structure in each Dartington list entry.",
+    "why": "The fountain entry explains how the parts work together, while the donkey entry leaves attachment to the ground unclear.",
+    "test": "The assessor can explain how the fountain works as a whole and identify what is missing about the donkey’s attachment.",
+    "owner": "Historic England listing assessors",
+    "phase": "pilot"
+  },
+  "ENV-01": {
+    "next": "Check the national guidance and Dartmoor checklist against the 5 April 2024 application to vary a planning condition.",
+    "why": "Both use a 12 April cut-off that misses a variation of an already exempt small development.",
+    "test": "Both guides trace the exemption back to the original 14 February application without imposing a second April deadline.",
+    "owner": "English planning guidance editors and Dartmoor National Park Authority",
+    "phase": "reconcile"
+  },
+  "ENV-02": {
+    "next": "Give residents a chart linking the Wressle emissions estimates to the study version, scenario, wells and products.",
+    "why": "The extension includes gas sold from the existing well, even though only the whole-field estimate includes its oil.",
+    "test": "Readers trace gas from the existing well through both estimates in tables 6 and 7 without adding it to the extension twice.",
+    "owner": "Council environmental assessment officers and local residents",
+    "phase": "pilot"
+  },
+  "LOC-01": {
+    "next": "Agree which records can stand in for a written account of an officer’s delegated planning decision.",
+    "why": "A grant notice can explain conditions without saying why the officer approved the scheme.",
+    "test": "Reject a substitute unless another law requires a written record of that same decision, the date it was taken and the officer’s reasons.",
+    "owner": "Council monitoring officer and records manager in England",
+    "phase": "coordinate"
+  },
+  "TRA-01": {
+    "next": "Simulate two closures for an English council’s own roadworks ending a minute apart on 3 October 2028.",
+    "why": "The time allowed to report a stop can run overnight, leaving a road map hours behind events.",
+    "test": "For qualifying notices, a 4.30 pm stop gives a 6.30 pm reporting deadline and a 4.31 pm stop gives 10 am the next day.",
+    "owner": "English traffic authorities and route planners",
+    "phase": "pilot"
+  },
+  "REP-01": {
+    "next": "Leave section 28 of the Criminal Appeal Act 1995 in place with a note on Scotland and older compensation claims.",
+    "why": "An English claimant whose entitlement was settled in November 2008 may still need the former rules when the amount is reassessed.",
+    "test": "Reconsider repeal only if a review of claims and references shows the amendment has no remaining effect in the territories concerned.",
+    "owner": "Statute law revision teams and compensation assessors",
+    "phase": "hold"
+  },
+  "INF-01": {
+    "next": "Ask caseworkers to follow the seven-part London request from receipt through the delayed review, item by item.",
+    "why": "The authority chose the right procedure for both subjects, yet the same delay had different consequences for each.",
+    "test": "Reviewers identify a statutory breach for the environmental planning records and poor practice for the equality training records.",
+    "owner": "Information officers at authorities covered by the UK access regimes",
+    "phase": "pilot"
+  },
+  "INF-02": {
+    "next": "Test the refusal letter and review acknowledgement with someone who discovers missing environmental records later.",
+    "why": "The 40 working days for written objections run after the date the applicant believes the authority failed to comply.",
+    "test": "Readers reject a fixed deadline based on dispatch and expect a decision as soon as possible, within 40 working days after receipt.",
+    "owner": "Information officers applying the UK Environmental Information Regulations",
+    "phase": "pilot"
+  },
+  "INF-03": {
+    "next": "Agree which requests to sample by date of receipt and when to check those same files again.",
+    "why": "The 248 unknown Home Office outcomes could reverse the comparison with the Department for Work and Pensions.",
+    "test": "Each sampled request remains in the second count, with changes of legal route, changes in disclosure and unknown outcomes recorded separately.",
+    "owner": "Cabinet Office analysts and departmental information teams",
+    "phase": "coordinate"
+  },
+  "INF-04": {
+    "next": "Reconcile the complaint page’s six-week advice with its invitation to complain after 40 working days of silence.",
+    "why": "If the review request was the last contact, six weeks can pass before the invitation applies.",
+    "test": "Readers can complain after 40 working days of silence and explain how to keep the complaint open if the review then arrives.",
+    "owner": "Information Commission complaints team",
+    "phase": "reconcile"
+  },
+  "DAT-01": {
+    "next": "Agree how authorised reviewers will sample immigration access requests independently of the exemption log.",
+    "why": "The log alone misses cases where staff considered restricting access and decided against it.",
+    "test": "Reviewers can distinguish a missing reason for a restriction from a decision that required no exemption entry.",
+    "owner": "Home Office data protection and audit teams",
+    "phase": "coordinate"
+  },
+  "DAT-02": {
+    "next": "Look up UK GDPR Article 15(1A) for 1 January 2025 in contemporary sources and a reconstruction of the law.",
+    "why": "Two Bills printed the same words before Parliament enacted them with retrospective effect.",
+    "test": "The historical search separates the failed and pending Bills, while the reconstruction names the 2025 Act and its 1 January 2024 effective date.",
+    "owner": "Legislative publishers and law librarians",
+    "phase": "reconcile"
+  },
+  "CON-01": {
+    "next": "Try a repair record that captures what the buyer requested or agreed, when and with whom.",
+    "why": "The car was still awaiting repair on day 35, so a receipt issued on return would have missed the dispute.",
+    "test": "Readers leave the deadline open while the agreed repair is pending and avoid assuming that a fault report alone stops time.",
+    "owner": "Retail and motor finance complaints teams",
+    "phase": "pilot"
+  },
+  "CON-02": {
+    "next": "Try returning a bespoke fireplace by phone and online, changing only the reason for return.",
+    "why": "A buyer can have a claim for faulty goods even when a change of mind gives no cancellation right.",
+    "test": "Both routes let the buyer pursue a manufacturing fault despite the bespoke label and refer a disputed specification to a person.",
+    "owner": "Retailers and trading standards officers",
+    "phase": "pilot"
+  },
+  "CO-01": {
+    "next": "Add the share class test beside the suggested audit exemption declaration in the GOV.UK guide.",
+    "why": "With 900 A shares and 100 B shares of equal nominal value, ten B shares alone meet the 10% threshold.",
+    "test": "Given the same timely notice, readers find that ten B shares suffice to require an audit but ten A shares fall short.",
+    "owner": "GOV.UK audit guidance editors and Companies House",
+    "phase": "reconcile"
+  },
+  "FIN-01": {
+    "next": "Compare a Companies House link to FCA Firm Checker with finding the checker independently in a simulated investment offer.",
+    "why": "An impostor can copy the names of both a genuine firm and a genuine fund.",
+    "test": "Drop the link if it increases trust in the copied offer without improving use of independently sourced contact details.",
+    "owner": "Companies House and Financial Conduct Authority researchers",
+    "phase": "pilot"
+  },
+  "FIN-02": {
+    "next": "Ask complaints handlers to identify the seller in each £300 fridge agreement dated 15 July 2026.",
+    "why": "Both purchases use three £100 instalments, but the finance company sells the fridge in only one.",
+    "test": "For the same breach, handlers identify a direct claim against the lender as seller and a section 75 claim when the shop sells.",
+    "owner": "Consumer credit complaints teams",
+    "phase": "pilot"
+  },
+  "LX-IMM-01": {
+    "next": "Trace each Private Life amendment for a settlement application made on 28 July 2025 and still pending the following day.",
+    "why": "Only the second group of changes protects earlier applications for permission to stay, which may include settlement here.",
+    "test": "Readers locate the saving for APP PL5, leave APP PL1–4 outside it and flag the disputed meaning of permission to stay.",
+    "owner": "Home Office Immigration Rules editors and independent advisers",
+    "phase": "pilot"
+  },
+  "LX-CRIM-01": {
+    "next": "Record both consecutive sentences at one hearing and change one of two six-month terms to seven months.",
+    "why": "A second sentence can take both offences outside the presumption of suspension even when each term is under a year.",
+    "test": "For otherwise qualifying cases, readers apply the presumption at twelve months and recognise that suspension remains possible without it at thirteen.",
+    "owner": "Ministry of Justice drafters and criminal practitioners in England and Wales",
+    "phase": "pilot"
+  },
+  "LX-MAINT-01": {
+    "next": "Agree who will check each territorial version and surviving use of the compensation amendment before recommending any repeal.",
+    "why": "A search for references can miss people whose claims still depend on words inserted into another Act.",
+    "test": "The file identifies the Scottish text, claims where entitlement was settled before 1 December 2008 and unanswered enquiries, even if repeal is dropped.",
+    "owner": "Statute law revision teams and the administrations responsible for compensation",
+    "phase": "coordinate"
+  },
+  "LX-MAINT-02": {
+    "next": "Test the prospective Welsh planning rules in both languages using plans adopted on 3 and 4 January 2016.",
+    "why": "In the earlier case, the fifteen years from the counter-notice date concern an objection to a blight notice.",
+    "test": "Readers in both languages apply the saving only to the earlier plan and give neither plan fifteen extra years.",
+    "owner": "Welsh legislative counsel and bilingual planning lawyers",
+    "phase": "pilot"
+  },
+  "TX-01": {
+    "next": "Reconcile HMRC manuals SAM1010 and SAM121490 using the £5,000 assessment with exactly £4,000 deducted.",
+    "why": "The £1,000 balance meets both thresholds exactly, before any claim to reduce this year’s payments.",
+    "test": "A valid reduction to £900 leaves two £450 payments, whereas a £900 balance for the previous year triggers none.",
+    "owner": "HMRC Self Assessment guidance and software teams",
+    "phase": "reconcile"
+  },
+  "EM-01": {
+    "next": "Give employment advisers separate worker and hirer accounts of substitution, varying when they see the tax result.",
+    "why": "A contract may allow a substitute while the hirer retains the power to refuse the person proposed.",
+    "test": "Stop reusing the printout if advisers shown the tax result first miss the hirer’s veto more often.",
+    "owner": "Employment advisers in Great Britain and worker representatives",
+    "phase": "pilot"
+  },
+  "EM-02": {
+    "next": "Run the same 12-hour shift twice, changing whether a colleague can take the calls during a break.",
+    "why": "A worker eating at the desk tells us little about whether anyone could relieve them.",
+    "test": "For an adult under the ordinary rule, readers identify which rota allows 20 uninterrupted minutes away from the desk and when.",
+    "owner": "Acas and workplace representatives in Great Britain",
+    "phase": "pilot"
+  },
+  "SS-01": {
+    "next": "Offer a sample Universal Credit breakdown on request showing pay, counted earnings, assessment period and the threshold crossed.",
+    "why": "In Riley the employer’s report accurately reflected the £697.74 paid even though the tax deduction was wrong.",
+    "test": "Claimants can distinguish a mistaken deduction from a uniform deposit refund wrongly counted as earnings and find how to challenge the award.",
+    "owner": "DWP and welfare rights advisers in Great Britain",
+    "phase": "pilot"
+  },
+  "RG-01": {
+    "next": "Link both solicitor recognition routes in the UK register to the dated examination fee schedule for England and Wales.",
+    "why": "On 13 December 2026 the register still gave the old fees for both exams, £184 below the new total.",
+    "test": "Applicants using either route find the £5,092 total for both parts and can identify the October 2026 changeover.",
+    "owner": "Regulated Professions Register editors and the Solicitors Regulation Authority",
+    "phase": "reconcile"
+  },
+  "RG-02": {
+    "next": "Replace the proposed form with a trial receipt for certificates of good standing sent directly, including a warning about expiry.",
+    "why": "The Northern Ireland handbook requires a fresh certificate if it becomes more than three months old while references are outstanding.",
+    "test": "Applicants can tell a missing certificate from one received on time that now needs replacing.",
+    "owner": "Law Society of Northern Ireland admissions team",
+    "phase": "pilot"
+  },
+  "PR-01": {
+    "next": "Ask an NHS buyer to review the dynamic purchasing system using its original record and the January 2026 notice.",
+    "why": "The system’s latest possible expiry in February 2029 is three years after the cut-off for changing its duration.",
+    "test": "The buyer rejects a March 2027 extension to September 2028 because the last day to change the term was 23 February 2026.",
+    "owner": "English NHS procurement teams",
+    "phase": "pilot"
+  },
+  "PR-02": {
+    "next": "Link each correction to the field it changes in a sample report where the 2015 procurement rules still apply.",
+    "why": "East Suffolk issued two corrections in the same minute, while Hull’s later figure reflected a contract variation.",
+    "test": "An auditor recovers both East Suffolk changes and can distinguish Hull’s £88,000 award figure from the later £132,000 value.",
+    "owner": "English council procurement and audit teams",
+    "phase": "pilot"
+  },
+  "CJ-01": {
+    "next": "Check the Money Claim Online guide’s two deadlines and certificate filing address against Practice Direction 7C.",
+    "why": "Counting both periods from issue puts the certificate deadline a day before the claimant serves the separate particulars in the example.",
+    "test": "Readers trace service of the form to 7 November 2026 and service of the particulars to 17 November, giving 1 December for filing N215.",
+    "owner": "HM Courts and Tribunals Service guidance editors",
+    "phase": "reconcile"
+  }
+}

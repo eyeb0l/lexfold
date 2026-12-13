@@ -1,0 +1,44 @@
+{
+  "host": "darwin",
+  "arch": "arm64",
+  "node": "v26.15.0",
+  "playwright": "1.66.0",
+  "result": [
+    {
+      "engine": "chrome",
+      "version": "159.0.8154.59",
+      "successful": 139,
+      "summary": {
+        "enacted whole": 64,
+        "enacted part": 7,
+        "2026-12-01 whole": 62,
+        "2026-12-01 part": 6
+      },
+      "external": 0
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0",
+      "successful": 139,
+      "summary": {
+        "enacted whole": 64,
+        "enacted part": 7,
+        "2026-12-01 whole": 62,
+        "2026-12-01 part": 6
+      },
+      "external": 0
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "successful": 139,
+      "summary": {
+        "enacted whole": 64,
+        "enacted part": 7,
+        "2026-12-01 whole": 62,
+        "2026-12-01 part": 6
+      },
+      "external": 0
+    }
+  ]
+}

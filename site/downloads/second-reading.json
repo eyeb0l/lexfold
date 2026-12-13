@@ -1,0 +1,252 @@
+{
+  "TX-D1": {
+    "title": "Which year does the deduction belong to?",
+    "finding": "Add a test",
+    "evidence": "Two taxpayers each have £5,000 of income tax assessed for the preceding year and £4,100 deducted through PAYE during it. For the first, all £4,100 belongs to that year. Only £900 remains. For the second, £100 was collected for an earlier year. Section 59A(8) excludes that £100. The adjusted deduction is £4,000, leaving exactly £1,000 and exactly one fifth of the assessment. Both thresholds are met.\n\nNow suppose £100 for the year under review is also due to be deducted through PAYE in a later year. That brings the second taxpayer’s deduction back to £4,100. The threshold test changes back. Assume ordinary section 9 assessments, no other adjustments, no reduction claim and no direction disapplying the provision.",
+    "recommendation": "Record the amount taken during the year, the part collected for earlier years and the amount to be collected later for this year. Test the three cases before comparing thresholds. Both versions already assume that the adjustment has been made. This example gives no evidence of a billing error.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01",
+        "title": "Taxes Management Act 1970",
+        "pin": "Section 59A(1)(a)–(d), (8)(a)–(b) and the concluding words of (8)",
+        "supports": "The excess is tested against both minima. The definition of deductions accounts for amounts collected through PAYE across tax years."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1996/1654/made",
+        "title": "Income Tax (Payments on Account) Regulations 1996",
+        "pin": "Regulations 3 and 4 as made",
+        "supports": "The original prescriptions refer to paragraphs (c) and (d) respectively."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1997/2491/made",
+        "title": "Payments on account amendment of 1997",
+        "pin": "Regulation 2",
+        "supports": "The prescribed fraction becomes one fifth."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2008/838/made",
+        "title": "Payments on account amendment of 2008",
+        "pin": "Regulations 1 and 2",
+        "supports": "The cash minimum becomes £1,000 for 2009–10 onwards."
+      },
+      {
+        "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-legal-framework/salf303",
+        "title": "HMRC guidance on payments on account",
+        "pin": "SALF303, definition of income tax deducted at source, under section 59A(8)",
+        "supports": "The manual includes later collection for this year and excludes tax collected for a previous year."
+      }
+    ]
+  },
+  "DR-INF-01": {
+    "title": "When does a complaint count as a review request?",
+    "finding": "Amend the draft",
+    "evidence": "A resident writes to an English council on 6 January 2025. “I am dissatisfied with your response to my request for the river survey. You have sent me only the map.” A second message on 7 January expressly asks for an internal review. Assume the first message conveys an apparent failure to comply, both arrive on the day sent and both are timely. A reply on 4 March is on working day 41 from the first message and day 40 from the second. The duty to act as soon as possible applies as well.\n\nRegulation 11(1) links the representations to the request. The draft says they must be about the failure. That could invite an officer to insist on a more specific allegation. In the Medway decision the Commissioner counted a message expressing clear dissatisfaction even though it did not ask expressly for review. That decision concerned the existing text. It cannot settle how the draft would be read.",
+    "recommendation": "Keep the original description of the representations as well as the test of what appears to the applicant. Compare a message that merely asks for next year’s survey and makes no complaint about the first response. The timetable calculation cannot classify either message.",
+    "replacement": "In proposed regulation 11(1), for “about the failure” substitute “in relation to the request”.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01",
+        "title": "Environmental Information Regulations 2004",
+        "pin": "Regulation 11(1)–(4)",
+        "supports": "The applicant’s perception of a failure, the subject of the representations, their form and timing, and the authority’s duty on receipt are separate questions."
+      },
+      {
+        "url": "https://ico.org.uk/media2/migrated/decision-notices/2013760/fer0655721.pdf#page=4",
+        "title": "Information Commissioner, Medway Council, FER0655721, 20 March 2017",
+        "pin": "Page 4, paragraphs 24–25",
+        "supports": "The Commissioner treated the message received on 12 May 2016 as a review request and found a breach when the response came on 5 August."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/2/2025-01-01",
+        "title": "Environmental Information Regulations 2004",
+        "pin": "Regulation 2(1), working day",
+        "supports": "The definition refers to section 10(6) of the Freedom of Information Act."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/10/2025-01-01",
+        "title": "Freedom of Information Act 2000",
+        "pin": "Section 10(6), working day",
+        "supports": "The calendar excludes weekends and bank holidays in any part of the United Kingdom, as well as Christmas Day and Good Friday."
+      },
+      {
+        "url": "https://www.gov.uk/bank-holidays.json",
+        "title": "GOV.UK bank holiday calendars",
+        "pin": "England and Wales, Scotland and Northern Ireland, January to March 2025",
+        "supports": "The published calendars show no intervening bank holiday between 6 January and 4 March 2025."
+      }
+    ]
+  },
+  "CJ-D1": {
+    "title": "Who can receive a document for a company?",
+    "finding": "Amend the draft",
+    "evidence": "A court requires personal service of a document other than a claim form on a registered company. At 4.29 pm on Friday 14 March 2025 in London, the process server hands it to a director. The director holds a qualifying position. On the ordinary table the deemed date is Friday. At exactly 4.30 pm the same handover gives Monday 17 March.\n\nKeep the time at 4.29 pm and hand it instead to a junior employee who holds no qualifying position. Assume the handover is away from any permitted address, with no other valid method or order fixing a date. This handover supplies no deemed date on the personal service route. A calculator given only the method and time would still return Friday.",
+    "recommendation": "The draft’s phrase “service on the person” may obscure how the rule works for a company. The opening condition already requires valid service. Make the route to rule 6.22 explicit and test the recipient before calculating the day. There is no finding that a court would construe the draft differently.",
+    "replacement": "In proposed paragraph (2)(d), for “service on the person” substitute “service of the document personally in accordance with rule 6.22”.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.22/2025-01-01",
+        "title": "Civil Procedure Rules 1998",
+        "pin": "Rule 6.22(1)–(3)",
+        "supports": "A court order can require personal service. Paragraph (3) applies the method in rule 6.5(3) to a document other than a claim form."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.5/2025-01-01",
+        "title": "Civil Procedure Rules 1998",
+        "pin": "Rule 6.5(3)(b)",
+        "supports": "For a company the document can be left with a person holding a senior position."
+      },
+      {
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06/pd_part06a#6.1",
+        "title": "Ministry of Justice, Practice Direction 6A",
+        "pin": "Paragraphs 6.1 and 6.2(1)",
+        "supports": "The list of qualifying people for a registered company includes a director."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01",
+        "title": "Civil Procedure Rules 1998",
+        "pin": "Rule 6.26, opening condition and table row 6",
+        "supports": "Personal service before 4.30 pm on a business day is deemed effective that day. Otherwise the row specifies the next business day."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.2/2025-01-01",
+        "title": "Civil Procedure Rules 1998",
+        "pin": "Rule 6.2(a)–(b)",
+        "supports": "The bank holiday test depends on where service takes place. The London date uses England and Wales."
+      },
+      {
+        "url": "https://www.gov.uk/bank-holidays.json",
+        "title": "GOV.UK bank holiday calendars",
+        "pin": "England and Wales and Northern Ireland, March 2025",
+        "supports": "17 March was a bank holiday in Northern Ireland. It was an ordinary business day in London."
+      }
+    ]
+  },
+  "DR-CON-01": {
+    "title": "Ready for collection and received on different days",
+    "finding": "Add a test",
+    "evidence": "Two consumers each buy a faulty washing machine. Assume defects giving the rights in section 19(3), with all the ordinary starting events complete on 31 January 2024. Both request repair on 23 February. On 1 March neither has received their machine back. One trader genuinely made the still faulty machine available for agreed collection on 29 February. The other is still working on it.\n\nOnly the first case meets the one-attempt test in section 24(6) at that point. Assume neither of the other routes in section 24(5) applies. For the separate short-term clock, assume actual receipt on 4 March in the first case and no earlier receipt in law. The eleven-day pause extends 1 March to 12 March, later than 11 March under the seven-day rule. Using availability as receipt would give 8 March.",
+    "recommendation": "Record availability and receipt separately. A pending receipt can coexist with a completed attempt for section 24. The example tests that distinction alone. It leaves the facts of receipt, reasonable time, significant inconvenience and the exercise of any remedy to be established.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19/2025-01-01",
+        "title": "Consumer Rights Act 2015",
+        "pin": "Section 19(3)(a)–(c)",
+        "supports": "The short-term right, repair or replacement and the later remedies have separate provisions governing availability."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01",
+        "title": "Consumer Rights Act 2015",
+        "pin": "Section 22(3) and (6)–(8), especially (8)(b)",
+        "supports": "The ordinary period starts the next day. The waiting period runs from the request or agreement day through receipt of goods in response."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24/2025-01-01",
+        "title": "Consumer Rights Act 2015",
+        "pin": "Section 24(5)(a)–(c), (6)(a)–(b) and (7)",
+        "supports": "Making the goods available can count for the one-attempt test. Subsection (7) separately addresses work at the consumer’s premises for that purpose."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23/2025-01-01",
+        "title": "Consumer Rights Act 2015",
+        "pin": "Section 23(2), (5)–(7)",
+        "supports": "Time and significant inconvenience still matter when a consumer has sought repair or replacement."
+      }
+    ]
+  },
+  "HOU-D1": {
+    "title": "Did a repayment duty arise before the parties signed?",
+    "finding": "Add a test",
+    "evidence": "Take two English assured shorthold tenancies at £250 a week. Each landlord receives a £120 holding deposit. The parties enter the tenancy agreement on 16 March 2024 and the payer consents to applying the full amount to the tenancy deposit. Assume an effective conversion, no written change of deadline, no earlier decision against letting and no exception under paragraphs 8 to 12.\n\nA holding deposit received on 3 March gives a deadline for agreement of 17 March. The parties sign before it. Receipt on 1 March instead gives a deadline of 15 March. In that case paragraph 3(c) has already been engaged. The seven days under paragraph 4(c) run through 21 March. Paragraph 6 expressly qualifies paragraph 3(a) alone.\n\nBoth conversions give 16 March as the date for section 213 and 14 April as day 30. That common answer leaves open whether the later agreed application satisfies an earlier repayment duty.",
+    "recommendation": "Keep the original receipt and the date of the tenancy agreement. Flag the earlier repayment question separately. Do not infer a right to recover the same sum twice. The examples deliberately avoid an agreement on the deadline itself.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/2025-01-01",
+        "title": "Tenant Fees Act 2019",
+        "pin": "Schedule 2, paragraphs 1–4, 6–7 and 8–13",
+        "supports": "The default deadline counts receipt as day one. Failure to agree before it has a separate trigger. Paragraph 6 addresses paragraph 3(a), while paragraph 7 supplies the deemed tenancy deposit date."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/213/2025-01-01",
+        "title": "Housing Act 2004",
+        "pin": "Section 213(3), (5) and (6)(b)",
+        "supports": "The two 30-day periods for initial scheme requirements and prescribed information count receipt as the first day."
+      }
+    ]
+  },
+  "PLN-D1": {
+    "title": "What if the letter came two minutes earlier?",
+    "finding": "Add a test",
+    "evidence": "Assume ordinary English listed-building demolition, written consent granted on 1 May 2025 and compliance with its terms. Notice reaches the Historic Buildings and Monuments Commission for England at 10 am on 30 May. An authorised officer states in writing at 10.01 am that the Commission does not wish to record the building. Works start on 2 June. There has been no month of reasonable access. The written route meets the timing condition.\n\nMove the statement to 9.59 am on the same day and assume no later confirmation. Section 8(2)(c) requires the relevant step after notice. On that reading neither route is established. A record containing dates alone would make the files identical.",
+    "recommendation": "Assume the draft takes effect on 1 June, between the statement and the works. Clause 3(2) preserves the earlier statement’s existing effect. It cannot make the earlier sequence timely. Record the sequence where known and refer a same-day file for review if the order is uncertain. These facts leave no need to decide whether notice could precede consent.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/8/2025-01-01",
+        "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+        "pin": "Section 8(2)(a)–(d), especially the opening words of (c), and (5)–(6)",
+        "supports": "The requirement that the step follow notice introduces both alternatives. The written alternative does not impose a month of access."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2001/24/made",
+        "title": "Authorisation of Works (Listed Buildings) (England) Order 2001",
+        "pin": "Articles 1(2)–(3) and 2",
+        "supports": "For the English works covered here the Commission replaces the Royal Commission at each reference."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/91/2025-01-01",
+        "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+        "pin": "Section 91(1), the Commission",
+        "supports": "The statutory name is the Historic Buildings and Monuments Commission for England."
+      }
+    ]
+  },
+  "DR-SENT-01": {
+    "title": "An eighteenth birthday between two offences",
+    "finding": "Add a test",
+    "evidence": "One person commits offences in England and Wales on 13 and 14 April 2020. Both convictions are on 1 December 2020. On 2 December the court deals with both together. Assume an ordinary conditional discharge for each. Section 2 excludes neither conviction. The April change to the surcharge schedule preserves the earlier schedule for the group because one offence predates the change.\n\nIf the person was 18 at both offences, article 4 selects table 2. The 2019 entry is £21. Now suppose the person was 17 at the first offence and 18 at the second. Article 5 selects table 1 for the mixed ages. Its 2019 entry is £16. The earlier offence date has selected the same edition of the schedule in both cases.",
+    "recommendation": "Keep the age at each offence alongside the conviction dates. Select the edition and then the table. Reversing the order of the two records must leave the result unchanged. The figures are table entries only. Availability of the disposal, exceptions to liability and reductions including reduction to nil remain separate questions.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01",
+        "title": "Sentencing Act 2020",
+        "pin": "Section 2(1)–(3)",
+        "supports": "The exclusion uses convictions before 1 December 2020."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2012/1696/2025-01-01",
+        "title": "Criminal Justice Act 2003 (Surcharge) Order 2012",
+        "pin": "Articles 4(2)(a) and 5(2)(a) and (3)",
+        "supports": "Where the disposals have the same entry, the group of adult offences uses table 2 and the mixed ages use table 1."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2019/985/made",
+        "title": "Surcharge amendment of 2019",
+        "pin": "Articles 1–3 and Schedule, tables 1 and 2, first disposal in each",
+        "supports": "The age wording includes 18. The conditional discharge amounts in this edition are £16 and £21."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2020/310/made",
+        "title": "Surcharge amendment of 2020",
+        "pin": "Articles 1–3, especially article 3(b)",
+        "supports": "The change from 14 April 2020 is disapplied where at least one of several offences dealt with together was earlier."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2020/1081/made",
+        "title": "Sentencing (Pre-consolidation Amendments) Act 2020 (Exception) Regulations 2020",
+        "pin": "Regulation 2",
+        "supports": "The consolidation transition rule leaves the April saving in place."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/2025-01-01#schedule-24-paragraph-406",
+        "title": "Sentencing Act 2020",
+        "pin": "Schedule 24, paragraphs 406(b)–(c), 407(2)(a) and (3)(a), and 447",
+        "supports": "Both articles and both conditional discharge references are carried across to the Code for these conviction dates."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/42/2025-01-01",
+        "title": "Sentencing Act 2020",
+        "pin": "Section 42(1)–(3)",
+        "supports": "The duty is qualified and the court may have to reduce the sum to nil."
+      }
+    ]
+  }
+}

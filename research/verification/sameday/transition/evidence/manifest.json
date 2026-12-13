@@ -1,0 +1,86 @@
+{
+  "centre.xml": {
+    "file": "centre.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:03:57+00:00",
+    "sha256": "6adea292d8348e63cdde2c6e6d042a1f791457eaae6b3a4cf1695d337b5133e6",
+    "url": "https://www.legislation.gov.uk/ukpga/1999/33/section/147/2022-06-28/data.xml"
+  },
+  "continuity.xml": {
+    "file": "continuity.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:34:09+00:00",
+    "sha256": "e5bdd463ae2b108d475d484cd9060b35ef1b7cf830f55a9f98e3fc59c272feae",
+    "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/17/2022-06-28/data.xml"
+  },
+  "interpretation.xml": {
+    "file": "interpretation.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:51:46+00:00",
+    "sha256": "de221eb77c5882d3aaa3ffd6fc9591f2a600103853b668011bd832561abba913",
+    "url": "https://www.legislation.gov.uk/ukpga/1978/30/2022-06-28/data.xml"
+  },
+  "liable.xml": {
+    "file": "liable.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:01:55+00:00",
+    "sha256": "a4796471cd2b79aca56c697831160dacba1d5a60c39abd87080c73dd42c172de",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/259/2022-06-28/data.xml"
+  },
+  "new.xml": {
+    "file": "new.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:51:35+00:00",
+    "sha256": "f67adaf48c0fe1d99edd2c43a6724843ad2219e41190194d69bbeaad91e13923",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/261/2022-06-28/data.xml"
+  },
+  "notes.pdf": {
+    "file": "notes.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:53:10+00:00",
+    "sha256": "d42443f3f2940a7a8ff96d2f4d5548aa41b9fe18559a7855ced439d845653ca8",
+    "url": "https://www.legislation.gov.uk/ukpga/2022/36/pdfs/ukpgaen_20220036_en.pdf"
+  },
+  "old.xml": {
+    "file": "old.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:51:29+00:00",
+    "sha256": "56e10641ba9bfb073dd439815fe97a571acd96c1e324c4fccd403bcdb838d543",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/261/2022-06-27/data.xml"
+  },
+  "prisoner.xml": {
+    "file": "prisoner.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:01:50+00:00",
+    "sha256": "2e896917141b7cccab40379a3d3a708ee48da198a40df20dbb531bb8dcbfca6b",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/237/2022-06-28/data.xml"
+  },
+  "release.xml": {
+    "file": "release.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:51:52+00:00",
+    "sha256": "8d1818e78a372741a06054da82eb22c669d62e2533e3e4ed930a994ecd8de267",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/244/2022-06-28/data.xml"
+  },
+  "rights.xml": {
+    "file": "rights.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:32:31+00:00",
+    "sha256": "ef3d425045c98b34ed32322a495ce26d9743ec41ab911cb0951cd0cedb06c4a3",
+    "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2022-06-28/data.xml"
+  },
+  "schedule.xml": {
+    "file": "schedule.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:51:41+00:00",
+    "sha256": "8cdd62dc140d53d7db904f88125f63f5ccdd4cb8808b36a70eb97ad418996205",
+    "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/8/enacted/data.xml"
+  },
+  "terms.xml": {
+    "file": "terms.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:02:01+00:00",
+    "sha256": "3c6181d461e74d9239ebec03dcec5f02896cd2acdbccf11a7ce7d8349a98cb86",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/268/2022-06-28/data.xml"
+  }
+}

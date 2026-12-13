@@ -1,0 +1,14 @@
+error	assertion	context_below_CreativeIndustries	test
+8055	a_SP159.0	ct:VideoGamesExpenditureCredit/ct:VideoGames/ct:UKrelevantGlobalExpenditure	. <= ../ct:RelevantGlobalExpenditure
+8056	a_SP030.0	ct:VideoGamesExpenditureCredit/ct:VideoGames/ct:ExpenditureCreditClaimed	. < ../ct:QualifyingExpenditure
+9021	a_SP032.0	ct:VideoGamesExpenditureCredit/ct:TotalVideoGames/ct:TotalRelevantGlobalExpenditure	. = ../../ct:VideoGames/ct:RelevantGlobalExpenditure
+8057	a_SP160.0	ct:VideoGamesExpenditureCredit/ct:TotalVideoGames/ct:TotalUKrelevantGlobalExpenditure	. = ../../ct:VideoGames/ct:UKrelevantGlobalExpenditure
+9022	a_SP033.0	ct:VideoGamesExpenditureCredit/ct:TotalVideoGames/ct:TotalQualifyingExpenditure	. = ../../ct:VideoGames/ct:QualifyingExpenditure
+9023	a_SP033.1	ct:VideoGamesExpenditureCredit/ct:TotalVideoGames/ct:TotalQualifyingExpenditure	../../../ct:Step1/ct:QualifyingExpenditureOnWhichVGECisClaimedInThisAccountingPeriod
+9024	a_SP034.0	ct:VideoGamesExpenditureCredit/ct:TotalVideoGames/ct:TotalExpenditureCreditClaimed	. = ../../ct:VideoGames/ct:ExpenditureCreditClaimed
+9025	a_SP034.1	ct:VideoGamesExpenditureCredit/ct:TotalVideoGames/ct:TotalExpenditureCreditClaimed	../../../ct:Step1/ct:VGECclaim
+9040	a_SP044.0	ct:Step1/ct:QualifyingExpenditureOnWhichVGECisClaimedInThisAccountingPeriod	../../ct:VideoGamesExpenditureCredit/ct:TotalVideoGames/ct:TotalQualifyingExpenditure
+9041	a_SP044.1	ct:Step1/ct:QualifyingExpenditureOnWhichVGECisClaimedInThisAccountingPeriod	. = sum(../../ct:VideoGamesExpenditureCredit/ct:TotalVideoGames/ct:TotalQualifyingExpenditure)
+9042	a_SP045.0	ct:Step1/ct:VGECclaim	../../ct:VideoGamesExpenditureCredit/ct:TotalVideoGames/ct:TotalExpenditureCreditClaimed
+9044	a_SP045.1	ct:Step1/ct:VGECclaim	. = sum(../../ct:VideoGamesExpenditureCredit/ct:TotalVideoGames/ct:TotalExpenditureCreditClaimed)
+9045	a_SP046.0	ct:Step1/ct:TotalAVECandVGECforTheAccountingPeriod	(math:abs((.) - ((sum(../ct:AVECclaim) + sum(../ct:AdditionalAVECcredit) + sum(../ct:VGECclaim)))) < 0.001)

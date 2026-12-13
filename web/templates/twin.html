@@ -1,0 +1,29 @@
+{% from "icons.html" import icon %}
+{% set parent="https://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/" %}
+<figure class="response-sheet" id="which-words">
+  <figcaption><strong>Immigration Act 1971</strong> <span>Section 25(2A) · 1 January 2025</span></figcaption>
+  <fieldset>
+    <legend>Compare the words delivered by each request</legend>
+    <div>
+      <label><input type="radio" name="request" value="part" checked><span>Paragraph (b)</span></label>
+      <label><input type="radio" name="request" value="all"><span>Whole subsection</span></label>
+    </div>
+  </fieldset>
+  <div aria-live="polite" aria-atomic="true">
+    {% for is_part in [true,false] %}
+    <section class="received {{ 'part' if is_part else 'all' }}" aria-label="{{ 'Paragraph (b)' if is_part else 'Whole subsection' }}">
+      <p class="receipt-label">{{ 'Paragraph (b) · One result' if is_part else 'Whole subsection · Three results' }}</p>
+      {% if not is_part %}<p class="opening-line">In subsections (1) and (2), “national of the United Kingdom” means—</p>{% endif %}
+      {% for label, words in data.words_and_labels %}
+      {% if not is_part or loop.index == 2 %}
+      <p class="received-line{% if loop.last %} extra-line{% endif %}"><span>({{ label }})</span><span>{{ words }}</span></p>
+      {% endif %}
+      {% endfor %}
+      <div class="receipt-link">
+        <span>{{ 'The next link leads back to (b).' if is_part else 'The second (b) adds the Gibraltar alternative.' }}</span>
+        <a href="{{ parent }}{{ 'b/' if is_part else '' }}2025-01-01/data.xml">{{ 'Paragraph XML' if is_part else 'Subsection XML' }} {{ icon('leave',14) }}</a>
+      </div>
+    </section>
+    {% endfor %}
+  </div>
+</figure>

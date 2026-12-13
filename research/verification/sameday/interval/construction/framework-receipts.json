@@ -1,0 +1,27 @@
+{
+  "sentence-calculation.pdf": {
+    "url": "https://assets.publishing.service.gov.uk/media/661fd299ced96304c8757e86/sentence-calculation-pf-annex-a-operational-guidance.pdf",
+    "http": 200,
+    "observed": "2026-12-13T11:10:31+00:00",
+    "bytes": 1388017,
+    "sha256": "8cdaa7bb5692711d3a4706b9fe9f19626cc5127919c71c57c1142ba232407492",
+    "description": "HMPPS, Sentence Calculation Policy Framework, Annex A, revised April 2024",
+    "pinpoints": [
+      "PDF pp 17–18, paras 3.6–3.13 (whole days and start of sentence).",
+      "PDF pp 21–23, paras 3.36, 3.44–3.46 and 3.49 (time at large, release points and discharge).",
+      "PDF pp 79–80, paras 9.1, 9.2 summary and 9.9–9.14 (return with a further sentence).",
+      "PDF pp 81–83, paras 10.3–10.9 (different endpoint conventions and effect on balance)."
+    ]
+  },
+  "sentence-framework.html": {
+    "url": "https://www.gov.uk/government/publications/sentence-calculation-policy-framework-determinate-sentenced-prisoners",
+    "http": 200,
+    "observed": "2026-12-13T11:10:34+00:00",
+    "bytes": 79934,
+    "sha256": "0f1149019211b76d47f84bb18a5cf237bed0fdc6a2d439b140aa8d8ea4b3626b",
+    "description": "GOV.UK publication page, first published 15 June 2022, updated 17 April 2024",
+    "pinpoints": [
+      "Documents, Annex A link and update history for 17 April 2024."
+    ]
+  }
+}

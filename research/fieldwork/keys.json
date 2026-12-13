@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "law_at": "2025-01-01",
+  "assessment_year": "2023–24",
+  "payment_year": "2024–25",
+  "unit": "GBP",
+  "cases": [
+    {"id": "A1", "assessed": 4000, "deductions": [3000], "claim": null, "excess": [1000], "fifth": 800, "each": [500], "decision": "pay", "sources": "CFI"},
+    {"id": "A2", "assessed": 5500, "deductions": [4390, 4410], "claim": null, "excess": [1110, 1090], "fifth": 1100, "each": [555, 0], "decision": "hold", "sources": "ECFI"},
+    {"id": "A3", "assessed": 7000, "deductions": [5602, 5604], "claim": null, "excess": [1398, 1396], "fifth": 1400, "each": [0, 0], "decision": "none", "sources": "F"},
+    {"id": "A4", "assessed": 5000, "deductions": [4000], "claim": 900, "excess": [1000], "fifth": 1000, "each": [450], "decision": "pay", "sources": "CFIR"},
+    {"id": "A5", "assessed": 3500, "deductions": [2600], "claim": null, "excess": [900], "fifth": 700, "each": [0], "decision": "none", "sources": "C"},
+    {"id": "A6", "assessed": 6000, "deductions": [4800], "claim": null, "excess": [1200], "fifth": 1200, "each": [600], "decision": "pay", "sources": "CFI"},
+    {"id": "B1", "assessed": 3500, "deductions": [2500], "claim": null, "excess": [1000], "fifth": 700, "each": [500], "decision": "pay", "sources": "CFI"},
+    {"id": "B2", "assessed": 6500, "deductions": [5210, 5190], "claim": null, "excess": [1290, 1310], "fifth": 1300, "each": [0, 655], "decision": "hold", "sources": "ECFI"},
+    {"id": "B3", "assessed": 6000, "deductions": [4804, 4802], "claim": null, "excess": [1196, 1198], "fifth": 1200, "each": [0, 0], "decision": "none", "sources": "F"},
+    {"id": "B4", "assessed": 5000, "deductions": [4000], "claim": 900, "excess": [1000], "fifth": 1000, "each": [450], "decision": "pay", "sources": "CFIR"},
+    {"id": "B5", "assessed": 4000, "deductions": [3100], "claim": null, "excess": [900], "fifth": 800, "each": [0], "decision": "none", "sources": "C"},
+    {"id": "B6", "assessed": 7000, "deductions": [5600], "claim": null, "excess": [1400], "fifth": 1400, "each": [700], "decision": "pay", "sources": "CFI"}
+  ]
+}

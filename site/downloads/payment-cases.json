@@ -1,0 +1,379 @@
+{
+  "examples": [
+    {
+      "id": "offer-only",
+      "label": "An offer alone",
+      "admission": false,
+      "events": [
+        {
+          "kind": "offer",
+          "day": 1
+        }
+      ],
+      "earlier": null,
+      "later": null,
+      "payment_only": null,
+      "judicial": null,
+      "agreement_shortcut": true,
+      "payment_shortcut": true
+    },
+    {
+      "id": "agreement-only",
+      "label": "The amount is agreed before payment",
+      "admission": true,
+      "events": [
+        {
+          "kind": "offer",
+          "day": 1
+        },
+        {
+          "kind": "agreement",
+          "day": 3
+        }
+      ],
+      "earlier": 3,
+      "later": 3,
+      "payment_only": null,
+      "judicial": 3,
+      "agreement_shortcut": true,
+      "payment_shortcut": false
+    },
+    {
+      "id": "admitted",
+      "label": "Liability admitted",
+      "admission": true,
+      "events": [
+        {
+          "kind": "agreement",
+          "day": 3
+        },
+        {
+          "kind": "payment",
+          "day": 7
+        }
+      ],
+      "earlier": 3,
+      "later": 3,
+      "payment_only": 7,
+      "judicial": 3,
+      "agreement_shortcut": true,
+      "payment_shortcut": false
+    },
+    {
+      "id": "reserved",
+      "label": "Liability expressly reserved",
+      "admission": false,
+      "events": [
+        {
+          "kind": "agreement",
+          "day": 3
+        },
+        {
+          "kind": "payment",
+          "day": 7
+        }
+      ],
+      "earlier": null,
+      "later": 3,
+      "payment_only": 7,
+      "judicial": 3,
+      "agreement_shortcut": true,
+      "payment_shortcut": false
+    },
+    {
+      "id": "same-day",
+      "label": "Agreement and payment on the same day",
+      "admission": false,
+      "events": [
+        {
+          "kind": "payment",
+          "day": 3
+        },
+        {
+          "kind": "agreement",
+          "day": 3
+        }
+      ],
+      "earlier": null,
+      "later": 3,
+      "payment_only": 3,
+      "judicial": 3,
+      "agreement_shortcut": true,
+      "payment_shortcut": true
+    },
+    {
+      "id": "payment-only",
+      "label": "Paid on day 3 without agreement",
+      "admission": true,
+      "events": [
+        {
+          "kind": "payment",
+          "day": 3
+        }
+      ],
+      "earlier": null,
+      "later": null,
+      "payment_only": 3,
+      "judicial": 3,
+      "agreement_shortcut": false,
+      "payment_shortcut": true
+    },
+    {
+      "id": "payment-delayed",
+      "label": "Paid on day 7 without agreement",
+      "admission": true,
+      "events": [
+        {
+          "kind": "payment",
+          "day": 7
+        }
+      ],
+      "earlier": null,
+      "later": null,
+      "payment_only": 7,
+      "judicial": 7,
+      "agreement_shortcut": false,
+      "payment_shortcut": true
+    },
+    {
+      "id": "payment-first",
+      "label": "Payment before the recorded agreement",
+      "admission": true,
+      "events": [
+        {
+          "kind": "payment",
+          "day": 3
+        },
+        {
+          "kind": "agreement",
+          "day": 7
+        }
+      ],
+      "earlier": 7,
+      "later": 7,
+      "payment_only": 3,
+      "judicial": 3,
+      "agreement_shortcut": false,
+      "payment_shortcut": true
+    },
+    {
+      "id": "later-note",
+      "label": "A later note records an earlier agreement",
+      "admission": false,
+      "events": [
+        {
+          "kind": "note",
+          "day": 9
+        },
+        {
+          "kind": "payment",
+          "day": 7
+        },
+        {
+          "kind": "agreement",
+          "day": 3
+        }
+      ],
+      "earlier": null,
+      "later": 3,
+      "payment_only": 7,
+      "judicial": 3,
+      "agreement_shortcut": true,
+      "payment_shortcut": false
+    },
+    {
+      "id": "repeated-records",
+      "label": "Two records of the same payment",
+      "admission": false,
+      "events": [
+        {
+          "kind": "payment",
+          "day": 7
+        },
+        {
+          "kind": "agreement",
+          "day": 3
+        },
+        {
+          "kind": "offer",
+          "day": 1
+        },
+        {
+          "kind": "payment",
+          "day": 7
+        },
+        {
+          "kind": "agreement",
+          "day": 3
+        }
+      ],
+      "earlier": null,
+      "later": 3,
+      "payment_only": 7,
+      "judicial": 3,
+      "agreement_shortcut": true,
+      "payment_shortcut": false
+    }
+  ],
+  "grid": {
+    "days": [
+      0,
+      1,
+      2
+    ],
+    "kinds": [
+      "agreement",
+      "payment",
+      "offer",
+      "note"
+    ],
+    "max_records": 4,
+    "comparisons": 37142,
+    "cases": {
+      "agreement_alone": 11652,
+      "agreement_first": 5760,
+      "neither_event": 3110,
+      "payment_alone": 7476,
+      "payment_first": 4176,
+      "same_first_day": 4968
+    }
+  },
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "name": "Lexfold.Contribution.agreement_date",
+        "file": "Contribution.lean",
+        "line": 59,
+        "meaning": "The later words supply a given day exactly when the amount was agreed that day and no agreement on the amount came earlier."
+      },
+      {
+        "name": "Lexfold.Contribution.original_date",
+        "file": "Contribution.lean",
+        "line": 64,
+        "meaning": "Under the discharge assumption, the earlier limb supplies a given day exactly when there is an admission and that day is the first agreement on the amount."
+      },
+      {
+        "name": "Lexfold.Contribution.payment_date",
+        "file": "Contribution.lean",
+        "line": 69,
+        "meaning": "A search confined to payment supplies a given day exactly when the payment is recorded for that day and no payment record gives an earlier day."
+      },
+      {
+        "name": "Lexfold.Contribution.judicial_date",
+        "file": "Contribution.lean",
+        "line": 74,
+        "meaning": "The judicial reading supplies a given day exactly when an agreement or payment occurred on that day and neither occurred earlier."
+      },
+      {
+        "name": "Lexfold.Contribution.no_date",
+        "file": "Contribution.lean",
+        "line": 80,
+        "meaning": "The judicial reading supplies no date exactly when the assumed facts contain neither an agreement on the amount nor a payment."
+      },
+      {
+        "name": "Lexfold.Contribution.admission_change",
+        "file": "Contribution.lean",
+        "line": 89,
+        "meaning": "Dropping the admission condition changes the result exactly when an agreement on the amount exists and there is no admission."
+      },
+      {
+        "name": "Lexfold.Contribution.agreement_shortcut",
+        "file": "Contribution.lean",
+        "line": 118,
+        "meaning": "Looking only for agreement gives the judicial result exactly when every payment has an agreement on the amount on or before its day. With no payment, this always holds."
+      },
+      {
+        "name": "Lexfold.Contribution.payment_shortcut",
+        "file": "Contribution.lean",
+        "line": 128,
+        "meaning": "Looking only for payment gives the judicial result exactly when every agreement on the amount has a payment on or before its day. With no agreement, this always holds."
+      },
+      {
+        "name": "Lexfold.Contribution.original_shortcut",
+        "file": "Contribution.lean",
+        "line": 136,
+        "meaning": "With an admission, the earlier limb gives the judicial result exactly when every payment has an agreement by that day. Without an admission the two agree only in the absence of both events, when neither supplies a date."
+      },
+      {
+        "name": "Lexfold.Contribution.missing_agreement",
+        "file": "Contribution.lean",
+        "line": 143,
+        "meaning": "The judicial reading supplies a day the later words leave blank exactly when there is no agreement on the amount and payment alone supplies that day."
+      },
+      {
+        "name": "Lexfold.Contribution.both_dates",
+        "file": "Contribution.lean",
+        "line": 152,
+        "meaning": "Where the two searches both return dates, the judicial reading selects the earlier one. Each search gives a different answer from the judicial reading exactly when the other date is strictly earlier."
+      },
+      {
+        "name": "Lexfold.Contribution.one_payment",
+        "file": "Contribution.lean",
+        "line": 174,
+        "meaning": "If every record of payment gives the same day and there is at least one such record, the judicial reading selects that day unless the amount was agreed sooner."
+      },
+      {
+        "name": "Lexfold.Contribution.hidden_payment",
+        "file": "Contribution.lean",
+        "line": 185,
+        "meaning": "Fix the admission and consider two different days of payment, each with no agreement. Any prediction using only the admission and all agreement dates must fail on at least one of the two histories."
+      },
+      {
+        "name": "Lexfold.Contribution.same_evidence",
+        "file": "Contribution.lean",
+        "line": 197,
+        "meaning": "With the admission fixed, two lists containing the same agreement days and the same payment days give the same four answers, even if other details differ."
+      },
+      {
+        "name": "Lexfold.Contribution.reorder",
+        "file": "Contribution.lean",
+        "line": 213,
+        "meaning": "Changing the order of the records leaves all four answers unchanged, including when events share a day."
+      },
+      {
+        "name": "Lexfold.Contribution.repeat_record",
+        "file": "Contribution.lean",
+        "line": 217,
+        "meaning": "Adding another copy of an existing record leaves all four answers unchanged."
+      },
+      {
+        "name": "Lexfold.Contribution.offer_or_note",
+        "file": "Contribution.lean",
+        "line": 224,
+        "meaning": "Adding a mere offer or an evidential note on any day leaves all four answers unchanged when the facts of agreement and payment stay fixed."
+      }
+    ],
+    "controls": {
+      "premise": "Requiring an admission leaves a true but weaker theorem. The separate statement rejects it.",
+      "swapped": "Swapping days 3 and 7 in the admitted example preserves the judicial date but changes three other entries.",
+      "payment": "An agreement-only replacement for the judicial reading fails the no-date test on payment alone.",
+      "tie": "Requiring an agreement strictly before payment fails the shortcut test on a same-day pair."
+    },
+    "trace_sha256": "e5efe7e98a68ace271065fbb296c1e48a8208aa4b37c2cb2793a5cc96b0075c1",
+    "inputs": {
+      "Contribution.lean": "286e9e512cbcd7b8af6d420488c958c81f4a99ae74a08ece3db9a64f0d35a642",
+      "Statements.lean": "58782a7f4d8fd5dffec5998690148a45069bd18e2af8f959e644cc43ca3397bc",
+      "Trace.lean": "8b6cb529fa897d36a44393aa54b66684e016f29f59d1da7825a7dade9236bbcd",
+      "descriptions.json": "f9ac14d431cfa07bfcfce6017898c2898153180f7a126d26b81e5c1a271e7418",
+      "dates.py": "9bfbb49bb2c7d92104615b9d4966fbfd014ccd48451a0a8c1627c09106ee324c",
+      "verify.py": "53c9aded71670e5e7779bfcc3bd0dd8e8cc5095aabe31f0cbf251df05333a307",
+      "test_contribution.py": "232ef8f103fe16aec04226e34b69c7cb4a033d353723dce34daabc02e70362e8",
+      "../../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92"
+    }
+  }
+}

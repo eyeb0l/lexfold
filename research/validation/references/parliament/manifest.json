@@ -1,0 +1,56 @@
+{
+  "58202.xml": {
+    "failure": "HTTP 403",
+    "file": null,
+    "http": 403,
+    "observed_date": "2026-12-13",
+    "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0173/240173.xml"
+  },
+  "59863.xml": {
+    "failure": "No further request after publisher restriction",
+    "file": null,
+    "http": null,
+    "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0205/240205.xml"
+  },
+  "60806.xml": {
+    "file": "60806.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:10:03+00:00",
+    "sha256": "f7bf19d9391646658dd9997363ca6197aa476ddefffbe6ab1c7d0a5646872249",
+    "url": "https://bills-api.parliament.uk/api/v1/Publications/60806/Documents/6506/Download"
+  },
+  "62877.xml": {
+    "file": "62877.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:10:06+00:00",
+    "sha256": "fffc932b111d75ba893c2be4dde6e5ce05903ec78a6c4a5626086df7b22db536",
+    "url": "https://bills-api.parliament.uk/api/v1/Publications/62877/Documents/7141/Download"
+  },
+  "63460.xml": {
+    "file": "63460.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:10:08+00:00",
+    "sha256": "0d2aa967ea77c0d6a5d4e42dfc4ab7d619bdb3d36df358f7c9ebc32f0fbd0700",
+    "url": "https://bills-api.parliament.uk/api/v1/Publications/63460/Documents/7318/Download"
+  },
+  "63525.xml": {
+    "failure": "No further request after publisher restriction",
+    "file": null,
+    "http": null,
+    "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0332/240332.xml"
+  },
+  "amendment.json": {
+    "file": "amendment.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:08:59+00:00",
+    "sha256": "3bcea1b137cef83719e347d6e9aa58c7795d25d08720f15f9a6c449a3b8fe30d",
+    "url": "https://bills-api.parliament.uk/api/v1/Bills/3929/Stages/20214/Amendments/10027795"
+  },
+  "publications.json": {
+    "file": "publications.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:08:57+00:00",
+    "sha256": "2b23579bb0f9bc90ce9eb7c62f3d37c1bce00efdbbf51d731be98a39433746fe",
+    "url": "https://bills-api.parliament.uk/api/v1/Bills/3929/Publications"
+  }
+}

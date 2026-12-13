@@ -1,0 +1,393 @@
+{
+  "affected": {
+    "asp/2003/1": {
+      "eligible": 408,
+      "intro_inside": 0,
+      "intro_outside": 1,
+      "outside": 2,
+      "seed_shape": 0
+    },
+    "ssi/2004/520": {
+      "eligible": 170,
+      "intro_inside": 0,
+      "intro_outside": 1,
+      "outside": 1,
+      "seed_shape": 0
+    },
+    "ukpga/1972/70": {
+      "eligible": 3131,
+      "intro_inside": 7,
+      "intro_outside": 0,
+      "outside": 3,
+      "seed_shape": 0
+    },
+    "ukpga/1984/27": {
+      "eligible": 2196,
+      "intro_inside": 14,
+      "intro_outside": 1,
+      "outside": 1,
+      "seed_shape": 1
+    },
+    "ukpga/1985/70": {
+      "eligible": 695,
+      "intro_inside": 8,
+      "intro_outside": 0,
+      "outside": 1,
+      "seed_shape": 0
+    },
+    "ukpga/1988/50": {
+      "eligible": 2464,
+      "intro_inside": 4,
+      "intro_outside": 1,
+      "outside": 3,
+      "seed_shape": 0
+    },
+    "ukpga/1988/52": {
+      "eligible": 3394,
+      "intro_inside": 18,
+      "intro_outside": 2,
+      "outside": 3,
+      "seed_shape": 2
+    },
+    "ukpga/1990/43": {
+      "eligible": 5042,
+      "intro_inside": 32,
+      "intro_outside": 6,
+      "outside": 9,
+      "seed_shape": 6
+    },
+    "ukpga/1990/8": {
+      "eligible": 7594,
+      "intro_inside": 28,
+      "intro_outside": 0,
+      "outside": 1,
+      "seed_shape": 0
+    },
+    "ukpga/1996/18": {
+      "eligible": 4478,
+      "intro_inside": 17,
+      "intro_outside": 1,
+      "outside": 1,
+      "seed_shape": 0
+    },
+    "ukpga/2000/8": {
+      "eligible": 15248,
+      "intro_inside": 70,
+      "intro_outside": 0,
+      "outside": 2,
+      "seed_shape": 0
+    },
+    "ukpga/2003/1": {
+      "eligible": 12894,
+      "intro_inside": 50,
+      "intro_outside": 84,
+      "outside": 113,
+      "seed_shape": 31
+    },
+    "ukpga/2003/44": {
+      "eligible": 4129,
+      "intro_inside": 9,
+      "intro_outside": 13,
+      "outside": 13,
+      "seed_shape": 5
+    },
+    "ukpga/2006/46": {
+      "eligible": 15667,
+      "intro_inside": 45,
+      "intro_outside": 0,
+      "outside": 2,
+      "seed_shape": 0
+    },
+    "ukpga/2010/15": {
+      "eligible": 4769,
+      "intro_inside": 13,
+      "intro_outside": 0,
+      "outside": 2,
+      "seed_shape": 0
+    },
+    "uksi/2013/376": {
+      "eligible": 1867,
+      "intro_inside": 8,
+      "intro_outside": 1,
+      "outside": 1,
+      "seed_shape": 0
+    }
+  },
+  "branches": {
+    "Primary": {
+      "eligible": 187891,
+      "inside": 1264,
+      "intro_inside": 883,
+      "intro_outside": 109,
+      "no_term": 1,
+      "other_parent": 1,
+      "outside": 156,
+      "seed_shape": 45
+    },
+    "Secondary": {
+      "eligible": 22689,
+      "inside": 46,
+      "intro_inside": 22,
+      "intro_outside": 2,
+      "outside": 2
+    },
+    "Versions": {
+      "eligible": 1241,
+      "inside": 12,
+      "intro_inside": 8
+    }
+  },
+  "counts": {
+    "both": 0,
+    "bridged": 0,
+    "eligible": 211821,
+    "embedded": 27170,
+    "examined": 242283,
+    "inside": 1322,
+    "inside_only": 1322,
+    "intro_inside": 913,
+    "intro_outside": 111,
+    "multiple_lists": 0,
+    "neither": 210341,
+    "no_term": 1,
+    "no_visible_body": 3257,
+    "no_visible_number": 34,
+    "other_parent": 1,
+    "outside": 158,
+    "outside_only": 158,
+    "seed_shape": 45,
+    "unanchored": 1
+  },
+  "edition": "2025-01-01",
+  "exploratory": {
+    "earlier_list": 5,
+    "other_deeper": 2,
+    "other_p2": 6,
+    "other_single_lead": 34,
+    "registered": 111,
+    "seed_final_in_p1": 45,
+    "seed_label_and_formula": 45,
+    "seed_with_notes": 20,
+    "seed_with_subsection_note": 12,
+    "unique_address": 158
+  },
+  "files": 61,
+  "files_with": {
+    "eligible": 61,
+    "embedded": 53,
+    "examined": 61,
+    "inside": 55,
+    "intro_inside": 53,
+    "intro_outside": 10,
+    "no_term": 1,
+    "no_visible_body": 51,
+    "no_visible_number": 6,
+    "other_parent": 1,
+    "outside": 16,
+    "seed_shape": 5,
+    "unanchored": 1
+  },
+  "levels": {
+    "P2": {
+      "eligible": 95504,
+      "inside": 1318,
+      "intro_inside": 913,
+      "intro_outside": 110,
+      "outside": 150,
+      "seed_shape": 45
+    },
+    "P3": {
+      "eligible": 103185,
+      "inside": 4,
+      "intro_outside": 1,
+      "no_term": 1,
+      "other_parent": 1,
+      "outside": 7
+    },
+    "P4": {
+      "eligible": 13011,
+      "outside": 1
+    },
+    "P5": {
+      "eligible": 121
+    }
+  },
+  "outside_rows_sha256": "c7541876da1faa121d175e2e8e6cd46f7a9b137de5faf27e2ed5264cb5673844",
+  "requests": {
+    "html": {
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/261/2022-06-27#section-261-6",
+      "status_observations": [
+        303,
+        303
+      ],
+      "terms_in_list": [
+        [
+          "term-further-custodial-period",
+          "further custodial period"
+        ],
+        [
+          "term-outstanding-custodial-period",
+          "outstanding custodial period"
+        ],
+        [
+          "term-outstanding-custodial-period",
+          "requisite custodial period"
+        ],
+        [
+          "term-sentence-expiry-date",
+          "sentence expiry date"
+        ]
+      ]
+    },
+    "pairs": {
+      "gb": {
+        "classification": [
+          "eligible",
+          "outside"
+        ],
+        "enclosing_capture": "scope-wide",
+        "following_labels_in_context": [
+          "applicable amount"
+        ],
+        "id": "section-669-1",
+        "narrow_labels": [],
+        "narrow_lists": 0,
+        "narrow_p1_text": "1\nIn section 668, except in relation to Northern Ireland—",
+        "next": [
+          "http://www.legislation.gov.uk/ukpga/2003/1/section/669/2/2025-01-01"
+        ],
+        "notes_naming_subsection": 1
+      },
+      "ni": {
+        "classification": [
+          "eligible",
+          "outside"
+        ],
+        "enclosing_capture": "scope-wide",
+        "following_labels_in_context": [
+          "applicable amount"
+        ],
+        "id": "section-669-2",
+        "narrow_labels": [],
+        "narrow_lists": 0,
+        "narrow_p1_text": "2\nIn section 668, in relation to Northern Ireland—",
+        "next": [
+          "http://www.legislation.gov.uk/ukpga/2003/1/section/669/3/2025-01-01"
+        ],
+        "notes_naming_subsection": 1
+      },
+      "seed": {
+        "classification": [
+          "eligible",
+          "intro_outside",
+          "outside",
+          "seed_shape"
+        ],
+        "enclosing_capture": "old",
+        "following_labels_in_context": [
+          "further custodial period",
+          "outstanding custodial period",
+          "requisite custodial period",
+          "sentence expiry date"
+        ],
+        "id": "section-261-6",
+        "narrow_labels": [],
+        "narrow_lists": 0,
+        "narrow_p1_text": "6\nIn this section—",
+        "next": [],
+        "notes_naming_subsection": 4
+      },
+      "shelf": {
+        "classification": [
+          "eligible",
+          "intro_outside",
+          "outside",
+          "seed_shape"
+        ],
+        "enclosing_capture": "shelf-wide",
+        "following_labels_in_context": [
+          "the UK sector of the continental shelf",
+          "exploration or exploitation activities"
+        ],
+        "id": "section-41-2",
+        "narrow_labels": [],
+        "narrow_lists": 0,
+        "narrow_p1_text": "2\nIn this section—",
+        "next": []
+      },
+      "turnover": {
+        "classification": [
+          "eligible",
+          "inside",
+          "intro_inside"
+        ],
+        "enclosing_capture": "turnover-wide",
+        "following_labels_in_context": [],
+        "id": "section-60F-2",
+        "narrow_labels": [
+          "company",
+          "undertaking",
+          "relevant undertaking",
+          "turnover"
+        ],
+        "narrow_lists": 1,
+        "narrow_p1_text": "2\nIn this section—\n“company” and “undertaking” have the same meaning as in the Companies Act 2006,\n“relevant undertaking” has the meaning given by section 60D, and\n“turnover”, in relation to a person, means the amounts derived from the provision of goods or services after the deduction of trade discounts, value added tax and any other taxes based on the amounts so derived.",
+        "next": [
+          "http://www.legislation.gov.uk/ukpga/2003/1/section/60G/1/2025-01-01"
+        ]
+      },
+      "vehicles": {
+        "classification": [
+          "eligible",
+          "outside"
+        ],
+        "enclosing_capture": "vehicles-wide",
+        "following_labels_in_context": [
+          "design weight",
+          "goods vehicle",
+          "invalid carriage",
+          "motor cycle"
+        ],
+        "id": "section-115-2",
+        "narrow_labels": [],
+        "narrow_lists": 0,
+        "narrow_p1_text": "2\nFor the purposes of subsection (1)—",
+        "next": []
+      },
+      "weight": {
+        "classification": [
+          "eligible",
+          "outside"
+        ],
+        "enclosing_capture": "weight-wide",
+        "following_labels_in_context": [
+          "motor cycle",
+          "motor tractor",
+          "motor vehicle",
+          "trailer"
+        ],
+        "id": "section-185-1-c",
+        "narrow_labels": [],
+        "narrow_lists": 0,
+        "narrow_p1_text": "1\nc\ndoes not exceed 2540 kilograms in a case not falling within sub-paragraph (a) or (b) above,",
+        "next": []
+      }
+    },
+    "scope": {
+      "couple_at_section_pin": [
+        "has the same meaning as in section 137(1) of SSCBA 1992",
+        "has the same meaning as in section 133(1) of SSCB(NI)A 1992"
+      ],
+      "first_items": [
+        "“applicable amount” means the amount prescribed in relation to income support in regulations made under section 135 of SSCBA 1992;",
+        "“applicable amount” means the amount prescribed in relation to income support in regulations made under section 131 of SSCB(NI)A 1992;"
+      ],
+      "section_acronyms": [
+        "SSCBA",
+        "NI"
+      ],
+      "term_id": "term-applicable-amount",
+      "whole_act_acronyms_in_section": []
+    }
+  }
+}

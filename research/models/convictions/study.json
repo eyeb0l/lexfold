@@ -1,0 +1,25 @@
+{
+  "draft": "DR-SENT-01",
+  "question": "Can the date of conviction answer both questions?",
+  "finding": "The two readings preserve the same earlier law in the model. A second decision about the surcharge table can depend on the earliest offence in the group, even when the convictions are on the same day.",
+  "limits": "The comparison starts with the right conviction for each offence. It does not establish that the Code applies, that a particular disposal is available or that any sum is payable. The table example uses adults, ordinary conditional discharges and offences from 28 June 2019 to 1 January 2025.",
+  "claims": [
+    {"name": "Lexfold.Entry.restatement", "statement": "The two readings agree for every input, including a later direction to treat a person as just convicted."},
+    {"name": "Lexfold.Entry.original_controls", "statement": "With a valid known conviction and a hearing on or after commencement, the saving applies exactly when the original conviction predates commencement."},
+    {"name": "Lexfold.Entry.unknown_date", "statement": "A missing original date stays unknown even if there is a direction to treat the person as just convicted."},
+    {"name": "Lexfold.Entry.no_single_answer", "statement": "At one hearing, convictions on opposite sides of commencement cannot share a single result."},
+    {"name": "Lexfold.Charge.any_early", "statement": "The single and multiple offence savings cover precisely those groups whose earliest offence comes before the change."},
+    {"name": "Lexfold.Charge.earliest_controls", "statement": "For these three schedules, the nested savings select the version in force at the earliest offence."},
+    {"name": "Lexfold.Charge.monotone", "statement": "Moving the offence later cannot select an older version of the schedule."},
+    {"name": "Lexfold.Charge.add_count", "statement": "Adding another offence selects the earlier of its version and the group’s original version."},
+    {"name": "Lexfold.Charge.interval_exact", "statement": "A closed range of possible earliest dates gives one answer exactly when both endpoints select the same schedule."},
+    {"name": "Lexfold.Charge.same_conviction", "statement": "The 13 and 14 April examples have the same answer under section 2 and different tables alone. In either order together they select the earlier table."}
+  ],
+  "examples": [
+    {"label": "The day before", "facts": "Conviction on 30 November 2020. The court deals with the sentence on 2 December and must treat the person as just convicted.", "result": "The earlier law continues.", "reason": "Both readings preserve the original conviction for this purpose. The date of the later proceeding cannot displace it."},
+    {"label": "On the boundary", "facts": "Conviction on 1 December 2020. The court deals with the offence on 2 December.", "result": "Section 2 does not exclude the Code.", "reason": "The conviction has to be before 1 December for the exclusion to apply. Other safeguards still need checking."},
+    {"label": "A missing record", "facts": "The record of the hearing says to treat the person as just convicted. It does not give the original date.", "result": "Look for the original conviction.", "reason": "The direction cannot establish which side of 1 December the original date falls on. This is a rule for handling incomplete data."},
+    {"label": "Same court, different days", "facts": "Both convictions fall on 1 December 2020. The two offence dates are 13 and 14 April 2020. The court deals with them together on 2 December.", "result": "The 2019 table supplies the £21 entry.", "reason": "The earlier offence preserves the old schedule. Taking the 14 April offence alone would lead to the £22 entry. These are table entries before any further adjustments."},
+    {"label": "A range that crosses a change", "facts": "At the baseline hearing, the earliest offence can be dated only to 15 or 16 June 2022.", "result": "Two possible tables remain.", "reason": "The earlier endpoint selects £22 and the later one £26. A range of 16 to 17 June, by contrast, selects one table."}
+  ]
+}

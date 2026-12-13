@@ -1,0 +1,63 @@
+{
+  "protocol_version": 2,
+  "case_version": 1,
+  "status": "Unadministered. No participant data.",
+  "files": 12,
+  "conditional_amounts": 16,
+  "orders": 6,
+  "calibration_examples": 16,
+  "withheld_checks": 6,
+  "synthetic_tests": 24,
+  "six_mark_words": 4096,
+  "nonempty_count_pairs": 206116,
+  "lean": {
+    "version": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "statements": [
+      "one",
+      "counts",
+      "sharp",
+      "unavailable",
+      "unretained"
+    ],
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "negative_controls": 2
+  },
+  "source_sha256": {
+    "gate": "aed120e47dab5d11c152ca0fd68a86cabec73aa8443591d4d06ff503754a96a2",
+    "original": "e1536b46c1cfe3c619f50b27d492b849d7962deba92c8165031ed33bc441a9ef",
+    "fraction_change": "ffc8d69f5a20f68a26cb6a50d1b4d983409565a1d9360bb8cb928d30fc12e4a4",
+    "money_change": "38c3c99f3cf9f4675ba037940f5e08cd5362df9ef3c0efa52f4345ce29fa9a92"
+  },
+  "sha256": {
+    "../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92",
+    "CheckEnvelope.lean": "9f0945363f9e299310dd681287e92fa64f13020ea16d78fb2dde3f881e173486",
+    "Envelope.lean": "f88af4f5773d08ef445daf98fd4fe5a8be598e9e1c747f62714b0fbc9cd8ab2d",
+    "README.md": "c75452a2965aec04fa72a9bb0e1a813665b6ecbea3ba4683c6666b3889157712",
+    "Trace.lean": "606f5babcf2411540e22b49454bdf25a632d57261d9485395e63783a378c7018",
+    "assessor.md": "b30271b1177b79d5a777239b0691c2a37b7a1b5f00de3cd92697f4f7b8dbb010",
+    "audit/README.md": "ac467dbc96da3f4fb473c28f3f373f194afd952025e1b9cda86aa1e54a93971b",
+    "audit/check.py": "61625f212eea0c3040037fc15e0c2a664cc37ccd845f2f7c97d53c5279b9ed51",
+    "audit/independent.tsv": "8ba5ec930fae43df04fa2e600094f88f4527c1492518dee8ebf2e436c775e729",
+    "card.md": "cb77a2d3a1524e7e2c7199bd02c42776d030271ff8dcb96a1ab1f91009bf209d",
+    "form-a.md": "c232b51e82ae67e439c359cfd753edbf3f721c838eba6cf9379d1173c5088be1",
+    "form-b.md": "2e71bc830bf6165b3ed9437d43a1563dfe427e5a12752356e24eba1a191f694a",
+    "initial/verify.py.txt": "007aa311c71cd701d79e77879aa9820c697c67eeb6dbab80729940d6c410a02d",
+    "keys.json": "a865f902b1373c28241533487b64f5ee5ea0355721da7db991df65b475b5293b",
+    "operations.md": "e6bf65cc06c68cd5a4ea4408895fff1db10acb12bb1798841ab8660958c41003",
+    "practice.md": "bfec424ced9531c010fa1adf7c82c4042880ebf67e347be681ecbcc1967a6691",
+    "proof.py": "4e335ddaf86453c38733062d8d25881d52836dbc4c981e1e8b7e6bca8f003645",
+    "records.md": "3cd828b9536c83c7b92b85b8a6c5e1c53ed07c00816d4ef1eadccec2db64724a",
+    "sources.md": "94b76a39f01a9f7bf0d992b109ad2cbb19017fcc02c9e55c9dce32f5860b0c36",
+    "study.py": "1057051910684b42397dec54d3c171795cef1547b0456c9a60a4760cdd47e6f6",
+    "test_study.py": "f2bd1923f63a5fd7850fe8ce135ed3d5abe619f9931353da2eb88ef41479b05b",
+    "verify.py": "4a52862da3a62855aa9c4d4e8e5216ca43ba3ee17d9311faab1c730ae9fef419"
+  }
+}

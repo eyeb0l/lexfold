@@ -1,0 +1,3916 @@
+{
+  "target": "The wide direct vote on a matching judgment. Contextual readings are excluded.",
+  "choices": {
+    "cobalt": "2024-40",
+    "foodrise": "2026-37"
+  },
+  "interpretation": "Both minima use the labels in hindsight. Withheld lists reuse a key with a positive in either other period. The inclusive variant also opens unseen keys.",
+  "source": {
+    "cut_off": "2026-12-01",
+    "judgments": 130,
+    "matched": 67,
+    "occurrences": 320,
+    "sha256": {
+      "protocol.md": "a20ea34d647afcf43170eef537833bbc73a1b68e3d8d1dbc237b885464672419",
+      "coding.tsv": "2ff276678d2a21118229cfc53e8b4db9d7523855f9e0eb0a162da0867b09338a",
+      "second/decisions.tsv": "631945cdc468497f7d8b13f0dca389894f58606efbf1e4c02fee4f90e70cdbcd",
+      "readings.json": "944362053930f5179de49d67ea0646a7cf7ef0004116d3b79e3424467e0ec297",
+      "papers.json": "3fad63b93c727c2bc0d78603b25620400e4df416b4fbf4bf416c7241996ebd20",
+      "masks.json.xz": "53983e218e496b780da2fe543b2b4b85c5b23154e12cd262f8a226fe99563655",
+      "results.json": "3cb8793d8d4069f094c3cdc67079fd1b13bdf061c5e8338f8518b742aabb74ea"
+    }
+  },
+  "family_order": [
+    "overrule",
+    "depart",
+    "disapprove",
+    "wrong",
+    "follow"
+  ],
+  "features": {
+    "any": {
+      "meaning": "Whether any of the five families occurs",
+      "groups": 1,
+      "singletons": 0,
+      "partition": [
+        {
+          "value": [
+            1
+          ],
+          "judgments": [
+            "2024-1",
+            "2024-2",
+            "2024-5",
+            "2024-7",
+            "2024-11",
+            "2024-12",
+            "2024-16",
+            "2024-17",
+            "2024-18",
+            "2024-19",
+            "2024-20",
+            "2024-21",
+            "2024-22",
+            "2024-23",
+            "2024-24",
+            "2024-26",
+            "2024-27",
+            "2024-28",
+            "2024-32",
+            "2024-33",
+            "2024-36",
+            "2024-37",
+            "2024-39",
+            "2024-40",
+            "2024-41",
+            "2024-43",
+            "2025-3",
+            "2025-9",
+            "2025-10",
+            "2025-12",
+            "2025-15",
+            "2025-17",
+            "2025-21",
+            "2025-22",
+            "2025-26",
+            "2025-29",
+            "2025-30",
+            "2025-32",
+            "2025-33",
+            "2025-34",
+            "2025-37",
+            "2025-40",
+            "2025-42",
+            "2025-43",
+            "2025-44",
+            "2025-46",
+            "2025-47",
+            "2026-1",
+            "2026-2",
+            "2026-3",
+            "2026-5",
+            "2026-6",
+            "2026-8",
+            "2026-15",
+            "2026-16",
+            "2026-17",
+            "2026-18",
+            "2026-19",
+            "2026-21",
+            "2026-23",
+            "2026-24",
+            "2026-25",
+            "2026-28",
+            "2026-30",
+            "2026-32",
+            "2026-37",
+            "2026-38"
+          ]
+        }
+      ]
+    },
+    "overrule": {
+      "meaning": "Whether the overrule family occurs",
+      "groups": 2,
+      "singletons": 0,
+      "partition": [
+        {
+          "value": [
+            1
+          ],
+          "judgments": [
+            "2024-1",
+            "2024-18",
+            "2024-22",
+            "2024-23",
+            "2024-24",
+            "2024-27",
+            "2024-39",
+            "2024-40",
+            "2025-10",
+            "2025-12",
+            "2025-21",
+            "2025-33",
+            "2025-34",
+            "2025-42",
+            "2026-2",
+            "2026-3",
+            "2026-5",
+            "2026-6",
+            "2026-15",
+            "2026-16",
+            "2026-17",
+            "2026-19",
+            "2026-23",
+            "2026-24",
+            "2026-37",
+            "2026-38"
+          ]
+        },
+        {
+          "value": [
+            0
+          ],
+          "judgments": [
+            "2024-2",
+            "2024-5",
+            "2024-7",
+            "2024-11",
+            "2024-12",
+            "2024-16",
+            "2024-17",
+            "2024-19",
+            "2024-20",
+            "2024-21",
+            "2024-26",
+            "2024-28",
+            "2024-32",
+            "2024-33",
+            "2024-36",
+            "2024-37",
+            "2024-41",
+            "2024-43",
+            "2025-3",
+            "2025-9",
+            "2025-15",
+            "2025-17",
+            "2025-22",
+            "2025-26",
+            "2025-29",
+            "2025-30",
+            "2025-32",
+            "2025-37",
+            "2025-40",
+            "2025-43",
+            "2025-44",
+            "2025-46",
+            "2025-47",
+            "2026-1",
+            "2026-8",
+            "2026-18",
+            "2026-21",
+            "2026-25",
+            "2026-28",
+            "2026-30",
+            "2026-32"
+          ]
+        }
+      ]
+    },
+    "total": {
+      "meaning": "Total matches",
+      "groups": 14,
+      "singletons": 7,
+      "partition": [
+        {
+          "value": [
+            16
+          ],
+          "judgments": [
+            "2024-1"
+          ]
+        },
+        {
+          "value": [
+            1
+          ],
+          "judgments": [
+            "2024-2",
+            "2024-5",
+            "2024-17",
+            "2024-19",
+            "2024-20",
+            "2024-21",
+            "2024-26",
+            "2024-32",
+            "2024-37",
+            "2024-41",
+            "2025-3",
+            "2025-12",
+            "2025-17",
+            "2025-22",
+            "2025-26",
+            "2025-29",
+            "2025-32",
+            "2025-44",
+            "2026-1",
+            "2026-8",
+            "2026-18",
+            "2026-21",
+            "2026-32"
+          ]
+        },
+        {
+          "value": [
+            2
+          ],
+          "judgments": [
+            "2024-7",
+            "2024-16",
+            "2024-23",
+            "2024-28",
+            "2024-33",
+            "2024-43",
+            "2025-9",
+            "2025-15",
+            "2025-30",
+            "2025-40",
+            "2025-43",
+            "2026-17",
+            "2026-19",
+            "2026-30",
+            "2026-38"
+          ]
+        },
+        {
+          "value": [
+            3
+          ],
+          "judgments": [
+            "2024-11",
+            "2024-12",
+            "2024-27",
+            "2025-46",
+            "2026-28"
+          ]
+        },
+        {
+          "value": [
+            5
+          ],
+          "judgments": [
+            "2024-18",
+            "2024-36",
+            "2025-37",
+            "2026-2",
+            "2026-6",
+            "2026-37"
+          ]
+        },
+        {
+          "value": [
+            4
+          ],
+          "judgments": [
+            "2024-22",
+            "2024-39",
+            "2024-40",
+            "2026-15",
+            "2026-23"
+          ]
+        },
+        {
+          "value": [
+            48
+          ],
+          "judgments": [
+            "2024-24"
+          ]
+        },
+        {
+          "value": [
+            25
+          ],
+          "judgments": [
+            "2025-10"
+          ]
+        },
+        {
+          "value": [
+            7
+          ],
+          "judgments": [
+            "2025-21",
+            "2025-34",
+            "2026-3"
+          ]
+        },
+        {
+          "value": [
+            6
+          ],
+          "judgments": [
+            "2025-33"
+          ]
+        },
+        {
+          "value": [
+            19
+          ],
+          "judgments": [
+            "2025-42",
+            "2026-5",
+            "2026-16"
+          ]
+        },
+        {
+          "value": [
+            8
+          ],
+          "judgments": [
+            "2025-47"
+          ]
+        },
+        {
+          "value": [
+            12
+          ],
+          "judgments": [
+            "2026-24"
+          ]
+        },
+        {
+          "value": [
+            9
+          ],
+          "judgments": [
+            "2026-25"
+          ]
+        }
+      ]
+    },
+    "two": {
+      "meaning": "Total matches and number of overrule matches",
+      "groups": 24,
+      "singletons": 16,
+      "partition": [
+        {
+          "value": [
+            16,
+            6
+          ],
+          "judgments": [
+            "2024-1"
+          ]
+        },
+        {
+          "value": [
+            1,
+            0
+          ],
+          "judgments": [
+            "2024-2",
+            "2024-5",
+            "2024-17",
+            "2024-19",
+            "2024-20",
+            "2024-21",
+            "2024-26",
+            "2024-32",
+            "2024-37",
+            "2024-41",
+            "2025-3",
+            "2025-17",
+            "2025-22",
+            "2025-26",
+            "2025-29",
+            "2025-32",
+            "2025-44",
+            "2026-1",
+            "2026-8",
+            "2026-18",
+            "2026-21",
+            "2026-32"
+          ]
+        },
+        {
+          "value": [
+            2,
+            0
+          ],
+          "judgments": [
+            "2024-7",
+            "2024-16",
+            "2024-28",
+            "2024-33",
+            "2024-43",
+            "2025-9",
+            "2025-15",
+            "2025-30",
+            "2025-40",
+            "2025-43",
+            "2026-30"
+          ]
+        },
+        {
+          "value": [
+            3,
+            0
+          ],
+          "judgments": [
+            "2024-11",
+            "2024-12",
+            "2025-46",
+            "2026-28"
+          ]
+        },
+        {
+          "value": [
+            5,
+            4
+          ],
+          "judgments": [
+            "2024-18"
+          ]
+        },
+        {
+          "value": [
+            4,
+            1
+          ],
+          "judgments": [
+            "2024-22",
+            "2024-39",
+            "2024-40",
+            "2026-15",
+            "2026-23"
+          ]
+        },
+        {
+          "value": [
+            2,
+            2
+          ],
+          "judgments": [
+            "2024-23",
+            "2026-19",
+            "2026-38"
+          ]
+        },
+        {
+          "value": [
+            48,
+            2
+          ],
+          "judgments": [
+            "2024-24"
+          ]
+        },
+        {
+          "value": [
+            3,
+            1
+          ],
+          "judgments": [
+            "2024-27"
+          ]
+        },
+        {
+          "value": [
+            5,
+            0
+          ],
+          "judgments": [
+            "2024-36",
+            "2025-37"
+          ]
+        },
+        {
+          "value": [
+            25,
+            12
+          ],
+          "judgments": [
+            "2025-10"
+          ]
+        },
+        {
+          "value": [
+            1,
+            1
+          ],
+          "judgments": [
+            "2025-12"
+          ]
+        },
+        {
+          "value": [
+            7,
+            6
+          ],
+          "judgments": [
+            "2025-21"
+          ]
+        },
+        {
+          "value": [
+            6,
+            1
+          ],
+          "judgments": [
+            "2025-33"
+          ]
+        },
+        {
+          "value": [
+            7,
+            2
+          ],
+          "judgments": [
+            "2025-34",
+            "2026-3"
+          ]
+        },
+        {
+          "value": [
+            19,
+            4
+          ],
+          "judgments": [
+            "2025-42"
+          ]
+        },
+        {
+          "value": [
+            8,
+            0
+          ],
+          "judgments": [
+            "2025-47"
+          ]
+        },
+        {
+          "value": [
+            5,
+            2
+          ],
+          "judgments": [
+            "2026-2",
+            "2026-6"
+          ]
+        },
+        {
+          "value": [
+            19,
+            18
+          ],
+          "judgments": [
+            "2026-5"
+          ]
+        },
+        {
+          "value": [
+            19,
+            5
+          ],
+          "judgments": [
+            "2026-16"
+          ]
+        },
+        {
+          "value": [
+            2,
+            1
+          ],
+          "judgments": [
+            "2026-17"
+          ]
+        },
+        {
+          "value": [
+            12,
+            7
+          ],
+          "judgments": [
+            "2026-24"
+          ]
+        },
+        {
+          "value": [
+            9,
+            0
+          ],
+          "judgments": [
+            "2026-25"
+          ]
+        },
+        {
+          "value": [
+            5,
+            1
+          ],
+          "judgments": [
+            "2026-37"
+          ]
+        }
+      ]
+    },
+    "five": {
+      "meaning": "Separate counts in the stated family order",
+      "groups": 33,
+      "singletons": 25,
+      "partition": [
+        {
+          "value": [
+            6,
+            4,
+            0,
+            5,
+            1
+          ],
+          "judgments": [
+            "2024-1"
+          ]
+        },
+        {
+          "value": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "judgments": [
+            "2024-2"
+          ]
+        },
+        {
+          "value": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2024-5",
+            "2024-17",
+            "2024-19",
+            "2024-20",
+            "2024-21",
+            "2024-26",
+            "2024-32",
+            "2024-37",
+            "2024-41",
+            "2025-17",
+            "2025-22",
+            "2025-26",
+            "2025-29",
+            "2025-32",
+            "2025-44",
+            "2026-1",
+            "2026-8",
+            "2026-18",
+            "2026-21",
+            "2026-32"
+          ]
+        },
+        {
+          "value": [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "judgments": [
+            "2024-7"
+          ]
+        },
+        {
+          "value": [
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2024-11",
+            "2024-12",
+            "2025-46"
+          ]
+        },
+        {
+          "value": [
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2024-16",
+            "2024-28",
+            "2025-30",
+            "2025-40",
+            "2025-43"
+          ]
+        },
+        {
+          "value": [
+            4,
+            1,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2024-18"
+          ]
+        },
+        {
+          "value": [
+            1,
+            3,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2024-22",
+            "2024-40",
+            "2026-15",
+            "2026-23"
+          ]
+        },
+        {
+          "value": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2024-23",
+            "2026-19",
+            "2026-38"
+          ]
+        },
+        {
+          "value": [
+            2,
+            45,
+            1,
+            0,
+            0
+          ],
+          "judgments": [
+            "2024-24"
+          ]
+        },
+        {
+          "value": [
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          "judgments": [
+            "2024-27"
+          ]
+        },
+        {
+          "value": [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "judgments": [
+            "2024-33",
+            "2024-43"
+          ]
+        },
+        {
+          "value": [
+            0,
+            5,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2024-36",
+            "2025-37"
+          ]
+        },
+        {
+          "value": [
+            1,
+            1,
+            0,
+            2,
+            0
+          ],
+          "judgments": [
+            "2024-39"
+          ]
+        },
+        {
+          "value": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "judgments": [
+            "2025-3"
+          ]
+        },
+        {
+          "value": [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "judgments": [
+            "2025-9",
+            "2025-15",
+            "2026-30"
+          ]
+        },
+        {
+          "value": [
+            12,
+            10,
+            0,
+            3,
+            0
+          ],
+          "judgments": [
+            "2025-10"
+          ]
+        },
+        {
+          "value": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2025-12"
+          ]
+        },
+        {
+          "value": [
+            6,
+            1,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2025-21"
+          ]
+        },
+        {
+          "value": [
+            1,
+            3,
+            1,
+            1,
+            0
+          ],
+          "judgments": [
+            "2025-33"
+          ]
+        },
+        {
+          "value": [
+            2,
+            4,
+            0,
+            1,
+            0
+          ],
+          "judgments": [
+            "2025-34"
+          ]
+        },
+        {
+          "value": [
+            4,
+            15,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2025-42"
+          ]
+        },
+        {
+          "value": [
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2025-47"
+          ]
+        },
+        {
+          "value": [
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          "judgments": [
+            "2026-2"
+          ]
+        },
+        {
+          "value": [
+            2,
+            2,
+            0,
+            0,
+            3
+          ],
+          "judgments": [
+            "2026-3"
+          ]
+        },
+        {
+          "value": [
+            18,
+            1,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2026-5"
+          ]
+        },
+        {
+          "value": [
+            2,
+            1,
+            1,
+            1,
+            0
+          ],
+          "judgments": [
+            "2026-6"
+          ]
+        },
+        {
+          "value": [
+            5,
+            12,
+            0,
+            1,
+            1
+          ],
+          "judgments": [
+            "2026-16"
+          ]
+        },
+        {
+          "value": [
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "judgments": [
+            "2026-17"
+          ]
+        },
+        {
+          "value": [
+            7,
+            2,
+            0,
+            3,
+            0
+          ],
+          "judgments": [
+            "2026-24"
+          ]
+        },
+        {
+          "value": [
+            0,
+            9,
+            0,
+            0,
+            0
+          ],
+          "judgments": [
+            "2026-25"
+          ]
+        },
+        {
+          "value": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ],
+          "judgments": [
+            "2026-28"
+          ]
+        },
+        {
+          "value": [
+            1,
+            2,
+            1,
+            1,
+            0
+          ],
+          "judgments": [
+            "2026-37"
+          ]
+        }
+      ]
+    },
+    "order": {
+      "meaning": "Families in the order of occurrence",
+      "groups": 37,
+      "singletons": 30,
+      "partition": [
+        {
+          "value": [
+            "depart",
+            "depart",
+            "overrule",
+            "wrong",
+            "wrong",
+            "overrule",
+            "wrong",
+            "follow",
+            "wrong",
+            "depart",
+            "depart",
+            "overrule",
+            "overrule",
+            "wrong",
+            "overrule",
+            "overrule"
+          ],
+          "judgments": [
+            "2024-1"
+          ]
+        },
+        {
+          "value": [
+            "follow"
+          ],
+          "judgments": [
+            "2024-2"
+          ]
+        },
+        {
+          "value": [
+            "depart"
+          ],
+          "judgments": [
+            "2024-5",
+            "2024-17",
+            "2024-19",
+            "2024-20",
+            "2024-21",
+            "2024-26",
+            "2024-32",
+            "2024-37",
+            "2024-41",
+            "2025-17",
+            "2025-22",
+            "2025-26",
+            "2025-29",
+            "2025-32",
+            "2025-44",
+            "2026-1",
+            "2026-8",
+            "2026-18",
+            "2026-21",
+            "2026-32"
+          ]
+        },
+        {
+          "value": [
+            "disapprove",
+            "follow"
+          ],
+          "judgments": [
+            "2024-7"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "depart",
+            "depart"
+          ],
+          "judgments": [
+            "2024-11",
+            "2024-12",
+            "2025-46"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "depart"
+          ],
+          "judgments": [
+            "2024-16",
+            "2024-28",
+            "2025-30",
+            "2025-40",
+            "2025-43"
+          ]
+        },
+        {
+          "value": [
+            "overrule",
+            "depart",
+            "overrule",
+            "overrule",
+            "overrule"
+          ],
+          "judgments": [
+            "2024-18"
+          ]
+        },
+        {
+          "value": [
+            "overrule",
+            "depart",
+            "depart",
+            "depart"
+          ],
+          "judgments": [
+            "2024-22",
+            "2024-40"
+          ]
+        },
+        {
+          "value": [
+            "overrule",
+            "overrule"
+          ],
+          "judgments": [
+            "2024-23",
+            "2026-19",
+            "2026-38"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "overrule",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "disapprove",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "overrule",
+            "depart",
+            "depart"
+          ],
+          "judgments": [
+            "2024-24"
+          ]
+        },
+        {
+          "value": [
+            "disapprove",
+            "overrule",
+            "disapprove"
+          ],
+          "judgments": [
+            "2024-27"
+          ]
+        },
+        {
+          "value": [
+            "wrong",
+            "depart"
+          ],
+          "judgments": [
+            "2024-33"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart"
+          ],
+          "judgments": [
+            "2024-36",
+            "2025-37"
+          ]
+        },
+        {
+          "value": [
+            "overrule",
+            "wrong",
+            "wrong",
+            "depart"
+          ],
+          "judgments": [
+            "2024-39"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "wrong"
+          ],
+          "judgments": [
+            "2024-43"
+          ]
+        },
+        {
+          "value": [
+            "wrong"
+          ],
+          "judgments": [
+            "2025-3"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "disapprove"
+          ],
+          "judgments": [
+            "2025-9"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "wrong",
+            "depart",
+            "depart",
+            "depart",
+            "wrong",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "wrong",
+            "overrule",
+            "depart",
+            "depart",
+            "overrule"
+          ],
+          "judgments": [
+            "2025-10"
+          ]
+        },
+        {
+          "value": [
+            "overrule"
+          ],
+          "judgments": [
+            "2025-12"
+          ]
+        },
+        {
+          "value": [
+            "disapprove",
+            "depart"
+          ],
+          "judgments": [
+            "2025-15",
+            "2026-30"
+          ]
+        },
+        {
+          "value": [
+            "overrule",
+            "depart",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule"
+          ],
+          "judgments": [
+            "2025-21"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "disapprove",
+            "depart",
+            "depart",
+            "wrong",
+            "overrule"
+          ],
+          "judgments": [
+            "2025-33"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "overrule",
+            "wrong",
+            "overrule"
+          ],
+          "judgments": [
+            "2025-34"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "overrule",
+            "overrule",
+            "overrule",
+            "depart",
+            "depart",
+            "depart",
+            "overrule",
+            "depart",
+            "depart",
+            "depart"
+          ],
+          "judgments": [
+            "2025-42"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart"
+          ],
+          "judgments": [
+            "2025-47"
+          ]
+        },
+        {
+          "value": [
+            "overrule",
+            "depart",
+            "overrule",
+            "disapprove",
+            "depart"
+          ],
+          "judgments": [
+            "2026-2"
+          ]
+        },
+        {
+          "value": [
+            "follow",
+            "follow",
+            "follow",
+            "depart",
+            "overrule",
+            "depart",
+            "overrule"
+          ],
+          "judgments": [
+            "2026-3"
+          ]
+        },
+        {
+          "value": [
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "depart",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overrule"
+          ],
+          "judgments": [
+            "2026-5"
+          ]
+        },
+        {
+          "value": [
+            "overrule",
+            "disapprove",
+            "wrong",
+            "depart",
+            "overrule"
+          ],
+          "judgments": [
+            "2026-6"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "depart",
+            "depart",
+            "overrule"
+          ],
+          "judgments": [
+            "2026-15"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "wrong",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "overrule",
+            "overrule",
+            "depart",
+            "depart",
+            "overrule",
+            "overrule",
+            "follow",
+            "overrule"
+          ],
+          "judgments": [
+            "2026-16"
+          ]
+        },
+        {
+          "value": [
+            "overrule",
+            "disapprove"
+          ],
+          "judgments": [
+            "2026-17"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "overrule",
+            "depart",
+            "depart"
+          ],
+          "judgments": [
+            "2026-23"
+          ]
+        },
+        {
+          "value": [
+            "overrule",
+            "overrule",
+            "overrule",
+            "depart",
+            "overrule",
+            "overrule",
+            "wrong",
+            "overrule",
+            "wrong",
+            "overrule",
+            "depart",
+            "wrong"
+          ],
+          "judgments": [
+            "2026-24"
+          ]
+        },
+        {
+          "value": [
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart",
+            "depart"
+          ],
+          "judgments": [
+            "2026-25"
+          ]
+        },
+        {
+          "value": [
+            "disapprove",
+            "disapprove",
+            "depart"
+          ],
+          "judgments": [
+            "2026-28"
+          ]
+        },
+        {
+          "value": [
+            "disapprove",
+            "depart",
+            "wrong",
+            "depart",
+            "overrule"
+          ],
+          "judgments": [
+            "2026-37"
+          ]
+        }
+      ]
+    },
+    "wording": {
+      "meaning": "Normalised matched expressions in the order of occurrence",
+      "groups": 51,
+      "singletons": 47,
+      "partition": [
+        {
+          "value": [
+            "depart from",
+            "depart from",
+            "overrule",
+            "wrongly decided",
+            "wrongly decided",
+            "overrule",
+            "wrongly decided",
+            "should not be followed",
+            "wrongly decided",
+            "depart from",
+            "departed from",
+            "overruled",
+            "overruled",
+            "wrongly decided",
+            "overruled",
+            "overruling"
+          ],
+          "judgments": [
+            "2024-1"
+          ]
+        },
+        {
+          "value": [
+            "should not be followed"
+          ],
+          "judgments": [
+            "2024-2"
+          ]
+        },
+        {
+          "value": [
+            "depart from"
+          ],
+          "judgments": [
+            "2024-5",
+            "2024-17",
+            "2024-19",
+            "2024-21",
+            "2024-26",
+            "2024-32",
+            "2025-29",
+            "2025-44",
+            "2026-1",
+            "2026-8",
+            "2026-18"
+          ]
+        },
+        {
+          "value": [
+            "disapproved",
+            "should no longer be followed"
+          ],
+          "judgments": [
+            "2024-7"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "departing from",
+            "departing from"
+          ],
+          "judgments": [
+            "2024-11"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "depart from",
+            "depart from"
+          ],
+          "judgments": [
+            "2024-12"
+          ]
+        },
+        {
+          "value": [
+            "departed from",
+            "depart from"
+          ],
+          "judgments": [
+            "2024-16"
+          ]
+        },
+        {
+          "value": [
+            "overruled",
+            "departing from",
+            "overruled",
+            "overruled",
+            "overruled"
+          ],
+          "judgments": [
+            "2024-18"
+          ]
+        },
+        {
+          "value": [
+            "departing from"
+          ],
+          "judgments": [
+            "2024-20",
+            "2024-37"
+          ]
+        },
+        {
+          "value": [
+            "overruled",
+            "depart from",
+            "depart from",
+            "depart from"
+          ],
+          "judgments": [
+            "2024-22"
+          ]
+        },
+        {
+          "value": [
+            "overruled",
+            "overruling"
+          ],
+          "judgments": [
+            "2024-23"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "departing from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "overruled",
+            "depart from",
+            "depart from",
+            "departed from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "disapproved",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "overruling",
+            "depart from",
+            "departs from"
+          ],
+          "judgments": [
+            "2024-24"
+          ]
+        },
+        {
+          "value": [
+            "disapprove",
+            "overruled",
+            "disapproved"
+          ],
+          "judgments": [
+            "2024-27"
+          ]
+        },
+        {
+          "value": [
+            "departing from",
+            "departing from"
+          ],
+          "judgments": [
+            "2024-28",
+            "2025-40"
+          ]
+        },
+        {
+          "value": [
+            "wrongly decided",
+            "departing from"
+          ],
+          "judgments": [
+            "2024-33"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "departed from",
+            "depart from",
+            "departs from",
+            "departs from"
+          ],
+          "judgments": [
+            "2024-36"
+          ]
+        },
+        {
+          "value": [
+            "overruled",
+            "wrongly decided",
+            "wrongly decided",
+            "depart from"
+          ],
+          "judgments": [
+            "2024-39"
+          ]
+        },
+        {
+          "value": [
+            "overruled",
+            "departing from",
+            "departs fundamentally from",
+            "departing from"
+          ],
+          "judgments": [
+            "2024-40"
+          ]
+        },
+        {
+          "value": [
+            "departs from"
+          ],
+          "judgments": [
+            "2024-41"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "wrongly decided"
+          ],
+          "judgments": [
+            "2024-43"
+          ]
+        },
+        {
+          "value": [
+            "wrongly decided"
+          ],
+          "judgments": [
+            "2025-3"
+          ]
+        },
+        {
+          "value": [
+            "departing from",
+            "disapproved"
+          ],
+          "judgments": [
+            "2025-9"
+          ]
+        },
+        {
+          "value": [
+            "departing from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "wrongly decided",
+            "depart from",
+            "depart from",
+            "depart from",
+            "wrongly decided",
+            "overruled",
+            "overruled",
+            "overrule",
+            "overrule",
+            "overrule",
+            "overruled",
+            "overrule",
+            "overruling",
+            "overruling",
+            "overrule",
+            "wrongly decided",
+            "overruling",
+            "depart from",
+            "depart from",
+            "overruled"
+          ],
+          "judgments": [
+            "2025-10"
+          ]
+        },
+        {
+          "value": [
+            "overrule"
+          ],
+          "judgments": [
+            "2025-12"
+          ]
+        },
+        {
+          "value": [
+            "disapprove",
+            "departing from"
+          ],
+          "judgments": [
+            "2025-15"
+          ]
+        },
+        {
+          "value": [
+            "departed from"
+          ],
+          "judgments": [
+            "2025-17",
+            "2025-22",
+            "2025-26",
+            "2025-32",
+            "2026-21"
+          ]
+        },
+        {
+          "value": [
+            "overruling",
+            "depart from",
+            "overruling",
+            "overrule",
+            "overrule",
+            "overruling",
+            "overruling"
+          ],
+          "judgments": [
+            "2025-21"
+          ]
+        },
+        {
+          "value": [
+            "departed from",
+            "departs from"
+          ],
+          "judgments": [
+            "2025-30"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "disapproved",
+            "depart from",
+            "depart from",
+            "wrongly decided",
+            "overruled"
+          ],
+          "judgments": [
+            "2025-33"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "overruled",
+            "wrongly decided",
+            "overruled"
+          ],
+          "judgments": [
+            "2025-34"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "depart from",
+            "departing from",
+            "departed from",
+            "departing from"
+          ],
+          "judgments": [
+            "2025-37"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "depart from",
+            "departing from",
+            "depart from",
+            "departed from",
+            "depart from",
+            "depart from",
+            "departed from",
+            "depart from",
+            "overruled",
+            "overruled",
+            "overruled",
+            "depart from",
+            "departing from",
+            "departed from",
+            "overrule",
+            "departing from",
+            "departed from",
+            "departed from"
+          ],
+          "judgments": [
+            "2025-42"
+          ]
+        },
+        {
+          "value": [
+            "departs from",
+            "departed from"
+          ],
+          "judgments": [
+            "2025-43"
+          ]
+        },
+        {
+          "value": [
+            "departed from",
+            "departed in skf from",
+            "departing from"
+          ],
+          "judgments": [
+            "2025-46"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "departing from",
+            "departing from"
+          ],
+          "judgments": [
+            "2025-47"
+          ]
+        },
+        {
+          "value": [
+            "overruled",
+            "depart from",
+            "overrule",
+            "disapprove",
+            "departed from"
+          ],
+          "judgments": [
+            "2026-2"
+          ]
+        },
+        {
+          "value": [
+            "should not be followed",
+            "should not be followed",
+            "should not be followed",
+            "depart from",
+            "overrule",
+            "departing from",
+            "overruling"
+          ],
+          "judgments": [
+            "2026-3"
+          ]
+        },
+        {
+          "value": [
+            "overruled",
+            "overruled",
+            "overruled",
+            "overruled",
+            "overruled",
+            "overrule",
+            "overruled",
+            "overrule",
+            "depart from",
+            "overruled",
+            "overruled",
+            "overrule",
+            "overruled",
+            "overruling",
+            "overrule",
+            "overruled",
+            "overruled",
+            "overrule",
+            "overruled"
+          ],
+          "judgments": [
+            "2026-5"
+          ]
+        },
+        {
+          "value": [
+            "overrule",
+            "disapproved",
+            "wrongly decided",
+            "depart from",
+            "overruling"
+          ],
+          "judgments": [
+            "2026-6"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "depart from",
+            "departing from",
+            "overrule"
+          ],
+          "judgments": [
+            "2026-15"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "departing from",
+            "wrongly decided",
+            "depart from",
+            "depart from",
+            "departing from",
+            "depart from",
+            "departed from",
+            "overruled",
+            "overruled",
+            "depart from",
+            "departed from",
+            "overruled",
+            "overrule",
+            "should not be followed",
+            "overrule"
+          ],
+          "judgments": [
+            "2026-16"
+          ]
+        },
+        {
+          "value": [
+            "overrule",
+            "disapproving"
+          ],
+          "judgments": [
+            "2026-17"
+          ]
+        },
+        {
+          "value": [
+            "overruled",
+            "overrule"
+          ],
+          "judgments": [
+            "2026-19"
+          ]
+        },
+        {
+          "value": [
+            "depart from",
+            "overrule",
+            "departing from",
+            "depart from"
+          ],
+          "judgments": [
+            "2026-23"
+          ]
+        },
+        {
+          "value": [
+            "overruled",
+            "overruled",
+            "overruled",
+            "depart from",
+            "overruled",
+            "overruled",
+            "wrongly decided",
+            "overruling",
+            "wrongly decided",
+            "overruled",
+            "departed from",
+            "wrongly decided"
+          ],
+          "judgments": [
+            "2026-24"
+          ]
+        },
+        {
+          "value": [
+            "departed from",
+            "depart from",
+            "depart from",
+            "depart from",
+            "departing from",
+            "departing from",
+            "departing from",
+            "depart from",
+            "depart from"
+          ],
+          "judgments": [
+            "2026-25"
+          ]
+        },
+        {
+          "value": [
+            "disapproved",
+            "disapproving",
+            "departed from"
+          ],
+          "judgments": [
+            "2026-28"
+          ]
+        },
+        {
+          "value": [
+            "disapproved",
+            "depart from"
+          ],
+          "judgments": [
+            "2026-30"
+          ]
+        },
+        {
+          "value": [
+            "depart further from"
+          ],
+          "judgments": [
+            "2026-32"
+          ]
+        },
+        {
+          "value": [
+            "disapproved",
+            "depart from",
+            "wrongly decided",
+            "depart from",
+            "overrule"
+          ],
+          "judgments": [
+            "2026-37"
+          ]
+        },
+        {
+          "value": [
+            "overruled",
+            "overruled"
+          ],
+          "judgments": [
+            "2026-38"
+          ]
+        }
+      ]
+    }
+  },
+  "resolutions": [
+    {
+      "cobalt": false,
+      "foodrise": false,
+      "positives": [
+        "2024-1",
+        "2024-23",
+        "2024-33",
+        "2024-39",
+        "2024-7",
+        "2025-12",
+        "2025-3",
+        "2026-16",
+        "2026-3",
+        "2026-5",
+        "2026-6"
+      ],
+      "positive_totals": {
+        "2024": [
+          2,
+          4,
+          16
+        ],
+        "2025": [
+          1
+        ],
+        "2026": [
+          5,
+          7,
+          19
+        ]
+      },
+      "views": {
+        "any": {
+          "mixed_groups": 1,
+          "minimum_errors": 11,
+          "majority_disagreements": [
+            "2024-1",
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2025-3",
+            "2025-12",
+            "2026-3",
+            "2026-5",
+            "2026-6",
+            "2026-16"
+          ],
+          "minimum_opened": 67,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 26,
+              "found": 5,
+              "including_unseen": 26,
+              "found_including_unseen": 5
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 21,
+              "found": 2,
+              "including_unseen": 21,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 20,
+              "found": 4,
+              "including_unseen": 20,
+              "found_including_unseen": 4
+            },
+            "all": {
+              "matches": 67,
+              "positives": 11,
+              "opened": 67,
+              "found": 11,
+              "including_unseen": 67,
+              "found_including_unseen": 11
+            }
+          }
+        },
+        "overrule": {
+          "mixed_groups": 2,
+          "minimum_errors": 11,
+          "majority_disagreements": [
+            "2024-1",
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2025-3",
+            "2025-12",
+            "2026-3",
+            "2026-5",
+            "2026-6",
+            "2026-16"
+          ],
+          "minimum_opened": 67,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 26,
+              "found": 5,
+              "including_unseen": 26,
+              "found_including_unseen": 5
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 21,
+              "found": 2,
+              "including_unseen": 21,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 20,
+              "found": 4,
+              "including_unseen": 20,
+              "found_including_unseen": 4
+            },
+            "all": {
+              "matches": 67,
+              "positives": 11,
+              "opened": 67,
+              "found": 11,
+              "including_unseen": 67,
+              "found_including_unseen": 11
+            }
+          }
+        },
+        "total": {
+          "mixed_groups": 6,
+          "minimum_errors": 9,
+          "majority_disagreements": [
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2025-3",
+            "2025-12",
+            "2025-42",
+            "2026-3",
+            "2026-6"
+          ],
+          "minimum_opened": 56,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 12,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 1
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 9,
+              "found": 0,
+              "including_unseen": 12,
+              "found_including_unseen": 0
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 11,
+              "found": 0,
+              "including_unseen": 13,
+              "found_including_unseen": 0
+            },
+            "all": {
+              "matches": 67,
+              "positives": 11,
+              "opened": 32,
+              "found": 0,
+              "including_unseen": 39,
+              "found_including_unseen": 1
+            }
+          }
+        },
+        "two": {
+          "mixed_groups": 6,
+          "minimum_errors": 7,
+          "majority_disagreements": [
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2025-3",
+            "2026-3",
+            "2026-6"
+          ],
+          "minimum_opened": 49,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 10,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 1
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 6,
+              "found": 0,
+              "including_unseen": 12,
+              "found_including_unseen": 1
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 10,
+              "found": 0,
+              "including_unseen": 18,
+              "found_including_unseen": 3
+            },
+            "all": {
+              "matches": 67,
+              "positives": 11,
+              "opened": 26,
+              "found": 0,
+              "including_unseen": 44,
+              "found_including_unseen": 5
+            }
+          }
+        },
+        "five": {
+          "mixed_groups": 2,
+          "minimum_errors": 2,
+          "majority_disagreements": [
+            "2024-23",
+            "2024-33"
+          ],
+          "minimum_opened": 14,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 9,
+              "found_including_unseen": 4
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 8,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 2,
+              "found": 0,
+              "including_unseen": 12,
+              "found_including_unseen": 4
+            },
+            "all": {
+              "matches": 67,
+              "positives": 11,
+              "opened": 2,
+              "found": 0,
+              "including_unseen": 29,
+              "found_including_unseen": 10
+            }
+          }
+        },
+        "order": {
+          "mixed_groups": 1,
+          "minimum_errors": 1,
+          "majority_disagreements": [
+            "2024-23"
+          ],
+          "minimum_opened": 13,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 11,
+              "found_including_unseen": 4
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 9,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 2,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 4
+            },
+            "all": {
+              "matches": 67,
+              "positives": 11,
+              "opened": 2,
+              "found": 0,
+              "including_unseen": 34,
+              "found_including_unseen": 10
+            }
+          }
+        },
+        "wording": {
+          "mixed_groups": 0,
+          "minimum_errors": 0,
+          "majority_disagreements": [],
+          "minimum_opened": 11,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 19,
+              "found_including_unseen": 5
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 16,
+              "found_including_unseen": 4
+            },
+            "all": {
+              "matches": 67,
+              "positives": 11,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 49,
+              "found_including_unseen": 11
+            }
+          }
+        }
+      }
+    },
+    {
+      "cobalt": true,
+      "foodrise": false,
+      "positives": [
+        "2024-1",
+        "2024-23",
+        "2024-33",
+        "2024-39",
+        "2024-40",
+        "2024-7",
+        "2025-12",
+        "2025-3",
+        "2026-16",
+        "2026-3",
+        "2026-5",
+        "2026-6"
+      ],
+      "positive_totals": {
+        "2024": [
+          2,
+          4,
+          16
+        ],
+        "2025": [
+          1
+        ],
+        "2026": [
+          5,
+          7,
+          19
+        ]
+      },
+      "views": {
+        "any": {
+          "mixed_groups": 1,
+          "minimum_errors": 12,
+          "majority_disagreements": [
+            "2024-1",
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2024-40",
+            "2025-3",
+            "2025-12",
+            "2026-3",
+            "2026-5",
+            "2026-6",
+            "2026-16"
+          ],
+          "minimum_opened": 67,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 26,
+              "found": 6,
+              "including_unseen": 26,
+              "found_including_unseen": 6
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 21,
+              "found": 2,
+              "including_unseen": 21,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 20,
+              "found": 4,
+              "including_unseen": 20,
+              "found_including_unseen": 4
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 67,
+              "found": 12,
+              "including_unseen": 67,
+              "found_including_unseen": 12
+            }
+          }
+        },
+        "overrule": {
+          "mixed_groups": 2,
+          "minimum_errors": 12,
+          "majority_disagreements": [
+            "2024-1",
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2024-40",
+            "2025-3",
+            "2025-12",
+            "2026-3",
+            "2026-5",
+            "2026-6",
+            "2026-16"
+          ],
+          "minimum_opened": 67,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 26,
+              "found": 6,
+              "including_unseen": 26,
+              "found_including_unseen": 6
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 21,
+              "found": 2,
+              "including_unseen": 21,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 20,
+              "found": 4,
+              "including_unseen": 20,
+              "found_including_unseen": 4
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 67,
+              "found": 12,
+              "including_unseen": 67,
+              "found_including_unseen": 12
+            }
+          }
+        },
+        "total": {
+          "mixed_groups": 6,
+          "minimum_errors": 10,
+          "majority_disagreements": [
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2024-40",
+            "2025-3",
+            "2025-12",
+            "2025-42",
+            "2026-3",
+            "2026-6"
+          ],
+          "minimum_opened": 56,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 12,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 1
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 9,
+              "found": 0,
+              "including_unseen": 12,
+              "found_including_unseen": 0
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 11,
+              "found": 0,
+              "including_unseen": 13,
+              "found_including_unseen": 0
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 32,
+              "found": 0,
+              "including_unseen": 39,
+              "found_including_unseen": 1
+            }
+          }
+        },
+        "two": {
+          "mixed_groups": 6,
+          "minimum_errors": 8,
+          "majority_disagreements": [
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2024-40",
+            "2025-3",
+            "2026-3",
+            "2026-6"
+          ],
+          "minimum_opened": 49,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 10,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 1
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 6,
+              "found": 0,
+              "including_unseen": 12,
+              "found_including_unseen": 1
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 10,
+              "found": 0,
+              "including_unseen": 18,
+              "found_including_unseen": 3
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 26,
+              "found": 0,
+              "including_unseen": 44,
+              "found_including_unseen": 5
+            }
+          }
+        },
+        "five": {
+          "mixed_groups": 3,
+          "minimum_errors": 3,
+          "majority_disagreements": [
+            "2024-23",
+            "2024-33",
+            "2024-40"
+          ],
+          "minimum_opened": 18,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 9,
+              "found_including_unseen": 4
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 8,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 4,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 4
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 4,
+              "found": 0,
+              "including_unseen": 31,
+              "found_including_unseen": 10
+            }
+          }
+        },
+        "order": {
+          "mixed_groups": 2,
+          "minimum_errors": 2,
+          "majority_disagreements": [
+            "2024-23",
+            "2024-40"
+          ],
+          "minimum_opened": 15,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 11,
+              "found_including_unseen": 5
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 9,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 2,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 4
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 2,
+              "found": 0,
+              "including_unseen": 34,
+              "found_including_unseen": 11
+            }
+          }
+        },
+        "wording": {
+          "mixed_groups": 0,
+          "minimum_errors": 0,
+          "majority_disagreements": [],
+          "minimum_opened": 12,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 19,
+              "found_including_unseen": 6
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 4,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 16,
+              "found_including_unseen": 4
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 49,
+              "found_including_unseen": 12
+            }
+          }
+        }
+      }
+    },
+    {
+      "cobalt": false,
+      "foodrise": true,
+      "positives": [
+        "2024-1",
+        "2024-23",
+        "2024-33",
+        "2024-39",
+        "2024-7",
+        "2025-12",
+        "2025-3",
+        "2026-16",
+        "2026-3",
+        "2026-37",
+        "2026-5",
+        "2026-6"
+      ],
+      "positive_totals": {
+        "2024": [
+          2,
+          4,
+          16
+        ],
+        "2025": [
+          1
+        ],
+        "2026": [
+          5,
+          7,
+          19
+        ]
+      },
+      "views": {
+        "any": {
+          "mixed_groups": 1,
+          "minimum_errors": 12,
+          "majority_disagreements": [
+            "2024-1",
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2025-3",
+            "2025-12",
+            "2026-3",
+            "2026-5",
+            "2026-6",
+            "2026-16",
+            "2026-37"
+          ],
+          "minimum_opened": 67,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 26,
+              "found": 5,
+              "including_unseen": 26,
+              "found_including_unseen": 5
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 21,
+              "found": 2,
+              "including_unseen": 21,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 20,
+              "found": 5,
+              "including_unseen": 20,
+              "found_including_unseen": 5
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 67,
+              "found": 12,
+              "including_unseen": 67,
+              "found_including_unseen": 12
+            }
+          }
+        },
+        "overrule": {
+          "mixed_groups": 2,
+          "minimum_errors": 12,
+          "majority_disagreements": [
+            "2024-1",
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2025-3",
+            "2025-12",
+            "2026-3",
+            "2026-5",
+            "2026-6",
+            "2026-16",
+            "2026-37"
+          ],
+          "minimum_opened": 67,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 26,
+              "found": 5,
+              "including_unseen": 26,
+              "found_including_unseen": 5
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 21,
+              "found": 2,
+              "including_unseen": 21,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 20,
+              "found": 5,
+              "including_unseen": 20,
+              "found_including_unseen": 5
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 67,
+              "found": 12,
+              "including_unseen": 67,
+              "found_including_unseen": 12
+            }
+          }
+        },
+        "total": {
+          "mixed_groups": 6,
+          "minimum_errors": 10,
+          "majority_disagreements": [
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2025-3",
+            "2025-12",
+            "2025-42",
+            "2026-3",
+            "2026-6",
+            "2026-37"
+          ],
+          "minimum_opened": 56,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 12,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 1
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 9,
+              "found": 0,
+              "including_unseen": 12,
+              "found_including_unseen": 0
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 11,
+              "found": 0,
+              "including_unseen": 13,
+              "found_including_unseen": 0
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 32,
+              "found": 0,
+              "including_unseen": 39,
+              "found_including_unseen": 1
+            }
+          }
+        },
+        "two": {
+          "mixed_groups": 6,
+          "minimum_errors": 7,
+          "majority_disagreements": [
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2025-3",
+            "2026-3",
+            "2026-6"
+          ],
+          "minimum_opened": 50,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 10,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 1
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 6,
+              "found": 0,
+              "including_unseen": 12,
+              "found_including_unseen": 1
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 10,
+              "found": 0,
+              "including_unseen": 18,
+              "found_including_unseen": 4
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 26,
+              "found": 0,
+              "including_unseen": 44,
+              "found_including_unseen": 6
+            }
+          }
+        },
+        "five": {
+          "mixed_groups": 2,
+          "minimum_errors": 2,
+          "majority_disagreements": [
+            "2024-23",
+            "2024-33"
+          ],
+          "minimum_opened": 15,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 9,
+              "found_including_unseen": 4
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 8,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 2,
+              "found": 0,
+              "including_unseen": 12,
+              "found_including_unseen": 5
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 2,
+              "found": 0,
+              "including_unseen": 29,
+              "found_including_unseen": 11
+            }
+          }
+        },
+        "order": {
+          "mixed_groups": 1,
+          "minimum_errors": 1,
+          "majority_disagreements": [
+            "2024-23"
+          ],
+          "minimum_opened": 14,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 11,
+              "found_including_unseen": 4
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 9,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 2,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 5
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 2,
+              "found": 0,
+              "including_unseen": 34,
+              "found_including_unseen": 11
+            }
+          }
+        },
+        "wording": {
+          "mixed_groups": 0,
+          "minimum_errors": 0,
+          "majority_disagreements": [],
+          "minimum_opened": 12,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 5,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 19,
+              "found_including_unseen": 5
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 16,
+              "found_including_unseen": 5
+            },
+            "all": {
+              "matches": 67,
+              "positives": 12,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 49,
+              "found_including_unseen": 12
+            }
+          }
+        }
+      }
+    },
+    {
+      "cobalt": true,
+      "foodrise": true,
+      "positives": [
+        "2024-1",
+        "2024-23",
+        "2024-33",
+        "2024-39",
+        "2024-40",
+        "2024-7",
+        "2025-12",
+        "2025-3",
+        "2026-16",
+        "2026-3",
+        "2026-37",
+        "2026-5",
+        "2026-6"
+      ],
+      "positive_totals": {
+        "2024": [
+          2,
+          4,
+          16
+        ],
+        "2025": [
+          1
+        ],
+        "2026": [
+          5,
+          7,
+          19
+        ]
+      },
+      "views": {
+        "any": {
+          "mixed_groups": 1,
+          "minimum_errors": 13,
+          "majority_disagreements": [
+            "2024-1",
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2024-40",
+            "2025-3",
+            "2025-12",
+            "2026-3",
+            "2026-5",
+            "2026-6",
+            "2026-16",
+            "2026-37"
+          ],
+          "minimum_opened": 67,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 26,
+              "found": 6,
+              "including_unseen": 26,
+              "found_including_unseen": 6
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 21,
+              "found": 2,
+              "including_unseen": 21,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 20,
+              "found": 5,
+              "including_unseen": 20,
+              "found_including_unseen": 5
+            },
+            "all": {
+              "matches": 67,
+              "positives": 13,
+              "opened": 67,
+              "found": 13,
+              "including_unseen": 67,
+              "found_including_unseen": 13
+            }
+          }
+        },
+        "overrule": {
+          "mixed_groups": 2,
+          "minimum_errors": 13,
+          "majority_disagreements": [
+            "2024-1",
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2024-40",
+            "2025-3",
+            "2025-12",
+            "2026-3",
+            "2026-5",
+            "2026-6",
+            "2026-16",
+            "2026-37"
+          ],
+          "minimum_opened": 67,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 26,
+              "found": 6,
+              "including_unseen": 26,
+              "found_including_unseen": 6
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 21,
+              "found": 2,
+              "including_unseen": 21,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 20,
+              "found": 5,
+              "including_unseen": 20,
+              "found_including_unseen": 5
+            },
+            "all": {
+              "matches": 67,
+              "positives": 13,
+              "opened": 67,
+              "found": 13,
+              "including_unseen": 67,
+              "found_including_unseen": 13
+            }
+          }
+        },
+        "total": {
+          "mixed_groups": 6,
+          "minimum_errors": 11,
+          "majority_disagreements": [
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2024-40",
+            "2025-3",
+            "2025-12",
+            "2025-42",
+            "2026-3",
+            "2026-6",
+            "2026-37"
+          ],
+          "minimum_opened": 56,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 12,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 1
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 9,
+              "found": 0,
+              "including_unseen": 12,
+              "found_including_unseen": 0
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 11,
+              "found": 0,
+              "including_unseen": 13,
+              "found_including_unseen": 0
+            },
+            "all": {
+              "matches": 67,
+              "positives": 13,
+              "opened": 32,
+              "found": 0,
+              "including_unseen": 39,
+              "found_including_unseen": 1
+            }
+          }
+        },
+        "two": {
+          "mixed_groups": 6,
+          "minimum_errors": 8,
+          "majority_disagreements": [
+            "2024-7",
+            "2024-23",
+            "2024-33",
+            "2024-39",
+            "2024-40",
+            "2025-3",
+            "2026-3",
+            "2026-6"
+          ],
+          "minimum_opened": 50,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 10,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 1
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 6,
+              "found": 0,
+              "including_unseen": 12,
+              "found_including_unseen": 1
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 10,
+              "found": 0,
+              "including_unseen": 18,
+              "found_including_unseen": 4
+            },
+            "all": {
+              "matches": 67,
+              "positives": 13,
+              "opened": 26,
+              "found": 0,
+              "including_unseen": 44,
+              "found_including_unseen": 6
+            }
+          }
+        },
+        "five": {
+          "mixed_groups": 3,
+          "minimum_errors": 3,
+          "majority_disagreements": [
+            "2024-23",
+            "2024-33",
+            "2024-40"
+          ],
+          "minimum_opened": 19,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 9,
+              "found_including_unseen": 4
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 8,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 4,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 5
+            },
+            "all": {
+              "matches": 67,
+              "positives": 13,
+              "opened": 4,
+              "found": 0,
+              "including_unseen": 31,
+              "found_including_unseen": 11
+            }
+          }
+        },
+        "order": {
+          "mixed_groups": 2,
+          "minimum_errors": 2,
+          "majority_disagreements": [
+            "2024-23",
+            "2024-40"
+          ],
+          "minimum_opened": 16,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 11,
+              "found_including_unseen": 5
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 9,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 2,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 5
+            },
+            "all": {
+              "matches": 67,
+              "positives": 13,
+              "opened": 2,
+              "found": 0,
+              "including_unseen": 34,
+              "found_including_unseen": 12
+            }
+          }
+        },
+        "wording": {
+          "mixed_groups": 0,
+          "minimum_errors": 0,
+          "majority_disagreements": [],
+          "minimum_opened": 13,
+          "withheld": {
+            "2024": {
+              "matches": 26,
+              "positives": 6,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 19,
+              "found_including_unseen": 6
+            },
+            "2025": {
+              "matches": 21,
+              "positives": 2,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 14,
+              "found_including_unseen": 2
+            },
+            "2026": {
+              "matches": 20,
+              "positives": 5,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 16,
+              "found_including_unseen": 5
+            },
+            "all": {
+              "matches": 67,
+              "positives": 13,
+              "opened": 0,
+              "found": 0,
+              "including_unseen": 49,
+              "found_including_unseen": 13
+            }
+          }
+        }
+      }
+    }
+  ],
+  "comparisons": {
+    "judgments": 67,
+    "views": 7,
+    "resolutions": 4,
+    "decisions": 1876,
+    "summaries": 28,
+    "sha256": "589522a7a894a6a96e9948f554914596c0a4e40b1596b1c92a120f35ec8c1f33"
+  },
+  "lean": "4.36.0",
+  "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda_bin",
+    "con-leche",
+    "con-ron"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "claims": [
+    {
+      "name": "Lexfold.Language.by_value",
+      "line": 69,
+      "meaning": "The differences on rows equal the sum of the costs in the observed groups."
+    },
+    {
+      "name": "Lexfold.Language.lower_bound",
+      "line": 83,
+      "meaning": "Every deterministic rule using this feature incurs at least the sum of the minority counts."
+    },
+    {
+      "name": "Lexfold.Language.attained",
+      "line": 93,
+      "meaning": "Taking each group’s majority attains that lower bound."
+    },
+    {
+      "name": "Lexfold.Language.refinement",
+      "line": 102,
+      "meaning": "A feature from which another can be computed cannot have a higher minimum."
+    },
+    {
+      "name": "Lexfold.Language.covers_all",
+      "line": 117,
+      "meaning": "Opening every group containing a positive retains all positives."
+    },
+    {
+      "name": "Lexfold.Language.least_reading",
+      "line": 122,
+      "meaning": "No rule using that feature retains all positives while opening fewer rows."
+    },
+    {
+      "name": "Lexfold.Language.sharp_scores",
+      "line": 274,
+      "meaning": "The two minima for seven features under all four resolutions of the disputed readings."
+    },
+    {
+      "name": "Lexfold.Language.positive_year",
+      "line": 297,
+      "meaning": "Every positive row belongs to the period specified by its total, for all resolutions."
+    },
+    {
+      "name": "Lexfold.Language.no_reuse",
+      "line": 309,
+      "meaning": "Any exact match that retains the total fails to carry a positive to a different period."
+    },
+    {
+      "name": "Lexfold.Language.detailed_views",
+      "line": 323,
+      "meaning": "This applies to all five detailed views in this study."
+    }
+  ],
+  "counterexamples": [
+    {
+      "function": "values",
+      "before": ".eraseDups",
+      "after": "",
+      "witness": "values [1, 1] id = [1]"
+    },
+    {
+      "function": "bound",
+      "before": "min (yes",
+      "after": "max (yes",
+      "witness": "bound [true, true, false] (fun _ => 0) id = 1"
+    },
+    {
+      "function": "review",
+      "before": "rs.any",
+      "after": "rs.all",
+      "witness": "review [true, false] (fun _ => 0) id 0 = true"
+    },
+    {
+      "function": "resolve",
+      "before": ".cobalt => cobalt",
+      "after": ".cobalt => cobalt && foodrise",
+      "witness": "resolve true false ⟨2024, 40, .cobalt, [11, 21, 24, 21]⟩ = true"
+    },
+    {
+      "function": "project",
+      "before": ".order => families r",
+      "after": ".order => r.hits",
+      "witness": "project .order ⟨2024, 23, .both, [11, 12]⟩ = [1, 1]"
+    },
+    {
+      "function": "transfer",
+      "before": "x.year != r.year",
+      "after": "x.year == r.year",
+      "witness": "transfer [⟨2024, 23, .both, [11, 12]⟩] (project .total) (resolve false false) ⟨2024, 43, .neither, [20, 40]⟩ = false"
+    }
+  ],
+  "weakened": "Assume the list contains no duplicate rows in least_reading.",
+  "sha256": {
+    "Language.lean": "ce956498dba7164d4da70e82bcfd26c4fb2bd712c48a11926201cd4c37d1acae",
+    "Statements.lean": "683df51f0cfcd10f1ead7260acc6a8ac79135c6cb4a42cb57b61ce0565857450",
+    "Compare.lean": "b1bf3c2129ab0be5351d9e312144aad0d676059eb54fde66e727d0b086c83629",
+    "comparison.py": "f7fcb9b6931a8d771b25c9290a9d0bf37db56e636725aaf433ab8b24eb517a48",
+    "verify.py": "7929636071e08301344de3fdac21539ebd4d7ff1de7d87fbd1307d49fd45b053"
+  }
+}

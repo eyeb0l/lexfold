@@ -1,0 +1,5591 @@
+{
+  "attributes": {
+    "DocumentURI IdURI": 10376,
+    "Ref alone": 9166
+  },
+  "counts": {
+    "all": {
+      "body": 13178,
+      "flag_label": 3,
+      "flag_pair": 11,
+      "flag_self": 40,
+      "flagged": 54,
+      "links": 19542,
+      "literal": 18777,
+      "literal_bracketed": 8545,
+      "literal_decimal": 1855,
+      "literal_division": 949,
+      "literal_mixed": 1568,
+      "literal_prefixed": 5860,
+      "not_nearest": 40,
+      "outside": 10882,
+      "pair": 4550,
+      "quoted": 8660,
+      "schedules": 6364,
+      "self": 659,
+      "unique": 19542,
+      "uri_attributes": 20752,
+      "with_uris": 10376
+    },
+    "asc": {},
+    "asp": {
+      "body": 3920,
+      "flag_label": 3,
+      "flag_pair": 4,
+      "flag_self": 18,
+      "flagged": 25,
+      "links": 5434,
+      "literal": 5252,
+      "literal_bracketed": 1948,
+      "literal_decimal": 254,
+      "literal_division": 116,
+      "literal_mixed": 165,
+      "literal_prefixed": 2769,
+      "not_nearest": 18,
+      "outside": 3016,
+      "pair": 1445,
+      "quoted": 2418,
+      "schedules": 1514,
+      "self": 172,
+      "unique": 5434,
+      "uri_attributes": 5926,
+      "with_uris": 2963
+    },
+    "nia": {},
+    "outside": {
+      "body": 7836,
+      "flag_label": 2,
+      "flag_pair": 7,
+      "flag_self": 39,
+      "flagged": 48,
+      "links": 10882,
+      "literal": 10180,
+      "literal_bracketed": 4067,
+      "literal_decimal": 1481,
+      "literal_division": 614,
+      "literal_mixed": 315,
+      "literal_prefixed": 3703,
+      "not_nearest": 39,
+      "outside": 10882,
+      "pair": 2303,
+      "schedules": 3046,
+      "self": 658,
+      "unique": 10882,
+      "uri_attributes": 19886,
+      "with_uris": 9943
+    },
+    "quoted": {
+      "body": 5342,
+      "flag_label": 1,
+      "flag_pair": 4,
+      "flag_self": 1,
+      "flagged": 6,
+      "links": 8660,
+      "literal": 8597,
+      "literal_bracketed": 4478,
+      "literal_decimal": 374,
+      "literal_division": 335,
+      "literal_mixed": 1253,
+      "literal_prefixed": 2157,
+      "not_nearest": 1,
+      "pair": 2247,
+      "quoted": 8660,
+      "schedules": 3318,
+      "self": 1,
+      "unique": 8660,
+      "uri_attributes": 866,
+      "with_uris": 433
+    },
+    "ukpga": {
+      "body": 9258,
+      "flag_pair": 7,
+      "flag_self": 22,
+      "flagged": 29,
+      "links": 14108,
+      "literal": 13525,
+      "literal_bracketed": 6597,
+      "literal_decimal": 1601,
+      "literal_division": 833,
+      "literal_mixed": 1403,
+      "literal_prefixed": 3091,
+      "not_nearest": 22,
+      "outside": 7866,
+      "pair": 3105,
+      "quoted": 6242,
+      "schedules": 4850,
+      "self": 487,
+      "unique": 14108,
+      "uri_attributes": 14826,
+      "with_uris": 7413
+    }
+  },
+  "documents": [
+    {
+      "act": "ukpga/2025/1",
+      "counts": {},
+      "key": "ukpga/2025/1/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:29:33+00:00",
+      "series": "ukpga",
+      "sha256": "e2b6a94a37983fba568f7310cf8ae3aa3b159093547e5b1df2ac9c077cee3369",
+      "title": "Lords Spiritual (Women) Act 2015 (Extension) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/1/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/1/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/2",
+      "counts": {
+        "body": 23,
+        "flagged": 0,
+        "links": 39,
+        "literal": 29,
+        "literal_bracketed": 12,
+        "literal_decimal": 4,
+        "literal_division": 4,
+        "literal_prefixed": 9,
+        "not_nearest": 0,
+        "outside": 39,
+        "pair": 10,
+        "schedules": 16,
+        "self": 6,
+        "unique": 39,
+        "uri_attributes": 78,
+        "with_uris": 39
+      },
+      "key": "ukpga/2025/2/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:29:38+00:00",
+      "series": "ukpga",
+      "sha256": "57175da3443f795f85f8ebe26911fb03b85bb1e89afccb8bad22ceb11057faa7",
+      "title": "Commonwealth Parliamentary Association and International Committee of the Red Cross (Status) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/2/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/2/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/3",
+      "counts": {},
+      "key": "ukpga/2025/3/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:29:43+00:00",
+      "series": "ukpga",
+      "sha256": "5a37329cc785dd95d63a4b7f2a50e93dfa6190126654d04a47e643e0508a47e7",
+      "title": "Financial Assistance to Ukraine Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/3/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/3/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/4",
+      "counts": {
+        "body": 34,
+        "flagged": 0,
+        "links": 34,
+        "literal": 29,
+        "literal_bracketed": 16,
+        "literal_decimal": 4,
+        "literal_mixed": 5,
+        "literal_prefixed": 4,
+        "not_nearest": 0,
+        "outside": 18,
+        "pair": 4,
+        "quoted": 16,
+        "self": 5,
+        "unique": 34,
+        "uri_attributes": 32,
+        "with_uris": 16
+      },
+      "key": "ukpga/2025/4/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:29:48+00:00",
+      "series": "ukpga",
+      "sha256": "3a51d28cee2a9deae8ea310da230be70bc105fece81d4ca2a1ff9eeb91a15941",
+      "title": "Arbitration Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/4/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/4/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/5",
+      "counts": {
+        "body": 130,
+        "flagged": 0,
+        "links": 130,
+        "literal": 121,
+        "literal_bracketed": 69,
+        "literal_decimal": 2,
+        "literal_mixed": 19,
+        "literal_prefixed": 31,
+        "not_nearest": 0,
+        "outside": 59,
+        "pair": 17,
+        "quoted": 71,
+        "self": 9,
+        "unique": 130,
+        "uri_attributes": 104,
+        "with_uris": 52
+      },
+      "key": "ukpga/2025/5/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:29:53+00:00",
+      "series": "ukpga",
+      "sha256": "22efb55059e6c76e1498e0b020c14ec17e0ecbc27add235548fc3d903ef648d0",
+      "title": "Water (Special Measures) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/5/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/5/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/6",
+      "counts": {
+        "body": 32,
+        "flagged": 0,
+        "links": 32,
+        "literal": 29,
+        "literal_bracketed": 9,
+        "literal_division": 14,
+        "literal_prefixed": 6,
+        "not_nearest": 0,
+        "outside": 32,
+        "pair": 5,
+        "self": 3,
+        "unique": 32,
+        "uri_attributes": 64,
+        "with_uris": 32
+      },
+      "key": "ukpga/2025/6/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:29:58+00:00",
+      "series": "ukpga",
+      "sha256": "9cc97e11e5e701821947c5054728c7244decc3b7a8744db42de88ee148fa29f1",
+      "title": "Supply and Appropriation (Anticipation and Adjustments) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/6/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/6/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/7",
+      "counts": {
+        "body": 5,
+        "flagged": 0,
+        "links": 5,
+        "literal": 5,
+        "literal_bracketed": 3,
+        "literal_mixed": 1,
+        "literal_prefixed": 1,
+        "outside": 2,
+        "pair": 1,
+        "quoted": 3,
+        "unique": 5,
+        "uri_attributes": 2,
+        "with_uris": 1
+      },
+      "key": "ukpga/2025/7/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:30:03+00:00",
+      "series": "ukpga",
+      "sha256": "35848aa5e8ad43fc42dd4765eb80adbc0fc6330d81ad78477ce4d215cb7c3811",
+      "title": "Crown Estate Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/7/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/7/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/8",
+      "counts": {
+        "body": 307,
+        "flag_pair": 2,
+        "flag_self": 16,
+        "flagged": 18,
+        "links": 1260,
+        "literal": 1141,
+        "literal_bracketed": 517,
+        "literal_decimal": 94,
+        "literal_division": 64,
+        "literal_mixed": 110,
+        "literal_prefixed": 356,
+        "not_nearest": 16,
+        "outside": 574,
+        "pair": 233,
+        "quoted": 686,
+        "schedules": 953,
+        "self": 74,
+        "unique": 1260,
+        "uri_attributes": 1038,
+        "with_uris": 519
+      },
+      "key": "ukpga/2025/8/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:30:09+00:00",
+      "series": "ukpga",
+      "sha256": "dd3d383fb4e8f184970bbf5367285546fd1a8ad2f5ab8346a9a5d3f2a640d3a4",
+      "title": "Finance Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/8/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/8/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/9",
+      "counts": {},
+      "key": "ukpga/2025/9/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:30:14+00:00",
+      "series": "ukpga",
+      "sha256": "4afe5bfaa66048834a62324cfe120fe2e725aa9dcc544c6f9a54bd2cdef19c59",
+      "title": "Church of Scotland (Lord High Commissioner) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/9/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/9/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/10",
+      "counts": {
+        "body": 233,
+        "flagged": 0,
+        "links": 437,
+        "literal": 399,
+        "literal_bracketed": 115,
+        "literal_decimal": 22,
+        "literal_division": 53,
+        "literal_prefixed": 209,
+        "not_nearest": 0,
+        "outside": 343,
+        "pair": 92,
+        "quoted": 94,
+        "schedules": 204,
+        "self": 37,
+        "unique": 437,
+        "uri_attributes": 774,
+        "with_uris": 387
+      },
+      "key": "ukpga/2025/10/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:30:19+00:00",
+      "series": "ukpga",
+      "sha256": "10412cd0b26e4b62637fb35aa60706a557705c8295d4c1b7e840a60c97ecbff8",
+      "title": "Terrorism (Protection of Premises) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/10/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/10/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/11",
+      "counts": {},
+      "key": "ukpga/2025/11/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:30:24+00:00",
+      "series": "ukpga",
+      "sha256": "e084420c4f6c63e36de330b8b3c2d4fa276143d8499dad704216e70361fee266",
+      "title": "National Insurance Contributions (Secondary Class 1 Contributions) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/11/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/11/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/12",
+      "counts": {
+        "body": 66,
+        "flagged": 0,
+        "links": 66,
+        "literal": 66,
+        "literal_bracketed": 39,
+        "literal_decimal": 3,
+        "literal_division": 1,
+        "literal_mixed": 15,
+        "literal_prefixed": 8,
+        "outside": 6,
+        "pair": 32,
+        "quoted": 60,
+        "unique": 66,
+        "uri_attributes": 6,
+        "with_uris": 3
+      },
+      "key": "ukpga/2025/12/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:30:29+00:00",
+      "series": "ukpga",
+      "sha256": "9e199fdf4c3c481c81ef6338395478225b99d971f6e1b813b6634b25404d719b",
+      "title": "Non-Domestic Rating (Multipliers and Private Schools) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/12/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/12/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/13",
+      "counts": {
+        "body": 36,
+        "flagged": 0,
+        "links": 36,
+        "literal": 27,
+        "literal_bracketed": 10,
+        "literal_decimal": 1,
+        "literal_prefixed": 16,
+        "not_nearest": 0,
+        "outside": 36,
+        "pair": 10,
+        "self": 8,
+        "unique": 36,
+        "uri_attributes": 72,
+        "with_uris": 36
+      },
+      "key": "ukpga/2025/13/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:30:35+00:00",
+      "series": "ukpga",
+      "sha256": "9fd5e4513b1673531ad227413705fceb236754937b4c5fa19d61408c7c8f927c",
+      "title": "Steel Industry (Special Measures) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/13/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/13/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/14",
+      "counts": {
+        "body": 29,
+        "flagged": 0,
+        "links": 33,
+        "literal": 29,
+        "literal_bracketed": 8,
+        "literal_decimal": 6,
+        "literal_division": 6,
+        "literal_prefixed": 9,
+        "not_nearest": 0,
+        "outside": 29,
+        "quoted": 4,
+        "schedules": 4,
+        "self": 4,
+        "unique": 33,
+        "uri_attributes": 58,
+        "with_uris": 29
+      },
+      "key": "ukpga/2025/14/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:30:40+00:00",
+      "series": "ukpga",
+      "sha256": "ce0b4f5510fe5dab1a8358d24d825597f9da7f1a948d5ce6285064d7691f88f2",
+      "title": "Institute for Apprenticeships and Technical Education (Transfer of Functions etc) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/14/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/14/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/15",
+      "counts": {
+        "body": 36,
+        "flagged": 0,
+        "links": 36,
+        "literal": 36,
+        "literal_bracketed": 6,
+        "literal_decimal": 2,
+        "literal_mixed": 1,
+        "literal_prefixed": 27,
+        "outside": 10,
+        "pair": 5,
+        "quoted": 26,
+        "unique": 36,
+        "uri_attributes": 10,
+        "with_uris": 5
+      },
+      "key": "ukpga/2025/15/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:30:45+00:00",
+      "series": "ukpga",
+      "sha256": "9189d920c1222d323e2e9401489a9325ed624ffcfb1c6a6764fb30f06f90ed54",
+      "title": "Bank Resolution (Recapitalisation) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/15/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/15/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/16",
+      "counts": {
+        "body": 20,
+        "flagged": 0,
+        "links": 20,
+        "literal": 9,
+        "literal_bracketed": 5,
+        "literal_decimal": 1,
+        "literal_prefixed": 3,
+        "not_nearest": 0,
+        "outside": 20,
+        "pair": 2,
+        "self": 11,
+        "unique": 20,
+        "uri_attributes": 40,
+        "with_uris": 20
+      },
+      "key": "ukpga/2025/16/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:30:50+00:00",
+      "series": "ukpga",
+      "sha256": "3d3e58f4a5ed148b15b08ee1f5e261c07057079aa4a96d20366f8daff384d5c8",
+      "title": "Great British Energy Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/16/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/16/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/17",
+      "counts": {},
+      "key": "ukpga/2025/17/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:30:55+00:00",
+      "series": "ukpga",
+      "sha256": "468e6aa57b8b1df38d06ca2e66f980c2410e2b29c3b53d25fdfa87ede03c1655",
+      "title": "Sentencing Guidelines (Pre-sentence Reports) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/17/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/17/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/18",
+      "counts": {
+        "body": 1273,
+        "flagged": 0,
+        "links": 1538,
+        "literal": 1538,
+        "literal_bracketed": 832,
+        "literal_decimal": 258,
+        "literal_division": 76,
+        "literal_mixed": 185,
+        "literal_prefixed": 187,
+        "outside": 921,
+        "pair": 327,
+        "quoted": 617,
+        "schedules": 265,
+        "unique": 1538,
+        "uri_attributes": 1662,
+        "with_uris": 831
+      },
+      "key": "ukpga/2025/18/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:31:00+00:00",
+      "series": "ukpga",
+      "sha256": "0fddcd319ebee5ca649271fb5286b0434f604450cb5c1185e005caa0d98ab946",
+      "title": "Data (Use and Access) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/18/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/18/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/19",
+      "counts": {
+        "body": 33,
+        "flagged": 0,
+        "links": 33,
+        "literal": 27,
+        "literal_bracketed": 10,
+        "literal_decimal": 1,
+        "literal_prefixed": 16,
+        "not_nearest": 0,
+        "outside": 33,
+        "pair": 7,
+        "self": 6,
+        "unique": 33,
+        "uri_attributes": 66,
+        "with_uris": 33
+      },
+      "key": "ukpga/2025/19/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:31:06+00:00",
+      "series": "ukpga",
+      "sha256": "ecf342e863028410c00e68a9b021e345747d6d8a76fc3daa0741620ba4d4c627",
+      "title": "Supply and Appropriation (Main Estimates) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/19/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/19/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/20",
+      "counts": {
+        "body": 122,
+        "flagged": 0,
+        "links": 122,
+        "literal": 113,
+        "literal_bracketed": 43,
+        "literal_decimal": 17,
+        "literal_prefixed": 53,
+        "not_nearest": 0,
+        "outside": 122,
+        "pair": 30,
+        "self": 8,
+        "unique": 122,
+        "uri_attributes": 244,
+        "with_uris": 122
+      },
+      "key": "ukpga/2025/20/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:31:11+00:00",
+      "series": "ukpga",
+      "sha256": "38ba739e22021d33f5f15e047add66086a37c661d5910c4011fee1e1b167d8d1",
+      "title": "Product Regulation and Metrology Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/20/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/20/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/21",
+      "counts": {
+        "body": 963,
+        "flag_pair": 2,
+        "flag_self": 6,
+        "flagged": 8,
+        "links": 1547,
+        "literal": 1455,
+        "literal_bracketed": 477,
+        "literal_decimal": 92,
+        "literal_division": 134,
+        "literal_prefixed": 752,
+        "not_nearest": 6,
+        "outside": 1502,
+        "pair": 342,
+        "quoted": 45,
+        "schedules": 584,
+        "self": 84,
+        "unique": 1547,
+        "uri_attributes": 3066,
+        "with_uris": 1533
+      },
+      "key": "ukpga/2025/21/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:31:16+00:00",
+      "series": "ukpga",
+      "sha256": "d30066f3eb78142247c28fa6d27dc86a933e50e134052458ea1fa216f1a82d77",
+      "title": "Football Governance Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/21/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/21/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/22",
+      "counts": {
+        "body": 21,
+        "flagged": 0,
+        "links": 51,
+        "literal": 39,
+        "literal_bracketed": 15,
+        "literal_decimal": 4,
+        "literal_division": 3,
+        "literal_mixed": 4,
+        "literal_prefixed": 13,
+        "not_nearest": 0,
+        "outside": 39,
+        "pair": 6,
+        "quoted": 12,
+        "schedules": 30,
+        "self": 12,
+        "unique": 51,
+        "uri_attributes": 74,
+        "with_uris": 37
+      },
+      "key": "ukpga/2025/22/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:31:21+00:00",
+      "series": "ukpga",
+      "sha256": "eecd37d628d611576db025c6b6c354a3f0a851c26454e0d48417523587cec3f6",
+      "title": "Universal Credit Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/22/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/22/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/23",
+      "counts": {
+        "body": 50,
+        "flagged": 0,
+        "links": 61,
+        "literal": 61,
+        "literal_bracketed": 18,
+        "literal_decimal": 3,
+        "literal_division": 6,
+        "literal_mixed": 2,
+        "literal_prefixed": 32,
+        "outside": 14,
+        "pair": 14,
+        "quoted": 47,
+        "schedules": 11,
+        "unique": 61,
+        "uri_attributes": 18,
+        "with_uris": 9
+      },
+      "key": "ukpga/2025/23/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:31:26+00:00",
+      "series": "ukpga",
+      "sha256": "8a05303d90bfbaa2f02202faf75466b0777703f82bdd1131636a00e62bd74f99",
+      "title": "Armed Forces Commissioner Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/23/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/23/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/24",
+      "counts": {
+        "body": 209,
+        "flagged": 0,
+        "links": 265,
+        "literal": 246,
+        "literal_bracketed": 108,
+        "literal_decimal": 17,
+        "literal_division": 6,
+        "literal_mixed": 8,
+        "literal_prefixed": 107,
+        "not_nearest": 0,
+        "outside": 92,
+        "pair": 55,
+        "quoted": 173,
+        "schedules": 56,
+        "self": 18,
+        "unique": 265,
+        "uri_attributes": 162,
+        "with_uris": 81
+      },
+      "key": "ukpga/2025/24/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:31:31+00:00",
+      "series": "ukpga",
+      "sha256": "54f48728b2e29f50159abcf278a6525f212b131b929dea2bb465bb2158dd483b",
+      "title": "Bus Services Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/24/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/24/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/25",
+      "counts": {
+        "body": 4,
+        "flagged": 0,
+        "links": 4,
+        "literal": 4,
+        "literal_bracketed": 3,
+        "literal_prefixed": 1,
+        "outside": 3,
+        "pair": 1,
+        "quoted": 1,
+        "unique": 4,
+        "uri_attributes": 2,
+        "with_uris": 1
+      },
+      "key": "ukpga/2025/25/enacted",
+      "language": "en",
+      "observed": "2026-12-13T02:32:18+00:00",
+      "series": "ukpga",
+      "sha256": "1590c2267db9fb0613ab5cf09543c3ffffc768fadaacad897f4234d76739e1c7",
+      "title": "Deprivation of Citizenship Orders (Effect during Appeal) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/25/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/25/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/26",
+      "counts": {
+        "body": 1598,
+        "flag_pair": 1,
+        "flagged": 1,
+        "links": 1903,
+        "literal": 1708,
+        "literal_bracketed": 726,
+        "literal_decimal": 162,
+        "literal_division": 171,
+        "literal_mixed": 147,
+        "literal_prefixed": 502,
+        "not_nearest": 0,
+        "outside": 1186,
+        "pair": 337,
+        "quoted": 717,
+        "schedules": 305,
+        "self": 169,
+        "unique": 1903,
+        "uri_attributes": 2470,
+        "with_uris": 1235
+      },
+      "key": "ukpga/2025/26/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:31:37+00:00",
+      "series": "ukpga",
+      "sha256": "a9989c58e9c51a5b4ae20226f8fc16aed12362aacdc674e8ffeef3c40287fb30",
+      "title": "Renters’ Rights Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/26/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/26/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/27",
+      "counts": {
+        "body": 17,
+        "flagged": 0,
+        "links": 17,
+        "literal": 16,
+        "literal_bracketed": 6,
+        "literal_decimal": 1,
+        "literal_prefixed": 9,
+        "not_nearest": 0,
+        "outside": 11,
+        "pair": 1,
+        "quoted": 6,
+        "self": 1,
+        "unique": 17,
+        "uri_attributes": 24,
+        "with_uris": 12
+      },
+      "key": "ukpga/2025/27/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:31:42+00:00",
+      "series": "ukpga",
+      "sha256": "f2b29245fc3b24f54d7b8743447ce1fb0ecbb7e4e75bcf0183cc304632e21f6f",
+      "title": "Absent Voting (Elections in Scotland and Wales) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/27/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/27/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/28",
+      "counts": {
+        "body": 577,
+        "flagged": 0,
+        "links": 807,
+        "literal": 805,
+        "literal_bracketed": 301,
+        "literal_decimal": 86,
+        "literal_division": 65,
+        "literal_mixed": 18,
+        "literal_prefixed": 335,
+        "outside": 506,
+        "pair": 186,
+        "quoted": 301,
+        "schedules": 230,
+        "unique": 807,
+        "uri_attributes": 988,
+        "with_uris": 494
+      },
+      "key": "ukpga/2025/28/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:31:47+00:00",
+      "series": "ukpga",
+      "sha256": "f99ada84c97033d14f2c808abc6aaca35e1c81e040835274643058c28a29e061",
+      "title": "Public Authorities (Fraud, Error and Recovery) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/28/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/28/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/29",
+      "counts": {},
+      "key": "ukpga/2025/29/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:31:52+00:00",
+      "series": "ukpga",
+      "sha256": "70b8f0d3398b62a9088625ad9cc73ce50c6673048134d62832b9583d4122dfee",
+      "title": "Property (Digital Assets etc) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/29/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/29/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/30",
+      "counts": {
+        "body": 64,
+        "flagged": 0,
+        "links": 64,
+        "literal": 61,
+        "literal_bracketed": 16,
+        "literal_decimal": 5,
+        "literal_prefixed": 40,
+        "not_nearest": 0,
+        "outside": 64,
+        "pair": 8,
+        "self": 3,
+        "unique": 64,
+        "uri_attributes": 128,
+        "with_uris": 64
+      },
+      "key": "ukpga/2025/30/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:31:57+00:00",
+      "series": "ukpga",
+      "sha256": "0bde2bec0ad5d72f28011161a13ea093035d7c779580fd1d687c383e224faa03",
+      "title": "Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/30/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/30/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/31",
+      "counts": {
+        "body": 581,
+        "flagged": 0,
+        "links": 702,
+        "literal": 698,
+        "literal_bracketed": 477,
+        "literal_decimal": 145,
+        "literal_division": 10,
+        "literal_mixed": 31,
+        "literal_prefixed": 35,
+        "not_nearest": 0,
+        "outside": 505,
+        "pair": 134,
+        "quoted": 197,
+        "schedules": 121,
+        "self": 4,
+        "unique": 702,
+        "uri_attributes": 914,
+        "with_uris": 457
+      },
+      "key": "ukpga/2025/31/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:32:03+00:00",
+      "series": "ukpga",
+      "sha256": "7c1ddb73fe0f7605eb8810fa00060034b69b4986b21b28072f1e61ada3c0c31f",
+      "title": "Border Security, Asylum and Immigration Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/31/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/31/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/32",
+      "counts": {
+        "body": 14,
+        "flagged": 0,
+        "links": 19,
+        "literal": 18,
+        "literal_bracketed": 6,
+        "literal_decimal": 3,
+        "literal_prefixed": 9,
+        "outside": 4,
+        "pair": 1,
+        "quoted": 15,
+        "schedules": 5,
+        "unique": 19,
+        "uri_attributes": 8,
+        "with_uris": 4
+      },
+      "key": "ukpga/2025/32/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:32:08+00:00",
+      "series": "ukpga",
+      "sha256": "838ab088c5478caeb684bf0f7f7f5d7cd3392d978d48c13731e4359e4e423058",
+      "title": "Dogs (Protection of Livestock) (Amendment) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/32/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/32/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/33",
+      "counts": {
+        "body": 302,
+        "flagged": 0,
+        "links": 434,
+        "literal": 425,
+        "literal_bracketed": 218,
+        "literal_decimal": 23,
+        "literal_division": 14,
+        "literal_mixed": 56,
+        "literal_prefixed": 114,
+        "not_nearest": 0,
+        "outside": 116,
+        "pair": 105,
+        "quoted": 318,
+        "schedules": 132,
+        "self": 9,
+        "unique": 434,
+        "uri_attributes": 154,
+        "with_uris": 77
+      },
+      "key": "ukpga/2025/33/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:32:13+00:00",
+      "series": "ukpga",
+      "sha256": "05063b815eba72e883b688837bcaa83d464404a8c48b4d7407d389422ba70e16",
+      "title": "Mental Health Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/33/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/33/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/34",
+      "counts": {
+        "body": 1202,
+        "flagged": 0,
+        "links": 1331,
+        "literal": 1312,
+        "literal_bracketed": 748,
+        "literal_decimal": 210,
+        "literal_division": 34,
+        "literal_mixed": 171,
+        "literal_prefixed": 149,
+        "not_nearest": 0,
+        "outside": 713,
+        "pair": 263,
+        "quoted": 618,
+        "schedules": 129,
+        "self": 13,
+        "unique": 1331,
+        "uri_attributes": 1424,
+        "with_uris": 712
+      },
+      "key": "ukpga/2025/34/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:32:18+00:00",
+      "series": "ukpga",
+      "sha256": "380b244382d728fe1decc4fca1b2dd658bc2d6e0868de5dde39cc4eb0cdd7570",
+      "title": "Planning and Infrastructure Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/34/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/34/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/35",
+      "counts": {},
+      "key": "ukpga/2025/35/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:32:23+00:00",
+      "series": "ukpga",
+      "sha256": "3363f56ed75acc61ee7f7d5586711cf4d7b96c6c2dd610e7de9bf5f1ed7ef288",
+      "title": "Space Industry (Indemnities) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/35/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/35/enacted/data.xml"
+    },
+    {
+      "act": "ukpga/2025/36",
+      "counts": {
+        "body": 1277,
+        "flag_pair": 2,
+        "flagged": 2,
+        "links": 3082,
+        "literal": 3079,
+        "literal_bracketed": 1784,
+        "literal_decimal": 435,
+        "literal_division": 172,
+        "literal_mixed": 630,
+        "literal_prefixed": 58,
+        "not_nearest": 0,
+        "outside": 867,
+        "pair": 877,
+        "quoted": 2215,
+        "schedules": 1805,
+        "self": 3,
+        "unique": 3082,
+        "uri_attributes": 1144,
+        "with_uris": 572
+      },
+      "key": "ukpga/2025/36/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:32:29+00:00",
+      "series": "ukpga",
+      "sha256": "fb64f0f0b0696f7acdc3f39cf314487827d579f22a5b83e8b6411f4c3cbf196f",
+      "title": "Employment Rights Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/36/enacted",
+      "xml": "https://www.legislation.gov.uk/ukpga/2025/36/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/1",
+      "counts": {
+        "body": 18,
+        "flagged": 0,
+        "links": 28,
+        "literal": 27,
+        "literal_bracketed": 4,
+        "literal_decimal": 2,
+        "literal_prefixed": 21,
+        "not_nearest": 0,
+        "outside": 16,
+        "pair": 3,
+        "quoted": 12,
+        "schedules": 10,
+        "self": 1,
+        "unique": 28,
+        "uri_attributes": 28,
+        "with_uris": 14
+      },
+      "key": "asp/2025/1/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:32:34+00:00",
+      "series": "asp",
+      "sha256": "f485d9013cd44a5c5f57d3b082c5c192adcd63c1f326bd0da3addb6c48d21c44",
+      "title": "Prisoners (Early Release) (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/1/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/1/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/2",
+      "counts": {
+        "body": 351,
+        "flag_pair": 1,
+        "flagged": 1,
+        "links": 351,
+        "literal": 351,
+        "literal_bracketed": 104,
+        "literal_division": 20,
+        "literal_mixed": 31,
+        "literal_prefixed": 196,
+        "outside": 10,
+        "pair": 84,
+        "quoted": 341,
+        "unique": 351,
+        "uri_attributes": 20,
+        "with_uris": 10
+      },
+      "key": "asp/2025/2/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:32:40+00:00",
+      "series": "asp",
+      "sha256": "866b42de279b85ac477a7f08d18bd82ca23c72cf8f5d7a9eae5819bef3c9c282",
+      "title": "Social Security (Amendment) (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/2/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/2/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/3",
+      "counts": {
+        "body": 285,
+        "flagged": 0,
+        "links": 287,
+        "literal": 282,
+        "literal_bracketed": 109,
+        "literal_decimal": 4,
+        "literal_division": 1,
+        "literal_prefixed": 168,
+        "not_nearest": 0,
+        "outside": 287,
+        "pair": 85,
+        "schedules": 2,
+        "self": 5,
+        "unique": 287,
+        "uri_attributes": 574,
+        "with_uris": 287
+      },
+      "key": "asp/2025/3/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:32:45+00:00",
+      "series": "asp",
+      "sha256": "495d009c996f69920a9757b76c592608982c3314e886601a0f66040bebe73ecf",
+      "title": "Judicial Factors (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/3/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/3/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/4",
+      "counts": {
+        "body": 207,
+        "flag_label": 2,
+        "flag_self": 9,
+        "flagged": 11,
+        "links": 211,
+        "literal": 198,
+        "literal_bracketed": 44,
+        "literal_decimal": 12,
+        "literal_division": 1,
+        "literal_mixed": 4,
+        "literal_prefixed": 137,
+        "not_nearest": 9,
+        "outside": 167,
+        "pair": 28,
+        "quoted": 44,
+        "schedules": 4,
+        "self": 13,
+        "unique": 211,
+        "uri_attributes": 342,
+        "with_uris": 171
+      },
+      "key": "asp/2025/4/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:32:51+00:00",
+      "series": "asp",
+      "sha256": "7da7c1bc95a902f2fe6606c25b832c2c6441ff510b414527be5c15874db7adb9",
+      "title": "Scottish Elections (Representation and Reform) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/4/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/4/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/5",
+      "counts": {
+        "body": 90,
+        "flagged": 0,
+        "links": 90,
+        "literal": 89,
+        "literal_bracketed": 35,
+        "literal_decimal": 1,
+        "literal_mixed": 3,
+        "literal_prefixed": 50,
+        "not_nearest": 0,
+        "outside": 14,
+        "pair": 31,
+        "quoted": 76,
+        "self": 1,
+        "unique": 90,
+        "uri_attributes": 14,
+        "with_uris": 7
+      },
+      "key": "asp/2025/5/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:33:16+00:00",
+      "series": "asp",
+      "sha256": "b0b5e4d833c54fa7989bdcfca2e756ee3399154bf14207d3b22a51a9542ae2e2",
+      "title": "Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/5/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/5/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/6",
+      "counts": {
+        "body": 15,
+        "flagged": 0,
+        "links": 15,
+        "literal": 15,
+        "literal_bracketed": 4,
+        "literal_decimal": 9,
+        "literal_prefixed": 2,
+        "outside": 15,
+        "pair": 2,
+        "unique": 15,
+        "uri_attributes": 30,
+        "with_uris": 15
+      },
+      "key": "asp/2025/6/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:33:21+00:00",
+      "series": "asp",
+      "sha256": "d5b5814b733d68c903f98d941fda4c02f7976c86fab9181c0788db81703e999e",
+      "title": "Welfare of Dogs (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/6/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/6/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/7",
+      "counts": {
+        "body": 28,
+        "flagged": 0,
+        "links": 28,
+        "literal": 22,
+        "literal_bracketed": 9,
+        "literal_division": 5,
+        "literal_prefixed": 8,
+        "not_nearest": 0,
+        "outside": 28,
+        "pair": 5,
+        "self": 6,
+        "unique": 28,
+        "uri_attributes": 56,
+        "with_uris": 28
+      },
+      "key": "asp/2025/7/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:33:26+00:00",
+      "series": "asp",
+      "sha256": "5a2e6be76a1357834469b1d2a113149e74cf1ea22cf9825d928f91cd58b69610",
+      "title": "Budget (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/7/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/7/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/8",
+      "counts": {
+        "body": 596,
+        "flag_self": 1,
+        "flagged": 1,
+        "links": 1018,
+        "literal": 978,
+        "literal_bracketed": 369,
+        "literal_decimal": 45,
+        "literal_division": 37,
+        "literal_mixed": 8,
+        "literal_prefixed": 519,
+        "not_nearest": 1,
+        "outside": 509,
+        "pair": 279,
+        "quoted": 509,
+        "schedules": 422,
+        "self": 40,
+        "unique": 1018,
+        "uri_attributes": 1130,
+        "with_uris": 565
+      },
+      "key": "asp/2025/8/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:33:33+00:00",
+      "series": "asp",
+      "sha256": "a4bc9df71d8fb866e365f060d33c024ed03904aaff97c4b58035e7c53e385e7b",
+      "title": "Regulation of Legal Services (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/8/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/8/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/9",
+      "counts": {
+        "body": 94,
+        "flagged": 0,
+        "links": 94,
+        "literal": 92,
+        "literal_bracketed": 25,
+        "literal_decimal": 12,
+        "literal_mixed": 1,
+        "literal_prefixed": 54,
+        "not_nearest": 0,
+        "outside": 67,
+        "pair": 16,
+        "quoted": 27,
+        "self": 2,
+        "unique": 94,
+        "uri_attributes": 132,
+        "with_uris": 66
+      },
+      "key": "asp/2025/9/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:33:39+00:00",
+      "series": "asp",
+      "sha256": "75695119db47af981ecc1bfa0051cfde378e7d3520e7e110f4a543ee9511912b",
+      "title": "Care Reform (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/9/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/9/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/10",
+      "counts": {
+        "body": 129,
+        "flagged": 0,
+        "links": 129,
+        "literal": 129,
+        "literal_bracketed": 53,
+        "literal_mixed": 5,
+        "literal_prefixed": 71,
+        "outside": 41,
+        "pair": 35,
+        "quoted": 88,
+        "unique": 129,
+        "uri_attributes": 78,
+        "with_uris": 39
+      },
+      "key": "asp/2025/10/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:33:44+00:00",
+      "series": "asp",
+      "sha256": "fbb8d2d81036d25094fe5c435efdfa2fcf2ee0c4aa91a1e4ff0a9bd486ff4a35",
+      "title": "Scottish Languages Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/10/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/10/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/11",
+      "counts": {
+        "body": 199,
+        "flag_pair": 1,
+        "flag_self": 1,
+        "flagged": 2,
+        "links": 315,
+        "literal": 302,
+        "literal_bracketed": 112,
+        "literal_decimal": 13,
+        "literal_division": 9,
+        "literal_prefixed": 168,
+        "not_nearest": 1,
+        "outside": 315,
+        "pair": 93,
+        "schedules": 116,
+        "self": 12,
+        "unique": 315,
+        "uri_attributes": 630,
+        "with_uris": 315
+      },
+      "key": "asp/2025/11/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:34:09+00:00",
+      "series": "asp",
+      "sha256": "3fc1432e0b9d3e9d071cb82d52199b560a65a071b14cf652664beb506a9c8882",
+      "title": "Education (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/11/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/11/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/12",
+      "counts": {
+        "body": 335,
+        "flag_label": 1,
+        "flag_pair": 1,
+        "flagged": 2,
+        "links": 501,
+        "literal": 498,
+        "literal_bracketed": 153,
+        "literal_decimal": 23,
+        "literal_division": 8,
+        "literal_mixed": 3,
+        "literal_prefixed": 311,
+        "not_nearest": 0,
+        "outside": 250,
+        "pair": 84,
+        "quoted": 251,
+        "schedules": 166,
+        "self": 3,
+        "unique": 501,
+        "uri_attributes": 516,
+        "with_uris": 258
+      },
+      "key": "asp/2025/12/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:34:16+00:00",
+      "series": "asp",
+      "sha256": "a6f02e8c2cf8a18c292436059801ca9313c9f8c5624c59db8b56e36bd7506d98",
+      "title": "Victims, Witnesses, and Justice Reform (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/12/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/12/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/13",
+      "counts": {
+        "body": 843,
+        "flag_self": 1,
+        "flagged": 1,
+        "links": 961,
+        "literal": 952,
+        "literal_bracketed": 416,
+        "literal_decimal": 11,
+        "literal_division": 8,
+        "literal_mixed": 73,
+        "literal_prefixed": 444,
+        "not_nearest": 1,
+        "outside": 322,
+        "pair": 308,
+        "quoted": 639,
+        "schedules": 118,
+        "self": 1,
+        "unique": 961,
+        "uri_attributes": 460,
+        "with_uris": 230
+      },
+      "key": "asp/2025/13/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:34:22+00:00",
+      "series": "asp",
+      "sha256": "05daa2921ebf29735032ec3bc49291b050c2f1e3ff8aef187ed78d4fbf7e8b5b",
+      "title": "Housing (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/13/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/13/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/14",
+      "counts": {
+        "body": 184,
+        "flagged": 0,
+        "links": 210,
+        "literal": 193,
+        "literal_bracketed": 68,
+        "literal_decimal": 4,
+        "literal_prefixed": 121,
+        "not_nearest": 0,
+        "outside": 210,
+        "pair": 58,
+        "schedules": 26,
+        "self": 16,
+        "unique": 210,
+        "uri_attributes": 420,
+        "with_uris": 210
+      },
+      "key": "asp/2025/14/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:34:28+00:00",
+      "series": "asp",
+      "sha256": "765505fe96d1ba290ee44dede2328d77b0cf6f57c13eb8d24e2612a1baaf7e63",
+      "title": "Criminal Justice Modernisation and Abusive Domestic Behaviour Reviews (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/14/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/14/enacted/data.xml"
+    },
+    {
+      "act": "asp/2025/15",
+      "counts": {
+        "body": 546,
+        "flag_pair": 1,
+        "flag_self": 6,
+        "flagged": 7,
+        "links": 1196,
+        "literal": 1124,
+        "literal_bracketed": 443,
+        "literal_decimal": 118,
+        "literal_division": 27,
+        "literal_mixed": 37,
+        "literal_prefixed": 499,
+        "not_nearest": 6,
+        "outside": 765,
+        "pair": 334,
+        "quoted": 431,
+        "schedules": 650,
+        "self": 72,
+        "unique": 1196,
+        "uri_attributes": 1496,
+        "with_uris": 748
+      },
+      "key": "asp/2025/15/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:34:35+00:00",
+      "series": "asp",
+      "sha256": "bf707e597d01ecae9b3b4fa6863fe46c68dfc230e245abead69abaef74563460",
+      "title": "Land Reform (Scotland) Act 2025",
+      "url": "https://www.legislation.gov.uk/asp/2025/15/enacted",
+      "xml": "https://www.legislation.gov.uk/asp/2025/15/enacted/data.xml"
+    },
+    {
+      "act": "nia/2025/1",
+      "counts": {},
+      "key": "nia/2025/1/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:34:41+00:00",
+      "series": "nia",
+      "sha256": "870955ced377a2db30577d21ddf5be52baa6464993aeba4b348cd9828a4f30dc",
+      "title": "Budget Act (Northern Ireland) 2025",
+      "url": "https://www.legislation.gov.uk/nia/2025/1/enacted",
+      "xml": "https://www.legislation.gov.uk/nia/2025/1/enacted/data.xml"
+    },
+    {
+      "act": "nia/2025/2",
+      "counts": {},
+      "key": "nia/2025/2/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:34:46+00:00",
+      "series": "nia",
+      "sha256": "8337aac22b11cc4ba865b968e4ffd9626ade00f3161ba14819377fecbf8b745c",
+      "title": "Pensions (Extension of Automatic Enrolment) Act (Northern Ireland) 2025",
+      "url": "https://www.legislation.gov.uk/nia/2025/2/enacted",
+      "xml": "https://www.legislation.gov.uk/nia/2025/2/enacted/data.xml"
+    },
+    {
+      "act": "nia/2025/3",
+      "counts": {},
+      "key": "nia/2025/3/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:34:52+00:00",
+      "series": "nia",
+      "sha256": "b54a7493fd8970feca467594d23818fe1d6620cea843f7b78027ce21a0a4f086",
+      "title": "Child Support Enforcement Act (Northern Ireland) 2025",
+      "url": "https://www.legislation.gov.uk/nia/2025/3/enacted",
+      "xml": "https://www.legislation.gov.uk/nia/2025/3/enacted/data.xml"
+    },
+    {
+      "act": "nia/2025/4",
+      "counts": {},
+      "key": "nia/2025/4/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:34:57+00:00",
+      "series": "nia",
+      "sha256": "068f31808644023693e3e027a5bad53226fa034a488c9c85f1a25d96abf67fa1",
+      "title": "Budget (No. 2) Act (Northern Ireland) 2025",
+      "url": "https://www.legislation.gov.uk/nia/2025/4/enacted",
+      "xml": "https://www.legislation.gov.uk/nia/2025/4/enacted/data.xml"
+    },
+    {
+      "act": "nia/2025/5",
+      "counts": {},
+      "key": "nia/2025/5/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:35:03+00:00",
+      "series": "nia",
+      "sha256": "d23b20b72238bade2f60e8f35a58c143e3c0f94339be063aed2e8a32d8de9e6c",
+      "title": "Assembly Members (Independent Remuneration Board) Act (Northern Ireland) 2025",
+      "url": "https://www.legislation.gov.uk/nia/2025/5/enacted",
+      "xml": "https://www.legislation.gov.uk/nia/2025/5/enacted/data.xml"
+    },
+    {
+      "act": "nia/2025/6",
+      "counts": {},
+      "key": "nia/2025/6/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:35:08+00:00",
+      "series": "nia",
+      "sha256": "18baafb372c17d8d04935c904435512fd304f182b8464c2badc32155b697e9dc",
+      "title": "Agriculture Act (Northern Ireland) 2025",
+      "url": "https://www.legislation.gov.uk/nia/2025/6/enacted",
+      "xml": "https://www.legislation.gov.uk/nia/2025/6/enacted/data.xml"
+    },
+    {
+      "act": "asc/2025/1",
+      "counts": {},
+      "key": "asc/2025/1/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:35:14+00:00",
+      "series": "asc",
+      "sha256": "e06e304c816787ab8a1375263f324cae86f5c0b9a0f7a65250f488232edaa28d",
+      "title": "Health and Social Care (Wales) Act 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/1/enacted",
+      "xml": "https://www.legislation.gov.uk/asc/2025/1/enacted/data.xml"
+    },
+    {
+      "act": "asc/2025/1",
+      "counts": {},
+      "key": "asc/2025/1/enacted/welsh",
+      "language": "cy",
+      "observed": "2026-12-13T03:35:19+00:00",
+      "series": "asc",
+      "sha256": "626cc0faf90a11a6e3dee0d19fdc66e4b593ba11ca813c45136f664269bdf543",
+      "title": "Deddf Iechyd a Gofal Cymdeithasol (Cymru) 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/1/enacted/welsh",
+      "xml": "https://www.legislation.gov.uk/asc/2025/1/enacted/welsh/data.xml"
+    },
+    {
+      "act": "asc/2025/2",
+      "counts": {},
+      "key": "asc/2025/2/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:35:25+00:00",
+      "series": "asc",
+      "sha256": "e3b1a0e6f08f2de3dd14467d03e8ea5303b3ed17695a95e3e8e9c4cb0bb7ec2b",
+      "title": "Welsh Language and Education (Wales) Act 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/2/enacted",
+      "xml": "https://www.legislation.gov.uk/asc/2025/2/enacted/data.xml"
+    },
+    {
+      "act": "asc/2025/2",
+      "counts": {},
+      "key": "asc/2025/2/enacted/welsh",
+      "language": "cy",
+      "observed": "2026-12-13T03:35:31+00:00",
+      "series": "asc",
+      "sha256": "de10cdeb1871e5a0b504e5544ea8a34e2be7e91ab13a42edc1b0fb7cc4e68ecb",
+      "title": "Deddf y Gymraeg ac Addysg (Cymru) 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/2/enacted/welsh",
+      "xml": "https://www.legislation.gov.uk/asc/2025/2/enacted/welsh/data.xml"
+    },
+    {
+      "act": "asc/2025/3",
+      "counts": {},
+      "key": "asc/2025/3/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:35:36+00:00",
+      "series": "asc",
+      "sha256": "901576103126f5db58caf9c3a66e859bc41f5bcb30c2b21b2b043ea962752d40",
+      "title": "Legislation (Procedure, Publication and Repeals) (Wales) Act 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/3/enacted",
+      "xml": "https://www.legislation.gov.uk/asc/2025/3/enacted/data.xml"
+    },
+    {
+      "act": "asc/2025/3",
+      "counts": {},
+      "key": "asc/2025/3/enacted/welsh",
+      "language": "cy",
+      "observed": "2026-12-13T03:35:42+00:00",
+      "series": "asc",
+      "sha256": "dee88991f1bb8fd42e0774aeb552f6026b19a11adfc9ae9c6b418db17ffc7454",
+      "title": "Deddf Deddfwriaeth (Gweithdrefn, Cyhoeddi a Diddymiadau) (Cymru) 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/3/enacted/welsh",
+      "xml": "https://www.legislation.gov.uk/asc/2025/3/enacted/welsh/data.xml"
+    },
+    {
+      "act": "asc/2025/4",
+      "counts": {},
+      "key": "asc/2025/4/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:35:49+00:00",
+      "series": "asc",
+      "sha256": "c4cf1712d6d34d906a8e33f3cf1860cf71927d4897f575c65cc6aefa85c3a329",
+      "title": "Disused Mine and Quarry Tips (Wales) Act 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/4/enacted",
+      "xml": "https://www.legislation.gov.uk/asc/2025/4/enacted/data.xml"
+    },
+    {
+      "act": "asc/2025/4",
+      "counts": {},
+      "key": "asc/2025/4/enacted/welsh",
+      "language": "cy",
+      "observed": "2026-12-13T03:35:54+00:00",
+      "series": "asc",
+      "sha256": "712e19204e1177566fc351904cad23a266e820fcfcc61b688000e2dc8c5ae2a1",
+      "title": "Deddf Tomenni Mwyngloddiau a Chwareli Nas Defnyddir (Cymru) 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/4/enacted/welsh",
+      "xml": "https://www.legislation.gov.uk/asc/2025/4/enacted/welsh/data.xml"
+    },
+    {
+      "act": "asc/2025/5",
+      "counts": {},
+      "key": "asc/2025/5/enacted",
+      "language": "en",
+      "observed": "2026-12-13T03:36:00+00:00",
+      "series": "asc",
+      "sha256": "24fc2527b13f64c28a4bcb3d56f1fe143d7fab4178b31c05b7bba9a9a6a81a43",
+      "title": "Visitor Accommodation (Register and Levy) Etc. (Wales) Act 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/5/enacted",
+      "xml": "https://www.legislation.gov.uk/asc/2025/5/enacted/data.xml"
+    },
+    {
+      "act": "asc/2025/5",
+      "counts": {},
+      "key": "asc/2025/5/enacted/welsh",
+      "language": "cy",
+      "observed": "2026-12-13T03:36:27+00:00",
+      "series": "asc",
+      "sha256": "8d54b346b3a1800716df70bc094502f69ad19222649abd077318827649fa656e",
+      "title": "Deddf Llety Ymwelwyr (Cofrestr ac Ardoll) Etc. (Cymru) 2025",
+      "url": "https://www.legislation.gov.uk/asc/2025/5/enacted/welsh",
+      "xml": "https://www.legislation.gov.uk/asc/2025/5/enacted/welsh/data.xml"
+    }
+  ],
+  "elections": {
+    "documents": {
+      "introduced": {
+        "file": "introduced.pdf.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:00:20+00:00",
+        "sha256": "49c99b0a48b4efd24d34e19e8e296fe8d3f4407b4295c0ab66dd2151ac3dbc99",
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/introduction/bill-as-introduced.pdf"
+      },
+      "minutes": {
+        "extract": {
+          "file": "minutes-page-2-extract.pdf.gz",
+          "label": "Page 2 extract - Scottish Parliament, Minutes of Proceedings, 17 December 2024",
+          "sha256": "8bba3c485e833bd8898244f0519d9fa7a35f0f6a6d08a5035f37b80b3cef7d0f",
+          "source_page": 2,
+          "writer": "pypdf 6.16.1"
+        },
+        "source": {
+          "file": "minutes.pdf.gz",
+          "http": 200,
+          "observed": "2026-12-13T04:08:10+00:00",
+          "sha256": "ec41a0289f54a72d02bd22dc080069606a1d4176257de8addd5ccae73756cda6",
+          "url": "https://www.parliament.scot/-/media/files/chamber-office/minutes-of-proceedings/december-2024/chamber_minutes_20241217.pdf"
+        }
+      },
+      "passed": {
+        "file": "passed.pdf.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:00:31+00:00",
+        "sha256": "864f08ba9e9dd350a8199b5960f7a2be68d9a7776e176647a94a3decaf88cd21",
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/stage-3/bill-as-passed.pdf"
+      },
+      "printed": {
+        "file": "printed.pdf.gz",
+        "http": 200,
+        "observed": "2026-12-13T03:39:32+00:00",
+        "sha256": "1c88e0ae69f7db99b64b7f84acde3fa6e53874e61cf07e4a6b1c0d9b3b47100d",
+        "url": "https://www.legislation.gov.uk/asp/2025/4/pdfs/asp_20250004_en.pdf"
+      },
+      "printing": {
+        "file": "printing.pdf.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:06:43+00:00",
+        "sha256": "7e753469e2dbf36c78f536d7b5e3493d1aad8cc2cc23234097e833ec43a12b33",
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/stage-3/spbill42bpcs062024.pdf"
+      },
+      "stage2": {
+        "file": "stage2.pdf.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:00:26+00:00",
+        "sha256": "b2e0f2c3d380ddfb6fac1f8d395b4725b06c88f8d473da06de9a1763f9280d2b",
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/stage-2/bill-as-amended-at-stage-2.pdf"
+      },
+      "stage3": {
+        "file": "stage3.pdf.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:06:38+00:00",
+        "sha256": "d5b2e819c17bc94e7225ca1f705cef397ce35c17e824a8a382a5e8c7bcc68b54",
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/stage-3/marshalled-list-of-amendments-for-stage-3.pdf"
+      }
+    },
+    "headings": {
+      "introduced": [
+        22,
+        23,
+        28,
+        29
+      ],
+      "passed": [
+        38,
+        39,
+        44,
+        45
+      ],
+      "printed": [
+        42,
+        43,
+        48,
+        49
+      ],
+      "stage2": [
+        34,
+        34,
+        40,
+        41
+      ]
+    },
+    "page_checks": {
+      "introduced": [
+        22,
+        23,
+        28,
+        29
+      ],
+      "minutes": [
+        2
+      ],
+      "passed": [
+        6,
+        7,
+        8,
+        38,
+        39,
+        44,
+        45
+      ],
+      "printed": [
+        10,
+        11,
+        12,
+        42,
+        43,
+        48,
+        49
+      ],
+      "printing": [
+        1
+      ],
+      "stage2": [
+        34,
+        40,
+        41
+      ],
+      "stage3": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "part8": [
+      [
+        "section-48-1",
+        "this Part",
+        "part-6",
+        "part-8"
+      ],
+      [
+        "section-48-3",
+        "this section",
+        "section-31",
+        "section-48"
+      ],
+      [
+        "section-48-3",
+        "this Part",
+        "part-6",
+        "part-8"
+      ],
+      [
+        "section-57-1",
+        "this section",
+        "section-57",
+        "section-57"
+      ],
+      [
+        "section-57-2",
+        "this section",
+        "section-57",
+        "section-57"
+      ],
+      [
+        "section-58-1-a",
+        "this Part",
+        "part-6",
+        "part-8"
+      ],
+      [
+        "section-58-1-b",
+        "this Part",
+        "part-6",
+        "part-8"
+      ],
+      [
+        "section-58-2",
+        "this section",
+        "section-41",
+        "section-58"
+      ],
+      [
+        "section-58-3",
+        "this section",
+        "section-41",
+        "section-58"
+      ],
+      [
+        "section-58-10",
+        "this section",
+        "section-41",
+        "section-58"
+      ],
+      [
+        "section-58-11",
+        "this section",
+        "section-41",
+        "section-58"
+      ],
+      [
+        "section-60-2",
+        "this Part",
+        "part-8",
+        "part-8"
+      ],
+      [
+        "section-60-3",
+        "this Part",
+        "part-8",
+        "part-8"
+      ]
+    ],
+    "references": [
+      {
+        "amendment": "34",
+        "amendment_text": "(ii)",
+        "bill_text": "(ii)",
+        "clause": "2ZA",
+        "pages": {
+          "passed": 6,
+          "printed": 10,
+          "stage3": 2
+        },
+        "print_text": "(ii)",
+        "section": "3",
+        "subject": "MPs",
+        "xml_points_to": "(ii)",
+        "xml_text": "(ii)"
+      },
+      {
+        "amendment": "35",
+        "amendment_text": "(iii) or (iv)",
+        "bill_text": "(iv) or (iv)",
+        "clause": "2ZB",
+        "pages": {
+          "passed": 7,
+          "printed": 11,
+          "stage3": 3
+        },
+        "print_text": "(iii) or (iv)",
+        "section": "4",
+        "subject": "members of the House of Lords",
+        "xml_points_to": "(iv) or (iv)",
+        "xml_text": "(iii) or (iv)"
+      },
+      {
+        "amendment": "36",
+        "amendment_text": "(ii)",
+        "bill_text": "(i)",
+        "clause": "2ZC",
+        "pages": {
+          "passed": 8,
+          "printed": 12,
+          "stage3": 4
+        },
+        "print_text": "(ii)",
+        "section": "5",
+        "subject": "councillors",
+        "xml_points_to": "(i)",
+        "xml_text": "(ii)"
+      }
+    ]
+  },
+  "flags": [
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/section/7/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/section/7"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/section/7/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/section/12/2026-12-01#section-12-3",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 7"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/section/7/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/section/12/enacted#section-12-3",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 7"
+        }
+      },
+      "index": 36,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this section",
+      "left": "The amendments made by ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "section-7",
+      "right": " have effect in relation to carried interest arising on or after 6 April 202…",
+      "self": {
+        "encloses": false,
+        "local": "section-12",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/section/12/3/enacted",
+        "id": "section-12-3"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/section/7/enacted",
+        "id": "section-7",
+        "kind": "P1",
+        "number": "7"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/section/80/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/section/80"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/section/80/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/2026-12-01#section-27-14",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 80"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/section/80/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/enacted#section-27-14",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 80"
+        }
+      },
+      "index": 97,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this section",
+      "left": "The amendments made by ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "section-80",
+      "right": " have effect in relation to claims made on or after the day on which this Ac…",
+      "self": {
+        "encloses": false,
+        "local": "section-27",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/14/enacted",
+        "id": "section-27-14"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/section/80/enacted",
+        "id": "section-80",
+        "kind": "P1",
+        "number": "80"
+      }
+    },
+    {
+      "area": "Body",
+      "attributes": {},
+      "html": {
+        "2026-12-01": {
+          "href": "#p04163",
+          "preceding": {
+            "href": "#p04138",
+            "status": "same",
+            "title": "Go to 38 Claim for relief on foreign employment income Foreign employment relief ignored for purposes of determining adjusted net income (1)(1) in Part 2, Chapter 1 (as part of an amendment)"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/section/38/2026-12-01#p04172",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to 38 Claim for relief on foreign employment income Qualifying foreign general earnings (1)(b) in Part 2, Chapter 1 (as part of an amendment)"
+        },
+        "enacted": {
+          "href": "#p04163",
+          "preceding": {
+            "href": "#p04138",
+            "status": "same",
+            "title": "Go to 38 Claim for relief on foreign employment income Foreign employment relief ignored for purposes of determining adjusted net income (1)(1) in Part 2, Chapter 1 (as part of an amendment)"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/section/38/enacted#p04172",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to 38 Claim for relief on foreign employment income Qualifying foreign general earnings (1)(b) in Part 2, Chapter 1 (as part of an amendment)"
+        }
+      },
+      "index": 160,
+      "issues": [
+        "pair"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "(b)",
+      "left": "Any attribution required for the purposes of subsection (1)",
+      "literal": {
+        "agrees": true,
+        "kind": "bracketed",
+        "token": "b"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": false,
+        "previous": 159
+      },
+      "preceding": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/section/38/1/enacted",
+        "index": 159,
+        "label": "subsection (1)",
+        "ref": "p04138"
+      },
+      "quoted": true,
+      "ref": "p04163",
+      "right": " is to be done on a just and reasonable basis.",
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/section/38/1/enacted",
+        "id": "p04172"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/section/38/1/enacted",
+        "id": "p04163",
+        "kind": "P3",
+        "number": "b"
+      }
+    },
+    {
+      "area": "Body",
+      "attributes": {},
+      "html": {
+        "2026-12-01": {
+          "href": "#p04210",
+          "preceding": {
+            "href": "#p04172",
+            "status": "same",
+            "title": "Go to 38 Claim for relief on foreign employment income Qualifying foreign general earnings (1)(2) in Part 2, Chapter 1 (as part of an amendment)"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/section/38/2026-12-01#p04223",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to 38 Claim for relief on foreign employment income Qualifying foreign third party income (1)(b) in Part 2, Chapter 1 (as part of an amendment)"
+        },
+        "enacted": {
+          "href": "#p04210",
+          "preceding": {
+            "href": "#p04172",
+            "status": "same",
+            "title": "Go to 38 Claim for relief on foreign employment income Qualifying foreign general earnings (1)(2) in Part 2, Chapter 1 (as part of an amendment)"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/section/38/enacted#p04223",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to 38 Claim for relief on foreign employment income Qualifying foreign third party income (1)(b) in Part 2, Chapter 1 (as part of an amendment)"
+        }
+      },
+      "index": 163,
+      "issues": [
+        "pair"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "(b)",
+      "left": "Any attribution required for the purposes of subsection (2)",
+      "literal": {
+        "agrees": true,
+        "kind": "bracketed",
+        "token": "b"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": false,
+        "previous": 162
+      },
+      "preceding": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/section/38/1/enacted",
+        "index": 162,
+        "label": "subsection (2)",
+        "ref": "p04172"
+      },
+      "quoted": true,
+      "ref": "p04210",
+      "right": "(ii) is to be done on a just and reasonable basis.",
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/section/38/1/enacted",
+        "id": "p04223"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/section/38/1/enacted",
+        "id": "p04210",
+        "kind": "P3",
+        "number": "b"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/1/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/1"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/1/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/1/2026-12-01#schedule-2-paragraph-1",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 1"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/1/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/1/enacted#schedule-2-paragraph-1",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 1"
+        }
+      },
+      "index": 316,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this Schedule",
+      "left": "This Part of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-1",
+      "right": " applies for the purpose of determining how the provisions of TCGA 1992 ment…",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/1/enacted",
+        "id": "schedule-2-paragraph-1"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/1/enacted",
+        "id": "schedule-1",
+        "kind": "Schedule",
+        "number": "Schedule 1"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/1/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/1"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/1/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/6/2026-12-01#schedule-2-paragraph-6",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 1"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/1/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/6/enacted#schedule-2-paragraph-6",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 1"
+        }
+      },
+      "index": 333,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this Schedule",
+      "left": "This Part of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-1",
+      "right": " applies for the purposes of sections 7(3) and 10(2) in the cases of certain…",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/6/enacted",
+        "id": "schedule-2-paragraph-6"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/1/enacted",
+        "id": "schedule-1",
+        "kind": "Schedule",
+        "number": "Schedule 1"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/1/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/1"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/1/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/9/2026-12-01#schedule-2-paragraph-9",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 1"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/1/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/9/enacted#schedule-2-paragraph-9",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 1"
+        }
+      },
+      "index": 347,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this Schedule",
+      "left": "This Part of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-1",
+      "right": " is to be read as if it were contained in TCGA 1992.",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/9/enacted",
+        "id": "schedule-2-paragraph-9"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/1/enacted",
+        "id": "schedule-1",
+        "kind": "Schedule",
+        "number": "Schedule 1"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/2/part/2/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/2/part/2"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/2/part/2/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/10/2026-12-01#schedule-2-paragraph-10",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 2"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/2/part/2/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/10/enacted#schedule-2-paragraph-10",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 2"
+        }
+      },
+      "index": 354,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "This Part",
+      "left": "",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-part-2",
+      "right": " of this Schedule applies—",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-part-3",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/10/enacted",
+        "id": "schedule-2-paragraph-10"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/part/2/enacted",
+        "id": "schedule-2-part-2",
+        "kind": "Part",
+        "number": "Part 2"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/1/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/1"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/1/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/10/2026-12-01#schedule-2-paragraph-10",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 1"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/1/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/10/enacted#schedule-2-paragraph-10",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 1"
+        }
+      },
+      "index": 355,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this Schedule",
+      "left": "This Part of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-1",
+      "right": " applies—",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/10/enacted",
+        "id": "schedule-2-paragraph-10"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/1/enacted",
+        "id": "schedule-1",
+        "kind": "Schedule",
+        "number": "Schedule 1"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/2/paragraph/8"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/2/paragraph/8/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/19/2026-12-01#schedule-2-paragraph-19-4",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 8"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/19/enacted#schedule-2-paragraph-19-4",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 8"
+        }
+      },
+      "index": 381,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this paragraph",
+      "left": "References in ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-paragraph-8",
+      "right": " to a reorganisation are to a reorganisation within the meaning of section 1…",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-paragraph-19",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/19/4/enacted",
+        "id": "schedule-2-paragraph-19-4"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+        "id": "schedule-2-paragraph-8",
+        "kind": "P1",
+        "number": "8"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/2/paragraph/8"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/2/paragraph/8/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/19/2026-12-01#schedule-2-paragraph-19-4",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 8"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/19/enacted#schedule-2-paragraph-19-4",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 8"
+        }
+      },
+      "index": 382,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this paragraph",
+      "left": "…n by virtue of section 135 or 136 of that Act, applying for the purposes of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-paragraph-8",
+      "right": " the provision made by sections 169VN to 169VS of that Act.",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-paragraph-19",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/19/4/enacted",
+        "id": "schedule-2-paragraph-19-4"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+        "id": "schedule-2-paragraph-8",
+        "kind": "P1",
+        "number": "8"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/2/paragraph/8"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/2/paragraph/8/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/19/2026-12-01#schedule-2-paragraph-19-5",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 8"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/19/enacted#schedule-2-paragraph-19-5",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 8"
+        }
+      },
+      "index": 383,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this paragraph",
+      "left": "In ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-paragraph-8",
+      "right": " “qualifying shares” and “potentially qualifying shares” have the meaning gi…",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-paragraph-19",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/19/5/enacted",
+        "id": "schedule-2-paragraph-19-5"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+        "id": "schedule-2-paragraph-8",
+        "kind": "P1",
+        "number": "8"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/2/paragraph/8"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/2/paragraph/8/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/20/2026-12-01#schedule-2-paragraph-20-5",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 8"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/20/enacted#schedule-2-paragraph-20-5",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 8"
+        }
+      },
+      "index": 384,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this paragraph",
+      "left": "References in ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-paragraph-8",
+      "right": " to a reorganisation are to a reorganisation within the meaning of section 1…",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-paragraph-20",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/20/5/enacted",
+        "id": "schedule-2-paragraph-20-5"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+        "id": "schedule-2-paragraph-8",
+        "kind": "P1",
+        "number": "8"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/2/paragraph/8"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/2/paragraph/8/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/20/2026-12-01#schedule-2-paragraph-20-5",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 8"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/20/enacted#schedule-2-paragraph-20-5",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 8"
+        }
+      },
+      "index": 385,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this paragraph",
+      "left": "…n by virtue of section 135 or 136 of that Act, applying for the purposes of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-paragraph-8",
+      "right": " the provision made by sections 169VN to 169VS of that Act.",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-paragraph-20",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/20/5/enacted",
+        "id": "schedule-2-paragraph-20-5"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+        "id": "schedule-2-paragraph-8",
+        "kind": "P1",
+        "number": "8"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/2/paragraph/8"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/2/paragraph/8/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/20/2026-12-01#schedule-2-paragraph-20-6",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 8"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/20/enacted#schedule-2-paragraph-20-6",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 8"
+        }
+      },
+      "index": 386,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this paragraph",
+      "left": "In ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-paragraph-8",
+      "right": " “qualifying shares” and “potentially qualifying shares” have the meaning gi…",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-paragraph-20",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/20/6/enacted",
+        "id": "schedule-2-paragraph-20-6"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/8/enacted",
+        "id": "schedule-2-paragraph-8",
+        "kind": "P1",
+        "number": "8"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/2/part/2/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/2/part/2"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/2/part/2/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/21/2026-12-01#schedule-2-paragraph-21",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 2"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/2/part/2/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/21/enacted#schedule-2-paragraph-21",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 2"
+        }
+      },
+      "index": 387,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "This Part",
+      "left": "",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-part-2",
+      "right": " of this Schedule is to be read as if it were contained in TCGA 1992.",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-part-3",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/21/enacted",
+        "id": "schedule-2-paragraph-21"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/part/2/enacted",
+        "id": "schedule-2-part-2",
+        "kind": "Part",
+        "number": "Part 2"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/1/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/1"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/ukpga/2025/8/schedule/1/2026-12-01",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/21/2026-12-01#schedule-2-paragraph-21",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 1"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/1/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/21/enacted#schedule-2-paragraph-21",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 1"
+        }
+      },
+      "index": 388,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "this Schedule",
+      "left": "This Part of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-1",
+      "right": " is to be read as if it were contained in TCGA 1992.",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/21/enacted",
+        "id": "schedule-2-paragraph-21"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/1/enacted",
+        "id": "schedule-1",
+        "kind": "Schedule",
+        "number": "Schedule 1"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/schedule/10/paragraph/12/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/10/paragraph/12"
+      },
+      "html": {
+        "2026-12-01": {
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/paragraph/13/2026-12-01#schedule-10-paragraph-13-10",
+          "source_ids": 1,
+          "status": "plain"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/8/schedule/10/paragraph/12/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/paragraph/13/enacted#schedule-10-paragraph-13-10",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 10 para. 12"
+        }
+      },
+      "index": 957,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/8/enacted",
+      "label": "This paragraph",
+      "left": "",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-10-paragraph-12",
+      "right": " has effect for the tax year 2025-26 and subsequent tax years.",
+      "self": {
+        "encloses": false,
+        "local": "schedule-10-paragraph-13",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/paragraph/13/10/enacted",
+        "id": "schedule-10-paragraph-13-10"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/paragraph/12/enacted",
+        "id": "schedule-10-paragraph-12",
+        "kind": "P1",
+        "number": "12"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/21/section/32/3/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/21/section/32/3"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "#section-32-3",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/section/32/2026-12-01#section-32-4",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 32(3)"
+        },
+        "enacted": {
+          "href": "#section-32-3",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/section/32/enacted#section-32-4",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 32(3)"
+        }
+      },
+      "index": 266,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/21/enacted",
+      "label": "this subsection",
+      "left": "…specified in regulations made by the Secretary of State for the purposes of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "section-32-3",
+      "right": ".",
+      "self": {
+        "encloses": false,
+        "local": "section-32-4",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/section/32/4/enacted",
+        "id": "section-32-4"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/section/32/3/enacted",
+        "id": "section-32-3",
+        "kind": "P2",
+        "number": "3"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/21/section/45/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/21/section/45"
+      },
+      "html": {
+        "2026-12-01": {
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/section/46/2026-12-01#section-46-3",
+          "source_ids": 1,
+          "status": "plain"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/21/section/45/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/section/46/enacted#section-46-3",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 45"
+        }
+      },
+      "index": 424,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/21/enacted",
+      "label": "this section",
+      "left": "…)(b), no account is to be taken of any time before the coming into force of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "section-45",
+      "right": ".",
+      "self": {
+        "encloses": false,
+        "local": "section-46",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/section/46/3/enacted",
+        "id": "section-46-3"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/section/45/enacted",
+        "id": "section-45",
+        "kind": "P1",
+        "number": "45"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/31/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/21/schedule/2/paragraph/31"
+      },
+      "html": {
+        "2026-12-01": {
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/2026-12-01#schedule-2-paragraph-17-1",
+          "source_ids": 1,
+          "status": "plain"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/21/schedule/2/paragraph/31/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/enacted#schedule-2-paragraph-17-1",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 31"
+        }
+      },
+      "index": 1013,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/21/enacted",
+      "label": "This paragraph",
+      "left": "",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-paragraph-31",
+      "right": " applies if—",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-paragraph-17",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/1/enacted",
+        "id": "schedule-2-paragraph-17-1"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/31/enacted",
+        "id": "schedule-2-paragraph-31",
+        "kind": "P1",
+        "number": "31"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/31/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/21/schedule/2/paragraph/31"
+      },
+      "html": {
+        "2026-12-01": {
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/2026-12-01#schedule-2-paragraph-17-5",
+          "source_ids": 1,
+          "status": "plain"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/21/schedule/2/paragraph/31/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/enacted#schedule-2-paragraph-17-5",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 31"
+        }
+      },
+      "index": 1014,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/21/enacted",
+      "label": "this paragraph",
+      "left": "For the purposes of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-paragraph-31",
+      "right": ", a notification given at or sent to a meeting mentioned in sub-paragraph (1…",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-paragraph-17",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/5/enacted",
+        "id": "schedule-2-paragraph-17-5"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/31/enacted",
+        "id": "schedule-2-paragraph-31",
+        "kind": "P1",
+        "number": "31"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/31/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/21/schedule/2/paragraph/31"
+      },
+      "html": {
+        "2026-12-01": {
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/2026-12-01#schedule-2-paragraph-17-7",
+          "source_ids": 1,
+          "status": "plain"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/21/schedule/2/paragraph/31/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/enacted#schedule-2-paragraph-17-7",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 31"
+        }
+      },
+      "index": 1018,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/21/enacted",
+      "label": "this paragraph",
+      "left": "A person required to make a declaration for the purposes of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-paragraph-31",
+      "right": " in relation to any meeting—",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-paragraph-17",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/7/enacted",
+        "id": "schedule-2-paragraph-17-7"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/31/enacted",
+        "id": "schedule-2-paragraph-31",
+        "kind": "P1",
+        "number": "31"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/31/7/b/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/21/schedule/2/paragraph/31/7/b"
+      },
+      "html": {
+        "2026-12-01": {
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/2026-12-01#schedule-2-paragraph-17-7-b",
+          "source_ids": 1,
+          "status": "plain"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/21/schedule/2/paragraph/31/7/b/enacted",
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/enacted#schedule-2-paragraph-17-7-b",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 31(7)(b)"
+        }
+      },
+      "index": 1019,
+      "issues": [
+        "self"
+      ],
+      "key": "ukpga/2025/21/enacted",
+      "label": "this paragraph",
+      "left": "is to be taken to have complied with the requirements of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-paragraph-31-7-b",
+      "right": " if the person takes reasonable steps to secure that notice of the person’s …",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-paragraph-17-7-b",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/7/b/enacted",
+        "id": "schedule-2-paragraph-17-7-b"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/31/7/b/enacted",
+        "id": "schedule-2-paragraph-31-7-b",
+        "kind": "P3",
+        "number": "b"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/21/schedule/7/paragraph/2/2/c/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/21/schedule/7/paragraph/2/2/c"
+      },
+      "html": {
+        "2026-12-01": {
+          "preceding": {
+            "status": "plain"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/9/paragraph/7/2026-12-01#schedule-9-paragraph-7-2-b",
+          "source_ids": 1,
+          "status": "plain"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/21/schedule/7/paragraph/2/2/c/enacted",
+          "preceding": {
+            "href": "/ukpga/2025/21/schedule/9/paragraph/2/2/enacted",
+            "status": "same",
+            "title": "Go to Sch. 9 para. 2(2)"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/9/paragraph/7/enacted#schedule-9-paragraph-7-2-b",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 7 para. 2(2)(c)"
+        }
+      },
+      "index": 1229,
+      "issues": [
+        "pair"
+      ],
+      "key": "ukpga/2025/21/enacted",
+      "label": "(c)",
+      "left": "paragraph 2(2)",
+      "literal": {
+        "agrees": true,
+        "kind": "bracketed",
+        "token": "c"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": false,
+        "previous": 1228
+      },
+      "preceding": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/9/paragraph/2/2/enacted",
+        "index": 1228,
+        "label": "(2)",
+        "ref": "schedule-9-paragraph-2-2"
+      },
+      "quoted": false,
+      "ref": "schedule-7-paragraph-2-2-c",
+      "right": ", (d) or (g);",
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/9/paragraph/7/2/b/enacted",
+        "id": "schedule-9-paragraph-7-2-b"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/7/paragraph/2/2/c/enacted",
+        "id": "schedule-7-paragraph-2-2-c",
+        "kind": "P3",
+        "number": "c"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/21/schedule/7/paragraph/3/b/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/21/schedule/7/paragraph/3/b"
+      },
+      "html": {
+        "2026-12-01": {
+          "preceding": {
+            "status": "plain"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/9/paragraph/7/2026-12-01#schedule-9-paragraph-7-2-d",
+          "source_ids": 1,
+          "status": "plain"
+        },
+        "enacted": {
+          "href": "/ukpga/2025/21/schedule/7/paragraph/3/b/enacted",
+          "preceding": {
+            "href": "/ukpga/2025/21/schedule/9/paragraph/3/enacted",
+            "status": "same",
+            "title": "Go to Sch. 9 para. 3"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/9/paragraph/7/enacted#schedule-9-paragraph-7-2-d",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 7 para. 3(b)"
+        }
+      },
+      "index": 1237,
+      "issues": [
+        "pair"
+      ],
+      "key": "ukpga/2025/21/enacted",
+      "label": "(b)",
+      "left": "paragraph 3",
+      "literal": {
+        "agrees": true,
+        "kind": "bracketed",
+        "token": "b"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": false,
+        "previous": 1236
+      },
+      "preceding": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/9/paragraph/3/enacted",
+        "index": 1236,
+        "label": "paragraph 3",
+        "ref": "schedule-9-paragraph-3"
+      },
+      "quoted": false,
+      "ref": "schedule-7-paragraph-3-b",
+      "right": ", (c) or (e);",
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/9/paragraph/7/2/d/enacted",
+        "id": "schedule-9-paragraph-7-2-d"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/7/paragraph/3/b/enacted",
+        "id": "schedule-7-paragraph-3-b",
+        "kind": "P3",
+        "number": "b"
+      }
+    },
+    {
+      "area": "Schedules",
+      "attributes": {},
+      "html": {
+        "2026-12-01": {
+          "href": "#p24020",
+          "preceding": {
+            "status": "plain"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/schedule/6/paragraph/2/2026-12-01#schedule-6-paragraph-2-c",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to 2 Section 1: start of deemed rent period for existing tenancies (a) in Schedule 6, Part 1 (as part of an amendment)"
+        },
+        "enacted": {
+          "href": "#p24020",
+          "preceding": {
+            "status": "plain"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/26/schedule/6/paragraph/2/enacted#schedule-6-paragraph-2-c",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to 2 Section 1: start of deemed rent period for existing tenancies (a) in Schedule 6, Part 1 (as part of an amendment)"
+        }
+      },
+      "index": 1763,
+      "issues": [
+        "pair"
+      ],
+      "key": "ukpga/2025/26/enacted",
+      "label": "(a)",
+      "left": "… the rent period before the first rent period provided for by subsection (5)",
+      "literal": {
+        "agrees": true,
+        "kind": "bracketed",
+        "token": "a"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": false,
+        "previous": 1762
+      },
+      "preceding": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/26/section/1/enacted",
+        "index": 1762,
+        "label": "(5)",
+        "ref": "p00779"
+      },
+      "quoted": false,
+      "ref": "p24020",
+      "right": "”",
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/26/schedule/6/paragraph/2/c/enacted",
+        "id": "schedule-6-paragraph-2-c"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/26/schedule/6/paragraph/2/b/enacted",
+        "id": "p24020",
+        "kind": "P3",
+        "number": "a"
+      }
+    },
+    {
+      "area": "Body",
+      "attributes": {},
+      "html": {
+        "2026-12-01": {
+          "href": "",
+          "preceding": {
+            "href": "#p09907",
+            "status": "same",
+            "title": "Go to 64 Facilities provided to trade union officials and learning representatives (2)(4) in Part 4 (as part of an amendment)"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/64/2026-12-01#section-64-2-b",
+          "source_ids": 1,
+          "status": "empty"
+        },
+        "enacted": {
+          "href": "",
+          "preceding": {
+            "href": "#p09907",
+            "status": "same",
+            "title": "Go to 64 Facilities provided to trade union officials and learning representatives (2)(4) in Part 4 (as part of an amendment)"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/64/enacted#section-64-2-b",
+          "source_ids": 1,
+          "status": "empty"
+        }
+      },
+      "index": 880,
+      "issues": [
+        "pair"
+      ],
+      "key": "ukpga/2025/36/enacted",
+      "label": "(a)",
+      "left": "On a complaint under subsection (4)",
+      "literal": {
+        "agrees": true,
+        "kind": "bracketed",
+        "token": "a"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": false,
+        "previous": 879
+      },
+      "preceding": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/36/section/64/2/b/enacted",
+        "index": 879,
+        "label": "(4)",
+        "ref": "p09907"
+      },
+      "quoted": true,
+      "ref": "p10118",
+      "right": ", it is for the employer to show that the amount of time off which the emplo…",
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/36/section/64/2/b/enacted",
+        "id": "section-64-2-b"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/36/section/65/2/enacted",
+        "id": "p10118",
+        "kind": "P3",
+        "number": "a"
+      }
+    },
+    {
+      "area": "Body",
+      "attributes": {},
+      "html": {
+        "2026-12-01": {
+          "href": "",
+          "preceding": {
+            "href": "#p09949",
+            "status": "same",
+            "title": "Go to 64 Facilities provided to trade union officials and learning representatives (3)(9) in Part 4 (as part of an amendment)"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/64/2026-12-01#section-64-3-b",
+          "source_ids": 1,
+          "status": "empty"
+        },
+        "enacted": {
+          "href": "",
+          "preceding": {
+            "href": "#p09949",
+            "status": "same",
+            "title": "Go to 64 Facilities provided to trade union officials and learning representatives (3)(9) in Part 4 (as part of an amendment)"
+          },
+          "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/64/enacted#section-64-3-b",
+          "source_ids": 1,
+          "status": "empty"
+        }
+      },
+      "index": 882,
+      "issues": [
+        "pair"
+      ],
+      "key": "ukpga/2025/36/enacted",
+      "label": "(a)",
+      "left": "On a complaint under subsection (9)",
+      "literal": {
+        "agrees": true,
+        "kind": "bracketed",
+        "token": "a"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": false,
+        "previous": 881
+      },
+      "preceding": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/36/section/64/3/b/enacted",
+        "index": 881,
+        "label": "(9)",
+        "ref": "p09949"
+      },
+      "quoted": true,
+      "ref": "p10118",
+      "right": ", it is for the employer to show that the amount of time off which the emplo…",
+      "source": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/36/section/64/3/b/enacted",
+        "id": "section-64-3-b"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/ukpga/2025/36/section/65/2/enacted",
+        "id": "p10118",
+        "kind": "P3",
+        "number": "a"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/2/section/5/2/b/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/2/section/5/2/b"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/2/section/5/2/b/2026-12-01",
+          "preceding": {
+            "href": "/asp/2025/2/section/4/2/2026-12-01",
+            "status": "same",
+            "title": "Go to s. 4(2)"
+          },
+          "source": "https://www.legislation.gov.uk/asp/2025/2/section/8/2026-12-01#section-8-3-b",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 5(2)(b)"
+        },
+        "enacted": {
+          "href": "/asp/2025/2/section/5/2/b/enacted",
+          "preceding": {
+            "href": "/asp/2025/2/section/4/2/enacted",
+            "status": "same",
+            "title": "Go to s. 4(2)"
+          },
+          "source": "https://www.legislation.gov.uk/asp/2025/2/section/8/enacted#section-8-3-b",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 5(2)(b)"
+        }
+      },
+      "index": 3,
+      "issues": [
+        "pair"
+      ],
+      "key": "asp/2025/2/enacted",
+      "label": "(b)",
+      "left": "in subsection (4)(b)(i) (as modified by section 4(2)",
+      "literal": {
+        "agrees": true,
+        "kind": "bracketed",
+        "token": "b"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": false,
+        "previous": 2
+      },
+      "preceding": {
+        "address": "https://www.legislation.gov.uk/asp/2025/2/section/4/2/enacted",
+        "index": 2,
+        "label": "(2)",
+        "ref": "section-4-2"
+      },
+      "quoted": false,
+      "ref": "section-5-2-b",
+      "right": "(i)), after “40” insert “or 49B”.",
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/2/section/8/3/b/enacted",
+        "id": "section-8-3-b"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/2/section/5/2/b/enacted",
+        "id": "section-5-2-b",
+        "kind": "P3",
+        "number": "b"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/4/section/4/2/b/iv/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/4/section/4/2/b/iv"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "#section-4-2-b-iv",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/4/2026-12-01#section-4-2-c-i",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 4(2)(b)(iv)"
+        },
+        "enacted": {
+          "href": "#section-4-2-b-iv",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/4/enacted#section-4-2-c-i",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 4(2)(b)(iv)"
+        }
+      },
+      "index": 10,
+      "issues": [
+        "label"
+      ],
+      "key": "asp/2025/4/enacted",
+      "label": "(iii)",
+      "left": "…in during any excepted periods provided in accordance with subsection (2)(b)",
+      "literal": {
+        "agrees": false,
+        "kind": "bracketed",
+        "token": "iii"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": true,
+        "previous": 9
+      },
+      "quoted": false,
+      "ref": "section-4-2-b-iv",
+      "right": " or (iv), and",
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/4/2/c/i/enacted",
+        "id": "section-4-2-c-i"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/4/2/b/iv/enacted",
+        "id": "section-4-2-b-iv",
+        "kind": "P4",
+        "number": "iv"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/4/section/5/2/b/i/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/4/section/5/2/b/i"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "#section-5-2-b-i",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/5/2026-12-01#section-5-2-c-i",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 5(2)(b)(i)"
+        },
+        "enacted": {
+          "href": "#section-5-2-b-i",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/5/enacted#section-5-2-c-i",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 5(2)(b)(i)"
+        }
+      },
+      "index": 17,
+      "issues": [
+        "label"
+      ],
+      "key": "asp/2025/4/enacted",
+      "label": "(ii)",
+      "left": "… in during any excepted period provided in accordance with subsection (2)(b)",
+      "literal": {
+        "agrees": false,
+        "kind": "bracketed",
+        "token": "ii"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": true,
+        "previous": 16
+      },
+      "quoted": false,
+      "ref": "section-5-2-b-i",
+      "right": ", and",
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/5/2/c/i/enacted",
+        "id": "section-5-2-c-i"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/5/2/b/i/enacted",
+        "id": "section-5-2-b-i",
+        "kind": "P4",
+        "number": "i"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/4/part/6/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/4/part/6"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/4/part/6/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/48/2026-12-01#section-48-1",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Pt. 6"
+        },
+        "enacted": {
+          "href": "/asp/2025/4/part/6/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/48/enacted#section-48-1",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Pt. 6"
+        }
+      },
+      "index": 110,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/4/enacted",
+      "label": "this Part",
+      "left": "The following definitions have effect for the purposes of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "part-6",
+      "right": "—",
+      "self": {
+        "encloses": false,
+        "local": "part-8",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/48/1/enacted",
+        "id": "section-48-1"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/part/6/enacted",
+        "id": "part-6",
+        "kind": "Part",
+        "number": "Part 6"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/4/section/31/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/4/section/31"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/4/section/31/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/48/2026-12-01#section-48-3",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 31"
+        },
+        "enacted": {
+          "href": "/asp/2025/4/section/31/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/48/enacted#section-48-3",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 31"
+        }
+      },
+      "index": 112,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/4/enacted",
+      "label": "this section",
+      "left": "The Scottish Ministers may by regulations amend ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "section-31",
+      "right": " so as to modify the definition of “electronic material”, “promoter” or “pub…",
+      "self": {
+        "encloses": false,
+        "local": "section-48",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/48/3/enacted",
+        "id": "section-48-3"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/31/enacted",
+        "id": "section-31",
+        "kind": "P1",
+        "number": "31"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/4/part/6/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/4/part/6"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/4/part/6/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/48/2026-12-01#section-48-3",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Pt. 6"
+        },
+        "enacted": {
+          "href": "/asp/2025/4/part/6/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/48/enacted#section-48-3",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Pt. 6"
+        }
+      },
+      "index": 113,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/4/enacted",
+      "label": "this Part",
+      "left": "…elevant third party” that for the time being has effect for the purposes of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "part-6",
+      "right": ".",
+      "self": {
+        "encloses": false,
+        "local": "part-8",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/48/3/enacted",
+        "id": "section-48-3"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/part/6/enacted",
+        "id": "part-6",
+        "kind": "Part",
+        "number": "Part 6"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/4/part/6/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/4/part/6"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/4/part/6/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/58/2026-12-01#section-58-1-a",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Pt. 6"
+        },
+        "enacted": {
+          "href": "/asp/2025/4/part/6/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/58/enacted#section-58-1-a",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Pt. 6"
+        }
+      },
+      "index": 167,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/4/enacted",
+      "label": "this Part",
+      "left": "the operation of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "part-6",
+      "right": ", and",
+      "self": {
+        "encloses": false,
+        "local": "part-8",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/58/1/a/enacted",
+        "id": "section-58-1-a"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/part/6/enacted",
+        "id": "part-6",
+        "kind": "Part",
+        "number": "Part 6"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/4/part/6/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/4/part/6"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/4/part/6/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/58/2026-12-01#section-58-1-b",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Pt. 6"
+        },
+        "enacted": {
+          "href": "/asp/2025/4/part/6/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/58/enacted#section-58-1-b",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Pt. 6"
+        }
+      },
+      "index": 168,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/4/enacted",
+      "label": "this Part",
+      "left": "… by the Electoral Commission in relation to a breach or suspected breach of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "part-6",
+      "right": ".",
+      "self": {
+        "encloses": false,
+        "local": "part-8",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/58/1/b/enacted",
+        "id": "section-58-1-b"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/part/6/enacted",
+        "id": "part-6",
+        "kind": "Part",
+        "number": "Part 6"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/4/section/41/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/4/section/41"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/4/section/41/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/58/2026-12-01#section-58-2",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 41"
+        },
+        "enacted": {
+          "href": "/asp/2025/4/section/41/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/58/enacted#section-58-2",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 41"
+        }
+      },
+      "index": 169,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/4/enacted",
+      "label": "this section",
+      "left": "The Electoral Commission must have regard to guidance issued under ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "section-41",
+      "right": " in exercising those functions.",
+      "self": {
+        "encloses": false,
+        "local": "section-58",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/58/2/enacted",
+        "id": "section-58-2"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/41/enacted",
+        "id": "section-41",
+        "kind": "P1",
+        "number": "41"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/4/section/41/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/4/section/41"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/4/section/41/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/58/2026-12-01#section-58-3",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 41"
+        },
+        "enacted": {
+          "href": "/asp/2025/4/section/41/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/58/enacted#section-58-3",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 41"
+        }
+      },
+      "index": 170,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/4/enacted",
+      "label": "this section",
+      "left": "Once the Electoral Commission has prepared draft guidance under ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "section-41",
+      "right": ", it must submit it to the Scottish Ministers for approval by the Scottish M…",
+      "self": {
+        "encloses": false,
+        "local": "section-58",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/58/3/enacted",
+        "id": "section-58-3"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/41/enacted",
+        "id": "section-41",
+        "kind": "P1",
+        "number": "41"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/4/section/41/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/4/section/41"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/4/section/41/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/58/2026-12-01#section-58-10",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 41"
+        },
+        "enacted": {
+          "href": "/asp/2025/4/section/41/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/58/enacted#section-58-10",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 41"
+        }
+      },
+      "index": 174,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/4/enacted",
+      "label": "this section",
+      "left": "References in ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "section-41",
+      "right": " (other than in subsection (1)) to guidance or draft guidance include revise…",
+      "self": {
+        "encloses": false,
+        "local": "section-58",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/58/10/enacted",
+        "id": "section-58-10"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/41/enacted",
+        "id": "section-41",
+        "kind": "P1",
+        "number": "41"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/4/section/41/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/4/section/41"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/4/section/41/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/58/2026-12-01#section-58-11",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 41"
+        },
+        "enacted": {
+          "href": "/asp/2025/4/section/41/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/4/section/58/enacted#section-58-11",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 41"
+        }
+      },
+      "index": 176,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/4/enacted",
+      "label": "this section",
+      "left": "In ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "section-41",
+      "right": " “the 40-day period”, in relation to draft guidance, means the period of 40 …",
+      "self": {
+        "encloses": false,
+        "local": "section-58",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/58/11/enacted",
+        "id": "section-58-11"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/4/section/41/enacted",
+        "id": "section-41",
+        "kind": "P1",
+        "number": "41"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/8/section/27/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/8/section/27"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/8/section/27/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/8/section/28/2026-12-01#section-28-5",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 27"
+        },
+        "enacted": {
+          "href": "/asp/2025/8/section/27/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/8/section/28/enacted#section-28-5",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 27"
+        }
+      },
+      "index": 242,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/8/enacted",
+      "label": "this section",
+      "left": "…ent must send a copy of a letter approving or refusing an application under ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "section-27",
+      "right": " to any person who has made representations in relation to the draft regulat…",
+      "self": {
+        "encloses": false,
+        "local": "section-28",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/8/section/28/5/enacted",
+        "id": "section-28-5"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/8/section/27/enacted",
+        "id": "section-27",
+        "kind": "P1",
+        "number": "27"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/11/section/4/1/a/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/11/section/4/1/a"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "#section-4-1-a",
+          "preceding": {
+            "href": "/asp/2025/11/section/1/1/2026-12-01",
+            "status": "same",
+            "title": "Go to s. 1(1)"
+          },
+          "source": "https://www.legislation.gov.uk/asp/2025/11/section/4/2026-12-01#section-4-2",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 4(1)(a)"
+        },
+        "enacted": {
+          "href": "#section-4-1-a",
+          "preceding": {
+            "href": "/asp/2025/11/section/1/1/enacted",
+            "status": "same",
+            "title": "Go to s. 1(1)"
+          },
+          "source": "https://www.legislation.gov.uk/asp/2025/11/section/4/enacted#section-4-2",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 4(1)(a)"
+        }
+      },
+      "index": 22,
+      "issues": [
+        "pair"
+      ],
+      "key": "asp/2025/11/enacted",
+      "label": "(a)",
+      "left": "…must publish the requirements specified by it in pursuance of subsection (1)",
+      "literal": {
+        "agrees": true,
+        "kind": "bracketed",
+        "token": "a"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": false,
+        "previous": 21
+      },
+      "preceding": {
+        "address": "https://www.legislation.gov.uk/asp/2025/11/section/1/1/enacted",
+        "index": 21,
+        "label": "subsection (1)",
+        "ref": "section-1-1"
+      },
+      "quoted": false,
+      "ref": "section-4-1-a",
+      "right": ".",
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/11/section/4/2/enacted",
+        "id": "section-4-2"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/11/section/4/1/a/enacted",
+        "id": "section-4-1-a",
+        "kind": "P3",
+        "number": "a"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/11/part/1/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/11/part/1"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/11/part/1/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/11/section/58/2026-12-01#section-58",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Pt. 1"
+        },
+        "enacted": {
+          "href": "/asp/2025/11/part/1/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/11/section/58/enacted#section-58",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Pt. 1"
+        }
+      },
+      "index": 157,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/11/enacted",
+      "label": "this Part",
+      "left": "In publishing a document under ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "part-1",
+      "right": ", the Chief Inspector must have regard to the importance of communicating in…",
+      "self": {
+        "encloses": false,
+        "local": "part-2",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/11/section/58/enacted",
+        "id": "section-58"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/11/part/1/enacted",
+        "id": "part-1",
+        "kind": "Part",
+        "number": "Part 1"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/12/section/17/3/b/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/12/section/17/3/b"
+      },
+      "html": {
+        "2026-12-01": {
+          "preceding": {
+            "status": "plain"
+          },
+          "source": "https://www.legislation.gov.uk/asp/2025/12/section/17/2026-12-01#section-17-4",
+          "source_ids": 1,
+          "status": "plain"
+        },
+        "enacted": {
+          "href": "#section-17-3-b",
+          "preceding": {
+            "href": "/asp/2025/12/section/15/3/enacted",
+            "status": "same",
+            "title": "Go to s. 15(3)"
+          },
+          "source": "https://www.legislation.gov.uk/asp/2025/12/section/17/enacted#section-17-4",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 17(3)(b)"
+        }
+      },
+      "index": 39,
+      "issues": [
+        "pair"
+      ],
+      "key": "asp/2025/12/enacted",
+      "label": "(b)",
+      "left": "Subsection (3)",
+      "literal": {
+        "agrees": true,
+        "kind": "bracketed",
+        "token": "b"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": false,
+        "previous": 38
+      },
+      "preceding": {
+        "address": "https://www.legislation.gov.uk/asp/2025/12/section/15/3/enacted",
+        "index": 38,
+        "label": "Subsection (3)",
+        "ref": "section-15-3"
+      },
+      "quoted": false,
+      "ref": "section-17-3-b",
+      "right": "does not authorise the disclosure of information which leads, or is likely t…",
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/12/section/17/4/enacted",
+        "id": "section-17-4"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/12/section/17/3/b/enacted",
+        "id": "section-17-3-b",
+        "kind": "P3",
+        "number": "b"
+      }
+    },
+    {
+      "area": "Body",
+      "attributes": {},
+      "html": {
+        "2026-12-01": {
+          "source": "https://www.legislation.gov.uk/asp/2025/12/section/61/2026-12-01#section-61-4",
+          "source_ids": 1,
+          "status": "plain"
+        },
+        "enacted": {
+          "href": "#p04729",
+          "source": "https://www.legislation.gov.uk/asp/2025/12/section/61/enacted#section-61-4",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to 61 Vulnerable parties Vulnerable parties (4)(9) in Part 5 (as part of an amendment)"
+        }
+      },
+      "index": 141,
+      "issues": [
+        "label"
+      ],
+      "key": "asp/2025/12/enacted",
+      "label": "Subsection (6)",
+      "left": "",
+      "literal": {
+        "agrees": false,
+        "kind": "prefixed",
+        "token": "6"
+      },
+      "matches": 1,
+      "quoted": true,
+      "ref": "p04729",
+      "right": "(b) does not preclude the same person from being both—",
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/12/section/61/4/enacted",
+        "id": "section-61-4"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/12/section/61/4/enacted",
+        "id": "p04729",
+        "kind": "P2",
+        "number": "9"
+      }
+    },
+    {
+      "area": "Body",
+      "attributes": {},
+      "html": {
+        "2026-12-01": {
+          "href": "#p04232",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/section/29/2026-12-01#p04273",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to 29 Scottish secure tenancies etc.: duty to consider delay to eviction Recovery of possession: duty to consider delay (3)(2) in Part 2 (as part of an amendment)"
+        },
+        "enacted": {
+          "href": "#p04232",
+          "source": "https://www.legislation.gov.uk/asp/2025/13/section/29/enacted#p04273",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to 29 Scottish secure tenancies etc.: duty to consider delay to eviction Recovery of possession: duty to consider delay (3)(2) in Part 2 (as part of an amendment)"
+        }
+      },
+      "index": 480,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/13/enacted",
+      "label": "this section",
+      "left": "The Scottish Ministers may by regulations modify ",
+      "matches": 1,
+      "quoted": true,
+      "ref": "p04232",
+      "right": " as regards the matters that may be considered by the court.",
+      "self": {
+        "encloses": false,
+        "local": "p04273",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/13/section/29/3/enacted",
+        "id": "p04273"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/13/section/29/3/enacted",
+        "id": "p04232",
+        "kind": "P2",
+        "number": "2"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Body",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/15/section/14/3/b/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/15/section/14/3/b"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/15/section/14/3/b/2026-12-01",
+          "preceding": {
+            "href": "/asp/2025/15/schedule/2/paragraph/3/3/2026-12-01",
+            "status": "same",
+            "title": "Go to Sch. 2 para. 3(3)"
+          },
+          "source": "https://www.legislation.gov.uk/asp/2025/15/section/21/2026-12-01#section-21-4-a",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 14(3)(b)"
+        },
+        "enacted": {
+          "href": "/asp/2025/15/section/14/3/b/enacted",
+          "preceding": {
+            "href": "/asp/2025/15/schedule/2/paragraph/3/3/enacted",
+            "status": "same",
+            "title": "Go to Sch. 2 para. 3(3)"
+          },
+          "source": "https://www.legislation.gov.uk/asp/2025/15/section/21/enacted#section-21-4-a",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to s. 14(3)(b)"
+        }
+      },
+      "index": 338,
+      "issues": [
+        "pair"
+      ],
+      "key": "asp/2025/15/enacted",
+      "label": "(b)",
+      "left": "“or paragraph 3(3)",
+      "literal": {
+        "agrees": true,
+        "kind": "bracketed",
+        "token": "b"
+      },
+      "matches": 1,
+      "pair": {
+        "nested": false,
+        "previous": 337
+      },
+      "preceding": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/3/3/enacted",
+        "index": 337,
+        "label": "(3)",
+        "ref": "schedule-2-paragraph-3-3"
+      },
+      "quoted": false,
+      "ref": "section-14-3-b",
+      "right": " of schedule 2”",
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/section/21/4/a/enacted",
+        "id": "section-21-4-a"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/section/14/3/b/enacted",
+        "id": "section-14-3-b",
+        "kind": "P3",
+        "number": "b"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/15/schedule/2/part/11/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/15/schedule/2/part/11"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/15/schedule/2/part/11/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/16/2026-12-01#schedule-2-paragraph-16-2",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 11"
+        },
+        "enacted": {
+          "href": "/asp/2025/15/schedule/2/part/11/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/16/enacted#schedule-2-paragraph-16-2",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 11"
+        }
+      },
+      "index": 605,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/15/enacted",
+      "label": "this Part",
+      "left": "…ng, or any part of it, may be used for a purpose other than cultivation (in ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-part-11",
+      "right": ", a “diverse purpose”).",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-part-4",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/16/2/enacted",
+        "id": "schedule-2-paragraph-16-2"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/part/11/enacted",
+        "id": "schedule-2-part-11",
+        "kind": "Part",
+        "number": "Part 11"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/15/schedule/2/part/11/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/15/schedule/2/part/11"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/15/schedule/2/part/11/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/17/2026-12-01#schedule-2-paragraph-17-1",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 11"
+        },
+        "enacted": {
+          "href": "/asp/2025/15/schedule/2/part/11/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/17/enacted#schedule-2-paragraph-17-1",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 11"
+        }
+      },
+      "index": 606,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/15/enacted",
+      "label": "this Part",
+      "left": "A small landholder may give a notice (in ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-part-11",
+      "right": ", a “notice of diversification”) to the landlord of the landholder’s small l…",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-part-4",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/17/1/enacted",
+        "id": "schedule-2-paragraph-17-1"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/part/11/enacted",
+        "id": "schedule-2-part-11",
+        "kind": "Part",
+        "number": "Part 11"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/15/schedule/2/part/11/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/15/schedule/2/part/11"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/15/schedule/2/part/11/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/17/2026-12-01#schedule-2-paragraph-17-6",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 11"
+        },
+        "enacted": {
+          "href": "/asp/2025/15/schedule/2/part/11/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/17/enacted#schedule-2-paragraph-17-6",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 11"
+        }
+      },
+      "index": 617,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/15/enacted",
+      "label": "this Part",
+      "left": "In ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-part-11",
+      "right": ", “diversification proposal” means—",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-part-4",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/17/6/enacted",
+        "id": "schedule-2-paragraph-17-6"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/part/11/enacted",
+        "id": "schedule-2-part-11",
+        "kind": "Part",
+        "number": "Part 11"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/15/schedule/2/part/11/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/15/schedule/2/part/11"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/15/schedule/2/part/11/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/26/2026-12-01#schedule-2-paragraph-26-3-a",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 11"
+        },
+        "enacted": {
+          "href": "/asp/2025/15/schedule/2/part/11/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/26/enacted#schedule-2-paragraph-26-3-a",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 11"
+        }
+      },
+      "index": 763,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/15/enacted",
+      "label": "this Part",
+      "left": "agreed to by a landlord under ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-part-11",
+      "right": ", or",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-part-4",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/26/3/a/enacted",
+        "id": "schedule-2-paragraph-26-3-a"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/part/11/enacted",
+        "id": "schedule-2-part-11",
+        "kind": "Part",
+        "number": "Part 11"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/15/schedule/2/part/11/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/15/schedule/2/part/11"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/15/schedule/2/part/11/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/27/2026-12-01#schedule-2-paragraph-27",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 11"
+        },
+        "enacted": {
+          "href": "/asp/2025/15/schedule/2/part/11/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/27/enacted#schedule-2-paragraph-27",
+          "source_ids": 2,
+          "status": "same",
+          "title": "Go to Sch. 2 Pt. 11"
+        }
+      },
+      "index": 768,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/15/enacted",
+      "label": "this Part",
+      "left": "In ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-part-11",
+      "right": "—",
+      "self": {
+        "encloses": false,
+        "local": "schedule-2-part-4",
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/27/enacted",
+        "id": "schedule-2-paragraph-27"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/part/11/enacted",
+        "id": "schedule-2-part-11",
+        "kind": "Part",
+        "number": "Part 11"
+      }
+    },
+    {
+      "addresses_agree": true,
+      "area": "Schedules",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/58/3/a/enacted",
+        "IdURI": "http://www.legislation.gov.uk/id/asp/2025/15/schedule/2/paragraph/58/3/a"
+      },
+      "html": {
+        "2026-12-01": {
+          "href": "/asp/2025/15/schedule/2/paragraph/58/3/a/2026-12-01",
+          "source": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/61/2026-12-01#schedule-2-paragraph-61-3",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 58(3)(a)"
+        },
+        "enacted": {
+          "href": "/asp/2025/15/schedule/2/paragraph/58/3/a/enacted",
+          "source": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/61/enacted#schedule-2-paragraph-61-3",
+          "source_ids": 1,
+          "status": "same",
+          "title": "Go to Sch. 2 para. 58(3)(a)"
+        }
+      },
+      "index": 1009,
+      "issues": [
+        "self"
+      ],
+      "key": "asp/2025/15/enacted",
+      "label": "this paragraph",
+      "left": "…2) does not apply if the transfer is an exempt transfer for the purposes of ",
+      "matches": 1,
+      "quoted": false,
+      "ref": "schedule-2-paragraph-58-3-a",
+      "right": " (see paragraph 62).",
+      "self": {
+        "encloses": false,
+        "local": null,
+        "nearest": false
+      },
+      "source": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/61/3/enacted",
+        "id": "schedule-2-paragraph-61-3"
+      },
+      "target": {
+        "address": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/58/3/a/enacted",
+        "id": "schedule-2-paragraph-58-3-a",
+        "kind": "P3",
+        "number": "a"
+      }
+    }
+  ],
+  "html": {
+    "counts": {
+      "2026-12-01": {
+        "focus": {
+          "empty": 2,
+          "plain": 10,
+          "same": 42
+        },
+        "pairs": {
+          "plain / plain": 3,
+          "plain / same": 1,
+          "same / empty": 2,
+          "same / same": 5
+        }
+      },
+      "enacted": {
+        "focus": {
+          "empty": 2,
+          "same": 52
+        },
+        "pairs": {
+          "plain / same": 1,
+          "same / empty": 2,
+          "same / same": 8
+        }
+      }
+    },
+    "pages": [
+      {
+        "file": "rendered/asp-2025-11-section-4-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:04:38+00:00",
+        "sha256": "423357d6214ee3bd23778f9afc3895b22ba1ad6ad61c3250195a8bf9dfdf1d9a",
+        "url": "https://www.legislation.gov.uk/asp/2025/11/section/4/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-11-section-4-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:04:33+00:00",
+        "sha256": "05602a31c22266786495f4a6113e5b4757253c816e56d7a9d4fcbac290473e64",
+        "url": "https://www.legislation.gov.uk/asp/2025/11/section/4/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-11-section-58-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:04:50+00:00",
+        "sha256": "40837201871b21009428a28eac3ff42035cef70a68472a999eb54e48a8221ef7",
+        "url": "https://www.legislation.gov.uk/asp/2025/11/section/58/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-11-section-58-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:04:44+00:00",
+        "sha256": "7109659f276044ac0f6b979c5e7286c063980a402dcb33786b149fcbe8148c86",
+        "url": "https://www.legislation.gov.uk/asp/2025/11/section/58/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-12-section-17-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:05:02+00:00",
+        "sha256": "3852903f9ea6b888620c2e79ee30e51146fb34d4944839397952329995766d68",
+        "url": "https://www.legislation.gov.uk/asp/2025/12/section/17/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-12-section-17-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:04:55+00:00",
+        "sha256": "30f8f77ad0b0f4d29a0d923a40533d150ae4580999009f5f81dae292cfaf770a",
+        "url": "https://www.legislation.gov.uk/asp/2025/12/section/17/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-12-section-61-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:05:13+00:00",
+        "sha256": "a5e286d64976bea624ef34e408ad43f09de4626e3ebfae4c68e61b66049f4089",
+        "url": "https://www.legislation.gov.uk/asp/2025/12/section/61/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-12-section-61-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:05:08+00:00",
+        "sha256": "6d7a6b52b6984f194b05cf9b5f270ae7d3464819afeda2e9202728b15e04e38c",
+        "url": "https://www.legislation.gov.uk/asp/2025/12/section/61/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-13-section-29-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:05:24+00:00",
+        "sha256": "842135806ba4e356b64ecfe33e0c1a2185e98bb50aa74d45e8127bbf5467fa56",
+        "url": "https://www.legislation.gov.uk/asp/2025/13/section/29/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-13-section-29-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:05:19+00:00",
+        "sha256": "5ae13335408076be60e5210a3a7259fcfe099a2ea7e65ab2e4acc79d64acb42a",
+        "url": "https://www.legislation.gov.uk/asp/2025/13/section/29/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-15-schedule-2-paragraph-16-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:05:35+00:00",
+        "sha256": "3142b7819cfbe7be48842765a4617d84de8db94b16bba365db87271c2b103efa",
+        "url": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/16/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-15-schedule-2-paragraph-16-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:05:30+00:00",
+        "sha256": "9f62402ad5f428b1b4ea8a09059f9ec50f7993eb314324d4a5f07996e8c1ecce",
+        "url": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/16/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-15-schedule-2-paragraph-17-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:05:46+00:00",
+        "sha256": "aea0d7cd0d47867964a6e4d8c709b14cac76012f6307382ae1a5ae6cef76dc72",
+        "url": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/17/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-15-schedule-2-paragraph-17-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:05:41+00:00",
+        "sha256": "252a0530749872ce60be4a29f2b156a64fd553488eebbf49d16e5ff3cb21aa4e",
+        "url": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/17/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-15-schedule-2-paragraph-26-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:05:58+00:00",
+        "sha256": "4c6e2c1730aac79ebf1b24398d131c66074e8f99b82faf313ce52f08eb763ae9",
+        "url": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/26/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-15-schedule-2-paragraph-26-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:05:52+00:00",
+        "sha256": "7a0e8285915b739133c0029781185ac8f05b6fff9678deef3d1494d5ce2426eb",
+        "url": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/26/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-15-schedule-2-paragraph-27-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:06:09+00:00",
+        "sha256": "a80190d28b9cfadfcd7c8c00cc1982ac9bc1aeba760db4a50122138ea80bf91d",
+        "url": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/27/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-15-schedule-2-paragraph-27-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:06:03+00:00",
+        "sha256": "73846842ed970fdc9e26fdf5cdc674befbafe0672870925ca417b3d3a3d94028",
+        "url": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/27/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-15-schedule-2-paragraph-61-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:06:20+00:00",
+        "sha256": "5ecf33b1d3ede3984c6fed0cde22a2f519479cbaf3db644329d08359922ec42c",
+        "url": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/61/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-15-schedule-2-paragraph-61-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:06:15+00:00",
+        "sha256": "ee12e19906a36f8f8bf105984f2aef94db25e39751c00bd9c9076a8f0ad7c574",
+        "url": "https://www.legislation.gov.uk/asp/2025/15/schedule/2/paragraph/61/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-15-section-21-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:06:31+00:00",
+        "sha256": "e57ed25500f130abd0c1a24e43b7360060f2a572e49c1133e03838fec1f75d56",
+        "url": "https://www.legislation.gov.uk/asp/2025/15/section/21/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-15-section-21-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:06:26+00:00",
+        "sha256": "7f720ae96efdbd48fac84ccf6502cbd82c9ac59f38a2b72c6381adabbc3367e6",
+        "url": "https://www.legislation.gov.uk/asp/2025/15/section/21/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-2-section-8-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:06:42+00:00",
+        "sha256": "85c4855b4ea3e48f5199a2ae5ca88cee94e55a9cbdf89fe4f8f1625e2c08a6bb",
+        "url": "https://www.legislation.gov.uk/asp/2025/2/section/8/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-2-section-8-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:06:37+00:00",
+        "sha256": "47ee83686cf0702061d45eee3c9b6d57fa581521c3d61fb5e22ab9b2573259bd",
+        "url": "https://www.legislation.gov.uk/asp/2025/2/section/8/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-4-section-3-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:06:54+00:00",
+        "sha256": "26961d5488a95bc12769d731e67791d0038f79804bec39f22d4b912e413eb991",
+        "url": "https://www.legislation.gov.uk/asp/2025/4/section/3/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-4-section-3-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:06:48+00:00",
+        "sha256": "55647f1481c9ad9d7b41ff45d1225d31c7cf9f9395f2667027844a6545fbe361",
+        "url": "https://www.legislation.gov.uk/asp/2025/4/section/3/enacted"
+      },
+      {
+        "file": "editions/section-4-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T03:39:10+00:00",
+        "sha256": "690e092c80140524a86786fd76b12b10ab1a9f47511ece07a00b2856c034e13b",
+        "url": "https://www.legislation.gov.uk/asp/2025/4/section/4/2026-12-01"
+      },
+      {
+        "file": "editions/section-4-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T03:38:49+00:00",
+        "sha256": "b29fd00d394c1a5c125e730f4bbde93a177f9228fb2aecf13e699704782afd71",
+        "url": "https://www.legislation.gov.uk/asp/2025/4/section/4/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-4-section-48-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:07:06+00:00",
+        "sha256": "b327c314fd1595ead71cecf0355c425c4d5cc47f93695e31995b0b6afc7840ff",
+        "url": "https://www.legislation.gov.uk/asp/2025/4/section/48/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-4-section-48-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:07:00+00:00",
+        "sha256": "7e8b102d8e21db0bf8a67261d01e440096f6278334af2e9b9cfd27c11e73f92d",
+        "url": "https://www.legislation.gov.uk/asp/2025/4/section/48/enacted"
+      },
+      {
+        "file": "editions/section-5-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T03:39:21+00:00",
+        "sha256": "0c0d4f2eadadf61a715d16b6b9269241230d81791bfa309420e54ecc19d80ba2",
+        "url": "https://www.legislation.gov.uk/asp/2025/4/section/5/2026-12-01"
+      },
+      {
+        "file": "editions/section-5-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T03:39:00+00:00",
+        "sha256": "ac01c2cb46de666d7124b72e73a70870b53d2909972630c380aa2bf8dc3877b1",
+        "url": "https://www.legislation.gov.uk/asp/2025/4/section/5/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-4-section-58-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:07:17+00:00",
+        "sha256": "190c15babb9faa017f1726dc8e3cc7c186a8241b1b54ee84f3fee5271ae9c31a",
+        "url": "https://www.legislation.gov.uk/asp/2025/4/section/58/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-4-section-58-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:07:11+00:00",
+        "sha256": "8a69b88b7a3554b9482547f25c23d085a0af8e28dc922155bbdedb7cd8b24c03",
+        "url": "https://www.legislation.gov.uk/asp/2025/4/section/58/enacted"
+      },
+      {
+        "file": "rendered/asp-2025-8-section-28-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:07:28+00:00",
+        "sha256": "5eead2106f592e917f60d5ee85081a9fc54b587a0fba51a39857beb7324fd094",
+        "url": "https://www.legislation.gov.uk/asp/2025/8/section/28/2026-12-01"
+      },
+      {
+        "file": "rendered/asp-2025-8-section-28-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:07:22+00:00",
+        "sha256": "2c43dcc755ed28e4f388458d1658eb63f280ebbc6436fcd34ec56c78a164b43f",
+        "url": "https://www.legislation.gov.uk/asp/2025/8/section/28/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-21-schedule-2-paragraph-17-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:07:40+00:00",
+        "sha256": "d4d7cf768b6ce8065c283bd0e4573999861759e42827c8df4226787cb77d090a",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-21-schedule-2-paragraph-17-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:07:34+00:00",
+        "sha256": "05a5d3ff136f484946a2a2b35cd0718b27a5dbc183770c4b83af07893c7d76d7",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/2/paragraph/17/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-21-schedule-9-paragraph-7-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:07:51+00:00",
+        "sha256": "20fd567e6e8adcde9f64f71d7e7031993af8816e6b4024e7ad7d9144f08cba1b",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/9/paragraph/7/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-21-schedule-9-paragraph-7-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:07:45+00:00",
+        "sha256": "0c881fc4cc9945b567bb18a0fb2a9e8ba4c30e3a638fb5e50f1af566a41f23ae",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/21/schedule/9/paragraph/7/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-21-section-32-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:08:03+00:00",
+        "sha256": "811b741e70690416dbf1eb9c76778a2547c519719ed0fa6494783ad71f49ffc4",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/21/section/32/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-21-section-32-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:07:57+00:00",
+        "sha256": "5770abb2bd56e5ca1bb78572cb9ea526c8003f264e7af7a8f8187aac3ee0a952",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/21/section/32/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-21-section-46-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:08:15+00:00",
+        "sha256": "9ab0997d99a34ba89bc2c33605f9f8337db6c8d26244244db60375567b09fafe",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/21/section/46/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-21-section-46-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:08:08+00:00",
+        "sha256": "3aa3a6e2cb73875213fe8110cf54a63da2f0033efc5f7ee5a37716d38a38a63b",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/21/section/46/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-26-schedule-6-paragraph-2-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:08:30+00:00",
+        "sha256": "ad298e6bf0731657d31186421aa11282bb36c4d61849979e44275a682dbe95ef",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/schedule/6/paragraph/2/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-26-schedule-6-paragraph-2-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:08:21+00:00",
+        "sha256": "5b79439e3dd6d82675f55da85c197e552f19b1d64b733e5b54733683f2e0cf03",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/schedule/6/paragraph/2/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-36-section-64-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:08:43+00:00",
+        "sha256": "4689e2a9d4c22a5cf913226b5c66f0cce1c3a55f2bcac61b59d130ec805b3ca9",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/36/section/64/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-36-section-64-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:08:37+00:00",
+        "sha256": "b17ac19097ac476850721213741de70ba53bf1a07feeb215868c85ca421a42fe",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/36/section/64/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-10-paragraph-13-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:09:02+00:00",
+        "sha256": "c8f664c89e35ef98d42b728581f62623fa347a88ed225731d6029a59b5ccc7b4",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/paragraph/13/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-10-paragraph-13-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:08:50+00:00",
+        "sha256": "59c03151c96f5a74e6e4ebd0846d17f3b0e06151a320263570cfa6c43e70fdd0",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/paragraph/13/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-1-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:09:16+00:00",
+        "sha256": "6138454ec90dc6fb5e3df893ef6b09c3840c70959bac883f5cd444e1eca6e652",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/1/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-1-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:09:10+00:00",
+        "sha256": "ff7584426afe31624678c3de961c58a0b42336605a88c4d3c2626cf1efab27d0",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/1/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-10-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:09:27+00:00",
+        "sha256": "f8e72494fca69c430b9756061cea76bc0c7aa02490b88860f3163e9ee933e81a",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/10/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-10-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:09:22+00:00",
+        "sha256": "faaca638f059ce07178aca64929805a2cf45158154648a2bb8dfb515642243a4",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/10/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-19-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:09:39+00:00",
+        "sha256": "bfbbd9065d2e1d6c462a536be9add637be23c50b3b3e5d34ef07bdd69d1cfc75",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/19/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-19-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:09:33+00:00",
+        "sha256": "806e6ba4e5eb783db9900bc42e8566573ea3dd24ae4320e36f05f820533640ef",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/19/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-20-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:09:50+00:00",
+        "sha256": "a53a6de324cfd4b323db82178d74a3ac72939943ee0cecdf3bfd2397698afc5a",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/20/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-20-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:09:45+00:00",
+        "sha256": "55a9a58fca4e2beed7766a64a9cb5c79f106e63d88717d7112ba2edffb4af210",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/20/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-21-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:10:02+00:00",
+        "sha256": "cbae272b8202db0b1df43969f2de34d00c602db6bd502c0c03466ebf1341a048",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/21/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-21-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:09:56+00:00",
+        "sha256": "3fc4cda15aa0007539d1f81821b5a8470e15d30f47efb82ad33d47b5a47388ce",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/21/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-6-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:10:14+00:00",
+        "sha256": "7f8bccae5cadfc9bf2de2759e98777959e40fea4fdf525e25b14b2c7c1ee59e2",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/6/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-6-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:10:08+00:00",
+        "sha256": "c5efae3d463d756b1c392ac3c9d418391cfbb42279a3af76ae5a6fbfcb51e87f",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/6/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-9-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:10:25+00:00",
+        "sha256": "b8e48a2c2486d898588524b4c87b9d723d971ad668af371330178ccc9e8adf1b",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/9/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-schedule-2-paragraph-9-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:10:19+00:00",
+        "sha256": "76aeaf4e7aadc2af7dc6c65341ab997d56f443e4d8e39f4db5f68f4c4f2dbc3f",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/2/paragraph/9/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-section-12-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:10:36+00:00",
+        "sha256": "cab1038febd97fb2e5a8848f0c3f80db313a1d415b40e5b8aaade7e4539edc5e",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/12/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-section-12-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:10:31+00:00",
+        "sha256": "62dc239d7ddcb98401e4ad9db0663df8e7a70ffa86828e459e2e2106a372e698",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/12/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-section-27-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:10:48+00:00",
+        "sha256": "235b98c734cadd9dca4b0e7a0a4e257948b12ab706ea9a5ada28cda0e0e6fd72",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-section-27-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:10:42+00:00",
+        "sha256": "03ebd86bcd61ad9a242573fd5736814b0d338a2ef3870f0e5eca6da9b1711d54",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/enacted"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-section-38-2026-12-01.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:10:58+00:00",
+        "sha256": "8e07727cb3565fc963a4640ce615b65fbf4e8923ba060cf4dc6ca9e4bf7c8c6c",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/38/2026-12-01"
+      },
+      {
+        "file": "rendered/ukpga-2025-8-section-38-enacted.html.gz",
+        "http": 200,
+        "observed": "2026-12-13T04:10:53+00:00",
+        "sha256": "0e3395b3199c26648b76f4ac060c1f00260f230d767b6a5dfa29ca5c25d01a2b",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/38/enacted"
+      }
+    ],
+    "scottish_links": [
+      {
+        "edition": "enacted",
+        "href": "#section-3-2",
+        "label": "subsection (2)",
+        "section": "3",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/3/enacted#section-3-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 3(2)"
+      },
+      {
+        "edition": "2026-12-01",
+        "href": "#section-3-2",
+        "label": "subsection (2)",
+        "section": "3",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/3/2026-12-01#section-3-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 3(2)"
+      },
+      {
+        "edition": "enacted",
+        "href": "#section-3-2-b",
+        "label": "(b)",
+        "section": "3",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/3/enacted#section-3-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 3(2)(b)"
+      },
+      {
+        "edition": "2026-12-01",
+        "href": "#section-3-2-b",
+        "label": "(b)",
+        "section": "3",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/3/2026-12-01#section-3-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 3(2)(b)"
+      },
+      {
+        "edition": "enacted",
+        "href": "#section-3-2-b-ii",
+        "label": "(ii)",
+        "section": "3",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/3/enacted#section-3-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 3(2)(b)(ii)"
+      },
+      {
+        "edition": "2026-12-01",
+        "href": "#section-3-2-b-ii",
+        "label": "(ii)",
+        "section": "3",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/3/2026-12-01#section-3-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 3(2)(b)(ii)"
+      },
+      {
+        "edition": "enacted",
+        "href": "#section-4-2",
+        "label": "subsection (2)",
+        "section": "4",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/4/enacted#section-4-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 4(2)"
+      },
+      {
+        "edition": "2026-12-01",
+        "href": "#section-4-2",
+        "label": "subsection (2)",
+        "section": "4",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/4/2026-12-01#section-4-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 4(2)"
+      },
+      {
+        "edition": "enacted",
+        "href": "#section-4-2-b",
+        "label": "(b)",
+        "section": "4",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/4/enacted#section-4-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 4(2)(b)"
+      },
+      {
+        "edition": "2026-12-01",
+        "href": "#section-4-2-b",
+        "label": "(b)",
+        "section": "4",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/4/2026-12-01#section-4-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 4(2)(b)"
+      },
+      {
+        "edition": "enacted",
+        "href": "#section-4-2-b-iv",
+        "label": "(iii)",
+        "section": "4",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/4/enacted#section-4-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 4(2)(b)(iv)"
+      },
+      {
+        "edition": "2026-12-01",
+        "href": "#section-4-2-b-iv",
+        "label": "(iii)",
+        "section": "4",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/4/2026-12-01#section-4-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 4(2)(b)(iv)"
+      },
+      {
+        "edition": "enacted",
+        "href": "#section-4-2-b-iv",
+        "label": "(iv)",
+        "section": "4",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/4/enacted#section-4-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 4(2)(b)(iv)"
+      },
+      {
+        "edition": "2026-12-01",
+        "href": "#section-4-2-b-iv",
+        "label": "(iv)",
+        "section": "4",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/4/2026-12-01#section-4-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 4(2)(b)(iv)"
+      },
+      {
+        "edition": "enacted",
+        "href": "#section-5-2",
+        "label": "subsection (2)",
+        "section": "5",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/5/enacted#section-5-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 5(2)"
+      },
+      {
+        "edition": "2026-12-01",
+        "href": "#section-5-2",
+        "label": "subsection (2)",
+        "section": "5",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/5/2026-12-01#section-5-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 5(2)"
+      },
+      {
+        "edition": "enacted",
+        "href": "#section-5-2-b",
+        "label": "(b)",
+        "section": "5",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/5/enacted#section-5-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 5(2)(b)"
+      },
+      {
+        "edition": "2026-12-01",
+        "href": "#section-5-2-b",
+        "label": "(b)",
+        "section": "5",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/5/2026-12-01#section-5-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 5(2)(b)"
+      },
+      {
+        "edition": "enacted",
+        "href": "#section-5-2-b-i",
+        "label": "(ii)",
+        "section": "5",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/5/enacted#section-5-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 5(2)(b)(i)"
+      },
+      {
+        "edition": "2026-12-01",
+        "href": "#section-5-2-b-i",
+        "label": "(ii)",
+        "section": "5",
+        "source": "https://www.legislation.gov.uk/asp/2025/4/section/5/2026-12-01#section-5-2-c-i",
+        "source_ids": 1,
+        "status": "same",
+        "title": "Go to s. 5(2)(b)(i)"
+      }
+    ]
+  },
+  "ledger_sha256": "c6c29265d24e8b27b82dd92e7587ecf46201cd0f684d896bfc8ef66a6bf32cd5",
+  "rent": {
+    "formula": "c in subsection (6), for “R is the rent that would have been due for the first rent period of the tenancy under the terms that are of no effect by virtue of subsection (3)” there were substituted “R is the rent due for the rent period before the first rent period provided for by subsection (5)(a)”.",
+    "instruction": "b in subsection (5), for paragraph (a) (and the “and” following it) there were substituted— a for successive rent periods of one month beginning— i if the commencement date is a date on which a rent period would, but for subsection (3), have begun, with the commencement date, or ii otherwise, with the day after the last day of the rent period within which the commencement date falls, and ;",
+    "key": "ukpga/2025/26/enacted",
+    "original": "a for successive rent periods of one month beginning with the first day of the tenancy, and",
+    "provision": "schedule-6-paragraph-2-c",
+    "reference": [
+      [
+        "(5)",
+        "p00779"
+      ],
+      [
+        "(a)",
+        "p24020"
+      ]
+    ]
+  },
+  "scope": {
+    "acts": 62,
+    "documents_with_flags": 11,
+    "documents_with_links": 44,
+    "provisions_with_flags": 34,
+    "texts": 67
+  },
+  "seals": {
+    "bills/manifest.json": "d77ddbad595f6fee7a4c2bd982948f25cf2bf7fbf96f7b436127b23a1592708c",
+    "editions/manifest.json": "9ab26e670fc31be157ba0ef9b5357d5b2b18a9ef54e5d4c334cf196e8c183aa3",
+    "evidence/manifest.json": "7ef6dfcc0d19727e6b8590c769b278efcd9b557dc0edeb223cf0b0c57faafbc6",
+    "follow-up.md": "12a798ea45f69667f2f044790084b9d4663ce6f1f98b03c24f29e388a9ca128c",
+    "protocol.md": "49f3a6ea345270790543b85665ae6948440b54ff0d29216783b1470b1783587d",
+    "registers/manifest.json": "cc4d9298d30aa22163210dd139fac6a9e58940bb4bb578d4ec4284b5f5520abb",
+    "rendered/manifest.json": "f6e05451cbdeaad72dedea14471bebf799b95d24943bc07ef0c437ada049d004"
+  },
+  "targets": {
+    "Chapter": 187,
+    "ListItem": 63,
+    "P1": 6673,
+    "P2": 8782,
+    "P3": 2615,
+    "P4": 278,
+    "P5": 2,
+    "Part": 360,
+    "Schedule": 582
+  },
+  "unchecked_patterns": {
+    "schedule": 1,
+    "that chapter": 1,
+    "that paragraph": 6,
+    "that schedule": 3,
+    "that section": 11,
+    "that subsection": 13,
+    "the schedule": 7,
+    "this": 1,
+    "unnumbered list target": 63
+  }
+}

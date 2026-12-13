@@ -1,0 +1,193 @@
+{
+  "question": "Which return provisions reach an English prison handover on 27 June 2022 followed by actual UK removal on 28 June?",
+  "reviewed": "2026-12-13",
+  "status": "Hypothetical construction exercise. No adjudicated outcome identified.",
+  "facts": {
+    "removed_from_prison": "2022-06-27",
+    "removed_from_uk": "2022-06-28",
+    "commencement": "2022-06-28",
+    "return": "After the original counterfactual sentence expiry date, applying the law at commencement for comparison.",
+    "assumptions": [
+      "One adult serving one ordinary determinate sentence in England under CJA 2003 s 244. No special release regime, Schedule 20B case, Board notice, referral, direction, recall or overlapping sentence.",
+      "Valid s 260 prison handover which would also meet the amended eligibility conditions. UK removal under a power in s 260(4)(a) before the requisite custodial period was served.",
+      "Overnight detention under immigration powers alone outside prison. No part of any day from 28 June up to but excluding the return day spent in prison or detained under the sentence. No contrary direction under s 260(4A)."
+    ]
+  },
+  "readings": {
+    "uk_departure": {
+      "saving_applies": false,
+      "new_s261_date_met": false,
+      "premise": "The geographical words identify the event and s 260 identifies the scheme. The earlier act can take effect under the re-enacted power and neither a protected right nor contrary intention displaces the new s 260 rules.",
+      "outcome": "A possible continuing liability on return under s 260(4)(b). Whole days away are excluded by s 260(4A)(a) for Chapter 6, including the s 244 calculation. No Schedule 19B modifications via s 261.",
+      "strongest_objection": "The only removal directly authorised by s 260 was the earlier handover. An unexpected loss of the former expiry cap, contrary to prison guidance, calls for clear evidence that the changes reach that handover.",
+      "sources": ["saving", "power_before", "power_after", "return_after", "schedule", "release", "continuity", "act_notes", "fairness"]
+    },
+    "prison_handover": {
+      "saving_applies": true,
+      "new_s261_date_met": false,
+      "premise": "Read the saving as identifying the single removal process initiated under s 260 for the purpose of UK departure. The pre-commencement handover fixes its date.",
+      "outcome": "Section 47 and Schedule 8 are disapplied for this removal. Old s 261(1) is satisfied upon departure. No liability under s 261(2) on the stipulated late return.",
+      "strongest_objection": "This treats the express words about removal from the UK as descriptive of purpose. Both versions of s 261 and new s 260(4B) distinguish the two acts. Giving the saving its geographical meaning need not leave a void.",
+      "sources": ["saving", "saving_note", "power_before", "return_before", "return_after", "change", "guidance_2022", "guidance_2026", "stellato", "noone"]
+    }
+  },
+  "limits": [
+    "Failure of both date conditions proves neither that the earlier expiry cap survives nor that detention is authorised. The reach of amended s 260 and any acquired protection must be decided separately.",
+    "A failed departure, a fresh handover, any day of sentence detention, a direction to count time or a different release provision needs separate analysis. In particular s 260(4B) refers directly to Schedule 19B paragraph 8 for a lapsed Board reference.",
+    "No conclusion on power of arrest, immigration detention, later amendments, individual sentence dates, reliance on guidance, or compatibility with Convention rights."
+  ],
+  "capture_manifests": {
+    "local": "evidence/manifest.json",
+    "shared": "../substitution/evidence/manifest.json"
+  },
+  "locator_convention": "The first element of capture selects a manifest. The second is its record key. Its URL is the official source and its SHA-256 covers the decompressed bytes. XML anchors are CLML id attributes. PDF page numbers count from the first physical page.",
+  "sources": {
+    "authority": {
+      "capture": ["shared", "change.pdf"],
+      "pin": "Nationality and Borders Act 2022 s 84(1), PDF p 92",
+      "point": "Authority for transitional or saving regulations."
+    },
+    "appointment": {
+      "capture": ["shared", "power.xml"],
+      "anchors": ["section-87-1", "section-87-2"],
+      "pin": "Nationality and Borders Act 2022 s 87(1)–(2)"
+    },
+    "extent": {
+      "capture": ["shared", "extent.xml"],
+      "anchors": ["section-86-2"],
+      "pin": "Nationality and Borders Act 2022 s 86(2). Amendments follow the extent of the affected provision."
+    },
+    "saving": {
+      "capture": ["shared", "start.xml"],
+      "anchors": ["regulation-1-2", "regulation-1-4", "regulation-2", "regulation-3", "schedule-1-paragraph-24", "schedule-2-paragraph-9"],
+      "pin": "SI 2022/590 regs 1(2), (4), 2–3, Sch 1 para 24, Sch 2 para 9. Both paragraphs extend only to England and Wales."
+    },
+    "saving_note": {
+      "capture": ["shared", "start.pdf"],
+      "pin": "SI 2022/590, operative text pp 1, 3, 5 and explanatory note p 6, final paragraph",
+      "point": "The non-operative summary says the previous s 261 continues for the saved group but omits the geographical wording of paragraph 9."
+    },
+    "change": {
+      "capture": ["shared", "change.xml"],
+      "anchors": ["section-47-3", "section-47-5", "section-47-6", "section-47-7", "section-47-9", "section-47-11"],
+      "pin": "Nationality and Borders Act 2022 s 47(3), (5)–(7), (9), (11). Independent amendments to ss 260 and 261."
+    },
+    "power_before": {
+      "capture": ["shared", "before.xml"],
+      "anchors": ["section-260-1", "section-260-2", "section-260-4-a", "section-260-4-b", "section-260-5", "section-260-8", "section-260-9"],
+      "pin": "CJA 2003 s 260, 27 June 2022. Subsection (4)(a) distinguishes handover from immigration powers. Subsections (4)(b) and (5) concern someone remaining in the UK."
+    },
+    "power_after": {
+      "capture": ["shared", "after.xml"],
+      "anchors": ["section-260-1", "section-260-2", "section-260-4", "section-260-4A", "section-260-4B"],
+      "pin": "CJA 2003 s 260, 28 June 2022. Return liability in (4)(b), day exclusion in (4A)(a), special Board rule in (4B)."
+    },
+    "return_before": {
+      "capture": ["local", "old.xml"],
+      "anchors": ["section-261", "section-261-1", "section-261-2", "section-261-3", "section-261-4", "section-261-5-b", "section-261-6"],
+      "definitions_xpath": "//*[@id='section-261-6']/following-sibling::*[1][local-name()='UnorderedList']",
+      "pin": "CJA 2003 s 261, 27 June 2022. Entry before original expiry, earlier-of cap, modified release duty and defined balance. The s 49 Prison Act 1952 deeming in (3) depends on (2)."
+    },
+    "return_after": {
+      "capture": ["local", "new.xml"],
+      "anchors": ["section-261", "section-261-a", "section-261-b", "section-261-c"],
+      "pin": "CJA 2003 s 261, 28 June 2022. Date condition on prison removal, subsequent UK removal and return, then Chapter 6 modifications."
+    },
+    "schedule": {
+      "capture": ["local", "schedule.xml"],
+      "anchors": ["schedule-8"],
+      "pin": "Nationality and Borders Act 2022 Sch 8 inserting CJA Sch 19B paras 1–3, 4–6, 7–9 and 10–12",
+      "point": "The four groups address referral timing, prior release directions, lapsed referrals and recalls. None supplies the general exclusion of whole days."
+    },
+    "prisoner": {
+      "capture": ["local", "prisoner.xml"],
+      "anchors": ["section-237-1-a", "section-237-1-b", "section-237-2"],
+      "pin": "CJA 2003 s 237(1)–(2). The assumed term is imprisonment within (1)(a). The wider place-of-detention language in (2) refers to (1)(b)."
+    },
+    "liable": {
+      "capture": ["local", "liable.xml"],
+      "anchors": ["section-259"],
+      "pin": "CJA 2003 s 259(a)–(e). Liability to removal is distinct from actual UK removal."
+    },
+    "terms": {
+      "capture": ["local", "terms.xml"],
+      "anchors": ["section-268-1", "section-268-1A-d"],
+      "pin": "CJA 2003 s 268(1), (1A)(d) directs the reader to ss 237 and 244 for the stipulated case."
+    },
+    "release": {
+      "capture": ["local", "release.xml"],
+      "anchors": ["section-244-1", "section-244-1ZA", "section-244-1A", "section-244-3-a", "section-244-4"],
+      "pin": "CJA 2003 s 244, 28 June 2022. Ordinary duty to release on licence after half of this one sentence, subject to exclusions."
+    },
+    "centre": {
+      "capture": ["local", "centre.xml"],
+      "anchors": ["section-147"],
+      "pin": "Immigration and Asylum Act 1999 s 147, definition of removal centre",
+      "point": "A removal centre excludes a prison or part of one for Part VIII of that Act. The basis of detention under the CJA remains a separate question."
+    },
+    "continuity": {
+      "capture": ["local", "interpretation.xml"],
+      "anchors": ["section-4-a", "section-16-1", "section-17-1", "section-17-2-a", "section-17-2-b", "section-20-2", "section-23-1", "section-23-2"],
+      "pin": "Interpretation Act 1978 ss 4(a), 16(1), 17, 20(2), 23(1)–(2)",
+      "point": "Previous operation, accrued rights and qualifying acts under re-enacted powers have distinct tests. Section 16(1)(d) concerns offences against the repealed provision and (e) depends on a protected interest. Reference rules in ss 17(2)(a) and 20(2) do not change historical dates."
+    },
+    "parallel": {
+      "capture": ["shared", "parallel.xml"],
+      "anchors": ["section-130-2", "section-130-3", "section-130-4", "section-130-5", "section-130-7"],
+      "pin": "Police, Crime, Sentencing and Courts Act 2022 s 130(2)–(5), (7)",
+      "point": "This separate amendment addresses s 244ZA, including references in former ss 260(5) and 261(5)(b). The example excludes that regime. The saving specifically disapplies s 47 and Sch 8 of the Nationality and Borders Act."
+    },
+    "parallel_start": {
+      "capture": ["shared", "parallel-start.xml"],
+      "anchors": ["section-208-5-m"],
+      "pin": "Police, Crime, Sentencing and Courts Act 2022 s 208(5)(m), commencement of s 130"
+    },
+    "act_notes": {
+      "capture": ["local", "notes.pdf"],
+      "pin": "Nationality and Borders Act 2022 explanatory notes, paras 483–485, 487, 489, PDF p 62, printed p 59",
+      "point": "The notes distinguish the counting rule and modifications without deciding this transition. Paragraph 489 says Schedule 6. The enacted s 47(11) and SI Sch 1 para 24 specify Schedule 8."
+    },
+    "guidance_2022": {
+      "url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20220704032646id_/https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1083184/psi-04-2013-early-removal-scheme-release-foreign-national-prisoners.pdf",
+      "sha256": "55c53e3f485abe322cdfc7a37ec80732eb41994ceaadfac93b4d1c867aae0318",
+      "pin": "HMPPS PSI 04/2013, fifth revision, cover dated 15 June 2022. UK Government Web Archive capture 4 July 2022. Paras 6.5–6.7, 7.1, Annex J question on return to custody, PDF pp 22–24 and 41–42, printed pp 20–22 and 37–38.",
+      "point": "Overnight transfer possible. Paragraph 7.1 uses both dates. Annex J uses prison departure. No evidence of a specific transfer."
+    },
+    "guidance_2026": {
+      "url": "https://assets.publishing.service.gov.uk/media/69c6b3c543217762153609fa/psi_04-2013_Revised_March_2026_Early_Removal_Scheme_clean_version_-_FINAL.pdf",
+      "sha256": "ac643d6edebe8fa7e112ec1260abfe7f1dc88c28ddb42e5c75914b4b1e485e27",
+      "pin": "HMPPS PSI 04/2013, eighth revision, March 2026. Paras 2.26–2.28, 2.88, 2.98, PDF pp 13, 23, 25.",
+      "point": "Both groups use the prison date. Paragraph 2.98 starts the balance on the following day. Former s 261(6) refers to UK departure. This hypothetical puts those dates on the same day, so it cannot distinguish those start dates."
+    },
+    "maguire": {
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1999/1060.html",
+      "pin": "Chief Adjudication Officer v Maguire [1999] EWCA Civ 1060, Simon Brown LJ, paragraph beginning ‘What to my mind all these cases establish’",
+      "point": "A contingent statutory entitlement may survive where substantive conditions are satisfied and later claim steps remain. The UK's actual removal of the person is a substantive event in former s 261(1)."
+    },
+    "fairness": {
+      "url": "https://publications.parliament.uk/pa/ld200203/ldjudgmt/jd030710/will-7.htm",
+      "pin": "Wilson v First County Trust Ltd (No 2) [2003] UKHL 40, Lord Rodger [192]–[201]",
+      "point": "Distinguishes prospective change from retroactivity and considers unfair impairment of vested rights."
+    },
+    "stellato": {
+      "url": "https://publications.parliament.uk/pa/ld200607/ldjudgmt/jd070314/stella-2.htm",
+      "pin": "R (Stellato) v Secretary of State for the Home Department [2007] UKHL 5, Lord Brown [32]–[33]",
+      "point": "An express preservation of a prior licence rule protected a defined group from a new disadvantage."
+    },
+    "noone": {
+      "url": "https://supremecourt.uk/uploads/uksc_2009_0090_judgment_34330d57ef.pdf#page=21",
+      "pin": "R (Noone) v Governor of HMP Drake Hall [2010] UKSC 30, Lord Brown [47]–[48] and Lord Mance [60]",
+      "point": "Anomalous results mattered in interpreting different sentencing transitions. Here ordinary s 260 and s 244 provide a possible route, so a gap cannot simply be assumed."
+    },
+    "morgan": {
+      "url": "https://supremecourt.uk/uploads/uksc_2022_0056_judgment_09153a978e.pdf#page=37",
+      "pin": "Morgan v Ministry of Justice (Northern Ireland) [2023] UKSC 14, [105]–[114]",
+      "point": "A change to release conditions there left sentence length intact. It does not settle whether excluding whole days in this different scheme would alter a penalty for Article 7 purposes."
+    }
+  },
+  "search": {
+    "method": "Targeted searches of publicly indexed judgments and official material, including BAILII, UK Parliament, UK Supreme Court, Find Case Law and GOV.UK. No exhaustive database search or citator review.",
+    "terms": ["early removal scheme", "28 June 2022", "section 260(4A)", "section 261", "2022/590", "Interpretation Act 1978", "acquired right", "prisoner transitional release"],
+    "limit": "The cited decisions supply analogies only. A judgment on these dates or a further saving could change this assessment."
+  }
+}

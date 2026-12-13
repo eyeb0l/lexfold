@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, contents %}
+{% block main %}
+{{ intro(title, 'What would change if Parliament adopted these words? Start with a case. Each study sets out its assumptions and the precise claims it can prove.', [('drafts','Drafts')]) }}
+<div class="reading-grid">
+  {{ contents(outline, [('proof-library.html','See all proofs'),('drafts.html','Compare the clauses'),('downloads.html','Get the research files')], 'Choose a rule') }}
+  <div class="workbook proof-book">
+    {% for s in records %}
+    <section class="tool-section" id="{{ s.draft }}">
+      <div class="identity">{{ s.draft }} <span>{{ s.label }}</span></div>
+      <h2>{{ s.question }}</h2>
+      <p>{{ s.finding }}</p>
+      <div class="proof-scope"><strong>What we assume</strong> {{ s.limits }}</div>
+      <p class="model-note">{{ s.model_limit }} <a href="{{ s.draft }}.html#reassessment">Read the second reading</a></p>
+      <h3 class="section-label">Worked cases</h3>
+      <div class="casebook">
+      {% for case in s.examples %}
+        <details id="{{ case.anchor }}"{% if loop.first %} open{% endif %}>
+          <summary>{{ case.label }}</summary>
+          <p>{{ case.facts }}</p>
+          <p><strong>{{ case.result }}</strong>{% if case.result[-1] not in '.!?' %}.{% endif %} {{ case.reason }}</p>
+          {% if case.link is defined %}<a href="{{ case.link }}" class="more">Change the figures {{ icon('east',15) }}</a>{% endif %}
+        </details>
+      {% endfor %}
+      </div>
+      <details class="claim-list">
+        <summary>{{ s.claims|length }} propositions checked in Lean</summary>
+        <p class="small">The line numbers refer to <a download href="downloads/{{ s.source }}">{{ s.source }}</a>. Each statement depends on the definitions in that file.</p>
+        <ol class="proof-list">
+        {% for c in s.claims %}
+          <li id="{{ c.anchor }}"><p>{{ c.statement }}</p>
+          <code>{{ c.formal }}</code>
+          <small><a href="#{{ c.anchor }}">{{ c.name }}</a> · Line {{ c.line }}</small></li>
+        {% endfor %}
+        </ol>
+        <a href="downloads/{{ s.chapter }}.json" class="more" download>Get the results {{ icon('download',17) }}</a>
+      </details>
+      <div class="actions">
+        {% if s.experiment %}<a class="more" href="{{ s.experiment }}">Try the comparison {{ icon('east',16) }}</a>{% endif %}
+        <a class="more" href="{{ s.draft }}.html">Read the draft {{ icon('east',16) }}</a>
+        <a class="more" href="{{ s.chapter }}.html">Read the study {{ icon('east',16) }}</a>
+      </div>
+    </section>
+    {% endfor %}
+    <section class="tool-section explainer" id="checking">
+      <h2>What does a proof establish?</h2>
+      <p>The {{ n_cases }} examples ask what happens to particular people or files. The {{ n_claims }} formal propositions say what must follow from the definitions, sometimes for every possible input. Several concern nearby questions, such as the surcharge table or the effect of missing evidence.</p>
+      <p>For example, a proof can establish which amounts reach a threshold under two proposed readings. Choosing the right amount to put into the calculation requires reading the statute, any relevant decision and the facts. A mistake in that choice could survive every proof.</p>
+      <p>For each study we checked the claims against separately stated types, rechecked exported proofs and deliberately broke rules. The <a href="downloads.html">research files</a> contain the tests and instructions. The standalone Lean downloads on this page contain the definitions and proofs for each study.</p>
+      <p>For another check, try the <a href="boundaries.html">challenge to the tax and repair examples</a>.</p>
+    </section>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,109 @@
+{
+  "arithmetic": {
+    "opt_in_starts": [
+      "2025-11-25",
+      "2025-11-26"
+    ],
+    "histories": {
+      "small": 1911,
+      "near": 243,
+      "example": 5,
+      "unknown": 5,
+      "large": 1
+    },
+    "rows": 4330,
+    "requests_sha256": "25fd2272338f7f981ff33ceff94135979c3f54b0da4c13b42f2791bf9d76d72d",
+    "trace_sha256": "5480fbab7ebfe1185243c13e6be129fa79164b2d256d277faf49c6d3f1318427"
+  },
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "id": "crossing",
+        "line": 49,
+        "meaning": "The revised gain is the smaller distance to the ceiling on opposite sides and zero otherwise."
+      },
+      {
+        "id": "strict_gain",
+        "line": 59,
+        "meaning": "The revised base is at least the current base, strictly so exactly on opposite sides."
+      },
+      {
+        "id": "current_bounds",
+        "line": 72,
+        "meaning": "If current UK costs are within the total, the revised base lies between UK costs and 80% of that total."
+      },
+      {
+        "id": "two_limits",
+        "line": 81,
+        "meaning": "The difference is limited by the amount surviving Step 2 and the combined ceiling."
+      },
+      {
+        "id": "reversal",
+        "line": 89,
+        "meaning": "Give separate tests for a negative difference and a negative base."
+      },
+      {
+        "id": "substitution",
+        "line": 97,
+        "meaning": "A larger old measure can add at most the unused part of the combined ceiling."
+      },
+      {
+        "id": "boundary",
+        "line": 104,
+        "meaning": "Changing the start across the cut-off leaves the base unchanged exactly on equality or saturation."
+      },
+      {
+        "id": "identification",
+        "line": 118,
+        "meaning": "Give the necessary and sufficient conditions for four distinct signed answers."
+      },
+      {
+        "id": "rate",
+        "line": 125,
+        "meaning": "The exact 34% projection preserves equality and strict order on non-negative amounts."
+      },
+      {
+        "id": "reversal_family",
+        "line": 133,
+        "meaning": "At every positive integer scale the two comparisons can have opposite signs."
+      },
+      {
+        "id": "company_b",
+        "line": 143,
+        "meaning": "Project Company B for any possible old UK amount and recover the original formula."
+      }
+    ],
+    "controls": [
+      "Cap the periods separately.",
+      "Give strict gain another premise.",
+      "Replace negative bases by zero."
+    ],
+    "invalid_rows": 8,
+    "inputs": {
+      "../protocol.md": "f7684c3d644c88a17811bd80421ef208ee33b29df2de3f2c2921f6e9a5ce2f63",
+      "cases.json": "53ae48e2656227bc40447352d8d78f532d1d0065780be2ee220ac462fce180c6",
+      "arithmetic.py": "a46ec177b2b0f22c01b65a87971ef49751731b1c7b7c0264b48558e075fd0fba",
+      "verify.py": "97f1e990837ed526b0c8a4f2170cf8da47785347182a034d921961dedd52454d",
+      "test_switch.py": "fe34a21d4322e7d446458c5e922d7643917aadafe20d8a662666e51ebd40767d",
+      "../../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92",
+      "Switch.lean": "99bf6edfa422bcd453ce437dd951ade3279ee8fe9f2c5b4384ef1ee1aab15b95",
+      "Statements.lean": "862ee38b19f6d2e858c6b7227d7aabbf49ca4226e9257f2975dcbd14ad860616",
+      "Trace.lean": "a3a5185f6fbd84cdb6d81cc9693979813c60bf65466a7140247814f39c153e73"
+    }
+  }
+}

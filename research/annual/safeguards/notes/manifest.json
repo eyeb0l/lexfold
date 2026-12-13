@@ -1,0 +1,62 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:53:12+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/notes/division/10/index.htm"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/26/notes/division/10/index.htm",
+    "file": "1.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:53:12+00:00",
+    "sha256": "96b680bb33e7f859b7c49e3fe0d529a68570ce4c1bbe2ca5b628da39fd79aa81",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/notes/division/10/index.htm"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:53:17+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/notes"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/26/notes",
+    "file": "2.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:53:17+00:00",
+    "sha256": "3b4526de1315c0c540fdd47453ad111391529bc7c14276c555f6b8879aab2a99",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/notes"
+  },
+  "3.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:53:23+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/132/2026-12-01"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/26/section/132/2026-12-01",
+    "file": "3.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:53:23+00:00",
+    "sha256": "b32af681e01be2f53b1a06ba3acd45b54ff46fee0a7488124066d10062491caa",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/132/2026-12-01"
+  },
+  "4.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:53:29+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/145/2026-12-01"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/26/section/145/2026-12-01",
+    "file": "4.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:53:29+00:00",
+    "sha256": "10af4a21cc6fa10fe44be4125dbc0604fcf9531040ee9a9379d878cb03f400bd",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/145/2026-12-01"
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "substitution": {
+    "before": "Subsections (1) and (2A) do not apply in relation to a prisoner to whom section 247A applies.",
+    "removed": "Subsections (1) and (2A) do",
+    "replacement": "Subsection (1) does",
+    "expected": "Subsection (1) does not apply in relation to a prisoner to whom section 247A applies.",
+    "returned": "Subsection (1) does do not apply in relation to a prisoner to whom section 247A applies.",
+    "number_and_text_blocks": 54,
+    "different_blocks": 1,
+    "controls": [
+      "47(3)",
+      "47(5)"
+    ],
+    "other_instructions": [
+      "47(6)",
+      "47(7)",
+      "47(8)"
+    ],
+    "omitted_5": "Dots and an omission reference"
+  },
+  "notes": [
+    "key-9e9952e7cc4d19b69317b13bc1244526",
+    "key-b0d396aa7c191b29488a47148a191686"
+  ],
+  "editions": {
+    "2008-before": {
+      "requested": "2008-11-02",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2008-11-02",
+      "valid": "2008-07-21",
+      "section_start": "2008-04-07",
+      "section_end": "2008-11-03"
+    },
+    "2008-after": {
+      "requested": "2008-11-03",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2008-11-03",
+      "valid": "2008-11-03",
+      "section_start": "2008-11-03",
+      "section_end": "2009-03-28"
+    },
+    "2009-03-28": {
+      "requested": "2009-03-28",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2009-03-28",
+      "valid": "2009-03-28",
+      "section_start": "2009-03-28",
+      "section_end": "2009-10-31"
+    },
+    "2009-10-31": {
+      "requested": "2009-10-31",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2009-10-31",
+      "valid": "2009-10-31",
+      "section_start": "2009-10-31",
+      "section_end": "2012-12-03"
+    },
+    "2012-12-02": {
+      "requested": "2012-12-02",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2012-12-02",
+      "valid": "2012-11-25",
+      "section_start": "2009-10-31",
+      "section_end": "2012-12-03"
+    },
+    "2012-12-03": {
+      "requested": "2012-12-03",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2012-12-03",
+      "valid": "2012-12-03",
+      "section_start": "2012-12-03",
+      "section_end": "2015-04-13"
+    },
+    "2015-before": {
+      "requested": "2015-04-12",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2015-04-12",
+      "valid": "2015-03-23",
+      "section_start": "2012-12-03",
+      "section_end": "2015-04-13"
+    },
+    "2015-after": {
+      "requested": "2015-04-13",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2015-04-13",
+      "valid": "2015-04-13",
+      "section_start": "2015-04-13",
+      "section_end": "2020-02-26"
+    },
+    "2020-before": {
+      "requested": "2020-02-25",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2020-02-25",
+      "valid": "2020-02-07",
+      "section_start": "2015-04-13",
+      "section_end": "2020-02-26"
+    },
+    "2020-after": {
+      "requested": "2020-02-26",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2020-02-26",
+      "valid": "2020-02-26",
+      "section_start": "2020-02-26",
+      "section_end": "2020-12-01"
+    },
+    "before": {
+      "requested": "2022-06-27",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2022-06-27",
+      "valid": "2022-06-07",
+      "section_start": "2022-04-28",
+      "section_end": "2022-06-28"
+    },
+    "after": {
+      "requested": "2022-06-28",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2022-06-28",
+      "valid": "2022-06-28",
+      "section_start": "2022-06-28",
+      "section_end": "2024-01-16"
+    },
+    "historical": {
+      "requested": "2025-01-01",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2025-01-01",
+      "valid": "2024-10-22",
+      "section_start": "2024-01-16",
+      "section_end": "2025-09-23"
+    },
+    "december": {
+      "requested": "2026-12-01",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2026-12-01",
+      "valid": "2026-11-06",
+      "section_start": "2025-09-23",
+      "section_end": null
+    },
+    "whole": {
+      "requested": "2025-01-01",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/2025-01-01",
+      "valid": "2024-10-22",
+      "section_start": "2024-01-16",
+      "section_end": "2025-09-23"
+    },
+    "repeat": {
+      "requested": "2025-01-01",
+      "location": "https://www.legislation.gov.uk/ukpga/2003/44/2025-01-01",
+      "valid": "2024-10-22",
+      "section_start": "2024-01-16",
+      "section_end": "2025-09-23"
+    }
+  },
+  "html": {
+    "before": {
+      "requested": "2022-06-27",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2022-06-27#section-260-2C",
+      "markers": [
+        "F10"
+      ],
+      "text_with_markers": "[F10(2C)Subsections (1) and (2A) do not apply in relation to a prisoner to whom section 247A applies.]"
+    },
+    "after": {
+      "requested": "2022-06-28",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2022-06-28#section-260-2C",
+      "markers": [
+        "F2",
+        "F3"
+      ],
+      "text_with_markers": "[F2(2C)[F3Subsection (1) does] do not apply in relation to a prisoner to whom section 247A applies.]"
+    },
+    "historical": {
+      "requested": "2025-01-01",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2025-01-01#section-260-2C",
+      "markers": [
+        "F3",
+        "F4"
+      ],
+      "text_with_markers": "[F3(2C)[F4Subsection (1) does] do not apply in relation to a prisoner to whom section 247A applies.]"
+    },
+    "december": {
+      "requested": "2026-12-01",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2026-12-01#section-260-2C",
+      "markers": [
+        "F4",
+        "F5"
+      ],
+      "text_with_markers": "[F4(2C)[F5Subsection (1) does] do not apply in relation to a prisoner to whom section 247A applies.]"
+    }
+  },
+  "earlier": {
+    "instructions": [
+      {
+        "effective": "2008-11-03",
+        "target": "260(1)",
+        "instruction": "34(4)(a)",
+        "before": "Subject to subsections (2) and (3), where a fixed-term prisoner is liable to removal from the United Kingdom, the Secretary of State may remove him from prison under this section at any time during the period of 270 days ending with the day on which the prisoner will have served the requisite custodial period.",
+        "removed": "subsections (2) and (3)",
+        "replacement": "subsection (2)",
+        "expected": "Subject to subsection (2), where a fixed-term prisoner is liable to removal from the United Kingdom, the Secretary of State may remove him from prison under this section at any time during the period of 270 days ending with the day on which the prisoner will have served the requisite custodial period.",
+        "returned": "Subject to subsection (2) , where a fixed-term prisoner is liable to removal from the United Kingdom, the Secretary of State may remove him from prison under this section at any time during the period of 270 days ending with the day on which the prisoner will have served the requisite custodial period.",
+        "difference": "space before comma",
+        "commentary": "c20166831"
+      },
+      {
+        "effective": "2015-04-13",
+        "target": "260(2B)",
+        "instruction": "15(6)",
+        "before": "Subsection (2A) applies whether or not the Board has directed the prisoner's release under section 246A.",
+        "removed": "section 246A",
+        "replacement": "this Chapter",
+        "expected": "Subsection (2A) applies whether or not the Board has directed the prisoner's release under this Chapter.",
+        "returned": "Subsection (2A) applies whether or not the Board has directed the prisoner's release under section this Chapter.",
+        "difference": "extra word before replacement",
+        "commentary": "key-1c4fc8f95f456dba26660d7072526aa8"
+      },
+      {
+        "effective": "2020-02-26",
+        "target": "260(1)",
+        "instruction": "7(5)(a)",
+        "before": "subsection (2), where a fixed-term prisoner is liable to removal from the United Kingdom, the Secretary of State may remove him from prison under this section at any time during the period of 270 days ending with the day on which the prisoner will have served the requisite custodial period.",
+        "removed": "subsection (2)",
+        "replacement": "subsections (2) and (2C)",
+        "expected": "subsections (2) and (2C), where a fixed-term prisoner is liable to removal from the United Kingdom, the Secretary of State may remove him from prison under this section at any time during the period of 270 days ending with the day on which the prisoner will have served the requisite custodial period.",
+        "returned": "Subsections (2) and (2C), where a fixed-term prisoner is liable to removal from the United Kingdom, the Secretary of State may remove him from prison under this section at any time during the period of 270 days ending with the day on which the prisoner will have served the requisite custodial period.",
+        "difference": "initial capital",
+        "commentary": "key-3bbb99d55a88d337afce7dd88a891320"
+      }
+    ],
+    "trace": [
+      {
+        "requested": "2008-11-03",
+        "section_start": "2008-11-03",
+        "opening": "Subject to subsection (2)"
+      },
+      {
+        "requested": "2009-03-28",
+        "section_start": "2009-03-28",
+        "opening": "subsection (2)"
+      },
+      {
+        "requested": "2009-10-31",
+        "section_start": "2009-10-31",
+        "opening": "subsection (2)"
+      },
+      {
+        "requested": "2012-12-02",
+        "section_start": "2009-10-31",
+        "opening": "subsection (2)"
+      },
+      {
+        "requested": "2012-12-03",
+        "section_start": "2012-12-03",
+        "opening": "subsection (2)"
+      },
+      {
+        "requested": "2015-04-12",
+        "section_start": "2012-12-03",
+        "opening": "subsection (2)"
+      },
+      {
+        "requested": "2015-04-13",
+        "section_start": "2015-04-13",
+        "opening": "subsection (2)"
+      },
+      {
+        "requested": "2020-02-25",
+        "section_start": "2015-04-13",
+        "opening": "subsection (2)"
+      },
+      {
+        "requested": "2020-02-26",
+        "section_start": "2020-02-26",
+        "opening": "Subsections (2) and (2C)"
+      }
+    ]
+  },
+  "parallel": {
+    "date": "2022-06-28",
+    "effect_id": "key-50510389061676787a44f4a05841aff5",
+    "publisher_requires_applied": false,
+    "before": "So long as a prisoner removed from prison under this section remains in the United Kingdom but has not been returned to prison, any duty or power of the Secretary of State under section 243A, 244, 244ZB, 244A, 246A, 247 or 248 is exercisable in relation to him as if he were in prison.",
+    "insert_first": "So long as a prisoner removed from prison under this section remains in the United Kingdom but has not been returned to prison, any duty or power of the Secretary of State under section 243A, 244, 244ZA, 244ZB, 244A, 246A, 247 or 248 is exercisable in relation to him as if he were in prison.",
+    "operations": [
+      {
+        "steps": [
+          {
+            "action": "insert",
+            "target_present": true
+          },
+          {
+            "action": "omit",
+            "target_present": true
+          }
+        ],
+        "end_text": null
+      },
+      {
+        "steps": [
+          {
+            "action": "omit",
+            "target_present": true
+          },
+          {
+            "action": "insert",
+            "target_present": false
+          }
+        ],
+        "end_text": null
+      }
+    ],
+    "qualification": "Mechanical order only, without the saving."
+  },
+  "dates": {
+    "territory": "England and Wales",
+    "inserted": "2020-02-26",
+    "substituted": "2022-06-28",
+    "examples": [
+      {
+        "leaves_prison": "2022-06-27",
+        "leaves_uk": "2022-06-27",
+        "schedule_2_para_9_time": true,
+        "new_section_261_a_time": false,
+        "if_saving_uses_prison_date": true
+      },
+      {
+        "leaves_prison": "2022-06-27",
+        "leaves_uk": "2022-06-28",
+        "schedule_2_para_9_time": false,
+        "new_section_261_a_time": false,
+        "if_saving_uses_prison_date": true
+      },
+      {
+        "leaves_prison": "2022-06-28",
+        "leaves_uk": "2022-06-28",
+        "schedule_2_para_9_time": false,
+        "new_section_261_a_time": true,
+        "if_saving_uses_prison_date": false
+      }
+    ],
+    "further_appointment": "2027-02-12"
+  },
+  "instructions": {
+    "2008-change": "https://www.legislation.gov.uk/ukpga/2008/4/section/34/enacted",
+    "2008-start": "https://www.legislation.gov.uk/uksi/2008/2712/made",
+    "2015-change": "https://www.legislation.gov.uk/ukpga/2015/2/section/15/enacted",
+    "2015-start": "https://www.legislation.gov.uk/uksi/2015/778/made",
+    "insert": "https://www.legislation.gov.uk/ukpga/2020/3/section/7/enacted",
+    "first-start": "https://www.legislation.gov.uk/ukpga/2020/3/section/10/enacted",
+    "change": "https://www.legislation.gov.uk/ukpga/2022/36/section/47/enacted",
+    "extent": "https://www.legislation.gov.uk/ukpga/2022/36/section/86/enacted",
+    "power": "https://www.legislation.gov.uk/ukpga/2022/36/section/87/enacted",
+    "start": "https://www.legislation.gov.uk/uksi/2022/590/made",
+    "parallel": "https://www.legislation.gov.uk/ukpga/2022/32/section/130/enacted",
+    "parallel-start": "https://www.legislation.gov.uk/ukpga/2022/32/section/208/enacted"
+  },
+  "additional_readings": {
+    "later": "https://www.legislation.gov.uk/ukpga/2026/2/section/35/enacted",
+    "appointment": "https://www.legislation.gov.uk/uksi/2026/1249/made",
+    "interpretation": "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2025-01-01",
+    "explanatory_notes": "https://www.legislation.gov.uk/ukpga/2022/36/pdfs/ukpgaen_20220036_en.pdf#page=62",
+    "armed_forces": "https://www.legislation.gov.uk/ukpga/2006/52/pdfs/ukpga_20060052_en.pdf#page=329",
+    "guidance": "https://www.gov.uk/government/publications/the-early-removal-scheme-for-foreign-offenders/criminal-casework-the-early-removal-scheme-ers-accessible"
+  },
+  "print": {
+    "2008-change": {
+      "url": "https://www.legislation.gov.uk/ukpga/2008/4/pdfs/ukpga_20080004_en.pdf",
+      "physical_pages": [
+        36,
+        37
+      ]
+    },
+    "2015-change": {
+      "url": "https://www.legislation.gov.uk/ukpga/2015/2/pdfs/ukpga_20150002_en.pdf",
+      "physical_pages": [
+        23,
+        98,
+        110
+      ]
+    },
+    "insert": {
+      "url": "https://www.legislation.gov.uk/ukpga/2020/3/pdfs/ukpga_20200003_en.pdf",
+      "physical_pages": [
+        11,
+        12,
+        14
+      ]
+    },
+    "change": {
+      "url": "https://www.legislation.gov.uk/ukpga/2022/36/pdfs/ukpga_20220036_en.pdf",
+      "physical_pages": [
+        61,
+        62,
+        93,
+        94
+      ]
+    },
+    "start": {
+      "url": "https://www.legislation.gov.uk/uksi/2022/590/pdfs/uksi_20220590_en.pdf",
+      "physical_pages": [
+        1,
+        3,
+        5,
+        6
+      ]
+    }
+  }
+}

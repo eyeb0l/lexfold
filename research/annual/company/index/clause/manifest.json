@@ -1,0 +1,140 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T08:54:48+00:00",
+        "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179DJ/3/a/b"
+      },
+      {
+        "http": 404,
+        "observed": "2026-12-13T08:54:53+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ/3/a/b"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ/3/a/b",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T08:54:53+00:00",
+    "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179DJ/3/a/b"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T08:54:59+00:00",
+        "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179DJ/3/a"
+      },
+      {
+        "http": 303,
+        "observed": "2026-12-13T08:55:04+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ/3/a"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:55:10+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ#section-1179DJ-3-a"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ#section-1179DJ-3-a",
+    "file": "2.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:55:10+00:00",
+    "sha256": "54488f30cce3c3492582c191cd982bc551f6d2eb9352b1f1cf7a6c91afbf953c",
+    "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179DJ/3/a"
+  },
+  "3.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T08:55:45+00:00",
+        "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179DJ/3/b"
+      },
+      {
+        "http": 303,
+        "observed": "2026-12-13T08:56:11+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ/3/b"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:56:16+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ#section-1179DJ-3-b"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ#section-1179DJ-3-b",
+    "file": "3.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:56:16+00:00",
+    "sha256": "54488f30cce3c3492582c191cd982bc551f6d2eb9352b1f1cf7a6c91afbf953c",
+    "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179DJ/3/b"
+  },
+  "4.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T08:56:22+00:00",
+        "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179FC/3/a/b"
+      },
+      {
+        "http": 404,
+        "observed": "2026-12-13T08:56:27+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC/3/a/b"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC/3/a/b",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T08:56:27+00:00",
+    "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179FC/3/a/b"
+  },
+  "5.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T08:56:33+00:00",
+        "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179FC/3/a"
+      },
+      {
+        "http": 303,
+        "observed": "2026-12-13T08:56:53+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC/3/a"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:56:58+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC#section-1179FC-3-a"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC#section-1179FC-3-a",
+    "file": "5.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:56:58+00:00",
+    "sha256": "7a2b2813ffc39798723dd2d6559d64b35c7e314aff337a4d76f0808159fcd18e",
+    "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179FC/3/a"
+  },
+  "6.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T08:57:04+00:00",
+        "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179FC/3/b"
+      },
+      {
+        "http": 303,
+        "observed": "2026-12-13T08:57:09+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC/3/b"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:57:14+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC#section-1179FC-3-b"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC#section-1179FC-3-b",
+    "file": "6.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:57:14+00:00",
+    "sha256": "7a2b2813ffc39798723dd2d6559d64b35c7e314aff337a4d76f0808159fcd18e",
+    "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179FC/3/b"
+  }
+}

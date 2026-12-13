@@ -1,0 +1,356 @@
+{
+  "INF-01": {
+    "title": "One late review, two different findings",
+    "action": "retain",
+    "evidence": "One seven-part request to a London planning authority sought records of a planning enforcement investigation and details of staff training on the Equality Act. In April 2025 the Information Commissioner agreed with the authority’s decision to split the work. The planning material fell under the Environmental Information Regulations. The training records were too far removed from a particular environmental measure and fell under the Freedom of Information Act.\n\nThe applicant asked for a review on 5 September 2024. The authority completed it on 6 December. The Commissioner found a statutory breach for the environmental material and poor practice for the rest. He ordered fresh responses under both regimes. The authority could still argue that compiling the environmental material alone would impose a manifestly unreasonable burden.",
+    "consequence": "Keep the trial and follow each item through review. Ask staff to identify which deadlines are binding, who can see each answer and which reasons for refusal remain open. Score the initial split and any later breach separately. A routing checklist alone would have given this file a pass. Limit this trial to authorities covered by the UK schemes.",
+    "sources": [
+      {
+        "url": "https://ico.org.uk/media2/t53e021k/ic-346143-x9b1.pdf#page=3",
+        "title": "Information Commissioner, Old Oak and Park Royal Development Corporation",
+        "pin": "IC-346143-X9B1, 8 April 2025, paragraphs 2–3, 5–10 and 54–58",
+        "supports": "The Commissioner accepted the split, distinguished the two consequences of the review delay and set different terms for the fresh responses."
+      }
+    ]
+  },
+  "INF-02": {
+    "title": "A refusal letter cannot always give the last date to complain",
+    "action": "narrow",
+    "evidence": "Northern Ireland’s Department for Regional Development refused part of a request on 21 June 2013. The applicant sought a review on 29 October and the department answered on 3 December. The Information Commissioner considered that the department could have declined the late application. The department chose to review the refusal anyway.\n\nThe regulator’s guidance gives a harder example. Later correspondence may first persuade an applicant that the authority holds more records. Under regulation 11 the applicant has 40 working days after the date on which they believe the authority failed to comply. Where that date is disputed the regulator examines the circumstances. A fixed expiry date calculated from dispatch could cut off a complaint too soon.",
+    "consequence": "Limit the trial to notices. The draft still needs the applicant’s account of the failure. Ask the applicant to make the representations in writing under regulation 11(2) and invite relevant dates. On acknowledgement, explain that the authority must notify its decision as soon as possible and within 40 working days after receipt. Scottish regulation 16 ties the applicant’s period to receipt or a missed step and allows the authority at most 20 working days.",
+    "sources": [
+      {
+        "url": "https://ico.org.uk/media2/migrated/decision-notices/1042596/fer_0536600.pdf#page=7",
+        "title": "Information Commissioner, Department for Regional Development",
+        "pin": "FER0536600, 28 October 2014, paragraphs 4, 6 and 29–30",
+        "supports": "The department carried out a review that the Commissioner considered it could have refused as late."
+      },
+      {
+        "url": "https://ico.org.uk/for-organisations/foi/freedom-of-information-and-environmental-information-regulations/internal-reviews-under-the-environmental-information-regulations-eir/#recognise",
+        "title": "ICO guidance on internal reviews under the environmental regulations",
+        "pin": "How do we recognise a request for an internal review? Examples 1 and 2",
+        "supports": "The regulator describes later discovery and misclassification, and explains how it approaches disputed dates."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2026-12-01",
+        "title": "Environmental Information Regulations 2004",
+        "pin": "Regulation 11(1)–(4)",
+        "supports": "Written representations and notification of the decision have different triggers and separate 40-working-day limits."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/16/2026-12-01",
+        "title": "Environmental Information (Scotland) Regulations 2004",
+        "pin": "Regulation 16(2) and (4)",
+        "supports": "The Scottish rules specify receipt or the due date for an omitted step, and 20 working days for notification."
+      }
+    ],
+    "related": [
+      "clocks"
+    ]
+  },
+  "INF-03": {
+    "title": "Unknown outcomes could reverse the comparison",
+    "action": "retain",
+    "evidence": "In the Cabinet Office’s 2025 return, the Home Office changed its initial decision in 72 of 374 reviews with a known outcome (19.3%). At the Department for Work and Pensions the figure was 151 of 464 (32.5%). These were reviews of requests where the authority initially withheld information. Both figures count partial reversals. Neither identifies a change of legal route.\n\nThe Home Office had 248 further reviews without a recorded outcome. Work and Pensions had seven. Suppose all seven led to reversals. That department’s rate would reach 158 of 471 (33.55%). With 137 reversals among the 248, the Home Office would overtake it at 209 of 622 (33.60%). With 136 it would still be behind. The calculation shows how much could change without predicting any outcome.",
+    "consequence": "Keep the sampled check of correspondence. Select requests by date of receipt and follow the same files to a second count. Record changes of regime separately from changes in disclosure. Check why outcomes are missing. If all were still open, sampling only completed reviews would have excluded 39.9% of the Home Office cases and 1.5% at Work and Pensions.",
+    "sources": [
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/6aa2c12462ec7fe7bedf5389/foi_statistics_2025_statistical_tables_V2.ods",
+        "title": "Cabinet Office, annual freedom of information tables for 2025, revised edition",
+        "pin": "Worksheet 14_IRs, table 14b, cells B20–F20 and B24–F24",
+        "supports": "The two departments’ totals, known outcomes, full confirmations, partial confirmations and overturns supply the counts in this comparison."
+      },
+      {
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-annual-2025/freedom-of-information-statistics-annual-2025-bulletin#internal-reviews",
+        "title": "Cabinet Office, annual freedom of information bulletin for 2025",
+        "pin": "Section 6.1, Internal reviews",
+        "supports": "The published measure combines full and partial reversals and uses reviews with a known outcome as the denominator."
+      }
+    ],
+    "related": [
+      "followup"
+    ]
+  },
+  "INF-04": {
+    "title": "What can close a complaint after the regulator accepts it?",
+    "action": "narrow",
+    "evidence": "A letter template released by the ICO in August 2025 accepts a complaint for investigation when a requested internal review has been outstanding for more than 40 working days. It also warns the applicant about what happens next. If the review arrives before allocation to a case officer and the applicant says nothing further, the case will close. A dissatisfied applicant should send the review and explain the remaining grounds.\n\nThe covering letter says staff can adapt or dispense with these templates. They show how an accepted case could end before investigation. They cannot tell us how often that happened, whether applicants were content, or whether the Information Commission has retained that wording since taking over on 30 September 2026.\n\nOn 13 December the regulator’s public route for an overdue review invited a complaint after 40 working days and asked for it within six weeks of a final response or last substantive contact. If that contact was the day the review was requested and silence followed, six weeks contain at most 30 weekdays. The suggested window could close before the invitation applies. Section 50(2)(b) asks about undue delay. It sets no six-week bar.",
+    "consequence": "For FOIA complaints, test a reminder at both stages and give one usable route where the authority has gone silent. Explain how to approach the Commission during a delay and how to keep a dispute open if the review then arrives. Distinguish refusals for failure to exhaust local review from later closure. Defer the proposed change to section 50(2)(a). It would address only the first. Check the grounds given for closing each case before inferring abandonment.",
+    "sources": [
+      {
+        "url": "https://ico.org.uk/media2/psan1i0g/ic-401667-d8g1-disclosure-2-foi-complaints-templates.pdf#page=21",
+        "title": "ICO, templates for freedom of information complaints",
+        "pin": "IC-401667-D8G1, disclosure 2, PDF page 21, additions to case acceptance letters",
+        "supports": "The two letters address acceptance without a review and the applicant’s response if the review arrives before allocation."
+      },
+      {
+        "url": "https://ico.org.uk/media2/5lpnr5jn/our-response-to-ic-401667-d8g1.pdf#page=1",
+        "title": "ICO response to the request for complaint templates",
+        "pin": "IC-401667-D8G1, 1 August 2025, page 1, Our response",
+        "supports": "Case officers may adapt the centrally held letters or choose their own wording."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/50/2026-12-01",
+        "title": "Freedom of Information Act 2000",
+        "pin": "Section 50(1)–(3)",
+        "supports": "Failure to exhaust a qualifying complaints procedure and withdrawal or abandonment are separate exceptions to the duty to decide."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2026/1015/made",
+        "title": "Data (Use and Access) Act 2025, ninth commencement regulations",
+        "pin": "SI 2026/1015, regulations 2–3",
+        "supports": "The office of Commissioner ended and functions transferred to the Commission on 30 September 2026 with continuity for existing business."
+      },
+      {
+        "title": "Information Commissioner, complaint route for an overdue review",
+        "url": "https://ico.org.uk/make-a-complaint/foi-and-eir-complaints/foi-and-eir-complaints/shared/results/a7/",
+        "pin": "Observed 13 December 2026, invitation to complain and timing of complaints",
+        "supports": "The same page gives the 40-working-day and six-week indications. A routing message cannot establish how the Commission would handle an individual complaint."
+      }
+    ],
+    "related": [
+      "changes"
+    ]
+  },
+  "DAT-01": {
+    "title": "Whose cases are missing from the exemption records?",
+    "action": "retain",
+    "evidence": "In its decision of 19 December 2025 the European Commission removed the immigration exclusion from its assessment of UK data protection for transfers from the EU. It relied on safeguards including fresh decisions for each relevant right, consideration of vulnerability and recorded reasons. The European Data Protection Board had encouraged it to monitor how the exemption was applied. Neither assessment supplies a rate of unjustified restrictions.\n\nThe Home Office audit faces a sampling problem. Paragraph 4B requires a record when the Secretary of State decides that giving effect to a right would be likely to prejudice the specified immigration objectives. Where an officer considers the exemption and decides against applying it, that paragraph requires no corresponding entry. A sample drawn solely from those records would miss the comparison group.",
+    "consequence": "Keep the audit. Draw a sample of access requests independently of the exemption records and check which restrictions can be traced back to reasons. For repeat requests, compare what the officer knew each time. Report missing records separately from cases where the duty never arose. Limit access to authorised reviewers and publish only aggregate findings.",
+    "sources": [
+      {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32025D2574#page=10",
+        "title": "European Commission, decision on UK data protection adequacy",
+        "pin": "Implementing Decision (EU) 2025/2574, recitals 8 and 37–39 and Article 1",
+        "supports": "The Commission assessed the amended safeguards and removed the immigration exclusion from its earlier adequacy decision."
+      },
+      {
+        "url": "https://www.edpb.europa.eu/system/files/documents/2025-10/edpb_opinion_202526_united_kingdom_adequacy_gdpr_en.pdf#page=14",
+        "title": "European Data Protection Board, Opinion 26/2025 on UK adequacy",
+        "pin": "Section 2.2.2, paragraphs 35–37",
+        "supports": "The Board acknowledged the safeguards and encouraged monitoring of their application."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/2/2026-12-01#schedule-2-paragraph-4A",
+        "title": "Data Protection Act 2018, Schedule 2",
+        "pin": "Paragraphs 4A(2)–(4) and 4B(1)–(2)",
+        "supports": "Fresh consideration applies on each occasion. The duty to record reasons attaches to the particular decision described in paragraph 4A(4)."
+      }
+    ]
+  },
+  "DAT-02": {
+    "title": "The search rule was in print before its backdated start",
+    "action": "retain",
+    "evidence": "On 29 November 2023 the Commons added a reasonable and proportionate search rule to the Data Protection and Digital Information Bill. New clause 7 already contained the proposed wording for UK GDPR Article 15(1A) and the date 1 January 2024. That Bill fell. On 23 October 2024 the government introduced a different Bill with the same paragraph and date in clause 78. It received Royal Assent on 19 June 2025.\n\nA reader on 1 January 2025 could therefore have found the words in two different Bills. Neither appearance made them an enacted amendment. The explanatory notes describe the provision as codifying case law, a separate question from when the statutory words acquired authority.",
+    "consequence": "Keep both historical views and label the status of every source. Test a search for that exact paragraph on 1 January 2025. The contemporaneous results should distinguish a failed Bill from a live proposal. The reconstructed law should credit the 2025 Act and show its deemed start. A publication date by itself cannot do all three jobs.",
+    "sources": [
+      {
+        "url": "https://hansard.parliament.uk/Commons/2023-11-29/debates/46EF0AA6-C729-4751-A3DA-6A3683EB8B87/details",
+        "title": "House of Commons, Data Protection and Digital Information Bill",
+        "pin": "29 November 2023, new clause 7(1)(a) and (5), and the decision immediately following",
+        "supports": "The Commons added the proposed paragraph and the 1 January 2024 date in November 2023."
+      },
+      {
+        "url": "https://bills.parliament.uk/bills/3430/news",
+        "title": "UK Parliament, progress of the Data Protection and Digital Information Bill",
+        "pin": "Latest news, end of the 2023–24 session",
+        "supports": "The earlier Bill made no further progress after prorogation."
+      },
+      {
+        "url": "https://bills.parliament.uk/publications/56527/documents/5211",
+        "title": "Data (Use and Access) Bill as introduced in the Lords",
+        "pin": "HL Bill 40, printed pages 91–92, clause 78(1)(a) and (5)",
+        "supports": "The new Bill repeats the proposed paragraph and the date of deemed effect."
+      },
+      {
+        "url": "https://bills.parliament.uk/bills/3825/stages",
+        "title": "UK Parliament, stages of the Data (Use and Access) Bill",
+        "pin": "Lords first reading and Royal Assent",
+        "supports": "The Bill was introduced on 23 October 2024 and received Royal Assent on 19 June 2025."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/78/enacted",
+        "title": "Data (Use and Access) Act 2025",
+        "pin": "Section 78(1)(a) and (5)",
+        "supports": "The enacted insertion is treated as having come into force on 1 January 2024."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2025/18/pdfs/ukpgaen_20250018_en.pdf#page=86",
+        "title": "Explanatory notes to the Data (Use and Access) Act 2025",
+        "pin": "Printed page 83, paragraphs 630–631",
+        "supports": "The notes describe the search requirement as codifying a principle in domestic case law."
+      }
+    ],
+    "related": [
+      "changes",
+      "masked"
+    ]
+  },
+  "CON-01": {
+    "title": "The car was still waiting for repair on day 35",
+    "action": "narrow",
+    "evidence": "A driver took possession of a used car on hire purchase on 17 April 2025. She reported a leak to the dealer on 17 May, day 30. The finance company said she asked to reject the car on 22 May, day 35, and was too late. The Financial Ombudsman accepted that she had agreed to repairs in time to stop the clock. The car remained unrepaired and the driver had been asked to pay half the cost. The Ombudsman upheld her complaint.\n\nNeither proposed deadline could yet be calculated. Both depend on the date of return and assume that the goods supplied in response still fail to conform. The decisive event came earlier, when she agreed to the repair. A receipt issued only on return would have missed the dispute.",
+    "consequence": "Record what the consumer asked for or agreed to, who was told and when. Distinguish a repair request from a fault report or a warranty enquiry. Leave the expiry date open while the repair is pending. Check separately under section 23(6) whether the trader has had reasonable time to repair or whether allowing that time would cause significant inconvenience. The demand for half the cost raises another question. Section 23(2)(b) makes the trader bear necessary costs where the consumer requires a repair. Agreement alone can stop the clock. The Ombudsman’s decision does not settle that separate costs question.",
+    "sources": [
+      {
+        "url": "https://www.financial-ombudsman.org.uk/decision/DRN-5816600.pdf#page=2",
+        "title": "Financial Ombudsman Service, complaint against MotoNovo Finance",
+        "pin": "DRN-5816600, pages 1–3, especially the discussion of section 22 on page 2",
+        "supports": "The finance company relied on the date of rejection. The Ombudsman found a timely agreement to repair, an unfinished repair and an open rejection period."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2026-12-01",
+        "title": "Consumer Rights Act 2015, time limit for short-term rejection",
+        "pin": "Section 22(3) and (6)–(8)",
+        "supports": "The waiting period begins with a request or agreement and ends when the consumer receives the goods supplied in response."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23/2026-12-01",
+        "title": "Consumer Rights Act 2015, repair and replacement",
+        "pin": "Section 23(2), (5) and (6)",
+        "supports": "Subsection (2)(b) deals with necessary costs. Subsection (6) also covers an agreement to repair and limits a switch of remedy."
+      }
+    ],
+    "related": [
+      "formal",
+      "rules"
+    ]
+  },
+  "CON-02": {
+    "title": "The heaters and the fireplaces needed different answers",
+    "action": "retain",
+    "evidence": "On 26 September 2022 Fischer Future Heat UK and Premier Radiators undertook to tell buyers that the rules for cancelling a sale of goods applied to their heaters. They carved out bespoke fireplaces. The same document separately addressed call-out charges for faulty products and required managers to check the advice sales staff gave. Leicester City Council accepted the undertakings. They record commitments by two traders and give no measure of how often a buyer was turned away.\n\nTry the same off-premises sale twice. A customer changes their mind about a fireplace made to their specifications. Regulation 28 excludes the ordinary cancellation route for those goods. Now the fireplace has a manufacturing fault that makes it of unsatisfactory quality at delivery. Section 19 gives the buyer a route to remedies even though the specification is identical.",
+    "consequence": "Keep the two questions about the sale and the reason for return. Include a standard heater sold with fitting work and a genuinely made-to-order fireplace. Test staff advice as well as screens. Check whether someone disputing the description ‘bespoke’ can reach a person before the claim is closed.",
+    "sources": [
+      {
+        "url": "https://www.leicester.gov.uk/sites/default/files/2026-03/Signed%20undertaking%20Fischer%20Future%20Heat%20and%20Premier%20Radiators%202022.pdf#page=4",
+        "title": "Leicester City Council, undertakings from Fischer Future Heat UK and Premier Radiators",
+        "pin": "26 September 2022, company undertakings 1(c)–(e), 1(o) and 2(a)",
+        "supports": "The cancellation undertaking distinguishes heaters from bespoke fireplaces. Separate undertakings address faults and spot checks of sales advice."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/28/2026-12-01",
+        "title": "Consumer Contracts Regulations 2013, exceptions to cancellation",
+        "pin": "Regulation 28(1)(b)",
+        "supports": "The exception covers goods made to the consumer’s specifications or clearly personalised."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19/2026-12-01",
+        "title": "Consumer Rights Act 2015, remedies for goods",
+        "pin": "Section 19(1) and (3)",
+        "supports": "A breach of the quality term in section 9 can give rise to rejection, repair, replacement or price reduction on their respective conditions."
+      }
+    ]
+  },
+  "CO-01": {
+    "title": "A 1% shareholder can require an audit",
+    "action": "narrow",
+    "evidence": "Suppose an otherwise exempt UK private company has issued 900 class A and 100 class B shares, each with a nominal value of £1. One member owns ten B shares. That is 1% of the company’s shares by number and nominal value, but exactly 10% of class B. A valid notice from that member during the financial year, at least one month before it ends, requires an audit under section 476.\n\nGOV.UK’s short guide already separates financial years at 6 April 2025. Its explanation of the 10% test omits the separate route through a class of shares. Companies House’s WebFiling help for micro-entities does mention it. We read both on 13 December 2026. GOV.UK’s data record an update on 14 October. The WebFiling server reports a modification on 3 December, so its wording on 1 December is uncertain.",
+    "consequence": "Clarify the member’s right beside the suggested balance-sheet declaration before building a calculator. Repeat the example with a member who owns ten A shares instead. Ten A shares represent only 1.11% of that class and 1% of the company, so the member cannot require this audit alone. The company’s size stays the same. There is no evidence here of a missed audit.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/476/2026-12-01",
+        "title": "Companies Act 2006, members’ right to require an audit",
+        "pin": "Section 476(1)–(3)",
+        "supports": "The nominal value test can be met within any class. The notice must fall within the prescribed part of the financial year."
+      },
+      {
+        "url": "https://www.gov.uk/audit-exemptions-for-private-limited-companies#if-shareholders-ask-for-an-audit",
+        "title": "GOV.UK, audit exemption for private limited companies",
+        "pin": "Dated threshold tables, Audit exemption statement and If shareholders ask for an audit",
+        "supports": "The guide gives both sets of thresholds and the section 476 statement, then describes ownership of 10% by number or value."
+      },
+      {
+        "url": "https://www.gov.uk/api/content/audit-exemptions-for-private-limited-companies",
+        "title": "GOV.UK content record for the audit exemption guide",
+        "pin": "updated_at and details.body, retrieved 13 December 2026",
+        "supports": "The record dates the update to 14 October 2026 and includes the guidance text. It does not identify which passage changed on that date."
+      },
+      {
+        "url": "https://ewf.companieshouse.gov.uk/help/en/stdwf/microExclusions.html",
+        "title": "Companies House WebFiling, micro-entity accounts exceptions",
+        "pin": "Audit exemptions, bullet on members requiring an audit, observed 13 December 2026",
+        "supports": "The filing help explicitly mentions 10% of any class of shares."
+      }
+    ],
+    "related": [
+      "changes"
+    ]
+  },
+  "FIN-01": {
+    "title": "A genuine firm and a genuine fund can both match",
+    "action": "narrow",
+    "evidence": "On 16 March 2026 the Financial Conduct Authority warned that an impostor had copied details of both Oberon Investments Limited and an authorised fund, TM Oberon Funds ICVC. A person checking those two names could find a genuine entry for each. The authorised firm had no connection with the impostor. The warning gives no evidence about whether anyone consulted Companies House.\n\nThe FCA already offers Firm Checker for a proposed purchase. It shows permissions and contact details. Its separate Financial Services Register can answer a historical question about authorisation when a product was bought. An appointed representative may have several principals, so the relevant principal may need to confirm which business it has agreed to cover.",
+    "consequence": "Test a link from Companies House to Firm Checker against finding the checker independently. In a simulation, let both names match but vary who supplied the contact number. Score whether the reader reaches the genuine firm through an independently obtained channel. Drop the link if it increases confidence in the copied offer without improving that check.",
+    "sources": [
+      {
+        "url": "https://www.fca.org.uk/news/warnings/oberonsyscom-clone-fca-firms#section-fca-authorised-firm-details",
+        "title": "FCA warning about an impersonation of Oberon Investments",
+        "pin": "16 March 2026, FCA authorised firm details, Funds cloned by this firm and How to protect yourself",
+        "supports": "The warning identifies both a genuine firm and an authorised fund and advises using contact details obtained through Firm Checker."
+      },
+      {
+        "url": "https://www.fca.org.uk/consumers/how-check-firm-individual-authorised#section-how-to-check-a-firm",
+        "title": "FCA, how to check a firm or individual is authorised",
+        "pin": "22 September 2026, How to check a firm, Firm information and contact details, and Appointed representatives",
+        "supports": "The FCA distinguishes current product checks from historic authorisation and describes how to confirm a representative’s permitted business with its principal."
+      }
+    ]
+  },
+  "FIN-02": {
+    "title": "Who sold the £300 fridge?",
+    "action": "retain",
+    "evidence": "A shop offers a £300 fridge on credit from a finance company. The company buys it from the shop under a prior arrangement, then sells it to the buyer. The FCA’s consumer page says a business providing its own credit falls outside the new rules. Its page for firms spells out an exception that fits this sale.\n\nSuppose the buyer signs on 15 July 2026, can use the money only for this fridge and owes three monthly payments of £100. Assume ordinary commercial fixed-sum credit, no interest, fees or security and no other exemption. Article 60F(7A)(b) brings the arrangement into regulation. An agreement the day before would escape this change. Yet the buyer and lender are the parties to the sale. Sections 11(1)(a) and 12(a) apply. The buyer can pursue the lender as seller for a breach. Section 75 gives no additional claim here.\n\nKeep the price, payment plan and date. Let the shop sell the fridge to the buyer, with the same lender financing it by prior arrangement. Now sections 11(1)(b) and 12(b) apply. A claim against the shop for breach of the sale contract can also be brought against the lender under section 75. The cash price of the single item clears £100 even though none of the three payments does.",
+    "consequence": "Record who offered the goods, who sold them, who extended credit, the date and how the money could be used. A single field asking whether the agreement is regulated gives the same answer in both July sales. It cannot identify the right basis of the claim.",
+    "sources": [
+      {
+        "url": "https://www.fca.org.uk/consumers/buy-now-pay-later#tab-1893206",
+        "title": "FCA, Buy Now Pay Later for consumers",
+        "pin": "6 August 2026, What’s regulated, What’s not regulated and Refunds",
+        "supports": "The consumer explanation distinguishes same-business credit from third-party finance and identifies the date of entry into the agreement."
+      },
+      {
+        "url": "https://www.fca.org.uk/firms/regulating-buy-now-pay-later#section-who-this-applies-to",
+        "title": "FCA, regulating Buy Now Pay Later",
+        "pin": "15 July 2026, Who this applies to",
+        "supports": "The FCA identifies the additional case in which an arrangement with a merchant makes the lender the legal supplier."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2025/859/made#article-3",
+        "title": "Financial Services and Markets Act 2000 (Regulated Activities etc.) (Amendment) Order 2025",
+        "pin": "SI 2025/859, articles 1 and 3(3), inserting article 60F(7A)–(7C) into the Regulated Activities Order",
+        "supports": "Article 60F(7A)(b) expressly covers the lender’s prior purchase arrangement. The date of the agreement and absence of security over land matter."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/75/2026-12-01",
+        "title": "Consumer Credit Act 1974, creditor liability for supplier breaches",
+        "pin": "Section 75(1) and (3)",
+        "supports": "The statutory price test uses the cash price of the single item. Liability still depends on the type of agreement, the supplier claim and other exclusions."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2001/544/article/60F/2026-12-01",
+        "title": "Regulated Activities Order 2001, instalment exemptions",
+        "pin": "Article 60F(2), (7A)–(7C)",
+        "supports": "The different-party and onward-sale routes remove the exemption subject to the specified conditions and exceptions."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/11/2026-12-01",
+        "title": "Consumer Credit Act 1974, restricted use",
+        "pin": "Section 11(1)(a)–(b) and (3)",
+        "supports": "The other party to the financed sale matters. A restriction on paper alone might leave the buyer free in fact."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/12/2026-12-01",
+        "title": "Consumer Credit Act 1974, credit involving a supplier",
+        "pin": "Section 12(a)–(c)",
+        "supports": "These categories distinguish the creditor’s own sale from a sale by someone else under prior arrangements. Only (b) and (c) are listed in section 75(1)."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/189/2026-12-01",
+        "title": "Consumer Credit Act 1974, interpretation",
+        "pin": "Section 189(1), supplier and regulated deferred payment credit agreement",
+        "supports": "The creditor is the supplier in a section 11(1)(a) transaction. The definition of regulated deferred payment credit refers to article 60F."
+      }
+    ]
+  }
+}

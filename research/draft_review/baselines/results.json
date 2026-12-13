@@ -1,0 +1,1804 @@
+{
+  "TX-D1": {
+    "title": "The two minima come from three instruments",
+    "note": "Start with the 1996 Regulations. Change the fraction under the 1997 instrument and the cash amount under the 2008 instrument. For the years in the comparison the excess must reach both £1,000 and one fifth of the assessed amount. The draft would replace all three instruments for new payment years and preserve them for earlier years.",
+    "later": "The section 59A wording matched on 1 December 2026. Both XML files flag a prospective change to subsection (1)(a). The instruction would replace “section 9” with “section 8 or 8A”. Its paragraph still carries a prospective label in December, but Parliament repealed the entire Schedule on 18 March 2026, before the appointed day of 6 April. The three instruments prescribing the thresholds were checked as made, outside the dated comparison.",
+    "later_sources": [
+      {
+        "label": "Section 59A in December",
+        "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01"
+      },
+      {
+        "label": "Finance (No. 2) Act 2017, Schedule 14 paragraph 23",
+        "url": "https://www.legislation.gov.uk/ukpga/2017/32/schedule/14/paragraph/23/enacted"
+      },
+      {
+        "label": "Appointment, SI 2021/1079 regulation 2",
+        "url": "https://www.legislation.gov.uk/uksi/2021/1079/made"
+      },
+      {
+        "label": "Postponement, SI 2024/422 regulation 2",
+        "url": "https://www.legislation.gov.uk/uksi/2024/422/made"
+      },
+      {
+        "label": "Repeal, Finance Act 2026 section 258(6)–(8)",
+        "url": "https://www.legislation.gov.uk/ukpga/2026/11/section/258/enacted#section-258-6"
+      },
+      {
+        "label": "Replacement appointment and revocations, SI 2026/356",
+        "url": "https://www.legislation.gov.uk/uksi/2026/356/made"
+      },
+      {
+        "label": "Schedule 14 and its paragraph labels in December (XML)",
+        "url": "https://www.legislation.gov.uk/ukpga/2017/32/schedule/14/2026-12-01/data.xml"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "title": "The Income Tax (Payments on Account) Regulations 1996",
+        "pin": "SI 1996/1654, regulations 1–4",
+        "version": "As made",
+        "url": "https://www.legislation.gov.uk/uksi/1996/1654/made",
+        "xml_url": "https://www.legislation.gov.uk/uksi/1996/1654/made/data.xml",
+        "xml_sha256": "e1536b46c1cfe3c619f50b27d492b849d7962deba92c8165031ed33bc441a9ef",
+        "sha256": "492f9d08f64c85805558ed9d4bbc979105e271c1683f7479cec040f25d2d2dfe",
+        "anchors": [
+          "regulation-1",
+          "regulation-2",
+          "regulation-3",
+          "regulation-4"
+        ],
+        "note": "All four regulations as made. Regulation 1 starts the amount and the proportion in different assessment years. The original £500 and one quarter are the starting figures for the next two changes.",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "1(1)",
+            "text": "These Regulations may be cited as the Income Tax (Payments on Account) Regulations 1996 and shall come into force on 17th July 1996.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(2)",
+            "text": "Regulation 3 shall have effect as respects the year 1996–97 and subsequent years of assessment.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(3)",
+            "text": "Regulation 4 shall have effect as respects the year 1997–98 and subsequent years of assessment.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "2",
+            "text": "In these Regulations “subsection (1)” means subsection (1) of section 59A of the Taxes Management Act 1970.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "3",
+            "text": "The prescribed amount for the purposes of paragraph (c) of subsection (1) is the amount of £500.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "4",
+            "text": "The prescribed proportion for the purposes of paragraph (d) of subsection (1), that is to say, the proportion which the relevant amount as mentioned in paragraph (c) of subsection (1) bears to the assessed amount as mentioned in paragraph (b) of subsection (1), is the proportion of one to four.",
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "role": "amendment",
+        "title": "The Income Tax (Payments on Account) (Amendment) Regulations 1997",
+        "pin": "SI 1997/2491, regulations 1 and 2",
+        "version": "As made",
+        "url": "https://www.legislation.gov.uk/uksi/1997/2491/made",
+        "xml_url": "https://www.legislation.gov.uk/uksi/1997/2491/made/data.xml",
+        "xml_sha256": "ffc8d69f5a20f68a26cb6a50d1b4d983409565a1d9360bb8cb928d30fc12e4a4",
+        "sha256": "57e686a8be422c4840effc61933b2c543010fcf6ae1d9c9332c673acebd3e8dd",
+        "anchors": [
+          "regulation-1",
+          "regulation-2"
+        ],
+        "note": "The complete amendment changes the denominator in regulation 4 from four to five. Read the resulting proportion against section 59A(1)(d).",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "1",
+            "text": "These Regulations may be cited as the Income Tax (Payments on Account) (Amendment) Regulations 1997 and shall come into force on 7th November 1997.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "2",
+            "text": "In regulation 4 of the Income Tax (Payments on Account) Regulations 1996 for the word “four” there shall be substituted the word “five”.",
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "role": "amendment",
+        "title": "The Income Tax (Payments on Account) (Amendment) Regulations 2008",
+        "pin": "SI 2008/838, regulations 1 and 2",
+        "version": "As made",
+        "url": "https://www.legislation.gov.uk/uksi/2008/838/made",
+        "xml_url": "https://www.legislation.gov.uk/uksi/2008/838/made/data.xml",
+        "xml_sha256": "38c3c99f3cf9f4675ba037940f5e08cd5362df9ef3c0efa52f4345ce29fa9a92",
+        "sha256": "e2a76ac97f4dd786c111cae3fd7c8338d38eb69ef32d0e7be1ae68722f05e2e5",
+        "anchors": [
+          "regulation-1",
+          "regulation-2"
+        ],
+        "note": "Both regulations are shown. The parenthesis calls this the assessed amount. The instruction changes only the sum in regulation 3, which still points to the excess in section 59A(1)(c).",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "",
+            "text": "Citation, commencement and effect",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "1",
+            "text": "These Regulations may be cited as the Income Tax (Payments on Account) (Amendment) Regulations 2008, shall come into force on 6th April 2009 and shall have effect as respects the year 2009-10 and subsequent years of assessment.",
+            "depth": 0
+          },
+          {
+            "kind": "heading",
+            "number": "",
+            "text": "Amendment of the Income Tax (Payments on Account) Regulations 1996",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "2",
+            "text": "In regulation 3 of the Income Tax (Payments on Account) Regulations 1996 (which prescribes the assessed amount for the purposes of section 59A(1)(c) of the Taxes Management Act 1970) for “£500” substitute “£1,000”.",
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "Taxes Management Act 1970",
+        "pin": "Section 59A(1), (8) and (9)",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01/data.xml",
+        "xml_sha256": "a8ef47f16ffc816e761433d2c06c63da73927364fe792238d2707dffbdddbbaf",
+        "sha256": "a697bb078739c222a41f9391885635d7caaf8efe53a433bb76816d7da2570105",
+        "anchors": [
+          "section-59A-1",
+          "section-59A-8",
+          "section-59A-9"
+        ],
+        "note": "These three subsections supply the tests, the adjustment to deductions and the power to disapply the section. Read on past (8)(b) for the subtraction. Its dots are in the source. Other subsections, including the instalment machinery, are outside this extract. The comparison assumes an ordinary section 9 assessment and no direction.",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "(1)",
+            "text": "Subject to subsection (9) below, this section applies to any person (the taxpayer) as regards a year of assessment if as regards the immediately preceding year—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "he is assessed to income tax under section 9 of this Act in any amount, and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "that amount (the assessed amount) exceeds the amount of any income tax which has been deducted at source, and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(c)",
+            "text": "the amount of the excess (the relevant amount) is not less than such amount as may be prescribed by regulations made by the Board, and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(d)",
+            "text": "the proportion which the relevant amount bears to the assessed amount is not less than such proportion as may be so prescribed.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(8)",
+            "text": "In this section, in relation to a year of assessment, any reference to the amount of any income tax deducted at source is a reference to the amount by which the aggregate of the following, namely—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "any income tax deducted or treated as deducted from any income, or treated as paid on any income, in respect of the year, and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "any amounts which, in respect of the year, are to be deducted at source under PAYE regulations in subsequent years, ...",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "exceeds the aggregate of any amounts which, in the year, are deducted at source under PAYE regulations in respect of previous years.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(9)",
+            "text": "If, at any time before the 31st January next following a year of assessment, an officer of the Board so directs—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "this section shall not apply, and shall be deemed never to have applied, as regards that year to any person specified in the direction; and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "there shall be made all such adjustments, whether by the repayment of amounts paid on account or otherwise, as may be required to give effect to the direction.",
+            "depth": 1
+          }
+        ]
+      }
+    ],
+    "draft_sha256": "fbd12aabbaf27cce8105460e424b4ad61cc3931b392e344b1344fc5b866ef46c"
+  },
+  "CJ-D1": {
+    "title": "The six rows and the words that introduce them",
+    "note": "The substitution starts at “on the day shown” and ends with row 6. The retained opening differs between sources. The 2011 instruction gives “claim form, served within the United Kingdom”. The XML below puts those four words before the comma. The table itself agrees. The timing calculation assumes a permitted method and valid service.",
+    "later": "The XML still put the qualification before the comma on 1 December 2026. The Ministry of Justice text follows the amending instruction. Both leave fax completion and the fallback transmission day as separate questions. A transmission crossing midnight needs a factual and legal assessment.",
+    "later_sources": [
+      {
+        "label": "Rule 6.26 in December",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2026-12-01"
+      },
+      {
+        "label": "Ministry of Justice, Part 6",
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06#6.26"
+      },
+      {
+        "label": "Rule 6.26 on 5 April 2011",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2011-04-05"
+      },
+      {
+        "label": "Rule 6.26 on 6 April 2011",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2011-04-06"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "title": "The Civil Procedure Rules 1998",
+        "pin": "Rule 6.26 in full",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01/data.xml",
+        "xml_sha256": "d9f9dfaedaaa9593b3e866e56edc46e8052fbdd6140c1da7b629eeb841367c29",
+        "sha256": "ed5af93cb807f1247e826ac50b8a4204bfecf62d277bad3cb41adcc5c9e18870",
+        "anchors": [
+          "rule-6.26"
+        ],
+        "note": "The opening and closing reference to the practice direction are included so that the limits of the substitution are visible. The final parenthesis would stay. Keep the different fallback in row 4.",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "",
+            "text": "Deemed Service",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "6.26",
+            "text": "A document, other than a claim form within the United Kingdom, served in accordance with these Rules or any relevant practice direction is deemed to be served on the day shown in the following table—",
+            "depth": 0
+          },
+          {
+            "kind": "table-head",
+            "number": "",
+            "text": "Deemed date of service",
+            "depth": 0,
+            "label": "Method of service"
+          },
+          {
+            "kind": "table-row",
+            "number": "1.",
+            "text": "The second day after it was posted, left with, delivered to or collected by the relevant service provider provided that day is a business day; or\nif not, the next business day after that day.",
+            "depth": 0,
+            "label": "First class post (or other service which provides for delivery on the next business day)"
+          },
+          {
+            "kind": "table-row",
+            "number": "2.",
+            "text": "The second day after it was left with, delivered to or collected by the relevant service provider provided that day is a business day; or\nif not, the next business day after that day.",
+            "depth": 0,
+            "label": "Document exchange"
+          },
+          {
+            "kind": "table-row",
+            "number": "3.",
+            "text": "If it is delivered to or left at the permitted address on a business day before 4.30p.m., on that day; or\nin any other case, on the next business day after that day.",
+            "depth": 0,
+            "label": "Delivering the document to or leaving it at a permitted address"
+          },
+          {
+            "kind": "table-row",
+            "number": "4.",
+            "text": "If the transmission of the fax is completed on a business day before 4.30p.m., on that day; or\nin any other case, on the next business day after the day on which it was transmitted.",
+            "depth": 0,
+            "label": "Fax"
+          },
+          {
+            "kind": "table-row",
+            "number": "5.",
+            "text": "If the e-mail or other electronic transmission is sent on a business day before 4.30p.m., on that day; or\nin any other case, on the next business day after the day on which it was sent.",
+            "depth": 0,
+            "label": "Other electronic method"
+          },
+          {
+            "kind": "table-row",
+            "number": "6.",
+            "text": "If the document is served personally before 4.30p.m. on a business day, on that day; or\nin any other case, on the next business day after that day.",
+            "depth": 0,
+            "label": "Personal service"
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "(Paragraphs 10.1 to 10.7 of Practice Direction 6A contain examples of how the date of deemed service is calculated.)",
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "role": "amendment",
+        "title": "The Civil Procedure (Amendment) Rules 2011",
+        "pin": "SI 2011/88, rule 1 and rule 4 opening words and (p)",
+        "version": "As made",
+        "url": "https://www.legislation.gov.uk/uksi/2011/88/made",
+        "xml_url": "https://www.legislation.gov.uk/uksi/2011/88/made/data.xml",
+        "xml_sha256": "ca72741f2828d4f0e7f0939516c2ebc8b78401b4486c0c345ea94b2fa1ec49e6",
+        "sha256": "c7c9d56776112910193a6c8405e0a2bd809f39cb4f72144163bb53a406191ce9",
+        "anchors": [
+          "article-1",
+          "article-4",
+          "article-4-p"
+        ],
+        "note": "Rule 1 dates the change. Rule 4(p) gives the insertion point. Other amendments in rule 4 and the remaining rules are omitted. The XML calls the two rules article-1 and article-4.",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "",
+            "text": "Citation, commencement and interpretation",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "1",
+            "text": "These Rules may be cited as the Civil Procedure (Amendment) Rules 2011, and come into force on 6th April 2011.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "4",
+            "text": "In Part 6—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(p)",
+            "text": "in rule 6.26, after “claim form, served” insert “within the United Kingdom”;",
+            "depth": 1
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "The Civil Procedure Rules 1998",
+        "pin": "Rule 6.2, opening words and (a)–(b)",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.2/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.2/2025-01-01/data.xml",
+        "xml_sha256": "802c8a07c46a84fee8a9daebfe70f9ccff91a1f7e210c22cbbd67527f60d779e",
+        "sha256": "0d184b46ed797016dcba12dad1031da4abeaf2ae8fd4339462208865807fb8d9",
+        "anchors": [
+          "rule-6.2",
+          "rule-6.2-a",
+          "rule-6.2-b"
+        ],
+        "note": "These two definitions determine the calendar by place of service. The remaining definitions are omitted.",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "",
+            "text": "Interpretation",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "6.2",
+            "text": "In this Part—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "“bank holiday” means a bank holiday under the Banking and Financial Dealings Act 1971 in the part of the United Kingdom where service is to take place;",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "“business day” means any day except Saturday, Sunday, a bank holiday, Good Friday or Christmas Day;",
+            "depth": 1
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "The Civil Procedure Rules 1998",
+        "pin": "Rule 6.22 in full",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.22/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.22/2025-01-01/data.xml",
+        "xml_sha256": "0cedeffcf533cc1a02a7923d11d6ae3f53e62a0d8c5a4c24aff2abe471eb8204",
+        "sha256": "0da857106e89e43541accc9a88cea4dd45c027def7903bb617c3c31187daec92",
+        "anchors": [
+          "rule-6.22"
+        ],
+        "note": "Check whether personal service is required or available before using row 6. Paragraph (3) points to rule 6.5(3). The dots in paragraph (2)(a) appear in the source.",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "6.22",
+            "text": "Personal service",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(1)",
+            "text": "Where required by another Part, any other enactment, a practice direction or a court order, a document must be served personally.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(2)",
+            "text": "In other cases, a document may be served personally except—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "where the party to be served has given an address for service under rule 6.23...; or",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "in any proceedings by or against the Crown.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(3)",
+            "text": "A document may be served personally as if the document were a claim form in accordance with rule 6.5(3).",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "(For service out of the jurisdiction see rules 6.40 to 6.47.)",
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "The Civil Procedure Rules 1998",
+        "pin": "Rule 6.5(3)",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.5/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.5/2025-01-01/data.xml",
+        "xml_sha256": "37b3350dd8f6764078f8ded49731572252b15ac3b5ce43d2572568c72cfe0e6f",
+        "sha256": "b4a0c13bff393844a56a2bd6c29daddcc2319c1193b47b5d161658767becd73e",
+        "anchors": [
+          "rule-6.5-3"
+        ],
+        "note": "Only the paragraph imported by rule 6.22(3) is shown. For a company the recipient’s position matters. The claim form provisions in paragraphs (1) and (2) are outside this extract.",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "(3)",
+            "text": "A claim form is served personally on—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "an individual by leaving it with that individual;",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "a company or other corporation by leaving it with a person holding a senior position within the company or corporation; or",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(c)",
+            "text": "a partnership (where partners are being sued in the name of their firm) by leaving it with—",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(i)",
+            "text": "a partner; or",
+            "depth": 2
+          },
+          {
+            "kind": "paragraph",
+            "number": "(ii)",
+            "text": "a person who, at the time of service, has the control or management of the partnership business at its principal place of business.",
+            "depth": 2
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "The Civil Procedure Rules 1998",
+        "pin": "Rule 6.14 in full",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.14/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.14/2025-01-01/data.xml",
+        "xml_sha256": "43a7faf10482742962cb208cf6006c4790edcc4a7221049f79fa3e4063f47edc",
+        "sha256": "5f9fda4886880ef43a23b0eb656da6d8270efe7f4d1a9de7677b19a75ba5e5f6",
+        "anchors": [
+          "rule-6.14"
+        ],
+        "note": "A claim form has its own rule. Count two business days after the relevant step. The draft leaves that rule and the separate step in rule 7.5(1) alone.",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "",
+            "text": "Deemed service",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "6.14",
+            "text": "A claim form served within the United Kingdom in accordance with this Part is deemed to be served on the second business day after completion of the relevant step under rule 7.5(1).",
+            "depth": 0
+          }
+        ]
+      }
+    ],
+    "draft_sha256": "82bb309fc2b20215d5b43440ad3317d04081a2a616cd20d4cb15b9e11ec054b5"
+  },
+  "DR-INF-01": {
+    "title": "The request, the representations and the reply",
+    "note": "The draft replaces all five paragraphs. Compare the subject of the representations in paragraph (1) with the proposed words “about the failure”. Count the applicant’s 40 working days after the date of belief and the authority’s 40 after receipt of qualifying representations. The authority must also reply as soon as possible.",
+    "later": "The wording of regulation 11 matched on 1 December 2026. The transfer to the Information Commission changed another definition in regulation 2(1) and two references in regulation 18(10). The two definitions below and the UK-wide working day test still matched. An unchanged definition does not freeze the calendar.",
+    "later_sources": [
+      {
+        "label": "Regulation 11 in December",
+        "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2026-12-01"
+      },
+      {
+        "label": "Regulation 2 in December",
+        "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/2/2026-12-01"
+      },
+      {
+        "label": "Regulation 18 in December",
+        "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/18/2026-12-01"
+      },
+      {
+        "label": "Amendments, SI 2026/386 Schedule 3 paragraph 8 (PDF, page 25)",
+        "url": "https://www.legislation.gov.uk/uksi/2026/386/pdfs/uksi_20260386_en.pdf#page=25"
+      },
+      {
+        "label": "Transfer and continuity, SI 2026/1015",
+        "url": "https://www.legislation.gov.uk/uksi/2026/1015/made"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "title": "The Environmental Information Regulations 2004",
+        "pin": "Regulation 11 in full",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01/data.xml",
+        "xml_sha256": "deb2b6b14d63443ca13e0723c14acf554c6c776e44b8e0d7400a0cb2e15fae6d",
+        "sha256": "60a494f8d8c15a40ac54744810c9e6d2b3a35206d3724bddf76e0cd7fc818a40",
+        "anchors": [
+          "regulation-11"
+        ],
+        "note": "Paragraphs (1) and (2) govern the applicant. Paragraphs (3) to (5) cover reconsideration, notification and the contents of a notice following a finding of failure. The period stated for corrective action in (5)(c) is separate from the reply deadline.",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "11",
+            "text": "Representations and reconsideration",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(1)",
+            "text": "Subject to paragraph (2), an applicant may make representations to a public authority in relation to the applicant’s request for environmental information if it appears to the applicant that the authority has failed to comply with a requirement of these Regulations in relation to the request.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(2)",
+            "text": "Representations under paragraph (1) shall be made in writing to the public authority no later than 40 working days after the date on which the applicant believes that the public authority has failed to comply with the requirement.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(3)",
+            "text": "The public authority shall on receipt of the representations and free of charge—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "consider them and any supporting evidence produced by the applicant; and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "decide if it has complied with the requirement.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(4)",
+            "text": "A public authority shall notify the applicant of its decision under paragraph (3) as soon as possible and no later than 40 working days after the date of receipt of the representations.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(5)",
+            "text": "Where the public authority decides that it has failed to comply with these Regulations in relation to the request, the notification under paragraph (4) shall include a statement of—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "the failure to comply;",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "the action the authority has decided to take to comply with the requirement; and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(c)",
+            "text": "the period within which that action is to be taken.",
+            "depth": 1
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "The Environmental Information Regulations 2004",
+        "pin": "Regulation 2(1), two definitions, and (3)",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/2/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/2/2025-01-01/data.xml",
+        "xml_sha256": "d5903f1710eed472a2d88643b5dd44f4b2f4d36f6d3c237f4fd2aefa5b22d661",
+        "sha256": "f4bf0d8739edb57217f11a222eb62894d45fcccca5879a27d4f42d2b7aff3af7",
+        "anchors": [
+          "regulation-2-1",
+          "regulation-2-3"
+        ],
+        "note": "Only “the Act” and “working day” are taken from paragraph (1). Paragraph (3) qualifies the scope for Scottish public authorities. Other definitions and paragraphs are omitted.",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "(1)",
+            "text": "In these Regulations—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "“the Act” means the Freedom of Information Act 2000;",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "“working day” has the same meaning as in section 10(6) of the Act.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(3)",
+            "text": "Except as provided by regulation 12(10) a Scottish public authority is not a “public authority” for the purpose of these Regulations.",
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "Freedom of Information Act 2000",
+        "pin": "Section 10(6), definition of working day",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/10/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/10/2025-01-01/data.xml",
+        "xml_sha256": "880d5efba9f10fb55e0843cdf5e6b3cf220107d5581eaa91285ab642db69693a",
+        "sha256": "3aa8cd724551c8107e88994100f76b00c4a24d685f49d5653cf19265f00b46dd",
+        "anchors": [
+          "section-10-6"
+        ],
+        "note": "Regulation 2 imports this definition. The separate definition of the date of receipt and the rest of section 10 are omitted. A bank holiday anywhere in the UK can matter.",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "(6)",
+            "text": "In this section—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "“working day” means any day other than a Saturday, a Sunday, Christmas Day, Good Friday or a day which is a bank holiday under the Banking and Financial Dealings Act 1971 in any part of the United Kingdom.",
+            "depth": 1
+          }
+        ]
+      }
+    ],
+    "draft_sha256": "2bebefefaa4759287575d8f393e02cc0c23c03781cdaa17bb841a6af155f717f"
+  },
+  "DR-CON-01": {
+    "title": "Where the waiting period begins and ends",
+    "note": "The draft replaces subsections (6) to (8) of section 22. For a qualifying repair or replacement, count both the request or agreement day and the receipt day. If the goods still do not conform, compare the two end dates. The worked example assumes a single completed response and a right to reject.",
+    "later": "The compared text of sections 19, 22 and 24 matched on 1 December 2026. That does not answer whether delivery, agreed collection or some other event amounted to receipt in a particular case.",
+    "later_sources": [
+      {
+        "label": "Section 22 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2026-12-01"
+      },
+      {
+        "label": "Section 24 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24/2026-12-01"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "title": "Consumer Rights Act 2015",
+        "pin": "Section 22 in full",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01/data.xml",
+        "xml_sha256": "ff4043b72ab54be768e2dee139ca072c62db45cbf6c48bf108efe16076e3bf0d",
+        "sha256": "f4b81acf9ccf00f534d57ea7860f7a986299cde15d20822a1943bf62d966b48b",
+        "anchors": [
+          "section-22"
+        ],
+        "note": "Subsections (1) to (5) remain in place. They explain the original limit, including the shorter period for some perishable goods. Subsection (8) supplies the two boundaries that the draft moves to (6).",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "22",
+            "text": "Time limit for short-term right to reject",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(1)",
+            "text": "A consumer who has the short-term right to reject loses it if the time limit for exercising it passes without the consumer exercising it, unless the trader and the consumer agree that it may be exercised later.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(2)",
+            "text": "An agreement under which the short-term right to reject would be lost before the time limit passes is not binding on the consumer.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(3)",
+            "text": "The time limit for exercising the short-term right to reject (unless subsection (4) applies) is the end of 30 days beginning with the first day after these have all happened—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "ownership or (in the case of a contract for the hire of goods, a hire-purchase agreement or a conditional sales contract) possession of the goods has been transferred to the consumer,",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "the goods have been delivered, and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(c)",
+            "text": "where the contract requires the trader to install the goods or take other action to enable the consumer to use them, the trader has notified the consumer that the action has been taken.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(4)",
+            "text": "If any of the goods are of a kind that can reasonably be expected to perish after a shorter period, the time limit for exercising the short-term right to reject in relation to those goods is the end of that shorter period (but without affecting the time limit in relation to goods that are not of that kind).",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(5)",
+            "text": "Subsections (3) and (4) do not prevent the consumer exercising the short-term right to reject before something mentioned in subsection (3)(a), (b) or (c) has happened.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(6)",
+            "text": "If the consumer requests or agrees to the repair or replacement of goods, the period mentioned in subsection (3) or (4) stops running for the length of the waiting period.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(7)",
+            "text": "If goods supplied by the trader in response to that request or agreement do not conform to the contract, the time limit for exercising the short-term right to reject is then either—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "7 days after the waiting period ends, or",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "if later, the original time limit for exercising that right, extended by the waiting period.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(8)",
+            "text": "The waiting period—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "begins with the day the consumer requests or agrees to the repair or replacement of the goods, and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "ends with the day on which the consumer receives goods supplied by the trader in response to the request or agreement.",
+            "depth": 1
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "Consumer Rights Act 2015",
+        "pin": "Section 19(3)",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19/2025-01-01/data.xml",
+        "xml_sha256": "586cdbe19db32700e62f9ec90d4f8635649e0670a19fd323ee2387d5e9b332d0",
+        "sha256": "e9c9a0bf78fedbbf46ccf2416d92b5d4045e53fc8c2ccb30384cb84a0cdba96e",
+        "anchors": [
+          "section-19-3"
+        ],
+        "note": "This subsection identifies three routes for the specified cases of nonconformity. The rest of section 19 is omitted. The time calculation cannot decide which remedies are available.",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "(3)",
+            "text": "If the goods do not conform to the contract because of a breach of any of the terms described in sections 9, 10, 11, 13 and 14, or if they do not conform to the contract under section 16, the consumer's rights (and the provisions about them and when they are available) are—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "the short-term right to reject (sections 20 and 22);",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "the right to repair or replacement (section 23); and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(c)",
+            "text": "the right to a price reduction or the final right to reject (sections 20 and 24).",
+            "depth": 1
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "Consumer Rights Act 2015",
+        "pin": "Section 24(5)–(7)",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24/2025-01-01/data.xml",
+        "xml_sha256": "50548b5ee579b43e2a3a2cf5785a78ea2d39ac40ed890e919d78ff5b464f3fbc",
+        "sha256": "9517b5fade406a972adea4de118fa89f7ffa64481b4023a4ff42faf22da0ee6b",
+        "anchors": [
+          "section-24-5",
+          "section-24-6",
+          "section-24-7"
+        ],
+        "note": "These subsections concern price reduction and final rejection. Making goods available can complete a repair attempt for (5)(a). Section 22(8)(b) separately asks when the consumer receives goods. Other parts of section 24 are omitted.",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "(5)",
+            "text": "A consumer who has the right to a price reduction and the final right to reject may only exercise one (not both), and may only do so in one of these situations—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "after one repair or one replacement, the goods do not conform to the contract;",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "because of section 23(3) the consumer can require neither repair nor replacement of the goods; or",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(c)",
+            "text": "the consumer has required the trader to repair or replace the goods, but the trader is in breach of the requirement of section 23(2)(a) to do so within a reasonable time and without significant inconvenience to the consumer.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(6)",
+            "text": "There has been a repair or replacement for the purposes of subsection (5)(a) if—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "the consumer has requested or agreed to repair or replacement of the goods (whether in relation to one fault or more than one), and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "the trader has delivered goods to the consumer, or made goods available to the consumer, in response to the request or agreement.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(7)",
+            "text": "For the purposes of subsection (6) goods that the trader arranges to repair at the consumer's premises are made available when the trader indicates that the repairs are finished.",
+            "depth": 0
+          }
+        ]
+      }
+    ],
+    "draft_sha256": "682cf17ac197648f80a67d362a67b7f7b5204df93475c89c5062b444a2536005"
+  },
+  "HOU-D1": {
+    "title": "A date moves from one Act to another",
+    "note": "Only the amount applied to the tenancy deposit with the payer’s consent takes the agreement date on this route. The draft moves that rule to section 213, after subsection (6), and leaves a signpost in paragraph 7. It preserves the rule for the whole section, including the duty in subsection (1).",
+    "later": "On 1 December 2026 paragraph 7 still matched. Section 213 had changed in four places from “a shorthold” to “an assured”. The two 30-day periods survived. Commencement on 1 May 2026 covered assured tenancies outside the social housing category. Check the separate savings for existing assured tenancies that were not assured shortholds before applying the later text.",
+    "later_sources": [
+      {
+        "label": "Section 213 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/213/2026-12-01"
+      },
+      {
+        "label": "Paragraph 7 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/7/2026-12-01"
+      },
+      {
+        "label": "Section 28 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/2019/4/section/28/2026-12-01"
+      },
+      {
+        "label": "Renters’ Rights Act 2025, section 26(3)",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/26/enacted#section-26-3"
+      },
+      {
+        "label": "Commencement, SI 2026/421 regulation 2",
+        "url": "https://www.legislation.gov.uk/uksi/2026/421/regulation/2/made"
+      },
+      {
+        "label": "Savings, Schedule 6 paragraphs 11 and 12",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/schedule/6/enacted#schedule-6-paragraph-11"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "title": "Tenant Fees Act 2019",
+        "pin": "Schedule 2 paragraphs 6 and 7",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/2025-01-01#schedule-2-paragraph-6",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/2019/4/2025-01-01/data.xml",
+        "xml_sha256": "c04e0c22b1e746d1a322fef2073891c4b4739b13ddc19ba4801a057be8a6d4b9",
+        "sha256": "cf875b1ea0063b4d4e9495161b087afb498e02fa20ff7a13a5617730306755e8",
+        "anchors": [
+          "schedule-2-paragraph-6",
+          "schedule-2-paragraph-7"
+        ],
+        "note": "Paragraph 7 would be replaced. Paragraph 6 stays. It distinguishes rent from a tenancy deposit and qualifies the repayment duty under paragraph 3(a) alone. The rest of the Schedule is outside this extract.",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "6",
+            "text": "Paragraph 3(a) does not apply if or to the extent that the amount of the deposit is applied, with the consent of the person by whom it was paid—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "towards the first payment of rent under the tenancy, or",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "towards the payment of the tenancy deposit in respect of the tenancy.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "7",
+            "text": "If all or part of the amount of the deposit is applied in accordance with paragraph 6(b), the amount applied is treated for the purposes of section 213 of the Housing Act 2004 (requirements in connection with deposits) as having been received by the landlord on the date of the tenancy agreement.",
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "role": "base",
+        "title": "Housing Act 2004",
+        "pin": "Section 213 in full",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/213/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/213/2025-01-01/data.xml",
+        "xml_sha256": "d1b40be9aa43d342718bce16fd25b5511b1478599f85c92e9bfe718434007e7e",
+        "sha256": "887f91f5b02be20f8c1f16d87c23bde24c27698ae302d9d2d5c25f592e4e4cb9",
+        "anchors": [
+          "section-213"
+        ],
+        "note": "Read from subsection (6)(b) to subsection (7) to see the insertion point. Subsections (3) and (6)(b) count the date of receipt as day one. A date alone cannot establish the time of day for subsection (1). The comparison concerns English housing. The XML records a Welsh amendment in (10).",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "213",
+            "text": "Requirements relating to tenancy deposits",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(1)",
+            "text": "Any tenancy deposit paid to a person in connection with a shorthold tenancy must, as from the time when it is received, be dealt with in accordance with an authorised scheme.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(2)",
+            "text": "No person may require the payment of a tenancy deposit in connection with a shorthold tenancy which is not to be subject to the requirement in subsection (1).",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(3)",
+            "text": "Where a landlord receives a tenancy deposit in connection with a shorthold tenancy, the initial requirements of an authorised scheme must be complied with by the landlord in relation to the deposit within the period of 30 days beginning with the date on which it is received.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(4)",
+            "text": "For the purposes of this section “the initial requirements” of an authorised scheme are such requirements imposed by the scheme as fall to be complied with by a landlord on receiving such a tenancy deposit.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(5)",
+            "text": "A landlord who has received such a tenancy deposit must give the tenant and any relevant person such information relating to—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "the authorised scheme applying to the deposit,",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "compliance by the landlord with the initial requirements of the scheme in relation to the deposit, and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(c)",
+            "text": "the operation of provisions of this Chapter in relation to the deposit,",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "as may be prescribed.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(6)",
+            "text": "The information required by subsection (5) must be given to the tenant and any relevant person—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "in the prescribed form or in a form substantially to the same effect, and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "within the period of 30 days beginning with the date on which the deposit is received by the landlord.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(7)",
+            "text": "No person may, in connection with a shorthold tenancy, require a deposit which consists of property other than money.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(8)",
+            "text": "In subsection (7) “deposit” means a transfer of property intended to be held (by the landlord or otherwise) as security for—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "the performance of any obligations of the tenant, or",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "the discharge of any liability of his,",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "arising under or in connection with the tenancy.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(9)",
+            "text": "The provisions of this section apply despite any agreement to the contrary.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(10)",
+            "text": "In this section—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "“prescribed” means prescribed by an order made by the Secretary of State;",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "“property” means moveable property;",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "“relevant person” means any person who, in accordance with arrangements made with the tenant, paid the deposit on behalf of the tenant.",
+            "depth": 1
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "Tenant Fees Act 2019",
+        "pin": "Section 28(1), definition of tenancy agreement",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/2019/4/section/28/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/2019/4/section/28/2025-01-01/data.xml",
+        "xml_sha256": "1454a8140bd8b53b2ffcfaf0b720b6c1f54a622aa6b83d130efe57801ec22d07",
+        "sha256": "cab6aec54260ddbb330da6be9d4a456a592af028a7946190fd80422f8bca50ce",
+        "anchors": [
+          "section-28-1"
+        ],
+        "note": "Only the opening and this definition are shown. The agreement granting the tenancy supplies the statutory date. A move-in date alone does not establish it.",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "(1)",
+            "text": "In this Act—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "“tenancy agreement” means an agreement granting a tenancy of housing to a tenant;",
+            "depth": 1
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "Tenant Fees Act 2019",
+        "pin": "Schedule 2 paragraphs 1–4",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/2025-01-01#schedule-2-paragraph-1",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/2019/4/2025-01-01/data.xml",
+        "xml_sha256": "c04e0c22b1e746d1a322fef2073891c4b4739b13ddc19ba4801a057be8a6d4b9",
+        "sha256": "f32b4bfb33bf8a50866245829f7236beb35cae541cfd7b25f86d11804a21c913",
+        "anchors": [
+          "schedule-2-paragraph-1",
+          "schedule-2-paragraph-2",
+          "schedule-2-paragraph-3",
+          "schedule-2-paragraph-4"
+        ],
+        "note": "These four paragraphs explain the separate repayment question if the agreement comes late. The notice rule in paragraph 5 and the exceptions in paragraphs 8 to 12 are outside the example. This extract alone cannot settle a duty to repay.",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "1",
+            "text": "This Schedule applies where a holding deposit is paid to a landlord or letting agent in respect of a proposed tenancy of housing in England.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "2(1)",
+            "text": "In this Schedule “the deadline for agreement” means the fifteenth day of the period beginning with the day on which the landlord or letting agent receives the holding deposit.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(2)",
+            "text": "But the landlord or the letting agent may agree with the tenant in writing that a different day is to be the deadline for agreement for the purposes of this Schedule.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "3",
+            "text": "Subject as follows, the person who received the holding deposit must repay it if—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "the landlord and the tenant enter into a tenancy agreement relating to the housing,",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "the landlord decides before the deadline for agreement not to enter into a tenancy agreement relating to the housing, or",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(c)",
+            "text": "the landlord and the tenant fail to enter into a tenancy agreement relating to the housing before the deadline for agreement.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "4",
+            "text": "If paragraph 3 applies, the deposit must be repaid within the period of 7 days beginning with—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "where paragraph 3(a) applies, the date of the tenancy agreement,",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "where paragraph 3(b) applies, the date on which the landlord decides not to enter into the tenancy agreement, or",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(c)",
+            "text": "where paragraph 3(c) applies, the deadline for agreement.",
+            "depth": 1
+          }
+        ]
+      }
+    ],
+    "draft_sha256": "452db5695fa95b431a4d16b0afe4d8f9cdb5aa032991880810947ff1f422b0d1"
+  },
+  "PLN-D1": {
+    "title": "Three references to the recording body",
+    "note": "For the English demolition works covered by the 2001 Order, read each reference to the Royal Commission in section 8(2) as a reference to the Commission. The old name remains on the page. The draft would put the name in the Act, change subsection (5) and revoke the Order with savings.",
+    "later": "Section 8 and the definition of the Commission matched on 1 December 2026. The changed reference in this draft’s dated sources was section 88 of the separate Welsh Act. The 2001 Order is shown as made and was outside the dated comparison. An earlier notice or statement still needs to have been effective.",
+    "later_sources": [
+      {
+        "label": "Section 8 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/8/2026-12-01"
+      },
+      {
+        "label": "Section 91 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/91/2026-12-01"
+      },
+      {
+        "label": "Welsh comparator, section 88",
+        "url": "https://www.legislation.gov.uk/asc/2023/3/section/88/2026-12-01"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+        "pin": "Section 8 in full",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/8/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/8/2025-01-01/data.xml",
+        "xml_sha256": "4bed87cfaad9b75a76f8fdf412e307c031b4836ff5ea6cc11b3558938bfdaec2",
+        "sha256": "a1adcf72e13a8e50b78b19cd5e4461a3623b79473fcd0e6de0a9308415c48171",
+        "anchors": [
+          "section-8"
+        ],
+        "note": "The draft changes the references in (2)(b), (2)(c)(i) and (2)(c)(ii), replaces (4) and changes the reference in (5). The publisher marks omissions with dots. Paragraphs (4)(b) and (6)(b) contain only omission marks, shortened here to a single ellipsis each.",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "8",
+            "text": "Authorisation of works: listed building consent.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(1)",
+            "text": "Works for the alteration or extension of a listed building are authorised if—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "written consent for their execution has been granted by the local planning authority or the Secretary of State; and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "they are executed in accordance with the terms of the consent and of any conditions attached to it.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(2)",
+            "text": "Works for the demolition of a listed building are authorised if—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "such consent has been granted for their execution;",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "notice of the proposal to execute the works has been given to the Royal Commission;",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(c)",
+            "text": "after such notice has been given either—",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(i)",
+            "text": "for a period of at least one month following the grant of such consent, and before the commencement of the works, reasonable access to the building has been made available to members or officers of the Royal Commission for the purpose of recording it; or",
+            "depth": 2
+          },
+          {
+            "kind": "paragraph",
+            "number": "(ii)",
+            "text": "the Secretary of the Royal Commission, or another officer of theirs with authority to act on their behalf for the purposes of this section, has stated in writing that they have completed their recording of the building or that they do not wish to record it; and",
+            "depth": 2
+          },
+          {
+            "kind": "paragraph",
+            "number": "(d)",
+            "text": "the works are executed in accordance with the terms of the consent and of any conditions attached to it.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(3)",
+            "text": "Where—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "works for the demolition of a listed building or for its alteration or extension are executed without such consent; and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "written consent is granted by the local planning authority or the Secretary of State for the retention of the works,",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "the works are authorised from the grant of that consent.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(4)",
+            "text": "In this section “the Royal Commission” means—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "... the Royal Commission on the Historical Monuments of England; and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "…",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(5)",
+            "text": "The Secretary of State may by order provide that subsection (2) shall have effect with the substitution for the references to the Royal Commission of references to such other body as may be so specified.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(6)",
+            "text": "Such an order—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "shall apply in the case of works executed or to be executed on or after such date as may be specified in the order; ...",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "…",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(7)",
+            "text": "Consent under subsection (1), (2) or (3) is referred to in this Act as “listed building consent”.",
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "role": "base",
+        "title": "The Authorisation of Works (Listed Buildings) (England) Order 2001",
+        "pin": "SI 2001/24, articles 1 and 2",
+        "version": "As made",
+        "url": "https://www.legislation.gov.uk/uksi/2001/24/made",
+        "xml_url": "https://www.legislation.gov.uk/uksi/2001/24/made/data.xml",
+        "xml_sha256": "5ac42eef3ef69458ea94e79024dfe6c70a7c51faef87b881276d35c3f2ea286f",
+        "sha256": "3bbef710c8ce7588d36ba6510ad43507f3b50b4078602fb5c99eb855c4290161",
+        "anchors": [
+          "article-1",
+          "article-2"
+        ],
+        "note": "Both articles are shown. Article 1 fixes the place, works and date. Article 2 changes how subsection (2) has effect. Its substitutions do not extend to the definition in (4) or the power in (5).",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "1",
+            "text": "Citation, commencement, extent and application",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(1)",
+            "text": "This Order may be cited as the Authorisation of Works (Listed Buildings) (England) Order 2001 and shall come into force on 19th February 2001.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(2)",
+            "text": "This Order extends to England only.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(3)",
+            "text": "This Order shall apply to works for the demolition of a listed building executed or to be executed on or after 19th February 2001.",
+            "depth": 0
+          },
+          {
+            "kind": "heading",
+            "number": "",
+            "text": "Substitution of references to the Royal Commission",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "2",
+            "text": "Section 8(2) of the Planning (Listed Buildings and Conservation Areas) Act 1990 (authorisation of works: listed building consent) shall have effect with the substitution for each of the references to “the Royal Commission” of references to “the Commission”.",
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+        "pin": "Section 91(1), definition of the Commission",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/91/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/91/2025-01-01/data.xml",
+        "xml_sha256": "aca39845cf7c34c95c57afd41e6520b2a721702abda1a7f2ea78d0806cfa1591",
+        "sha256": "33e550bd0d25978a3264e11d0cd27c177b716ab5a934e21171d56440010198e7",
+        "anchors": [
+          "section-91-1"
+        ],
+        "note": "Only the opening qualification and the statutory name are shown. This identifies the body to which the Order refers. An authorised written statement under section 8(2)(c)(ii) must follow notice.",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "(1)",
+            "text": "In this Act, except in so far as the context otherwise requires—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "",
+            "text": "“the Commission” means the Historic Buildings and Monuments Commission for England;",
+            "depth": 1
+          }
+        ]
+      }
+    ],
+    "draft_sha256": "cf8b1539650965d63e3d0975ea14062eb6bec7cc131401bc58efce4bb39e6ae4"
+  },
+  "DR-SENT-01": {
+    "title": "The original conviction still matters",
+    "note": "The draft replaces section 2 in full. Subsection (2) preserves corresponding provisions for two kinds of later dealing. Subsection (3) protects that result when a court must treat someone as just convicted. Check the original conviction separately for each offence.",
+    "later": "The compared section 2 wording matched on 1 December 2026. Section 2 does not exclude a conviction on or after 1 December 2020. The provision alone cannot tell a court which sentencing power, saving or surcharge table applies.",
+    "later_sources": [
+      {
+        "label": "Section 2 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2026-12-01"
+      },
+      {
+        "label": "Pre-consolidation Act, section 1",
+        "url": "https://www.legislation.gov.uk/ukpga/2020/9/section/1/2026-12-01"
+      },
+      {
+        "label": "Pre-consolidation Act, Schedule 1",
+        "url": "https://www.legislation.gov.uk/ukpga/2020/9/schedule/1/2026-12-01"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "title": "Sentencing Act 2020",
+        "pin": "Section 2 in full",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01/data.xml",
+        "xml_sha256": "0f647c137d05f36accebb20df60f7691d6e10268cd09a3c7b3f9c7ea2322ca86",
+        "sha256": "7fdbd03df04e8d5f15d0cfe0ac4b51fda9428a2b0989be07a3ce596f3a1fdfd5",
+        "anchors": [
+          "section-2"
+        ],
+        "note": "The date in subsection (1) is already incorporated. The draft restates subsection (3) positively and keeps the three subsection numbers. A later court order cannot supply a missing original conviction date in the comparison.",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "2",
+            "text": "Application of Code",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(1)",
+            "text": "The Sentencing Code does not apply where a person is convicted of an offence before 1 December 2020.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(2)",
+            "text": "Accordingly, any provision that corresponds to a provision of the Sentencing Code continues on and after that date to have effect as regards dealing with a person—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "for an offence of which the person was convicted before that date, and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "in relation to a sentence passed for an offence of which the person was convicted before that date.",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(3)",
+            "text": "Where on or after that date a court is dealing with a person in relation to an offence of which the person was convicted before that date and is required to treat the person as just convicted of the offence, the requirement does not mean that subsection (2) no longer applies.",
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "role": "amendment",
+        "title": "The Sentencing Act 2020 (Commencement No. 1) Regulations 2020",
+        "pin": "SI 2020/1236, regulations 1–3 and 4(1)",
+        "version": "As made",
+        "url": "https://www.legislation.gov.uk/uksi/2020/1236/made",
+        "xml_url": "https://www.legislation.gov.uk/uksi/2020/1236/made/data.xml",
+        "xml_sha256": "1f306d4fab4c0034b7708d5e58a1ebc3c5edc3cb6a94d4c7647440285254c723",
+        "sha256": "950395b6406ba81438301725afef602ff4e8b758f786a6da47aa65eb198fbd01",
+        "anchors": [
+          "regulation-1",
+          "regulation-2",
+          "regulation-3",
+          "regulation-4-1"
+        ],
+        "note": "Regulation 2 specifies the date. Regulation 4(1) puts it into section 2(1). The other paragraphs of regulation 4 concern different provisions and are omitted.",
+        "rows": [
+          {
+            "kind": "heading",
+            "number": "",
+            "text": "Citation and commencement",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "1",
+            "text": "These Regulations may be cited as the Sentencing Act 2020 (Commencement No. 1) Regulations 2020 and come into force on 1st December 2020.",
+            "depth": 0
+          },
+          {
+            "kind": "heading",
+            "number": "",
+            "text": "Commencement of the Sentencing Act 2020",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "2",
+            "text": "The date specified for the purposes of section 416(1) of the Sentencing Act 2020 is 1st December 2020.",
+            "depth": 0
+          },
+          {
+            "kind": "heading",
+            "number": "",
+            "text": "Amendment of the Sentencing Act 2020",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "3",
+            "text": "The Sentencing Act 2020 is amended in accordance with regulation 4.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "4(1)",
+            "text": "In subsection (1) of section 2 (application of Code), for “the commencement date” substitute “1 December 2020”.",
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "role": "context",
+        "title": "Sentencing Act 2020",
+        "pin": "Section 416(1)–(4)",
+        "version": "1 January 2025",
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/416/2025-01-01",
+        "xml_url": "https://www.legislation.gov.uk/ukpga/2020/17/section/416/2025-01-01/data.xml",
+        "xml_sha256": "1db7054eeb5aaba908780e25e53b67657c2b87b90fcb4473f3fdc47c858b9b45",
+        "sha256": "340719b435187e8cfd5cb5acbc94b28f6090ec0b50f9bbb4c2c74e6410974e46",
+        "anchors": [
+          "section-416-1",
+          "section-416-2",
+          "section-416-3",
+          "section-416-4"
+        ],
+        "note": "These subsections connect general commencement to section 2 and identify qualifications. The remaining transitional and commencement rules are outside this extract. A conviction date alone does not decide those questions.",
+        "rows": [
+          {
+            "kind": "paragraph",
+            "number": "(1)",
+            "text": "This Act comes into force on 1 December 2020 (referred to in this Act as “the commencement date”).",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(2)",
+            "text": "Subsections (4) to (6) of section 407 do not apply to the power conferred by subsection (1).",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(3)",
+            "text": "The Sentencing Code has effect in accordance with section 2.",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(4)",
+            "text": "Subsection (1) is subject to—",
+            "depth": 0
+          },
+          {
+            "kind": "paragraph",
+            "number": "(a)",
+            "text": "section 417 (commencement of amendments of the Code and certain consequential amendments of other Acts),",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(b)",
+            "text": "section 418 (commencement of certain amendments of the Armed Forces Act 2006),",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(c)",
+            "text": "subsection (5), and",
+            "depth": 1
+          },
+          {
+            "kind": "paragraph",
+            "number": "(d)",
+            "text": "subsection (9) (commencement of repeal postponed until repeal of connected provisions comes into force).",
+            "depth": 1
+          }
+        ]
+      }
+    ],
+    "draft_sha256": "682fe8ae2c0980244d77d69918936c3f4cc09df3d261328d175492da82440dee"
+  }
+}

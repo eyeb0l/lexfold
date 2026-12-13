@@ -1,0 +1,534 @@
+{
+  "census": {
+    "cases": 130,
+    "opinions_majority": 22,
+    "opinions_opposed": 11,
+    "opinions_aligned": 18,
+    "editions": 161,
+    "word_copies": 391,
+    "citation_copies": 131,
+    "opinions_sole": 108,
+    "opinions_split": 1,
+    "without_word_hits": 63,
+    "without_citing_sites": 79,
+    "without_either": 41
+  },
+  "by_role": {
+    "sole": {
+      "broad": {
+        "hits": 165,
+        "cases": 52,
+        "hits_in_decision": 38,
+        "in_decision": 8,
+        "selected_hits": 11,
+        "direct": 8,
+        "disputed_hits": 3
+      },
+      "narrow": {
+        "hits": 35,
+        "cases": 19,
+        "hits_in_decision": 11,
+        "in_decision": 5,
+        "selected_hits": 4,
+        "direct": 3,
+        "disputed_hits": 2
+      },
+      "citations": {
+        "passages": 72,
+        "pairs": 70,
+        "citing": 40,
+        "cited": 36,
+        "both_proposition": 56
+      },
+      "after": {
+        "passages": 18,
+        "pairs": 16,
+        "citing": 14,
+        "cited": 14,
+        "both_proposition": 16
+      }
+    },
+    "majority": {
+      "broad": {
+        "hits": 72,
+        "cases": 11,
+        "hits_in_decision": 11,
+        "in_decision": 2,
+        "selected_hits": 3,
+        "direct": 2,
+        "disputed_hits": 0
+      },
+      "narrow": {
+        "hits": 15,
+        "cases": 5,
+        "hits_in_decision": 3,
+        "in_decision": 2,
+        "selected_hits": 0,
+        "direct": 0,
+        "disputed_hits": 0
+      },
+      "citations": {
+        "passages": 14,
+        "pairs": 14,
+        "citing": 8,
+        "cited": 13,
+        "both_proposition": 7
+      },
+      "after": {
+        "passages": 10,
+        "pairs": 10,
+        "citing": 6,
+        "cited": 10,
+        "both_proposition": 6
+      }
+    },
+    "aligned": {
+      "broad": {
+        "hits": 64,
+        "cases": 5,
+        "hits_in_decision": 17,
+        "in_decision": 1,
+        "selected_hits": 4,
+        "direct": 1,
+        "disputed_hits": 0
+      },
+      "narrow": {
+        "hits": 31,
+        "cases": 4,
+        "hits_in_decision": 16,
+        "in_decision": 1,
+        "selected_hits": 4,
+        "direct": 1,
+        "disputed_hits": 0
+      },
+      "citations": {
+        "passages": 5,
+        "pairs": 5,
+        "citing": 5,
+        "cited": 5,
+        "both_proposition": 4
+      },
+      "after": {
+        "passages": 3,
+        "pairs": 3,
+        "citing": 3,
+        "cited": 3,
+        "both_proposition": 3
+      }
+    },
+    "opposed": {
+      "broad": {
+        "hits": 19,
+        "cases": 6,
+        "hits_in_decision": 12,
+        "in_decision": 3,
+        "selected_hits": 0,
+        "direct": 0,
+        "disputed_hits": 0
+      },
+      "narrow": {
+        "hits": 7,
+        "cases": 3,
+        "hits_in_decision": 7,
+        "in_decision": 3,
+        "selected_hits": 0,
+        "direct": 0,
+        "disputed_hits": 0
+      },
+      "citations": {
+        "passages": 6,
+        "pairs": 6,
+        "citing": 2,
+        "cited": 6,
+        "both_proposition": 2
+      },
+      "after": {
+        "passages": 1,
+        "pairs": 1,
+        "citing": 1,
+        "cited": 1,
+        "both_proposition": 0
+      }
+    },
+    "split": {
+      "broad": {
+        "hits": 0,
+        "cases": 0,
+        "hits_in_decision": 0,
+        "in_decision": 0,
+        "selected_hits": 0,
+        "direct": 0,
+        "disputed_hits": 0
+      },
+      "narrow": {
+        "hits": 0,
+        "cases": 0,
+        "hits_in_decision": 0,
+        "in_decision": 0,
+        "selected_hits": 0,
+        "direct": 0,
+        "disputed_hits": 0
+      },
+      "citations": {
+        "passages": 0,
+        "pairs": 0,
+        "citing": 0,
+        "cited": 0,
+        "both_proposition": 0
+      },
+      "after": {
+        "passages": 0,
+        "pairs": 0,
+        "citing": 0,
+        "cited": 0,
+        "both_proposition": 0
+      }
+    }
+  },
+  "filters": {
+    "all": {
+      "broad": {
+        "hits": 320,
+        "cases": 67,
+        "hits_in_decision": 78,
+        "in_decision": 11,
+        "selected_hits": 18,
+        "direct": 11,
+        "disputed_hits": 3
+      },
+      "narrow": {
+        "hits": 88,
+        "cases": 26,
+        "hits_in_decision": 37,
+        "in_decision": 8,
+        "selected_hits": 8,
+        "direct": 4,
+        "disputed_hits": 2
+      },
+      "citations": {
+        "passages": 97,
+        "pairs": 92,
+        "citing": 51,
+        "cited": 46,
+        "both_proposition": 69
+      },
+      "after": {
+        "passages": 32,
+        "pairs": 29,
+        "citing": 22,
+        "cited": 25,
+        "both_proposition": 25
+      }
+    },
+    "first": {
+      "broad": {
+        "hits": 239,
+        "cases": 64,
+        "hits_in_decision": 51,
+        "in_decision": 11,
+        "selected_hits": 15,
+        "direct": 11,
+        "disputed_hits": 3
+      },
+      "narrow": {
+        "hits": 52,
+        "cases": 25,
+        "hits_in_decision": 16,
+        "in_decision": 8,
+        "selected_hits": 5,
+        "direct": 4,
+        "disputed_hits": 2
+      },
+      "citations": {
+        "passages": 86,
+        "pairs": 84,
+        "citing": 48,
+        "cited": 43,
+        "both_proposition": 63
+      },
+      "after": {
+        "passages": 28,
+        "pairs": 26,
+        "citing": 20,
+        "cited": 23,
+        "both_proposition": 22
+      }
+    },
+    "unlabelled": {
+      "broad": {
+        "hits": 256,
+        "cases": 64,
+        "hits_in_decision": 51,
+        "in_decision": 11,
+        "selected_hits": 15,
+        "direct": 11,
+        "disputed_hits": 3
+      },
+      "narrow": {
+        "hits": 53,
+        "cases": 25,
+        "hits_in_decision": 16,
+        "in_decision": 8,
+        "selected_hits": 5,
+        "direct": 4,
+        "disputed_hits": 2
+      },
+      "citations": {
+        "passages": 87,
+        "pairs": 85,
+        "citing": 49,
+        "cited": 43,
+        "both_proposition": 64
+      },
+      "after": {
+        "passages": 29,
+        "pairs": 27,
+        "citing": 21,
+        "cited": 24,
+        "both_proposition": 23
+      }
+    },
+    "heading_majority": {
+      "broad": {
+        "hits": 237,
+        "cases": 63,
+        "hits_in_decision": 49,
+        "in_decision": 10,
+        "selected_hits": 14,
+        "direct": 10,
+        "disputed_hits": 3
+      },
+      "narrow": {
+        "hits": 50,
+        "cases": 24,
+        "hits_in_decision": 14,
+        "in_decision": 7,
+        "selected_hits": 4,
+        "direct": 3,
+        "disputed_hits": 2
+      },
+      "citations": {
+        "passages": 86,
+        "pairs": 84,
+        "citing": 48,
+        "cited": 43,
+        "both_proposition": 63
+      },
+      "after": {
+        "passages": 28,
+        "pairs": 26,
+        "citing": 20,
+        "cited": 23,
+        "both_proposition": 22
+      }
+    },
+    "aligned_outcome": {
+      "broad": {
+        "hits": 301,
+        "cases": 65,
+        "hits_in_decision": 66,
+        "in_decision": 11,
+        "selected_hits": 18,
+        "direct": 11,
+        "disputed_hits": 3
+      },
+      "narrow": {
+        "hits": 81,
+        "cases": 26,
+        "hits_in_decision": 30,
+        "in_decision": 8,
+        "selected_hits": 8,
+        "direct": 4,
+        "disputed_hits": 2
+      },
+      "citations": {
+        "passages": 91,
+        "pairs": 88,
+        "citing": 51,
+        "cited": 44,
+        "both_proposition": 67
+      },
+      "after": {
+        "passages": 31,
+        "pairs": 28,
+        "citing": 21,
+        "cited": 24,
+        "both_proposition": 25
+      }
+    },
+    "without_dissent_label": {
+      "broad": {
+        "hits": 301,
+        "cases": 65,
+        "hits_in_decision": 66,
+        "in_decision": 11,
+        "selected_hits": 18,
+        "direct": 11,
+        "disputed_hits": 3
+      },
+      "narrow": {
+        "hits": 81,
+        "cases": 26,
+        "hits_in_decision": 30,
+        "in_decision": 8,
+        "selected_hits": 8,
+        "direct": 4,
+        "disputed_hits": 2
+      },
+      "citations": {
+        "passages": 91,
+        "pairs": 88,
+        "citing": 51,
+        "cited": 44,
+        "both_proposition": 67
+      },
+      "after": {
+        "passages": 31,
+        "pairs": 28,
+        "citing": 21,
+        "cited": 24,
+        "both_proposition": 25
+      }
+    }
+  },
+  "annual": {
+    "2024": {
+      "broad": {
+        "hits": 117,
+        "cases": 26,
+        "hits_in_decision": 26,
+        "in_decision": 5,
+        "selected_hits": 8,
+        "direct": 5,
+        "disputed_hits": 1
+      },
+      "narrow": {
+        "hits": 18,
+        "cases": 8,
+        "hits_in_decision": 9,
+        "in_decision": 3,
+        "selected_hits": 2,
+        "direct": 1,
+        "disputed_hits": 1
+      },
+      "citations": {
+        "passages": 9,
+        "pairs": 7,
+        "citing": 5,
+        "cited": 6,
+        "both_proposition": 6
+      },
+      "after": {
+        "passages": 7,
+        "pairs": 5,
+        "citing": 4,
+        "cited": 4,
+        "both_proposition": 5
+      }
+    },
+    "2025": {
+      "broad": {
+        "hits": 98,
+        "cases": 21,
+        "hits_in_decision": 2,
+        "in_decision": 2,
+        "selected_hits": 2,
+        "direct": 2,
+        "disputed_hits": 0
+      },
+      "narrow": {
+        "hits": 26,
+        "cases": 6,
+        "hits_in_decision": 1,
+        "in_decision": 1,
+        "selected_hits": 1,
+        "direct": 1,
+        "disputed_hits": 0
+      },
+      "citations": {
+        "passages": 40,
+        "pairs": 39,
+        "citing": 22,
+        "cited": 25,
+        "both_proposition": 29
+      },
+      "after": {
+        "passages": 15,
+        "pairs": 14,
+        "citing": 10,
+        "cited": 12,
+        "both_proposition": 12
+      }
+    },
+    "2026": {
+      "broad": {
+        "hits": 105,
+        "cases": 20,
+        "hits_in_decision": 50,
+        "in_decision": 4,
+        "selected_hits": 8,
+        "direct": 4,
+        "disputed_hits": 2
+      },
+      "narrow": {
+        "hits": 44,
+        "cases": 12,
+        "hits_in_decision": 27,
+        "in_decision": 4,
+        "selected_hits": 5,
+        "direct": 2,
+        "disputed_hits": 1
+      },
+      "citations": {
+        "passages": 48,
+        "pairs": 46,
+        "citing": 24,
+        "cited": 30,
+        "both_proposition": 34
+      },
+      "after": {
+        "passages": 10,
+        "pairs": 10,
+        "citing": 8,
+        "cited": 9,
+        "both_proposition": 8
+      }
+    }
+  },
+  "citing_pairs_in_several_opinions": [
+    [
+      "2024-41",
+      "2024-28"
+    ],
+    [
+      "2026-25",
+      "2024-16"
+    ],
+    [
+      "2026-25",
+      "2025-3"
+    ]
+  ],
+  "destination": {
+    "passages": 20,
+    "pairs": 18,
+    "cases": 8,
+    "numbered": 16,
+    "opinions": 9,
+    "sets": 19,
+    "by_position": {
+      "1": 12,
+      "-": 4,
+      "1,3": 3,
+      "2": 1
+    },
+    "after": {
+      "1": 5,
+      "-": 2,
+      "1,3": 2
+    },
+    "later_writers": [
+      "2024-28"
+    ]
+  }
+}

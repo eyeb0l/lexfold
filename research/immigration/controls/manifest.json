@@ -1,0 +1,162 @@
+{
+  "af-after": {
+    "bytes": 16007,
+    "file": "af-after.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:56+00:00",
+    "sha256": "a6f0ec2ead1f1eb09ea10206a06512f0257e3f84839993f34f7bac062989514e",
+    "url": "https://www.gov.uk/api/content/government/publications/immigration-rules-archive-8-october-2024-to-8-october-2024"
+  },
+  "af-after-pdf": {
+    "bytes": 8382085,
+    "file": "af-after-pdf.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:59+00:00",
+    "sha256": "398d6ceba8c9062731609e1c634826b5fe8e13bba5b8b35f8755644beaa6c3c2",
+    "url": "https://assets.publishing.service.gov.uk/media/67483bc76f60e7767972392b/Immigration+Rules+-+Archive+08-10-24.pdf"
+  },
+  "af-before": {
+    "bytes": 15179,
+    "file": "af-before.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:51+00:00",
+    "sha256": "445772d0f608dae3947bc026732f283c68ea0d931b28cb14157a9e99576e2500",
+    "url": "https://www.gov.uk/api/content/government/publications/immigration-rules-archive-10-september-2024-to-7-october-2024"
+  },
+  "af-before-pdf": {
+    "bytes": 6601204,
+    "file": "af-before-pdf.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:54+00:00",
+    "sha256": "21bcccd8c143ec45936719992a77cdef1e1fc16e48bdf8fa460842423c39e2a5",
+    "url": "https://assets.publishing.service.gov.uk/media/6710c8ef3b919067bb48334c/Immigration_Rules_-_Archive_10-09-24.pdf"
+  },
+  "archive": {
+    "bytes": 165393,
+    "file": "archive.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:31+00:00",
+    "sha256": "52746e16289ace3e7c8ef262006656f36e3ce7ca739a25b24ebeae90b391de5a",
+    "url": "https://www.gov.uk/api/content/government/collections/archive-immigration-rules"
+  },
+  "hc217-memo": {
+    "bytes": 62363,
+    "file": "hc217-memo.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:35+00:00",
+    "sha256": "5340e66bd0fe91984b325da69e5468b1423f4452e3f6a733eae1c6a0fa540bf4",
+    "url": "https://www.gov.uk/api/content/government/publications/statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024-accessible-version"
+  },
+  "hc584-memo": {
+    "bytes": 62102,
+    "file": "hc584-memo.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:39+00:00",
+    "sha256": "bb3504502a09162e3a14b37ad5cc34eed56c3531d6154c99cc993e06527a2938",
+    "url": "https://www.gov.uk/api/content/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-584-3-september-2026-accessible"
+  },
+  "hc590-memo": {
+    "bytes": 65718,
+    "file": "hc590-memo.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:33+00:00",
+    "sha256": "d44cff3a889da51119c6f8e69db866d8211618cd97b313b7ce29f8616396ae68",
+    "url": "https://www.gov.uk/api/content/government/publications/statement-of-changes-to-the-immigration-rules-hc-590-14-march-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-590-14-march-2023-accessible-version"
+  },
+  "hc836-memo": {
+    "bytes": 34439,
+    "file": "hc836-memo.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:37+00:00",
+    "sha256": "71f1510d27c366412982fbc81fefdd759dbc7392c582395222b782f0a401a2d6",
+    "url": "https://www.gov.uk/api/content/government/publications/statement-of-changes-to-the-immigration-rules-hc-836-24-june-2025/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-836-24-june-2025-accessible"
+  },
+  "ia-after": {
+    "bytes": 15927,
+    "file": "ia-after.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:46+00:00",
+    "sha256": "d5312578b322326b379fe6dd5fa24593b30ec143e294068085efa783e86c8b02",
+    "url": "https://www.gov.uk/api/content/government/publications/immigration-rules-archive-16-may-2024-to-5-june-2024"
+  },
+  "ia-after-pdf": {
+    "bytes": 8352139,
+    "file": "ia-after-pdf.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:49+00:00",
+    "sha256": "94706675c27438d79f1a6df70b3a69cc2b03311e8fbd8e2cc8afbd12c50bfbbd",
+    "url": "https://assets.publishing.service.gov.uk/media/66607a03d470e3279dd3366d/Immigration+Rules+-+Archive+16-05-24.pdf"
+  },
+  "ia-before": {
+    "bytes": 16009,
+    "file": "ia-before.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:41+00:00",
+    "sha256": "b872cc1972d714b5ef8f03cbca2ee553ff5aa9b30d2db286618797194b9f9d9f",
+    "url": "https://www.gov.uk/api/content/government/publications/immigration-rules-archive-11-april-2024-to-15-may-2024"
+  },
+  "ia-before-pdf": {
+    "bytes": 8347389,
+    "file": "ia-before-pdf.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:30:44+00:00",
+    "sha256": "36d180c1405d33e53b77040a74ef08ac0a3a48067167513a3a91fb8dbfafe904",
+    "url": "https://assets.publishing.service.gov.uk/media/664dc0da993111924d9d397f/Immigration+Rules+-+Archive+11-04-24.pdf"
+  },
+  "pl-after": {
+    "bytes": 10110,
+    "file": "pl-after.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:31:03+00:00",
+    "sha256": "12fc4a2ec4e91510eb918e55fc44f6b79b401aadf53fb81ac610b99e05fff924",
+    "url": "https://www.gov.uk/api/content/government/publications/immigration-rules-archive-29-july-2025-to-3-august-2025"
+  },
+  "pl-after-pdf": {
+    "bytes": 8639069,
+    "file": "pl-after-pdf.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:31:06+00:00",
+    "sha256": "cc429b84cf43049a567388dd979f9a1f186ac88c745544f6fdc09e72356e4580",
+    "url": "https://assets.publishing.service.gov.uk/media/6a6320c89a419980593b2b56/Immigration_Rules_-_Archive_29-07-25.pdf"
+  },
+  "pl-before": {
+    "bytes": 10218,
+    "file": "pl-before.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:31:01+00:00",
+    "sha256": "59d1707220124c164d655eea0466c48696f3b256b64586bce1bd9ceb47c41bad",
+    "url": "https://www.gov.uk/api/content/government/publications/immigration-rules-archive-22-july-2025-to-28-july-2025"
+  },
+  "vda-after": {
+    "bytes": 9158,
+    "file": "vda-after.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:31:13+00:00",
+    "sha256": "b28402955e6e826cc0c9f4a2551a2a3ab1565a640c1e424fe990e406374430bc",
+    "url": "https://www.gov.uk/api/content/government/publications/immigration-rules-archive-8-october-2026-to-28-october-2026"
+  },
+  "vda-after-pdf": {
+    "bytes": 8538142,
+    "file": "vda-after-pdf.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:31:16+00:00",
+    "sha256": "1f41e7c293358ad707e6e09a49e23bd217e662a7cc71a558981392055536fb85",
+    "url": "https://assets.publishing.service.gov.uk/media/6ae34bec82273a0adc7b8323/Immigration_Rules_-_Archive_08-10-26.pdf"
+  },
+  "vda-before": {
+    "bytes": 8713,
+    "file": "vda-before.json.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:31:08+00:00",
+    "sha256": "06f57e61a8deda469b422559c8222fd2cc4f9cef81fb654b45194cd054a72a5a",
+    "url": "https://www.gov.uk/api/content/government/publications/immigration-rules-archive-3-august-2026-to-7-october-2026"
+  },
+  "vda-before-pdf": {
+    "bytes": 8620144,
+    "file": "vda-before-pdf.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:31:11+00:00",
+    "sha256": "9810c3fc13e5eb1760edaeff6fca2fb64f3129308d2fb53616da5df23fe603e8",
+    "url": "https://assets.publishing.service.gov.uk/media/6accc46ab016250bca013c1c/Immigration_Rules_-_Archive_03-08-26.pdf"
+  }
+}

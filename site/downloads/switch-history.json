@@ -1,0 +1,210 @@
+{
+  "clause32": [
+    {
+      "characters": 97,
+      "sha256": "1c4fa56796ca5fd6cdfeeb1ea06fc1f4a2b70d52e25c95a398196047c687b0c4",
+      "subsection": 1
+    },
+    {
+      "characters": 797,
+      "sha256": "14a144e8d73de8ce53686cdf935d0f016b78ea74e436cadc3824a18d736ef0cb",
+      "subsection": 2
+    },
+    {
+      "characters": 99,
+      "sha256": "1a50bad884aaadb412a3a98af62cb1175f892ba090a4ee58603d8d1ed4d18c47",
+      "subsection": 3
+    },
+    {
+      "characters": 154,
+      "sha256": "3bb254998af44f16a1ce39ef6fab618293a0b4b81d63803b8663aa897c01b2e0",
+      "subsection": 4
+    }
+  ],
+  "draft_note": "bbea8e2743b50c3e0475e0ba73a87fe61f9b8b7c25388147d6a04cf61767d823",
+  "index": {
+    "53143": {
+      "display": "2023-11-29",
+      "title": "Bill 014 2023-24 (as introduced)",
+      "urls": [
+        "https://publications.parliament.uk/pa/bills/cbill/58-04/0014/230014.pdf"
+      ]
+    },
+    "54172": {
+      "display": "2024-02-06",
+      "title": "HL Bill 45 (as brought from the Commons)",
+      "urls": [
+        "https://bills-api.parliament.uk/api/v1/Publications/54172/Documents/4413/Download"
+      ]
+    },
+    "63806": {
+      "display": "2025-12-04",
+      "title": "Bill 342 2024-26 (as introduced)",
+      "urls": [
+        "https://publications.parliament.uk/pa/bills/cbill/59-01/0342/240342.pdf"
+      ]
+    },
+    "65354": {
+      "display": "2026-03-12",
+      "title": "HL Bill 177 (as brought from the Commons)",
+      "urls": [
+        "https://bills-api.parliament.uk/api/v1/Publications/65354/Documents/8003/Download",
+        "https://bills-api.parliament.uk/api/v1/Publications/65354/Documents/8004/Download"
+      ]
+    }
+  },
+  "prints": {
+    "Act 2024": {
+      "extent": 337,
+      "pages": [
+        124
+      ],
+      "projected": {
+        "paragraph": 21,
+        "parts": {
+          "film": "15",
+          "television": "15A",
+          "video games": "15"
+        },
+        "printed": 118,
+        "references_to_1217CG": 2,
+        "schedule": 2
+      },
+      "sha256": "9e998f76e8088227c6e7fd8db5b592e9a2102d4d2ff99ddf9df44d0419a46a3a"
+    },
+    "Act 2026": {
+      "extent": 560,
+      "pages": [
+        55,
+        56
+      ],
+      "projected": {
+        "period_start": "2025-11-26",
+        "printed": [
+          39,
+          40
+        ],
+        "provision": 32,
+        "step": 2
+      },
+      "sha256": "8249da71e64a12fad071fb76d77b5104ab0604ae02623728058bc83c88927918"
+    },
+    "draft.pdf": {
+      "extent": 64,
+      "pages": [
+        46
+      ],
+      "projected": {
+        "paragraph": 21,
+        "parts": {
+          "film": "15",
+          "television": "15A",
+          "video games": "15"
+        },
+        "printed": 46,
+        "references_to_1217CG": 2,
+        "schedule": 1
+      },
+      "sha256": "6b8e0c041ad985abbbbbfc8ed7102fe9c26bb1b670e3a3f56911698182f5ef30"
+    },
+    "print.pdf": {
+      "extent": 338,
+      "pages": [
+        124
+      ],
+      "projected": {
+        "paragraph": 21,
+        "parts": {
+          "film": "15",
+          "television": "15A",
+          "video games": "15"
+        },
+        "printed": 118,
+        "references_to_1217CG": 2,
+        "schedule": 2
+      },
+      "sha256": "979688a5bd408c5d4f84e6137397e54314e33d1334c2dcdd52a890846f117dcd"
+    },
+    "switch.pdf": {
+      "extent": 560,
+      "pages": [
+        55
+      ],
+      "projected": {
+        "period_start": "2025-11-26",
+        "printed": [
+          39
+        ],
+        "provision": 32,
+        "step": 2
+      },
+      "sha256": "738eb69d3a0c8886334ae379ff0e4638692f8bd550ccf03fba797d6ced6224b8"
+    }
+  },
+  "receipts": {
+    "amendment.json": {
+      "bytes": 81831,
+      "file": "amendment.json",
+      "http": 200,
+      "observed": "2026-12-13T09:00:21+00:00",
+      "sha256": "6d57a7f07bc3fec0daa4e50e9c311a49faf96385432a763664ac27d01a515bc7",
+      "url": "https://bills-api.parliament.uk/api/v1/Bills/4042/Publications"
+    },
+    "draft.html": {
+      "bytes": 80327,
+      "file": "draft.html",
+      "http": 200,
+      "observed": "2026-12-13T09:00:24+00:00",
+      "sha256": "297bf352a930f21e3497a816487b653b3f35aa01e8d3fada09d23e27efac6adf",
+      "url": "https://www.gov.uk/government/publications/reform-of-audio-visual-creative-tax-reliefs-to-expenditure-credits"
+    },
+    "draft.pdf": {
+      "bytes": 1988237,
+      "file": "draft.pdf",
+      "http": 200,
+      "observed": "2026-12-13T09:00:42+00:00",
+      "sha256": "6b8e0c041ad985abbbbbfc8ed7102fe9c26bb1b670e3a3f56911698182f5ef30",
+      "url": "https://assets.publishing.service.gov.uk/media/64b662630ea2cb001315e478/Draft_legislation_-_audiovisual_creative_tax_reliefs_reform.pdf"
+    },
+    "introduced.json": {
+      "bytes": 31931,
+      "file": "introduced.json",
+      "http": 200,
+      "observed": "2026-12-13T09:00:18+00:00",
+      "sha256": "30a6615a319c53d4e7d61bc5fb81a36a689b03cdc91f167916569053375f5123",
+      "url": "https://bills-api.parliament.uk/api/v1/Bills/3514/Publications"
+    },
+    "notes.odt": {
+      "bytes": 53656,
+      "file": "notes.odt",
+      "http": 200,
+      "observed": "2026-12-13T09:00:45+00:00",
+      "sha256": "b8bbfcf7d94205a5dcb4941a0ee717fec63a3f9cd79534e45617a6a052ff4183",
+      "url": "https://assets.publishing.service.gov.uk/media/64b662730ea2cb000d15e464/Explanatory_note_-_audiovisual_creative_tax_reliefs_reform.odt"
+    },
+    "print.pdf": {
+      "bytes": 16028572,
+      "file": "print.pdf",
+      "http": 200,
+      "observed": "2026-12-13T09:00:49+00:00",
+      "sha256": "979688a5bd408c5d4f84e6137397e54314e33d1334c2dcdd52a890846f117dcd",
+      "url": "https://bills-api.parliament.uk/api/v1/Publications/54172/Documents/4413/Download"
+    },
+    "switch.pdf": {
+      "bytes": 9705397,
+      "file": "switch.pdf",
+      "http": 200,
+      "observed": "2026-12-13T09:00:57+00:00",
+      "sha256": "738eb69d3a0c8886334ae379ff0e4638692f8bd550ccf03fba797d6ced6224b8",
+      "url": "https://bills-api.parliament.uk/api/v1/Publications/65354/Documents/8003/Download"
+    },
+    "switch.xml": {
+      "bytes": 5505211,
+      "file": "switch.xml",
+      "http": 200,
+      "observed": "2026-12-13T09:00:53+00:00",
+      "sha256": "fe67e620c7b257906a42bf7c8b0a92956eb2c61adee1cc3b64c0285c9b46479e",
+      "url": "https://bills-api.parliament.uk/api/v1/Publications/65354/Documents/8004/Download"
+    }
+  }
+}

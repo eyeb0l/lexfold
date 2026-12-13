@@ -1,0 +1,21 @@
+{% from 'parts.html' import provision %}
+<figure class="restored" aria-labelledby="reconstructed-index">
+  <figcaption>
+    <span>Corporation Tax Act 2009 · Schedule 4</span>
+    <strong>Where the 31 entries lead</strong>
+    <p>Open a group, then choose the section number to find it in the atlas. The term links to its original row on 1 January 2025. Keep any bracketed number when you read the section.</p>
+  </figcaption>
+  {% for group, rows in data|groupby('group') %}
+  <details>
+    <summary>{{ group }} <small>{{ rows|length }} entries</small></summary>
+    <dl>
+      {% for row in rows %}
+      <div>
+        <dt>{{ provision('https://www.legislation.gov.uk/ukpga/2009/4/schedule/4/2025-01-01',row.source,row.name) }}</dt>
+        <dd>{% for link in row.links %}{{ link.prefix }}<a href="{{ link.url }}">{{ link.number }}</a>{% endfor %}{{ row.tail }}</dd>
+      </div>
+      {% endfor %}
+    </dl>
+  </details>
+  {% endfor %}
+</figure>

@@ -1,0 +1,21 @@
+<section id="passages" class="try-case" aria-labelledby="passages-title" data-rows="{{ data.rows|tojson|forceescape }}" hidden>
+  <h3 id="passages-title">Which paragraphs do you keep?</h3>
+  <p>Start with all eight passages. Omit paragraph 205 and watch the answer for P.</p>
+  <div class="try-steps">
+    {% for label, value in data.presets.items() %}<button type="button" data-value="{{ value }}">{{ label }}</button>{% endfor %}
+  </div>
+  <div class="passage-inputs">
+    {% for s in data.sources %}
+    <div>
+      <label><input type="checkbox" value="{{ s.key }}" checked><span><b>{{ s.paragraphs|unique|join('–') }}</b> {{ s.role }}</span></label>
+      <a href="{{ s.href }}" aria-label="p. {{ s.page }}, paragraph {{ s.paragraphs|unique|join(' to ') }}">p. {{ s.page }}</a>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="case-result" role="status" aria-atomic="true">
+    <strong data-result></strong>
+    <p data-why></p>
+  </div>
+  <dl class="case-answers">{% for key, question in data.questions.items() %}<div><dt>{{ question }}</dt><dd data-answer="{{ key }}"></dd></div>{% endfor %}</dl>
+  <p class="case-limit">“Open” means both answers fit the retained passages. An express reservation is a separate finding. These are readings of the judgment alone.</p>
+</section>

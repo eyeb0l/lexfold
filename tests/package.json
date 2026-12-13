@@ -1,0 +1,12 @@
+{
+  "name": "lexfold-publication-checks",
+  "private": true,
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.66.0"
+  },
+  "scripts": {
+    "layout": "node layout.cjs",
+    "journeys": "node browser.cjs"
+  }
+}

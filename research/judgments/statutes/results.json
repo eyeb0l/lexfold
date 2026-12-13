@@ -1,0 +1,4238 @@
+{
+  "summary": {
+    "html": {
+      "judgments": 59,
+      "instruments": 33,
+      "pairs": 95,
+      "mentions": 179,
+      "cross_block": 0
+    },
+    "pdf": {
+      "judgments": 59,
+      "instruments": 33,
+      "pairs": 96,
+      "mentions": 180,
+      "cross_block": 1
+    },
+    "per_page": {
+      "judgments": 59,
+      "instruments": 32,
+      "pairs": 95,
+      "mentions": 179,
+      "cross_block": 0
+    },
+    "common": 94,
+    "abbreviations": {
+      "judgments": 12,
+      "instruments": 1,
+      "pairs": 12,
+      "mentions": 28,
+      "cross_block": 0
+    },
+    "by_year": {
+      "2024": {
+        "judgments": 17,
+        "instruments": 16,
+        "pairs": 24,
+        "mentions": 52,
+        "cross_block": 0
+      },
+      "2025": {
+        "judgments": 24,
+        "instruments": 26,
+        "pairs": 44,
+        "mentions": 76,
+        "cross_block": 0
+      },
+      "2026": {
+        "judgments": 18,
+        "instruments": 18,
+        "pairs": 27,
+        "mentions": 51,
+        "cross_block": 0
+      }
+    },
+    "roles": {
+      "mention": 9,
+      "comparison": 15,
+      "direct": 7,
+      "borderline": 2,
+      "route": 10,
+      "conditional": 1
+    },
+    "additional": {
+      "route": 4,
+      "mention": 3,
+      "borderline": 2,
+      "comparison": 1
+    },
+    "coverage": 263,
+    "pins": 208
+  },
+  "labels": {
+    "direct": "Direct application",
+    "route": "Part of the reasoning",
+    "comparison": "Comparison",
+    "mention": "Background",
+    "conditional": "Conditional answer",
+    "borderline": "Borderline"
+  },
+  "records": [
+    {
+      "id": "uksc-2024-4-ukpga-2003-44",
+      "case": "2024-4",
+      "instrument": "ukpga/2003/44",
+      "title": "Criminal Justice Act 2003",
+      "citation": "[2024] UKSC 4",
+      "date": "2024-02-07",
+      "name": "Hilland",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0078",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0078_judgment_7768b491e7.pdf",
+      "title_count": 9,
+      "pdf_count": 9,
+      "short_count": 0,
+      "pages": [
+        20,
+        31,
+        35,
+        36
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-6-ukpga-2015-15",
+      "case": "2024-6",
+      "instrument": "ukpga/2015/15",
+      "title": "Consumer Rights Act 2015",
+      "citation": "[2024] UKSC 6",
+      "date": "2024-02-14",
+      "name": "Armstead v Royal & Sun Alliance",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0100",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0100_judgment_a19c01ff70.pdf",
+      "title_count": 4,
+      "pdf_count": 4,
+      "short_count": 0,
+      "pages": [
+        5,
+        6,
+        13,
+        16
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-12-ukpga-1996-18",
+      "case": "2024-12",
+      "instrument": "ukpga/1996/18",
+      "title": "Employment Rights Act 1996",
+      "citation": "[2024] UKSC 12",
+      "date": "2024-04-17",
+      "name": "Secretary of State for Business and Trade v Mercer",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0080",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0080_judgment_afb6472910.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        6,
+        37
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-13-ukpga-1971-77",
+      "case": "2024-13",
+      "instrument": "ukpga/1971/77",
+      "title": "Immigration Act 1971",
+      "citation": "[2024] UKSC 13",
+      "date": "2024-04-24",
+      "name": "AM (Belarus)",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0113",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0113_judgment_1ad6b5b94b.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        3
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-13-ukpga-2002-41",
+      "case": "2024-13",
+      "instrument": "ukpga/2002/41",
+      "title": "Nationality, Immigration and Asylum Act 2002",
+      "citation": "[2024] UKSC 13",
+      "date": "2024-04-24",
+      "name": "AM (Belarus)",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0113",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0113_judgment_1ad6b5b94b.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        3
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-15-ukpga-1990-43",
+      "case": "2024-15",
+      "instrument": "ukpga/1990/43",
+      "title": "Environmental Protection Act 1990",
+      "citation": "[2024] UKSC 15",
+      "date": "2024-05-08",
+      "name": "Davies v Bridgend",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0028",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0028_judgment_fd47ac9089.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        3
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-17-ukpga-2006-46",
+      "case": "2024-17",
+      "instrument": "ukpga/2006/46",
+      "title": "Companies Act 2006",
+      "citation": "[2024] UKSC 17",
+      "date": "2024-05-15",
+      "name": "Lifestyle Equities v Ahmed",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0147",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0147_0150_judgment_e07b3b6f6a.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        11,
+        14
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-20-ukpga-2021-30",
+      "case": "2024-20",
+      "instrument": "ukpga/2021/30",
+      "title": "Environment Act 2021",
+      "citation": "[2024] UKSC 20",
+      "date": "2024-06-20",
+      "name": "Finch v Surrey County Council",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0064",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0064_judgment_c3d44bb244.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        17,
+        51
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-22-ukpga-1978-30",
+      "case": "2024-22",
+      "instrument": "ukpga/1978/30",
+      "title": "Interpretation Act 1978",
+      "citation": "[2024] UKSC 22",
+      "date": "2024-07-02",
+      "name": "Manchester Ship Canal v United Utilities",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0121",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0121_judgment_56527e29ff.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        41
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-23-ukpga-1996-18",
+      "case": "2024-23",
+      "instrument": "ukpga/1996/18",
+      "title": "Employment Rights Act 1996",
+      "citation": "[2024] UKSC 23",
+      "date": "2024-07-09",
+      "name": "Abbey Healthcare v Augusta",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0124",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0124_judgment_ee8d81c237.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        10
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-24-ukpga-1978-30",
+      "case": "2024-24",
+      "instrument": "ukpga/1978/30",
+      "title": "Interpretation Act 1978",
+      "citation": "[2024] UKSC 24",
+      "date": "2024-07-10",
+      "name": "Lipton v BA Cityflyer",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0098",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0098_judgment_ded1ff9c77.pdf",
+      "title_count": 11,
+      "pdf_count": 11,
+      "short_count": 0,
+      "pages": [
+        24,
+        68,
+        72,
+        73,
+        77,
+        82,
+        93
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-24-uksi-1998-1833",
+      "case": "2024-24",
+      "instrument": "uksi/1998/1833",
+      "title": "The Working Time Regulations 1998",
+      "citation": "[2024] UKSC 24",
+      "date": "2024-07-10",
+      "name": "Lipton v BA Cityflyer",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0098",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0098_judgment_ded1ff9c77.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        78
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-25-ukpga-2009-4",
+      "case": "2024-25",
+      "instrument": "ukpga/2009/4",
+      "title": "Corporation Tax Act 2009",
+      "citation": "[2024] UKSC 25",
+      "date": "2024-07-16",
+      "name": "Centrica Overseas Holdings v HMRC",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0183",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0183_judgment_e2e7868afe.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        3
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-26-ukpga-1971-77",
+      "case": "2024-26",
+      "instrument": "ukpga/1971/77",
+      "title": "Immigration Act 1971",
+      "citation": "[2024] UKSC 26",
+      "date": "2024-08-05",
+      "name": "QX v Home Secretary",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0181",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0181_judgment_ad5bc87722.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        13,
+        28
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-28-ukpga-1996-18",
+      "case": "2024-28",
+      "instrument": "ukpga/1996/18",
+      "title": "Employment Rights Act 1996",
+      "citation": "[2024] UKSC 28",
+      "date": "2024-09-12",
+      "name": "Tesco v USDAW",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0133",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0133_judgment_1c3393923c.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        5
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-29-ukpga-1996-18",
+      "case": "2024-29",
+      "instrument": "ukpga/1996/18",
+      "title": "Employment Rights Act 1996",
+      "citation": "[2024] UKSC 29",
+      "date": "2024-09-16",
+      "name": "HMRC v Professional Game Match Officials",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0220",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0220_judgment_8b42e07d93.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        7,
+        21
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-29-ukpga-2010-15",
+      "case": "2024-29",
+      "instrument": "ukpga/2010/15",
+      "title": "Equality Act 2010",
+      "citation": "[2024] UKSC 29",
+      "date": "2024-09-16",
+      "name": "HMRC v Professional Game Match Officials",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0220",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0220_judgment_8b42e07d93.pdf",
+      "title_count": 3,
+      "pdf_count": 3,
+      "short_count": 0,
+      "pages": [
+        7,
+        11,
+        17
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-29-ukpga-2003-1",
+      "case": "2024-29",
+      "instrument": "ukpga/2003/1",
+      "title": "Income Tax (Earnings and Pensions) Act 2003",
+      "citation": "[2024] UKSC 29",
+      "date": "2024-09-16",
+      "name": "HMRC v Professional Game Match Officials",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0220",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0220_judgment_8b42e07d93.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        3
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-29-ukpga-1992-4",
+      "case": "2024-29",
+      "instrument": "ukpga/1992/4",
+      "title": "Social Security Contributions and Benefits Act 1992",
+      "citation": "[2024] UKSC 29",
+      "date": "2024-09-16",
+      "name": "HMRC v Professional Game Match Officials",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0220",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0220_judgment_8b42e07d93.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        3
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-29-uksi-1998-1833",
+      "case": "2024-29",
+      "instrument": "uksi/1998/1833",
+      "title": "The Working Time Regulations 1998",
+      "citation": "[2024] UKSC 29",
+      "date": "2024-09-16",
+      "name": "HMRC v Professional Game Match Officials",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0220",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0220_judgment_8b42e07d93.pdf",
+      "title_count": 0,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        11
+      ],
+      "method": "pdf",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-32-ukpga-2010-15",
+      "case": "2024-32",
+      "instrument": "ukpga/2010/15",
+      "title": "Equality Act 2010",
+      "citation": "[2024] UKSC 32",
+      "date": "2024-10-23",
+      "name": "CAO v Home Secretary",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0056",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0056_judgment_00903f0c66.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        31
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-32-ukpga-2002-41",
+      "case": "2024-32",
+      "instrument": "ukpga/2002/41",
+      "title": "Nationality, Immigration and Asylum Act 2002",
+      "citation": "[2024] UKSC 32",
+      "date": "2024-10-23",
+      "name": "CAO v Home Secretary",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0056",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0056_judgment_00903f0c66.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        10
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-32-ukpga-2007-15",
+      "case": "2024-32",
+      "instrument": "ukpga/2007/15",
+      "title": "Tribunals, Courts and Enforcement Act 2007",
+      "citation": "[2024] UKSC 32",
+      "date": "2024-10-23",
+      "name": "CAO v Home Secretary",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0056",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0056_judgment_00903f0c66.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        17
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-37-ukpga-1996-18",
+      "case": "2024-37",
+      "instrument": "ukpga/1996/18",
+      "title": "Employment Rights Act 1996",
+      "citation": "[2024] UKSC 37",
+      "date": "2024-11-13",
+      "name": "RMT and another",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0180",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0180_judgment_2272e77888.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        4
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2024-43-uksi-1998-3132",
+      "case": "2024-43",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2024] UKSC 43",
+      "date": "2024-12-18",
+      "name": "Hirachand v Hirachand",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2022-0015",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2022_0015_judgment_c4635a07b1.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        4
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-1-uksi-1998-3132",
+      "case": "2025-1",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2025] UKSC 1",
+      "date": "2025-01-29",
+      "name": "The Father v Worcestershire County Council",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0111",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0111_judgment_updated_b9c7054703.pdf",
+      "title_count": 0,
+      "pdf_count": 0,
+      "short_count": 6,
+      "pages": [
+        13,
+        19,
+        22,
+        23
+      ],
+      "method": "short",
+      "role": "route",
+      "reading": "Rules 87.4 and 87.2 help explain how a judge can handle a habeas corpus application about a child. The comparison with judicial review matters to the choice of remedy.",
+      "pinpoints": [
+        {
+          "paragraphs": "43",
+          "page": 13
+        },
+        {
+          "paragraphs": "76–79",
+          "page": 22
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-2-ukpga-2009-4",
+      "case": "2025-2",
+      "instrument": "ukpga/2009/4",
+      "title": "Corporation Tax Act 2009",
+      "citation": "[2025] UKSC 2",
+      "date": "2025-02-12",
+      "name": "Royal Bank of Canada v HMRC",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0101",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0101_judgment_92d3643255.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        4,
+        17
+      ],
+      "method": "title",
+      "role": "conditional",
+      "reading": "The majority finds that the treaty disposes of the appeal. Lady Rose also explains why the payments would fall within section 1313 if the treaty allowed taxation. Lord Briggs disagrees on the treaty but agrees on section 1313.",
+      "pinpoints": [
+        {
+          "paragraphs": "6",
+          "page": 4
+        },
+        {
+          "paragraphs": "114–122",
+          "page": 34
+        },
+        {
+          "paragraphs": "124",
+          "page": 36
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-2",
+          "role": "conditional",
+          "path": "ukpga/2009/4/section/1313",
+          "pin": "114–122",
+          "date": "2025-02-12",
+          "provision": "Section 1313",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1313/2025-01-01",
+              "digest": "cd2f806d279ddab5d2d0e388e9987eb0e71be7d4f383f3cbc7ee6074dce079c3"
+            },
+            {
+              "day": "2025-02-12",
+              "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1313/2025-02-12",
+              "digest": "cd2f806d279ddab5d2d0e388e9987eb0e71be7d4f383f3cbc7ee6074dce079c3"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1313/2026-12-01",
+              "digest": "cd2f806d279ddab5d2d0e388e9987eb0e71be7d4f383f3cbc7ee6074dce079c3"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-5-ukpga-2006-46",
+      "case": "2025-5",
+      "instrument": "ukpga/2006/46",
+      "title": "Companies Act 2006",
+      "citation": "[2025] UKSC 5",
+      "date": "2025-02-19",
+      "name": "Nasir v Zavarco",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0184",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0184_judgment_adc6f1aa30.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        4
+      ],
+      "method": "title",
+      "role": "mention",
+      "reading": "Section 594 was part of the dispute about paying for shares. The later proceedings raised merger after a declaration.",
+      "pinpoints": [
+        {
+          "paragraphs": "6",
+          "page": 4
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-5-uksi-1998-3132",
+      "case": "2025-5",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2025] UKSC 5",
+      "date": "2025-02-19",
+      "name": "Nasir v Zavarco",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2021-0184",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2021_0184_judgment_adc6f1aa30.pdf",
+      "title_count": 0,
+      "pdf_count": 0,
+      "short_count": 1,
+      "pages": [
+        11
+      ],
+      "method": "short",
+      "role": "mention",
+      "reading": "Part 3 is one example of modern case management powers in the discussion of abusive litigation.",
+      "pinpoints": [
+        {
+          "paragraphs": "32",
+          "page": 10
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-6-ukpga-1981-61",
+      "case": "2025-6",
+      "instrument": "ukpga/1981/61",
+      "title": "British Nationality Act 1981",
+      "citation": "[2025] UKSC 6",
+      "date": "2025-02-26",
+      "name": "N3 and ZA",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0133",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0133_0165_judgment_66015586cc.pdf",
+      "title_count": 3,
+      "pdf_count": 3,
+      "short_count": 0,
+      "pages": [
+        3,
+        7,
+        13
+      ],
+      "method": "title",
+      "role": "direct",
+      "reading": "The Court contrasts the Home Secretary’s assessment of statelessness under section 40(4) with the fact of giving notice under section 40(5) in the law it considered. The later determination of citizenship raises a separate issue.",
+      "pinpoints": [
+        {
+          "paragraphs": "71–83",
+          "page": 24
+        },
+        {
+          "paragraphs": "90–93",
+          "page": 30
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-6",
+          "role": "direct",
+          "path": "ukpga/1981/61/section/40",
+          "pin": "71–83",
+          "date": "2025-02-26",
+          "provision": "Section 40",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/40/2025-01-01",
+              "digest": "ae37ae1162f63dfcb229f660ae57ad7fcb1b3df472cea12c2fe818a4111e3ae9"
+            },
+            {
+              "day": "2025-02-26",
+              "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/40/2025-02-26",
+              "digest": "ae37ae1162f63dfcb229f660ae57ad7fcb1b3df472cea12c2fe818a4111e3ae9"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/40/2026-12-01",
+              "digest": "ae37ae1162f63dfcb229f660ae57ad7fcb1b3df472cea12c2fe818a4111e3ae9"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        },
+        {
+          "case": "2025-6",
+          "role": "neighbour",
+          "path": "ukpga/1981/61/section/40A",
+          "pin": "31–33, 48–51, 90–93",
+          "date": "2025-02-26",
+          "provision": "Section 40A",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/40A/2025-01-01",
+              "digest": "d299340334723b9422f910f4ca14cf7475b90ce36ace31194bb59b2aba0106e4"
+            },
+            {
+              "day": "2025-02-26",
+              "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/40A/2025-02-26",
+              "digest": "d299340334723b9422f910f4ca14cf7475b90ce36ace31194bb59b2aba0106e4"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/40A/2026-12-01",
+              "digest": "592869fda2915b5906768b0d98911dfecf086fb5c30abe977b9b9b4f4b3ffa92"
+            }
+          ],
+          "edits": [
+            [],
+            [
+              {
+                "anchor": "section-40A-2B",
+                "label": "Section 40A(2B)",
+                "before": null,
+                "after": "Where—\nthe order continues to have effect during the appeal period.",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2B"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "anchor": "section-40A-2B-a",
+                "label": "Section 40A(2B)(a)",
+                "before": null,
+                "after": "an order under section 40 is made in respect of a person, and",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2B-a"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2B-b",
+                "label": "Section 40A(2B)(b)",
+                "before": null,
+                "after": "the person appeals against the decision to make the order (under this section or under section 2B of the Special Immigration Appeals Commission Act 1997),",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2B-b"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2C",
+                "label": "Section 40A(2C)",
+                "before": null,
+                "after": "The appeal period is the period—",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2C"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2C-a",
+                "label": "Section 40A(2C)(a)",
+                "before": null,
+                "after": "beginning with—",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2C-a"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2C-a-i",
+                "label": "Section 40A(2C)(a)(i)",
+                "before": null,
+                "after": "the day on which the person appeals against the decision, or",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2C-a-i"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2C-a-ii",
+                "label": "Section 40A(2C)(a)(ii)",
+                "before": null,
+                "after": "if the order is made after that day, the day on which the order is made, and",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2C-a-ii"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2C-b",
+                "label": "Section 40A(2C)(b)",
+                "before": null,
+                "after": "ending with the day on which the appeal is finally determined, withdrawn or abandoned.",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2C-b"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2D",
+                "label": "Section 40A(2D)",
+                "before": null,
+                "after": "For the purposes of subsection (2C) an appeal is not finally determined until the decision on the appeal, or on any further appeal, may not be overturned on a further appeal (ignoring the possibility of an appeal out of time with permission).",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2D"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              }
+            ]
+          ],
+          "instructions": [
+            {
+              "url": "https://www.legislation.gov.uk/ukpga/2025/25/enacted#section-1",
+              "title": "Appeals against deprivation decisions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-6-ukpga-1971-77",
+      "case": "2025-6",
+      "instrument": "ukpga/1971/77",
+      "title": "Immigration Act 1971",
+      "citation": "[2025] UKSC 6",
+      "date": "2025-02-26",
+      "name": "N3 and ZA",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0133",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0133_0165_judgment_66015586cc.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        9,
+        10
+      ],
+      "method": "title",
+      "role": "mention",
+      "reading": "The Court recalls that QX rejected the argument that the 1971 Act abolished the common law right of a British citizen to enter and remain in the UK.",
+      "pinpoints": [
+        {
+          "paragraphs": "26–28",
+          "page": 9
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-6-ukpga-2002-41",
+      "case": "2025-6",
+      "instrument": "ukpga/2002/41",
+      "title": "Nationality, Immigration and Asylum Act 2002",
+      "citation": "[2025] UKSC 6",
+      "date": "2025-02-26",
+      "name": "N3 and ZA",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0133",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0133_0165_judgment_66015586cc.pdf",
+      "title_count": 3,
+      "pdf_count": 3,
+      "short_count": 0,
+      "pages": [
+        13,
+        17,
+        19
+      ],
+      "method": "title",
+      "role": "route",
+      "reading": "Section 4 changed the appeal machinery. The sequence of amendments helps explain the distinct roles of a decision and the ensuing order.",
+      "pinpoints": [
+        {
+          "paragraphs": "32",
+          "page": 12
+        },
+        {
+          "paragraphs": "53–57",
+          "page": 17
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-7-uksi-1998-3132",
+      "case": "2025-7",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2025] UKSC 7",
+      "date": "2025-02-26",
+      "name": "Brown v Ridley",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0044",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0044_judgment_updated_6_march_2025_237329f8bf.pdf",
+      "title_count": 0,
+      "pdf_count": 0,
+      "short_count": 1,
+      "pages": [
+        12
+      ],
+      "method": "short",
+      "role": "comparison",
+      "reading": "The Court draws on the treatment of litigation as a last resort when assessing a proposed reading of the boundary provision.",
+      "pinpoints": [
+        {
+          "paragraphs": "29",
+          "page": 12
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-8-ukpga-2020-17",
+      "case": "2025-8",
+      "instrument": "ukpga/2020/17",
+      "title": "Sentencing Act 2020",
+      "citation": "[2025] UKSC 8",
+      "date": "2025-03-06",
+      "name": "JR123",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0088",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0088_judgment_updated_562562ec3b.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        13
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "Schedule 18 identifies offences within an exception to the rehabilitation arrangements in England and Wales. The challenge here is to the Northern Ireland regime.",
+      "pinpoints": [
+        {
+          "paragraphs": "28",
+          "page": 13
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-9-ukpga-1996-18",
+      "case": "2025-9",
+      "instrument": "ukpga/1996/18",
+      "title": "Employment Rights Act 1996",
+      "citation": "[2025] UKSC 9",
+      "date": "2025-03-06",
+      "name": "Saudi Arabian Embassy v Costantine",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0061",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0061_judgment_c32395bf9f.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        6
+      ],
+      "method": "title",
+      "role": "mention",
+      "reading": "The claim under this Act had been withdrawn.",
+      "pinpoints": [
+        {
+          "paragraphs": "9",
+          "page": 6
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-9-ukpga-2010-15",
+      "case": "2025-9",
+      "instrument": "ukpga/2010/15",
+      "title": "Equality Act 2010",
+      "citation": "[2025] UKSC 9",
+      "date": "2025-03-06",
+      "name": "Saudi Arabian Embassy v Costantine",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0061",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0061_judgment_c32395bf9f.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        6
+      ],
+      "method": "title",
+      "role": "route",
+      "reading": "The discrimination and harassment claims help define the state immunity question. Their merits are distinct.",
+      "pinpoints": [
+        {
+          "paragraphs": "9",
+          "page": 6
+        },
+        {
+          "paragraphs": "66–67",
+          "page": 24
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-9-uksi-1998-3132",
+      "case": "2025-9",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2025] UKSC 9",
+      "date": "2025-03-06",
+      "name": "Saudi Arabian Embassy v Costantine",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0061",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0061_judgment_c32395bf9f.pdf",
+      "title_count": 0,
+      "pdf_count": 0,
+      "short_count": 1,
+      "pages": [
+        7
+      ],
+      "method": "short",
+      "role": "mention",
+      "reading": "The solicitors applied under rule 42.3 for a declaration that they had ceased to act.",
+      "pinpoints": [
+        {
+          "paragraphs": "17",
+          "page": 7
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-9-uksi-1998-1833",
+      "case": "2025-9",
+      "instrument": "uksi/1998/1833",
+      "title": "The Working Time Regulations 1998",
+      "citation": "[2025] UKSC 9",
+      "date": "2025-03-06",
+      "name": "Saudi Arabian Embassy v Costantine",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0061",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0061_judgment_c32395bf9f.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        19,
+        24
+      ],
+      "method": "title",
+      "role": "mention",
+      "reading": "The regulations feature in the account of the earlier Benkharbouche litigation about immunity.",
+      "pinpoints": [
+        {
+          "paragraphs": "54",
+          "page": 19
+        },
+        {
+          "paragraphs": "67",
+          "page": 24
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-10-ukpga-2006-46",
+      "case": "2025-10",
+      "instrument": "ukpga/2006/46",
+      "title": "Companies Act 2006",
+      "citation": "[2025] UKSC 10",
+      "date": "2025-03-19",
+      "name": "Rukhadze v Recovery Partners",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0062",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0062_judgment_a35adc34ac.pdf",
+      "title_count": 3,
+      "pdf_count": 3,
+      "short_count": 0,
+      "pages": [
+        43,
+        92,
+        110
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "Three separate concurrences discuss the codification of directors’ duties. Lord Leggatt at 109–110 and Lord Burrows at 264 draw comparisons. Lady Rose at 325 explains why these duties did not themselves apply. These passages are outside the lead judgment.",
+      "pinpoints": [
+        {
+          "paragraphs": "109–110",
+          "page": 43
+        },
+        {
+          "paragraphs": "264",
+          "page": 92
+        },
+        {
+          "paragraphs": "325",
+          "page": 110
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-10-ukpga-2000-8",
+      "case": "2025-10",
+      "instrument": "ukpga/2000/8",
+      "title": "Financial Services and Markets Act 2000",
+      "citation": "[2025] UKSC 10",
+      "date": "2025-03-19",
+      "name": "Rukhadze v Recovery Partners",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0062",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0062_judgment_a35adc34ac.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        108
+      ],
+      "method": "title",
+      "role": "mention",
+      "reading": "Lady Rose refers to the statutory setting of the commercial arrangements in her separate concurrence. The lead judgment does not turn on that statute.",
+      "pinpoints": [
+        {
+          "paragraphs": "316",
+          "page": 107
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-11-nia-2014-8",
+      "case": "2025-11",
+      "instrument": "nia/2014/8",
+      "title": "Local Government Act (Northern Ireland) 2014",
+      "citation": "[2025] UKSC 11",
+      "date": "2025-03-26",
+      "name": "Spitalfields Historic Building Trust v Tower Hamlets",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0121",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0121_judgment_1ce2c22ed8.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        12
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "Section 37 provides a closer parallel with the English power over standing orders. The council in Hartlands did not purport to use it.",
+      "pinpoints": [
+        {
+          "paragraphs": "38",
+          "page": 11
+        },
+        {
+          "paragraphs": "81–84",
+          "page": 23
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-11",
+          "role": "comparator",
+          "path": "nia/2014/8/section/37",
+          "pin": "38, 81–84",
+          "date": "2025-03-26",
+          "provision": "Section 37",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/nia/2014/8/section/37/2025-01-01",
+              "digest": "f818e26cf9c2017a403ef06f21011ba171c6db47e8b00b8531c0f93290c586d3"
+            },
+            {
+              "day": "2025-03-26",
+              "url": "https://www.legislation.gov.uk/nia/2014/8/section/37/2025-03-26",
+              "digest": "f818e26cf9c2017a403ef06f21011ba171c6db47e8b00b8531c0f93290c586d3"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/nia/2014/8/section/37/2026-12-01",
+              "digest": "f818e26cf9c2017a403ef06f21011ba171c6db47e8b00b8531c0f93290c586d3"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-11-ukpga-1972-70",
+      "case": "2025-11",
+      "instrument": "ukpga/1972/70",
+      "title": "Local Government Act 1972",
+      "citation": "[2025] UKSC 11",
+      "date": "2025-03-26",
+      "name": "Spitalfields Historic Building Trust v Tower Hamlets",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0121",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0121_judgment_1ce2c22ed8.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        3
+      ],
+      "method": "title",
+      "role": "direct",
+      "reading": "Schedule 12 paragraph 42 and section 106 empower the council to make the contested standing orders regulating participation in a planning decision.",
+      "pinpoints": [
+        {
+          "paragraphs": "63–66",
+          "page": 18
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-11",
+          "role": "direct",
+          "path": "ukpga/1972/70/schedule/12/paragraph/42",
+          "pin": "63–66",
+          "date": "2025-03-26",
+          "provision": "Schedule 12, paragraph 42",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/12/paragraph/42/2025-01-01",
+              "digest": "fc063769ef30c842bda264ff34db2bee9cda48d6439d5becb4cca75c762d0ad1"
+            },
+            {
+              "day": "2025-03-26",
+              "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/12/paragraph/42/2025-03-26",
+              "digest": "fc063769ef30c842bda264ff34db2bee9cda48d6439d5becb4cca75c762d0ad1"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/12/paragraph/42/2026-12-01",
+              "digest": "fc063769ef30c842bda264ff34db2bee9cda48d6439d5becb4cca75c762d0ad1"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-11-nia-2011-25",
+      "case": "2025-11",
+      "instrument": "nia/2011/25",
+      "title": "Planning Act (Northern Ireland) 2011",
+      "citation": "[2025] UKSC 11",
+      "date": "2025-03-26",
+      "name": "Spitalfields Historic Building Trust v Tower Hamlets",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0121",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0121_judgment_1ce2c22ed8.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        11
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "The Court distinguishes procedures connected to a pre-determination hearing in section 30(2) from the wider power to regulate a council’s proceedings. It leaves room for the result in Hartlands.",
+      "pinpoints": [
+        {
+          "paragraphs": "38",
+          "page": 11
+        },
+        {
+          "paragraphs": "81–84",
+          "page": 23
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-11",
+          "role": "comparator",
+          "path": "nia/2011/25/section/30",
+          "pin": "38, 81–84",
+          "date": "2025-03-26",
+          "provision": "Section 30",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/nia/2011/25/section/30/2025-01-01",
+              "digest": "f583de19af6359f8a8c6dcc20da7025cb0433b5ce51c7b5c0ccd6032705ba7e6"
+            },
+            {
+              "day": "2025-03-26",
+              "url": "https://www.legislation.gov.uk/nia/2011/25/section/30/2025-03-26",
+              "digest": "f583de19af6359f8a8c6dcc20da7025cb0433b5ce51c7b5c0ccd6032705ba7e6"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/nia/2011/25/section/30/2026-12-01",
+              "digest": "f583de19af6359f8a8c6dcc20da7025cb0433b5ce51c7b5c0ccd6032705ba7e6"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-13-ukpga-2010-15",
+      "case": "2025-13",
+      "instrument": "ukpga/2010/15",
+      "title": "Equality Act 2010",
+      "citation": "[2025] UKSC 13",
+      "date": "2025-04-09",
+      "name": "Glasgow City Council v X",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0068",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0068_judgment_bd16e35d13.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        17
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "Section 149 illustrates how a duty to have due regard can operate without dictating a result.",
+      "pinpoints": [
+        {
+          "paragraphs": "44",
+          "page": 17
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-15-ukpga-2018-12",
+      "case": "2025-15",
+      "instrument": "ukpga/2018/12",
+      "title": "Data Protection Act 2018",
+      "citation": "[2025] UKSC 15",
+      "date": "2025-04-16",
+      "name": "Abbasi and linked appeals",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0052",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0052_0053_judgment_updated_May_20f91d06e1.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        27,
+        31
+      ],
+      "method": "title",
+      "role": "mention",
+      "reading": "The Act appears among possible bases for proceedings to protect privacy. The Court does not determine such a claim.",
+      "pinpoints": [
+        {
+          "paragraphs": "79",
+          "page": 27
+        },
+        {
+          "paragraphs": "91",
+          "page": 31
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-15-uksi-1998-3132",
+      "case": "2025-15",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2025] UKSC 15",
+      "date": "2025-04-16",
+      "name": "Abbasi and linked appeals",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0052",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0052_0053_judgment_updated_May_20f91d06e1.pdf",
+      "title_count": 0,
+      "pdf_count": 0,
+      "short_count": 2,
+      "pages": [
+        28,
+        38
+      ],
+      "method": "short",
+      "role": "route",
+      "reading": "Rule 19.8 is a possible way for a clinician to represent others. The judgment also identifies practical differences between their positions.",
+      "pinpoints": [
+        {
+          "paragraphs": "82",
+          "page": 28
+        },
+        {
+          "paragraphs": "113",
+          "page": 38
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-16-ukpga-2010-15",
+      "case": "2025-16",
+      "instrument": "ukpga/2010/15",
+      "title": "Equality Act 2010",
+      "citation": "[2025] UKSC 16",
+      "date": "2025-04-16",
+      "name": "For Women Scotland v Scottish Ministers",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0042",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0042_judgment_updated_16f5d72e76.pdf",
+      "title_count": 8,
+      "pdf_count": 8,
+      "short_count": 0,
+      "pages": [
+        3,
+        8,
+        9,
+        10,
+        35,
+        40,
+        44,
+        83
+      ],
+      "method": "title",
+      "role": "direct",
+      "reading": "The Court construes the terms sex, woman and man in sections 11 and 212(1) as referring to biological sex for the purposes of this Act.",
+      "pinpoints": [
+        {
+          "paragraphs": "264–267",
+          "page": 84
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-16",
+          "role": "direct",
+          "path": "ukpga/2010/15/section/11",
+          "pin": "264–267",
+          "date": "2025-04-16",
+          "provision": "Section 11",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/11/2025-01-01",
+              "digest": "6d82f63b5b4f9c55f364059cd056d239e9ff267a7ad46648c2b32dbc6ab9adf6"
+            },
+            {
+              "day": "2025-04-16",
+              "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/11/2025-04-16",
+              "digest": "6d82f63b5b4f9c55f364059cd056d239e9ff267a7ad46648c2b32dbc6ab9adf6"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/11/2026-12-01",
+              "digest": "6d82f63b5b4f9c55f364059cd056d239e9ff267a7ad46648c2b32dbc6ab9adf6"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-18-ukpga-2006-46",
+      "case": "2025-18",
+      "instrument": "ukpga/2006/46",
+      "title": "Companies Act 2006",
+      "citation": "[2025] UKSC 18",
+      "date": "2025-05-07",
+      "name": "Bilta v Tradition Financial Services",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0033",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0033_0034_judgment_d7c4a2d210.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        14
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "Section 993 supplies a criminal analogue for the argument about the scope of civil liability for fraudulent trading.",
+      "pinpoints": [
+        {
+          "paragraphs": "37–38",
+          "page": 14
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-19-ukpga-1981-61",
+      "case": "2025-19",
+      "instrument": "ukpga/1981/61",
+      "title": "British Nationality Act 1981",
+      "citation": "[2025] UKSC 19",
+      "date": "2025-05-12",
+      "name": "U3 v Home Secretary",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0145",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0145_judgment_updated_f4b6504896.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        3,
+        6
+      ],
+      "method": "title",
+      "role": "borderline",
+      "reading": "Section 40(2) gives the Home Secretary a discretion. The question is how the Special Immigration Appeals Commission must approach the assessment of risk. A wider test could count this and the parallel power over entry as direct applications.",
+      "pinpoints": [
+        {
+          "paragraphs": "9",
+          "page": 5
+        },
+        {
+          "paragraphs": "41–42",
+          "page": 14
+        },
+        {
+          "paragraphs": "51–55",
+          "page": 16
+        },
+        {
+          "paragraphs": "63–64",
+          "page": 20
+        },
+        {
+          "paragraphs": "108–109",
+          "page": 36
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-19",
+          "role": "borderline",
+          "path": "ukpga/1981/61/section/40",
+          "pin": "9, 51–55, 63–64",
+          "date": "2025-05-12",
+          "provision": "Section 40",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/40/2025-01-01",
+              "digest": "ae37ae1162f63dfcb229f660ae57ad7fcb1b3df472cea12c2fe818a4111e3ae9"
+            },
+            {
+              "day": "2025-05-12",
+              "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/40/2025-05-12",
+              "digest": "ae37ae1162f63dfcb229f660ae57ad7fcb1b3df472cea12c2fe818a4111e3ae9"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/40/2026-12-01",
+              "digest": "ae37ae1162f63dfcb229f660ae57ad7fcb1b3df472cea12c2fe818a4111e3ae9"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-19-ukpga-1971-77",
+      "case": "2025-19",
+      "instrument": "ukpga/1971/77",
+      "title": "Immigration Act 1971",
+      "citation": "[2025] UKSC 19",
+      "date": "2025-05-12",
+      "name": "U3 v Home Secretary",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0145",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0145_judgment_updated_f4b6504896.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        5
+      ],
+      "method": "title",
+      "role": "borderline",
+      "reading": "Section 3 gives a discretion over entry. The Commission reviews the security assessment in both appeals. It must also decide for itself the human rights question raised by the refusal of entry.",
+      "pinpoints": [
+        {
+          "paragraphs": "10",
+          "page": 5
+        },
+        {
+          "paragraphs": "41–42",
+          "page": 14
+        },
+        {
+          "paragraphs": "63–64",
+          "page": 20
+        },
+        {
+          "paragraphs": "108–109",
+          "page": 36
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-19",
+          "role": "borderline",
+          "path": "ukpga/1971/77/section/3",
+          "pin": "10, 41–42, 63–64, 108–109",
+          "date": "2025-05-12",
+          "provision": "Section 3",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/3/2025-01-01",
+              "digest": "20b0495b60bb863d21f0d2c0393ffa8153e7e26cbd1050aa34f4c579af47402e"
+            },
+            {
+              "day": "2025-05-12",
+              "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/3/2025-05-12",
+              "digest": "20b0495b60bb863d21f0d2c0393ffa8153e7e26cbd1050aa34f4c579af47402e"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/3/2026-12-01",
+              "digest": "c4d77352e9fa28a16ee733b01b7ffb610f75732162a47d870cb8633c6e6e5f5e"
+            }
+          ],
+          "edits": [
+            [],
+            [
+              {
+                "anchor": "section-3-1-c-iv",
+                "label": "Section 3(1)(c)(iv)",
+                "before": "a condition requiring him to report to an immigration officer or the Secretary of State; and",
+                "after": "a condition requiring him to report to an immigration officer or the Secretary of State; ...",
+                "before_ids": [
+                  "section-3-1-c-iv"
+                ],
+                "after_ids": [
+                  "section-3-1-c-iv"
+                ],
+                "before_blocks": [
+                  1,
+                  1
+                ],
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1-c-v",
+                "label": "Section 3(1)(c)(v)",
+                "before": "a condition about residence.",
+                "after": "a condition about residence;",
+                "before_ids": [
+                  "section-3-1-c-v"
+                ],
+                "after_ids": [
+                  "section-3-1-c-v"
+                ],
+                "before_blocks": [
+                  1,
+                  1
+                ],
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1-c-vi",
+                "label": "Section 3(1)(c)(vi)",
+                "before": null,
+                "after": "an electronic monitoring condition (see Schedule 1A);",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1-c-vi"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1-c-vii",
+                "label": "Section 3(1)(c)(vii)",
+                "before": null,
+                "after": "a condition requiring the person to be at a particular place between particular times, either on particular days or on any day;",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1-c-vii"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1-c-viii",
+                "label": "Section 3(1)(c)(viii)",
+                "before": null,
+                "after": "a condition requiring the person to remain within a particular area;",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1-c-viii"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1-c-ix",
+                "label": "Section 3(1)(c)(ix)",
+                "before": null,
+                "after": "a condition prohibiting the person from being in a particular area;",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1-c-ix"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1-c-x",
+                "label": "Section 3(1)(c)(x)",
+                "before": null,
+                "after": "such other conditions as the Secretary of State thinks fit.",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1-c-x"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1A",
+                "label": "Section 3(1A)",
+                "before": null,
+                "after": "A condition under any of sub-paragraphs (vi) to (x) of subsection (1)(c) may be attached to limited leave to enter or remain in the United Kingdom given to a person only if the Secretary of State considers that—",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1A"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1A-a",
+                "label": "Section 3(1A)(a)",
+                "before": null,
+                "after": "the person poses a threat to national security,",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1A-a"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1A-b",
+                "label": "Section 3(1A)(b)",
+                "before": null,
+                "after": "the person poses a threat to the safety of the public, a section of the public, a particular individual or particular individuals,",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1A-b"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1A-c",
+                "label": "Section 3(1A)(c)",
+                "before": null,
+                "after": "the person has committed an offence that is specified, or falls within a description specified, in Schedule 1 to the Serious Crime Act 2007 (serious offences),",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1A-c"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1A-d",
+                "label": "Section 3(1A)(d)",
+                "before": null,
+                "after": "the person has committed—",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1A-d"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1A-d-i",
+                "label": "Section 3(1A)(d)(i)",
+                "before": null,
+                "after": "an offence that is specified in Part 2 of Schedule 18 to the Sentencing Code (specified sexual offences),",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1A-d-i"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1A-d-ii",
+                "label": "Section 3(1A)(d)(ii)",
+                "before": null,
+                "after": "a sexual offence for the purposes of section 210A of the Criminal Procedure (Scotland) Act 1995 (extended sentences), or",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1A-d-ii"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1A-d-iii",
+                "label": "Section 3(1A)(d)(iii)",
+                "before": null,
+                "after": "an offence that is specified in Part 2 of Schedule 2 to the Criminal Justice (Northern Ireland) Order 2008 (S.I. 2008/1216 (N.I. 1)) (specified sexual offences), or",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1A-d-iii"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1A-e",
+                "label": "Section 3(1A)(e)",
+                "before": null,
+                "after": "the person—",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1A-e"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1A-e-i",
+                "label": "Section 3(1A)(e)(i)",
+                "before": null,
+                "after": "has committed, or is suspected of having committed, an offence outside the United Kingdom, and",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1A-e-i"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1A-e-ii",
+                "label": "Section 3(1A)(e)(ii)",
+                "before": null,
+                "after": "the act constituting the offence would, if it had been done in any part of the United Kingdom, have constituted an offence within paragraph (c) or (d) (other than an offence within paragraph (xxviii) of the definition of “sexual offence” in section 210A(10) of the Criminal Procedure (Scotland) Act 2010).",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1A-e-ii"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-3-1B",
+                "label": "Section 3(1B)",
+                "before": null,
+                "after": "For the purposes of subsection (1A)(e) an act punishable under the law in force in a country or territory outside the United Kingdom constitutes an offence under that law however it is described in that law.",
+                "before_ids": [],
+                "after_ids": [
+                  "section-3-1B"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              }
+            ]
+          ],
+          "instructions": [
+            {
+              "url": "https://www.legislation.gov.uk/ukpga/2025/31/section/46/enacted#section-46-2",
+              "title": "Conditions on limited leave"
+            },
+            {
+              "url": "https://www.legislation.gov.uk/uksi/2025/1318/regulation/2/made#regulation-2-f",
+              "title": "Commencement of section 46"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-19-ukpga-2002-41",
+      "case": "2025-19",
+      "instrument": "ukpga/2002/41",
+      "title": "Nationality, Immigration and Asylum Act 2002",
+      "citation": "[2025] UKSC 19",
+      "date": "2025-05-12",
+      "name": "U3 v Home Secretary",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0145",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0145_judgment_updated_f4b6504896.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        4
+      ],
+      "method": "title",
+      "role": "route",
+      "reading": "The national security certificate explains how the challenge to refusal of entry came before the Commission.",
+      "pinpoints": [
+        {
+          "paragraphs": "5",
+          "page": 4
+        },
+        {
+          "paragraphs": "11–14",
+          "page": 6
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-20-uksi-1998-3132",
+      "case": "2025-20",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2025] UKSC 20",
+      "date": "2025-05-21",
+      "name": "Darwall v Dartmoor National Park Authority",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0126",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0126_judgment_03167171c8.pdf",
+      "title_count": 0,
+      "pdf_count": 0,
+      "short_count": 1,
+      "pages": [
+        5
+      ],
+      "method": "short",
+      "role": "mention",
+      "reading": "Part 8 was the procedure used to seek a declaration about wild camping.",
+      "pinpoints": [
+        {
+          "paragraphs": "13",
+          "page": 5
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-21-uksi-1998-3132",
+      "case": "2025-21",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2025] UKSC 21",
+      "date": "2025-05-21",
+      "name": "URS v BDW",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0110",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0110_judgment_updated_1f47885f41.pdf",
+      "title_count": 0,
+      "pdf_count": 0,
+      "short_count": 1,
+      "pages": [
+        69
+      ],
+      "method": "short",
+      "role": "route",
+      "reading": "Lord Leggatt explains how rules 20.6 and 20.7 allow claims for contribution in an existing action. The main judgment adopts this part of his reasoning. The date the substantive right arises is a separate question.",
+      "pinpoints": [
+        {
+          "paragraphs": "162",
+          "page": 46
+        },
+        {
+          "paragraphs": "238",
+          "page": 69
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-24-ukpga-2009-4",
+      "case": "2025-24",
+      "instrument": "ukpga/2009/4",
+      "title": "Corporation Tax Act 2009",
+      "citation": "[2025] UKSC 24",
+      "date": "2025-06-24",
+      "name": "HMRC v Dolphin Drilling",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0016",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0016_judgment_6f5629052c.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        15
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "The Court considers a suggested parallel in section 40B and expressly declines to rule on the meaning of incidental in other statutory contexts.",
+      "pinpoints": [
+        {
+          "paragraphs": "41–42",
+          "page": 15
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-25-uksi-1998-3132",
+      "case": "2025-25",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2025] UKSC 25",
+      "date": "2025-06-24",
+      "name": "Iconix v Dream Pairs",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0032",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0032_judgment_c96eb195e2.pdf",
+      "title_count": 0,
+      "pdf_count": 0,
+      "short_count": 1,
+      "pages": [
+        37
+      ],
+      "method": "short",
+      "role": "borderline",
+      "reading": "The test for appellate intervention is applied to the judge’s evaluation. The reference to rule 52.21(3) occurs inside a quotation from Lifestyle Equities, at its paragraph 50.",
+      "pinpoints": [
+        {
+          "paragraphs": "95",
+          "page": 37
+        },
+        {
+          "paragraphs": "113–116",
+          "page": 42
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-25",
+          "role": "short-name",
+          "path": "uksi/1998/3132/rule/52.21",
+          "pin": "95, 113–116",
+          "date": "2025-06-24",
+          "provision": "Rule 52.21",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/52.21/2025-01-01",
+              "digest": "4890482c1b8cf9810ce3447d771162704b84ca5e3f9c8bfcc76f635a02ca07b4"
+            },
+            {
+              "day": "2025-06-24",
+              "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/52.21/2025-06-24",
+              "digest": "4890482c1b8cf9810ce3447d771162704b84ca5e3f9c8bfcc76f635a02ca07b4"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/52.21/2026-12-01",
+              "digest": "4890482c1b8cf9810ce3447d771162704b84ca5e3f9c8bfcc76f635a02ca07b4"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-27-ukpga-2000-36",
+      "case": "2025-27",
+      "instrument": "ukpga/2000/36",
+      "title": "Freedom of Information Act 2000",
+      "citation": "[2025] UKSC 27",
+      "date": "2025-07-23",
+      "name": "Department for Business and Trade v Information Commissioner",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0178",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0178_judgment_ef067de0eb.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        3,
+        25
+      ],
+      "method": "title",
+      "role": "direct",
+      "reading": "Where several qualified exemptions apply to the same information, the majority requires the relevant public interests in maintaining them to be weighed together against disclosure under section 2(2)(b).",
+      "pinpoints": [
+        {
+          "paragraphs": "37–43",
+          "page": 20
+        },
+        {
+          "paragraphs": "47–48",
+          "page": 22
+        },
+        {
+          "paragraphs": "52",
+          "page": 24
+        },
+        {
+          "paragraphs": "59",
+          "page": 25
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-27",
+          "role": "direct",
+          "path": "ukpga/2000/36/section/2",
+          "pin": "37–42, 59",
+          "date": "2025-07-23",
+          "provision": "Section 2",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/2/2025-01-01",
+              "digest": "9b1c4372347d8b23476077e1ba2327510d20bfb8db80973cf71aae836cd6bbc7"
+            },
+            {
+              "day": "2025-07-23",
+              "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/2/2025-07-23",
+              "digest": "9b1c4372347d8b23476077e1ba2327510d20bfb8db80973cf71aae836cd6bbc7"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/2/2026-12-01",
+              "digest": "9b1c4372347d8b23476077e1ba2327510d20bfb8db80973cf71aae836cd6bbc7"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-27-ukpga-1978-30",
+      "case": "2025-27",
+      "instrument": "ukpga/1978/30",
+      "title": "Interpretation Act 1978",
+      "citation": "[2025] UKSC 27",
+      "date": "2025-07-23",
+      "name": "Department for Business and Trade v Information Commissioner",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0178",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0178_judgment_ef067de0eb.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        20,
+        35
+      ],
+      "method": "title",
+      "role": "route",
+      "reading": "The majority invokes the singular and plural rule when reading the reference to a provision in section 2(1). Compare the dissent’s objection to using section 6(c) to read exemption as plural in section 2(2)(b).",
+      "pinpoints": [
+        {
+          "paragraphs": "38",
+          "page": 20
+        },
+        {
+          "paragraphs": "45",
+          "page": 22
+        },
+        {
+          "paragraphs": "101",
+          "page": 35
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-27",
+          "role": "route",
+          "path": "ukpga/1978/30/section/6",
+          "pin": "38, 101",
+          "date": "2025-07-23",
+          "provision": "Section 6",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/6/2025-01-01",
+              "digest": "1958d6226ca58b7cb7501afd9bd066d2cd95d7de964e364faf84d9f8aa53e782"
+            },
+            {
+              "day": "2025-07-23",
+              "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/6/2025-07-23",
+              "digest": "1958d6226ca58b7cb7501afd9bd066d2cd95d7de964e364faf84d9f8aa53e782"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/6/2026-12-01",
+              "digest": "1958d6226ca58b7cb7501afd9bd066d2cd95d7de964e364faf84d9f8aa53e782"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-27-uksi-2004-3391",
+      "case": "2025-27",
+      "instrument": "uksi/2004/3391",
+      "title": "The Environmental Information Regulations 2004",
+      "citation": "[2025] UKSC 27",
+      "date": "2025-07-23",
+      "name": "Department for Business and Trade v Information Commissioner",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0178",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0178_judgment_ef067de0eb.pdf",
+      "title_count": 3,
+      "pdf_count": 3,
+      "short_count": 0,
+      "pages": [
+        24,
+        35
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "The Court considers how the environmental disclosure regime deals with aggregation. The printed instrument number at 53–54 loses its final digit.",
+      "pinpoints": [
+        {
+          "paragraphs": "53–58",
+          "page": 24
+        },
+        {
+          "paragraphs": "100",
+          "page": 35
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-27",
+          "role": "comparator",
+          "path": "uksi/2004/3391/regulation/12",
+          "pin": "53–58",
+          "date": "2025-07-23",
+          "provision": "Regulation 12",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/12/2025-01-01",
+              "digest": "ad3429ca6c84403f137b31f368520a17fa537b60d480ac765b8da54e70d295f0"
+            },
+            {
+              "day": "2025-07-23",
+              "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/12/2025-07-23",
+              "digest": "ad3429ca6c84403f137b31f368520a17fa537b60d480ac765b8da54e70d295f0"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/12/2026-12-01",
+              "digest": "ad3429ca6c84403f137b31f368520a17fa537b60d480ac765b8da54e70d295f0"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-29-ukpga-2003-44",
+      "case": "2025-29",
+      "instrument": "ukpga/2003/44",
+      "title": "Criminal Justice Act 2003",
+      "citation": "[2025] UKSC 29",
+      "date": "2025-07-23",
+      "name": "R v Hayes and R v Palombo",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0087",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0087_0088_judgment_f9b6ff1bb1.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        14
+      ],
+      "method": "title",
+      "role": "route",
+      "reading": "Section 315 inserted restrictions on the grounds of appeal following a reference to the Court of Appeal. The Court addresses their relevance at this stage.",
+      "pinpoints": [
+        {
+          "paragraphs": "44–46",
+          "page": 14
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-29-ukpga-2012-21",
+      "case": "2025-29",
+      "instrument": "ukpga/2012/21",
+      "title": "Financial Services Act 2012",
+      "citation": "[2025] UKSC 29",
+      "date": "2025-07-23",
+      "name": "R v Hayes and R v Palombo",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0087",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0087_0088_judgment_f9b6ff1bb1.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        15
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "The later statutory offence in section 91 did not exist at the time of the conduct. The charges were for conspiracy to defraud.",
+      "pinpoints": [
+        {
+          "paragraphs": "47–48",
+          "page": 15
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-30-uksi-1998-3132",
+      "case": "2025-30",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2025] UKSC 30",
+      "date": "2025-07-29",
+      "name": "Shvidler and linked appeals",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0045",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0045_0055_judgment_b490db4480.pdf",
+      "title_count": 0,
+      "pdf_count": 0,
+      "short_count": 3,
+      "pages": [
+        4,
+        36,
+        44
+      ],
+      "method": "short",
+      "role": "borderline",
+      "reading": "Part 79 governs the challenges. The reasons also address when an appellate court conducting a review may have to make its own assessment. Lord Leggatt agrees on that approach despite disagreeing in one appeal.",
+      "pinpoints": [
+        {
+          "paragraphs": "5",
+          "page": 4
+        },
+        {
+          "paragraphs": "131",
+          "page": 36
+        },
+        {
+          "paragraphs": "153",
+          "page": 44
+        },
+        {
+          "paragraphs": "164–165",
+          "page": 47
+        },
+        {
+          "paragraphs": "249",
+          "page": 69
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-30",
+          "role": "short-name",
+          "path": "uksi/1998/3132/rule/52.21",
+          "pin": "153, 164–165, 249",
+          "date": "2025-07-29",
+          "provision": "Rule 52.21",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/52.21/2025-01-01",
+              "digest": "4890482c1b8cf9810ce3447d771162704b84ca5e3f9c8bfcc76f635a02ca07b4"
+            },
+            {
+              "day": "2025-07-29",
+              "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/52.21/2025-07-29",
+              "digest": "4890482c1b8cf9810ce3447d771162704b84ca5e3f9c8bfcc76f635a02ca07b4"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/52.21/2026-12-01",
+              "digest": "4890482c1b8cf9810ce3447d771162704b84ca5e3f9c8bfcc76f635a02ca07b4"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-32-ukpga-1972-70",
+      "case": "2025-32",
+      "instrument": "ukpga/1972/70",
+      "title": "Local Government Act 1972",
+      "citation": "[2025] UKSC 32",
+      "date": "2025-07-30",
+      "name": "Wathen-Fayed",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0081",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0081_judgment_e0926fe53f.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        9
+      ],
+      "method": "title",
+      "role": "mention",
+      "reading": "Schedule 30 repealed one provision in the legislative history of the distance requirement.",
+      "pinpoints": [
+        {
+          "paragraphs": "36",
+          "page": 9
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-32-ukpga-1990-8",
+      "case": "2025-32",
+      "instrument": "ukpga/1990/8",
+      "title": "Town and Country Planning Act 1990",
+      "citation": "[2025] UKSC 32",
+      "date": "2025-07-30",
+      "name": "Wathen-Fayed",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0081",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0081_judgment_e0926fe53f.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        4
+      ],
+      "method": "title",
+      "role": "mention",
+      "reading": "Section 288 provided the route for challenging the inspector’s decision about a crematorium.",
+      "pinpoints": [
+        {
+          "paragraphs": "9",
+          "page": 4
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-33-ukpga-2000-8",
+      "case": "2025-33",
+      "instrument": "ukpga/2000/8",
+      "title": "Financial Services and Markets Act 2000",
+      "citation": "[2025] UKSC 33",
+      "date": "2025-08-01",
+      "name": "Hopcraft, Johnson and Wrench",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0157",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0157_0158_0159_judgment_updated_3rd_Sept_4a120f2cfa.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        6,
+        80
+      ],
+      "method": "title",
+      "role": "route",
+      "reading": "The regulatory scheme helps explain the dealers’ obligations. A pleaded allegation under section 138D is distinct from the unfair relationship claim under consumer credit legislation.",
+      "pinpoints": [
+        {
+          "paragraphs": "251–254",
+          "page": 80
+        },
+        {
+          "paragraphs": "300–303",
+          "page": 95
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-35-ukpga-1990-8",
+      "case": "2025-35",
+      "instrument": "ukpga/1990/8",
+      "title": "Town and Country Planning Act 1990",
+      "citation": "[2025] UKSC 35",
+      "date": "2025-10-22",
+      "name": "C G Fry & Son",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0108",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0108_judgment_f0d130452c.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        5,
+        8
+      ],
+      "method": "title",
+      "role": "direct",
+      "reading": "The effect of the grant under section 70 matters to what the authority may still revisit when considering approval under a condition.",
+      "pinpoints": [
+        {
+          "paragraphs": "61–70",
+          "page": 23
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-35",
+          "role": "direct",
+          "path": "ukpga/1990/8/section/70",
+          "pin": "60–70",
+          "date": "2025-10-22",
+          "provision": "Section 70",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/70/2025-01-01",
+              "digest": "8c7eecfa88543ed511a698aa54dae68d15e692fc0809799f22fbff2a0857d877"
+            },
+            {
+              "day": "2025-10-22",
+              "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/70/2025-10-22",
+              "digest": "8c7eecfa88543ed511a698aa54dae68d15e692fc0809799f22fbff2a0857d877"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/70/2026-12-01",
+              "digest": "eac029fa6e189204dd6ddff818b70bb1d92d8cc1fbbb084b33029f1d4dbd5d47"
+            }
+          ],
+          "edits": [
+            [],
+            [
+              {
+                "anchor": "section-70-1-a",
+                "label": "Section 70(1)(a)",
+                "before": "subject to section 62D(5) , paragraph 13 of Schedule 7A and sections 90B, 91 and 92, they may grant planning permission, either unconditionally or subject to such conditions as they think fit; or",
+                "after": "subject to ... paragraph 13 of Schedule 7A and sections 90B, 91 and 92, they may grant planning permission, either unconditionally or subject to such conditions as they think fit; or",
+                "before_ids": [
+                  "section-70-1-a"
+                ],
+                "after_ids": [
+                  "section-70-1-a"
+                ],
+                "before_blocks": [
+                  1,
+                  1
+                ],
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-70-4",
+                "label": "Section 70(4)",
+                "before": null,
+                "after": "a development corporation established under section 3 of the New Towns Act 1981;",
+                "before_ids": [],
+                "after_ids": [
+                  "section-70-4"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  12,
+                  12
+                ]
+              },
+              {
+                "anchor": "section-70-4",
+                "label": "Section 70(4)",
+                "before": "a joint committee established under section 29 of the Planning and Compulsory Purchase Act 2004.",
+                "after": "a joint committee established under section 15J of the Planning and Compulsory Purchase Act 2004.",
+                "before_ids": [
+                  "section-70-4"
+                ],
+                "after_ids": [
+                  "section-70-4"
+                ],
+                "before_blocks": [
+                  18,
+                  18
+                ],
+                "after_blocks": [
+                  19,
+                  19
+                ]
+              }
+            ]
+          ],
+          "instructions": [
+            {
+              "url": "https://www.legislation.gov.uk/asc/2024/3/schedule/3/paragraph/4/enacted#schedule-3-paragraph-4-9",
+              "title": "Removal of the reference to section 62D(5)"
+            },
+            {
+              "url": "https://www.legislation.gov.uk/ukpga/2023/55/schedule/17/paragraph/2/enacted#schedule-17-paragraph-2-6",
+              "title": "Development corporations"
+            },
+            {
+              "url": "https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/5/enacted#schedule-8-paragraph-5",
+              "title": "Joint committees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-36-uksi-1998-3132",
+      "case": "2025-36",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2025] UKSC 36",
+      "date": "2025-10-22",
+      "name": "Process & Industrial Developments v Nigeria",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0117",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0117_judgment_87dad5b653.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 8,
+      "pages": [
+        5
+      ],
+      "method": "title",
+      "role": "direct",
+      "reading": "The Court explains how to exercise the discretion over the currency of a costs order. Rule 44.2 restates the discretion conferred by section 51 of the Senior Courts Act 1981. The parties accepted that jurisdiction existed.",
+      "pinpoints": [
+        {
+          "paragraphs": "12–14",
+          "page": 5
+        },
+        {
+          "paragraphs": "17",
+          "page": 7
+        },
+        {
+          "paragraphs": "24–25",
+          "page": 8
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-36",
+          "role": "direct",
+          "path": "uksi/1998/3132/rule/44.2",
+          "pin": "13–14, 24–25",
+          "date": "2025-10-22",
+          "provision": "Rule 44.2",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/44.2/2025-01-01",
+              "digest": "28560c70bf0d15c3ff28b6062b5de3883940322a86910214874056d9aaad4de7"
+            },
+            {
+              "day": "2025-10-22",
+              "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/44.2/2025-10-22",
+              "digest": "0d3a35b5438d0d4b8319fdb0aaca3d8c74e97321d6e188855083ee668f24b16f"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/44.2/2026-12-01",
+              "digest": "0d3a35b5438d0d4b8319fdb0aaca3d8c74e97321d6e188855083ee668f24b16f"
+            }
+          ],
+          "edits": [
+            [
+              {
+                "anchor": "rule-44.2-9",
+                "label": "Rule 44.2(9)",
+                "before": null,
+                "after": "In respect of a SLAPP claim, a court may not exercise its discretion so as to order a defendant to pay a claimant’s costs except where, in the court’s view, misconduct of the defendant in relation to the claim justifies such an order.",
+                "before_ids": [],
+                "after_ids": [
+                  "rule-44.2-9"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "rule-44.2-10",
+                "label": "Rule 44.2(10)",
+                "before": null,
+                "after": "For the purposes of paragraph (9), a SLAPP claim is strategic litigation against public participation being a SLAPP claim within the meaning of section 195 of the Economic Crime and Corporate Transparency Act 2023.\n(Rules 20.2 and 20.3 provide that counterclaims and other additional claims are treated as claims and that references to a claimant or a defendant include a party bringing or defending an additional claim.)",
+                "before_ids": [],
+                "after_ids": [
+                  "rule-44.2-10"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            []
+          ],
+          "instructions": [
+            {
+              "url": "https://www.legislation.gov.uk/uksi/2025/106/rule/9/made#rule-9",
+              "title": "Costs in specified SLAPP claims"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-41-ukpga-1992-4",
+      "case": "2025-41",
+      "instrument": "ukpga/1992/4",
+      "title": "Social Security Contributions and Benefits Act 1992",
+      "citation": "[2025] UKSC 41",
+      "date": "2025-11-19",
+      "name": "Simkova v Secretary of State for Work and Pensions",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0093",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0093_judgment_737d5d3571.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        29
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "Section 71(2) distinguishes the independently payable components of disability living allowance. This is the contrast with universal credit.",
+      "pinpoints": [
+        {
+          "paragraphs": "78",
+          "page": 29
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-41-uksi-2013-376",
+      "case": "2025-41",
+      "instrument": "uksi/2013/376",
+      "title": "The Universal Credit Regulations 2013",
+      "citation": "[2025] UKSC 41",
+      "date": "2025-11-19",
+      "name": "Simkova v Secretary of State for Work and Pensions",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0093",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0093_judgment_737d5d3571.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        3
+      ],
+      "method": "title",
+      "role": "route",
+      "reading": "The responsibility test in regulation 4 helps explain how the child element fits into universal credit.",
+      "pinpoints": [
+        {
+          "paragraphs": "3",
+          "page": 3
+        },
+        {
+          "paragraphs": "39–40",
+          "page": 19
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-41-ukpga-2012-5",
+      "case": "2025-41",
+      "instrument": "ukpga/2012/5",
+      "title": "Welfare Reform Act 2012",
+      "citation": "[2025] UKSC 41",
+      "date": "2025-11-19",
+      "name": "Simkova v Secretary of State for Work and Pensions",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0093",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0093_judgment_737d5d3571.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        3,
+        9
+      ],
+      "method": "title",
+      "role": "route",
+      "reading": "The structure of the universal credit award, including section 10, informs the classification under EU coordination law.",
+      "pinpoints": [
+        {
+          "paragraphs": "37–43",
+          "page": 18
+        },
+        {
+          "paragraphs": "78–81",
+          "page": 29
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-41",
+          "role": "structure",
+          "path": "ukpga/2012/5/section/10",
+          "pin": "37–43, 78–81",
+          "date": "2025-11-19",
+          "provision": "Section 10",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/ukpga/2012/5/section/10/2025-01-01",
+              "digest": "3c2071414635c507a161fa7aee6f7de36d55bd639ee08bc3aa91c08e6169e9f4"
+            },
+            {
+              "day": "2025-11-19",
+              "url": "https://www.legislation.gov.uk/ukpga/2012/5/section/10/2025-11-19",
+              "digest": "3c2071414635c507a161fa7aee6f7de36d55bd639ee08bc3aa91c08e6169e9f4"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/ukpga/2012/5/section/10/2026-12-01",
+              "digest": "b5125572bbecec05131b61e324fb2d419b36b2dd0397c4b5b2712384eb505838"
+            }
+          ],
+          "edits": [
+            [],
+            [
+              {
+                "anchor": "section-10-1A",
+                "label": "Section 10(1A)",
+                "before": "But the amount mentioned in subsection (1) is to be available in respect of a maximum of two persons who are either children or qualifying young persons for whom a claimant is responsible.",
+                "after": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "before_ids": [
+                  "section-10-1A"
+                ],
+                "after_ids": [
+                  "section-10-1A"
+                ],
+                "before_blocks": [
+                  1,
+                  1
+                ],
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-10-4",
+                "label": "Section 10(4)",
+                "before": "Regulations may provide for exceptions to subsection (1) or (1A).",
+                "after": "Regulations may provide for exceptions to subsection (1) ....",
+                "before_ids": [
+                  "section-10-4"
+                ],
+                "after_ids": [
+                  "section-10-4"
+                ],
+                "before_blocks": [
+                  1,
+                  1
+                ],
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              }
+            ]
+          ],
+          "instructions": [
+            {
+              "url": "https://www.legislation.gov.uk/ukpga/2026/13/enacted#section-1",
+              "title": "Removal of the two-child limit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-42-ukpga-2006-46",
+      "case": "2025-42",
+      "instrument": "ukpga/2006/46",
+      "title": "Companies Act 2006",
+      "citation": "[2025] UKSC 42",
+      "date": "2025-11-20",
+      "name": "Jwanczuk",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0152",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0152_judgment_6ae4ed1945.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        23
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "Company law serves as an example of provisions shared by different legal systems within the UK.",
+      "pinpoints": [
+        {
+          "paragraphs": "67",
+          "page": 23
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-42-ukpga-1992-4",
+      "case": "2025-42",
+      "instrument": "ukpga/1992/4",
+      "title": "Social Security Contributions and Benefits Act 1992",
+      "citation": "[2025] UKSC 42",
+      "date": "2025-11-20",
+      "name": "Jwanczuk",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0152",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0152_judgment_6ae4ed1945.pdf",
+      "title_count": 4,
+      "pdf_count": 4,
+      "short_count": 0,
+      "pages": [
+        7
+      ],
+      "method": "title",
+      "role": "route",
+      "reading": "The cross-references supply definitions for the contribution condition in the Pensions Act 2014.",
+      "pinpoints": [
+        {
+          "paragraphs": "17–19",
+          "page": 6
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-42-ukpga-2012-5",
+      "case": "2025-42",
+      "instrument": "ukpga/2012/5",
+      "title": "Welfare Reform Act 2012",
+      "citation": "[2025] UKSC 42",
+      "date": "2025-11-20",
+      "name": "Jwanczuk",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0152",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0152_judgment_6ae4ed1945.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        38
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "The current test in section 37 helps answer an objection to using a similar characteristic in the discrimination analysis.",
+      "pinpoints": [
+        {
+          "paragraphs": "115–116",
+          "page": 38
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-44-ukpga-1996-18",
+      "case": "2025-44",
+      "instrument": "ukpga/1996/18",
+      "title": "Employment Rights Act 1996",
+      "citation": "[2025] UKSC 44",
+      "date": "2025-12-10",
+      "name": "X v Lord Advocate",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0116",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0116_judgment_d65354b237.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        24,
+        25
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "The Court distinguishes the earlier question of worker status under whistleblowing law from the relationship required for vicarious liability.",
+      "pinpoints": [
+        {
+          "paragraphs": "62",
+          "page": 24
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-44-ukpga-1978-30",
+      "case": "2025-44",
+      "instrument": "ukpga/1978/30",
+      "title": "Interpretation Act 1978",
+      "citation": "[2025] UKSC 44",
+      "date": "2025-12-10",
+      "name": "X v Lord Advocate",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0116",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0116_judgment_d65354b237.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        18
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "Section 10 omits the earlier express reference to the Crown. The Court explains why that does not undermine the inference from the 1889 Act in force when the 1947 Act was passed.",
+      "pinpoints": [
+        {
+          "paragraphs": "42",
+          "page": 18
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-48-ukpga-2015-15",
+      "case": "2025-48",
+      "instrument": "ukpga/2015/15",
+      "title": "Consumer Rights Act 2015",
+      "citation": "[2025] UKSC 48",
+      "date": "2025-12-18",
+      "name": "Evans and linked appeals",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0172",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0172_0177_judgment_f5229abd4f.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        11
+      ],
+      "method": "title",
+      "role": "route",
+      "reading": "The purpose of the reform informs the reading of the collective proceedings provisions now in the Competition Act 1998.",
+      "pinpoints": [
+        {
+          "paragraphs": "35–37",
+          "page": 11
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-48-ukpga-2002-40",
+      "case": "2025-48",
+      "instrument": "ukpga/2002/40",
+      "title": "Enterprise Act 2002",
+      "citation": "[2025] UKSC 48",
+      "date": "2025-12-18",
+      "name": "Evans and linked appeals",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0172",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0172_0177_judgment_f5229abd4f.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        8
+      ],
+      "method": "title",
+      "role": "mention",
+      "reading": "Section 19 introduced the original collective proceedings regime. The later legislation replaced it.",
+      "pinpoints": [
+        {
+          "paragraphs": "24",
+          "page": 8
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-48-uksi-1998-3132",
+      "case": "2025-48",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2025] UKSC 48",
+      "date": "2025-12-18",
+      "name": "Evans and linked appeals",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2023-0172",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2023_0172_0177_judgment_f5229abd4f.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 2,
+      "pages": [
+        13
+      ],
+      "method": "title",
+      "role": "comparison",
+      "reading": "Rules 1.1 and 32.1 are analogies for the Tribunal’s overriding objective and its control of evidence.",
+      "pinpoints": [
+        {
+          "paragraphs": "38",
+          "page": 13
+        },
+        {
+          "paragraphs": "152",
+          "page": 46
+        }
+      ],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2025-49-ukpga-1981-61",
+      "case": "2025-49",
+      "instrument": "ukpga/1981/61",
+      "title": "British Nationality Act 1981",
+      "citation": "[2025] UKSC 49",
+      "date": "2025-12-18",
+      "name": "Home Secretary v Kolicaj",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0043",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0043_judgment_9526f1bffd.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        3,
+        6
+      ],
+      "method": "title",
+      "role": "direct",
+      "reading": "The breadth of the appeal under section 40A helps answer the question about prior representations. Separately, the power to set aside the notice and order is incidental to the appellate jurisdiction.",
+      "pinpoints": [
+        {
+          "paragraphs": "61–65",
+          "page": 22
+        },
+        {
+          "paragraphs": "71–78",
+          "page": 25
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-49",
+          "role": "direct",
+          "path": "ukpga/1981/61/section/40A",
+          "pin": "61–65, 74–78",
+          "date": "2025-12-18",
+          "provision": "Section 40A",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/40A/2025-01-01",
+              "digest": "d299340334723b9422f910f4ca14cf7475b90ce36ace31194bb59b2aba0106e4"
+            },
+            {
+              "day": "2025-12-18",
+              "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/40A/2025-12-18",
+              "digest": "592869fda2915b5906768b0d98911dfecf086fb5c30abe977b9b9b4f4b3ffa92"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/40A/2026-12-01",
+              "digest": "592869fda2915b5906768b0d98911dfecf086fb5c30abe977b9b9b4f4b3ffa92"
+            }
+          ],
+          "edits": [
+            [
+              {
+                "anchor": "section-40A-2B",
+                "label": "Section 40A(2B)",
+                "before": null,
+                "after": "Where—\nthe order continues to have effect during the appeal period.",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2B"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "anchor": "section-40A-2B-a",
+                "label": "Section 40A(2B)(a)",
+                "before": null,
+                "after": "an order under section 40 is made in respect of a person, and",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2B-a"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2B-b",
+                "label": "Section 40A(2B)(b)",
+                "before": null,
+                "after": "the person appeals against the decision to make the order (under this section or under section 2B of the Special Immigration Appeals Commission Act 1997),",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2B-b"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2C",
+                "label": "Section 40A(2C)",
+                "before": null,
+                "after": "The appeal period is the period—",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2C"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2C-a",
+                "label": "Section 40A(2C)(a)",
+                "before": null,
+                "after": "beginning with—",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2C-a"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2C-a-i",
+                "label": "Section 40A(2C)(a)(i)",
+                "before": null,
+                "after": "the day on which the person appeals against the decision, or",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2C-a-i"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2C-a-ii",
+                "label": "Section 40A(2C)(a)(ii)",
+                "before": null,
+                "after": "if the order is made after that day, the day on which the order is made, and",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2C-a-ii"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2C-b",
+                "label": "Section 40A(2C)(b)",
+                "before": null,
+                "after": "ending with the day on which the appeal is finally determined, withdrawn or abandoned.",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2C-b"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "anchor": "section-40A-2D",
+                "label": "Section 40A(2D)",
+                "before": null,
+                "after": "For the purposes of subsection (2C) an appeal is not finally determined until the decision on the appeal, or on any further appeal, may not be overturned on a further appeal (ignoring the possibility of an appeal out of time with permission).",
+                "before_ids": [],
+                "after_ids": [
+                  "section-40A-2D"
+                ],
+                "before_blocks": null,
+                "after_blocks": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            []
+          ],
+          "instructions": [
+            {
+              "url": "https://www.legislation.gov.uk/ukpga/2025/25/enacted#section-1",
+              "title": "Appeals against deprivation decisions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uksc-2025-49-uksi-1998-3132",
+      "case": "2025-49",
+      "instrument": "uksi/1998/3132",
+      "title": "The Civil Procedure Rules 1998",
+      "citation": "[2025] UKSC 49",
+      "date": "2025-12-18",
+      "name": "Home Secretary v Kolicaj",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0043",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0043_judgment_9526f1bffd.pdf",
+      "title_count": 0,
+      "pdf_count": 0,
+      "short_count": 1,
+      "pages": [
+        25
+      ],
+      "method": "short",
+      "role": "route",
+      "reading": "Rule 52.20(1) is one source of the Court of Appeal’s power to exercise powers of the tribunal below.",
+      "pinpoints": [
+        {
+          "paragraphs": "72",
+          "page": 25
+        }
+      ],
+      "provisions": [
+        {
+          "case": "2025-49",
+          "role": "short-name",
+          "path": "uksi/1998/3132/rule/52.20",
+          "pin": "72",
+          "date": "2025-12-18",
+          "provision": "Rule 52.20",
+          "texts": [
+            {
+              "day": "2025-01-01",
+              "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/52.20/2025-01-01",
+              "digest": "9f1aa8d0b4afc0317f2aec622487e1370f2af41f66cd448833212c3d19f7e58e"
+            },
+            {
+              "day": "2025-12-18",
+              "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/52.20/2025-12-18",
+              "digest": "9f1aa8d0b4afc0317f2aec622487e1370f2af41f66cd448833212c3d19f7e58e"
+            },
+            {
+              "day": "2026-12-01",
+              "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/52.20/2026-12-01",
+              "digest": "9f1aa8d0b4afc0317f2aec622487e1370f2af41f66cd448833212c3d19f7e58e"
+            }
+          ],
+          "edits": [
+            [],
+            []
+          ],
+          "instructions": []
+        }
+      ]
+    },
+    {
+      "id": "uksc-2026-2-ukpga-2003-44",
+      "case": "2026-2",
+      "instrument": "ukpga/2003/44",
+      "title": "Criminal Justice Act 2003",
+      "citation": "[2026] UKSC 2",
+      "date": "2026-01-21",
+      "name": "Lewis-Ranwell v G4S Health Services",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0039",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0043_judgment_6b574c28a3.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        33
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-6-ukpga-2006-46",
+      "case": "2026-6",
+      "instrument": "ukpga/2006/46",
+      "title": "Companies Act 2006",
+      "citation": "[2026] UKSC 6",
+      "date": "2026-02-25",
+      "name": "THG v Zedra",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0047",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0047_judgment_5ab10b6bdc.pdf",
+      "title_count": 6,
+      "pdf_count": 6,
+      "short_count": 0,
+      "pages": [
+        3,
+        39,
+        44,
+        49,
+        54,
+        65
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-6-ukpga-2000-8",
+      "case": "2026-6",
+      "instrument": "ukpga/2000/8",
+      "title": "Financial Services and Markets Act 2000",
+      "citation": "[2026] UKSC 6",
+      "date": "2026-02-25",
+      "name": "THG v Zedra",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0047",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0047_judgment_5ab10b6bdc.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        65
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-6-ukpga-2023-54",
+      "case": "2026-6",
+      "instrument": "ukpga/2023/54",
+      "title": "Procurement Act 2023",
+      "citation": "[2026] UKSC 6",
+      "date": "2026-02-25",
+      "name": "THG v Zedra",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0047",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0047_judgment_5ab10b6bdc.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        65
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-7-ukpga-2020-17",
+      "case": "2026-7",
+      "instrument": "ukpga/2020/17",
+      "title": "Sentencing Act 2020",
+      "citation": "[2026] UKSC 7",
+      "date": "2026-02-25",
+      "name": "Boyd v Public Prosecution Service for Northern Ireland",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0135",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0135_judgment_6c590ddc02.pdf",
+      "title_count": 3,
+      "pdf_count": 3,
+      "short_count": 0,
+      "pages": [
+        7,
+        10
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-11-ukpga-2012-21",
+      "case": "2026-11",
+      "instrument": "ukpga/2012/21",
+      "title": "Financial Services Act 2012",
+      "citation": "[2026] UKSC 11",
+      "date": "2026-04-01",
+      "name": "Kession Capital v KVB Consultants",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0114",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0114_judgment_b06648d630.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        4
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-11-ukpga-2000-8",
+      "case": "2026-11",
+      "instrument": "ukpga/2000/8",
+      "title": "Financial Services and Markets Act 2000",
+      "citation": "[2026] UKSC 11",
+      "date": "2026-04-01",
+      "name": "Kession Capital v KVB Consultants",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0114",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0114_judgment_b06648d630.pdf",
+      "title_count": 4,
+      "pdf_count": 4,
+      "short_count": 0,
+      "pages": [
+        3,
+        5,
+        13
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-12-ukpga-2003-1",
+      "case": "2026-12",
+      "instrument": "ukpga/2003/1",
+      "title": "Income Tax (Earnings and Pensions) Act 2003",
+      "citation": "[2026] UKSC 12",
+      "date": "2026-04-15",
+      "name": "Orsted West of Duddon Sands v HMRC",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0069",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0069_judgment_0e963e932d.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        23
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-17-ukpga-2009-4",
+      "case": "2026-17",
+      "instrument": "ukpga/2009/4",
+      "title": "Corporation Tax Act 2009",
+      "citation": "[2026] UKSC 17",
+      "date": "2026-06-17",
+      "name": "HMRC v HFFX",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0122",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0122_0123_judgment_218d13ab88.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        26
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-17-ukpga-2007-3",
+      "case": "2026-17",
+      "instrument": "ukpga/2007/3",
+      "title": "Income Tax Act 2007",
+      "citation": "[2026] UKSC 17",
+      "date": "2026-06-17",
+      "name": "HMRC v HFFX",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0122",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0122_0123_judgment_218d13ab88.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        3
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-20-ukpga-2003-44",
+      "case": "2026-20",
+      "instrument": "ukpga/2003/44",
+      "title": "Criminal Justice Act 2003",
+      "citation": "[2026] UKSC 20",
+      "date": "2026-07-14",
+      "name": "R v McCafferty and others",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0165",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0165_judgment_b6bfe48ec6.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        27
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-21-ukpga-2006-46",
+      "case": "2026-21",
+      "instrument": "ukpga/2006/46",
+      "title": "Companies Act 2006",
+      "citation": "[2026] UKSC 21",
+      "date": "2026-07-14",
+      "name": "Saxon Woods Investments v Costa",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0149",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0149_judgment_068a722678.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        3,
+        9
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-22-ukpga-2000-36",
+      "case": "2026-22",
+      "instrument": "ukpga/2000/36",
+      "title": "Freedom of Information Act 2000",
+      "citation": "[2026] UKSC 22",
+      "date": "2026-07-22",
+      "name": "Bano v Waltham Forest",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0050",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0050_judgment_3718316373.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        32
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-22-ukpga-1988-50",
+      "case": "2026-22",
+      "instrument": "ukpga/1988/50",
+      "title": "Housing Act 1988",
+      "citation": "[2026] UKSC 22",
+      "date": "2026-07-22",
+      "name": "Bano v Waltham Forest",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0050",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0050_judgment_3718316373.pdf",
+      "title_count": 3,
+      "pdf_count": 3,
+      "short_count": 0,
+      "pages": [
+        7,
+        17,
+        39
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-22-ukpga-1978-30",
+      "case": "2026-22",
+      "instrument": "ukpga/1978/30",
+      "title": "Interpretation Act 1978",
+      "citation": "[2026] UKSC 22",
+      "date": "2026-07-22",
+      "name": "Bano v Waltham Forest",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0050",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0050_judgment_3718316373.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        30
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-23-ukpga-2015-15",
+      "case": "2026-23",
+      "instrument": "ukpga/2015/15",
+      "title": "Consumer Rights Act 2015",
+      "citation": "[2026] UKSC 23",
+      "date": "2026-07-22",
+      "name": "Great Asia Maritime v Orion Shipping",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0178",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0178_judgment_0348b8fee4.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        29
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-25-ukpga-1978-30",
+      "case": "2026-25",
+      "instrument": "ukpga/1978/30",
+      "title": "Interpretation Act 1978",
+      "citation": "[2026] UKSC 25",
+      "date": "2026-07-27",
+      "name": "Bahrain v Shehabi",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2024-0152",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2024_0152_judgment_a1ae6cd3a5.pdf",
+      "title_count": 4,
+      "pdf_count": 4,
+      "short_count": 0,
+      "pages": [
+        18,
+        68
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-26-ukpga-1971-77",
+      "case": "2026-26",
+      "instrument": "ukpga/1971/77",
+      "title": "Immigration Act 1971",
+      "citation": "[2026] UKSC 26",
+      "date": "2026-07-27",
+      "name": "Akbars Restaurant v Home Secretary",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0024",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0024_judgment_aad126c9e2.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        3
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-27-ukpga-1990-8",
+      "case": "2026-27",
+      "instrument": "ukpga/1990/8",
+      "title": "Town and Country Planning Act 1990",
+      "citation": "[2026] UKSC 27",
+      "date": "2026-07-27",
+      "name": "Tesla v InterDigital",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0058",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0058_A_judgment_a699d61279.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        29
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-30-ukpga-1996-18",
+      "case": "2026-30",
+      "instrument": "ukpga/1996/18",
+      "title": "Employment Rights Act 1996",
+      "citation": "[2026] UKSC 30",
+      "date": "2026-08-12",
+      "name": "Augustine v Data Cars",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0122",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0122_judgment_f8eb0f1fbd.pdf",
+      "title_count": 3,
+      "pdf_count": 3,
+      "short_count": 0,
+      "pages": [
+        11,
+        16,
+        28
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-34-ukpga-2003-44",
+      "case": "2026-34",
+      "instrument": "ukpga/2003/44",
+      "title": "Criminal Justice Act 2003",
+      "citation": "[2026] UKSC 34",
+      "date": "2026-09-22",
+      "name": "Quaye v Secretary of State for Justice",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0138",
+      "pdf": "https://supremecourt.uk/uploads/UKSC_2025_0138_judgment_302742f86f.pdf",
+      "title_count": 5,
+      "pdf_count": 5,
+      "short_count": 0,
+      "pages": [
+        7,
+        20,
+        21
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-34-ukpga-2020-17",
+      "case": "2026-34",
+      "instrument": "ukpga/2020/17",
+      "title": "Sentencing Act 2020",
+      "citation": "[2026] UKSC 34",
+      "date": "2026-09-22",
+      "name": "Quaye v Secretary of State for Justice",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0138",
+      "pdf": "https://supremecourt.uk/uploads/UKSC_2025_0138_judgment_302742f86f.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        20
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-35-ukpga-2009-4",
+      "case": "2026-35",
+      "instrument": "ukpga/2009/4",
+      "title": "Corporation Tax Act 2009",
+      "citation": "[2026] UKSC 35",
+      "date": "2026-10-21",
+      "name": "ScottishPower v HMRC",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0047",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0047_judgment_1f9e8d6c9f.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        4
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-37-ukpga-1990-43",
+      "case": "2026-37",
+      "instrument": "ukpga/1990/43",
+      "title": "Environmental Protection Act 1990",
+      "citation": "[2026] UKSC 37",
+      "date": "2026-11-25",
+      "name": "Foodrise",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0119",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0119_judgment_88b16de17a.pdf",
+      "title_count": 2,
+      "pdf_count": 2,
+      "short_count": 0,
+      "pages": [
+        34,
+        36
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-37-ukpga-2000-8",
+      "case": "2026-37",
+      "instrument": "ukpga/2000/8",
+      "title": "Financial Services and Markets Act 2000",
+      "citation": "[2026] UKSC 37",
+      "date": "2026-11-25",
+      "name": "Foodrise",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0119",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0119_judgment_88b16de17a.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        46
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-37-ukpga-1990-8",
+      "case": "2026-37",
+      "instrument": "ukpga/1990/8",
+      "title": "Town and Country Planning Act 1990",
+      "citation": "[2026] UKSC 37",
+      "date": "2026-11-25",
+      "name": "Foodrise",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0119",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0119_judgment_88b16de17a.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        35
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    },
+    {
+      "id": "uksc-2026-38-ukpga-2007-15",
+      "case": "2026-38",
+      "instrument": "ukpga/2007/15",
+      "title": "Tribunals, Courts and Enforcement Act 2007",
+      "citation": "[2026] UKSC 38",
+      "date": "2026-11-25",
+      "name": "Stenner v Teignbridge",
+      "html": "https://supremecourt.uk/cases/judgments/uksc-2025-0164",
+      "pdf": "https://supremecourt.uk/uploads/uksc_2025_0164_judgment_d5c1ba506a.pdf",
+      "title_count": 1,
+      "pdf_count": 1,
+      "short_count": 0,
+      "pages": [
+        3
+      ],
+      "method": "title",
+      "role": "unread",
+      "reading": null,
+      "pinpoints": [],
+      "provisions": []
+    }
+  ]
+}

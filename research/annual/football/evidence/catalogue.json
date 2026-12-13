@@ -1,0 +1,103 @@
+{
+  "billId": 3832,
+  "publications": [
+    {
+      "house": "Lords",
+      "id": 59797,
+      "title": "HL Bill 82 (as amended on Report)",
+      "publicationType": {
+        "id": 5,
+        "name": "Bill",
+        "description": "Full text of the Bill as introduced and further versions of the Bill as it is reprinted to incorporate amendments (proposals for change) made during its passage through Parliament."
+      },
+      "displayDate": "2025-03-17T00:00:00",
+      "links": [],
+      "files": [
+        {
+          "id": 6228,
+          "filename": "5901082.pdf",
+          "contentType": "application/pdf",
+          "contentLength": 7254767,
+          "downloadUrl": "/api/v1/Publications/59797/Documents/6228/Download"
+        },
+        {
+          "id": 6229,
+          "filename": "5901082.html",
+          "contentType": "text/html",
+          "contentLength": 2560792,
+          "downloadUrl": "/api/v1/Publications/59797/Documents/6229/Download"
+        },
+        {
+          "id": 6230,
+          "filename": "5901082.xml",
+          "contentType": "text/xml",
+          "contentLength": 1224008,
+          "downloadUrl": "/api/v1/Publications/59797/Documents/6230/Download"
+        }
+      ]
+    },
+    {
+      "house": "Lords",
+      "id": 57769,
+      "title": "HL Bill 59 (as amended in Committee)",
+      "publicationType": {
+        "id": 5,
+        "name": "Bill",
+        "description": "Full text of the Bill as introduced and further versions of the Bill as it is reprinted to incorporate amendments (proposals for change) made during its passage through Parliament."
+      },
+      "displayDate": "2025-01-16T00:00:00",
+      "links": [],
+      "files": [
+        {
+          "id": 5629,
+          "filename": "5901059.pdf",
+          "contentType": "application/pdf",
+          "contentLength": 7150965,
+          "downloadUrl": "/api/v1/Publications/57769/Documents/5629/Download"
+        },
+        {
+          "id": 5630,
+          "filename": "5901059.html",
+          "contentType": "text/html",
+          "contentLength": 2521205,
+          "downloadUrl": "/api/v1/Publications/57769/Documents/5630/Download"
+        }
+      ]
+    },
+    {
+      "house": "Lords",
+      "id": 56544,
+      "title": "HL Bill 41 (as introduced)",
+      "publicationType": {
+        "id": 5,
+        "name": "Bill",
+        "description": "Full text of the Bill as introduced and further versions of the Bill as it is reprinted to incorporate amendments (proposals for change) made during its passage through Parliament."
+      },
+      "displayDate": "2024-10-24T00:00:00",
+      "links": [],
+      "files": [
+        {
+          "id": 5215,
+          "filename": "5901041.pdf",
+          "contentType": "application/pdf",
+          "contentLength": 7203205,
+          "downloadUrl": "/api/v1/Publications/56544/Documents/5215/Download"
+        },
+        {
+          "id": 5216,
+          "filename": "5901041.xml",
+          "contentType": "text/xml",
+          "contentLength": 1206864,
+          "downloadUrl": "/api/v1/Publications/56544/Documents/5216/Download"
+        },
+        {
+          "id": 5217,
+          "filename": "5901041.html",
+          "contentType": "text/html",
+          "contentLength": 2522962,
+          "downloadUrl": "/api/v1/Publications/56544/Documents/5217/Download"
+        }
+      ]
+    }
+  ]
+}

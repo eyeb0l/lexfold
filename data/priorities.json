@@ -1,6 +1,22 @@
 [
- {"stage":"Reconcile evidence now","gate":"Two independent representations conflict, or a date can be read in two ways. Retrieve both sources, demonstrate the boundary, log the correction and check any affected operational process.","ids":["TX-01","CJ-01","DAT-02","HOU-02","PR-01"]},
- {"stage":"Pilot with users","gate":"The legal distinction can be specified and adverse cases can be tested without changing rights. Compare current materials with the proposed aid and retain a non-digital route.","ids":["INF-01","INF-02","INF-03","INF-04","HOU-03","CON-01","CON-02","CO-01","EM-02","LX-IMM-01","LX-CRIM-01","PLN-02","SS-01","TRA-01"]},
- {"stage":"Coordinate with affected institutions","gate":"Delivery requires joint ownership, safe handling of evidence, a named corrections process or an accountable decision-maker. Agree these before technical procurement.","ids":["DAT-01","EM-01","ENV-01","ENV-02","FIN-01","FIN-02","LOC-01","LX-MAINT-01","LX-MAINT-02","PLN-03","PR-02","RG-01","RG-02"]},
- {"stage":"Reserve for a suitable Bill","gate":"First trial the less intrusive editorial alternative. Refresh the law, consult affected administrations and rights-holders, and identify every surviving application before allocating drafting time.","ids":["HOU-01","PLN-01","REP-01"]}
+  {
+    "phase": "reconcile",
+    "stage": "Resolve a discrepancy",
+    "gate": "Compare the two instructions on the same file. Record their dates and intended audiences. Check with the publisher before recommending a correction."
+  },
+  {
+    "phase": "pilot",
+    "stage": "Try it with readers",
+    "gate": "Give different readers the same case using the current material or a proposed aid. Count mistakes and requests for help as well as time. Keep an accessible route on paper."
+  },
+  {
+    "phase": "coordinate",
+    "stage": "Agree who checks what",
+    "gate": "Settle who can inspect the evidence, how to select files and what to do when the record is incomplete. Start with fictional files if access is sensitive."
+  },
+  {
+    "phase": "hold",
+    "stage": "Leave the provision in place",
+    "gate": "Keep the law and its history accessible. Reopen the proposal only if the evidence addresses the remaining difficulty."
+  }
 ]

@@ -1,0 +1,1182 @@
+{
+  "credit": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0.",
+  "licence": "https://www.parliament.uk/site-information/copyright/open-parliament-licence/",
+  "act_credit": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "act_licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "catalogue": {
+    "url": "https://bills-api.parliament.uk/api/v1/Bills/3832/Publications",
+    "saved_utc": "2026-12-13T04:01:14+00:00",
+    "original_bytes": 79506,
+    "original_sha256": "c8f2d701786648ff50d63057391412a8644443de13971f9cc23a6eb3a0a86d88",
+    "extract": "catalogue.json",
+    "extract_sha256": "58d70b434dd6d0647f2694247621bf6fd8b9b0a5410cd1288d5b3541bc52bd3e"
+  },
+  "transcription_sha256": "8499a9904bbacafa7b2a0be54ee4c588c5e8e0acbcb685f69d2f95228778b8f6",
+  "scope": "Five selected passages. Each row is a marked fragment, including repetitions. No error rate is estimated.",
+  "columns": [
+    "numbered source id",
+    "label",
+    "destination id"
+  ],
+  "bill_guid_key": "HL Bill 41 addresses. s45/3 is clause 45(3). 2/16/7/b is Schedule 2 paragraph 16(7)(b). The same GUIDs occur in the Committee and Report prints after allowing for renumbering.",
+  "bill_guids": {
+    "2/16": "_267adf13-4294-4b5c-9448-22f38d161793",
+    "2/16/1": "_deb95caf-662f-48bc-b8f3-583b4ec9f7b2",
+    "2/29": "_9bb314e7-2ec5-4129-b263-eb34f6237504",
+    "2/16/5": "_23b6fb41-4f35-4064-bd39-265166ae7ab8",
+    "2/29/1": "_696ba933-b5f6-493f-b5c8-6b7368a090da",
+    "2/29/2": "_fdc6fbac-74a1-4c0b-8a9d-538789924504",
+    "2/16/6": "_62d6e7f7-c7de-4b64-a81f-12067b40af0f",
+    "2/29/5": "_dbd655f0-3cb6-4e99-b32a-4cff378efa56",
+    "2/16/7": "_88dba9d6-55c3-4d57-b929-b239d418fcc2",
+    "2/16/7/b": "_cc86b999-6a2b-4a86-b56b-21baaa1f1c3c",
+    "2/29/7/b": "_19c33413-d25a-49ed-b82c-e3d539bd3e71",
+    "2/16/8": "_ceb6f980-1d68-4c93-8f38-1aff44812d6c",
+    "s82": "_a89f309f-8aa8-4268-889d-ffd71b462e4d",
+    "s82/10": "_be4e1001-277d-43d9-82e6-046cd3fcd2ec",
+    "s82/11": "_830c42ef-d436-4303-b6fe-0c7ea31d9f8a",
+    "2/29/6": "_b3ed79d8-1af0-4277-98cb-9084c20d3ef1",
+    "2/29/7": "_35ec2263-1360-426c-87eb-3cbc7b2502e0",
+    "2/29/8": "_86466dc6-d58c-49d1-bcf0-c8707291eb4e",
+    "s45/3": "_b3be37db-6adf-400d-9d7c-edce0a9a72b9",
+    "s45/2": "_fdf5ba8b-d992-4019-9cc2-908e84e09327",
+    "s45/2/b": "_29c06f4f-b756-4121-967a-734179cc9139",
+    "s45": "_9a6cca3e-839b-4b14-9040-7fc79083153b",
+    "s46/3": "_15ce664b-52f9-47e1-8c55-13080ecf2108",
+    "s46/2": "_90694c35-3bfd-4562-bef7-a5982c0e7279",
+    "s46/2/b": "_b514f04a-59ff-459c-8e89-a0f67618abc9",
+    "9/7/2": "_1ad95ad6-832e-46ce-966a-34ace36498e1",
+    "7": "_6dbae18f-3930-48fe-8332-71d6f3d1d2d5",
+    "9/7/2/a": "_6bf00128-5131-47ef-8381-ce728c107582",
+    "7/2": "_58bdb820-7b65-4e22-baa1-9eea9e8809b7",
+    "7/2/1": "_7f158084-a432-42a7-b3ad-50fb57850844",
+    "9/7/2/b": "_08c87d14-f934-48e3-b0d5-838c4e50ede3",
+    "9/2": "_a4d7639a-bbc9-4dee-851a-2cd043adee69",
+    "9/2/2": "_38127110-c89c-480d-91fe-da94538a2e68",
+    "7/2/2/c": "_49f80a09-579f-4fac-a9a8-5e8bf46ce957",
+    "7/2/2/d": "_e8b12563-4f3f-4ab7-9901-2ad950e99d69",
+    "7/2/2/g": "_609e29a1-9174-4a85-87c0-be9504ea774f",
+    "9/7/2/c": "_94f0f1eb-9788-421a-9256-555a0a55f71c",
+    "7/2/3": "_17477d93-5c3c-4d7c-ba2a-714a729dbb64",
+    "7/2/3/a": "_925c5a15-1862-4a11-ba49-07ee82bf480c",
+    "7/2/3/b": "_dcb60fbe-ba98-49c8-95df-969d2456977a",
+    "9/7/2/d": "_7d30bddc-e426-484f-8a54-9b1309e5aaec",
+    "9/3": "_d409a784-6170-4a12-9d9e-41da15a5f36a",
+    "7/3/b": "_ab211fae-e47e-4c20-b9b0-f814970b01a9",
+    "7/3/c": "_4d5e5036-b04a-4c63-b603-4a9086c2a03e",
+    "7/3/e": "_96c67479-b05b-462e-b4db-33ba15dc2c22",
+    "9/7/2/e": "_bfcfcf16-17fa-4659-8a3b-9cc4a6ad07db",
+    "7/4": "_76887a7d-eb43-44c2-8919-46e8e045fc7e",
+    "7/4/b": "_f5ea24a4-9924-4f2f-945e-be46194629df",
+    "7/4/c": "_c3e2d408-da92-4609-a6ed-e520993428f9",
+    "7/4/e": "_c5be4d0a-8adc-4b0f-ba77-f687371c2ad7",
+    "9/7/2/f": "_6b81dcab-cbfa-418b-adc8-de3b84bb68f4",
+    "7/6": "_c46e8156-466d-4635-9ad9-a84907eb8574",
+    "7/6/c": "_ab3db5c9-e9b0-483b-8d3f-62608896d845",
+    "7/6/e": "_23ee377e-302c-4e9b-bec2-99e61e58076e",
+    "9/7/2/g": "_feb6fcfc-f4f8-4e6a-a740-6ef274239465",
+    "7/7": "_221947a3-b786-47ee-bc88-c724639bab80",
+    "7/7/d": "_c2010202-1386-425c-994a-4dd2fa7d7203"
+  },
+  "controls": {
+    "schedule_2": "For each print, the Board and Expert Panel passages have the same ten label and destination pairs. The first seven destinations are at or within the Expert Panel paragraph.",
+    "schedule_9_paragraph_7_2": "The introduction names Schedule 7. In (b) and (d) the linked fragments divide between Schedules 9 and 7. The other five items stay within Schedule 7.",
+    "paragraph_2_2_children": {
+      "Schedule 7": [
+        "c",
+        "d",
+        "g"
+      ],
+      "Schedule 9": [
+        "c",
+        "d"
+      ],
+      "tested": [
+        "c",
+        "d",
+        "g"
+      ]
+    },
+    "clauses_45_and_46": "Both references to this section in subsection (3) target 45. The two preceding references to (2)(b) stay in their respective clauses."
+  },
+  "editions": [
+    {
+      "title": "HL Bill 41 (as introduced)",
+      "catalogue_date": "2024-10-24",
+      "xml_published": "2024-10-24T11:45:04Z",
+      "source": {
+        "url": "https://bills-api.parliament.uk/api/v1/Publications/56544/Documents/5216/Download",
+        "saved_utc": "2026-12-13T04:01:25+00:00",
+        "original_bytes": 1206864,
+        "original_sha256": "004c45979d9de5091b3f1b277c632a709824bdcc258481748cc85f7b1fc8cddd",
+        "extract": "5901041.xml.gz",
+        "extract_sha256": "9e745d556b1e268c32e40a9af4fdb54cba4465436a11bcda404f97a63f795f9f"
+      },
+      "fragments": [
+        [
+          "sched_2__para_16__subpara_1",
+          "This paragraph",
+          "sched_2__para_29"
+        ],
+        [
+          "sched_2__para_16__subpara_5",
+          "this paragraph",
+          "sched_2__para_29"
+        ],
+        [
+          "sched_2__para_16__subpara_5",
+          "sub-paragraph (1)",
+          "sched_2__para_29__subpara_1"
+        ],
+        [
+          "sched_2__para_16__subpara_5",
+          "sub-paragraph (2)",
+          "sched_2__para_29__subpara_2"
+        ],
+        [
+          "sched_2__para_16__subpara_6",
+          "sub-paragraph (5)",
+          "sched_2__para_29__subpara_5"
+        ],
+        [
+          "sched_2__para_16__subpara_7",
+          "this paragraph",
+          "sched_2__para_29"
+        ],
+        [
+          "sched_2__para_16__subpara_7__para_b",
+          "this paragraph",
+          "sched_2__para_29__subpara_7__para_b"
+        ],
+        [
+          "sched_2__para_16__subpara_8",
+          "section 82",
+          "sec_82"
+        ],
+        [
+          "sched_2__para_16__subpara_8",
+          "(10)",
+          "sec_82__subsec_10"
+        ],
+        [
+          "sched_2__para_16__subpara_8",
+          "(11)",
+          "sec_82__subsec_11"
+        ],
+        [
+          "sched_2__para_29__subpara_1",
+          "This paragraph",
+          "sched_2__para_29"
+        ],
+        [
+          "sched_2__para_29__subpara_5",
+          "this paragraph",
+          "sched_2__para_29"
+        ],
+        [
+          "sched_2__para_29__subpara_5",
+          "sub-paragraph (1)",
+          "sched_2__para_29__subpara_1"
+        ],
+        [
+          "sched_2__para_29__subpara_5",
+          "sub-paragraph (2)",
+          "sched_2__para_29__subpara_2"
+        ],
+        [
+          "sched_2__para_29__subpara_6",
+          "sub-paragraph (5)",
+          "sched_2__para_29__subpara_5"
+        ],
+        [
+          "sched_2__para_29__subpara_7",
+          "this paragraph",
+          "sched_2__para_29"
+        ],
+        [
+          "sched_2__para_29__subpara_7__para_b",
+          "this paragraph",
+          "sched_2__para_29__subpara_7__para_b"
+        ],
+        [
+          "sched_2__para_29__subpara_8",
+          "section 82",
+          "sec_82"
+        ],
+        [
+          "sched_2__para_29__subpara_8",
+          "(10)",
+          "sec_82__subsec_10"
+        ],
+        [
+          "sched_2__para_29__subpara_8",
+          "(11)",
+          "sec_82__subsec_11"
+        ],
+        [
+          "sec_45__subsec_3",
+          "subsection (2)",
+          "sec_45__subsec_2"
+        ],
+        [
+          "sec_45__subsec_3",
+          "(b)",
+          "sec_45__subsec_2__para_b"
+        ],
+        [
+          "sec_45__subsec_3",
+          "this section",
+          "sec_45"
+        ],
+        [
+          "sec_46__subsec_3",
+          "subsection (2)",
+          "sec_46__subsec_2"
+        ],
+        [
+          "sec_46__subsec_3",
+          "(b)",
+          "sec_46__subsec_2__para_b"
+        ],
+        [
+          "sec_46__subsec_3",
+          "this section",
+          "sec_45"
+        ],
+        [
+          "sched_9__para_7__subpara_2",
+          "Schedule 7",
+          "sched_7"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_a",
+          "paragraph 2",
+          "sched_7__para_2"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_a",
+          "(1)",
+          "sched_7__para_2__subpara_1"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "paragraph 2",
+          "sched_9__para_2"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "(2)",
+          "sched_9__para_2__subpara_2"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "(c)",
+          "sched_7__para_2__subpara_2__para_c"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "(d)",
+          "sched_7__para_2__subpara_2__para_d"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "(g)",
+          "sched_7__para_2__subpara_2__para_g"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_c",
+          "paragraph 2",
+          "sched_7__para_2"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_c",
+          "(3)",
+          "sched_7__para_2__subpara_3"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_c",
+          "(a)",
+          "sched_7__para_2__subpara_3__para_a"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_c",
+          "(b)",
+          "sched_7__para_2__subpara_3__para_b"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_d",
+          "paragraph 3",
+          "sched_9__para_3"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_d",
+          "(b)",
+          "sched_7__para_3__para_b"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_d",
+          "(c)",
+          "sched_7__para_3__para_c"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_d",
+          "(e)",
+          "sched_7__para_3__para_e"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_e",
+          "paragraph 4",
+          "sched_7__para_4"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_e",
+          "(b)",
+          "sched_7__para_4__para_b"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_e",
+          "(c)",
+          "sched_7__para_4__para_c"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_e",
+          "(e)",
+          "sched_7__para_4__para_e"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_f",
+          "paragraph 6",
+          "sched_7__para_6"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_f",
+          "(c)",
+          "sched_7__para_6__para_c"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_f",
+          "(e)",
+          "sched_7__para_6__para_e"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_g",
+          "paragraph 7",
+          "sched_7__para_7"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_g",
+          "(d)",
+          "sched_7__para_7__para_d"
+        ]
+      ]
+    },
+    {
+      "title": "HL Bill 59 (as amended in Committee)",
+      "catalogue_date": "2025-01-16",
+      "xml_published": null,
+      "source": {
+        "url": "https://bills-api.parliament.uk/api/v1/Publications/57769/Documents/5630/Download",
+        "saved_utc": "2026-12-13T04:01:25+00:00",
+        "original_bytes": 2521205,
+        "original_sha256": "c21d20a08cc0f60f1205ce90d3a62378bbd49d4b37f50a418bd3855a0b24e7ad",
+        "extract": "5901059.html.gz",
+        "extract_sha256": "8e32aefecfb29db98f4d8002b182c7f158c264bfd7ae31d15883c979114c4191"
+      },
+      "fragments": [
+        [
+          "sched_2__para_16__subpara_1",
+          "This paragraph",
+          "sched_2__para_29"
+        ],
+        [
+          "sched_2__para_16__subpara_5",
+          "this paragraph",
+          "sched_2__para_29"
+        ],
+        [
+          "sched_2__para_16__subpara_5",
+          "sub-paragraph (1)",
+          "sched_2__para_29__subpara_1"
+        ],
+        [
+          "sched_2__para_16__subpara_5",
+          "sub-paragraph (2)",
+          "sched_2__para_29__subpara_2"
+        ],
+        [
+          "sched_2__para_16__subpara_6",
+          "sub-paragraph (5)",
+          "sched_2__para_29__subpara_5"
+        ],
+        [
+          "sched_2__para_16__subpara_7",
+          "this paragraph",
+          "sched_2__para_29"
+        ],
+        [
+          "sched_2__para_16__subpara_7__para_b",
+          "this paragraph",
+          "sched_2__para_29__subpara_7__para_b"
+        ],
+        [
+          "sched_2__para_16__subpara_8",
+          "section 82",
+          "sec_82"
+        ],
+        [
+          "sched_2__para_16__subpara_8",
+          "(10)",
+          "sec_82__subsec_10"
+        ],
+        [
+          "sched_2__para_16__subpara_8",
+          "(11)",
+          "sec_82__subsec_11"
+        ],
+        [
+          "sched_2__para_29__subpara_1",
+          "This paragraph",
+          "sched_2__para_29"
+        ],
+        [
+          "sched_2__para_29__subpara_5",
+          "this paragraph",
+          "sched_2__para_29"
+        ],
+        [
+          "sched_2__para_29__subpara_5",
+          "sub-paragraph (1)",
+          "sched_2__para_29__subpara_1"
+        ],
+        [
+          "sched_2__para_29__subpara_5",
+          "sub-paragraph (2)",
+          "sched_2__para_29__subpara_2"
+        ],
+        [
+          "sched_2__para_29__subpara_6",
+          "sub-paragraph (5)",
+          "sched_2__para_29__subpara_5"
+        ],
+        [
+          "sched_2__para_29__subpara_7",
+          "this paragraph",
+          "sched_2__para_29"
+        ],
+        [
+          "sched_2__para_29__subpara_7__para_b",
+          "this paragraph",
+          "sched_2__para_29__subpara_7__para_b"
+        ],
+        [
+          "sched_2__para_29__subpara_8",
+          "section 82",
+          "sec_82"
+        ],
+        [
+          "sched_2__para_29__subpara_8",
+          "(10)",
+          "sec_82__subsec_10"
+        ],
+        [
+          "sched_2__para_29__subpara_8",
+          "(11)",
+          "sec_82__subsec_11"
+        ],
+        [
+          "sec_45__subsec_3",
+          "subsection (2)",
+          "sec_45__subsec_2"
+        ],
+        [
+          "sec_45__subsec_3",
+          "(b)",
+          "sec_45__subsec_2__para_b"
+        ],
+        [
+          "sec_45__subsec_3",
+          "this section",
+          "sec_45"
+        ],
+        [
+          "sec_46__subsec_3",
+          "subsection (2)",
+          "sec_46__subsec_2"
+        ],
+        [
+          "sec_46__subsec_3",
+          "(b)",
+          "sec_46__subsec_2__para_b"
+        ],
+        [
+          "sec_46__subsec_3",
+          "this section",
+          "sec_45"
+        ],
+        [
+          "sched_9__para_7__subpara_2",
+          "Schedule 7",
+          "sched_7"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_a",
+          "paragraph 2",
+          "sched_7__para_2"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_a",
+          "(1)",
+          "sched_7__para_2__subpara_1"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "paragraph 2",
+          "sched_9__para_2"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "(2)",
+          "sched_9__para_2__subpara_2"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "(c)",
+          "sched_7__para_2__subpara_2__para_c"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "(d)",
+          "sched_7__para_2__subpara_2__para_d"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "(g)",
+          "sched_7__para_2__subpara_2__para_g"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_c",
+          "paragraph 2",
+          "sched_7__para_2"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_c",
+          "(3)",
+          "sched_7__para_2__subpara_3"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_c",
+          "(a)",
+          "sched_7__para_2__subpara_3__para_a"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_c",
+          "(b)",
+          "sched_7__para_2__subpara_3__para_b"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_d",
+          "paragraph 3",
+          "sched_9__para_3"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_d",
+          "(b)",
+          "sched_7__para_3__para_b"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_d",
+          "(c)",
+          "sched_7__para_3__para_c"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_d",
+          "(e)",
+          "sched_7__para_3__para_e"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_e",
+          "paragraph 4",
+          "sched_7__para_4"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_e",
+          "(b)",
+          "sched_7__para_4__para_b"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_e",
+          "(c)",
+          "sched_7__para_4__para_c"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_e",
+          "(e)",
+          "sched_7__para_4__para_e"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_f",
+          "paragraph 6",
+          "sched_7__para_6"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_f",
+          "(c)",
+          "sched_7__para_6__para_c"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_f",
+          "(e)",
+          "sched_7__para_6__para_e"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_g",
+          "paragraph 7",
+          "sched_7__para_7"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_g",
+          "(d)",
+          "sched_7__para_7__para_d"
+        ]
+      ]
+    },
+    {
+      "title": "HL Bill 82 (as amended on Report)",
+      "catalogue_date": "2025-03-17",
+      "xml_published": "2025-03-18T15:39:41Z",
+      "source": {
+        "url": "https://bills-api.parliament.uk/api/v1/Publications/59797/Documents/6230/Download",
+        "saved_utc": "2026-12-13T04:01:25+00:00",
+        "original_bytes": 1224008,
+        "original_sha256": "322be5d6d4a4e60cc838ffb93ca20a6c1aa9e890381dec2dde854c766984c34b",
+        "extract": "5901082.xml.gz",
+        "extract_sha256": "a700bbd04b787092786baeb38f9fa19414075d2fb1d5a331f81b72e17548c5c2"
+      },
+      "fragments": [
+        [
+          "sched_2__para_17__subpara_1",
+          "This paragraph",
+          "sched_2__para_31"
+        ],
+        [
+          "sched_2__para_17__subpara_5",
+          "this paragraph",
+          "sched_2__para_31"
+        ],
+        [
+          "sched_2__para_17__subpara_5",
+          "sub-paragraph (1)",
+          "sched_2__para_31__subpara_1"
+        ],
+        [
+          "sched_2__para_17__subpara_5",
+          "sub-paragraph (2)",
+          "sched_2__para_31__subpara_2"
+        ],
+        [
+          "sched_2__para_17__subpara_6",
+          "sub-paragraph (5)",
+          "sched_2__para_31__subpara_5"
+        ],
+        [
+          "sched_2__para_17__subpara_7",
+          "this paragraph",
+          "sched_2__para_31"
+        ],
+        [
+          "sched_2__para_17__subpara_7__para_b",
+          "this paragraph",
+          "sched_2__para_31__subpara_7__para_b"
+        ],
+        [
+          "sched_2__para_17__subpara_8",
+          "section 82",
+          "sec_82"
+        ],
+        [
+          "sched_2__para_17__subpara_8",
+          "(10)",
+          "sec_82__subsec_10"
+        ],
+        [
+          "sched_2__para_17__subpara_8",
+          "(11)",
+          "sec_82__subsec_11"
+        ],
+        [
+          "sched_2__para_31__subpara_1",
+          "This paragraph",
+          "sched_2__para_31"
+        ],
+        [
+          "sched_2__para_31__subpara_5",
+          "this paragraph",
+          "sched_2__para_31"
+        ],
+        [
+          "sched_2__para_31__subpara_5",
+          "sub-paragraph (1)",
+          "sched_2__para_31__subpara_1"
+        ],
+        [
+          "sched_2__para_31__subpara_5",
+          "sub-paragraph (2)",
+          "sched_2__para_31__subpara_2"
+        ],
+        [
+          "sched_2__para_31__subpara_6",
+          "sub-paragraph (5)",
+          "sched_2__para_31__subpara_5"
+        ],
+        [
+          "sched_2__para_31__subpara_7",
+          "this paragraph",
+          "sched_2__para_31"
+        ],
+        [
+          "sched_2__para_31__subpara_7__para_b",
+          "this paragraph",
+          "sched_2__para_31__subpara_7__para_b"
+        ],
+        [
+          "sched_2__para_31__subpara_8",
+          "section 82",
+          "sec_82"
+        ],
+        [
+          "sched_2__para_31__subpara_8",
+          "(10)",
+          "sec_82__subsec_10"
+        ],
+        [
+          "sched_2__para_31__subpara_8",
+          "(11)",
+          "sec_82__subsec_11"
+        ],
+        [
+          "sec_45__subsec_3",
+          "subsection (2)",
+          "sec_45__subsec_2"
+        ],
+        [
+          "sec_45__subsec_3",
+          "(b)",
+          "sec_45__subsec_2__para_b"
+        ],
+        [
+          "sec_45__subsec_3",
+          "this section",
+          "sec_45"
+        ],
+        [
+          "sec_46__subsec_3",
+          "subsection (2)",
+          "sec_46__subsec_2"
+        ],
+        [
+          "sec_46__subsec_3",
+          "(b)",
+          "sec_46__subsec_2__para_b"
+        ],
+        [
+          "sec_46__subsec_3",
+          "this section",
+          "sec_45"
+        ],
+        [
+          "sched_9__para_7__subpara_2",
+          "Schedule 7",
+          "sched_7"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_a",
+          "paragraph 2",
+          "sched_7__para_2"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_a",
+          "(1)",
+          "sched_7__para_2__subpara_1"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "paragraph 2",
+          "sched_9__para_2"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "(2)",
+          "sched_9__para_2__subpara_2"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "(c)",
+          "sched_7__para_2__subpara_2__para_c"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "(d)",
+          "sched_7__para_2__subpara_2__para_d"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_b",
+          "(g)",
+          "sched_7__para_2__subpara_2__para_g"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_c",
+          "paragraph 2",
+          "sched_7__para_2"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_c",
+          "(3)",
+          "sched_7__para_2__subpara_3"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_c",
+          "(a)",
+          "sched_7__para_2__subpara_3__para_a"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_c",
+          "(b)",
+          "sched_7__para_2__subpara_3__para_b"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_d",
+          "paragraph 3",
+          "sched_9__para_3"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_d",
+          "(b)",
+          "sched_7__para_3__para_b"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_d",
+          "(c)",
+          "sched_7__para_3__para_c"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_d",
+          "(e)",
+          "sched_7__para_3__para_e"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_e",
+          "paragraph 4",
+          "sched_7__para_4"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_e",
+          "(b)",
+          "sched_7__para_4__para_b"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_e",
+          "(c)",
+          "sched_7__para_4__para_c"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_e",
+          "(e)",
+          "sched_7__para_4__para_e"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_f",
+          "paragraph 6",
+          "sched_7__para_6"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_f",
+          "(c)",
+          "sched_7__para_6__para_c"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_f",
+          "(e)",
+          "sched_7__para_6__para_e"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_g",
+          "paragraph 7",
+          "sched_7__para_7"
+        ],
+        [
+          "sched_9__para_7__subpara_2__para_g",
+          "(d)",
+          "sched_7__para_7__para_d"
+        ]
+      ]
+    },
+    {
+      "title": "Football Governance Act 2025",
+      "royal_assent": "2025-07-21",
+      "source": {
+        "file": "ukpga-2025-21-enacted.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T03:31:16+00:00",
+        "sha256": "d30066f3eb78142247c28fa6d27dc86a933e50e134052458ea1fa216f1a82d77",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/21/enacted/data.xml"
+      },
+      "fragments": [
+        [
+          "schedule-2-paragraph-17-1",
+          "This paragraph",
+          "schedule-2-paragraph-31"
+        ],
+        [
+          "schedule-2-paragraph-17-5",
+          "this paragraph",
+          "schedule-2-paragraph-31"
+        ],
+        [
+          "schedule-2-paragraph-17-5",
+          "sub-paragraph (1)",
+          "schedule-2-paragraph-31-1"
+        ],
+        [
+          "schedule-2-paragraph-17-5",
+          "sub-paragraph (2)",
+          "schedule-2-paragraph-31-2"
+        ],
+        [
+          "schedule-2-paragraph-17-6",
+          "sub-paragraph (5)",
+          "schedule-2-paragraph-31-5"
+        ],
+        [
+          "schedule-2-paragraph-17-7",
+          "this paragraph",
+          "schedule-2-paragraph-31"
+        ],
+        [
+          "schedule-2-paragraph-17-7-b",
+          "this paragraph",
+          "schedule-2-paragraph-31-7-b"
+        ],
+        [
+          "schedule-2-paragraph-17-8",
+          "section 82",
+          "section-82"
+        ],
+        [
+          "schedule-2-paragraph-17-8",
+          "(10)",
+          "section-82-10"
+        ],
+        [
+          "schedule-2-paragraph-17-8",
+          "(11)",
+          "section-82-11"
+        ],
+        [
+          "schedule-2-paragraph-31-1",
+          "This paragraph",
+          "schedule-2-paragraph-31"
+        ],
+        [
+          "schedule-2-paragraph-31-5",
+          "this paragraph",
+          "schedule-2-paragraph-31"
+        ],
+        [
+          "schedule-2-paragraph-31-5",
+          "sub-paragraph (1)",
+          "schedule-2-paragraph-31-1"
+        ],
+        [
+          "schedule-2-paragraph-31-5",
+          "sub-paragraph (2)",
+          "schedule-2-paragraph-31-2"
+        ],
+        [
+          "schedule-2-paragraph-31-6",
+          "sub-paragraph (5)",
+          "schedule-2-paragraph-31-5"
+        ],
+        [
+          "schedule-2-paragraph-31-7",
+          "this paragraph",
+          "schedule-2-paragraph-31"
+        ],
+        [
+          "schedule-2-paragraph-31-7-b",
+          "this paragraph",
+          "schedule-2-paragraph-31-7-b"
+        ],
+        [
+          "schedule-2-paragraph-31-8",
+          "section 82",
+          "section-82"
+        ],
+        [
+          "schedule-2-paragraph-31-8",
+          "(10)",
+          "section-82-10"
+        ],
+        [
+          "schedule-2-paragraph-31-8",
+          "(11)",
+          "section-82-11"
+        ],
+        [
+          "section-45-3",
+          "subsection (2)",
+          "section-45-2"
+        ],
+        [
+          "section-45-3",
+          "(b)",
+          "section-45-2-b"
+        ],
+        [
+          "section-45-3",
+          "this section",
+          "section-45"
+        ],
+        [
+          "section-46-3",
+          "subsection (2)",
+          "section-46-2"
+        ],
+        [
+          "section-46-3",
+          "(b)",
+          "section-46-2-b"
+        ],
+        [
+          "section-46-3",
+          "this section",
+          "section-45"
+        ],
+        [
+          "schedule-9-paragraph-7-2",
+          "Schedule 7",
+          "schedule-7"
+        ],
+        [
+          "schedule-9-paragraph-7-2-a",
+          "paragraph 2",
+          "schedule-7-paragraph-2"
+        ],
+        [
+          "schedule-9-paragraph-7-2-a",
+          "(1)",
+          "schedule-7-paragraph-2-1"
+        ],
+        [
+          "schedule-9-paragraph-7-2-b",
+          "paragraph 2",
+          "schedule-9-paragraph-2"
+        ],
+        [
+          "schedule-9-paragraph-7-2-b",
+          "(2)",
+          "schedule-9-paragraph-2-2"
+        ],
+        [
+          "schedule-9-paragraph-7-2-b",
+          "(c)",
+          "schedule-7-paragraph-2-2-c"
+        ],
+        [
+          "schedule-9-paragraph-7-2-b",
+          "(d)",
+          "schedule-7-paragraph-2-2-d"
+        ],
+        [
+          "schedule-9-paragraph-7-2-b",
+          "(g)",
+          "schedule-7-paragraph-2-2-g"
+        ],
+        [
+          "schedule-9-paragraph-7-2-c",
+          "paragraph 2",
+          "schedule-7-paragraph-2"
+        ],
+        [
+          "schedule-9-paragraph-7-2-c",
+          "(3)",
+          "schedule-7-paragraph-2-3"
+        ],
+        [
+          "schedule-9-paragraph-7-2-c",
+          "(a)",
+          "schedule-7-paragraph-2-3-a"
+        ],
+        [
+          "schedule-9-paragraph-7-2-c",
+          "(b)",
+          "schedule-7-paragraph-2-3-b"
+        ],
+        [
+          "schedule-9-paragraph-7-2-d",
+          "paragraph 3",
+          "schedule-9-paragraph-3"
+        ],
+        [
+          "schedule-9-paragraph-7-2-d",
+          "(b)",
+          "schedule-7-paragraph-3-b"
+        ],
+        [
+          "schedule-9-paragraph-7-2-d",
+          "(c)",
+          "schedule-7-paragraph-3-c"
+        ],
+        [
+          "schedule-9-paragraph-7-2-d",
+          "(e)",
+          "schedule-7-paragraph-3-e"
+        ],
+        [
+          "schedule-9-paragraph-7-2-e",
+          "paragraph 4",
+          "schedule-7-paragraph-4"
+        ],
+        [
+          "schedule-9-paragraph-7-2-e",
+          "(b)",
+          "schedule-7-paragraph-4-b"
+        ],
+        [
+          "schedule-9-paragraph-7-2-e",
+          "(c)",
+          "schedule-7-paragraph-4-c"
+        ],
+        [
+          "schedule-9-paragraph-7-2-e",
+          "(e)",
+          "schedule-7-paragraph-4-e"
+        ],
+        [
+          "schedule-9-paragraph-7-2-f",
+          "paragraph 6",
+          "schedule-7-paragraph-6"
+        ],
+        [
+          "schedule-9-paragraph-7-2-f",
+          "(c)",
+          "schedule-7-paragraph-6-c"
+        ],
+        [
+          "schedule-9-paragraph-7-2-f",
+          "(e)",
+          "schedule-7-paragraph-6-e"
+        ],
+        [
+          "schedule-9-paragraph-7-2-g",
+          "paragraph 7",
+          "schedule-7-paragraph-7"
+        ],
+        [
+          "schedule-9-paragraph-7-2-g",
+          "(d)",
+          "schedule-7-paragraph-7-d"
+        ]
+      ]
+    }
+  ]
+}

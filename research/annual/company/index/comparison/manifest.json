@@ -1,0 +1,42 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T08:57:32+00:00",
+        "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/part/14A/chapter/4/crossheading/qualifying-expenditure-and-rate-of-credit"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:57:38+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/part/14A/chapter/4/crossheading/qualifying-expenditure-and-rate-of-credit"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/part/14A/chapter/4/crossheading/qualifying-expenditure-and-rate-of-credit",
+    "file": "1.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:57:38+00:00",
+    "sha256": "acce2ea5d597616136deefb23fd9dfb556b0a2051fd074b83ca851fb2754146e",
+    "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/part/14A/chapter/4/crossheading/qualifying-expenditure-and-rate-of-credit"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T08:57:43+00:00",
+        "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179FL"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:57:49+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FL"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FL",
+    "file": "2.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:57:49+00:00",
+    "sha256": "3092c0693798f1000dd0684914e4c9e31132dbb982f1320a9e46827215dfb4bd",
+    "url": "https://www.legislation.gov.uk/id/ukpga/2009/4/section/1179FL"
+  }
+}

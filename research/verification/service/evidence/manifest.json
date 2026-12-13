@@ -1,0 +1,64 @@
+{
+  "adoption.xml": {
+    "file": "adoption.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:08:08+00:00",
+    "sha256": "01c839d6c1bfa4e42070754a7e7d01b656295b1f8123e6e6ee2e8ff40150c1bf",
+    "url": "https://www.legislation.gov.uk/uksi/1999/1008/rule/3/made/data.xml"
+  },
+  "after.xml": {
+    "file": "after.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:08:03+00:00",
+    "sha256": "651b71d0f22c21d055b9faa396e30341c005c3c1fa13c4a87c854c7707ffa5cd",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/part/73/2023-04-06/data.xml"
+  },
+  "article.xml": {
+    "file": "article.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:08:30+00:00",
+    "sha256": "855ba63a465231faf002942685a98418c4a25c61c6774be746a8c107557d9e0c",
+    "url": "https://www.legislation.gov.uk/uksi/2003/1242/article/3/made/data.xml"
+  },
+  "before.xml": {
+    "file": "before.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:07:57+00:00",
+    "sha256": "fb7b34d9f2915a6f039aa9bf57846d22eedbabc4f7864089d0e237a97f041f2a",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/part/73/2023-04-05/data.xml"
+  },
+  "family.xml": {
+    "file": "family.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:08:19+00:00",
+    "sha256": "fbed837a765976c98732bca3817096e158109e9c91ad5cea1080ae7922aa36c8",
+    "url": "https://www.legislation.gov.uk/uksi/2011/1045/made/data.xml"
+  },
+  "insert.xml": {
+    "file": "insert.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:07:40+00:00",
+    "sha256": "be64e3b340d8627717d26b5d93dc2388a4a7647eced382b3bc4a54287efff37c",
+    "url": "https://www.legislation.gov.uk/uksi/2022/783/made/data.xml"
+  },
+  "move.xml": {
+    "file": "move.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:07:46+00:00",
+    "sha256": "5769c79a793c344e9e2e4c3cf8a49b1198e8e01ff66b46a1276fcfea67e01426",
+    "url": "https://www.legislation.gov.uk/uksi/2023/105/made/data.xml"
+  },
+  "petition.xml": {
+    "failure": "HTTP 303",
+    "http": 303,
+    "observed": "2026-12-13T10:08:13+00:00",
+    "url": "https://www.legislation.gov.uk/uksi/2003/1242/rule/3/made/data.xml"
+  },
+  "replace.xml": {
+    "file": "replace.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:07:51+00:00",
+    "sha256": "0bcc7609323d1dcc23ede6c80753b2a72e3876ef92a9adecfd0970221b668856",
+    "url": "https://www.legislation.gov.uk/uksi/2016/234/made/data.xml"
+  }
+}

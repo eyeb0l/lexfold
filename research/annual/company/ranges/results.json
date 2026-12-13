@@ -1,0 +1,313 @@
+{
+  "counts": {
+    "directions": {
+      "delivery": {
+        "correct": 288,
+        "elsewhere": 6,
+        "outward": 2,
+        "plain": 30
+      },
+      "editions": 21,
+      "endpoint_patterns": {
+        "no/no": 1,
+        "no/yes": 4,
+        "outward/outward": 1,
+        "plain": 3,
+        "plain/plain": 13,
+        "plain/yes": 1,
+        "yes": 15,
+        "yes/yes": 134
+      },
+      "endpoints": 326,
+      "forms": {
+        "and": 50,
+        "one": 18,
+        "to": 104
+      },
+      "hosts": 126,
+      "levels": {
+        "paragraphs": 6,
+        "parts": 1,
+        "sub-paragraphs": 3,
+        "subsection": 18,
+        "subsections": 144
+      },
+      "memberships": 622,
+      "objects": {
+        "instrument": 118,
+        "paragraph": 1,
+        "part": 12,
+        "regulation": 1,
+        "schedule": 10,
+        "section": 30
+      },
+      "outward": 418,
+      "total": 172,
+      "units": 604
+    },
+    "earlier": {
+      "complete": {
+        "accepted": 97,
+        "extra": 73,
+        "missed": 0,
+        "rejected": 11
+      },
+      "later": {
+        "accepted": 97,
+        "extra": 28,
+        "missed": 0,
+        "rejected": 56
+      },
+      "purposes": {
+        "amend/instrument": 59,
+        "amend/paragraph": 1,
+        "amend/part": 9,
+        "amend/regulation": 1,
+        "amend/schedule": 2,
+        "amend/section": 25,
+        "apply": 21,
+        "change": 4,
+        "consequence": 9,
+        "define": 3,
+        "describe": 1,
+        "inserted": 2,
+        "limit": 26,
+        "power": 2,
+        "remove": 8,
+        "time": 8
+      },
+      "same_host": {
+        "accepted": 85,
+        "extra": 47,
+        "missed": 12,
+        "rejected": 37
+      },
+      "sample": 181
+    },
+    "frame": {
+      "editions": 73,
+      "internal": 19976,
+      "outward": 6040
+    },
+    "inline": {
+      "alternative_sizes": {
+        "1": 50,
+        "10": 6,
+        "11": 1,
+        "2": 11,
+        "27": 1,
+        "4": 2,
+        "5": 1,
+        "6": 2,
+        "7": 1,
+        "8": 1
+      },
+      "alternatives": 76,
+      "findings": {
+        "alternative": 7,
+        "match": 69
+      },
+      "in_blocks": 11,
+      "into_blocks": 771,
+      "into_other_host": 21,
+      "numbered": 819,
+      "outer": 820,
+      "previous": {
+        "results.json": 1
+      },
+      "total": 831
+    },
+    "landmarks": {
+      "nested_twice": 13,
+      "once": 759
+    },
+    "screen": {
+      "action_inside_direction": 1,
+      "action_inside_other": 10,
+      "action_outside_as follows": 1028,
+      "action_outside_direction": 172,
+      "action_outside_other": 34,
+      "pair": 2676,
+      "pair_action": 164,
+      "text": 67898
+    },
+    "sections": {
+      "agree": 79,
+      "all_outward_meeting_section": 79,
+      "distinct_addresses": 29,
+      "earlier_members": 109,
+      "editions": 9,
+      "enactments": 19,
+      "endpoint_patterns": {
+        "no/yes": 2,
+        "outward/outward": 1,
+        "plain/plain": 1,
+        "yes/yes": 26
+      },
+      "first": {
+        "heading": 6,
+        "local": 1,
+        "outward": 53,
+        "plain": 67
+      },
+      "local": {
+        "block": 70,
+        "inline": 13,
+        "instruction": 2
+      },
+      "members": 127,
+      "members_with_outward": 54,
+      "other_than_finance_27": 71,
+      "outward": {
+        "block": 38,
+        "instruction": 87
+      },
+      "short_quoted": 4,
+      "short_unquoted": 87,
+      "title_in_opening": 19,
+      "total": 30,
+      "with_outward": 14
+    },
+    "stress": {
+      "active_members": 10,
+      "counts": {
+        "active": 18,
+        "open": 240,
+        "other": 44,
+        "reverse": 7,
+        "split": 1
+      },
+      "repeated": [
+        [
+          [
+            "asp/2025/8/enacted",
+            "section-36"
+          ],
+          2
+        ]
+      ]
+    },
+    "warnings": [
+      "scope-asp-4-34",
+      "scope-ukpga-36-908",
+      "scope-ukpga-26-1335",
+      "scope-ukpga-26-1336",
+      "scope-asp-15-336",
+      "scope-asp-15-337",
+      "scope-asp-15-339",
+      "scope-ukpga-18-1108",
+      "scope-ukpga-18-1110"
+    ]
+  },
+  "directions_sha256": "3e49bd142d15268ccbb20f7e897ac0ea5ee94cc472e3e035d7045826007da722",
+  "inputs": {
+    "../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92",
+    "../../blocks/editions/manifest.json": "744e18fa3bc8d5b70575a83a2576680e2f42400d862abb8176d1fa4128258093",
+    "../../blocks/limits/comparisons.json": "456360796df33d93de724d7ff43ba29b60d6ed5470c0dc61ea692769728a0446",
+    "../../blocks/limits/evidence/manifest.json": "b6dd94124f2e6d802d0576c4202ec0a62958e28f54b611c94acd86d485174062",
+    "../../blocks/results.json": "dc1d73aabf2e0b90bcffbc84b4f99aad093b7e4aeceb3a85a0f91629e19fedcb",
+    "../../blocks/whole/manifest.json": "fd60f4e34a1f0ba7c9c6a9dda2de6e11681a81bea2b7e18dfa99034f6126926e",
+    "../../display/alignment.json.gz": "5beb6b9d8d26a054ce78d28a1662ef4cfeffb1f4d1a3529e3849f5dd195b7979",
+    "../../display/evidence/manifest.json": "d1be7222211717f3f212a673cf85ed182b87f1a6b01b7bfb56614b7483cbc81c",
+    "../../display/outward/film.json": "50e155ecf91b7c9630b7cde23184f5e5bec061ff4d82ebad7e1aa44825d94d12",
+    "../../display/outward/local.json": "5782f8bddc5b9a4a23728ba4eeed30342ddb45eae14b7f5afcda829199e5c07e",
+    "../../display/outward/survey.json.gz": "867ff8c72578b46bc1fb0d8411aa42af22f8f5e166c3a432b57bc84a3962f0ea",
+    "../../editions/manifest.json": "9ab26e670fc31be157ba0ef9b5357d5b2b18a9ef54e5d4c334cf196e8c183aa3",
+    "../../evidence/manifest.json": "7ef6dfcc0d19727e6b8590c769b278efcd9b557dc0edeb223cf0b0c57faafbc6",
+    "../../partials/evidence/manifest.json": "d84b4e48ebf4cf3e4f1d2cac2fa6216d97137b31e261446761cfa56404e4da15",
+    "../../primary/evidence/manifest.json": "83fa58a4ca6a9596d8e6388d00df3256db7d16c082d069cd6c958e95bf1ebd00",
+    "../../rendered/manifest.json": "f6e05451cbdeaad72dedea14471bebf799b95d24943bc07ef0c437ada049d004",
+    "../../results.json": "fb7741ba3a81ba2ba1e079f82dce14b049db49021b5aa787948e2d12772cbaac",
+    "../parliament/manifest.json": "57f7e158703b72226da0052fe473424ce28f93fb4e38f59cd9d7583089030d68",
+    "../protocol.md": "6ad4d4ea575393b670a2bd930ed11c6bd692e3146f87ce40707e6d8a33019757",
+    "Scope.lean": "5ae5be8ca6b5821b9fad90cbf81b8c4ca4589a5bdeed6e4dcfe3058e695ced18",
+    "Statements.lean": "184b1fa4b9be05ad96c21fcf4221fd30974824234fe784a7e985ea588bcf18c4",
+    "Trace.lean": "1075841d89b4a9d62339822c20d4eb2e0f13cc6665446f3253f7e16be8f23e9a",
+    "addressees.py": "585aab1f84b40df2e8fdb355b8e85d68a420fc7c032f00733940db1393764bbf",
+    "anchors/manifest.json": "72a51e57f16e0d61787739247637959c7c88bd7573b72a30055cb93ea7a88083",
+    "bills/manifest.json": "186a6876a2a079300389920719468c235834f72cd16476e2cebffa9282790240",
+    "controls.py": "13165435494101b1b1ad1a15f7aef5e8aa8bd1a643bcd3f5e4a1575049510e8f",
+    "controls/manifest.json": "7812355642f62f4eb986402611a2e8c76e811d2c1675b7c07998dae2545a0f72",
+    "crosscheck.py": "64009cce5f50d3486aa8f9c7e777250aa7b9f7985b57bee00bca28dc873e5c55",
+    "delivery/manifest.json": "c6e9510d0dbec4aeb6be2c7e1b8229749b7cfd1da7fceca4c43c08f863614aa1",
+    "destinations.py": "8955eaa64a02d578fd686bb3936e576dd5e15eb1101fd67c9bfc6a1c39449570",
+    "encode.py": "2353023845aff2797257dd0e636ff37841ad8b4b0acefa3a3f4e113615ea2910",
+    "inforce/manifest.json": "2249926b5d0f1ffe8c95bc71cdf8194a2e7bd51e34d17ae6187e1c82a86a5dec",
+    "inline-readings.tsv": "8d05462d8c7574102db2d64fe0b87f362e212ae38737bd540edf1c13ab274064",
+    "inline.md": "9e566b891bae5bca1c1d2697b10b4e06aecf867c72f8b26a1df8ffca0e2757be",
+    "inline.py": "3234b326ed90056c886044afbe83ff1d9d1d34834871d8b2a40e7afb5b57a3ce",
+    "local.json": "16544a1ec6acd31c98d0e7724c42f30e2d15c5cc8487c609e29856211d337f05",
+    "notices/manifest.json": "9c23f2f1bad3dc160e35c28d19a790f31a6f0952ade9ba90427e311c1dbfa2c0",
+    "paper.py": "510234d702997e0b8e2f1f223392314ba925cbda4307c0dce1df693b941a0906",
+    "proof.py": "59db9f35e546bab872e2d6ee4bfaea50877cc9ab8f07e40da9c9a4f3a26e5c45",
+    "protocol.md": "1808eacc229c8e69cca92fd3fc53644e4b4b9fe3d54921f5b6e714389cc2f7af",
+    "readings.tsv": "9258fc48aa45e52c3dce4d4b5c92154e60c4538b2eaa090dd4c00ad0796c3385",
+    "receiving/manifest.json": "874a6b4624aaa284bd7c29e2236e2c41a1753df5107ea832dc86319d0106c9b7",
+    "scan.py": "9177675837c2d90ca52231818b7071a2745aa9080b4cb7cae4f9c5583f80fdef",
+    "sources.py": "5ec40572abb1625b5eff87158083e7532bee79e67cb9e28ba96dc656bf83d67f",
+    "stress.py": "e723d779163b65377f8e14600cf7d5b01e647846348a7355b542ca8571f17f0c",
+    "test_ranges.py": "8553689059a63f6643d62fa6e445756990fd7b4c5d6e1ccd626c599a123a0236",
+    "verify.py": "a41d516f14810a225f5fafb9a6a36cd5e0fa68d15216f86d60d466c8555d872c"
+  },
+  "proof": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "claims": [
+      {
+        "id": "membership",
+        "line": 37,
+        "meaning": "On valid inputs the enumerated positions are exactly the scope formula."
+      },
+      {
+        "id": "interval_exact",
+        "line": 48,
+        "meaning": "Using the whole interval is exact unless a pair has a strict interior."
+      },
+      {
+        "id": "unique_of_apart",
+        "line": 75,
+        "meaning": "Disjoint intervals within a host suffice for a unique applicable direction."
+      },
+      {
+        "id": "frame",
+        "line": 382,
+        "meaning": "172 valid inputs, 622 memberships, 30 single-section directions with 127 memberships, one separated pair."
+      },
+      {
+        "id": "disjoint",
+        "line": 391,
+        "meaning": "The 30 single-section directions pass the stronger interval test."
+      },
+      {
+        "id": "one_section",
+        "line": 393,
+        "meaning": "Two such directions covering one position in the same host must be the same direction."
+      },
+      {
+        "id": "addresses",
+        "line": 403,
+        "meaning": "All 87 probes have one assigned section. The 79 matching addresses leave just the eight in section 27(3) to (6) of the Finance Act."
+      },
+      {
+        "id": "endpoints_insufficient",
+        "line": 411,
+        "meaning": "Start and endpoint numbers cannot decide membership of (3) in both sections 62 and 105."
+      }
+    ],
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "lean": "4.36.0",
+    "trace_sha256": "2be6a67d9c0189656d64022e0a7448dacb8ee39c37a1fae4602111bd0405f4b6"
+  },
+  "register_sha256": "f317afea1cbd77764312c6eca545535f5e80314dc475bb96273f9bcc97024e08"
+}

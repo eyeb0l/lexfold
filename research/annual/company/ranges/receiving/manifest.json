@@ -1,0 +1,16 @@
+{
+  "after.xml": {
+    "file": "after.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:57:24+00:00",
+    "sha256": "07734bc216b21a276bbc75693ad74c9d99177640d28ae6ed6f761d8a78ff39b1",
+    "url": "https://www.legislation.gov.uk/ukpga/2002/7/section/7/2026-12-01/data.xml"
+  },
+  "before.xml": {
+    "file": "before.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:57:18+00:00",
+    "sha256": "d6ee19c164cc95f6df4bbe3e16741fe9550d23ec4f3e7ea60985c06ee2f89d58",
+    "url": "https://www.legislation.gov.uk/ukpga/2002/7/section/7/2025-10-26/data.xml"
+  }
+}

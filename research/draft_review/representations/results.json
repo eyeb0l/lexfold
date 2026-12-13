@@ -1,0 +1,88 @@
+{
+  "statutes_and_draft": {
+    "provision_sha256": "947ce2337905d4fb96e1bfd96e5d0d195f41374b68082a6a43bb2235fad33cf2",
+    "clause_edit_sha256": "81f0b99a503b072280fceea0b84713beb9192bcc110b97011b068d67565128c1",
+    "with_original_heading_sha256": "e15cb53b8adfae00576b2060f65b1f3be6439b4214ae919253915019173274b0"
+  },
+  "sources_sha256": "44f3d04964ad21fed53ad1e325e8446977fc4a5def0f2d3cf44ec4777950f66e",
+  "warwickshire": {
+    "notification": "2025-04-25",
+    "candidates": [
+      {
+        "event": "earlier_email",
+        "date": "2025-02-14",
+        "day_40": "2025-04-14",
+        "elapsed_to_notification": 47,
+        "within_ceiling": false
+      },
+      {
+        "event": "express_request",
+        "date": "2025-02-20",
+        "day_40": "2025-04-22",
+        "elapsed_to_notification": 43,
+        "within_ceiling": false
+      },
+      {
+        "event": "initial_response",
+        "date": "2025-03-11",
+        "day_40": "2025-05-12",
+        "elapsed_to_notification": 30,
+        "within_ceiling": true
+      },
+      {
+        "event": "in_legal",
+        "date": "2025-03-14",
+        "day_40": "2025-05-15",
+        "elapsed_to_notification": 27,
+        "within_ceiling": true
+      }
+    ],
+    "earliest_passing_receipt": "2025-02-25",
+    "weekdays_excluded": [
+      "2025-03-17",
+      "2025-04-18",
+      "2025-04-21"
+    ],
+    "receipt_dates_checked": 103,
+    "response_dates_checked": 64,
+    "separating_windows": [
+      {
+        "first": "2025-04-15",
+        "last": "2025-04-22",
+        "dates": 8,
+        "working_dates": 4
+      },
+      {
+        "first": "2025-04-23",
+        "last": "2025-05-12",
+        "dates": 20,
+        "working_dates": 13
+      },
+      {
+        "first": "2025-05-13",
+        "last": "2025-05-15",
+        "dates": 3,
+        "working_dates": 3
+      }
+    ],
+    "minimum_sets_of_three_dates": 480,
+    "working_dates_only": 156
+  },
+  "manchester": {
+    "acknowledgement": "2019-08-13",
+    "response": "2019-10-02",
+    "maximum_working_days": 36
+  },
+  "ohanlon": {
+    "request": "2020-04-27",
+    "first_response": "2020-05-06",
+    "review_requested": "2020-05-15",
+    "letters_first_held": [
+      "2020-05-15",
+      "2020-08-26"
+    ],
+    "told_regulator": "2021-08-05",
+    "told_applicant": "2021-08-09",
+    "first_letter_after_calendar_days": 18
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "activations": 103794,
+  "engines": {
+    "chrome": {
+      "arch": "arm64",
+      "platform": "darwin",
+      "playwright": "1.66.0",
+      "version": "159.0.8154.59"
+    },
+    "firefox": {
+      "arch": "arm64",
+      "platform": "darwin",
+      "playwright": "1.66.0",
+      "version": "162.0"
+    },
+    "webkit": {
+      "arch": "arm64",
+      "platform": "darwin",
+      "playwright": "1.66.0",
+      "version": "27.2"
+    }
+  },
+  "phases": {
+    "desk": {
+      "frame": "all",
+      "mode": "screen",
+      "runs": {
+        "chrome": {
+          "clicks": 19976,
+          "documents": 73,
+          "observations": {
+            "missing absent-still": 2040,
+            "nested first-in-view": 717,
+            "several first-in-view": 34,
+            "unique first-in-view": 17185
+          }
+        },
+        "firefox": {
+          "clicks": 19976,
+          "documents": 73,
+          "observations": {
+            "missing absent-still": 2040,
+            "nested first-in-view": 717,
+            "several first-in-view": 34,
+            "unique first-in-view": 17185
+          }
+        },
+        "webkit": {
+          "clicks": 19976,
+          "documents": 73,
+          "observations": {
+            "missing absent-still": 2040,
+            "nested first-in-view": 717,
+            "several first-in-view": 34,
+            "unique first-in-view": 16667,
+            "unique first-outside": 518
+          }
+        }
+      },
+      "variant": "original",
+      "viewport": {
+        "height": 920,
+        "width": 1360
+      }
+    },
+    "phone": {
+      "frame": "missing",
+      "mode": "screen",
+      "runs": {
+        "chrome": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing absent-still": 2040
+          }
+        },
+        "firefox": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing absent-still": 2040
+          }
+        },
+        "webkit": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing absent-still": 2040
+          }
+        }
+      },
+      "variant": "original",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      }
+    },
+    "phone-restored": {
+      "frame": "missing",
+      "mode": "screen",
+      "runs": {
+        "chrome": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing first-in-view": 2040
+          }
+        },
+        "firefox": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing first-in-view": 2040
+          }
+        },
+        "webkit": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing first-in-view": 2040
+          }
+        }
+      },
+      "variant": "repair",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      }
+    },
+    "plain": {
+      "frame": "missing",
+      "mode": "bare",
+      "runs": {
+        "chrome": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing absent-still": 2040
+          }
+        },
+        "firefox": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing absent-moved": 5,
+            "missing absent-still": 2035
+          }
+        },
+        "webkit": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing absent-still": 2040
+          }
+        }
+      },
+      "variant": "original",
+      "viewport": {
+        "height": 920,
+        "width": 1360
+      }
+    },
+    "plain-restored": {
+      "frame": "missing",
+      "mode": "bare",
+      "runs": {
+        "chrome": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing first-in-view": 2040
+          }
+        },
+        "firefox": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing first-in-view": 2040
+          }
+        },
+        "webkit": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing first-in-view": 2040
+          }
+        }
+      },
+      "variant": "repair",
+      "viewport": {
+        "height": 920,
+        "width": 1360
+      }
+    },
+    "print": {
+      "frame": "headings",
+      "mode": "screen",
+      "runs": {
+        "chrome": {
+          "clicks": 4422,
+          "documents": 48,
+          "first_character": {
+            "marker in hit": 4422
+          },
+          "observations": {
+            "several first-in-view": 34,
+            "unique first-in-view": 4388
+          }
+        },
+        "firefox": {
+          "clicks": 4422,
+          "documents": 48,
+          "first_character": {
+            "marker in hit": 4422
+          },
+          "observations": {
+            "several first-in-view": 34,
+            "unique first-in-view": 4388
+          }
+        },
+        "webkit": {
+          "clicks": 4422,
+          "documents": 48,
+          "first_character": {
+            "marker in hit": 3904,
+            "marker out hit": 518
+          },
+          "observations": {
+            "several first-in-view": 34,
+            "unique first-in-view": 3870,
+            "unique first-outside": 518
+          }
+        }
+      },
+      "variant": "original",
+      "viewport": {
+        "height": 920,
+        "width": 1360
+      }
+    },
+    "restored": {
+      "frame": "missing",
+      "mode": "screen",
+      "runs": {
+        "chrome": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing first-in-view": 2040
+          }
+        },
+        "firefox": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing first-in-view": 2040
+          }
+        },
+        "webkit": {
+          "clicks": 2040,
+          "documents": 26,
+          "observations": {
+            "missing first-in-view": 2040
+          }
+        }
+      },
+      "variant": "repair",
+      "viewport": {
+        "height": 920,
+        "width": 1360
+      }
+    }
+  },
+  "script_messages": {
+    "chrome": "Unexpected token ';'",
+    "firefox": "missing ) after condition",
+    "webkit": "Unexpected token ';'. Expected ')' to end an 'if' condition."
+  }
+}

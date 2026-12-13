@@ -1,0 +1,772 @@
+{
+  "title": "What an overruling leaves open",
+  "citation": "[2026] UKSC 16",
+  "handed_down": "2026-06-02",
+  "scope": "2026-12-01",
+  "observed": "2026-12-13",
+  "limits": "A purposive test of eight selected passages. An open answer records missing entailment within this model. It does not always mean the court reserved its opinion. The separate express marks address that distinction. No individual assessment or legal conclusion is generated from facts.",
+  "experiment": {
+    "questions": {
+      "unchanged": "Does the earlier interpretation remain intact?",
+      "mig": "Would the 2026 approach find a deprivation for MIG on the facts described?",
+      "meg": "Would the 2026 approach find a deprivation for MEG on the facts described?",
+      "p": "Would the 2026 approach find a deprivation for P on the facts described?",
+      "competent": "Would issuing this draft be within the Minister’s power on the Article 5 question?",
+      "ready": "Does this draft need no further revision in light of the judgment?"
+    },
+    "sources": [
+      {
+        "key": "bridge",
+        "paragraphs": [
+          40,
+          41
+        ],
+        "page": 16,
+        "href": "https://supremecourt.uk/uploads/uksc_2025_0042_judgment_4f54653cf4.pdf#page=16",
+        "role": "Conditional",
+        "reading": "Keeping the earlier interpretation would put this draft outside the Minister’s power."
+      },
+      {
+        "key": "summary",
+        "paragraphs": [
+          53,
+          53
+        ],
+        "page": 21,
+        "href": "https://supremecourt.uk/uploads/uksc_2025_0042_judgment_4f54653cf4.pdf#page=21",
+        "role": "Summary, parts (vii) and (viii)",
+        "reading": "Express overruling and competence on the referred question."
+      },
+      {
+        "key": "first",
+        "paragraphs": [
+          203,
+          203
+        ],
+        "page": 70,
+        "href": "https://supremecourt.uk/uploads/uksc_2025_0042_judgment_4f54653cf4.pdf#page=70",
+        "role": "Guidance",
+        "reading": "No deprivation on the court’s view of MIG."
+      },
+      {
+        "key": "second",
+        "paragraphs": [
+          204,
+          204
+        ],
+        "page": 70,
+        "href": "https://supremecourt.uk/uploads/uksc_2025_0042_judgment_4f54653cf4.pdf#page=70",
+        "role": "Guidance",
+        "reading": "No deprivation on the court’s view of MEG."
+      },
+      {
+        "key": "reserved",
+        "paragraphs": [
+          205,
+          205
+        ],
+        "page": 71,
+        "href": "https://supremecourt.uk/uploads/uksc_2025_0042_judgment_4f54653cf4.pdf#page=71",
+        "role": "Reservation",
+        "reading": "No fresh conclusion on P. Both candidate answers remain."
+      },
+      {
+        "key": "overrule",
+        "paragraphs": [
+          207,
+          207
+        ],
+        "page": 71,
+        "href": "https://supremecourt.uk/uploads/uksc_2025_0042_judgment_4f54653cf4.pdf#page=71",
+        "role": "Conclusion",
+        "reading": "Express rejection of the earlier interpretation."
+      },
+      {
+        "key": "minister",
+        "paragraphs": [
+          208,
+          208
+        ],
+        "page": 71,
+        "href": "https://supremecourt.uk/uploads/uksc_2025_0042_judgment_4f54653cf4.pdf#page=71",
+        "role": "Conclusion",
+        "reading": "Within competence on the referred question."
+      },
+      {
+        "key": "revision",
+        "paragraphs": [
+          209,
+          209
+        ],
+        "page": 71,
+        "href": "https://supremecourt.uk/uploads/uksc_2025_0042_judgment_4f54653cf4.pdf#page=71",
+        "role": "Qualification",
+        "reading": "Further revision is needed."
+      }
+    ],
+    "word_roles": [
+      {
+        "paragraph": 53,
+        "page": 21,
+        "word": "overruled",
+        "role": "Summary of the court’s conclusion"
+      },
+      {
+        "paragraph": 74,
+        "page": 27,
+        "word": "overruled",
+        "role": "Discussion of objections in an earlier judgment"
+      },
+      {
+        "paragraph": 187,
+        "page": 65,
+        "word": "overruled",
+        "role": "The effect of objections being overridden"
+      },
+      {
+        "paragraph": 205,
+        "page": 71,
+        "word": "overrule",
+        "role": "Reservation about one person’s case"
+      },
+      {
+        "paragraph": 207,
+        "page": 71,
+        "word": "overrule",
+        "role": "Overruling in the conclusion"
+      }
+    ],
+    "full": {
+      "retained": [
+        "bridge",
+        "summary",
+        "first",
+        "second",
+        "reserved",
+        "overrule",
+        "minister",
+        "revision"
+      ],
+      "completions": 2,
+      "answers": {
+        "unchanged": false,
+        "mig": false,
+        "meg": false,
+        "p": null,
+        "competent": true,
+        "ready": false
+      },
+      "express_reservation": true,
+      "express_overruling": true
+    },
+    "possible_completions": [
+      {
+        "unchanged": false,
+        "mig": false,
+        "meg": false,
+        "p": false,
+        "competent": true,
+        "ready": false
+      },
+      {
+        "unchanged": false,
+        "mig": false,
+        "meg": false,
+        "p": true,
+        "competent": true,
+        "ready": false
+      }
+    ],
+    "windows": [
+      {
+        "radius": 0,
+        "retained": [
+          "summary",
+          "reserved",
+          "overrule"
+        ],
+        "completions": 16,
+        "answers": {
+          "unchanged": false,
+          "mig": null,
+          "meg": null,
+          "p": null,
+          "competent": true,
+          "ready": null
+        },
+        "express_reservation": true,
+        "express_overruling": true
+      },
+      {
+        "radius": 1,
+        "retained": [
+          "summary",
+          "second",
+          "reserved",
+          "overrule",
+          "minister"
+        ],
+        "completions": 8,
+        "answers": {
+          "unchanged": false,
+          "mig": null,
+          "meg": false,
+          "p": null,
+          "competent": true,
+          "ready": null
+        },
+        "express_reservation": true,
+        "express_overruling": true
+      },
+      {
+        "radius": 2,
+        "retained": [
+          "summary",
+          "first",
+          "second",
+          "reserved",
+          "overrule",
+          "minister",
+          "revision"
+        ],
+        "completions": 2,
+        "answers": {
+          "unchanged": false,
+          "mig": false,
+          "meg": false,
+          "p": null,
+          "competent": true,
+          "ready": false
+        },
+        "express_reservation": true,
+        "express_overruling": true
+      }
+    ],
+    "sensitivity": {
+      "matching_pdf_pages": {
+        "pages": [
+          21,
+          27,
+          65,
+          71
+        ],
+        "retained": [
+          "summary",
+          "reserved",
+          "overrule",
+          "minister",
+          "revision"
+        ],
+        "completions": 8,
+        "answers": {
+          "unchanged": false,
+          "mig": null,
+          "meg": null,
+          "p": null,
+          "competent": true,
+          "ready": false
+        },
+        "express_reservation": true,
+        "express_overruling": true
+      },
+      "split_summary": {
+        "selections": 512,
+        "same_answers": 42,
+        "same_answers_and_marks": 18
+      },
+      "without_reservation": {
+        "retained": [
+          "bridge",
+          "summary",
+          "first",
+          "second",
+          "overrule",
+          "minister",
+          "revision"
+        ],
+        "completions": 2,
+        "answers": {
+          "unchanged": false,
+          "mig": false,
+          "meg": false,
+          "p": null,
+          "competent": true,
+          "ready": false
+        },
+        "express_reservation": false,
+        "express_overruling": true
+      },
+      "without_summary_or_direct": {
+        "retained": [
+          "bridge",
+          "first",
+          "second",
+          "reserved",
+          "minister",
+          "revision"
+        ],
+        "completions": 2,
+        "answers": {
+          "unchanged": false,
+          "mig": false,
+          "meg": false,
+          "p": null,
+          "competent": true,
+          "ready": false
+        },
+        "express_reservation": true,
+        "express_overruling": false
+      },
+      "only_condition_and_overruling": {
+        "retained": [
+          "bridge",
+          "overrule"
+        ],
+        "completions": 32,
+        "answers": {
+          "unchanged": false,
+          "mig": null,
+          "meg": null,
+          "p": null,
+          "competent": null,
+          "ready": null
+        },
+        "express_reservation": false,
+        "express_overruling": true
+      }
+    },
+    "selections": 256,
+    "candidate_rows": 64,
+    "comparisons": 16384,
+    "same_answers": 22,
+    "same_answers_and_marks": 10,
+    "minimal_for_answers": [
+      [
+        "summary",
+        "first",
+        "second",
+        "revision"
+      ],
+      [
+        "bridge",
+        "first",
+        "second",
+        "minister",
+        "revision"
+      ],
+      [
+        "first",
+        "second",
+        "overrule",
+        "minister",
+        "revision"
+      ]
+    ],
+    "minimal_for_answers_and_marks": [
+      [
+        "summary",
+        "first",
+        "second",
+        "reserved",
+        "revision"
+      ],
+      [
+        "first",
+        "second",
+        "reserved",
+        "overrule",
+        "minister",
+        "revision"
+      ]
+    ],
+    "transcript_sha256": "82ad8e9e875a2c2bb1d37f6057e989e6f36ff5f4e46a750ee4466fbbb70cd34f"
+  },
+  "sources": {
+    "statutes": {
+      "definition": {
+        "commenced": "2016-05-10",
+        "characters": 282,
+        "enacted_and_revised_sha256": "b2c34bc3e299e07c0c256951f94f9e61cd5f83ae3f0b25f7926ebb9d79c46682"
+      },
+      "code_commencement": {
+        "date": "2019-12-02",
+        "rows": [
+          "Section 288(1)(a) to (c), (e) and (i), (2) to (8) Code of Practice",
+          "Section 289(1), (2)(a), (b), (3) and (4) Code of Practice"
+        ],
+        "qualification": "Article 2(4) and article 3"
+      },
+      "provisions_sha256": {
+        "nia/2016/18/section/307#section-307-1": "b9a158f584ea9c4282b3f2016989a2261665ac421604e5794d9c7e1ce3cb9db4",
+        "nia/2016/18/section/288#section-288-4": "dc3ab7ae04f0c0328882e8a84d0a4698045ccae61fa02f371a46cb2e747c76fa",
+        "nia/2016/18/section/288#section-288-6": "57d4a90404f82a20a969d92160a8722cc453cd09b1e4e0eb2a52edf68c683bfa",
+        "nia/2016/18/section/288#section-288-7": "38070976ec63ddec015839f3373fa3c3679c481537f462f899946c51b8eafc59",
+        "nia/2016/18/section/288#section-288-8": "db95c4c541e18ba9149efcdefa1da456437d2d5560008b811a73c73383678fc5",
+        "nia/2016/18/section/289#section-289-1": "6cfc54f8b409258c5085d7a490d956039e75a29752e425143bceddf061cc3506",
+        "nia/2016/18/section/289#section-289-3": "de8b9401dd31873ab4f847ab47b82e135f877899510e6c67c8ad7b1c0f47e0b9",
+        "nisr/2019/163#article-2-4": "292bf636f26f74bc10ce4534d8973c14364355860e98968ff1d43b2d6b69e241",
+        "nisr/2019/163#article-3": "0186e8568113b8ac1d3b94b5d5add0bf57e1717cfa0d98ea1fedb919a948635a",
+        "ukpga/1998/47/section/24#section-24-1": "491eb273b872d52049dd767dce8b1b1c612f00389bc640ef2a8c51c14eb4b833",
+        "ukpga/1998/47/schedule/10/paragraph/1#schedule-10-paragraph-1-b": "8bf28dcd7ddfe91666cbaa9c15f087054e0833048029daf32bb3e43837634335",
+        "ukpga/1998/47/schedule/10/paragraph/34#schedule-10-paragraph-34": "22119a7913ad21aea6c02a84791e4eeca028446d2ab550c5b26605d79843df3d",
+        "ukpga/2005/4/section/41#section-41-3": "cd0e747059349c349ae5973075b2a583c386e774c9c6af5d3a6121b9d06048d2",
+        "ukpga/2005/4/section/41#section-41-4-b": "251c54d74168e3b275ce5ff901765682b8286cf4da56b5d0558bcf99e48ee25c",
+        "ukpga/2005/9/section/64#section-64-5": "20c75f4ecf3da991bbcce96caf12bc917771faccc213245161bbbb15d8fca34d"
+      }
+    },
+    "xml": {
+      "nia/2016/18/section/288/2026-12-01": {
+        "file": "nia-2016-18-section-288-2026-12-01.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T02:21:40+00:00",
+        "sha256": "1491f84d181a69fd6c08576c941ed26f21e4cd3481be42a270c227d5e2042680",
+        "url": "https://www.legislation.gov.uk/nia/2016/18/section/288/2026-12-01/data.xml"
+      },
+      "nia/2016/18/section/289/2026-12-01": {
+        "file": "nia-2016-18-section-289-2026-12-01.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T02:21:45+00:00",
+        "sha256": "9f93fbe1a01c615e1ca2f8e806ca778f6163738e74e619210239b3de67d335b0",
+        "url": "https://www.legislation.gov.uk/nia/2016/18/section/289/2026-12-01/data.xml"
+      },
+      "nia/2016/18/section/306/2026-12-01": {
+        "file": "nia-2016-18-section-306-2026-12-01.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T02:21:50+00:00",
+        "sha256": "a0f84e88f53c3d04cf16ed3195b47d838a69c104f8431d14208b957940524ebb",
+        "url": "https://www.legislation.gov.uk/nia/2016/18/section/306/2026-12-01/data.xml"
+      },
+      "nia/2016/18/section/306/enacted": {
+        "file": "nia-2016-18-section-306-enacted.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T02:27:35+00:00",
+        "sha256": "f342a8380ed479ca89899eba9de928a62fd9205b9738357d5ad4d9e397501037",
+        "url": "https://www.legislation.gov.uk/nia/2016/18/section/306/enacted/data.xml"
+      },
+      "nia/2016/18/section/307/2026-12-01": {
+        "file": "nia-2016-18-section-307-2026-12-01.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T02:27:52+00:00",
+        "sha256": "648e266c0ce698bb3779eb6dc33b63a97da5ea1aa91a3c6c210c60dd9bbd58ff",
+        "url": "https://www.legislation.gov.uk/nia/2016/18/section/307/2026-12-01/data.xml"
+      },
+      "nisr/2019/163/2026-12-01": {
+        "file": "nisr-2019-163-2026-12-01.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T02:21:56+00:00",
+        "sha256": "06ff521043f32c68b1889acfea46c77f978fad1634a42537cf8cb88a1e12c681",
+        "url": "https://www.legislation.gov.uk/nisr/2019/163/2026-12-01/data.xml"
+      },
+      "nisr/2019/190/made": {
+        "file": "nisr-2019-190-made.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T02:23:00+00:00",
+        "sha256": "06ef9c881c784a0a6a53db9edf95265ac0650e78fbaa21f6a96cdba1510eea8e",
+        "url": "https://www.legislation.gov.uk/nisr/2019/190/made/data.xml"
+      },
+      "ukpga/1998/47/schedule/10/paragraph/1/2026-12-01": {
+        "file": "ukpga-1998-47-schedule-10-paragraph-1-2026-12-01.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T02:22:07+00:00",
+        "sha256": "7139f4453a25ae8bed41db3c57917c3663995f7258ebf2d28d544a987a3cff15",
+        "url": "https://www.legislation.gov.uk/ukpga/1998/47/schedule/10/paragraph/1/2026-12-01/data.xml"
+      },
+      "ukpga/1998/47/schedule/10/paragraph/34/2026-12-01": {
+        "file": "ukpga-1998-47-schedule-10-paragraph-34-2026-12-01.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T02:22:12+00:00",
+        "sha256": "2c91f54cf6c79c3efd3001cf2ceaa2c8b6c8f788f807f095b2b680bf059c0943",
+        "url": "https://www.legislation.gov.uk/ukpga/1998/47/schedule/10/paragraph/34/2026-12-01/data.xml"
+      },
+      "ukpga/1998/47/section/24/2026-12-01": {
+        "file": "ukpga-1998-47-section-24-2026-12-01.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T02:22:01+00:00",
+        "sha256": "7a3b1c08dae31472828209cccc89189634ff886e38a7f3ed85ecceb45688d064",
+        "url": "https://www.legislation.gov.uk/ukpga/1998/47/section/24/2026-12-01/data.xml"
+      },
+      "ukpga/2005/4/section/41/2026-12-01": {
+        "file": "ukpga-2005-4-section-41-2026-12-01.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T02:22:49+00:00",
+        "sha256": "4a02d07d172f2c35320043ab22cf020b16bc7b111f4118550cd913ce12f9318a",
+        "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/41/2026-12-01/data.xml"
+      },
+      "ukpga/2005/9/section/64/2026-12-01": {
+        "file": "ukpga-2005-9-section-64-2026-12-01.xml.gz",
+        "http": 200,
+        "observed": "2026-12-13T02:22:55+00:00",
+        "sha256": "838258af93a4ebf7a0a0affb9bb1cba0212648faf524abbeec62c83d37332d53",
+        "url": "https://www.legislation.gov.uk/ukpga/2005/9/section/64/2026-12-01/data.xml"
+      }
+    },
+    "documents": {
+      "cheshire": {
+        "title": "P v Cheshire West and Chester Council and P and Q v Surrey County Council [2014] UKSC 19",
+        "file": "cheshire.pdf",
+        "url": "https://supremecourt.uk/uploads/uksc_2012_0068_judgment_33d6bbe6cb.pdf",
+        "observed": "2026-12-13T02:22:19+00:00",
+        "sha256": "7b699c935d944eab8c1d9daa94ca1f6362b05e514c050074f1d2da557cc31745",
+        "http": 200
+      },
+      "lawcentre": {
+        "title": "Law Centre (NI), written submission on the Mental Capacity Bill, July 2015",
+        "file": "lawcentre.pdf",
+        "url": "https://www.niassembly.gov.uk/globalassets/documents/ad-hoc-mental-capacity-bill/written-submissions/law-centre-ni.pdf",
+        "observed": "2026-12-13T02:27:12+00:00",
+        "sha256": "e49882a65ec970e19fd7740c1046bcebfa41a5725e664b782318a4a1b118aae3",
+        "http": 200
+      },
+      "consultation": {
+        "title": "Law Commission, Mental Capacity and Deprivation of Liberty, CP 222, July 2015",
+        "file": "consultation.pdf",
+        "url": "https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2025/12/Mental-Capacity-and-Deprivation-of-Liberty-Consultation-paper.pdf",
+        "observed": "2026-12-13T02:29:55+00:00",
+        "sha256": "2bcc83d8ccd92796ede0b6ecc1d180c00fdc944ac5c8b32e846a8f71fc61c590",
+        "http": 200
+      },
+      "evidence": {
+        "title": "Northern Ireland Assembly, evidence on the Mental Capacity Bill, 19 October 2015",
+        "file": "evidence.html",
+        "url": "https://aims.niassembly.gov.uk/officialreport/minutesofevidencereport.aspx?AgendaId=15479&eveID=8755",
+        "observed": "2026-12-13T02:27:49+00:00",
+        "sha256": "bbffd899447e437441f6d761b3f9586daded84f975c2d701ded4c51738224c3c",
+        "http": 200
+      },
+      "committee": {
+        "title": "Ad Hoc Joint Committee, Report on the Mental Capacity Bill, NIA 252/11–16, January 2016",
+        "file": "committee.pdf",
+        "url": "https://www.niassembly.gov.uk/globalassets/documents/ad-hoc-mental-capacity-bill/report-on-the-mental-capacity-bill2.pdf",
+        "observed": "2026-12-13T02:27:14+00:00",
+        "sha256": "eba8400f5f1c6ad4da0e5d3b3e0f182b54dfda26a5602b6a488395d65d3c68dd",
+        "http": 200
+      },
+      "code": {
+        "title": "Department of Health (Northern Ireland), Deprivation of Liberty Safeguards Code of Practice, November 2019",
+        "file": "code.pdf",
+        "url": "https://www.health-ni.gov.uk/sites/default/files/publications/health/mca-dols-cop-november-2019.pdf",
+        "observed": "2026-12-13T02:28:28+00:00",
+        "sha256": "c6bed12cacdf42e13a4a3a41053708e6febba83961393f51460a1e42c1a34742",
+        "http": 200
+      },
+      "reference": {
+        "title": "Reference by the Attorney General for Northern Ireland [2026] UKSC 16",
+        "file": "reference.pdf",
+        "url": "https://supremecourt.uk/uploads/uksc_2025_0042_judgment_4f54653cf4.pdf",
+        "http": 200,
+        "observed": "2026-12-13T02:17:10+00:00",
+        "sha256": "7fec43c48b0945b4e7ca995e8c38385d91506772603059e544a720dfd480483f"
+      },
+      "answer": {
+        "title": "Northern Ireland Assembly, answer to AQW 47787/22–27, 23 June 2026",
+        "file": "answer.html",
+        "url": "https://aims.niassembly.gov.uk/questions/printquestionsummary.aspx?docid=488153",
+        "observed": "2026-12-13T02:27:16+00:00",
+        "sha256": "8e0b6ed97eb28774761713e7feea7cebd9c7c4f63102c1e766075a32a1b43d0a",
+        "http": 200
+      }
+    },
+    "pages": 50,
+    "html_extracts": 3,
+    "code_measurements": [
+      {
+        "document": "2019 code",
+        "location": "2.13",
+        "questions_at_2_6": 2,
+        "text_sha256": "8ba6df7c6e929c6188953ff0db96a9805997cc891ba3d4bedde4ecb91af851a8",
+        "casefolded_sha256": "4f57933d58c71e54ad1e6baf6cc5c70bc600493a2a5515839f9a41c09500b86a",
+        "items_casefolded_sha256": [
+          "9d9c90d87f36d0ae49681d652c65d217e6ec71886a9e20dc432407176075873a",
+          "a634118803fd3aa35bcff48b367e18bdb57b12255399ea3c367344a39c9c72d4",
+          "0200bee975c7f2fb2b3e9760a05a4d8a924e7ab364fec058b6cdc200d605fe26",
+          "d8496bddd4613c3caca13e25eb3ce30d67a4da6cc3faeba25fb0b947243781b7"
+        ]
+      },
+      {
+        "document": "2026 annex",
+        "location": "2.16",
+        "questions_at_2_6": 3,
+        "text_sha256": "3007f4dc54a0c4e49171ac143e76503428c547d4515eae581b6823e06c0b67d2",
+        "casefolded_sha256": "4f57933d58c71e54ad1e6baf6cc5c70bc600493a2a5515839f9a41c09500b86a",
+        "items_casefolded_sha256": [
+          "9d9c90d87f36d0ae49681d652c65d217e6ec71886a9e20dc432407176075873a",
+          "a634118803fd3aa35bcff48b367e18bdb57b12255399ea3c367344a39c9c72d4",
+          "0200bee975c7f2fb2b3e9760a05a4d8a924e7ab364fec058b6cdc200d605fe26",
+          "d8496bddd4613c3caca13e25eb3ce30d67a4da6cc3faeba25fb0b947243781b7"
+        ]
+      }
+    ],
+    "matches": [
+      {
+        "paragraph": 53,
+        "page": 21,
+        "word": "overruled"
+      },
+      {
+        "paragraph": 74,
+        "page": 27,
+        "word": "overruled"
+      },
+      {
+        "paragraph": 187,
+        "page": 65,
+        "word": "overruled"
+      },
+      {
+        "paragraph": 205,
+        "page": 71,
+        "word": "overrule"
+      },
+      {
+        "paragraph": 207,
+        "page": 71,
+        "word": "overrule"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "name": "Lexfold.Liberty.witnessFits",
+      "statement": "Every selection admits the constructed completion for either value of P.",
+      "line": 66,
+      "lean": "theorem witnessFits (f : File) (p : Bool) : Fits f (witness f p)"
+    },
+    {
+      "name": "Lexfold.Liberty.pUnanswered",
+      "statement": "For every selection each candidate answer about P remains possible.",
+      "line": 70,
+      "lean": "theorem pUnanswered (f : File) (b : Bool) : ∃ a, Fits f a ∧ a.p = b"
+    },
+    {
+      "name": "Lexfold.Liberty.bothCompletions",
+      "statement": "Flipping P in any answer row leaves its admissibility unchanged.",
+      "line": 73,
+      "lean": "theorem bothCompletions (f : File) (a : Answers) (b : Bool) : Fits f { a with p := b } ↔ Fits f a"
+    },
+    {
+      "name": "Lexfold.Liberty.reservationInvisible",
+      "statement": "Dropping the reservation leaves every row’s admissibility unchanged.",
+      "line": 77,
+      "lean": "theorem reservationInvisible (f : File) (a : Answers) : Fits { f with reserved := false } a ↔ Fits { f with reserved := true } a"
+    },
+    {
+      "name": "Lexfold.Liberty.reservationVisible",
+      "statement": "The two express statements keep a separate trace of the reservation.",
+      "line": 81,
+      "lean": "theorem reservationVisible (f : File) : marks { f with reserved := false } ≠ marks { f with reserved := true }"
+    },
+    {
+      "name": "Lexfold.Liberty.impliedChange",
+      "statement": "The summary, the direct conclusion, or the conditional together with competence establish change.",
+      "line": 85,
+      "lean": "theorem impliedChange (f : File) : (∀ a, Fits f a → ¬a.unchanged) ↔ (f.overrule ∨ f.summary ∨ (f.bridge ∧ f.minister))"
+    },
+    {
+      "name": "Lexfold.Liberty.impliedCompetence",
+      "statement": "Only the summary or the conclusion on the referred question entails competence.",
+      "line": 97,
+      "lean": "theorem impliedCompetence (f : File) : (∀ a, Fits f a → a.competent) ↔ (f.summary ∨ f.minister)"
+    },
+    {
+      "name": "Lexfold.Liberty.noConverse",
+      "statement": "Overruling and the conditional alone permit both answers on competence.",
+      "line": 108,
+      "lean": "theorem noConverse (b : Bool) : ∃ a, Fits ⟨true, false, false, false, false, true, false, false⟩ a ∧ ¬a.unchanged ∧ a.competent = b"
+    },
+    {
+      "name": "Lexfold.Liberty.fullAnswers",
+      "statement": "Exactly five answers are fixed by all eight passages.",
+      "line": 113,
+      "lean": "theorem fullAnswers (a : Answers) : Fits full a ↔ ¬a.unchanged ∧ ¬a.mig ∧ ¬a.meg ∧ a.competent ∧ ¬a.ready"
+    },
+    {
+      "name": "Lexfold.Liberty.allAnswers",
+      "statement": "A necessary and sufficient condition identifies every selection preserving the six answers.",
+      "line": 118,
+      "lean": "theorem allAnswers (f : File) : SameAnswers f ↔ f.first ∧ f.second ∧ f.revision ∧ (f.summary ∨ (f.minister ∧ (f.bridge ∨ f.overrule)))"
+    },
+    {
+      "name": "Lexfold.Liberty.allRecords",
+      "statement": "A stronger condition also preserves express overruling and reservation.",
+      "line": 131,
+      "lean": "theorem allRecords (f : File) : SameRecord f ↔ f.first ∧ f.second ∧ f.reserved ∧ f.revision ∧ (f.summary ∨ (f.minister ∧ f.overrule))"
+    },
+    {
+      "name": "Lexfold.Liberty.splitSummary",
+      "statement": "The two summary points together do the same work as the two corresponding conclusions.",
+      "line": 141,
+      "lean": "theorem splitSummary (f : File) : let together := { f with summary := true } let apart := { f with summary := false, overrule := true, minister := true } (∀ a, Fits together a ↔ Fits apart a) ∧ marks together = marks apart"
+    }
+  ],
+  "verification": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "export_checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "permitted_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "deliberate_errors": [
+      {
+        "change": "Converse",
+        "proof": "noConverse"
+      },
+      {
+        "change": "Invent a fresh negative finding about P",
+        "proof": "bothCompletions"
+      },
+      {
+        "change": "Treat an express reservation as a fresh positive result",
+        "proof": "reservationInvisible"
+      },
+      {
+        "change": "Treat competence as readiness",
+        "proof": "fullAnswers"
+      },
+      {
+        "change": "Treat revision as optional",
+        "proof": "fullAnswers"
+      },
+      {
+        "change": "Erase the reservation tag",
+        "proof": "reservationVisible"
+      },
+      {
+        "change": "Treat an implication as an express overruling",
+        "proof": "allRecords"
+      }
+    ],
+    "weakened_theorems": [
+      {
+        "change": "Fix the candidate answer",
+        "lock": "noConverse"
+      },
+      {
+        "change": "Require that the reservation has already been kept",
+        "lock": "allRecords"
+      }
+    ],
+    "sha256": {
+      "Liberty.lean": "fa9ce488407ee5bef240007127e7e40920fb8f1ca4ee0c470141283c3a371799",
+      "Locks.lean": "263e8478c22fd058c8fc0a996c6b04181e6890c9dd50df428c1195a1c18c9488",
+      "Compare.lean": "918ccf50dc4b710ace6aa517ca1eeb5331589016e028d8a7013ccafd07296719",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "verify.py": "a4ba516848e2310324e8838961ce504a5effdd5abb58a451bb30d569358d8493",
+      "readings.py": "f91e8b06e4e1b8c1e48392001ef78954afb43fe75a94527254040e8537e8b8d1",
+      "source_audit.py": "0b29670936b85da1abe4d31f948651bcb401413b8d99b81725dc4c4b6fea7851",
+      "documents.py": "f7e077b156c57756c7bdf9f9793bfdc03a31a09c57539092df2704bb4bae5fe3",
+      "statutes.py": "6bb089cb2ee01b8d614ea5316a79fced9467029675259f5e762ee67b21b68a8d",
+      "evidence/manifest.json": "35e3ddbb58117eed7b11a43a2015de09f16b3db5ad110ab313ffbe2df856ba5c",
+      "evidence/documents.json": "4860f7ef8ee5989dfa8fd3a5fe5c91a4875d26a8abcb4b275e7f6a99be36dc17",
+      "evidence/passages.json": "6772c34f9a0ef456b0f28663e57cedf4463547d6e550f48ff78cc4d6e9ba363c"
+    }
+  }
+}

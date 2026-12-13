@@ -1,0 +1,11 @@
+# Which XML links are available to someone reading an Act?
+
+Follow-up dated 13 December 2026. A [comparison of quotations](../blocks/presentation.md) had already found different destinations or presentation on a small selected set of whole-Act and single-provision pages. Several complete pages were already in the archive for this and other checks. We know some of the results. The present question is about availability on the as-enacted whole-document pages across the original frame and its extension. It is neither a test of the reader nor a measure of legal correctness.
+
+## Selection and comparison
+
+Start from the 19,976 InternalLink marks in Body and Schedules across 73 texts of 68 primary enactments from 2025. The original 67 texts contribute 19,542. Use the publisher’s XML for each language and the corresponding whole-document HTML in the same language. Request every text, including those without any marked references. Use the publication's as-enacted view. Keep any failed or unexpected response in the log. Do not assume that an Act as enacted was first published in this form. Leave dated and single-provision views for the other comparison.
+
+In each text find the marked point without consulting the recorded destination. Check the actual text and order. Within that constraint use its source identifiers or words either side. Distinguish a plain label, a link without a destination, a working local fragment, and any other destination. If the source or alignment is uncertain report a gap. A match by label alone is inadequate. For a local fragment inspect the number and position of matching HTML elements and compare the identifier with the XML target. Count repeated pointers separately from distinct target identifiers. Distinguish XML without a link in the selected HTML from a broken HTML destination. Compare the converse direction if we can delimit the body, notes, footnotes and navigation reliably enough.
+
+Show a sensitivity check independent of source-side matching, such as a count of all non-empty local fragments pointing to each identifier. Separate links inside and outside amending quotations. Test examples where the link or target is changed deliberately. Report overlapping diagnostics accurately and give an audit trail for any exceptions. Preserve the earlier sets and their denominators.

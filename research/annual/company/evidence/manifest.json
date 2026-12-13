@@ -1,0 +1,30 @@
+{
+  "assent.xml": {
+    "file": "assent.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:32:15+00:00",
+    "sha256": "995b210a9cfdd7f567370aa550f3690085a16ca357eb18c903bbcc71a0ff69be",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/part/14A/2025-03-20/data.xml"
+  },
+  "insert.xml": {
+    "file": "insert.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:32:30+00:00",
+    "sha256": "5f9bcf68cde8b817b71555ca0df4c635f1cfefd1a362220bf402f79bc83d393c",
+    "url": "https://www.legislation.gov.uk/ukpga/2024/3/schedule/2/paragraph/1/enacted/data.xml"
+  },
+  "later.xml": {
+    "file": "later.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:32:24+00:00",
+    "sha256": "2c7013d462f1af78b8810638950f77560fc4e9893859a214d459c488a9f93e73",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/part/14A/2026-12-01/data.xml"
+  },
+  "prior.xml": {
+    "file": "prior.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:32:09+00:00",
+    "sha256": "adf20e26cc4eb7719a7f913c68154cd2066aacda51f8a240e3b7a3f35bd104e7",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/part/14A/2025-03-19/data.xml"
+  }
+}

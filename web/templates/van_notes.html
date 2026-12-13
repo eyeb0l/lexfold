@@ -1,0 +1,34 @@
+{% from 'parts.html' import provision %}
+<figure id="links-in-the-notes" class="van van-notes">
+  <figcaption>Where the 35 links led</figcaption>
+  <p>Open a note to compare the instruction named in it with the text at the address supplied for that instruction. Here we follow only the link to the amending Act. All 35 come from groups selected for a discrepancy.</p>
+  <ul class="van-acts">
+  {% for name, rows in groups.items() %}
+    <li><a href="#act-{{ loop.index }}">{{ name }}</a> ({{ rows|length }})</li>
+  {% endfor %}
+  </ul>
+  {% for name, rows in groups.items() %}
+  <h3 id="act-{{ loop.index }}">{{ name }}</h3>
+    {% for r in rows %}
+    <details id="note-{{ r.note }}" class="van-note">
+      <summary><span>{{ r.subject }} <b>{{ r.mark }}</b></span><small>{{ r.tag }}</small></summary>
+      <div class="van-evidence">
+        <p>{{ r.text }}</p>
+        <p>{{ provision(r.host.split('#')[0], r.host.split('#')[1], 'Open note ' ~ r.mark ~ ' on ' ~ r.subject) }}</p>
+        <h4>As printed · {{ r.printed }}</h4>
+        <blockquote>{% for line in r.expected %}<p>{{ line }}</p>{% endfor %}</blockquote>
+        <p>{{ provision(r.enacted.url.split('#')[0], r.enacted.url.partition('#')[2], 'Check ' ~ r.printed ~ ' as enacted') }}</p>
+        <h4>At the address supplied · {{ r.encoded }}</h4>
+        {% if r.actual %}
+        <blockquote>{% for line in r.actual %}<p>{{ line }}</p>{% endfor %}</blockquote>
+        {% else %}<p>The request returned 404. We could not read an instruction at this address.</p>{% endif %}
+        <dl>
+          <dt>Path in the note</dt><dd>{{ r.path }}</dd>
+          <dt>Last address recorded · HTTP {{ r.response }}</dt><dd>{{ r.final }}</dd>
+        </dl>
+      </div>
+    </details>
+    {% endfor %}
+  {% endfor %}
+  <p>We have separated adjacent words and numbers and left out the territorial markers in these extracts. <a href="downloads/note-destinations.json">Read the recorded text</a> or <a href="downloads/note-responses.json">inspect the requests and responses</a>.</p>
+</figure>

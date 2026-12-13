@@ -1,0 +1,53 @@
+{
+  "unit": "GBP",
+  "cases": [
+    {
+      "id": "reversal",
+      "old_world": 500000, "old_europe": 475000, "old_uk": 350000,
+      "new_world": 300000, "new_uk": 180000,
+      "old_e": 400000, "current_only": 180000, "step4_only": -220000,
+      "original": {"step1_only": 530000, "both": 130000, "difference": -50000, "projected": 44200},
+      "revised":  {"step1_only": 640000, "both": 240000, "difference": 60000, "projected": 81600}
+    },
+    {
+      "id": "common-input",
+      "old_world": 400000, "old_europe": 260000, "old_uk": 260000,
+      "new_world": 600000, "new_uk": 570000,
+      "old_e": 260000, "current_only": 480000, "step4_only": 220000,
+      "original": {"step1_only": 800000, "both": 540000, "difference": 60000, "projected": 183600},
+      "revised":  {"step1_only": 800000, "both": 540000, "difference": 60000, "projected": 183600}
+    },
+    {
+      "id": "hidden",
+      "old_world": 500000, "old_europe": 450000, "old_uk": 410000,
+      "new_world": 500000, "new_uk": 450000,
+      "old_e": 400000, "current_only": 400000, "step4_only": 0,
+      "original": {"step1_only": 800000, "both": 400000, "difference": 0, "projected": 136000},
+      "revised":  {"step1_only": 800000, "both": 400000, "difference": 0, "projected": 136000}
+    },
+    {
+      "id": "larger-uk",
+      "old_world": 500000, "old_europe": 300000, "old_uk": 400000,
+      "new_world": 500000, "new_uk": 350000,
+      "old_e": 300000, "current_only": 350000, "step4_only": 50000,
+      "original": {"step1_only": 750000, "both": 450000, "difference": 100000, "projected": 153000},
+      "revised":  {"step1_only": 650000, "both": 350000, "difference": 0, "projected": 119000}
+    },
+    {
+      "id": "negative",
+      "old_world": 500000, "old_europe": 450000, "old_uk": 100000,
+      "new_world": 200000, "new_uk": 100000,
+      "old_e": 400000, "current_only": 100000, "step4_only": -300000,
+      "original": {"step1_only": 200000, "both": -200000, "difference": -300000, "projected": null},
+      "revised":  {"step1_only": 550000, "both": 150000, "difference": 50000, "projected": 51000}
+    },
+    {
+      "id": "company-b",
+      "old_world": 1000000, "old_europe": 900000, "old_uk": null,
+      "new_world": 1000000, "new_uk": 600000,
+      "old_e": 800000, "current_only": 600000, "step4_only": -200000,
+      "original": null,
+      "revised": {"step1_only": 1500000, "both": 700000, "difference": 100000, "projected": 238000}
+    }
+  ]
+}

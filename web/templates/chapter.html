@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import crumb, contents, row %}
+{% block main %}
+{{ crumb([('report','Research'),('report#' + (chapter.group|slug),chapter.group)]) }}
+<article class="article">
+  <header class="page-head">
+    <h1>{{ title }}</h1>
+    <div class="reading-meta"><span>{{ icon('time',16) }} {{ chapter.minutes }} min read</span><span>{{ period }}</span>{% if companion %}<a href="{{ companion[0] }}">{{ companion[1] }} {{ icon('east',16) }}</a>{% endif %}</div>
+  </header>
+  <div class="reading-grid">
+    {{ contents(outline, extra, 'In this study') }}
+    <div class="article-body">
+      <div class="prose">{{ body }}</div>
+      {% if key == 'roadmap' %}
+      <section id="programme" class="supplement">
+        <h2>Programme by proposal</h2>
+        <p>Each entry links to the case and the sources behind it. These are suggestions for the organisations named. The tests have yet to be run with readers.</p>
+        {% for stage in stages %}
+        <details id="phase-{{ stage.phase }}" class="work-programme"{% if loop.first %} open{% endif %}>
+          <summary>{{ stage.stage }} <small>{{ stage.ids|length }}</small></summary><p>{{ stage.gate }}</p>
+          {% for id, task in stage.tasks.items() %}
+          <div id="task-{{ id }}" class="programme-entry">
+            <span class="row-tag">{{ id }} · {{ guide[id].scope }}</span>
+            <h3><a href="{{ id }}.html#reassessment">{{ guide[id].question }}</a></h3>
+            <p>{{ task.next }}</p>
+            <a class="more" href="{{ id }}.html#priority">Who could try it and what to check {{ icon('east',16) }}</a>
+          </div>
+          {% endfor %}
+        </details>
+        {% endfor %}
+      </section>
+      {% endif %}
+      {% if companion %}
+      <aside class="companion">
+        <p>{{ companion_text }}</p>
+        <a href="{{ companion[0] }}" class="more">{{ companion[1] }} {{ icon('east',17) }}</a>
+      </aside>
+      {% endif %}
+      {% if key == 'review' %}<p>The original review of each proposal and draft is also available on its own page.</p>{% endif %}
+      {% if chapter.subjects %}
+      <nav class="subnav" aria-label="Related areas of law">
+        {% for area in chapter.subjects %}<a href="area-{{ area|slug }}.html">{{ area }} {{ icon('east',14) }}</a>{% endfor %}
+      </nav>
+      {% endif %}
+      {% if next %}
+      <div class="continue"><span>Next in the report</span>{{ row(next.key + '.html', next.title, heading='h2') }}</div>
+      {% endif %}
+    </div>
+  </div>
+</article>
+{% endblock %}

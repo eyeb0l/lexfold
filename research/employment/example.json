@@ -1,0 +1,49 @@
+{
+  "Personal_Service": {
+    "sent_substitute": "No, it has not happened",
+    "paid_substitute": null,
+    "right_to_reject_substitute": "Yes",
+    "would_pay_substitute": null,
+    "paid_helper": "No"
+  },
+  "Control_": {
+    "right_to_move_from_task": "Yes",
+    "right_to_decide": "Yes",
+    "right_to_decide_working_hours": "Yes",
+    "right_to_decide_where_work": "Yes"
+  },
+  "Financial_Risk": {
+    "equipment_costs": "No",
+    "vehicle_costs": "No",
+    "material_costs": "No",
+    "other_costs": "Yes",
+    "how_worker_is_paid": "A fixed amount for each piece of work completed",
+    "put_work_right": "No"
+  },
+  "Worker_Involvement": {
+    "corporate_benefits": "No",
+    "management_responsibilities": "No",
+    "introduce_worker": "You work for your client"
+  },
+  "WC-_Restrictions": {
+    "no_similar_work": "No",
+    "need_permission": "No"
+  },
+  "WC-_Rights": {
+    "ownership_rights": "No",
+    "client_owns_rights": null,
+    "client_buys_rights": null
+  },
+  "WC-_Series_of_Contracts": {
+    "previous_contract": "No",
+    "contract_series": null,
+    "first_contract_in_series": "No",
+    "extend_contract": "No"
+  },
+  "WC-_Working_Time": {
+    "majority_of_working_time": "Yes"
+  },
+  "WC-Similar_Work": {
+    "similar_work": "Yes"
+  }
+}

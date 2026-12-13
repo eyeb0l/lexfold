@@ -1,0 +1,24 @@
+<figure class="response-sheet day-trial" id="one-night">
+  <figcaption><strong>One night, two departures</strong><span>28 June 2022 is the first day of the new rules</span></figcaption>
+  <fieldset>
+    <legend>When does the person leave prison and the UK?</legend>
+    <div>
+      {% for label in ['Both on 27 June','Overnight','Both on 28 June'] %}
+      <label><input type="radio" name="departure" value="{{ loop.index }}"{% if loop.index==2 %} checked{% endif %}><span>{{ label }}</span></label>
+      {% endfor %}
+    </div>
+  </fieldset>
+  <div aria-live="polite" aria-atomic="true">
+    {% for row in data %}
+    <section class="received trial-{{ loop.index }}" aria-label="Prison on {{ row.prison[-2:] }} June and UK on {{ row.country[-2:] }} June">
+      <p class="receipt-label">Leaves prison on {{ row.prison[-2:] }} June. Leaves the UK on {{ row.country[-2:] }} June.</p>
+      <dl class="test-dates">
+        <div><dt>Left the UK before 28 June?</dt><dd>{{ 'Yes' if row.earlier else 'No' }}</dd></div>
+        <div><dt>Left prison on or after 28 June?</dt><dd>{{ 'Yes' if row.later else 'No' }}</dd></div>
+      </dl>
+      <p class="test-conclusion">{% if row.earlier %}Only the saving’s date condition is met.{% elif row.later %}Only the date condition in new section 261 is met.{% else %}Neither date condition is met. Read section 260 as well.{% endif %}</p>
+    </section>
+    {% endfor %}
+  </div>
+  <p class="test-caveat">Assume a later return. This compares only the dates, taking the saving to refer to UK departure.</p>
+</figure>

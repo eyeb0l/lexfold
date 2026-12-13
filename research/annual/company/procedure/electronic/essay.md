@@ -1,0 +1,37 @@
+# Where did the (1) come from?
+
+The rules for filing a creative tax credit name [paragraph 83WA(1)](https://www.legislation.gov.uk/uksi/2024/320/pdfs/uksi_20240320_en.pdf#page=2) of Schedule 18 to the Finance Act 1998. Look it up. There is a paragraph 83WA, followed by (a), (b) and (c). There is no (1).
+
+It matters where we look next. If the wrong number took the company outside the electronic filing rules, an objection based on the form might fall away. We think there are two good reasons to keep reading.
+
+## An easy mistake to repeat
+
+On [printed page 141 of the Finance Act 2024](https://www.legislation.gov.uk/ukpga/2024/3/pdfs/ukpga_20240003_en.pdf#page=147), Schedule 6 paragraph **3(1)** tells the reader to insert **83WA**. Put a ruler across the page. The (1) sits on the line beginning “After paragraph 83W”. The new paragraph begins two lines below. One of our PDF readers put the (1) immediately before 83WA when extracting plain text. Its layout setting restored the two lines.
+
+The previous entry in the filing list offers a second clue. It addresses research and development. [SI 2023/813 regulation 4](https://www.legislation.gov.uk/uksi/2023/813/pdfs/uksi_20230813_en.pdf#page=2) points to [83EA(1)](https://www.legislation.gov.uk/ukpga/1998/36/schedule/18/paragraph/83EA/2025-03-20). There **is** a (1) there. It says when a claim is invalid. Sub-paragraph (2) gives power to make regulations.
+
+For creative credits the power appears in [83WA itself](https://www.legislation.gov.uk/ukpga/1998/36/schedule/18/paragraph/83WA/2025-03-20). The invalidity rule is in [regulation 2(1) of SI 2024/320](https://www.legislation.gov.uk/uksi/2024/320/made). We can reproduce two ways to misread the numbering. We cannot tell how the extra (1) entered the instrument.
+
+## How the two rules work together
+
+Start with the scope of the rules. The [original 2003 filing list](https://www.legislation.gov.uk/uksi/2003/282/pdfs/uksi_20030282_en.pdf#page=2) already covered information required by or under **the whole of Schedule 18**. That catches a requirement made under 83WA. [The 2009 parenthesis](https://www.legislation.gov.uk/uksi/2009/3218/pdfs/uksi_20093218_en.pdf#page=2) and [the 2014 punctuation change](https://www.legislation.gov.uk/uksi/2014/489/made) leave that broad entry in place.
+
+Then ask which deliveries are compulsory. The rule requiring electronic delivery names **83WA**, without the (1). Look just below the faulty reference on page 2 of the 2024 instrument. [The replacement in October 2024](https://www.legislation.gov.uk/uksi/2024/950/pdfs/uksi_20240950_en.pdf#page=8) names it in full again.
+
+We traced the [56 changes listed against the regulations](https://www.legislation.gov.uk/changes/affected/uksi/2003/282?results-count=100) because the publisher supplied the original wording. One other difficulty is worth seeing. Item (ix) ends in “; and”. The April 2024 amendment tells the reader to replace “or;” with “and”. In October the next amendment says to remove “or”. The apparent intention is to move the word along as the list grows. The instructions cannot all be followed literally. Neither difficulty removes the broad entry.
+
+## What the form required on 20 March
+
+For a game the [original Table 1, pages 3–4](https://www.legislation.gov.uk/uksi/2024/320/pdfs/uksi_20240320_en.pdf#page=3) asks for the BFI reference and certificate. If the production name differs, it also asks why. The table says nothing about expiry on the upload day.
+
+There is a better argument for a separate condition. The [2024 direction, paragraph 2(d)](https://www.gov.uk/government/publications/creative-industry-tax-relief-claims-under-si-2003282-regulations-3-and-10/company-tax-returns-with-a-creative-industry-tax-relief-claim-hmrc-directions-under-si-2003282-regulations-3-and-10) requires companies using the online form to follow its guidance. Under paragraph 2(e) HMRC can separately authorise email. Follow the link in paragraph 2(d) to the [instructions preserved on 20 March 2025](https://webarchive.nationalarchives.gov.uk/ukgwa/20250320154252id_/https://www.gov.uk/guidance/support-your-claim-for-creative-industry-tax-reliefs). They ask for the file and reference. We found no general expiry rule there and no instruction adopting the [manual’s sentence](https://www.gov.uk/hmrc-internal-manuals/creative-industries-expenditure-credit-manual/crec081300) as a condition of delivery.
+
+The distinction is narrow. A defect in sending required material can still invalidate a claim. From 11 March 2025 some delivery conditions count as met if HMRC is satisfied that the defect left their purpose intact or arose from a reasonable attempt to meet a deadline. The January upload predates that change. Neither this saving nor a receipt for the file settles the tax credit. [SI 2003/282, regulations 5, 6, 9 and 10](https://www.legislation.gov.uk/uksi/2003/282/pdfs/uksi_20030282_en.pdf#page=3) [SI 2025/172, regulations 5–6](https://www.legislation.gov.uk/uksi/2025/172/pdfs/uksi_20250172_en.pdf#page=2)
+
+## What changed afterwards
+
+A Commons [committee report, paragraphs 1.3–1.5](https://committees.parliament.uk/publications/45509/documents/225376/default/#page=5) flagged two undefined television reliefs in the same entry. HMRC undertook to correct them. When [regulation 6(3)(f)(i) of SI 2025/383](https://www.legislation.gov.uk/uksi/2025/383/made) replaced the list, its quotation of the original dropped “Tax” from “Children’s Television Tax Relief”. The [explanatory memorandum, paragraph 11.1](https://www.legislation.gov.uk/uksi/2025/383/pdfs/uksiem_20250383_en_001.pdf#page=4) identifies the intended correction. The [revised table](https://www.legislation.gov.uk/uksi/2024/320/2025-04-15) gives the new wording.
+
+For claims from **15 April 2025** the requirement to explain a name difference disappears from this entry. The [new direction](https://www.gov.uk/government/publications/creative-industry-tax-relief-claims-under-si-2003282-regulations-3-and-10-hmrc-directions-under-si-2003282-regulations-3-and-10/company-tax-returns-with-a-creative-industry-tax-relief-claim-hmrc-directions-under-si-2003282-regulations-3-and-10) also drops the express instruction in paragraph 2(d) to follow the guidance. Both certificate fields remain, including after [the 2026 changes](https://www.legislation.gov.uk/uksi/2026/249/made), which came into force on 1 April for claims from 6 April.
+
+A final trap concerns **amended returns**. The creative directions refer expressly to general directions dated 8 December 2010. On [2 June 2026](https://webarchive.nationalarchives.gov.uk/ukgwa/20260602154011id_/https://www.gov.uk/government/publications/directions-under-regulations-3-and-10-of-the-income-and-corporation-taxes-electronic-communications-regulations-2003-si-2003282) the linked page still offered the earlier document. The [replacement text captured on 10 July](https://webarchive.nationalarchives.gov.uk/ukgwa/20260710202450id_/https://www.gov.uk/government/publications/directions-under-regulations-3-and-10-of-the-income-and-corporation-taxes-electronic-communications-regulations-2003-si-2003282/income-and-corporation-taxes-electronic-communications-direction) says it took effect on 31 July **2025**. A date on an instrument and the date a reader could find it are different pieces of evidence. Those two observations cannot establish when it was first published or settle which terms a later amendment incorporated.

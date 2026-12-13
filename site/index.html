@@ -1,9 +1,148 @@
 <!doctype html>
 <html lang="en-GB">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Independent research into the complexity of UK legislation, with evidence, proposed legal text and reproducible data."><meta name="theme-color" content="#f7f5ee"><title>Which law applies? · Project Lexfold</title><link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
-<body><a class="skip" href="#main">Skip to content</a>
-<div class="folio"><div>Independent legislative research</div><div>Historical edition <b>1 January 2025</b></div></div>
-<header><div class="mast"><a class="brand" href="index.html" aria-label="Project Lexfold home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Lexfold</a><nav aria-label="Publication"><a  href="report.html">Report</a><a  href="areas.html">Areas of law</a><a  href="catalogue.html">Proposals</a><a  href="drafts.html">Drafts</a><a  href="atlas.html">Atlas</a><a  href="sources.html">Sources</a></nav></div></header>
-<main id="main" tabindex="-1"><div class="hero"><div><div class="eyebrow">The United Kingdom’s legislative architecture</div><h1>Which law applies?</h1><p class="lede">An investigation into the rules people must piece together, the protections those rules provide, and what can safely be rewritten.</p><div class="links"><a class="button" href="summary.html">Read the findings →</a><a class="" href="catalogue.html">Explore the proposals</a></div></div><figure class="plate"><div class="kicker">Corpus study · cross-references</div><h2>What the title search found</h2><span class="big">341</span><p>of 358 detected pairs of sampled instruments appeared only in the title search. Some matches are mentions rather than legal dependencies.</p><div class="chartbar" aria-hidden="true"><span style="width:95.251%"></span></div><figcaption class="legend">341 title only &nbsp; / &nbsp; 17 both methods &nbsp; / &nbsp; 0 tags only</figcaption><p><a class="" href="graph.html">Read the comparison →</a></p></figure></div><div class="sectiontop"><h2>Findings in focus</h2><a class="" href="report.html">Full report →</a></div><div class="features"><article class="feature"><span class="meta">Taxation</span><h3><a class="" href="TX-01.html">At the boundary, £1,000 is enough</a></h3><p>Two amending instruments and two different formulations in official manuals lead to a test with an exact answer.</p></article><article class="feature"><span class="meta">Housing</span><h3><a class="" href="HOU-01.html">One deposit, two receipt dates</a></h3><p>A transfer from a holding deposit can start a legal clock for only part of the sum a tenant pays.</p></article><article class="feature"><span class="meta">Civil procedure</span><h3><a class="" href="CJ-01.html">Where three words are placed</a></h3><p>An instruction to amend a court rule and a dated consolidation place the territorial qualification in different positions.</p></article></div><div class="sectiontop"><h2>Explore the research</h2></div><article class="entry" data-item ><span class="meta">Survey</span><h2><a class="rowtitle" href="areas.html">Investigations by area of law</a></h2><small>19 area studies</small></article><article class="entry" data-item ><span class="meta">Drafting</span><h2><a class="rowtitle" href="drafts.html">Read the law beside a proposed revision</a></h2><small>7 exercises</small></article><article class="entry" data-item ><span class="meta">Atlas</span><h2><a class="rowtitle" href="atlas.html">Follow a provision to the law it cites</a></h2><small>61 instruments</small></article><article class="entry" data-item ><span class="meta">Review</span><h2><a class="rowtitle" href="review.html">Examine objections and rejected options</a></h2><small>AI-assisted scrutiny</small></article><article class="entry" data-item ><span class="meta">Archive</span><h2><a class="rowtitle" href="downloads.html">Download the evidence and reproduce the analysis</a></h2><small>Data, source and drafts</small></article></main>
-<footer><a class="footbrand" href="index.html">Project Lexfold</a><p>Independent, AI-assisted research on UK legislation. Historical law at 1 January 2025. Draft clauses are proposals.</p><div><a href="method.html">Methodology</a> <a href="review.html">Critical review</a> <a href="downloads.html">Downloads</a></div></footer>
-</body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lexfold follows everyday questions through UK legislation and judgments to assess what could safely be simplified.">
+  <meta name="theme-color" content="#fafaf6">
+  <title>How UK law fits together — Lexfold</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/lookup.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body class="cover">
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="sprite">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.25"/><path d="m16 16 5.1 5.1"/></symbol>
+    <symbol id="i-east" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-west" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+    <symbol id="i-leave" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v14M6 10l6 6 6-6M3 17v4h18v-4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M1.5 4c4-1 7-.25 10.5 2 3.5-2.25 6.5-3 10.5-2v15C18.5 18 15 18.75 12 21 9 18.75 5.5 18 1.5 19zM12 6v15"/></symbol>
+    <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5m-.5 7h.5M3 19h.5"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5zM9 11h6m-6 5h6M14 2v5h5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="7" width="12" height="14" rx="1.5"/><path d="M16 7V3H4v14h4"/></symbol>
+    <symbol id="i-tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-top" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+  </defs>
+</svg>
+<header class="masthead" id="top">
+  <div class="wrap mast">
+    <a class="brand" href="index.html" aria-label="Lexfold home"><img src="assets/mark.svg" width="40" height="40" alt="">Lexfold</a>
+    <nav id="main-nav" aria-label="Main">
+      <a href="report.html">Research</a>
+      <a href="areas.html">Areas of law</a>
+      <a href="catalogue.html">Proposals</a>
+      <a href="drafts.html">Drafts</a>
+      <a href="atlas.html">Atlas</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <div class="utility">
+      <a class="search-link" href="search.html" aria-label="Search Lexfold" ><svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-search"/></svg> <span>Search</span></a>
+      <button hidden class="menu-toggle" aria-controls="main-nav" aria-expanded="false"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span>Menu</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+<section class="opening" aria-labelledby="opening-title">
+  <div class="opening-text">
+    <div class="edition"><span aria-hidden="true"></span>December 2026 edition</div>
+    <h1 id="opening-title">How UK law<br> <em>fits together</em></h1>
+    <p>Lexfold follows everyday questions through legislation and judgments to find where simpler wording would help and where it could cost someone a right.</p>
+    <div class="actions"><a class="button" href="summary.html">Read the findings <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a><a class="text-link" href="areas.html">Browse areas of law</a></div>
+  </div>
+  <img class="frontispiece" src="assets/frontispiece.webp" width="1536" height="1024" fetchpriority="high" alt="">
+</section>
+
+<section class="in-this-edition" aria-label="Selected research">
+  <div class="section-head"><h2>In this edition</h2><a class="more" href="report.html">All research <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a></div>
+
+  <div class="edition-grid">
+    <article class="lead-study">
+      <p class="rubric">Universal credit</p>
+      <h3><a href="blocks.html">Which paragraph (5)?</a></h3>
+      <p>In the whole Act as enacted, two identical paragraphs link to the same place. One takes you from Northern Ireland to Great Britain. Could a computer tell which one?</p>
+      <a href="blocks.html#two-schedules" class="more">Try the two links <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+    </article>
+    <div class="more-studies">
+      <a href="judgments.html"><span><span class="rubric">Case law</span><span class="story-title">Who said “overruled”?</span></span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+      <a href="annual.html"><span><span class="rubric">Acts of 2025</span><span class="story-title">The correction that stopped at the link</span></span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+      <a href="reassessment.html"><span><span class="rubric">Reform</span><span class="story-title">Which proposals survived review?</span></span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="shelf" aria-labelledby="collections">
+  <div>
+    <h2 id="collections">Explore the evidence</h2>
+    <p>The legislative atlas starts on 1 January 2025. The case studies follow decisions and amendments into December 2026.</p>
+    <a class="text-link" href="method.html">How we work</a>
+  </div>
+  <div class="compact-rows">
+    <a class="row" href="decisions.html">
+  <div><h3>Supreme Court judgments</h3><p>Read the reasons behind the words and open the original judgment at the relevant page.</p></div>
+<small>130 judgments</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    <a class="row" href="acts.html">
+  <div><h3>Acts and Measures of 2025</h3><p>Read each law as enacted. Follow a link and compare the destination with the words around it.</p></div>
+<small>73 texts</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    <a class="row" href="catalogue.html">
+  <div><h3>Proposals for reform</h3><p>Read the practical question, the intervention and the best argument against it.</p></div>
+<small>35 proposals</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    <a class="row" href="drafts.html">
+  <div><h3>Draft legislation</h3><p>Compare the proposed words with the law they would amend.</p></div>
+<small>7 drafts</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    <a class="row" href="atlas.html">
+  <div><h3>Legislative atlas</h3><p>Trace references, compare territorial versions and look up defined terms.</p></div>
+<small>61 instruments</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    <a class="row" href="downloads.html">
+  <div><h3>Data and methods</h3><p>Inspect the sources and rerun the analysis offline.</p></div>
+  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+  </div>
+</section>
+</main>
+<footer class="page-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div>
+        <a href="index.html" class="brand"><img src="assets/mark.svg" width="30" height="30" alt="">Lexfold</a>
+        <p>Independent, AI-assisted research on UK legislation. The studies use the law at <strong>1 January 2025</strong> unless a later date is given. This is research, not legal advice.</p>
+      </div>
+      <nav aria-label="About the research">
+        <a href="method.html">How we work</a>
+        <a href="updates.html">Later developments</a>
+        <a href="review.html">Critical review</a>
+        <a href="downloads.html#credits">Credits and reuse</a>
+      </nav>
+      <nav aria-label="Research materials">
+        <a href="proof-library.html">The proof library</a>
+        <a href="downloads.html">Data and downloads</a>
+        <a href="sources.html">Source library</a>
+        <a href="search.html">Search the publication</a>
+      </nav>
+    </div>
+    <div class="colophon"><span>December 2026 edition</span><a href="#top">Back to top <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-top"/></svg></a></div>
+  </div>
+</footer>
+<dialog id="quick-search" aria-labelledby="quick-title">
+  <div class="modal-head"><h2 id="quick-title">Search Lexfold</h2><button type="button" data-close aria-label="Close search"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button></div>
+  <form action="search.html" method="get" role="search" data-search-form>
+    <label class="search-box"><svg class="icon" width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><input type="search" name="q" aria-label="Search all research" placeholder="Try a case, Act or question" autocomplete="off"></label>
+    <p role="status" class="search-status"></p>
+    <div class="results"></div>
+    <button class="more-results" type="submit">Open full search <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></button>
+  </form>
+</dialog>
+</body>
+</html>

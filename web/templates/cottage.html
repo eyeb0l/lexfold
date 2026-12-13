@@ -1,0 +1,22 @@
+<section id="cottage" class="try-case" aria-labelledby="cottage-title" data-rows="{{ data.rows|tojson|forceescape }}" hidden>
+  <h3 id="cottage-title">Reconstruct the eleven years</h3>
+  <p>Assume continuous adverse possession. When was the belief reasonable?</p>
+  <div class="try-steps">
+    <button type="button" data-value="Y?Y">Missing middle</button>
+    <button type="button" data-value="YYN">Cottage example</button>
+    <button type="button" data-value="???">No records</button>
+  </div>
+  <div class="belief-years" aria-hidden="true">{% for i in range(11) %}<span>{{ i+1 }}</span>{% endfor %}</div>
+  <div class="belief-inputs">
+    {% for step in data.periods %}
+    <label>{{ step.label }}<select name="belief-{{ loop.index }}">
+      {% set initial = data.initial[loop.index0] %}{% for value, label in data.choices.items() %}<option value="{{ value }}"{% if value == initial %} selected{% endif %}>{{ label }}</option>{% endfor %}
+    </select></label>
+    {% endfor %}
+  </div>
+  <div class="case-result" role="status">
+    <strong data-result></strong>
+    <p data-why></p>
+  </div>
+  <p class="case-limit">A requires the last ten years. B, the Court’s reading, allows any continuous ten. This exercise covers only paragraph 5(4)(c).</p>
+</section>

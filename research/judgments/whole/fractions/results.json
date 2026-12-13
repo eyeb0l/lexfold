@@ -1,0 +1,113 @@
+{
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "name": "Lexfold.Fractions.rectangle",
+        "file": "Fractions.lean",
+        "line": 71,
+        "meaning": "Every pair of whole numbers between the definite and possible hit and miss counts can occur, and no other pair can occur."
+      },
+      {
+        "name": "Lexfold.Fractions.nonempty",
+        "file": "Fractions.lean",
+        "line": 96,
+        "meaning": "There is a choice with at least one positive judgment exactly when at least one judgment is definitely positive or unresolved."
+      },
+      {
+        "name": "Lexfold.Fractions.sharp",
+        "file": "Fractions.lean",
+        "line": 158,
+        "meaning": "Whenever a positive judgment is possible, the stated lower and upper shares of positives opened by the search bound every non-empty choice and both are attained."
+      },
+      {
+        "name": "Lexfold.Fractions.split_hits",
+        "file": "Fractions.lean",
+        "line": 177,
+        "meaning": "If the wider search opens everything the narrower one opens, its hits on any one choice of positives consist of the narrower search’s hits plus those opened only by the wider search."
+      },
+      {
+        "name": "Lexfold.Fractions.gain",
+        "file": "Fractions.lean",
+        "line": 189,
+        "meaning": "For nested searches with at least one possible positive, counting only judgments opened by the wider search alone gives the exact minimum and maximum gain in the share of positives opened."
+      },
+      {
+        "name": "Lexfold.Fractions.incompatible",
+        "file": "Fractions.lean",
+        "line": 226,
+        "meaning": "If each search has a definite hit and both miss the same unresolved judgment, no single choice of positives can give the first search its minimum share and the second its maximum."
+      }
+    ],
+    "mutations": [
+      [
+        "cells",
+        "== some true && s x",
+        "== some false && s x",
+        "[⟨0, some true⟩] (fun _ => true)"
+      ],
+      [
+        "cells",
+        "== none && !s x",
+        "== none && s x",
+        "[⟨0, none⟩] (fun _ => false)"
+      ],
+      [
+        "Cells.lower",
+        "c.h + (c.m + c.v)",
+        "c.h + c.m + c.u",
+        "⟨1, 1, 0, 2⟩"
+      ],
+      [
+        "Cells.upper",
+        "c.h + c.u + c.m)",
+        "c.h + c.u + c.m + c.v)",
+        "⟨1, 2, 1, 2⟩"
+      ],
+      [
+        "Cells.lower",
+        "(c.u, c.u)",
+        "(0, 0)",
+        "⟨0, 0, 2, 0⟩"
+      ],
+      [
+        "Cells.upper",
+        "(0, c.v)",
+        "(0, 0)",
+        "⟨0, 0, 0, 2⟩"
+      ],
+      [
+        "extra",
+        "wide x && !narrow x",
+        "wide x && narrow x",
+        "(fun _ => false) (fun _ => true) ⟨0, none⟩"
+      ]
+    ],
+    "restriction": "Requiring a definite narrow hit would exclude valid comparisons.",
+    "synthetic_lists": 7381,
+    "choices": 22621,
+    "trace_sha256": "3d0907cad14e83aea4b83f3f683598374f7152e577728824c1939a06983cc429",
+    "inputs": {
+      "verify.py": "ba3bc5374dc5ccfc8d6a4cb74d2bf764cf13800c3757a0ad2eb1ae1121e4af04",
+      "crosscheck.py": "6e5abd51d55a114a8764cffe53440ba7e8a8526121ee1a409e0f7f9daf3c5c4e",
+      "descriptions.json": "452fda60319e90fe7bacd6b89db8f4afd61085fe97dad54a4440f4ce98cb30ce",
+      "Fractions.lean": "affe02e1231921fd82762cf1fd1fa67ef335e81a84b2e3e0ed247a544120e801",
+      "Statements.lean": "7200e05f6c3dbdfcba59ab7fb8e26bd835fd86b891c94fa6099885e55134a191",
+      "Trace.lean": "cc0fb85c60717ab57317ab25f546c30c9cb08a785ad88e89c037389f7d840718"
+    }
+  }
+}

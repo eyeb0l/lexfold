@@ -1,0 +1,182 @@
+[
+  {
+    "change": "Backdate a conversion to payment of the holding deposit.",
+    "claim": "Deposit.receipt",
+    "old": "| true, some true => .credited e.agreement",
+    "new": "| true, some true => .credited e.received",
+    "term": "proposed ⟨.toSecurity, true, true, some true, 1, 10, 12000⟩",
+    "before": ".credited 10",
+    "after": ".credited 1",
+    "specialise": "h ⟨.toSecurity, true, true, some true, 1, 10, 12000⟩"
+  },
+  {
+    "change": "Apply the receipt fiction to first rent.",
+    "claim": "Deposit.receipt",
+    "old": "| .firstRent | .unallocated => .noDate",
+    "new": "| .firstRent => .credited e.agreement\n    | .unallocated => .noDate",
+    "term": "proposed ⟨.firstRent, true, true, some true, 1, 10, 8000⟩",
+    "before": ".noDate",
+    "after": ".credited 10",
+    "specialise": "h ⟨.firstRent, true, true, some true, 1, 10, 8000⟩"
+  },
+  {
+    "change": "Treat disputed payer consent as proved.",
+    "claim": "Deposit.receipt",
+    "old": "| true, none => .unresolved",
+    "new": "| true, none => .credited e.agreement",
+    "term": "proposed ⟨.toSecurity, true, true, none, 1, 10, 12000⟩",
+    "before": ".unresolved",
+    "after": ".credited 10",
+    "specialise": "h ⟨.toSecurity, true, true, none, 1, 10, 12000⟩"
+  },
+  {
+    "change": "Choose the statutory provision by payment date.",
+    "claim": "Deposit.changeOfText",
+    "old": "decide (start ≤ e.agreement)",
+    "new": "decide (start ≤ e.received)",
+    "term": "useInsertion 10 ⟨.toSecurity, true, true, some true, 1, 10, 12000⟩",
+    "before": "true",
+    "after": "false",
+    "specialise": "h ⟨.toSecurity, true, true, some true, 1, 10, 12000⟩"
+  },
+  {
+    "change": "Count the section 213 receipt day as day zero.",
+    "claim": "Deposit.recover",
+    "old": "day + 29 ≤ cutoff",
+    "new": "day + 30 ≤ cutoff",
+    "term": "reached [(1, 12000)] 30",
+    "before": "12000",
+    "after": "0",
+    "specialise": "h [(1,12000)] 1"
+  },
+  {
+    "change": "Implement the default deadline as receipt plus fifteen.",
+    "claim": "Deposit.inclusiveCount",
+    "old": "written.getD (received + 14)",
+    "new": "written.getD (received + 15)",
+    "term": "agreementDay 1 none",
+    "before": "15",
+    "after": "16",
+    "specialise": "h 1 19"
+  },
+  {
+    "change": "Omit the notice occurrence from the 2001 substitution.",
+    "claim": "Record.recording",
+    "old": "⟨substitute .royal, substitute .royal, substitute .royal⟩",
+    "new": "⟨.royal, substitute .royal, substitute .royal⟩",
+    "term": "section8 order (file true accessOnly)",
+    "before": "some true",
+    "after": "some false",
+    "specialise": "h (file true accessOnly)"
+  },
+  {
+    "change": "Omit the access occurrence from the 2001 substitution.",
+    "claim": "Record.recording",
+    "old": "⟨substitute .royal, substitute .royal, substitute .royal⟩",
+    "new": "⟨substitute .royal, .royal, substitute .royal⟩",
+    "term": "section8 order (file true accessOnly)",
+    "before": "some true",
+    "after": "some false",
+    "specialise": "h (file true accessOnly)"
+  },
+  {
+    "change": "Omit the written response occurrence from the 2001 substitution.",
+    "claim": "Record.recording",
+    "old": "⟨substitute .royal, substitute .royal, substitute .royal⟩",
+    "new": "⟨substitute .royal, substitute .royal, .royal⟩",
+    "term": "section8 order (file true replyOnly)",
+    "before": "some true",
+    "after": "some false",
+    "specialise": "h (file true replyOnly)"
+  },
+  {
+    "change": "Count an access interval that began before grant.",
+    "claim": "Record.recording",
+    "old": "max f.granted f.notified < f.first",
+    "new": "f.notified < f.first",
+    "term": "proposed { file true accessOnly with granted := 3 }",
+    "before": "some false",
+    "after": "some true",
+    "specialise": "h { file true accessOnly with granted := 3 }"
+  },
+  {
+    "change": "Accept an oral response with no alternative access.",
+    "claim": "Record.recording",
+    "old": "f.written && f.message != .other",
+    "new": "f.message != .other",
+    "term": "proposed { file true replyOnly with written := false }",
+    "before": "some false",
+    "after": "some true",
+    "specialise": "h { file true replyOnly with written := false }"
+  },
+  {
+    "change": "Admit a response from a person without the required authority.",
+    "claim": "Record.recording",
+    "old": "f.officer != .other &&",
+    "new": "",
+    "term": "proposed { file true replyOnly with officer := .other }",
+    "before": "some false",
+    "after": "some true",
+    "specialise": "h { file true replyOnly with officer := .other }"
+  },
+  {
+    "change": "Discard a valid notice predating the commencement of the draft.",
+    "claim": "Record.continuity",
+    "old": "then proposed f else section8 order f",
+    "new": "then proposed (if f.notified < start then {f with priorNotice := .unmatched} else f) else section8 order f",
+    "term": "after 2 (file true accessOnly)",
+    "before": "some true",
+    "after": "some false",
+    "specialise": "h 2 (file true accessOnly)"
+  },
+  {
+    "change": "Leave works starting exactly at commencement on the former text.",
+    "claim": "Record.changeOfText",
+    "old": "decide (f.begun ≥ start)",
+    "new": "decide (f.begun > start)",
+    "term": "useSubstitution 6 (file true accessOnly)",
+    "before": "true",
+    "after": "false",
+    "specialise": "h (file true accessOnly)"
+  },
+  {
+    "change": "Resolve a tied event order without the review flag.",
+    "claim": "Record.scopeOfCaution",
+    "old": "if f.granted < f.notified then .meets",
+    "new": "if f.granted ≤ f.notified then .meets",
+    "term": "cautious (section8 order) { file true accessOnly with granted := 1 }",
+    "before": ".review",
+    "after": ".meets",
+    "specialise": "h 1 { file true accessOnly with granted := 1 }"
+  },
+  {
+    "change": "Require success on both alternatives in the diagnostic experiment.",
+    "claim": "Record.probe",
+    "old": "p.1 == some access || p.2 == some reply",
+    "new": "p.1 == some access && p.2 == some reply",
+    "term": "passes accessOnly true true",
+    "before": "true",
+    "after": "false",
+    "specialise": "h accessOnly true true true true"
+  },
+  {
+    "change": "Replace the distinguishing fifth test with a duplicate.",
+    "claim": "Record.fiveToDiagnose",
+    "old": "[accessOnly, replyOnly, priorOnly]",
+    "new": "[accessOnly, replyOnly, accessOnly]",
+    "term": "report triple pair true false false",
+    "before": "([false,false,true],[false,false])",
+    "after": "([false,false,false],[false,false])",
+    "specialise": "h.1 true false false false false false"
+  },
+  {
+    "change": "Always use the old notice label for the adaptive follow-up.",
+    "claim": "Record.fourAdaptive",
+    "old": "let who := x || y",
+    "new": "let who := false",
+    "term": "adaptive (true,true,true)",
+    "before": "(true,false,true,true)",
+    "after": "(true,false,false,false)",
+    "specialise": "h.1 true true true true true false"
+  }
+]

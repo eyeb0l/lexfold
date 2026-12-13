@@ -1,0 +1,23 @@
+{
+  "primary/2025": {
+    "file": "primary-2025.atom.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:59:46+00:00",
+    "sha256": "de698690be776993e9629ceebea053c2f6010c01d6d11f00cec2480a813813e8",
+    "url": "https://www.legislation.gov.uk/primary/2025/data.feed?results-count=100"
+  },
+  "ukcm/2025": {
+    "file": "ukcm-2025.atom.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:59:57+00:00",
+    "sha256": "2ae58a27c47cd3fa2e99cf49f18c6184d20d0ea341762f4383d876390fa6ed5b",
+    "url": "https://www.legislation.gov.uk/ukcm/2025/data.feed?results-count=100"
+  },
+  "ukla/2025": {
+    "file": "ukla-2025.atom.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:59:52+00:00",
+    "sha256": "9d56793e5a85664b719130556596139b82c1fdfe8ba7049a5b15ac9195672552",
+    "url": "https://www.legislation.gov.uk/ukla/2025/data.feed?results-count=100"
+  }
+}

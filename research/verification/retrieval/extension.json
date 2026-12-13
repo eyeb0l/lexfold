@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Housing Act 1988, Schedule 2",
+    "prefix": "ukpga/1988/50/schedule/2",
+    "shared": ["paragraph/aa"],
+    "parents": ["part/I/crossheading/ground-7b", "part/II/crossheading/ground-14"],
+    "other": []
+  },
+  {
+    "title": "Income Tax Act 2007, Schedule 1",
+    "prefix": "ukpga/2007/3/schedule/1",
+    "shared": ["paragraph/272/a", "paragraph/272/b"],
+    "parents": ["paragraph/263", "paragraph/272"],
+    "other": ["paragraph/263/a", "paragraph/263/b"]
+  },
+  {
+    "title": "Civil Procedure Rules, rule 2.1",
+    "prefix": "uksi/1998/3132/rule/2.1",
+    "shared": ["5/2"],
+    "parents": ["2", ""],
+    "other": ["6/2", "7/2"]
+  },
+  {
+    "title": "Civil Procedure Rules, Part 73",
+    "prefix": "uksi/1998/3132/rule",
+    "shared": ["73.3/8"],
+    "parents": ["73.3", "73.7"],
+    "other": ["73.7/8"]
+  }
+]

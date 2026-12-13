@@ -1,0 +1,61 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:21:02+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/9/2026-12-01"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2016/25/part/9/2026-12-01",
+    "file": "1.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:21:02+00:00",
+    "sha256": "fcdf132552c03d99285761035cbbeb81228414b9d4d5e4465682003bcc814c7b",
+    "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/9/2026-12-01"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 0,
+        "observed": "2026-12-13T08:22:02+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/part/4/chapter/3/2026-12-01"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/26/part/4/chapter/3/2026-12-01",
+    "failure": "curl: (28) Operation timed out after 55001 milliseconds with 0 bytes received\n",
+    "http": 0,
+    "observed": "2026-12-13T08:22:02+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/part/4/chapter/3/2026-12-01"
+  },
+  "3.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:22:08+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2016/25/schedule/10/enacted"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2016/25/schedule/10/enacted",
+    "file": "3.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:22:08+00:00",
+    "sha256": "e4692f5015783b70f4051b71c437cce85ab1c412ff627630ef89208c954a662c",
+    "url": "https://www.legislation.gov.uk/ukpga/2016/25/schedule/10/enacted"
+  },
+  "4.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:22:14+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/2023-11-28"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/2023-11-28",
+    "file": "4.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:22:14+00:00",
+    "sha256": "0677fa2b6834a80a80f20d707731d43de3889bc0146e355573652ab031f0eaa4",
+    "url": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/2023-11-28"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:20:16+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/enacted"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/enacted",
+    "file": "1.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:20:16+00:00",
+    "sha256": "03ebd86bcd61ad9a242573fd5736814b0d338a2ef3870f0e5eca6da9b1711d54",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/enacted"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:20:21+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ",
+    "file": "2.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:20:21+00:00",
+    "sha256": "54488f30cce3c3492582c191cd982bc551f6d2eb9352b1f1cf7a6c91afbf953c",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ"
+  },
+  "3.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:20:27+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC",
+    "file": "3.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:20:27+00:00",
+    "sha256": "7a2b2813ffc39798723dd2d6559d64b35c7e314aff337a4d76f0808159fcd18e",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC"
+  },
+  "4.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:20:33+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ/2025-03-19/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ/2025-03-19/data.xml",
+    "file": "4.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:20:33+00:00",
+    "sha256": "566850d8264f08d04b3c9af63c27a55285901bdf0b8bf76d81698665f5075b9d",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ/2025-03-19/data.xml"
+  },
+  "5.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:20:38+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC/2025-03-19/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC/2025-03-19/data.xml",
+    "file": "5.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:20:38+00:00",
+    "sha256": "38621cc4a46ff73e3a5e23c93e4681e62a134713f00e79ca32ab1fc6111364f2",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FC/2025-03-19/data.xml"
+  },
+  "6.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T07:20:43+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/3/enacted"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:20:48+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/enacted#section-27-3"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/enacted#section-27-3",
+    "file": "6.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:20:48+00:00",
+    "sha256": "03ebd86bcd61ad9a242573fd5736814b0d338a2ef3870f0e5eca6da9b1711d54",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/3/enacted"
+  },
+  "7.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T07:20:54+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/8/enacted"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:20:59+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/enacted#section-27-8"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/enacted#section-27-8",
+    "file": "7.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:20:59+00:00",
+    "sha256": "03ebd86bcd61ad9a242573fd5736814b0d338a2ef3870f0e5eca6da9b1711d54",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/8/enacted"
+  }
+}

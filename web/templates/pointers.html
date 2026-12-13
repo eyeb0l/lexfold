@@ -1,0 +1,150 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% macro view_of(item, label, where) %}
+  <div class="destination">
+    <strong>{{ label }}</strong>
+    {% if item.status == 'same' %}
+      <a href="{{ item.destination }}">{{ where }} {{ icon('leave',13) }}</a>
+    {% else %}
+      <span>{{ status[item.status] }}</span>
+    {% endif %}
+  </div>
+{% endmacro %}
+{% block main %}
+{{ intro(title, 'Read a reference in context. Compare the words you see with the destination in the official text, first as enacted and then on 1 December 2026.', [('report','Research'),('annual',chapters.annual.title)]) }}
+<div class="subnav">
+  <a href="annual.html">Read the investigation {{ icon('east',15) }}</a>
+  <a href="acts.html">Read the Acts {{ icon('east',15) }}</a>
+  <a href="quotations.html">Inside amendments {{ icon('east',15) }}</a>
+  <a href="#inventory">Original 67 texts {{ icon('down',15) }}</a>
+  <a href="#primary">Local Acts and Measures {{ icon('down',15) }}</a>
+  <a href="downloads/annual.json" download>{{ icon('download',15) }} Findings</a>
+  <a href="downloads/links.json.gz" download>{{ icon('download',15) }} All 19,542 links</a>
+</div>
+<div class="measurements">
+  {% for key, count, label in [('label',3,'Different numbers'), ('self',40,'Outside the provision'), ('pair',11,'Split references')] %}
+  <a href="?findings-test={{ key }}#checks"><strong>{{ count }}</strong><span>{{ label }} {{ icon('down',14) }}</span></a>
+  {% endfor %}
+</div>
+<div class="explainer">
+  <p>Every link in the XML had a destination. Fifty-four gave us a reason to look again. A split can make sense when an Act changes the law in two places.</p>
+  <p class="small">Each row highlights one link. A single sentence can have more than one row. The comparison shows where the site pointed in the editions we retrieved. It cannot tell you which law applied to a particular person.</p>
+</div>
+<section id="checks" class="decisions">
+  <h2>54 passages to check</h2>
+  <p class="small">Try <a href="#asp-4-10">the two alternatives</a>, <a href="#ukpga-26-1763">the rent period</a> or <a href="?findings-later=plain#checks">ten passages that lost a link</a>.</p>
+  {{ filters('findings','Find a reference',scope,'Act, section, words or destination') }}
+  <div id="findings" class="collection" data-page-size="12">
+  {% for r in rows %}
+    <details id="{{ r.anchor }}" data-item data-test="{{ r.test }}" data-later="{{ r.html['2026-12-01'].status }}" data-search="{{ r.search }}">
+      <summary>
+        <span class="cite">{{ r.label }}<small>Link {{ r.index|num }}</small></span>
+        <span class="case-name">{{ r.doc.title }}<small>{{ r.place }}{% if r.quoted %} · Inside an amendment{% endif %}</small></span>
+        <span class="outcome">{{ checks[r.test] }}<small>{{ r.where }}</small></span>
+      </summary>
+      <div class="case-detail">
+        <div>
+          <h3>Words in the enacted text</h3>
+          <blockquote>{{ r.left }}<mark>{{ r.label }}</mark>{{ r.right }}</blockquote>
+          <p>{{ r.note.text }}</p>
+          {% if r.note.study is defined %}
+          <p class="small"><a href="{{ r.note.study }}.html">{{ chapters[r.note.study].title }} {{ icon('east',14) }}</a></p>
+          {% endif %}
+        </div>
+        <div class="court-files">
+          <h3>Inside the XML</h3>
+          {% if r.preceding is defined %}<span>{{ r.preceding.label }} → {{ r.preceding.where }}</span>{% endif %}
+          <span>{{ r.label }} → {{ r.where }}</span>
+          <a href="#{{ r.doc.anchor }}">All checks for this Act {{ icon('down',14) }}</a>
+          <a href="{{ r.doc.reader }}.html#ref-{{ r.index }}">Find the reference in the Act {{ icon('east',14) }}</a>
+          <a href="{{ r.doc.xml }}">Full XML {{ icon('leave',14) }}</a>
+          <a href="#{{ r.anchor }}">Link to this passage</a>
+        </div>
+      </div>
+      <div class="link-editions">
+      {% for day, label in [('enacted','As enacted'),('2026-12-01','1 December 2026')] %}
+        {% set view = r.html[day] %}
+        <div>
+          <h3><a href="{{ view.source }}">{{ label }} {{ icon('leave',14) }}</a></h3>
+          {% if r.preceding is defined %}{{ view_of(view.preceding,r.preceding.label,r.preceding.where) }}{% endif %}
+          {{ view_of(view,r.label,r.where) }}
+        </div>
+      {% endfor %}
+      </div>
+      <p class="small edition-hint">The date opens the passage. Each destination opens the link as published.{% if 'p0' in r.where or 'p2' in r.where or 'p1' in r.where %} An identifier beginning with “p” locates text within an amendment.{% endif %}</p>
+    </details>
+  {% endfor %}
+  </div>
+</section>
+<section id="inventory" class="decisions">
+  <h2>The 62 Acts in the four series</h2>
+  <p class="small">The first check covered UK Public General Acts and Acts of the Scottish Parliament, Northern Ireland Assembly and Senedd Cymru. Five Acts appear in two languages. The check counts marked internal links in the body and schedules. A zero leaves plenty of room for <a href="paired.html">references written in words</a>. The six other entries in the primary register are <a href="#primary">listed separately</a>.</p>
+  {{ filters('texts','Find an Act',inventory,'Title or citation') }}
+  <div id="texts" class="collection" data-page-size="16">
+  {% for d in data.documents %}
+    {% set n = d.counts.get("links",0) %}
+    <details id="{{ d.anchor }}" data-item data-series="{{ d.series }}" data-coverage="{{ d.coverage }}" data-search="{{ d.search }}">
+      <summary>
+        <span class="cite">{{ d.act }}<small>{{ 'Cymraeg' if d.language == 'cy' else 'English' }}</small></span>
+        <span class="case-name"><span lang="{{ d.language }}">{{ d.title }}</span><small>{{ d.house }}</small></span>
+        <span class="outcome">{{ n|num }} marked {{ 'link' if n==1 else 'links' }}<small>{{ d.findings|length }} flagged</small></span>
+      </summary>
+      <div class="case-detail">
+        <div>
+        {% if n %}
+          <h3>What could we test?</h3>
+          <p>{{ d.counts.get('body',0)|num }} in the body and {{ d.counts.get('schedules',0)|num }} in the schedules. Of the {{ n|num }} links, {{ d.counts.get('quoted',0)|num }} occur inside blocks of amending text.</p>
+          <p class="small">We checked {{ d.counts.get('literal',0)|num }} labels against destination numbers, {{ d.counts.get('self',0)|num }} references back to the provision and {{ d.counts.get('pair',0)|num }} adjacent pairs. These checks can overlap.</p>
+          {% if d.findings %}
+          <h3>Passages to check</h3>
+          <ul class="link-list">{% for id, label, index in d.findings %}<li><a href="#{{ id }}">{{ label }} · link {{ index|num }}</a></li>{% endfor %}</ul>
+          {% else %}<p>No link triggered the three checks. Other references may still need attention.</p>{% endif %}
+        {% else %}
+          <h3>No marked internal links</h3>
+          <p>None of the three checks could run here. We cannot infer that there are no cross-references.</p>
+          {% if d.series in ['nia','asc'] %}<p><a href="paired.html">See the separate reading of Welsh and Northern Irish legislation {{ icon('east',15) }}</a></p>{% endif %}
+        {% endif %}
+        </div>
+        <div class="court-files">
+          <h3>As enacted</h3>
+          <a href="{{ d.reader }}.html">Reading copy {{ icon('east',14) }}</a>
+          <a href="{{ d.url }}">Published Act {{ icon('leave',14) }}</a>
+          <a href="{{ d.xml }}">Open the XML {{ icon('leave',14) }}</a>
+          <a href="#{{ d.anchor }}">Link to this record</a>
+        </div>
+      </div>
+    </details>
+  {% endfor %}
+  </div>
+</section>
+<section id="primary" class="decisions">
+  <h2>Local Acts and Church Measures</h2>
+  <p>The combined primary legislation register contains six entries outside the four series. We checked them separately. Each of their {{ extension.supplement.links }} links has a unique destination. No link triggered a warning.</p>
+  <div id="additional-texts" class="collection">
+  {% for d in extension.documents %}
+    <details id="{{ d.anchor }}">
+      <summary>
+        <span class="cite">{{ d.citation }}</span>
+        <span class="case-name">{{ d.title }}</span>
+        <span class="outcome">{{ d.counts.links }} marked links<small>None flagged</small></span>
+      </summary>
+      <div class="case-detail">
+        <div>
+          <h3>What could we test?</h3>
+          <p>All {{ d.counts.links }} links occur in the body, outside quoted amendments and extracts. We compared {{ d.counts.literal }} labels with destination numbers.</p>
+          <p class="small">References back to the provision · {{ d.counts.get("self",0) }}<br>Adjacent pairs · {{ d.counts.get("pair",0) }}</p>
+        </div>
+        <div class="court-files">
+          <h3>As enacted</h3>
+          <a href="{{ d.reader }}.html">Reading copy {{ icon('east',14) }}</a>
+          <a href="{{ d.url }}">Published text {{ icon('leave',14) }}</a>
+          <a href="{{ d.xml }}">Open the XML {{ icon('leave',14) }}</a>
+          <a href="#{{ d.anchor }}">Link to this record</a>
+        </div>
+      </div>
+    </details>
+  {% endfor %}
+  </div>
+  <p class="small"><a href="annual.html#what-the-four-lists-leave-out">How the two counts fit together</a> · <a href="downloads/primary.json" download>Download the six records and their {{ extension.supplement.links }} links {{ icon('download',14) }}</a></p>
+</section>
+{% endblock %}

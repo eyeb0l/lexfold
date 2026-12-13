@@ -1,0 +1,460 @@
+{
+  "sources": {
+    "act": {
+      "file": "ukpga-2025-8-enacted.xml.gz",
+      "http": 200,
+      "observed": "2026-12-13T03:30:09+00:00",
+      "sha256": "dd3d383fb4e8f184970bbf5367285546fd1a8ad2f5ab8346a9a5d3f2a640d3a4",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/8/enacted/data.xml"
+    },
+    "prior": {
+      "file": "prior.xml.gz",
+      "http": 200,
+      "observed": "2026-12-13T07:32:09+00:00",
+      "sha256": "adf20e26cc4eb7719a7f913c68154cd2066aacda51f8a240e3b7a3f35bd104e7",
+      "url": "https://www.legislation.gov.uk/ukpga/2009/4/part/14A/2025-03-19/data.xml"
+    },
+    "film-prior": {
+      "file": "film.xml.gz",
+      "http": 200,
+      "observed": "2026-12-13T08:15:04+00:00",
+      "sha256": "e40eca47a90c69ba5344da4f1a61c7f76d18f709305da89f6f2bc6cc34369d0a",
+      "url": "https://www.legislation.gov.uk/ukpga/1985/21/schedule/1/2025-03-19/data.xml"
+    },
+    "claims-prior": {
+      "file": "claims.xml.gz",
+      "http": 200,
+      "observed": "2026-12-13T08:16:10+00:00",
+      "sha256": "6526d666cbd1e14e5e41c5e534d045d11db1ad4eeb253b9fba883661d5375d76",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/36/schedule/18/part/9D/2025-03-19/data.xml"
+    },
+    "assent": {
+      "file": "assent.xml.gz",
+      "http": 200,
+      "observed": "2026-12-13T07:32:15+00:00",
+      "sha256": "995b210a9cfdd7f567370aa550f3690085a16ca357eb18c903bbcc71a0ff69be",
+      "url": "https://www.legislation.gov.uk/ukpga/2009/4/part/14A/2025-03-20/data.xml"
+    },
+    "film-assent": {
+      "file": "film.xml.gz",
+      "http": 200,
+      "observed": "2026-12-13T08:06:42+00:00",
+      "sha256": "51fb4f0fa3628a6e75222138b99a9b6ee9c23fb209614eb70a1901dc3a255c0f",
+      "url": "https://www.legislation.gov.uk/ukpga/1985/21/schedule/1/2025-03-20/data.xml"
+    },
+    "claims-assent": {
+      "file": "claims.xml.gz",
+      "http": 200,
+      "observed": "2026-12-13T08:06:18+00:00",
+      "sha256": "9510d85326f88b9f0c35454d8d25363811646b9e87747c0d8550ef758ccf03c8",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/36/schedule/18/part/9D/2025-03-20/data.xml"
+    },
+    "later": {
+      "file": "later.xml.gz",
+      "http": 200,
+      "observed": "2026-12-13T07:32:24+00:00",
+      "sha256": "2c7013d462f1af78b8810638950f77560fc4e9893859a214d459c488a9f93e73",
+      "url": "https://www.legislation.gov.uk/ukpga/2009/4/part/14A/2026-12-01/data.xml"
+    },
+    "film-later": {
+      "file": "film-later.xml.gz",
+      "http": 200,
+      "observed": "2026-12-13T08:06:47+00:00",
+      "sha256": "08d9cfc0984802a1b36871f833c67288c4811272ef3103b8eb9e5f8f163707a7",
+      "url": "https://www.legislation.gov.uk/ukpga/1985/21/schedule/1/2026-12-01/data.xml"
+    },
+    "claims-later": {
+      "file": "claims-later.xml.gz",
+      "http": 200,
+      "observed": "2026-12-13T08:06:24+00:00",
+      "sha256": "7c12f399584b11262623d42456233110aaf47ea1a86dea5f93032ba10577479b",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/36/schedule/18/part/9D/2026-12-01/data.xml"
+    }
+  },
+  "observations": {
+    "protocol": "6ad4d4ea575393b670a2bd930ed11c6bd692e3146f87ce40707e6d8a33019757",
+    "claim_from": "2025-03-20",
+    "alternative_through_start": "2024-10-30",
+    "commencement_link": {
+      "label": "this section",
+      "Ref": "section-80",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/2025/8/section/80",
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/2025/8/section/80/enacted"
+    },
+    "versions": [
+      "2025-03-19",
+      "2025-03-20",
+      "2026-12-01"
+    ],
+    "changed": {
+      "1179DJ": [
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "1179FC": [
+        2,
+        3,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  "calendar": {
+    "cases": 18,
+    "contrasts": [
+      {
+        "changed": "claim",
+        "before": {
+          "start": "2024-10-31",
+          "end": "2024-12-31",
+          "filed": "2025-03-20",
+          "claim": "2025-03-19",
+          "effective": "2025-03-20",
+          "event": "none",
+          "on": null,
+          "direction": false,
+          "phase": "pre",
+          "certificate": "interim",
+          "accompanies": true,
+          "completion": "open"
+        },
+        "after": "2025-03-20",
+        "regimes": [
+          "former",
+          "ordinary"
+        ],
+        "survives": [
+          false,
+          true
+        ]
+      },
+      {
+        "changed": "filed",
+        "before": {
+          "start": "2024-10-31",
+          "end": "2024-12-31",
+          "filed": "2025-03-19",
+          "claim": "2025-03-20",
+          "effective": "2025-03-20",
+          "event": "none",
+          "on": null,
+          "direction": false,
+          "phase": "pre",
+          "certificate": "interim",
+          "accompanies": true,
+          "completion": "open"
+        },
+        "after": "2025-03-20",
+        "regimes": [
+          "ordinary",
+          "ordinary"
+        ],
+        "survives": [
+          false,
+          true
+        ]
+      },
+      {
+        "changed": "start",
+        "before": {
+          "start": "2024-10-31",
+          "end": "2024-12-31",
+          "filed": "2025-03-20",
+          "claim": "2025-03-20",
+          "effective": "2024-12-31",
+          "event": "expiry",
+          "on": "2025-02-01",
+          "direction": false,
+          "phase": "pre",
+          "certificate": "interim",
+          "accompanies": true,
+          "completion": "open"
+        },
+        "after": "2024-10-30",
+        "regimes": [
+          "ordinary",
+          "transition"
+        ],
+        "survives": [
+          false,
+          true
+        ]
+      },
+      {
+        "changed": "end",
+        "before": {
+          "start": "2024-10-30",
+          "end": "2024-12-30",
+          "filed": "2025-03-20",
+          "claim": "2025-03-20",
+          "effective": "2024-12-31",
+          "event": "expiry",
+          "on": "2025-02-01",
+          "direction": false,
+          "phase": "pre",
+          "certificate": "interim",
+          "accompanies": true,
+          "completion": "open"
+        },
+        "after": "2024-12-31",
+        "regimes": [
+          "transition",
+          "transition"
+        ],
+        "survives": [
+          false,
+          true
+        ]
+      }
+    ],
+    "later_periods": [
+      {
+        "completion": {
+          "start": "2024-10-30",
+          "end": "2024-12-31",
+          "filed": "2025-03-20",
+          "claim": "2025-03-20",
+          "effective": "2024-12-01",
+          "event": "expiry",
+          "on": "2025-02-01",
+          "direction": false,
+          "phase": "abandoned",
+          "certificate": "interim",
+          "accompanies": true,
+          "completion": null
+        },
+        "later_start": "2025-01-01",
+        "later_claim": "2026-03-20",
+        "use_completion_start": true,
+        "use_later_start": false
+      },
+      {
+        "completion": {
+          "start": "2024-10-30",
+          "end": "2024-12-31",
+          "filed": "2025-03-20",
+          "claim": "2025-03-20",
+          "effective": "2024-12-01",
+          "event": "none",
+          "on": null,
+          "direction": false,
+          "phase": "abandoned",
+          "certificate": "interim",
+          "accompanies": true,
+          "completion": null
+        },
+        "later_start": "2025-01-01",
+        "later_claim": "2026-03-20",
+        "use_completion_start": true,
+        "use_later_start": true
+      },
+      {
+        "completion": {
+          "start": "2024-10-30",
+          "end": "2024-12-31",
+          "filed": "2025-03-20",
+          "claim": "2025-03-20",
+          "effective": "2024-12-01",
+          "event": "revocation",
+          "on": "2025-02-01",
+          "direction": false,
+          "phase": "abandoned",
+          "certificate": "interim",
+          "accompanies": true,
+          "completion": null
+        },
+        "later_start": "2025-01-01",
+        "later_claim": "2026-03-20",
+        "use_completion_start": false,
+        "use_later_start": false
+      },
+      {
+        "completion": {
+          "start": "2024-10-30",
+          "end": "2024-12-31",
+          "filed": "2025-03-20",
+          "claim": "2025-03-20",
+          "effective": "2025-01-01",
+          "event": "none",
+          "on": null,
+          "direction": false,
+          "phase": "completed",
+          "certificate": "final",
+          "accompanies": true,
+          "completion": null
+        },
+        "later_start": "2025-01-01",
+        "later_claim": "2026-03-20",
+        "use_completion_start": true,
+        "use_later_start": true
+      }
+    ],
+    "diagnostic_rows": 69660,
+    "outcomes": {
+      "former": {
+        "failed": 21492,
+        "open": 432,
+        "met": 1296
+      },
+      "transition": {
+        "failed": 26064,
+        "open": 1296,
+        "met": 3600
+      },
+      "ordinary": {
+        "failed": 14040,
+        "open": 360,
+        "met": 1080
+      }
+    },
+    "trace_rows": 69690,
+    "trace_sha256": "c81193e489a49d5c961b10badc0bb8746ebc0990348294c0c7742c81e2e88f43"
+  },
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "id": "regimes",
+        "file": "Timing.lean",
+        "line": 123,
+        "meaning": "The claim selects the former rule. For newer claims the start selects the amended branch."
+      },
+      {
+        "id": "time_difference",
+        "file": "Timing.lean",
+        "line": 130,
+        "meaning": "The alternative adds exactly the last-day-only cases to the filing-day test."
+      },
+      {
+        "id": "withdrawal_partition",
+        "file": "Timing.lean",
+        "line": 138,
+        "meaning": "Earlier and later unprotected revocation together cover every such withdrawal."
+      },
+      {
+        "id": "amended",
+        "file": "Timing.lean",
+        "line": 143,
+        "meaning": "Both amended routes reduce to suitability, surviving effect and the relevant date test."
+      },
+      {
+        "id": "former",
+        "file": "Timing.lean",
+        "line": 149,
+        "meaning": "The former route reduces to suitability, period-end effect and no unexcused cessation."
+      },
+      {
+        "id": "transitional_gain",
+        "file": "Timing.lean",
+        "line": 157,
+        "meaning": "Characterise every route added by the transition over the ordinary amended rule."
+      },
+      {
+        "id": "former_survives",
+        "file": "Timing.lean",
+        "line": 165,
+        "meaning": "Holding the other inputs fixed, every former success survives the transition."
+      },
+      {
+        "id": "old_only",
+        "file": "Timing.lean",
+        "line": 174,
+        "meaning": "Without directions an old success lost under the ordinary new rule requires supersession."
+      },
+      {
+        "id": "transition_only",
+        "file": "Timing.lean",
+        "line": 185,
+        "meaning": "The extra cases beyond the union of the two other rules are exactly intervening expiries of suitable certificates in force at period end."
+      },
+      {
+        "id": "stable_dates",
+        "file": "Timing.lean",
+        "line": 197,
+        "meaning": "The amended routes agree when the only possible event is unprotected revocation."
+      },
+      {
+        "id": "later_period",
+        "file": "Timing.lean",
+        "line": 208,
+        "meaning": "Identify when choosing the completion period instead of a later period changes the positive test."
+      },
+      {
+        "id": "interim_at_completion",
+        "file": "Timing.lean",
+        "line": 217,
+        "meaning": "The amended interim route at completion requires abandonment."
+      },
+      {
+        "id": "later_revocation",
+        "file": "Timing.lean",
+        "line": 225,
+        "meaning": "Unprotected later revocation removes a route that was good at submission."
+      },
+      {
+        "id": "earlier_loss",
+        "file": "Timing.lean",
+        "line": 234,
+        "meaning": "Given a surviving earlier route, every earlier route fails exactly when all completion routes fail."
+      },
+      {
+        "id": "expiry_gap",
+        "file": "Timing.lean",
+        "line": 249,
+        "meaning": "A simple intervening expiry succeeds only in transition."
+      },
+      {
+        "id": "supersession_gap",
+        "file": "Timing.lean",
+        "line": 254,
+        "meaning": "Intervening supersession survives both the former rule and transition."
+      },
+      {
+        "id": "later_grant",
+        "file": "Timing.lean",
+        "line": 259,
+        "meaning": "A grant after period end can survive both amended rules and fail the old rule."
+      }
+    ],
+    "controls": [
+      "Exclude 30 October.",
+      "Give the completion theorem an extra premise.",
+      "Deny a final certificate on completion.",
+      "Five malformed replay rows."
+    ],
+    "inputs": {
+      "../protocol.md": "6ad4d4ea575393b670a2bd930ed11c6bd692e3146f87ce40707e6d8a33019757",
+      "cases.json": "9c08eb81ba46f455ddd3a74401530f09537ba0e17d879b1b7860071636ca8c14",
+      "sources_timing.py": "80226c45acb7d32dc9dda889f31afea527e2b26dc9e452c8cd9be96ed958dca1",
+      "calendar_check.py": "912e0df12e57fea787c4a03496957539d531119115d549aa788dae44d1eb47ef",
+      "verify.py": "8cbab62b0182c0b54f2e55784372d94e651037a42637a53211a7e8b6808984cb",
+      "test_timing.py": "a101687993dfb455e2b19b5c46bd3d54c6da14ddd2aa993b91b9eedc7016ac02",
+      "../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92",
+      "Timing.lean": "d73d5a49498d8da7c819beb1e7c73904b4ff7b00204bbbddafc12f603048fe70",
+      "Statements.lean": "1d93ffe1af53acb052548bb9abe4f97d113dca4b3e00394fbe509b7935223767",
+      "Trace.lean": "6e7ac6451bade30c6191ee6c3d61347f20de9e0cac605dd83ca0121d51d94389",
+      "evidence/manifest.json": "da7c815a9e9159558f2e009f2586f7730d131998a2fe3609178e0d7573753d6e",
+      "film/manifest.json": "c118b798323b43cefe67c954a720da03b6c1b3341cf8f0b6e956c46d7c2d5d80",
+      "prior/manifest.json": "4701a83871b283cdceb3eb57f82628a6069415dc1aae512d8e4855b05a838ebd",
+      "retry/manifest.json": "73c6d4c02a61fab71f9fafba44c7ee5a584d52cd059ddc7b45001b05f7566c8a"
+    }
+  }
+}

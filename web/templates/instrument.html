@@ -1,0 +1,131 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import crumb, filters, provision %}
+{% block main %}
+{{ crumb([('atlas','Legislative atlas')]) }}
+<header class="page-head">
+  <p class="rubric">{{ inst.group }} · {{ inst.id }}</p>
+  <h1>{{ inst.title }}</h1>
+  <p class="standfirst">We found {{ inst.provisions|num }} provision addresses and references to {{ inst.core }} other instruments in the main text. {{ inst.within }} of those instruments are in the sample.</p>
+</header>
+<nav class="subnav" aria-label="In this instrument">
+  <a href="{{ source }}">Official text at 1 January 2025 {{ icon('leave',16) }}</a>
+  <a href="#provisions">Provisions {{ icon('down',15) }}</a>
+  <a href="#copies">Second copy {{ icon('down',15) }}</a>
+  {% if inst.shared %}<a href="shared.html?act={{ inst.id|replace('/','-') }}#checks">Shared addresses {{ icon('east',15) }}</a>{% endif %}
+  {% if inst.lists %}<a href="lists.html?act={{ inst.id|replace('/','-') }}#locations">Definition lists {{ icon('east',15) }}</a>{% endif %}
+  <a href="#outgoing">References {{ icon('down',15) }}</a>
+  {% if court_links %}<a href="#judgments-in-atlas">Judgments {{ icon('down',15) }}</a>{% endif %}
+  <a href="#incoming">Cited by {{ icon('down',15) }}</a>
+  {% if variations %}<a href="versions.html?instrument={{ inst.id }}#evidence">Territorial versions {{ icon('east',15) }}</a>{% endif %}
+  <a href="atlas.html?from={{ inst.id }}#trace">Trace a route {{ icon('east',15) }}</a>
+</nav>
+{% set second = inst.repeat %}
+<details id="copies" class="copies">
+  <summary><span>Second request for the same date <small>{{ second.label }}</small></span></summary>
+  <div class="measure">
+    <p>The statutory words match. We requested the <strong>1 January 2025</strong> version again on 13 December 2026. The atlas retains the first copy.</p>
+    {% if second.kind=='order' %}
+    <p>Putting the attributes on each record of an unapplied change in the same order made the two files identical.</p>
+    {% elif second.kind!='identical' %}
+    <p>The publisher’s modification date {% if second.modified[0]==second.modified[1] %}stayed at {{ second.modified[0]|date }}{% else %}changed from {{ second.modified[0]|date }} to {{ second.modified[1]|date }}{% endif %}. {% if second.earlier==second.later %}Both copies list {{ second.earlier }} records of unapplied changes.{% else %}The list of unapplied changes contained {{ second.earlier }} records in the first copy and {{ second.later }} in the second.{% endif %}{% if second.differences %} We found {{ second.differences }}.{% endif %}{% if second.reordered %} Some records also changed position.{% endif %}</p>
+    {% if second.dates %}<p>The second file adds {% if second.dates|length == 1 %}an end date of{% else %}end dates of{% endif %} {% for date in second.dates %}{{ date|date }}{% if not loop.last %} and {% endif %}{% endfor %}. The end of one version can mark the start of another. Check the amending legislation before inferring a repeal.</p>{% endif %}
+    {% if second.kind=='note' %}<p>The note on the start of the Scottish waste duties changed. The commencement date stayed the same.</p>{% endif %}
+    {% if second.rows %}<p><a href="?addresses-status=end#provisions">Find the {{ second.rows if second.rows>1 else '' }} {{ 'rows' if second.rows>1 else 'row' }} with a new end date {{ icon('down',14) }}</a></p>{% endif %}
+    {% endif %}
+    <p><a href="repeat.html">What can change in a historical text? {{ icon('east',14) }}</a></p>
+  </div>
+</details>
+<div class="atlas-sections">
+<section id="provisions">
+  <h2>Provisions in the main text</h2>
+  <p class="measure">Open an address for its dated text. Dates and labels come from the archived XML. They cannot tell you on their own whether the provision applies. <a href="earlier-text.html#what-the-dates-predict">How we checked them</a>.</p>
+  {{ filters('addresses','Find a heading or number',statuses,'Try section 1 or schedule 2') }}
+  <div id="addresses" data-page-size="40" class="addresses">
+  {% for p in provisions %}
+    <div id="{{ p.id }}" data-item data-status="{{ p.flags|join('|') }}">
+      <a href="{{ p.url }}">{{ p.uri|locator }} {{ icon('leave',14) }}</a>
+      <div>{% if p.heading %}<p>{{ p.heading.split()|join(' ') if '\n' in p.heading else p.heading }}</p>{% endif %}
+        <small>{{ p.extent or 'Extent not marked' }}{% if p.editorialStatus %} · {{ p.editorialStatus }}{% endif %}{% if p.invertedSourceInterval %} · <span class="flag">End {{ p.versionEnd }} precedes start {{ p.versionStart }}</span>{% endif %}</small>
+        {% if p.end_added %}<a href="#copies">Second copy adds an end date of {{ p.end_added|date }}</a>{% endif %}
+        {% if p.boundary and p.boundary.outcome == 'dots' %}
+        <div class="reading-note">The 2025 page shows a repeal note. <a href="{{ p.boundary.before.url }}">Read the earlier text on {{ p.boundary.before.date|date }}</a>.</div>
+        {% elif p.boundary and p.boundary.outcome == 'insertion' %}
+        <div class="reading-note">The XML end date matches the insertion date. The 2025 page still shows the words. <a href="earlier-text.html#what-the-dates-predict">Check the comparison</a>.</div>
+        {% elif 'later' in p.flags %}
+        <div class="reading-note">The XML records a later start of {{ p.versionStart|date }}.{% if p.boundary %} <a href="{{ p.boundary.on.url }}">Read the page on that date</a>.{% endif %}</div>
+        {% elif 'expired' in p.flags and not p.invertedSourceInterval %}
+        <div class="reading-note">The XML records an end of {{ p.versionEnd|date }}. Check the dated text and any savings.</div>
+        {% endif %}
+        {% if p.note %}<div class="reading-note">{{ p.note[1] }} <a href="{{ p.note[0]|url }}">Read the study</a></div>{% endif %}
+        {% for row in p.lists %}<a href="lists.html#{{ row.id }}">List after {{ row.place }} {{ icon('east',13) }}</a>{% endfor %}
+        {% for shared in p.shared %}<a href="shared.html#{{ shared.code }}">Shared address · {{ shared.topic }}</a>{% endfor %}
+        {% if p.variation %}<a href="versions.html#{{ p.variation.id }}">Compare versions</a>{% endif %}
+        {% if p.compared %}<a href="comparison.html#{{ p.compared.id }}">Check the later text</a>{% endif %}
+        {% if p.targets %}
+        <details><summary>{{ p.targets|length }} referenced {{ 'instrument' if p.targets|length == 1 else 'instruments' }}<span class="sr"> at {{ p.uri|locator }}</span></summary>
+          <ul class="link-list">{% for e in p.targets %}<li><a href="#{{ e.tag }}">{{ e.name }}</a></li>{% endfor %}</ul>
+        </details>
+        {% endif %}
+      </div>
+    </div>
+  {% endfor %}
+  </div>
+</section>
+{% if court_links %}
+<section id="judgments-in-atlas">
+  <h2>In the Supreme Court</h2>
+  <p class="measure">Open a judgment to see where the title appears. The 2025 readings explain its use. The <a href="statutes.html">search and its limits</a> matter especially for shortened names.</p>
+  <ul class="link-list">{% for law in court_links %}<li><a href="authorities.html#{{ law.id }}">{{ law.name }} {{ law.citation }}</a>{% if law.reading %} · {{ law.label }}{% endif %}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+<section id="outgoing">
+  <h2>References to other instruments</h2>
+  {% if outgoing %}
+  <p class="measure">There are {{ inst.named|num }} title matches and {{ inst.tagged|num }} tagged references in this file. The latter include internal links and unresolved targets. We group different mentions by the instrument they point to. {% if inst.extra %}The separate table search adds {{ inst.extra }} further {{ 'target' if inst.extra == 1 else 'targets' }}.{% endif %}</p>
+  <p class="small measure">The highlighted titles come from XML. We <a href="earlier-text.html">checked the surrounding words</a> against the official pages for 1 January 2025. Open each provision for its full context.</p>
+  {{ filters('targets','Find a target or passage',modes) }}
+  <div id="targets" data-page-size="25" class="collection registers">
+  {% for e in outgoing %}
+    <details id="{{ e.tag }}" data-item data-scope="{{ 'sample' if e.inSample else 'external' }}" data-method="{{ e.flags|join('|') }}">
+      <summary><span class="summary-title">{{ e.name }}<small>{{ e.target }}{% if e.prospective %} · Only under a prospective label{% endif %}{% if not e.core %} · Table only{% elif 'html' not in e.flags %} · Earlier wording only{% endif %}</small></span><span>{{ 'In sample' if e.inSample else 'Outside sample' }}</span></summary>
+      <div class="record-body">
+        <a href="{{ e.link }}">{% if e.inSample %}Explore this instrument {{ icon('east',15) }}{% else %}Open the external target {{ icon('leave',15) }}{% endif %}</a>
+        {% for group in e.rows %}
+        <section class="evidence-group">
+          <h3>{{ group.method }}</h3>
+          {% for origin in group.origins %}
+          {% if origin.snippets %}
+            {% for s in origin.snippets %}
+            <figure{% if s.earlier %} class="former-words"{% endif %}>
+              {% if s.earlier %}<p class="former-heading">Earlier wording retained in the XML</p>{% endif %}
+              <blockquote>{{ s.snippet[0] }}<mark>{{ s.snippet[1] }}</mark>{{ s.snippet[2] }}</blockquote>
+              <figcaption>{{ provision(origin.url,s.anchor,former=s.earlier) }}{% if s.prospective %} · Prospective{% endif %}
+                {% if s.earlier %}<span class="former-tag">The 2025 page shows a repeal note here. <a href="{{ s.earlier.url }}">Read these words on {{ s.earlier.date|date }}</a>.</span>{% endif %}
+                {% if s.later %}<span class="later-tag">The page marks these words as valid from <a href="{{ s.later.url }}">{{ s.later.date|date }}</a>.</span>{% endif %}
+                {% if s.repeal %}<span class="repeal-tag">Title inside repeal markup. Check the date and extent.</span>{% endif %}
+                {% if s.duplicate == 'different' %}<span class="duplicate-tag">First of two paragraphs marked (b). <a href="twin.html#which-words">Compare both</a>.</span>
+                {% elif s.duplicate %}<span class="duplicate-tag">Same words under this identifier in two territorial versions.</span>{% endif %}
+              </figcaption>
+            </figure>
+            {% endfor %}
+          {% else %}<a href="{{ origin.url }}">{{ origin.path|locator }} {{ icon('leave',14) }}</a>{{ ', ' if not loop.last }}{% endif %}
+          {% endfor %}
+        </section>
+        {% endfor %}
+        <a href="#{{ e.tag }}" class="small">Link to this reference</a>
+      </div>
+    </details>
+  {% endfor %}
+  </div>
+  {% else %}<p>No external target was recovered by these methods.</p>{% endif %}
+</section>
+<section id="incoming">
+  <h2>References from other instruments</h2>
+  {% if incoming %}
+  <p>Each link opens the originating passage or citation.</p>
+  <ul class="link-list">{% for e in incoming %}<li><a href="{{ e.source_link }}">{{ names[e.source] }}</a>{% if not e.core %} · Table only{% endif %}{% if e.prospective %} · Prospective only{% endif %}</li>{% endfor %}</ul>
+  {% else %}<p>No incoming reference was identified among the sampled instruments.</p>{% endif %}
+  <div class="subnav"><a href="atlas.html?to={{ inst.id }}#trace">Find a route to this instrument {{ icon('east',15) }}</a><a href="graph.html">What the search missed {{ icon('east',15) }}</a><a href="downloads.html">Data and methods {{ icon('east',15) }}</a></div>
+</section>
+</div>
+{% endblock %}

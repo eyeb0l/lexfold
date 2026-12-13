@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters, row %}
+{% block main %}
+{{ intro(title, 'Find a provision or follow a reference between Acts. The sample covers ' + (rows|length|string) + ' instruments and ' + (n|num) + ' provision addresses at 1 January 2025.') }}
+<nav aria-label="Atlas tools" class="subnav">
+  <a href="#instruments">Find an instrument {{ icon('down',15) }}</a>
+  <a href="terms.html">Defined terms {{ icon('east',15) }}</a>
+  <a href="shared.html">Shared addresses {{ icon('east',15) }}</a>
+  <a href="versions.html">Territorial versions {{ icon('east',15) }}</a>
+  <a href="authorities.html">Legislation in judgments {{ icon('east',15) }}</a>
+  <a href="pointers.html">Inside the Acts of 2025 {{ icon('east',15) }}</a>
+  <a href="graph.html">How the atlas works {{ icon('east',15) }}</a>
+</nav>
+<section id="trace" class="trail" hidden>
+  <h2>Follow a reference</h2>
+  <p>Choose two instruments to find a shortest chain of references in the sample. Each step leads to the passage where the next title or citation was found.</p>
+  <form class="inputs">
+    {% for id,label,value in [('from','Start with','ukpga/2000/36'),('to','Look for','ukpga/2015/15')] %}
+    <label>{{ label }}<select name="{{ id }}">{% for r in rows %}<option value="{{ r.id }}"{% if r.id==value %} selected{% endif %}>{{ r.title }}</option>{% endfor %}</select></label>
+    {% endfor %}
+    <label>Evidence to include<select name="mode">
+      <option value="core">XML titles and tags · {{ totals.core }}</option>
+      <option value="html">On the dated page · {{ totals.html }}</option>
+      <option value="markers">At the linked marker · {{ totals.markers }}</option>
+      <option value="unflagged">No start warning · {{ totals.unflagged }}</option>
+      <option value="exclude">Exclude prospective XML · {{ totals.exclude }}</option>
+      <option value="tags">Citation tags only · {{ totals.tags }}</option>
+      <option value="expanded">Include tables · {{ routes|length }}</option>
+    </select></label>
+  </form>
+  <p class="route-basis small"></p>
+  <div role="status" aria-atomic="true">
+    <p class="route-result"></p>
+    <ol class="chain"></ol>
+  </div>
+  <p class="small">A reference may be an amendment, an exception or a passing mention. Check the context at each step. <a href="earlier-text.html">Why the choice of text changes a route</a>.</p>
+  <a href="#trace" class="reset-link" data-permalink>Link to this route</a>
+  <script type="application/json" id="reference-map">{{ routes|tojson }}</script>
+</section>
+<section id="instruments">
+  <h2>Find an instrument</h2>
+  <p class="measure">Open an Act or instrument to search its headings and follow its references. The second filter compares the original files with a <a href="repeat.html">second request for the same date</a>. The statutory wording matched in every pair.</p>
+  {{ filters('acts','Title or identifier',options,'Try housing or ukpga/2000/36') }}
+  <div id="acts" class="collection">
+    {% for r in rows %}
+    <div data-item data-search="{{ r.id }} {{ r.title }} {{ r.group }}" data-field="{{ r.field }}" data-repeat="{{ r.repeat.kind }}">
+      {{ row(r.key+'.html',r.title,description=r.group+' · '+r.id,side=(r.provisions|num)+' addresses',heading='h3') }}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

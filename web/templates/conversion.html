@@ -1,0 +1,57 @@
+<figure class="filing conversion" id="conversion-exercise" data-branches="{{ data.steps|tojson|forceescape }}">
+  <figcaption>Which dates is your colleague using?</figcaption>
+  <p>Pick a rule from the twelve below and keep it to yourself. Answer each question as your colleague would. <strong>Yes</strong> means that the dates would allow conversion.</p>
+  <div class="film-interview" hidden>
+    <div class="film-focus" role="group" tabindex="-1" aria-labelledby="film-title" aria-describedby="film-progress">
+      <p id="film-progress"></p>
+      <h3 id="film-title"></h3>
+      {% for file in data.files %}
+      <dl id="film-file-{{ file.letter }}" data-film="{{ file.letter }}" hidden>
+        {% for key,label in data.events %}
+        <div><dt>{{ label }}</dt><dd><time datetime="{{ file.dates[key] }}">{{ file.dates[key]|date }}</time></dd></div>
+        {% endfor %}
+      </dl>
+      {% endfor %}
+      {% for rule in data.rules %}
+      <section class="film-answer" id="film-rule-{{ rule.id }}" data-rule="{{ rule.id }}" hidden>
+        <p>The ordinary <strong>{{ 'application' if rule.first=='Application' else 'grant' }}</strong> must be before 30 October 2024. The <strong>{{ {'Enquiry':'enquiry', 'Application':'complete application', 'Decision':'decision'}[rule.later] }}</strong> for conversion must be by <strong>{{ rule.last }} April 2025</strong>.</p>
+        <p>{% if rule.id==1 %}This is our reading of section 15(6). Both dates belong to applications.{% else %}Compare our reading. We use the two application dates and count through 29 April.{% endif %}</p>
+      </section>
+      {% endfor %}
+    </div>
+    <div class="film-actions">
+      <div data-film-vote>
+        <button type="button" class="button" data-reply="Y">Yes</button>
+        <button type="button" class="button" data-reply="N">No</button>
+      </div>
+      <button type="button" data-back>Go back</button>
+      <button type="button" data-clear>Start again</button>
+    </div>
+    <p class="film-record" hidden></p>
+  </div>
+  <details class="film-files" open>
+    <summary>Six files and all twelve checks</summary>
+    <p>The ordinary application is always 4 September 2024. Its grant is <strong>22 November 2024</strong> in A and <strong>16 October 2024</strong> in B to F.</p>
+    <table>
+      <caption>Dates for conversion in 2025</caption>
+      <thead><tr><th scope="col">File</th><th scope="col">First enquiry</th><th scope="col">Complete application</th><th scope="col">Decision</th></tr></thead>
+      <tbody>
+        {% for f in data.files %}
+        <tr><th scope="row">{{ f.letter }}</th>
+        {% for k in ['enquiry','application','decision'] %}
+        <td><time datetime="{{ f.dates[k] }}">{{ f.dates[k]|date|replace(' 2025','') }}</time></td>
+        {% endfor %}</tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <p>First check the ordinary certificate against 30 October 2024. Then compare the later event with the chosen April cut-off. Here are all the files each check would accept.</p>
+    <table>
+      <caption>Which files pass?</caption>
+      <thead><tr><th scope="col">Check</th><th scope="col">Ordinary date</th><th scope="col">Later event</th><th scope="col">Last day</th><th scope="col">Yes</th></tr></thead>
+      <tbody>{% for r in data.rules %}
+        <tr data-result="{{ r.id }}"><th scope="row">{{ r.id }}</th><td data-label="Ordinary date">{{ r.first }}</td><td data-label="Later event">{{ r.later }}</td><td data-label="Last day">{{ r.last }} Apr</td><td data-label="Yes">{{ r.passes }}</td></tr>
+      {% endfor %}</tbody>
+    </table>
+    <p>Check 1 follows the two applications. It accepts A, C and D. The others each change at least one part of the test.</p>
+  </details>
+</figure>

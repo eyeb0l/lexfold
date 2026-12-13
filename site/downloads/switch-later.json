@@ -1,0 +1,78 @@
+{
+  "as_at": "2026-12-01",
+  "calculations": {
+    "AP2": {
+      "base": 700000,
+      "capped": 1500000,
+      "eligible": 1500000,
+      "world": 2000000
+    },
+    "AP3": {
+      "with_AP1": {
+        "capped": 2400000,
+        "claimed_AP2": 900000,
+        "eligible": 2450000,
+        "unclaimed_AP2": 2400000,
+        "unclaimed_AP2_if_E_deducted": 1600000,
+        "world": 3000000
+      },
+      "without_AP1": {
+        "capped": 1550000,
+        "claimed_AP2": 50000,
+        "eligible": 1550000,
+        "unclaimed_AP2": 1550000,
+        "unclaimed_AP2_if_E_deducted": 750000,
+        "world": 2000000
+      }
+    },
+    "old_E": 800000
+  },
+  "costs": {
+    "AP1_global_European": [
+      1000000,
+      900000
+    ],
+    "AP2_global_UK": [
+      1000000,
+      600000
+    ],
+    "AP3_global_UK": [
+      1000000,
+      950000
+    ]
+  },
+  "legislation_and_reporting": {
+    "CTA 2009": {
+      "section-1179B-1": "fe547b360cf7d71955fec041d395dc12a7e7e99950cfa59c134012f575d8ec88",
+      "section-1179BB-3-a": "f27e27c2c909c1e41a5248dca279b377c8f8c12820be484e2e30fb0495c29101",
+      "section-1179C-1": "1e48f13bfee262efd970a8c18b4a6de01acbbc04dddfc6765b22acc1385fb217",
+      "section-1179C-5": "cdf92f23934a5f753289f69162f1ca0e75b9b65e5bec25cefcc41ad86a219db3",
+      "section-1179CA-1": "19011e88a9335a6f4c4c030030ebf7aaed96d410779a356d60d79254b7a7bf26",
+      "section-1179CA-2-a": "986b7865d2dff878b7635b1989f0b0cfa6e78a31d24fa7740c3c84a38ab05413",
+      "section-1179CB-2": "bbfa2e674def22794e2e0df9d5f822d97ac34f850ff69b6f52a63a6bf6072d43",
+      "section-1179CI-7": "a5bc3abe3c7e9c662164538a5e7998eb6a2932ab1be772b742afe8ad48e15f5a",
+      "section-1179CI-8": "178be571a199ccbef089970de99020618ba1952afc927a1f49589c9b428c7a58"
+    },
+    "FA 1998": {
+      "schedule-18-paragraph-83S-c": "ea750fdde25fff16025e3d70dd20a2738b6f93504361602775df7ba9a5e4be69",
+      "schedule-18-paragraph-83S-za": "28358131ecf6a9d967d5d1f8875e3ab35ce832b13100f18e86c447afbfb2872e",
+      "schedule-18-paragraph-83T-1": "0a50a8c17923dd21563fa0fbeb262edea9b6d55e6462bd0cccdb11426d8eb7bd",
+      "schedule-18-paragraph-83U": "bf672233d99d2c6948e00692292b5996e5406c9ecd64ef68a937406286fc8a31",
+      "schedule-18-paragraph-83WA-a": "7ee15b66bf63859d76aa7dfc816c532e9ed0b38b4b657e9dcfc1c61e39e873db"
+    },
+    "FA 2024": {
+      "schedule-2-paragraph-20-5": "d9574aa50f4fd24814794de33dda9e66a4304d14a0549fbabd47b9d3b4b9fdca",
+      "schedule-2-paragraph-21-1-a": "b1bd52d430f1a0094aea8c823737497bb559a02b97b1f4dee25e0f4a3b8d3e9b",
+      "schedule-2-paragraph-21-1-b": "1ef2edb7f20d32250575c722b6495ce09e35b4b160739cdd40f4be041f447abe",
+      "schedule-2-paragraph-21-2": "6b9453fa42278fcd889551111372ba1f21df4ef98087cc70fcefe059c77f83f1",
+      "schedule-2-paragraph-21-3": "e017a0af2e6751d147a974735cbfedddddef05f27f5ae24179966ea6966f3fce",
+      "schedule-2-paragraph-21-4": "dc5362fb6a3a5dde003f3c7ed25da3c7e0d9fc55be76d1129ba084d41fe65f1f",
+      "schedule-2-paragraph-24A-2": "f91c6a3406e6fd737ea57550d1020c001d7bf5dccf0a67d4a4a1c924f4864bf2"
+    },
+    "Reporting": {
+      "CREC081400 QE8": "8788ec2880a5ed446975b0c81656b162f5027f9820b6308a03eb5157930ab228",
+      "Table 1(i)(iv)": "a808b5519c101701194e58e3da59bb65343efd05cfa036ee3aa453d6b7e980e8"
+    }
+  },
+  "units": "GBP"
+}

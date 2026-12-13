@@ -1,0 +1,898 @@
+{
+  "manifest": "084bb65b2849900f500e53be119d3fcb6b9a44fd4034a4ac563e86ced94ba076",
+  "mentions": {
+    "dots": 16,
+    "heading": 18,
+    "insertion": 1
+  },
+  "pages": 64,
+  "provisions": {
+    "dots": 16,
+    "heading": 15,
+    "insertion": 1
+  },
+  "records": [
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2016-05-30",
+        "http": 404,
+        "match": "unavailable",
+        "record": "01.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/11/2016-05-30",
+        "warnings": []
+      },
+      "numbers": [
+        1048
+      ],
+      "on": {
+        "date": "2016-05-31",
+        "http": 200,
+        "insertion": true,
+        "match": "pin",
+        "record": "02.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/11/2016-05-31",
+        "warnings": []
+      },
+      "origin": "ukpga/1971/77/schedule/4A/paragraph/11",
+      "outcome": "insertion",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "1997-03-31",
+        "http": 200,
+        "match": "pin",
+        "record": "03.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/1/1997-03-31",
+        "warnings": []
+      },
+      "numbers": [
+        1739
+      ],
+      "on": {
+        "date": "1997-04-01",
+        "http": 200,
+        "match": "absent",
+        "record": "04.html",
+        "repeal_notes": [
+          "Sch. 17 Pt. I repealed (1.4.1997) by 1995 c. 25, s. 120(3), Sch. 24 (with ss. 7(6), 115, 117); S.I. 1996/2560, art. 2, Sch."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/1/1997-04-01",
+        "warnings": []
+      },
+      "origin": "ukpga/1972/70/schedule/17/paragraph/1",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "1997-03-31",
+        "http": 200,
+        "match": "pin",
+        "record": "05.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/15/1997-03-31",
+        "warnings": []
+      },
+      "numbers": [
+        1745
+      ],
+      "on": {
+        "date": "1997-04-01",
+        "http": 200,
+        "match": "absent",
+        "record": "06.html",
+        "repeal_notes": [
+          "Sch. 17 Pt. I repealed (1.4.1997) by 1995 c. 25, s. 120(3), Sch. 24 (with ss. 7(6), 115, 117); S.I. 1996/2560, art. 2, Sch."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/15/1997-04-01",
+        "warnings": []
+      },
+      "origin": "ukpga/1972/70/schedule/17/paragraph/15",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "1997-03-31",
+        "http": 200,
+        "match": "pin",
+        "record": "07.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/2/1997-03-31",
+        "warnings": []
+      },
+      "numbers": [
+        1740
+      ],
+      "on": {
+        "date": "1997-04-01",
+        "http": 200,
+        "match": "absent",
+        "record": "08.html",
+        "repeal_notes": [
+          "Sch. 17 Pt. I repealed (1.4.1997) by 1995 c. 25, s. 120(3), Sch. 24 (with ss. 7(6), 115, 117); S.I. 1996/2560, art. 2, Sch."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/2/1997-04-01",
+        "warnings": []
+      },
+      "origin": "ukpga/1972/70/schedule/17/paragraph/2",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "1997-03-31",
+        "http": 200,
+        "match": "pin",
+        "record": "09.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/20/1997-03-31",
+        "warnings": []
+      },
+      "numbers": [
+        1746
+      ],
+      "on": {
+        "date": "1997-04-01",
+        "http": 200,
+        "match": "absent",
+        "record": "10.html",
+        "repeal_notes": [
+          "Sch. 17 Pt. I repealed (1.4.1997) by 1995 c. 25, s. 120(3), Sch. 24 (with ss. 7(6), 115, 117); S.I. 1996/2560, art. 2, Sch."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/20/1997-04-01",
+        "warnings": []
+      },
+      "origin": "ukpga/1972/70/schedule/17/paragraph/20",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "1997-03-31",
+        "http": 200,
+        "match": "pin",
+        "record": "11.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/3/1997-03-31",
+        "warnings": []
+      },
+      "numbers": [
+        1741
+      ],
+      "on": {
+        "date": "1997-04-01",
+        "http": 200,
+        "match": "absent",
+        "record": "12.html",
+        "repeal_notes": [
+          "Sch. 17 Pt. I repealed (1.4.1997) by 1995 c. 25, s. 120(3), Sch. 24 (with ss. 7(6), 115, 117); S.I. 1996/2560, art. 2, Sch."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/3/1997-04-01",
+        "warnings": []
+      },
+      "origin": "ukpga/1972/70/schedule/17/paragraph/3",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "1997-03-31",
+        "http": 200,
+        "match": "pin",
+        "record": "13.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/3A/1997-03-31",
+        "warnings": []
+      },
+      "numbers": [
+        1742
+      ],
+      "on": {
+        "date": "1997-04-01",
+        "http": 200,
+        "match": "absent",
+        "record": "14.html",
+        "repeal_notes": [
+          "Sch. 17 Pt. I repealed (1.4.1997) by 1995 c. 25, s. 120(3), Sch. 24 (with ss. 7(6), 115, 117); S.I. 1996/2560, art. 2, Sch."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/3A/1997-04-01",
+        "warnings": []
+      },
+      "origin": "ukpga/1972/70/schedule/17/paragraph/3A",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "1997-03-31",
+        "http": 200,
+        "match": "pin",
+        "record": "15.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/6/1997-03-31",
+        "warnings": []
+      },
+      "numbers": [
+        1743
+      ],
+      "on": {
+        "date": "1997-04-01",
+        "http": 200,
+        "match": "absent",
+        "record": "16.html",
+        "repeal_notes": [
+          "Sch. 17 Pt. I repealed (1.4.1997) by 1995 c. 25, s. 120(3), Sch. 24 (with ss. 7(6), 115, 117); S.I. 1996/2560, art. 2, Sch."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/6/1997-04-01",
+        "warnings": []
+      },
+      "origin": "ukpga/1972/70/schedule/17/paragraph/6",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "1997-03-31",
+        "http": 200,
+        "match": "pin",
+        "record": "17.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/7/1997-03-31",
+        "warnings": []
+      },
+      "numbers": [
+        1744
+      ],
+      "on": {
+        "date": "1997-04-01",
+        "http": 200,
+        "match": "absent",
+        "record": "18.html",
+        "repeal_notes": [
+          "Sch. 17 Pt. I repealed (1.4.1997) by 1995 c. 25, s. 120(3), Sch. 24 (with ss. 7(6), 115, 117); S.I. 1996/2560, art. 2, Sch."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/7/1997-04-01",
+        "warnings": []
+      },
+      "origin": "ukpga/1972/70/schedule/17/paragraph/7",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "1998-11-18",
+        "http": 200,
+        "match": "pin",
+        "record": "19.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/10/1998-11-18",
+        "warnings": []
+      },
+      "numbers": [
+        1724
+      ],
+      "on": {
+        "date": "1998-11-19",
+        "http": 200,
+        "match": "absent",
+        "record": "20.html",
+        "repeal_notes": [
+          "Sch. 12 repealed (19.11.1998) by 1998 c. 43, s. 1(1), Sch. 1 Pt. I Group 2"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/10/1998-11-19",
+        "warnings": []
+      },
+      "origin": "ukpga/1984/27/schedule/12/paragraph/10",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "1998-11-18",
+        "http": 200,
+        "match": "pin",
+        "record": "21.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/12/1998-11-18",
+        "warnings": []
+      },
+      "numbers": [
+        1725
+      ],
+      "on": {
+        "date": "1998-11-19",
+        "http": 200,
+        "match": "absent",
+        "record": "22.html",
+        "repeal_notes": [
+          "Sch. 12 repealed (19.11.1998) by 1998 c. 43, s. 1(1), Sch. 1 Pt. I Group 2"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/12/1998-11-19",
+        "warnings": []
+      },
+      "origin": "ukpga/1984/27/schedule/12/paragraph/12",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "1998-11-18",
+        "http": 200,
+        "match": "pin",
+        "record": "23.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/2/1998-11-18",
+        "warnings": []
+      },
+      "numbers": [
+        1723
+      ],
+      "on": {
+        "date": "1998-11-19",
+        "http": 200,
+        "match": "absent",
+        "record": "24.html",
+        "repeal_notes": [
+          "Sch. 12 repealed (19.11.1998) by 1998 c. 43, s. 1(1), Sch. 1 Pt. I Group 2"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/2/1998-11-19",
+        "warnings": []
+      },
+      "origin": "ukpga/1984/27/schedule/12/paragraph/2",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "1998-10-31",
+        "http": 200,
+        "match": "pin",
+        "record": "25.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/5/paragraph/10/1998-10-31",
+        "warnings": []
+      },
+      "numbers": [
+        1265
+      ],
+      "on": {
+        "date": "1998-11-01",
+        "http": 200,
+        "match": "absent",
+        "record": "26.html",
+        "repeal_notes": [
+          "Sch. 5 repealed (1.11.1998) by 1998 c. 38, ss. 140, 152, Sch. 16 para. 73, Sch. 18 Pt. VI (with ss. 137(1), 139(2), 141(1), 143(2)); S.I. 1998/2244, art. 5"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/5/paragraph/10/1998-11-01",
+        "warnings": []
+      },
+      "origin": "ukpga/1988/50/schedule/5/paragraph/10",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "2006-09-30",
+        "http": 200,
+        "match": "pin",
+        "record": "27.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/43/schedule/10/paragraph/15/2006-09-30",
+        "warnings": []
+      },
+      "numbers": [
+        1306
+      ],
+      "on": {
+        "date": "2006-10-01",
+        "http": 200,
+        "match": "absent",
+        "record": "28.html",
+        "repeal_notes": [
+          "Sch. 10 repealed (1.10.2006) by Natural Environment and Rural Communities Act 2006 (c. 16), ss. 105, 107, Sch. 11 para. 127, Sch. 12; S.I. 2006/2541, art. 2"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1990/43/schedule/10/paragraph/15/2006-10-01",
+        "warnings": []
+      },
+      "origin": "ukpga/1990/43/schedule/10/paragraph/15",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "2004-09-27",
+        "http": 200,
+        "match": "pin",
+        "record": "29.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/16/2004-09-27",
+        "warnings": []
+      },
+      "numbers": [
+        1178
+      ],
+      "on": {
+        "date": "2004-09-28",
+        "http": 200,
+        "match": "absent",
+        "record": "30.html",
+        "repeal_notes": [
+          "Pt. 2 (ss. 10-54A) repealed (6.8.2004 for certain purposes, 28.9.2004 for. E and 15.10.2005 for W.) by Planning and Compulsory Purchase Act 2004 (c. 5), ss. 120, 121, Sch. 9 (with s. 111); S.I. 2004/2097, art. 2, S.I. 2004/2202, {art. 2(k)}, Sch. 1 Pt. 1 (subject to transitional provisions and savings in art. 4, Sch. 2); S.I. 2005/2847, art. 2(g), Sch. 1 (subject to transitional provisions and savings in art. 3, Sch. 2); and ss. 12(3A), 31(3), 36(3) modified (1.4.2010) by S.I. 2010/490, reg. 39(2)"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/16/2004-09-28",
+        "warnings": []
+      },
+      "origin": "ukpga/1990/8/section/16",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "2004-09-27",
+        "http": 200,
+        "match": "pin",
+        "record": "31.html",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/42/2004-09-27",
+        "warnings": []
+      },
+      "numbers": [
+        1179
+      ],
+      "on": {
+        "date": "2004-09-28",
+        "http": 200,
+        "match": "absent",
+        "record": "32.html",
+        "repeal_notes": [
+          "Pt. 2 (ss. 10-54A) repealed (6.8.2004 for certain purposes, 28.9.2004 for. E and 15.10.2005 for W.) by Planning and Compulsory Purchase Act 2004 (c. 5), ss. 120, 121, Sch. 9 (with s. 111); S.I. 2004/2097, art. 2, S.I. 2004/2202, {art. 2(k)}, Sch. 1 Pt. 1 (subject to transitional provisions and savings in art. 4, Sch. 2); S.I. 2005/2847, art. 2(g), Sch. 1 (subject to transitional provisions and savings in art. 3, Sch. 2); and ss. 12(3A), 31(3), 36(3) modified (1.4.2010) by S.I. 2010/490, reg. 39(2)"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/42/2004-09-28",
+        "warnings": []
+      },
+      "origin": "ukpga/1990/8/section/42",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "absent",
+      "before": {
+        "date": "2008-07-13",
+        "http": 200,
+        "match": "pin",
+        "record": "33.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2003/44/schedule/17/paragraph/53/2008-07-13",
+        "warnings": []
+      },
+      "numbers": [
+        1649
+      ],
+      "on": {
+        "date": "2008-07-14",
+        "http": 200,
+        "match": "absent",
+        "record": "34.html",
+        "repeal_notes": [
+          "Sch. 17 repealed (14.7.2008) by Criminal Justice and Immigration Act 2008 (c. 4), ss. 17(5), 149, 153, Sch. 28 Pt. 2; S.I. 2008/1586, art. 2(1), Sch. 1 paras. 8, 50(2)(c) (subject to art. 2(3), Sch. 2)"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2003/44/schedule/17/paragraph/53/2008-07-14",
+        "warnings": []
+      },
+      "origin": "ukpga/2003/44/schedule/17/paragraph/53",
+      "outcome": "dots",
+      "type": "end"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2026-07-05",
+        "http": 200,
+        "match": "pin",
+        "record": "35.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/29/schedule/2/paragraph/50/2026-07-05",
+        "warnings": [
+          "Valid from 06/07/2026"
+        ]
+      },
+      "numbers": [
+        386,
+        387
+      ],
+      "on": {
+        "date": "2026-07-06",
+        "http": 200,
+        "match": "pin",
+        "record": "36.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/29/schedule/2/paragraph/50/2026-07-06",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/29/schedule/2/paragraph/50",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "37.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/11/paragraph/5/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1375
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "38.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/11/paragraph/5/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/schedule/11/paragraph/5",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "39.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/2/paragraph/16/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1365
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "40.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/2/paragraph/16/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/schedule/2/paragraph/16",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "41.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/2/paragraph/18/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1366,
+        1367
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "42.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/2/paragraph/18/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/schedule/2/paragraph/18",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "43.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/13/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1368
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "44.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/13/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/schedule/6/paragraph/13",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "45.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/16/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1369
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "46.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/16/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/schedule/6/paragraph/16",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "47.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/30/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1370
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "48.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/30/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/schedule/6/paragraph/30",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "49.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/32/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1371
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "50.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/32/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/schedule/6/paragraph/32",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "51.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/45/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1372
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "52.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/45/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/schedule/6/paragraph/45",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "53.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/7/paragraph/10/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1373,
+        1374
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "54.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/7/paragraph/10/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/schedule/7/paragraph/10",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "55.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/119/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1361
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "56.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/119/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/section/119",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "57.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/22/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1356
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "58.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/22/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/section/22",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "59.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/36/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1357
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "60.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/36/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/section/36",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "61.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/46/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1358
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "62.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/46/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/section/46",
+      "outcome": "heading",
+      "type": "start"
+    },
+    {
+      "baseline": "pin",
+      "before": {
+        "date": "2025-02-23",
+        "http": 200,
+        "match": "pin",
+        "record": "63.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/99/2025-02-23",
+        "warnings": [
+          "Valid from 24/02/2025"
+        ]
+      },
+      "numbers": [
+        1359
+      ],
+      "on": {
+        "date": "2025-02-24",
+        "http": 200,
+        "match": "pin",
+        "record": "64.html",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/99/2025-02-24",
+        "warnings": []
+      },
+      "origin": "ukpga/2023/54/section/99",
+      "outcome": "heading",
+      "type": "start"
+    }
+  ]
+}

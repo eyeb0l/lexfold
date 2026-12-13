@@ -1,0 +1,7 @@
+# What an internally consistent dictionary would discard
+
+13 December 2026. The first checks yielded three inconsistent report keys and five inconsistent neutral-citation-and-series keys. Their sets of occurrences appeared disjoint. Treat these as eight candidates for a follow-up on the costs of imposing a one-to-one rule. The question concerns the printed fields as observed. An omitted reference is not necessarily wrong.
+
+For the 1,490 complete rows, consider two deterministic lookups. One takes a full report reference and returns one full neutral citation. The other takes a neutral citation and one series and returns one full report reference. Retain a row only if both outputs agree. Treat repeated printed rows as separate occurrences. How many could be retained at most, and which observations would every maximum necessarily omit? Count the distinct smallest deletion sets. Compare folding series abbreviations or omitting one edition. A different law report or a reference to an additional stage of proceedings can be good evidence. Do not use internal agreement as a legal test of which rows to delete.
+
+Seek a lower bound from disjoint pairs of incompatible observations. Verify that omissions attaining the bound really leave a deterministic table in both directions. Show why these checks cover every smallest set. Make the relation between the general proof and the observed rows independently testable.

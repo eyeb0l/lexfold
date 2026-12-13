@@ -1,0 +1,232 @@
+{
+  "examples": [
+    {
+      "position": "a",
+      "heading_id": "section-114-2-a",
+      "marker": "F2",
+      "reference_id": "reference-key-82700264fa1d44a7fa4a7db58a342211",
+      "note_id": "commentary-key-82700264fa1d44a7fa4a7db58a342211",
+      "host": {
+        "label": "s. 114(2)(a)",
+        "title": "Go to s. 114(2)(a)",
+        "href": "/id/ukpga/2003/1/section/114/2/a"
+      },
+      "instruction": {
+        "label": "Sch. 2 para. 19(a)",
+        "title": "Go to Finance Act 2017 Sch. 2 para. 19(a)",
+        "href": "/id/ukpga/2017/10/schedule/2/paragraph/19/a"
+      },
+      "written": "aa",
+      "paths": "aa",
+      "amendment_id": "schedule-2-paragraph-19-a",
+      "named_host": "a",
+      "replacement": "an amount in respect of",
+      "linked_host": "a"
+    },
+    {
+      "position": "b",
+      "heading_id": "section-114-2-b",
+      "marker": "F3",
+      "reference_id": "reference-key-58e287d605b9708e24a8870d86e51642",
+      "note_id": "commentary-key-58e287d605b9708e24a8870d86e51642",
+      "host": {
+        "label": "s. 114(2)(b)",
+        "title": "Go to s. 114(2)(b)",
+        "href": "/id/ukpga/2003/1/section/114/2/c"
+      },
+      "instruction": {
+        "label": "Sch. 2 para. 19(b)",
+        "title": "Go to Finance Act 2017 Sch. 2 para. 19(b)",
+        "href": "/id/ukpga/2017/10/schedule/2/paragraph/19/c"
+      },
+      "written": "bb",
+      "paths": "cc",
+      "amendment_id": "schedule-2-paragraph-19-b",
+      "named_host": "b",
+      "replacement": "an amount in respect of",
+      "linked_host": "c"
+    },
+    {
+      "position": "c",
+      "heading_id": "section-114-2-c",
+      "marker": "F6",
+      "reference_id": "reference-key-01f3b8fee1a93e2e715d0c3282d45696",
+      "note_id": "commentary-key-01f3b8fee1a93e2e715d0c3282d45696",
+      "host": {
+        "label": "s. 114(2)(c)",
+        "title": "Go to s. 114(2)(c)",
+        "href": "/id/ukpga/2003/1/section/114/2/b"
+      },
+      "instruction": {
+        "label": "Sch. 2 para. 19(c)",
+        "title": "Go to Finance Act 2017 Sch. 2 para. 19(c)",
+        "href": "/id/ukpga/2017/10/schedule/2/paragraph/19/b"
+      },
+      "written": "cc",
+      "paths": "bb",
+      "amendment_id": "schedule-2-paragraph-19-c",
+      "named_host": "c",
+      "replacement": "an amount in respect of",
+      "linked_host": "b"
+    },
+    {
+      "position": "d",
+      "heading_id": "section-114-d",
+      "marker": "F8",
+      "reference_id": "reference-key-80e2a7df6b494de251c9d5539bc706a2",
+      "note_id": "commentary-key-80e2a7df6b494de251c9d5539bc706a2",
+      "host": {
+        "label": "s. 114(2)(d)",
+        "title": "Go to s. 114(2)(d)",
+        "href": "/id/ukpga/2003/1/section/114/2/d"
+      },
+      "instruction": {
+        "label": "Sch. 2 para. 19(d)",
+        "title": "Go to Finance Act 2017 Sch. 2 para. 19(d)",
+        "href": "/id/ukpga/2017/10/schedule/2/paragraph/19/d"
+      },
+      "written": "dd",
+      "paths": "dd",
+      "amendment_id": "schedule-2-paragraph-19-d",
+      "named_host": "d",
+      "replacement": "an amount in respect of",
+      "linked_host": "d"
+    }
+  ],
+  "grid": {
+    "comparisons": 71680,
+    "assignments": 65536,
+    "separate_inventories": 576,
+    "row_agreement": 256,
+    "paired_inventory": 24,
+    "aligned_among_complete": {
+      "0": 9,
+      "1": 8,
+      "2": 6,
+      "3": 0,
+      "4": 1
+    },
+    "common_permutations": 24,
+    "property_masks": 16,
+    "check_masks": 16,
+    "screens": 6144,
+    "masks_by_surviving_tables": {
+      "1": 128,
+      "2": 96,
+      "4": 6,
+      "6": 24,
+      "24": 2
+    }
+  },
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "name": "Lexfold.Destinations.inventory_iff",
+        "file": "Destinations.lean",
+        "line": 25,
+        "meaning": "Every expected pair occurs exactly once and no other pair occurs precisely when both destinations follow the same permutation of the named rows."
+      },
+      {
+        "name": "Lexfold.Destinations.endpoint_checks",
+        "file": "Destinations.lean",
+        "line": 54,
+        "meaning": "With the complete paired inventory, checking the host against its own row certifies both destinations. Checking the instruction also suffices if distinct hosts require distinct instructions."
+      },
+      {
+        "name": "Lexfold.Destinations.report_iff",
+        "file": "Destinations.lean",
+        "line": 77,
+        "meaning": "The recorded observations equal those of the expected table exactly when the paired inventory, property comparisons and named checks all pass."
+      },
+      {
+        "name": "Lexfold.Destinations.possible_pair",
+        "file": "Destinations.lean",
+        "line": 129,
+        "meaning": "A checked row can carry only its own pair. An unchecked row can carry exactly the pairs of unchecked rows with the same property, including itself."
+      },
+      {
+        "name": "Lexfold.Destinations.answer_iff",
+        "file": "Destinations.lean",
+        "line": 147,
+        "meaning": "A question at a named row has the expected answer on every passing table exactly when it gives the same answer on all the remaining candidates there."
+      },
+      {
+        "name": "Lexfold.Destinations.identified_iff",
+        "file": "Destinations.lean",
+        "line": 163,
+        "meaning": "The checks determine the entire expected table exactly when each property value leaves at most one unchecked row."
+      },
+      {
+        "name": "Lexfold.Destinations.no_decoder",
+        "file": "Destinations.lean",
+        "line": 179,
+        "meaning": "If a question distinguishes two unchecked rows with a common property, every predictor using only the recorded observations gives a wrong answer at the first row on some passing table."
+      },
+      {
+        "name": "Lexfold.Destinations.recorded_rows",
+        "file": "Destinations.lean",
+        "line": 230,
+        "meaning": "The four rows encode F2, F3, F6 and F8 with both written citations and both supplied path endings."
+      },
+      {
+        "name": "Lexfold.Destinations.written_route",
+        "file": "Destinations.lean",
+        "line": 236,
+        "meaning": "Each of the four instructions names the identically lettered host and gives the same replacement words. The written citations agree with the row and its instruction."
+      },
+      {
+        "name": "Lexfold.Destinations.exchanged",
+        "file": "Destinations.lean",
+        "line": 241,
+        "meaning": "Each supplied instruction names the host encoded in its companion path. Both paths differ from their written rows exactly at (b) and (c)."
+      },
+      {
+        "name": "Lexfold.Destinations.missed_iff",
+        "file": "Destinations.lean",
+        "line": 249,
+        "meaning": "With replacement wording as the property, the supplied and written tables give the same report exactly when neither (b) nor (c) is checked individually."
+      },
+      {
+        "name": "Lexfold.Destinations.middle_question",
+        "file": "Destinations.lean",
+        "line": 273,
+        "meaning": "After checking (a) and (d), a question at (b) has the same answer on every table with the expected report exactly when it gives the same answer on the two middle pairs."
+      }
+    ],
+    "controls": {
+      "premise": "A redundant restriction on the question leaves a provable result. Its independent statement rejects the restriction.",
+      "paths": "Copying written citations into the path fields conceals the exchange and changes exactly the two middle trace rows.",
+      "instruction": "An instruction shared by two hosts can match even with the wrong host destination.",
+      "duplicate": "Agreement between the destinations alone lets a duplicate pass even after three successful named checks.",
+      "property": "If every position has a different checked property, the table can be determined without any individual checks."
+    },
+    "trace_sha256": "07742a3810f9a1e18aac1140e5038feac8fb8b9d1dfab1d2dfc518e63fc37567",
+    "inputs": {
+      "Destinations.lean": "ae730662b79178055c91cdf5611a4e6ff6a7baf37a1bf41cbff77d0ac5785d42",
+      "Statements.lean": "ba1a8e4f91e43154ccbf35b7837b8712138b458b49438a5c14b42d1484191fe4",
+      "Trace.lean": "4595a60075bd7130262f22ab2832f7f0f0acc0746b2d8d936f26c4914f9387f8",
+      "descriptions.json": "914f7fba354cfb4f27477c1e1b6b10419d2ef3fda8b54cec2953e4fd65ff5f5e",
+      "arrows.py": "a6a8417319e20ab26b6d72198f0b536e778dc25ae2e5c7301d0caf63b1bc0e4a",
+      "verify.py": "524bed4b250833bbe1a6f3eee556ab809d7a7962e625f836aba3098ed54f9d0f",
+      "test_destinations.py": "eaa4d93461c1ae08971ed4b99c60d0c42d6159d4d71ddf75d7f138ec80b5e678",
+      "../../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92",
+      "../evidence/4.html.gz": "005e62e3cbe91afaa47a4db30e2977668207dd5042e8a7ca3e97abb738c5d550",
+      "../evidence/15.html.gz": "d8f6b3b6f2e140c240d22b995a7f882332decfdef2bd3c97494675aa50deb3f8"
+    }
+  }
+}

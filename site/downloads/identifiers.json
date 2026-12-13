@@ -1,0 +1,4917 @@
+{
+  "article_links": {
+    "1179DP": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DP/2025-01-01#section-1179DP",
+    "1179EA": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179EA/2025-01-01#section-1179EA-1",
+    "1179FI": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FI/2025-01-01#section-1179FI",
+    "1179FR": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179FR/2025-01-01#section-1179FR"
+  },
+  "census": {
+    "addressed": {
+      "affected": 9,
+      "instruments": 21,
+      "links": 3489,
+      "no_id": 36,
+      "no_id_values": 29,
+      "one": 3453,
+      "outside_counts": {
+        "0": 6,
+        "1": 4,
+        "17": 1,
+        "2": 4,
+        "21": 1,
+        "25": 2,
+        "28": 2,
+        "29": 1,
+        "32": 3,
+        "33": 2,
+        "40": 2,
+        "5": 2,
+        "7": 4,
+        "8": 2
+      },
+      "several": 0,
+      "unique_elsewhere": 4,
+      "unique_elsewhere_no_uri": 0,
+      "unlabelled": 2,
+      "values": 1979
+    },
+    "bare": {
+      "affected": 21,
+      "instruments": 25,
+      "links": 4946,
+      "no_id": 1571,
+      "no_id_values": 911,
+      "one": 3375,
+      "outside_counts": {
+        "0": 1041,
+        "1": 191,
+        "2": 181,
+        "3": 110,
+        "4": 44,
+        "5": 4
+      },
+      "several": 0,
+      "unique_elsewhere": 191,
+      "unique_elsewhere_no_uri": 191,
+      "unlabelled": 6,
+      "values": 2324
+    },
+    "frame": 61,
+    "instruments": {
+      "anaw/2016/1": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "anaw/2016/3": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "anaw/2019/4": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "asp/2002/13": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "asp/2003/1": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "asp/2016/1": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 1,
+        "no_id": 1,
+        "no_id_values": 1,
+        "one": 0,
+        "outside_counts": {
+          "0": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 1
+      },
+      "asp/2016/19": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "nia/2011/25": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "nia/2014/8": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "nia/2022/20": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "nisi/1995/2994": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "nisi/1996/1919": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ssi/2004/520": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ssi/2015/446": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/1965/22": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/1971/77": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 82,
+        "no_id": 74,
+        "no_id_values": 47,
+        "one": 8,
+        "outside_counts": {
+          "0": 24,
+          "1": 30,
+          "2": 15,
+          "3": 5
+        },
+        "several": 0,
+        "unique_elsewhere": 30,
+        "unique_elsewhere_no_uri": 30,
+        "unlabelled": 0,
+        "values": 52
+      },
+      "ukpga/1972/70": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 8,
+        "no_id": 4,
+        "no_id_values": 4,
+        "one": 4,
+        "outside_counts": {
+          "0": 1,
+          "1": 1,
+          "40": 1,
+          "5": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 1,
+        "unique_elsewhere_no_uri": 1,
+        "unlabelled": 0,
+        "values": 8
+      },
+      "ukpga/1978/30": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/1981/61": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 1,
+        "no_id": 1,
+        "no_id_values": 1,
+        "one": 0,
+        "outside_counts": {
+          "0": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 1
+      },
+      "ukpga/1983/54": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/1984/27": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/1985/70": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 70,
+        "no_id": 49,
+        "no_id_values": 23,
+        "one": 21,
+        "outside_counts": {
+          "1": 2,
+          "17": 1,
+          "2": 13,
+          "21": 1,
+          "25": 2,
+          "29": 1,
+          "3": 15,
+          "32": 3,
+          "33": 2,
+          "4": 8,
+          "40": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 2,
+        "unique_elsewhere_no_uri": 2,
+        "unlabelled": 0,
+        "values": 31
+      },
+      "ukpga/1988/50": {
+        "affected": 0,
+        "instruments": 1,
+        "links": 4,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 4,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 2
+      },
+      "ukpga/1988/52": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 1,
+        "no_id": 1,
+        "no_id_values": 1,
+        "one": 0,
+        "outside_counts": {
+          "0": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 1,
+        "values": 1
+      },
+      "ukpga/1990/43": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 40,
+        "no_id": 23,
+        "no_id_values": 22,
+        "one": 17,
+        "outside_counts": {
+          "1": 1,
+          "2": 3,
+          "3": 12,
+          "4": 5,
+          "5": 2
+        },
+        "several": 0,
+        "unique_elsewhere": 1,
+        "unique_elsewhere_no_uri": 1,
+        "unlabelled": 0,
+        "values": 29
+      },
+      "ukpga/1990/8": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 192,
+        "no_id": 192,
+        "no_id_values": 107,
+        "one": 0,
+        "outside_counts": {
+          "0": 164,
+          "1": 21,
+          "2": 7
+        },
+        "several": 0,
+        "unique_elsewhere": 21,
+        "unique_elsewhere_no_uri": 21,
+        "unlabelled": 0,
+        "values": 107
+      },
+      "ukpga/1992/4": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/1996/18": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 83,
+        "no_id": 47,
+        "no_id_values": 29,
+        "one": 36,
+        "outside_counts": {
+          "0": 43,
+          "1": 4
+        },
+        "several": 0,
+        "unique_elsewhere": 4,
+        "unique_elsewhere_no_uri": 4,
+        "unlabelled": 0,
+        "values": 41
+      },
+      "ukpga/1997/12": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/1997/8": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/2000/36": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/2000/8": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 433,
+        "no_id": 265,
+        "no_id_values": 166,
+        "one": 168,
+        "outside_counts": {
+          "1": 56,
+          "2": 118,
+          "3": 63,
+          "4": 24,
+          "5": 2,
+          "7": 2
+        },
+        "several": 0,
+        "unique_elsewhere": 56,
+        "unique_elsewhere_no_uri": 56,
+        "unlabelled": 2,
+        "values": 206
+      },
+      "ukpga/2002/40": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 139,
+        "no_id": 134,
+        "no_id_values": 81,
+        "one": 5,
+        "outside_counts": {
+          "0": 129,
+          "1": 2,
+          "2": 1,
+          "8": 2
+        },
+        "several": 0,
+        "unique_elsewhere": 2,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 84
+      },
+      "ukpga/2002/41": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 38,
+        "no_id": 32,
+        "no_id_values": 15,
+        "one": 6,
+        "outside_counts": {
+          "0": 31,
+          "1": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 1,
+        "unique_elsewhere_no_uri": 1,
+        "unlabelled": 0,
+        "values": 19
+      },
+      "ukpga/2003/1": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 51,
+        "no_id": 50,
+        "no_id_values": 36,
+        "one": 1,
+        "outside_counts": {
+          "0": 40,
+          "1": 3,
+          "2": 4,
+          "28": 2,
+          "3": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 3,
+        "unique_elsewhere_no_uri": 3,
+        "unlabelled": 0,
+        "values": 37
+      },
+      "ukpga/2003/44": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 46,
+        "no_id": 39,
+        "no_id_values": 29,
+        "one": 7,
+        "outside_counts": {
+          "0": 6,
+          "1": 27,
+          "2": 5,
+          "3": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 27,
+        "unique_elsewhere_no_uri": 27,
+        "unlabelled": 0,
+        "values": 32
+      },
+      "ukpga/2006/46": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 54,
+        "no_id": 30,
+        "no_id_values": 26,
+        "one": 24,
+        "outside_counts": {
+          "1": 18,
+          "2": 6,
+          "3": 2,
+          "4": 2,
+          "7": 2
+        },
+        "several": 0,
+        "unique_elsewhere": 18,
+        "unique_elsewhere_no_uri": 18,
+        "unlabelled": 0,
+        "values": 37
+      },
+      "ukpga/2007/15": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 1,
+        "no_id": 1,
+        "no_id_values": 1,
+        "one": 0,
+        "outside_counts": {
+          "2": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 1
+      },
+      "ukpga/2007/3": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/2009/4": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 613,
+        "no_id": 611,
+        "no_id_values": 312,
+        "one": 2,
+        "outside_counts": {
+          "0": 595,
+          "1": 16
+        },
+        "several": 0,
+        "unique_elsewhere": 16,
+        "unique_elsewhere_no_uri": 16,
+        "unlabelled": 0,
+        "values": 314
+      },
+      "ukpga/2010/15": {
+        "affected": 0,
+        "instruments": 1,
+        "links": 1,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 1,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 1
+      },
+      "ukpga/2012/21": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 15,
+        "no_id": 15,
+        "no_id_values": 11,
+        "one": 0,
+        "outside_counts": {
+          "1": 8,
+          "2": 2,
+          "3": 3,
+          "4": 2
+        },
+        "several": 0,
+        "unique_elsewhere": 8,
+        "unique_elsewhere_no_uri": 6,
+        "unlabelled": 0,
+        "values": 11
+      },
+      "ukpga/2012/5": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/2013/2": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/2015/15": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/2018/12": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/2020/17": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 35,
+        "no_id": 14,
+        "no_id_values": 11,
+        "one": 21,
+        "outside_counts": {
+          "0": 6,
+          "1": 1,
+          "2": 6,
+          "3": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 1,
+        "unique_elsewhere_no_uri": 1,
+        "unlabelled": 0,
+        "values": 24
+      },
+      "ukpga/2020/9": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "ukpga/2021/30": {
+        "affected": 0,
+        "instruments": 1,
+        "links": 1120,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 1120,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 661
+      },
+      "ukpga/2022/20": {
+        "affected": 0,
+        "instruments": 1,
+        "links": 67,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 67,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 42
+      },
+      "ukpga/2023/29": {
+        "affected": 0,
+        "instruments": 1,
+        "links": 1352,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 1352,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 3,
+        "values": 662
+      },
+      "ukpga/2023/50": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 1425,
+        "no_id": 4,
+        "no_id_values": 2,
+        "one": 1421,
+        "outside_counts": {
+          "0": 4
+        },
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 718
+      },
+      "ukpga/2023/54": {
+        "affected": 0,
+        "instruments": 1,
+        "links": 373,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 373,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 2,
+        "values": 275
+      },
+      "ukpga/2023/56": {
+        "affected": 0,
+        "instruments": 1,
+        "links": 2170,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 2170,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 891
+      },
+      "uksi/1998/1833": {
+        "affected": 1,
+        "instruments": 1,
+        "links": 20,
+        "no_id": 20,
+        "no_id_values": 15,
+        "one": 0,
+        "outside_counts": {
+          "0": 1,
+          "1": 4,
+          "2": 4,
+          "3": 7,
+          "4": 3,
+          "5": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 4,
+        "unique_elsewhere_no_uri": 4,
+        "unlabelled": 0,
+        "values": 15
+      },
+      "uksi/1998/3132": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "uksi/2002/253": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "uksi/2004/3391": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "uksi/2013/3134": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "uksi/2013/376": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      },
+      "uksi/2015/102": {
+        "affected": 0,
+        "instruments": 0,
+        "links": 0,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 0,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 0
+      }
+    },
+    "scopes": {
+      "BlockAmendment": {
+        "affected": 0,
+        "instruments": 5,
+        "links": 2914,
+        "no_id": 0,
+        "no_id_values": 0,
+        "one": 2914,
+        "outside_counts": {},
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 3,
+        "values": 1314
+      },
+      "baseline": {
+        "affected": 21,
+        "instruments": 27,
+        "links": 5335,
+        "no_id": 1498,
+        "no_id_values": 910,
+        "one": 3837,
+        "outside_counts": {
+          "0": 946,
+          "1": 195,
+          "17": 1,
+          "2": 185,
+          "21": 1,
+          "25": 2,
+          "28": 2,
+          "29": 1,
+          "3": 105,
+          "32": 3,
+          "33": 2,
+          "4": 42,
+          "40": 2,
+          "5": 6,
+          "7": 4,
+          "8": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 195,
+        "unique_elsewhere_no_uri": 191,
+        "unlabelled": 5,
+        "values": 3049
+      },
+      "foreign-markup": {
+        "affected": 2,
+        "instruments": 5,
+        "links": 126,
+        "no_id": 90,
+        "no_id_values": 49,
+        "one": 36,
+        "outside_counts": {
+          "0": 84,
+          "3": 5,
+          "4": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 74
+      },
+      "outside-P1": {
+        "affected": 4,
+        "instruments": 13,
+        "links": 60,
+        "no_id": 19,
+        "no_id_values": 10,
+        "one": 41,
+        "outside_counts": {
+          "0": 17,
+          "4": 1,
+          "8": 1
+        },
+        "several": 0,
+        "unique_elsewhere": 0,
+        "unique_elsewhere_no_uri": 0,
+        "unlabelled": 0,
+        "values": 46
+      }
+    },
+    "total": {
+      "affected": 21,
+      "instruments": 28,
+      "links": 8435,
+      "no_id": 1607,
+      "no_id_values": 940,
+      "one": 6828,
+      "outside_counts": {
+        "0": 1047,
+        "1": 195,
+        "17": 1,
+        "2": 185,
+        "21": 1,
+        "25": 2,
+        "28": 2,
+        "29": 1,
+        "3": 110,
+        "32": 3,
+        "33": 2,
+        "4": 44,
+        "40": 2,
+        "5": 6,
+        "7": 4,
+        "8": 2
+      },
+      "several": 0,
+      "unique_elsewhere": 195,
+      "unique_elsewhere_no_uri": 191,
+      "unlabelled": 8,
+      "values": 4303
+    },
+    "unique_tests": {
+      "count": 191,
+      "readings": [
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/1996/18",
+          "label": "16G",
+          "ordinal": 5,
+          "quotations": 0,
+          "ref": "p00024",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-29"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/1996/18",
+          "label": "114A",
+          "ordinal": 1,
+          "quotations": 0,
+          "ref": "p00035",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1972/70",
+          "unit": "section-80"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2010/15",
+          "label": "(b)",
+          "ordinal": 18,
+          "quotations": 0,
+          "ref": "p00029",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1996/18",
+          "unit": "section-27F"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2010/15",
+          "label": "(b)",
+          "ordinal": 19,
+          "quotations": 0,
+          "ref": "p00029",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1996/18",
+          "unit": "section-27F"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2010/15",
+          "label": "(7)",
+          "ordinal": 20,
+          "quotations": 0,
+          "ref": "p00030",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1996/18",
+          "unit": "section-27F"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2010/15",
+          "label": "(3)",
+          "ordinal": 3,
+          "quotations": 0,
+          "ref": "p00030",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-29"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2010/15",
+          "label": "(a)",
+          "ordinal": 4,
+          "quotations": 0,
+          "ref": "p00031",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-29"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "12",
+          "host": "ukpga/2021/30",
+          "label": "12",
+          "ordinal": 166,
+          "quotations": 1,
+          "ref": "p01168",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-1"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "a",
+          "host": "ukpga/2021/30",
+          "label": "(2)(a)",
+          "ordinal": 167,
+          "quotations": 1,
+          "ref": "p01159",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-5"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2021/30",
+          "label": "5(1)",
+          "ordinal": 171,
+          "quotations": 1,
+          "ref": "p01158",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-6"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2021/30",
+          "label": "(1)",
+          "ordinal": 173,
+          "quotations": 1,
+          "ref": "p01164",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-9"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "3",
+          "host": "ukpga/2021/30",
+          "label": "(3)",
+          "ordinal": 174,
+          "quotations": 1,
+          "ref": "p01166",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-9"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "a",
+          "host": "ukpga/2021/30",
+          "label": "(1)(a)",
+          "ordinal": 175,
+          "quotations": 1,
+          "ref": "p01165",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-9"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "3",
+          "host": "ukpga/2021/30",
+          "label": "(3)",
+          "ordinal": 176,
+          "quotations": 1,
+          "ref": "p01166",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-9"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "2",
+          "host": "ukpga/2021/30",
+          "label": "(2)",
+          "ordinal": 178,
+          "quotations": 1,
+          "ref": "p01170",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-13"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "14",
+          "host": "ukpga/2021/30",
+          "label": "14",
+          "ordinal": 179,
+          "quotations": 1,
+          "ref": "p01173",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-13"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "15",
+          "host": "ukpga/2021/30",
+          "label": "15",
+          "ordinal": 180,
+          "quotations": 1,
+          "ref": "p01177",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-13"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "a",
+          "host": "ukpga/2021/30",
+          "label": "13(2)(a)",
+          "ordinal": 181,
+          "quotations": 1,
+          "ref": "p01171",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-14"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "2",
+          "host": "ukpga/2021/30",
+          "label": "(2)",
+          "ordinal": 182,
+          "quotations": 1,
+          "ref": "p01174",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-14"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "b",
+          "host": "ukpga/2021/30",
+          "label": "13(2)(b)",
+          "ordinal": 183,
+          "quotations": 1,
+          "ref": "p01172",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-15"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "2",
+          "host": "ukpga/2021/30",
+          "label": "(2)",
+          "ordinal": 184,
+          "quotations": 1,
+          "ref": "p01178",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-15"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "13",
+          "host": "ukpga/2021/30",
+          "label": "13",
+          "ordinal": 185,
+          "quotations": 1,
+          "ref": "p01169",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-17"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "a",
+          "host": "ukpga/2021/30",
+          "label": "(1)(a)",
+          "ordinal": 186,
+          "quotations": 1,
+          "ref": "p01180",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-19"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "b",
+          "host": "ukpga/2021/30",
+          "label": "(b)",
+          "ordinal": 187,
+          "quotations": 1,
+          "ref": "p01181",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-19"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "13",
+          "host": "ukpga/2021/30",
+          "label": "13",
+          "ordinal": 189,
+          "quotations": 1,
+          "ref": "p01169",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-20"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "a",
+          "host": "ukpga/2021/30",
+          "label": "(1)(a)",
+          "ordinal": 190,
+          "quotations": 1,
+          "ref": "p01182",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-20"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "b",
+          "host": "ukpga/2021/30",
+          "label": "(b)",
+          "ordinal": 191,
+          "quotations": 1,
+          "ref": "p01183",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-20"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "b",
+          "host": "ukpga/2021/30",
+          "label": "(2)(b)",
+          "ordinal": 192,
+          "quotations": 1,
+          "ref": "p01184",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/1990/8",
+          "unit": "schedule-7A-paragraph-20"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "c",
+          "host": "ukpga/2021/30",
+          "label": "(b)",
+          "ordinal": 6,
+          "quotations": 0,
+          "ref": "p00563",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1985/70",
+          "unit": "section-20D"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2021/30",
+          "label": "(2A)(b)",
+          "ordinal": 21,
+          "quotations": 1,
+          "ref": "p01095",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1990/43",
+          "unit": "section-57"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 1,
+          "quotations": 2,
+          "ref": "p00168",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-1MA"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 2,
+          "quotations": 2,
+          "ref": "p00168",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-2LA"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(c)",
+          "ordinal": 12,
+          "quotations": 1,
+          "ref": "p00279",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-131O"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "4",
+          "host": "ukpga/2023/29",
+          "label": "(4)",
+          "ordinal": 19,
+          "quotations": 1,
+          "ref": "p00289",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-131Q"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "2",
+          "host": "ukpga/2023/29",
+          "label": "(2)",
+          "ordinal": 26,
+          "quotations": 1,
+          "ref": "p00298",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-131T"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "3",
+          "host": "ukpga/2023/29",
+          "label": "(3)",
+          "ordinal": 32,
+          "quotations": 1,
+          "ref": "p00301",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-131U"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(2)(c)",
+          "ordinal": 45,
+          "quotations": 1,
+          "ref": "p00305",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-131X"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "5",
+          "host": "ukpga/2023/29",
+          "label": "(5)",
+          "ordinal": 46,
+          "quotations": 1,
+          "ref": "p00313",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-131Y"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "a",
+          "host": "ukpga/2023/29",
+          "label": "(a)",
+          "ordinal": 47,
+          "quotations": 1,
+          "ref": "p00312",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-131Y"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(c)",
+          "ordinal": 50,
+          "quotations": 1,
+          "ref": "p00316",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-131Y"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(c)",
+          "ordinal": 53,
+          "quotations": 1,
+          "ref": "p00316",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-131Y"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(5)(c)",
+          "ordinal": 55,
+          "quotations": 1,
+          "ref": "p00316",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-131Y"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "e",
+          "host": "ukpga/2023/29",
+          "label": "(5)(e)",
+          "ordinal": 56,
+          "quotations": 1,
+          "ref": "p00318",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-131Y"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 80,
+          "quotations": 1,
+          "ref": "p00959",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-217ZA"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "4",
+          "host": "ukpga/2023/29",
+          "label": "(4)",
+          "ordinal": 81,
+          "quotations": 1,
+          "ref": "p00962",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-217ZA"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "b",
+          "host": "ukpga/2023/29",
+          "label": "(2)(b)",
+          "ordinal": 82,
+          "quotations": 1,
+          "ref": "p00960",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-217ZA"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "4",
+          "host": "ukpga/2023/29",
+          "label": "(4)",
+          "ordinal": 83,
+          "quotations": 1,
+          "ref": "p00962",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-217ZA"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "4",
+          "host": "ukpga/2023/29",
+          "label": "(4)",
+          "ordinal": 88,
+          "quotations": 1,
+          "ref": "p00965",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-217ZB"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "4",
+          "host": "ukpga/2023/29",
+          "label": "(4)",
+          "ordinal": 90,
+          "quotations": 1,
+          "ref": "p00965",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-217ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "",
+          "ordinal": 92,
+          "quotations": 1,
+          "ref": "p00938",
+          "same_block": 0,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-217ZB"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "5",
+          "host": "ukpga/2023/29",
+          "label": "(5)",
+          "ordinal": 102,
+          "quotations": 1,
+          "ref": "p00387",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-309B"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "4",
+          "host": "ukpga/2023/29",
+          "label": "(4)",
+          "ordinal": 103,
+          "quotations": 1,
+          "ref": "p00382",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-309B"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "4",
+          "host": "ukpga/2023/29",
+          "label": "(4)",
+          "ordinal": 104,
+          "quotations": 1,
+          "ref": "p00382",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-309B"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "4",
+          "host": "ukpga/2023/29",
+          "label": "(4)",
+          "ordinal": 112,
+          "quotations": 1,
+          "ref": "p00382",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-309F"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "a",
+          "host": "ukpga/2023/29",
+          "label": "(6)(a)",
+          "ordinal": 196,
+          "quotations": 1,
+          "ref": "p00461",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-309S"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "a",
+          "host": "ukpga/2023/29",
+          "label": "(6)(a)",
+          "ordinal": 197,
+          "quotations": 1,
+          "ref": "p00461",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-309S"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(2)(c)",
+          "ordinal": 229,
+          "quotations": 1,
+          "ref": "p00488",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-309Z2"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(2)(c)",
+          "ordinal": 232,
+          "quotations": 1,
+          "ref": "p00488",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-309Z2"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(2)(c)",
+          "ordinal": 237,
+          "quotations": 1,
+          "ref": "p00488",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-309Z2"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(2)(c)",
+          "ordinal": 248,
+          "quotations": 1,
+          "ref": "p00488",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-309Z4"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(2)(c)",
+          "ordinal": 255,
+          "quotations": 1,
+          "ref": "p00488",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-309Z4"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(2)(c)",
+          "ordinal": 262,
+          "quotations": 1,
+          "ref": "p00488",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-309Z4"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "2",
+          "host": "ukpga/2023/29",
+          "label": "(2)",
+          "ordinal": 309,
+          "quotations": 1,
+          "ref": "p00900",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-377E"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "2",
+          "ordinal": 334,
+          "quotations": 1,
+          "ref": "p00948",
+          "same_block": 0,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-377J"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 336,
+          "quotations": 1,
+          "ref": "p00140",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-409A"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "2",
+          "host": "ukpga/2023/29",
+          "label": "(2)",
+          "ordinal": 337,
+          "quotations": 1,
+          "ref": "p00141",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-409A"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 338,
+          "quotations": 1,
+          "ref": "p00146",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-409B"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 339,
+          "quotations": 1,
+          "ref": "p00186",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "section-415AA"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "3",
+          "host": "ukpga/2023/29",
+          "label": "9(3)",
+          "ordinal": 343,
+          "quotations": 1,
+          "ref": "p00955",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2000/8",
+          "unit": "section-429"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "3",
+          "host": "ukpga/2023/29",
+          "label": "(3)",
+          "ordinal": 369,
+          "quotations": 1,
+          "ref": "p00928",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19A-paragraph-1"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 371,
+          "quotations": 1,
+          "ref": "p00929",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19A-paragraph-3"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "2",
+          "host": "ukpga/2023/29",
+          "label": "3(2)",
+          "ordinal": 374,
+          "quotations": 1,
+          "ref": "p00931",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19A-paragraph-4"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "2",
+          "host": "ukpga/2023/29",
+          "label": "3(2)",
+          "ordinal": 375,
+          "quotations": 1,
+          "ref": "p00931",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19A-paragraph-4"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "a",
+          "host": "ukpga/2023/29",
+          "label": "(2)(a)",
+          "ordinal": 385,
+          "quotations": 1,
+          "ref": "p00943",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19B-paragraph-1"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "3",
+          "host": "ukpga/2023/29",
+          "label": "3",
+          "ordinal": 397,
+          "quotations": 1,
+          "ref": "p00975",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19C-paragraph-4"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 398,
+          "quotations": 1,
+          "ref": "p00976",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19C-paragraph-4"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "3",
+          "host": "ukpga/2023/29",
+          "label": "3",
+          "ordinal": 399,
+          "quotations": 1,
+          "ref": "p00975",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19C-paragraph-5"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 400,
+          "quotations": 1,
+          "ref": "p00976",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19C-paragraph-5"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 401,
+          "quotations": 1,
+          "ref": "p00979",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19C-paragraph-5"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 402,
+          "quotations": 1,
+          "ref": "p00979",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19C-paragraph-5"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 403,
+          "quotations": 1,
+          "ref": "p00979",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19C-paragraph-5"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "2",
+          "host": "ukpga/2023/29",
+          "label": "(2)",
+          "ordinal": 404,
+          "quotations": 1,
+          "ref": "p00984",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19C-paragraph-6"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "2",
+          "host": "ukpga/2023/29",
+          "label": "(2)",
+          "ordinal": 405,
+          "quotations": 1,
+          "ref": "p00984",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19C-paragraph-6"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "1",
+          "host": "ukpga/2023/29",
+          "label": "2(1)",
+          "ordinal": 430,
+          "quotations": 1,
+          "ref": "p00970",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19C-paragraph-12"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "2",
+          "host": "ukpga/2023/29",
+          "label": "3(2)",
+          "ordinal": 431,
+          "quotations": 1,
+          "ref": "p00977",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19C-paragraph-12"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "6",
+          "host": "ukpga/2023/29",
+          "label": "6",
+          "ordinal": 432,
+          "quotations": 1,
+          "ref": "p00983",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2000/8",
+          "unit": "schedule-19C-paragraph-12"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "206K",
+          "ordinal": 3,
+          "quotations": 0,
+          "ref": "p00338",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2012/21",
+          "unit": "section-85"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "206L",
+          "ordinal": 4,
+          "quotations": 0,
+          "ref": "p00339",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2012/21",
+          "unit": "section-85"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "206T",
+          "ordinal": 5,
+          "quotations": 0,
+          "ref": "p00350",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2012/21",
+          "unit": "section-85"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "3",
+          "host": "ukpga/2023/29",
+          "label": "(3)",
+          "ordinal": 6,
+          "quotations": 0,
+          "ref": "p00351",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2012/21",
+          "unit": "section-85"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "206T",
+          "ordinal": 9,
+          "quotations": 0,
+          "ref": "p00350",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2012/21",
+          "unit": "section-110"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "206S",
+          "ordinal": 13,
+          "quotations": 1,
+          "ref": "p00349",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2012/21",
+          "unit": "section-110"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "a",
+          "host": "ukpga/2023/29",
+          "label": "(17)",
+          "ordinal": 1,
+          "quotations": 0,
+          "ref": "p00223",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "uksi/1998/1833",
+          "unit": "regulation-13"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "a",
+          "host": "ukpga/2023/29",
+          "label": "(17)",
+          "ordinal": 2,
+          "quotations": 0,
+          "ref": "p00223",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "uksi/1998/1833",
+          "unit": "regulation-13"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "a",
+          "host": "ukpga/2023/29",
+          "label": "(17)",
+          "ordinal": 3,
+          "quotations": 0,
+          "ref": "p00223",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "uksi/1998/1833",
+          "unit": "regulation-13"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 7,
+          "quotations": 0,
+          "ref": "p00280",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "section-11D"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 8,
+          "quotations": 0,
+          "ref": "p00280",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "section-11D"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 9,
+          "quotations": 0,
+          "ref": "p00280",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "section-11D"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 10,
+          "quotations": 0,
+          "ref": "p00280",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "section-11D"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 11,
+          "quotations": 0,
+          "ref": "p00280",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "section-11D"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(7)",
+          "ordinal": 14,
+          "quotations": 0,
+          "ref": "p00335",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "section-28PA"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "(12)",
+          "ordinal": 15,
+          "quotations": 0,
+          "ref": "p00340",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "section-28PA"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "(11)",
+          "ordinal": 18,
+          "quotations": 0,
+          "ref": "p00339",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "section-28PA"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "(10)(b)",
+          "ordinal": 19,
+          "quotations": 0,
+          "ref": "p00338",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "section-28PA"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "(2)(d)",
+          "ordinal": 63,
+          "quotations": 0,
+          "ref": "p00345",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-4A-paragraph-B1"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "(2)",
+          "ordinal": 70,
+          "quotations": 0,
+          "ref": "p00350",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-4A-paragraph-C1"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 71,
+          "quotations": 0,
+          "ref": "p00349",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-4A-paragraph-C1"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "(2)",
+          "ordinal": 72,
+          "quotations": 0,
+          "ref": "p00350",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-4A-paragraph-C1"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "3",
+          "host": "ukpga/2023/29",
+          "label": "(3)",
+          "ordinal": 73,
+          "quotations": 0,
+          "ref": "p00351",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-4A-paragraph-C1"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/29",
+          "label": "(5)(b)",
+          "ordinal": 74,
+          "quotations": 0,
+          "ref": "p00353",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-4A-paragraph-C1"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "a",
+          "host": "ukpga/2023/29",
+          "label": "(5)",
+          "ordinal": 75,
+          "quotations": 0,
+          "ref": "p00352",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-4A-paragraph-C1"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "(2)",
+          "ordinal": 76,
+          "quotations": 0,
+          "ref": "p00350",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-4A-paragraph-C1"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "3",
+          "host": "ukpga/2023/29",
+          "label": "(3)",
+          "ordinal": 77,
+          "quotations": 0,
+          "ref": "p00351",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-4A-paragraph-C1"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/29",
+          "label": "(1)",
+          "ordinal": 78,
+          "quotations": 0,
+          "ref": "p00354",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-4A-paragraph-E1"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "c",
+          "host": "ukpga/2023/29",
+          "label": "(c)",
+          "ordinal": 62,
+          "quotations": 0,
+          "ref": "p00488",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1985/70",
+          "unit": "section-30H"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(1)",
+          "ordinal": 6,
+          "quotations": 0,
+          "ref": "p01263",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2006/46",
+          "unit": "section-790LB"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(1)",
+          "ordinal": 8,
+          "quotations": 0,
+          "ref": "p01263",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2006/46",
+          "unit": "section-790LB"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "2",
+          "host": "ukpga/2023/56",
+          "label": "(2)",
+          "ordinal": 11,
+          "quotations": 0,
+          "ref": "p01260",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2006/46",
+          "unit": "section-790LB"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(1)",
+          "ordinal": 12,
+          "quotations": 0,
+          "ref": "p01259",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2006/46",
+          "unit": "section-790LB"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "2",
+          "host": "ukpga/2023/56",
+          "label": "(2)",
+          "ordinal": 13,
+          "quotations": 0,
+          "ref": "p01260",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2006/46",
+          "unit": "section-790LB"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(1)",
+          "ordinal": 16,
+          "quotations": 0,
+          "ref": "p01259",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2006/46",
+          "unit": "section-790LB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "a",
+          "host": "ukpga/2023/56",
+          "label": "(1)(a)",
+          "ordinal": 19,
+          "quotations": 0,
+          "ref": "p01277",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2006/46",
+          "unit": "section-790LG"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(1)",
+          "ordinal": 20,
+          "quotations": 0,
+          "ref": "p01269",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2006/46",
+          "unit": "section-790LG"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(1)",
+          "ordinal": 37,
+          "quotations": 0,
+          "ref": "p01272",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2006/46",
+          "unit": "section-790LK"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(1)",
+          "ordinal": 38,
+          "quotations": 0,
+          "ref": "p01272",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2006/46",
+          "unit": "section-790LK"
+        },
+        {
+          "agrees": true,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(1)",
+          "ordinal": 39,
+          "quotations": 0,
+          "ref": "p01274",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2006/46",
+          "unit": "section-790LL"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "2",
+          "host": "ukpga/2023/56",
+          "label": "(2)",
+          "ordinal": 42,
+          "quotations": 1,
+          "ref": "p00633",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2006/46",
+          "unit": "section-790ZG"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(1)(b)",
+          "ordinal": 43,
+          "quotations": 1,
+          "ref": "p00632",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2006/46",
+          "unit": "section-790ZG"
+        },
+        {
+          "agrees": true,
+          "both": 1,
+          "candidate_number": "4",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 44,
+          "quotations": 1,
+          "ref": "p00634",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2006/46",
+          "unit": "section-790ZG"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "a",
+          "host": "ukpga/2023/56",
+          "label": "(1)(a)",
+          "ordinal": 45,
+          "quotations": 1,
+          "ref": "p00560",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2006/46",
+          "unit": "section-1068A"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "k",
+          "host": "ukpga/2023/56",
+          "label": "(5)(k)",
+          "ordinal": 50,
+          "quotations": 1,
+          "ref": "p00675",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2006/46",
+          "unit": "section-1097C"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(1)(b)",
+          "ordinal": 52,
+          "quotations": 1,
+          "ref": "p00526",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2006/46",
+          "unit": "section-1110C"
+        },
+        {
+          "agrees": false,
+          "both": 1,
+          "candidate_number": "c",
+          "host": "ukpga/2023/56",
+          "label": "(1)(c)",
+          "ordinal": 53,
+          "quotations": 1,
+          "ref": "p00623",
+          "same_block": 1,
+          "same_number": 1,
+          "source": "ukpga/2006/46",
+          "unit": "section-1110F"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "3",
+          "host": "ukpga/2023/56",
+          "label": "14Z25",
+          "ordinal": 83,
+          "quotations": 0,
+          "ref": "p00255",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1996/18",
+          "unit": "section-50"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "2",
+          "host": "ukpga/2023/56",
+          "label": "(3ZA)",
+          "ordinal": 19,
+          "quotations": 0,
+          "ref": "p00625",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "uksi/1998/1833",
+          "unit": "regulation-16"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "subsection (2)",
+          "ordinal": 47,
+          "quotations": 0,
+          "ref": "p01237",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/1",
+          "unit": "section-688AB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "subsection (2)",
+          "ordinal": 48,
+          "quotations": 0,
+          "ref": "p01237",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/1",
+          "unit": "section-688AB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "subsection (2)",
+          "ordinal": 50,
+          "quotations": 0,
+          "ref": "p01237",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/1",
+          "unit": "section-688AB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "5",
+          "host": "ukpga/2023/56",
+          "label": "400A",
+          "ordinal": 4,
+          "quotations": 0,
+          "ref": "p00248",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-400"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(2)",
+          "ordinal": 29,
+          "quotations": 0,
+          "ref": "p01592",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1030A"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "5",
+          "host": "ukpga/2023/56",
+          "label": "(3)",
+          "ordinal": 30,
+          "quotations": 0,
+          "ref": "p01593",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1030A"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "7",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 31,
+          "quotations": 0,
+          "ref": "p01594",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1030A"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(6)",
+          "ordinal": 32,
+          "quotations": 0,
+          "ref": "p01602",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1030A"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "3",
+          "host": "ukpga/2023/56",
+          "label": "(7)",
+          "ordinal": 33,
+          "quotations": 0,
+          "ref": "p01603",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1030A"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "10Z7CD",
+          "host": "ukpga/2023/56",
+          "label": "(d)",
+          "ordinal": 34,
+          "quotations": 0,
+          "ref": "p01600",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1030A"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "10Z7CD",
+          "host": "ukpga/2023/56",
+          "label": "(1)(d)",
+          "ordinal": 35,
+          "quotations": 0,
+          "ref": "p01600",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1030A"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(6)",
+          "ordinal": 36,
+          "quotations": 0,
+          "ref": "p01602",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1030A"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(2)",
+          "ordinal": 37,
+          "quotations": 0,
+          "ref": "p01592",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1030A"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "10Z7BC",
+          "host": "ukpga/2023/56",
+          "label": "(2)",
+          "ordinal": 38,
+          "quotations": 0,
+          "ref": "p01577",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1030B"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "a",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 386,
+          "quotations": 0,
+          "ref": "p01035",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1179DJA"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "a",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 387,
+          "quotations": 0,
+          "ref": "p01035",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1179DJA"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "a",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 388,
+          "quotations": 0,
+          "ref": "p01035",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1179DJA"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "2F",
+          "host": "ukpga/2023/56",
+          "label": "(a)",
+          "ordinal": 389,
+          "quotations": 0,
+          "ref": "p01038",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1179DJA"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "2",
+          "host": "ukpga/2023/56",
+          "label": "(3)",
+          "ordinal": 521,
+          "quotations": 0,
+          "ref": "p01468",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2009/4",
+          "unit": "section-1218ZCA"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/56",
+          "label": "(2C)",
+          "ordinal": 26,
+          "quotations": 0,
+          "ref": "p01651",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-2-paragraph-16"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/56",
+          "label": "(2C)",
+          "ordinal": 28,
+          "quotations": 0,
+          "ref": "p01651",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-2-paragraph-16"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/56",
+          "label": "(2C)",
+          "ordinal": 30,
+          "quotations": 0,
+          "ref": "p01651",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-2-paragraph-16"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/56",
+          "label": "(2C)",
+          "ordinal": 33,
+          "quotations": 0,
+          "ref": "p01651",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-2-paragraph-16"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/56",
+          "label": "(2C)",
+          "ordinal": 37,
+          "quotations": 0,
+          "ref": "p01651",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-2-paragraph-16"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/56",
+          "label": "(2C)",
+          "ordinal": 38,
+          "quotations": 0,
+          "ref": "p01651",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-2-paragraph-16"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/56",
+          "label": "(2C)",
+          "ordinal": 39,
+          "quotations": 0,
+          "ref": "p01651",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-2-paragraph-16"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "8",
+          "host": "ukpga/2023/56",
+          "label": "(d)",
+          "ordinal": 40,
+          "quotations": 0,
+          "ref": "p01667",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-2-paragraph-16"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "9",
+          "host": "ukpga/2023/56",
+          "label": "(iv)",
+          "ordinal": 41,
+          "quotations": 0,
+          "ref": "p01684",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-2-paragraph-16"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/56",
+          "label": "(2C)",
+          "ordinal": 45,
+          "quotations": 0,
+          "ref": "p01651",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-2-paragraph-16"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/56",
+          "label": "(2C)",
+          "ordinal": 46,
+          "quotations": 0,
+          "ref": "p01651",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/1971/77",
+          "unit": "schedule-2-paragraph-16"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "6",
+          "host": "ukpga/2023/56",
+          "label": "(2C)",
+          "ordinal": 11,
+          "quotations": 0,
+          "ref": "p01651",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2002/41",
+          "unit": "section-62"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "2A",
+          "host": "ukpga/2023/56",
+          "label": "(1)(c)",
+          "ordinal": 15,
+          "quotations": 0,
+          "ref": "p00244",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2020/17",
+          "unit": "section-274A"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(2D)",
+          "ordinal": 1,
+          "quotations": 0,
+          "ref": "p00266",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-29"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/56",
+          "label": "(3)",
+          "ordinal": 12,
+          "quotations": 0,
+          "ref": "p01075",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-56"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(5A)(c)",
+          "ordinal": 14,
+          "quotations": 0,
+          "ref": "p00839",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-239"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 16,
+          "quotations": 0,
+          "ref": "p00830",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-243A"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "4",
+          "host": "ukpga/2023/56",
+          "label": "(7)",
+          "ordinal": 17,
+          "quotations": 0,
+          "ref": "p00816",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZA"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 18,
+          "quotations": 0,
+          "ref": "p00830",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(1)(a)",
+          "ordinal": 19,
+          "quotations": 0,
+          "ref": "p00827",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 20,
+          "quotations": 0,
+          "ref": "p00830",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "c",
+          "host": "ukpga/2023/56",
+          "label": "(2A)",
+          "ordinal": 21,
+          "quotations": 0,
+          "ref": "p00822",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/56",
+          "label": "(1ZA)",
+          "ordinal": 22,
+          "quotations": 0,
+          "ref": "p00824",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "a",
+          "host": "ukpga/2023/56",
+          "label": "(12)",
+          "ordinal": 25,
+          "quotations": 0,
+          "ref": "p00833",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 26,
+          "quotations": 0,
+          "ref": "p00830",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 27,
+          "quotations": 0,
+          "ref": "p00830",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 28,
+          "quotations": 0,
+          "ref": "p00830",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(1)(a)",
+          "ordinal": 29,
+          "quotations": 0,
+          "ref": "p00827",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 30,
+          "quotations": 0,
+          "ref": "p00830",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "b",
+          "host": "ukpga/2023/56",
+          "label": "(4)",
+          "ordinal": 31,
+          "quotations": 0,
+          "ref": "p00830",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZB"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(3)",
+          "ordinal": 34,
+          "quotations": 0,
+          "ref": "p00836",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZC"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(3)",
+          "ordinal": 36,
+          "quotations": 0,
+          "ref": "p00836",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZC"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "",
+          "host": "ukpga/2023/56",
+          "label": "(2)",
+          "ordinal": 37,
+          "quotations": 0,
+          "ref": "p00835",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZC"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "1",
+          "host": "ukpga/2023/56",
+          "label": "(1)(a)",
+          "ordinal": 39,
+          "quotations": 0,
+          "ref": "p00827",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-244ZC"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "2",
+          "host": "ukpga/2023/56",
+          "label": "(3)(a)",
+          "ordinal": 41,
+          "quotations": 0,
+          "ref": "p00886",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-267C"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "4",
+          "host": "ukpga/2023/56",
+          "label": "(2)",
+          "ordinal": 42,
+          "quotations": 0,
+          "ref": "p00884",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-267C"
+        },
+        {
+          "agrees": false,
+          "both": 0,
+          "candidate_number": "bc",
+          "host": "ukpga/2023/56",
+          "label": "(2E)",
+          "ordinal": 44,
+          "quotations": 0,
+          "ref": "p00267",
+          "same_block": 0,
+          "same_number": 0,
+          "source": "ukpga/2003/44",
+          "unit": "section-330"
+        }
+      ],
+      "same_label": 65,
+      "tests": {
+        "both": {
+          "matched": [
+            15,
+            50,
+            0
+          ],
+          "other": [
+            96,
+            30,
+            0
+          ]
+        },
+        "quotations": {
+          "matched": [
+            14,
+            49,
+            2
+          ],
+          "other": [
+            91,
+            35,
+            0
+          ]
+        },
+        "same_block": {
+          "matched": [
+            14,
+            51,
+            0
+          ],
+          "other": [
+            96,
+            30,
+            0
+          ]
+        },
+        "same_number": {
+          "matched": [
+            14,
+            51,
+            0
+          ],
+          "other": [
+            94,
+            32,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "exclusions": {
+    "dates_available": {
+      "later.xml": 404,
+      "notes.pdf": 404,
+      "power.xml": 0,
+      "publication.xml": 307,
+      "regulation.xml": 404,
+      "result.html": 404
+    },
+    "power": "2023-08-29",
+    "preserved": "before 2023-12-26",
+    "provisions": {
+      "1MA": {
+        "paragraph": "1",
+        "sections": [
+          "1O",
+          "1Q",
+          "138IA"
+        ],
+        "text_sha256": "e290abe09d34e92b5b28c011825555653a336a06192e05d0ca9ca9f4f7959418"
+      },
+      "2LA": {
+        "paragraph": "2",
+        "sections": [
+          "138JA"
+        ],
+        "text_sha256": "ce9d9956e747f602eb75973c6fc03d5fef952ae4ae31e810dd10bc440462db67"
+      }
+    },
+    "remaining": "2023-12-26",
+    "source": "SI 2023/1273 as made"
+  },
+  "index": {
+    "before": {
+      "P1": {
+        "absent": 40,
+        "present": 0
+      },
+      "P2": {
+        "absent": 0,
+        "present": 20
+      },
+      "Part": {
+        "absent": 0,
+        "present": 24
+      }
+    },
+    "codes": 43,
+    "dates": [
+      "2025-01-01",
+      "2025-03-19",
+      "2025-03-20",
+      "2026-12-01"
+    ],
+    "empty_hrefs": {
+      "2025-01-01": 84,
+      "2025-03-19": 84,
+      "2025-03-20": 84,
+      "2026-12-01": 84
+    },
+    "links": 84,
+    "rows": [
+      {
+        "entry": "accounting period (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-3-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p08307",
+            "label": "1179DY",
+            "original_anchor": false,
+            "target": "section-1179DY"
+          },
+          {
+            "code": "p08309",
+            "label": "(1)",
+            "original_anchor": true,
+            "target": "section-1179DY-1"
+          },
+          {
+            "code": "p09037",
+            "label": "1179FQ",
+            "original_anchor": false,
+            "target": "section-1179FQ"
+          },
+          {
+            "code": "p09039",
+            "label": "(1)",
+            "original_anchor": true,
+            "target": "section-1179FQ-1"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr3",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr3",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr3",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr3"
+        },
+        "wording": "sections 1179DY(1) (in relation to films and television programmes) and 1179FQ(1) (in relation to video games)"
+      },
+      {
+        "entry": "animation (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-7-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p08411",
+            "label": "1179EA",
+            "original_anchor": false,
+            "target": "section-1179EA"
+          },
+          {
+            "code": "p08421",
+            "label": "(3)",
+            "original_anchor": true,
+            "target": "section-1179EA-3"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr27",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr27",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr27",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr27"
+        },
+        "wording": "section 1179EA(3)"
+      },
+      {
+        "entry": "audiovisual expenditure credit",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-11-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p07327",
+            "label": "1179D",
+            "original_anchor": false,
+            "target": "section-1179D"
+          },
+          {
+            "code": "p07350",
+            "label": "(3)",
+            "original_anchor": true,
+            "target": "section-1179D-3"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr40",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr40",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr40",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr40"
+        },
+        "wording": "section 1179D(3)"
+      },
+      {
+        "entry": "company tax return (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-15-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p06376",
+            "label": "1179AC",
+            "original_anchor": false,
+            "target": "section-1179AC"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr86",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr86",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr86",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr86"
+        },
+        "wording": "section 1179AC"
+      },
+      {
+        "entry": "completed (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-19-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p08434",
+            "label": "1179EB",
+            "original_anchor": false,
+            "target": "section-1179EB"
+          },
+          {
+            "code": "p09076",
+            "label": "1179FS",
+            "original_anchor": false,
+            "target": "section-1179FS"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr94",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr94",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr94",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr94"
+        },
+        "wording": "sections 1179EB (in relation to films and television programmes) and 1179FS (in relation to video games)"
+      },
+      {
+        "entry": "completion period (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-23-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p08307",
+            "label": "1179DY",
+            "original_anchor": false,
+            "target": "section-1179DY"
+          },
+          {
+            "code": "p08313",
+            "label": "(2)",
+            "original_anchor": true,
+            "target": "section-1179DY-2"
+          },
+          {
+            "code": "p09037",
+            "label": "1179FQ",
+            "original_anchor": false,
+            "target": "section-1179FQ"
+          },
+          {
+            "code": "p09043",
+            "label": "(2)",
+            "original_anchor": true,
+            "target": "section-1179FQ-2"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr95",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr95",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr95",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr95"
+        },
+        "wording": "sections 1179DY(2) (in relation to films and television programmes) and 1179FQ(2) (in relation to video games)"
+      },
+      {
+        "entry": "contracted out (and related expressions) (in Part 13)",
+        "inserted_by": "schedule-1-paragraph-12-10",
+        "original": "Legislation-0-3-1-1-3-3-5-3-19-3-3-9-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p05125",
+            "label": "1133",
+            "original_anchor": false,
+            "target": "section-1133"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr109",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr109",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr109",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr109"
+        },
+        "wording": "section 1133"
+      },
+      {
+        "entry": "contractor payment (in Part 13)",
+        "inserted_by": "schedule-1-paragraph-12-10",
+        "original": "Legislation-0-3-1-1-7-3-5-3-19-3-3-9-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p05125",
+            "label": "1133",
+            "original_anchor": false,
+            "target": "section-1133"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr112",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr112",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr112",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr112"
+        },
+        "wording": "section 1133"
+      },
+      {
+        "entry": "co-producer (of a qualifying co-production) (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-27-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p08065",
+            "label": "1179DQ",
+            "original_anchor": false,
+            "target": "section-1179DQ"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr122",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr122",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr122",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr122"
+        },
+        "wording": "section 1179DQ"
+      },
+      {
+        "entry": "core expenditure",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-31-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p08105",
+            "label": "1179DS",
+            "original_anchor": false,
+            "target": "section-1179DS"
+          },
+          {
+            "code": "p08861",
+            "label": "1179FK",
+            "original_anchor": false,
+            "target": "section-1179FK"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr125",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr125",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr125",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr125"
+        },
+        "wording": "sections 1179DS (in relation to films and television programmes) and 1179FK (in relation to video games)"
+      },
+      {
+        "entry": "development activities",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-35-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p09071",
+            "label": "1179FR",
+            "original_anchor": false,
+            "target": "section-1179FR"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr161",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr161",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr161",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr161"
+        },
+        "wording": "section 1179FR"
+      },
+      {
+        "entry": "development company (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-39-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p08812",
+            "label": "1179FI",
+            "original_anchor": false,
+            "target": "section-1179FI"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr162",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr162",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr162",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr162"
+        },
+        "wording": "section 1179FI"
+      },
+      {
+        "entry": "film (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-43-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p07358",
+            "label": "1179DA",
+            "original_anchor": false,
+            "target": "section-1179DA"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr213",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr213",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr213",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr213"
+        },
+        "wording": "section 1179DA"
+      },
+      {
+        "entry": "group (in Part 13)",
+        "inserted_by": "schedule-1-paragraph-12-10",
+        "original": "Legislation-0-3-1-1-11-3-5-3-19-3-3-9-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p05459",
+            "label": "1140A",
+            "original_anchor": false,
+            "target": "section-1140A"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr245",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr245",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr245",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr245"
+        },
+        "wording": "section 1140A"
+      },
+      {
+        "entry": "group (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-47-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p06387",
+            "label": "1179AD",
+            "original_anchor": false,
+            "target": "section-1179AD"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr246",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr246",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr246",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr246"
+        },
+        "wording": "section 1179AD"
+      },
+      {
+        "entry": "opt-in period (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-51-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p06412",
+            "label": "1179B",
+            "original_anchor": false,
+            "target": "section-1179B"
+          },
+          {
+            "code": "p06422",
+            "label": "(3)",
+            "original_anchor": true,
+            "target": "section-1179B-3"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr367",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr367",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr367",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr367"
+        },
+        "wording": "section 1179B(3)"
+      },
+      {
+        "entry": "pre-completion period (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-55-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p08307",
+            "label": "1179DY",
+            "original_anchor": false,
+            "target": "section-1179DY"
+          },
+          {
+            "code": "p08330",
+            "label": "(4)",
+            "original_anchor": true,
+            "target": "section-1179DY-4"
+          },
+          {
+            "code": "p09037",
+            "label": "1179FQ",
+            "original_anchor": false,
+            "target": "section-1179FQ"
+          },
+          {
+            "code": "p09060",
+            "label": "(4)",
+            "original_anchor": true,
+            "target": "section-1179FQ-4"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr411",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr411",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr411",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr411"
+        },
+        "wording": "sections 1179DY(4) (in relation to films and television programmes) and 1179FQ(4) (in relation to video games)"
+      },
+      {
+        "entry": "principal photography (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-59-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p08411",
+            "label": "1179EA",
+            "original_anchor": false,
+            "target": "section-1179EA"
+          },
+          {
+            "code": "p08417",
+            "label": "(2)",
+            "original_anchor": true,
+            "target": "section-1179EA-2"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr418",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr418",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr418",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr418"
+        },
+        "wording": "section 1179EA(2)"
+      },
+      {
+        "entry": "production (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-63-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p06294",
+            "label": "1179AA",
+            "original_anchor": false,
+            "target": "section-1179AA"
+          },
+          {
+            "code": "p06344",
+            "label": "(9)",
+            "original_anchor": true,
+            "target": "section-1179AA-9"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr423",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr423",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr423",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr423"
+        },
+        "wording": "section 1179AA(9)"
+      },
+      {
+        "entry": "production activities (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-67-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p08411",
+            "label": "1179EA",
+            "original_anchor": false,
+            "target": "section-1179EA"
+          },
+          {
+            "code": "p08413",
+            "label": "(1)",
+            "original_anchor": true,
+            "target": "section-1179EA-1"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr424",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr424",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr424",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr424"
+        },
+        "wording": "section 1179EA(1)"
+      },
+      {
+        "entry": "production company (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-71-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p08004",
+            "label": "1179DP",
+            "original_anchor": false,
+            "target": "section-1179DP"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr425",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr425",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr425",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr425"
+        },
+        "wording": "section 1179DP"
+      },
+      {
+        "entry": "qualifying company (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-75-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p07327",
+            "label": "1179D",
+            "original_anchor": false,
+            "target": "section-1179D"
+          },
+          {
+            "code": "p07331",
+            "label": "(1)",
+            "original_anchor": true,
+            "target": "section-1179D-1"
+          },
+          {
+            "code": "p08450",
+            "label": "1179F",
+            "original_anchor": false,
+            "target": "section-1179F"
+          },
+          {
+            "code": "p08454",
+            "label": "(1)",
+            "original_anchor": true,
+            "target": "section-1179F-1"
+          },
+          {
+            "code": "p06435",
+            "label": "1179BA",
+            "original_anchor": false,
+            "target": "section-1179BA"
+          },
+          {
+            "code": "p06473",
+            "label": "(5)",
+            "original_anchor": true,
+            "target": "section-1179BA-5"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr448",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr448",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr448",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr448"
+        },
+        "wording": "sections 1179D(1) (in relation to films and television programmes) and 1179F(1) (in relation to video games); and see also section 1179BA(5)"
+      },
+      {
+        "entry": "qualifying co-production (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-79-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p08065",
+            "label": "1179DQ",
+            "original_anchor": false,
+            "target": "section-1179DQ"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr449",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr449",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr449",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr449"
+        },
+        "wording": "section 1179DQ"
+      },
+      {
+        "entry": "qualifying film (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-83-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p07387",
+            "label": "1179DB",
+            "original_anchor": false,
+            "target": "section-1179DB"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr462",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr462",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr462",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr462"
+        },
+        "wording": "section 1179DB"
+      },
+      {
+        "entry": "qualifying production (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-87-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p07327",
+            "label": "1179D",
+            "original_anchor": false,
+            "target": "section-1179D"
+          },
+          {
+            "code": "p07331",
+            "label": "(1)",
+            "original_anchor": true,
+            "target": "section-1179D-1"
+          },
+          {
+            "code": "p08450",
+            "label": "1179F",
+            "original_anchor": false,
+            "target": "section-1179F"
+          },
+          {
+            "code": "p08454",
+            "label": "(1)",
+            "original_anchor": true,
+            "target": "section-1179F-1"
+          },
+          {
+            "code": "p06435",
+            "label": "1179BA",
+            "original_anchor": false,
+            "target": "section-1179BA"
+          },
+          {
+            "code": "p06473",
+            "label": "(5)",
+            "original_anchor": true,
+            "target": "section-1179BA-5"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr471",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr471",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr471",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr471"
+        },
+        "wording": "sections 1179D(1) (in relation to films and television programmes) and 1179F(1) (in relation to video games); and see also section 1179BA(5)"
+      },
+      {
+        "entry": "qualifying television programme (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-91-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p07448",
+            "label": "1179DE",
+            "original_anchor": false,
+            "target": "section-1179DE"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr472",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr472",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr472",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr472"
+        },
+        "wording": "section 1179DE"
+      },
+      {
+        "entry": "qualifying video game (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-95-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p08480",
+            "label": "1179FA",
+            "original_anchor": false,
+            "target": "section-1179FA"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr474",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr474",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr474",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr474"
+        },
+        "wording": "section 1179FA"
+      },
+      {
+        "entry": "the separate production trade (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-99-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p06412",
+            "label": "1179B",
+            "original_anchor": false,
+            "target": "section-1179B"
+          },
+          {
+            "code": "p06422",
+            "label": "(3)",
+            "original_anchor": true,
+            "target": "section-1179B-3"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr569",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr569",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr569",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr569"
+        },
+        "wording": "section 1179B(3)"
+      },
+      {
+        "entry": "television programme (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-103-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p07429",
+            "label": "1179DD",
+            "original_anchor": false,
+            "target": "section-1179DD"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr630",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr630",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr630",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr630"
+        },
+        "wording": "section 1179DD"
+      },
+      {
+        "entry": "UK expenditure (in Part 14A)",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-107-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p06244",
+            "label": "Part 14A",
+            "original_anchor": true,
+            "target": "part-14A"
+          },
+          {
+            "code": "p06365",
+            "label": "1179AB",
+            "original_anchor": false,
+            "target": "section-1179AB"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr661",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr661",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr661",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr661"
+        },
+        "wording": "section 1179AB"
+      },
+      {
+        "entry": "video game expenditure credit",
+        "inserted_by": "schedule-2-paragraph-5-4",
+        "original": "Legislation-0-3-1-1-111-3-7-3-3-11-3-7-1-0-1-0",
+        "references": [
+          {
+            "code": "p08450",
+            "label": "1179F",
+            "original_anchor": false,
+            "target": "section-1179F"
+          },
+          {
+            "code": "p08472",
+            "label": "(3)",
+            "original_anchor": true,
+            "target": "section-1179F-3"
+          }
+        ],
+        "revised": {
+          "2025-01-01": "tgp1-tbl1-tbd1-tr689",
+          "2025-03-19": "tgp1-tbl1-tbd1-tr689",
+          "2025-03-20": "tgp1-tbl1-tbd1-tr689",
+          "2026-12-01": "tgp1-tbl1-tbd1-tr689"
+        },
+        "wording": "section 1179F(3)"
+      }
+    ],
+    "targets": 43
+  },
+  "manifests": {
+    "identifiers/evidence": "5a9833e421d4f14d36385619124bbeb44d63f9108eb97717122e12076f4939eb",
+    "identifiers/panels": "19e7786e17532c8cec72ed9d7ba8f173b34546a712f0f0d2eebafefbc1764197",
+    "identifiers/print": "54e8221bfa7071987408614a0f056141818ed04dbfbb3287e2ec1333bfce9ba1",
+    "index/evidence": "62c69c7083591ca3b3e849007af1c7e827821a7ff4797a0aed1476626e70f425"
+  },
+  "panels": {
+    "enacted_links": [
+      "enacted",
+      "2025-01-01",
+      "2026-12-01"
+    ],
+    "entries": [
+      {
+        "agrees": true,
+        "first": "p00168",
+        "inserted": "2",
+        "link": "p00168",
+        "link_ordinal": 1,
+        "panels": "1N to 1QA or 138IA",
+        "section": "1MA"
+      },
+      {
+        "agrees": false,
+        "first": "p00169",
+        "inserted": "7",
+        "link": "p00168",
+        "link_ordinal": 2,
+        "panels": "2M, 2MA or 138JA",
+        "section": "2LA"
+      }
+    ],
+    "received_plain": [
+      "2025-01-01",
+      "2026-12-01"
+    ],
+    "same_exception": "5ce8a2b99b272f5f24b3fbdf7db7583e970acce7e2874dc346c3289f09f1e469"
+  },
+  "print_sha256": "e319277130bbed5742df5d44fad09a9d74388bb74676057f0b46ab9e78cd5840",
+  "service": {
+    "alternate": "https://www.legislation.gov.uk/ukpga/2002/40/section/126/2025-01-01#section-126-7",
+    "checked": "2026-12-13T13:21:33+00:00",
+    "http": 404,
+    "ordinal": 63,
+    "original_link_target": "https://www.legislation.gov.uk/ukpga/2024/13/section/332/enacted#section-332-7",
+    "received": "https://www.legislation.gov.uk/ukpga/2002/40/section/332/7/2025-01-01",
+    "references": [
+      "section-332-7",
+      "section-332-6",
+      "section-332-6-a",
+      "section-332-7-a",
+      "section-332-7-c"
+    ],
+    "unrelated": "ukpga/2020/17"
+  },
+  "table_sha256": "5b89b00d4dc9b8f922bc917e6d85197f1d143d44fe0d30ca8de6d6c7b35ee950"
+}

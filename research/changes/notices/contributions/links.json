@@ -1,0 +1,521 @@
+{
+  "edition": "ukpga/2015/5/schedule/1/enacted",
+  "comparison": "ukpga/2015/5/schedule/1/2026-12-01",
+  "annual_checks": {
+    "flagged": 0,
+    "links": 49,
+    "literal": 43,
+    "literal_bracketed": 38,
+    "literal_decimal": 5,
+    "outside": 28,
+    "quoted": 21,
+    "schedules": 49,
+    "unique": 49,
+    "uri_attributes": 44,
+    "with_uris": 8
+  },
+  "agreed_html_links": 49,
+  "duplicate_html_ids": [
+    "schedule-1-paragraph-1",
+    "schedule-1-paragraph-10",
+    "schedule-1-paragraph-19",
+    "schedule-1-paragraph-23",
+    "schedule-1-paragraph-28",
+    "schedule-1-paragraph-32",
+    "schedule-1-paragraph-35"
+  ],
+  "revised_xml_links": 0,
+  "revised_html_fragment_links": 0,
+  "ni_to_gb": 15,
+  "ni_to_gb_in_block": 9,
+  "matching_words": 15,
+  "local_anchor_present": 4,
+  "links": [
+    {
+      "ordinal": 1,
+      "origin": "3/11/5",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": true,
+      "literal": true
+    },
+    {
+      "ordinal": 2,
+      "origin": "3/11/8",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": true,
+      "literal": true
+    },
+    {
+      "ordinal": 3,
+      "origin": "3/11/8",
+      "label": "(6)",
+      "anchor": "p00063",
+      "destination": "3/11/6",
+      "in_block": true,
+      "literal": true
+    },
+    {
+      "ordinal": 4,
+      "origin": "3/11/9/b",
+      "label": "(6)",
+      "anchor": "p00063",
+      "destination": "3/11/6",
+      "in_block": true,
+      "literal": true
+    },
+    {
+      "ordinal": 5,
+      "origin": "3/11/10",
+      "label": "(9)(a)",
+      "anchor": "p00066",
+      "destination": "3/11/9/a",
+      "in_block": true,
+      "literal": false
+    },
+    {
+      "ordinal": 6,
+      "origin": "3/11/11",
+      "label": "(9)(b)",
+      "anchor": "p00067",
+      "destination": "3/11/9/b",
+      "in_block": true,
+      "literal": false
+    },
+    {
+      "ordinal": 7,
+      "origin": "3/11A/1",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": true,
+      "literal": true
+    },
+    {
+      "ordinal": 8,
+      "origin": "3/11A/2",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": true,
+      "literal": true
+    },
+    {
+      "ordinal": 9,
+      "origin": "3/11A/3",
+      "label": "(5)",
+      "anchor": "p00062",
+      "destination": "3/11/5",
+      "in_block": true,
+      "literal": true
+    },
+    {
+      "ordinal": 10,
+      "origin": "3/11A/3",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": true,
+      "literal": true
+    },
+    {
+      "ordinal": 11,
+      "origin": "4/2",
+      "label": "(6)",
+      "anchor": "p00063",
+      "destination": "3/11/6",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 12,
+      "origin": "4/8/a",
+      "label": "(6)",
+      "anchor": "p00063",
+      "destination": "3/11/6",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 13,
+      "origin": "4/8/b",
+      "label": "(8)",
+      "anchor": "p00064",
+      "destination": "3/11/8",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 14,
+      "origin": "5",
+      "label": "(8)",
+      "anchor": "p00064",
+      "destination": "3/11/8",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 15,
+      "origin": "8",
+      "label": "(8)",
+      "anchor": "p00064",
+      "destination": "3/11/8",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 16,
+      "origin": "8",
+      "label": "(9)",
+      "anchor": "p00065",
+      "destination": "3/11/9",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 17,
+      "origin": "12/11/5",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": true,
+      "literal": true,
+      "counterpart": "12/11/2",
+      "counterpart_id": "p00075",
+      "matching_words": true
+    },
+    {
+      "ordinal": 18,
+      "origin": "12/11/8",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": true,
+      "literal": true,
+      "counterpart": "12/11/2",
+      "counterpart_id": "p00075",
+      "matching_words": true
+    },
+    {
+      "ordinal": 19,
+      "origin": "12/11/8",
+      "label": "(6)",
+      "anchor": "p00063",
+      "destination": "3/11/6",
+      "in_block": true,
+      "literal": true,
+      "counterpart": "12/11/6",
+      "counterpart_id": null,
+      "matching_words": true
+    },
+    {
+      "ordinal": 20,
+      "origin": "12/11/9/b",
+      "label": "(6)",
+      "anchor": "p00063",
+      "destination": "3/11/6",
+      "in_block": true,
+      "literal": true,
+      "counterpart": "12/11/6",
+      "counterpart_id": null,
+      "matching_words": true
+    },
+    {
+      "ordinal": 21,
+      "origin": "12/11/10",
+      "label": "(9)(a)",
+      "anchor": "p00066",
+      "destination": "3/11/9/a",
+      "in_block": true,
+      "literal": false,
+      "counterpart": "12/11/9/a",
+      "counterpart_id": null,
+      "matching_words": true
+    },
+    {
+      "ordinal": 22,
+      "origin": "12/11/11",
+      "label": "(9)(b)",
+      "anchor": "p00067",
+      "destination": "3/11/9/b",
+      "in_block": true,
+      "literal": false,
+      "counterpart": "12/11/9/b",
+      "counterpart_id": null,
+      "matching_words": true
+    },
+    {
+      "ordinal": 23,
+      "origin": "12/11A/2",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": true,
+      "literal": true,
+      "counterpart": "12/11/2",
+      "counterpart_id": "p00075",
+      "matching_words": true
+    },
+    {
+      "ordinal": 24,
+      "origin": "12/11A/3",
+      "label": "(5)",
+      "anchor": "p00062",
+      "destination": "3/11/5",
+      "in_block": true,
+      "literal": true,
+      "counterpart": "12/11/5",
+      "counterpart_id": null,
+      "matching_words": true
+    },
+    {
+      "ordinal": 25,
+      "origin": "12/11A/3",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": true,
+      "literal": true,
+      "counterpart": "12/11/2",
+      "counterpart_id": "p00075",
+      "matching_words": true
+    },
+    {
+      "ordinal": 26,
+      "origin": "13/2",
+      "label": "(6)",
+      "anchor": "p00063",
+      "destination": "3/11/6",
+      "in_block": false,
+      "literal": true,
+      "counterpart": "12/11/6",
+      "counterpart_id": null,
+      "matching_words": true
+    },
+    {
+      "ordinal": 27,
+      "origin": "13/8/a",
+      "label": "(6)",
+      "anchor": "p00063",
+      "destination": "3/11/6",
+      "in_block": false,
+      "literal": true,
+      "counterpart": "12/11/6",
+      "counterpart_id": null,
+      "matching_words": true
+    },
+    {
+      "ordinal": 28,
+      "origin": "13/8/b",
+      "label": "(8)",
+      "anchor": "p00064",
+      "destination": "3/11/8",
+      "in_block": false,
+      "literal": true,
+      "counterpart": "12/11/8",
+      "counterpart_id": null,
+      "matching_words": true
+    },
+    {
+      "ordinal": 29,
+      "origin": "14",
+      "label": "(8)",
+      "anchor": "p00064",
+      "destination": "3/11/8",
+      "in_block": false,
+      "literal": true,
+      "counterpart": "12/11/8",
+      "counterpart_id": null,
+      "matching_words": true
+    },
+    {
+      "ordinal": 30,
+      "origin": "17",
+      "label": "(8)",
+      "anchor": "p00064",
+      "destination": "3/11/8",
+      "in_block": false,
+      "literal": true,
+      "counterpart": "12/11/8",
+      "counterpart_id": null,
+      "matching_words": true
+    },
+    {
+      "ordinal": 31,
+      "origin": "17",
+      "label": "(9)",
+      "anchor": "p00065",
+      "destination": "3/11/9",
+      "in_block": false,
+      "literal": true,
+      "counterpart": "12/11/9",
+      "counterpart_id": null,
+      "matching_words": true
+    },
+    {
+      "ordinal": 32,
+      "origin": "20/a",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 33,
+      "origin": "20/a",
+      "label": "(6)",
+      "anchor": "p00063",
+      "destination": "3/11/6",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 34,
+      "origin": "21/2",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 35,
+      "origin": "21/2",
+      "label": "(6)",
+      "anchor": "p00063",
+      "destination": "3/11/6",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 36,
+      "origin": "21/3/a",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 37,
+      "origin": "21/3/a",
+      "label": "(6)",
+      "anchor": "p00063",
+      "destination": "3/11/6",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 38,
+      "origin": "22/a",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 39,
+      "origin": "22/a",
+      "label": "(6)",
+      "anchor": "p00063",
+      "destination": "3/11/6",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 40,
+      "origin": "25/1A",
+      "label": "(2)",
+      "anchor": "p00061",
+      "destination": "3/11/2",
+      "in_block": true,
+      "literal": true
+    },
+    {
+      "ordinal": 41,
+      "origin": "29/1A",
+      "label": "(2)",
+      "anchor": "p00075",
+      "destination": "12/11/2",
+      "in_block": true,
+      "literal": true
+    },
+    {
+      "ordinal": 42,
+      "origin": "34/2",
+      "label": "(1)",
+      "anchor": "schedule-1-paragraph-34-1",
+      "destination": "34/1",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 43,
+      "origin": "35",
+      "label": "36",
+      "anchor": "schedule-1-paragraph-36",
+      "destination": "36",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 44,
+      "origin": "36",
+      "label": "4",
+      "anchor": "schedule-1-paragraph-4",
+      "destination": "4",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 45,
+      "origin": "36",
+      "label": "9(2)",
+      "anchor": "schedule-1-paragraph-9-2",
+      "destination": "9/2",
+      "in_block": false,
+      "literal": false
+    },
+    {
+      "ordinal": 46,
+      "origin": "36",
+      "label": "13",
+      "anchor": "schedule-1-paragraph-13",
+      "destination": "13",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 47,
+      "origin": "36",
+      "label": "18(2)",
+      "anchor": "schedule-1-paragraph-18-2",
+      "destination": "18/2",
+      "in_block": false,
+      "literal": false
+    },
+    {
+      "ordinal": 48,
+      "origin": "36",
+      "label": "27",
+      "anchor": "schedule-1-paragraph-27",
+      "destination": "27",
+      "in_block": false,
+      "literal": true
+    },
+    {
+      "ordinal": 49,
+      "origin": "36",
+      "label": "31",
+      "anchor": "schedule-1-paragraph-31",
+      "destination": "31",
+      "in_block": false,
+      "literal": true
+    }
+  ]
+}

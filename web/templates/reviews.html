@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters, review %}
+{% block main %}
+{{ intro('Review records', 'A second AI researcher challenged each of the proposals and drafts. These records show the objections, sources checked and resulting decisions. No human expert review has taken place.', [('review','Critical review')]) }}
+{{ filters('reviews','Find a review', [('kind','Material',[('Proposal','Proposal'),('Draft','Draft')])], 'Search by subject or identifier') }}
+<div class="collection" id="reviews">
+{% for item in items %}
+  <article data-item data-kind="{{ item.kind }}" id="{{ item.id }}">
+    <h2><a href="{{ item.id }}.html">{{ item.title }}</a></h2>
+    {{ review(item,registry) }}
+  </article>
+{% endfor %}
+</div>
+{% endblock %}

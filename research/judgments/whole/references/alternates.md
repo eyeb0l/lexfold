@@ -1,0 +1,5 @@
+# Could the choice of case page change a direction?
+
+Additional plan, 13 December 2026. The primary results are fixed. The [original study](../../README.md) identified 161 in-period web copies for 130 judgments. Three citations have different normalised texts. The extra 31 copies for 23 citations are held outside the comparison with the PDF. They give a separate way to check how much the choice of web copy matters.
+
+Before running the grammar on those copies, fix the following comparison. Use the same recorded HTML reading receipts, the same paragraph boundary rule and both [grammars](phrases.py). Within each neutral citation compare the count of numbered spans, and the ordered lists of source number, direction and printed numbers. Compare the anonymised structural codes, enclosing quotation marks and offsets separately. Keep the dates and file digests bound to the original register. Show any mismatches and do not substitute a more convenient copy for the one selected. A match would leave open any difference in the words leading up to the reference or found at its destination.

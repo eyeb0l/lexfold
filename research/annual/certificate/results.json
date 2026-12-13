@@ -1,0 +1,2326 @@
+{
+  "files": 67,
+  "nonempty": 44,
+  "totals": {
+    "body": 13178,
+    "flag_pair": 11,
+    "flag_self": 40,
+    "links": 19542,
+    "pair": 4550,
+    "quoted": 8660,
+    "quoted_flag_pair": 4,
+    "quoted_flag_self": 1,
+    "quoted_pair": 2247,
+    "quoted_self": 1,
+    "schedules": 6364,
+    "self": 659
+  },
+  "documents": [
+    {
+      "key": "ukpga/2025/1/enacted",
+      "ticks": 1099,
+      "outside_scope": 0,
+      "sha256": "e2b6a94a37983fba568f7310cf8ae3aa3b159093547e5b1df2ac9c077cee3369",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/1/enacted/data.xml",
+      "observed": "2026-12-13T03:29:33+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "ukpga/2025/2/enacted",
+      "ticks": 9112,
+      "outside_scope": 0,
+      "sha256": "57175da3443f795f85f8ebe26911fb03b85bb1e89afccb8bad22ceb11057faa7",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/2/enacted/data.xml",
+      "observed": "2026-12-13T03:29:38+00:00",
+      "counts": {
+        "body": 23,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 39,
+        "pair": 10,
+        "quoted": 0,
+        "schedules": 16,
+        "self": 6
+      }
+    },
+    {
+      "key": "ukpga/2025/3/enacted",
+      "ticks": 1162,
+      "outside_scope": 0,
+      "sha256": "5a37329cc785dd95d63a4b7f2a50e93dfa6190126654d04a47e643e0508a47e7",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/3/enacted/data.xml",
+      "observed": "2026-12-13T03:29:43+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "ukpga/2025/4/enacted",
+      "ticks": 16602,
+      "outside_scope": 0,
+      "sha256": "3a51d28cee2a9deae8ea310da230be70bc105fece81d4ca2a1ff9eeb91a15941",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/4/enacted/data.xml",
+      "observed": "2026-12-13T03:29:48+00:00",
+      "counts": {
+        "body": 34,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 34,
+        "pair": 4,
+        "quoted": 16,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 2,
+        "self": 5
+      }
+    },
+    {
+      "key": "ukpga/2025/5/enacted",
+      "ticks": 47259,
+      "outside_scope": 0,
+      "sha256": "22efb55059e6c76e1498e0b020c14ec17e0ecbc27add235548fc3d903ef648d0",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/5/enacted/data.xml",
+      "observed": "2026-12-13T03:29:53+00:00",
+      "counts": {
+        "body": 130,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 130,
+        "pair": 17,
+        "quoted": 71,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 12,
+        "self": 9
+      }
+    },
+    {
+      "key": "ukpga/2025/6/enacted",
+      "ticks": 157228,
+      "outside_scope": 0,
+      "sha256": "9cc97e11e5e701821947c5054728c7244decc3b7a8744db42de88ee148fa29f1",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/6/enacted/data.xml",
+      "observed": "2026-12-13T03:29:58+00:00",
+      "counts": {
+        "body": 32,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 32,
+        "pair": 5,
+        "quoted": 0,
+        "self": 3
+      }
+    },
+    {
+      "key": "ukpga/2025/7/enacted",
+      "ticks": 4983,
+      "outside_scope": 0,
+      "sha256": "35848aa5e8ad43fc42dd4765eb80adbc0fc6330d81ad78477ce4d215cb7c3811",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/7/enacted/data.xml",
+      "observed": "2026-12-13T03:30:03+00:00",
+      "counts": {
+        "body": 5,
+        "flag_pair": 0,
+        "links": 5,
+        "pair": 1,
+        "quoted": 3,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 1
+      }
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "ticks": 504846,
+      "outside_scope": 0,
+      "sha256": "dd3d383fb4e8f184970bbf5367285546fd1a8ad2f5ab8346a9a5d3f2a640d3a4",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/8/enacted/data.xml",
+      "observed": "2026-12-13T03:30:09+00:00",
+      "counts": {
+        "body": 307,
+        "flag_pair": 2,
+        "flag_self": 16,
+        "links": 1260,
+        "pair": 233,
+        "quoted": 686,
+        "quoted_flag_pair": 2,
+        "quoted_pair": 152,
+        "schedules": 953,
+        "self": 74
+      }
+    },
+    {
+      "key": "ukpga/2025/9/enacted",
+      "ticks": 1260,
+      "outside_scope": 0,
+      "sha256": "4afe5bfaa66048834a62324cfe120fe2e725aa9dcc544c6f9a54bd2cdef19c59",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/9/enacted/data.xml",
+      "observed": "2026-12-13T03:30:14+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "ukpga/2025/10/enacted",
+      "ticks": 94671,
+      "outside_scope": 0,
+      "sha256": "10412cd0b26e4b62637fb35aa60706a557705c8295d4c1b7e840a60c97ecbff8",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/10/enacted/data.xml",
+      "observed": "2026-12-13T03:30:19+00:00",
+      "counts": {
+        "body": 233,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 437,
+        "pair": 92,
+        "quoted": 94,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 26,
+        "schedules": 204,
+        "self": 37
+      }
+    },
+    {
+      "key": "ukpga/2025/11/enacted",
+      "ticks": 2195,
+      "outside_scope": 0,
+      "sha256": "e084420c4f6c63e36de330b8b3c2d4fa276143d8499dad704216e70361fee266",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/11/enacted/data.xml",
+      "observed": "2026-12-13T03:30:24+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "ukpga/2025/12/enacted",
+      "ticks": 10531,
+      "outside_scope": 0,
+      "sha256": "9e199fdf4c3c481c81ef6338395478225b99d971f6e1b813b6634b25404d719b",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/12/enacted/data.xml",
+      "observed": "2026-12-13T03:30:29+00:00",
+      "counts": {
+        "body": 66,
+        "flag_pair": 0,
+        "links": 66,
+        "pair": 32,
+        "quoted": 60,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 32
+      }
+    },
+    {
+      "key": "ukpga/2025/13/enacted",
+      "ticks": 9403,
+      "outside_scope": 0,
+      "sha256": "9fd5e4513b1673531ad227413705fceb236754937b4c5fa19d61408c7c8f927c",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/13/enacted/data.xml",
+      "observed": "2026-12-13T03:30:35+00:00",
+      "counts": {
+        "body": 36,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 36,
+        "pair": 10,
+        "quoted": 0,
+        "self": 8
+      }
+    },
+    {
+      "key": "ukpga/2025/14/enacted",
+      "ticks": 20598,
+      "outside_scope": 0,
+      "sha256": "ce0b4f5510fe5dab1a8358d24d825597f9da7f1a948d5ce6285064d7691f88f2",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/14/enacted/data.xml",
+      "observed": "2026-12-13T03:30:40+00:00",
+      "counts": {
+        "body": 29,
+        "flag_self": 0,
+        "links": 33,
+        "quoted": 4,
+        "schedules": 4,
+        "self": 4
+      }
+    },
+    {
+      "key": "ukpga/2025/15/enacted",
+      "ticks": 9364,
+      "outside_scope": 0,
+      "sha256": "9189d920c1222d323e2e9401489a9325ed624ffcfb1c6a6764fb30f06f90ed54",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/15/enacted/data.xml",
+      "observed": "2026-12-13T03:30:45+00:00",
+      "counts": {
+        "body": 36,
+        "flag_pair": 0,
+        "links": 36,
+        "pair": 5,
+        "quoted": 26,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 5
+      }
+    },
+    {
+      "key": "ukpga/2025/16/enacted",
+      "ticks": 8030,
+      "outside_scope": 0,
+      "sha256": "3d3e58f4a5ed148b15b08ee1f5e261c07057079aa4a96d20366f8daff384d5c8",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/16/enacted/data.xml",
+      "observed": "2026-12-13T03:30:50+00:00",
+      "counts": {
+        "body": 20,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 20,
+        "pair": 2,
+        "quoted": 0,
+        "self": 11
+      }
+    },
+    {
+      "key": "ukpga/2025/17/enacted",
+      "ticks": 1423,
+      "outside_scope": 0,
+      "sha256": "468e6aa57b8b1df38d06ca2e66f980c2410e2b29c3b53d25fdfa87ede03c1655",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/17/enacted/data.xml",
+      "observed": "2026-12-13T03:30:55+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "ukpga/2025/18/enacted",
+      "ticks": 489762,
+      "outside_scope": 0,
+      "sha256": "0fddcd319ebee5ca649271fb5286b0434f604450cb5c1185e005caa0d98ab946",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/18/enacted/data.xml",
+      "observed": "2026-12-13T03:31:00+00:00",
+      "counts": {
+        "body": 1273,
+        "flag_pair": 0,
+        "links": 1538,
+        "pair": 327,
+        "quoted": 617,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 133,
+        "schedules": 265
+      }
+    },
+    {
+      "key": "ukpga/2025/19/enacted",
+      "ticks": 159908,
+      "outside_scope": 0,
+      "sha256": "ecf342e863028410c00e68a9b021e345747d6d8a76fc3daa0741620ba4d4c627",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/19/enacted/data.xml",
+      "observed": "2026-12-13T03:31:06+00:00",
+      "counts": {
+        "body": 33,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 33,
+        "pair": 7,
+        "quoted": 0,
+        "self": 6
+      }
+    },
+    {
+      "key": "ukpga/2025/20/enacted",
+      "ticks": 28211,
+      "outside_scope": 0,
+      "sha256": "38ba739e22021d33f5f15e047add66086a37c661d5910c4011fee1e1b167d8d1",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/20/enacted/data.xml",
+      "observed": "2026-12-13T03:31:11+00:00",
+      "counts": {
+        "body": 122,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 122,
+        "pair": 30,
+        "quoted": 0,
+        "self": 8
+      }
+    },
+    {
+      "key": "ukpga/2025/21/enacted",
+      "ticks": 240617,
+      "outside_scope": 0,
+      "sha256": "d30066f3eb78142247c28fa6d27dc86a933e50e134052458ea1fa216f1a82d77",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/21/enacted/data.xml",
+      "observed": "2026-12-13T03:31:16+00:00",
+      "counts": {
+        "body": 963,
+        "flag_pair": 2,
+        "flag_self": 6,
+        "links": 1547,
+        "pair": 342,
+        "quoted": 45,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 16,
+        "schedules": 584,
+        "self": 84
+      }
+    },
+    {
+      "key": "ukpga/2025/22/enacted",
+      "ticks": 29726,
+      "outside_scope": 0,
+      "sha256": "eecd37d628d611576db025c6b6c354a3f0a851c26454e0d48417523587cec3f6",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/22/enacted/data.xml",
+      "observed": "2026-12-13T03:31:21+00:00",
+      "counts": {
+        "body": 21,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 51,
+        "pair": 6,
+        "quoted": 12,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 4,
+        "schedules": 30,
+        "self": 12
+      }
+    },
+    {
+      "key": "ukpga/2025/23/enacted",
+      "ticks": 22962,
+      "outside_scope": 0,
+      "sha256": "8a05303d90bfbaa2f02202faf75466b0777703f82bdd1131636a00e62bd74f99",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/23/enacted/data.xml",
+      "observed": "2026-12-13T03:31:26+00:00",
+      "counts": {
+        "body": 50,
+        "flag_pair": 0,
+        "links": 61,
+        "pair": 14,
+        "quoted": 47,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 13,
+        "schedules": 11
+      }
+    },
+    {
+      "key": "ukpga/2025/24/enacted",
+      "ticks": 97077,
+      "outside_scope": 0,
+      "sha256": "54f48728b2e29f50159abcf278a6525f212b131b929dea2bb465bb2158dd483b",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/24/enacted/data.xml",
+      "observed": "2026-12-13T03:31:31+00:00",
+      "counts": {
+        "body": 209,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 265,
+        "pair": 55,
+        "quoted": 173,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 46,
+        "schedules": 56,
+        "self": 18
+      }
+    },
+    {
+      "key": "ukpga/2025/25/enacted",
+      "ticks": 2133,
+      "outside_scope": 0,
+      "sha256": "1590c2267db9fb0613ab5cf09543c3ffffc768fadaacad897f4234d76739e1c7",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/25/enacted/data.xml",
+      "observed": "2026-12-13T02:32:18+00:00",
+      "counts": {
+        "body": 4,
+        "flag_pair": 0,
+        "links": 4,
+        "pair": 1,
+        "quoted": 1
+      }
+    },
+    {
+      "key": "ukpga/2025/26/enacted",
+      "ticks": 483319,
+      "outside_scope": 0,
+      "sha256": "a9989c58e9c51a5b4ae20226f8fc16aed12362aacdc674e8ffeef3c40287fb30",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/26/enacted/data.xml",
+      "observed": "2026-12-13T03:31:37+00:00",
+      "counts": {
+        "body": 1598,
+        "flag_pair": 1,
+        "flag_self": 0,
+        "links": 1903,
+        "pair": 337,
+        "quoted": 717,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 152,
+        "schedules": 305,
+        "self": 169
+      }
+    },
+    {
+      "key": "ukpga/2025/27/enacted",
+      "ticks": 12639,
+      "outside_scope": 0,
+      "sha256": "f2b29245fc3b24f54d7b8743447ce1fb0ecbb7e4e75bcf0183cc304632e21f6f",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/27/enacted/data.xml",
+      "observed": "2026-12-13T03:31:42+00:00",
+      "counts": {
+        "body": 17,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 17,
+        "pair": 1,
+        "quoted": 6,
+        "self": 1
+      }
+    },
+    {
+      "key": "ukpga/2025/28/enacted",
+      "ticks": 229761,
+      "outside_scope": 0,
+      "sha256": "f99ada84c97033d14f2c808abc6aaca35e1c81e040835274643058c28a29e061",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/28/enacted/data.xml",
+      "observed": "2026-12-13T03:31:47+00:00",
+      "counts": {
+        "body": 577,
+        "flag_pair": 0,
+        "links": 807,
+        "pair": 186,
+        "quoted": 301,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 77,
+        "schedules": 230
+      }
+    },
+    {
+      "key": "ukpga/2025/29/enacted",
+      "ticks": 1038,
+      "outside_scope": 0,
+      "sha256": "70b8f0d3398b62a9088625ad9cc73ce50c6673048134d62832b9583d4122dfee",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/29/enacted/data.xml",
+      "observed": "2026-12-13T03:31:52+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "ukpga/2025/30/enacted",
+      "ticks": 20089,
+      "outside_scope": 0,
+      "sha256": "0bde2bec0ad5d72f28011161a13ea093035d7c779580fd1d687c383e224faa03",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/30/enacted/data.xml",
+      "observed": "2026-12-13T03:31:57+00:00",
+      "counts": {
+        "body": 64,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 64,
+        "pair": 8,
+        "quoted": 0,
+        "self": 3
+      }
+    },
+    {
+      "key": "ukpga/2025/31/enacted",
+      "ticks": 181085,
+      "outside_scope": 0,
+      "sha256": "7c1ddb73fe0f7605eb8810fa00060034b69b4986b21b28072f1e61ada3c0c31f",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/31/enacted/data.xml",
+      "observed": "2026-12-13T03:32:03+00:00",
+      "counts": {
+        "body": 581,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 702,
+        "pair": 134,
+        "quoted": 197,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 38,
+        "schedules": 121,
+        "self": 4
+      }
+    },
+    {
+      "key": "ukpga/2025/32/enacted",
+      "ticks": 9315,
+      "outside_scope": 0,
+      "sha256": "838ab088c5478caeb684bf0f7f7f5d7cd3392d978d48c13731e4359e4e423058",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/32/enacted/data.xml",
+      "observed": "2026-12-13T03:32:08+00:00",
+      "counts": {
+        "body": 14,
+        "flag_pair": 0,
+        "links": 19,
+        "pair": 1,
+        "quoted": 15,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 1,
+        "schedules": 5
+      }
+    },
+    {
+      "key": "ukpga/2025/33/enacted",
+      "ticks": 172197,
+      "outside_scope": 0,
+      "sha256": "05063b815eba72e883b688837bcaa83d464404a8c48b4d7407d389422ba70e16",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/33/enacted/data.xml",
+      "observed": "2026-12-13T03:32:13+00:00",
+      "counts": {
+        "body": 302,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 434,
+        "pair": 105,
+        "quoted": 318,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 82,
+        "schedules": 132,
+        "self": 9
+      }
+    },
+    {
+      "key": "ukpga/2025/34/enacted",
+      "ticks": 384447,
+      "outside_scope": 0,
+      "sha256": "380b244382d728fe1decc4fca1b2dd658bc2d6e0868de5dde39cc4eb0cdd7570",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/34/enacted/data.xml",
+      "observed": "2026-12-13T03:32:18+00:00",
+      "counts": {
+        "body": 1202,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 1331,
+        "pair": 263,
+        "quoted": 618,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 125,
+        "schedules": 129,
+        "self": 13
+      }
+    },
+    {
+      "key": "ukpga/2025/35/enacted",
+      "ticks": 1375,
+      "outside_scope": 0,
+      "sha256": "3363f56ed75acc61ee7f7d5586711cf4d7b96c6c2dd610e7de9bf5f1ed7ef288",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/35/enacted/data.xml",
+      "observed": "2026-12-13T03:32:23+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "ukpga/2025/36/enacted",
+      "ticks": 604243,
+      "outside_scope": 0,
+      "sha256": "fb64f0f0b0696f7acdc3f39cf314487827d579f22a5b83e8b6411f4c3cbf196f",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/36/enacted/data.xml",
+      "observed": "2026-12-13T03:32:29+00:00",
+      "counts": {
+        "body": 1277,
+        "flag_pair": 2,
+        "flag_self": 0,
+        "links": 3082,
+        "pair": 877,
+        "quoted": 2215,
+        "quoted_flag_pair": 2,
+        "quoted_pair": 700,
+        "schedules": 1805,
+        "self": 3
+      }
+    },
+    {
+      "key": "asp/2025/1/enacted",
+      "ticks": 16240,
+      "outside_scope": 0,
+      "sha256": "f485d9013cd44a5c5f57d3b082c5c192adcd63c1f326bd0da3addb6c48d21c44",
+      "url": "https://www.legislation.gov.uk/asp/2025/1/enacted/data.xml",
+      "observed": "2026-12-13T03:32:34+00:00",
+      "counts": {
+        "body": 18,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 28,
+        "pair": 3,
+        "quoted": 12,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 2,
+        "schedules": 10,
+        "self": 1
+      }
+    },
+    {
+      "key": "asp/2025/2/enacted",
+      "ticks": 103990,
+      "outside_scope": 0,
+      "sha256": "866b42de279b85ac477a7f08d18bd82ca23c72cf8f5d7a9eae5819bef3c9c282",
+      "url": "https://www.legislation.gov.uk/asp/2025/2/enacted/data.xml",
+      "observed": "2026-12-13T03:32:40+00:00",
+      "counts": {
+        "body": 351,
+        "flag_pair": 1,
+        "links": 351,
+        "pair": 84,
+        "quoted": 341,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 78
+      }
+    },
+    {
+      "key": "asp/2025/3/enacted",
+      "ticks": 68973,
+      "outside_scope": 0,
+      "sha256": "495d009c996f69920a9757b76c592608982c3314e886601a0f66040bebe73ecf",
+      "url": "https://www.legislation.gov.uk/asp/2025/3/enacted/data.xml",
+      "observed": "2026-12-13T03:32:45+00:00",
+      "counts": {
+        "body": 285,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 287,
+        "pair": 85,
+        "quoted": 0,
+        "schedules": 2,
+        "self": 5
+      }
+    },
+    {
+      "key": "asp/2025/4/enacted",
+      "ticks": 121123,
+      "outside_scope": 0,
+      "sha256": "7da7c1bc95a902f2fe6606c25b832c2c6441ff510b414527be5c15874db7adb9",
+      "url": "https://www.legislation.gov.uk/asp/2025/4/enacted/data.xml",
+      "observed": "2026-12-13T03:32:51+00:00",
+      "counts": {
+        "body": 207,
+        "flag_pair": 0,
+        "flag_self": 9,
+        "links": 211,
+        "pair": 28,
+        "quoted": 44,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 2,
+        "schedules": 4,
+        "self": 13
+      }
+    },
+    {
+      "key": "asp/2025/5/enacted",
+      "ticks": 48931,
+      "outside_scope": 0,
+      "sha256": "b0b5e4d833c54fa7989bdcfca2e756ee3399154bf14207d3b22a51a9542ae2e2",
+      "url": "https://www.legislation.gov.uk/asp/2025/5/enacted/data.xml",
+      "observed": "2026-12-13T03:33:16+00:00",
+      "counts": {
+        "body": 90,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 90,
+        "pair": 31,
+        "quoted": 76,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 26,
+        "self": 1
+      }
+    },
+    {
+      "key": "asp/2025/6/enacted",
+      "ticks": 8673,
+      "outside_scope": 0,
+      "sha256": "d5b5814b733d68c903f98d941fda4c02f7976c86fab9181c0788db81703e999e",
+      "url": "https://www.legislation.gov.uk/asp/2025/6/enacted/data.xml",
+      "observed": "2026-12-13T03:33:21+00:00",
+      "counts": {
+        "body": 15,
+        "flag_pair": 0,
+        "links": 15,
+        "pair": 2,
+        "quoted": 0
+      }
+    },
+    {
+      "key": "asp/2025/7/enacted",
+      "ticks": 24569,
+      "outside_scope": 0,
+      "sha256": "5a2e6be76a1357834469b1d2a113149e74cf1ea22cf9825d928f91cd58b69610",
+      "url": "https://www.legislation.gov.uk/asp/2025/7/enacted/data.xml",
+      "observed": "2026-12-13T03:33:26+00:00",
+      "counts": {
+        "body": 28,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 28,
+        "pair": 5,
+        "quoted": 0,
+        "self": 6
+      }
+    },
+    {
+      "key": "asp/2025/8/enacted",
+      "ticks": 407510,
+      "outside_scope": 0,
+      "sha256": "a4bc9df71d8fb866e365f060d33c024ed03904aaff97c4b58035e7c53e385e7b",
+      "url": "https://www.legislation.gov.uk/asp/2025/8/enacted/data.xml",
+      "observed": "2026-12-13T03:33:33+00:00",
+      "counts": {
+        "body": 596,
+        "flag_pair": 0,
+        "flag_self": 1,
+        "links": 1018,
+        "pair": 279,
+        "quoted": 509,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 155,
+        "schedules": 422,
+        "self": 40
+      }
+    },
+    {
+      "key": "asp/2025/9/enacted",
+      "ticks": 54658,
+      "outside_scope": 0,
+      "sha256": "75695119db47af981ecc1bfa0051cfde378e7d3520e7e110f4a543ee9511912b",
+      "url": "https://www.legislation.gov.uk/asp/2025/9/enacted/data.xml",
+      "observed": "2026-12-13T03:33:39+00:00",
+      "counts": {
+        "body": 94,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 94,
+        "pair": 16,
+        "quoted": 27,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 5,
+        "self": 2
+      }
+    },
+    {
+      "key": "asp/2025/10/enacted",
+      "ticks": 74217,
+      "outside_scope": 0,
+      "sha256": "fbb8d2d81036d25094fe5c435efdfa2fcf2ee0c4aa91a1e4ff0a9bd486ff4a35",
+      "url": "https://www.legislation.gov.uk/asp/2025/10/enacted/data.xml",
+      "observed": "2026-12-13T03:33:44+00:00",
+      "counts": {
+        "body": 129,
+        "flag_pair": 0,
+        "links": 129,
+        "pair": 35,
+        "quoted": 88,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 27
+      }
+    },
+    {
+      "key": "asp/2025/11/enacted",
+      "ticks": 113099,
+      "outside_scope": 0,
+      "sha256": "3fc1432e0b9d3e9d071cb82d52199b560a65a071b14cf652664beb506a9c8882",
+      "url": "https://www.legislation.gov.uk/asp/2025/11/enacted/data.xml",
+      "observed": "2026-12-13T03:34:09+00:00",
+      "counts": {
+        "body": 199,
+        "flag_pair": 1,
+        "flag_self": 1,
+        "links": 315,
+        "pair": 93,
+        "quoted": 0,
+        "schedules": 116,
+        "self": 12
+      }
+    },
+    {
+      "key": "asp/2025/12/enacted",
+      "ticks": 227339,
+      "outside_scope": 0,
+      "sha256": "a6f02e8c2cf8a18c292436059801ca9313c9f8c5624c59db8b56e36bd7506d98",
+      "url": "https://www.legislation.gov.uk/asp/2025/12/enacted/data.xml",
+      "observed": "2026-12-13T03:34:16+00:00",
+      "counts": {
+        "body": 335,
+        "flag_pair": 1,
+        "flag_self": 0,
+        "links": 501,
+        "pair": 84,
+        "quoted": 251,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 37,
+        "schedules": 166,
+        "self": 3
+      }
+    },
+    {
+      "key": "asp/2025/13/enacted",
+      "ticks": 190141,
+      "outside_scope": 0,
+      "sha256": "05daa2921ebf29735032ec3bc49291b050c2f1e3ff8aef187ed78d4fbf7e8b5b",
+      "url": "https://www.legislation.gov.uk/asp/2025/13/enacted/data.xml",
+      "observed": "2026-12-13T03:34:22+00:00",
+      "counts": {
+        "body": 843,
+        "flag_pair": 0,
+        "flag_self": 1,
+        "links": 961,
+        "pair": 308,
+        "quoted": 639,
+        "quoted_flag_pair": 0,
+        "quoted_flag_self": 1,
+        "quoted_pair": 195,
+        "quoted_self": 1,
+        "schedules": 118,
+        "self": 1
+      }
+    },
+    {
+      "key": "asp/2025/14/enacted",
+      "ticks": 86172,
+      "outside_scope": 0,
+      "sha256": "765505fe96d1ba290ee44dede2328d77b0cf6f57c13eb8d24e2612a1baaf7e63",
+      "url": "https://www.legislation.gov.uk/asp/2025/14/enacted/data.xml",
+      "observed": "2026-12-13T03:34:28+00:00",
+      "counts": {
+        "body": 184,
+        "flag_pair": 0,
+        "flag_self": 0,
+        "links": 210,
+        "pair": 58,
+        "quoted": 0,
+        "schedules": 26,
+        "self": 16
+      }
+    },
+    {
+      "key": "asp/2025/15/enacted",
+      "ticks": 291647,
+      "outside_scope": 0,
+      "sha256": "bf707e597d01ecae9b3b4fa6863fe46c68dfc230e245abead69abaef74563460",
+      "url": "https://www.legislation.gov.uk/asp/2025/15/enacted/data.xml",
+      "observed": "2026-12-13T03:34:35+00:00",
+      "counts": {
+        "body": 546,
+        "flag_pair": 1,
+        "flag_self": 6,
+        "links": 1196,
+        "pair": 334,
+        "quoted": 431,
+        "quoted_flag_pair": 0,
+        "quoted_pair": 103,
+        "schedules": 650,
+        "self": 72
+      }
+    },
+    {
+      "key": "nia/2025/1/enacted",
+      "ticks": 113093,
+      "outside_scope": 0,
+      "sha256": "870955ced377a2db30577d21ddf5be52baa6464993aeba4b348cd9828a4f30dc",
+      "url": "https://www.legislation.gov.uk/nia/2025/1/enacted/data.xml",
+      "observed": "2026-12-13T03:34:41+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "nia/2025/2/enacted",
+      "ticks": 2795,
+      "outside_scope": 0,
+      "sha256": "8337aac22b11cc4ba865b968e4ffd9626ade00f3161ba14819377fecbf8b745c",
+      "url": "https://www.legislation.gov.uk/nia/2025/2/enacted/data.xml",
+      "observed": "2026-12-13T03:34:46+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "nia/2025/3/enacted",
+      "ticks": 3474,
+      "outside_scope": 0,
+      "sha256": "b54a7493fd8970feca467594d23818fe1d6620cea843f7b78027ce21a0a4f086",
+      "url": "https://www.legislation.gov.uk/nia/2025/3/enacted/data.xml",
+      "observed": "2026-12-13T03:34:52+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "nia/2025/4/enacted",
+      "ticks": 61624,
+      "outside_scope": 0,
+      "sha256": "068f31808644023693e3e027a5bad53226fa034a488c9c85f1a25d96abf67fa1",
+      "url": "https://www.legislation.gov.uk/nia/2025/4/enacted/data.xml",
+      "observed": "2026-12-13T03:34:57+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "nia/2025/5/enacted",
+      "ticks": 7392,
+      "outside_scope": 0,
+      "sha256": "d23b20b72238bade2f60e8f35a58c143e3c0f94339be063aed2e8a32d8de9e6c",
+      "url": "https://www.legislation.gov.uk/nia/2025/5/enacted/data.xml",
+      "observed": "2026-12-13T03:35:03+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "nia/2025/6/enacted",
+      "ticks": 4932,
+      "outside_scope": 0,
+      "sha256": "18baafb372c17d8d04935c904435512fd304f182b8464c2badc32155b697e9dc",
+      "url": "https://www.legislation.gov.uk/nia/2025/6/enacted/data.xml",
+      "observed": "2026-12-13T03:35:08+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "asc/2025/1/enacted",
+      "ticks": 90539,
+      "outside_scope": 0,
+      "sha256": "e06e304c816787ab8a1375263f324cae86f5c0b9a0f7a65250f488232edaa28d",
+      "url": "https://www.legislation.gov.uk/asc/2025/1/enacted/data.xml",
+      "observed": "2026-12-13T03:35:14+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "asc/2025/1/enacted/welsh",
+      "ticks": 91984,
+      "outside_scope": 0,
+      "sha256": "626cc0faf90a11a6e3dee0d19fdc66e4b593ba11ca813c45136f664269bdf543",
+      "url": "https://www.legislation.gov.uk/asc/2025/1/enacted/welsh/data.xml",
+      "observed": "2026-12-13T03:35:19+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "asc/2025/2/enacted",
+      "ticks": 86436,
+      "outside_scope": 0,
+      "sha256": "e3b1a0e6f08f2de3dd14467d03e8ea5303b3ed17695a95e3e8e9c4cb0bb7ec2b",
+      "url": "https://www.legislation.gov.uk/asc/2025/2/enacted/data.xml",
+      "observed": "2026-12-13T03:35:25+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "asc/2025/2/enacted/welsh",
+      "ticks": 89478,
+      "outside_scope": 0,
+      "sha256": "de10cdeb1871e5a0b504e5544ea8a34e2be7e91ab13a42edc1b0fb7cc4e68ecb",
+      "url": "https://www.legislation.gov.uk/asc/2025/2/enacted/welsh/data.xml",
+      "observed": "2026-12-13T03:35:31+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "asc/2025/3/enacted",
+      "ticks": 85542,
+      "outside_scope": 0,
+      "sha256": "901576103126f5db58caf9c3a66e859bc41f5bcb30c2b21b2b043ea962752d40",
+      "url": "https://www.legislation.gov.uk/asc/2025/3/enacted/data.xml",
+      "observed": "2026-12-13T03:35:36+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "asc/2025/3/enacted/welsh",
+      "ticks": 86419,
+      "outside_scope": 0,
+      "sha256": "dee88991f1bb8fd42e0774aeb552f6026b19a11adfc9ae9c6b418db17ffc7454",
+      "url": "https://www.legislation.gov.uk/asc/2025/3/enacted/welsh/data.xml",
+      "observed": "2026-12-13T03:35:42+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "asc/2025/4/enacted",
+      "ticks": 136473,
+      "outside_scope": 0,
+      "sha256": "c4cf1712d6d34d906a8e33f3cf1860cf71927d4897f575c65cc6aefa85c3a329",
+      "url": "https://www.legislation.gov.uk/asc/2025/4/enacted/data.xml",
+      "observed": "2026-12-13T03:35:49+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "asc/2025/4/enacted/welsh",
+      "ticks": 143604,
+      "outside_scope": 0,
+      "sha256": "712e19204e1177566fc351904cad23a266e820fcfcc61b688000e2dc8c5ae2a1",
+      "url": "https://www.legislation.gov.uk/asc/2025/4/enacted/welsh/data.xml",
+      "observed": "2026-12-13T03:35:54+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "asc/2025/5/enacted",
+      "ticks": 121969,
+      "outside_scope": 0,
+      "sha256": "24fc2527b13f64c28a4bcb3d56f1fe143d7fab4178b31c05b7bba9a9a6a81a43",
+      "url": "https://www.legislation.gov.uk/asc/2025/5/enacted/data.xml",
+      "observed": "2026-12-13T03:36:00+00:00",
+      "counts": {
+        "links": 0
+      }
+    },
+    {
+      "key": "asc/2025/5/enacted/welsh",
+      "ticks": 122646,
+      "outside_scope": 0,
+      "sha256": "8d54b346b3a1800716df70bc094502f69ad19222649abd077318827649fa656e",
+      "url": "https://www.legislation.gov.uk/asc/2025/5/enacted/welsh/data.xml",
+      "observed": "2026-12-13T03:36:27+00:00",
+      "counts": {
+        "links": 0
+      }
+    }
+  ],
+  "flags": [
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "section-12-3",
+      "quoted": false,
+      "links": [
+        {
+          "index": 36,
+          "label": "this section",
+          "ref": "section-7",
+          "span": [
+            11176,
+            11188
+          ],
+          "destination": [
+            5725,
+            6858
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "section-27-14",
+      "quoted": false,
+      "links": [
+        {
+          "index": 97,
+          "label": "this section",
+          "ref": "section-80",
+          "span": [
+            36810,
+            36822
+          ],
+          "destination": [
+            155640,
+            157020
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "pair",
+      "source": "p04172",
+      "quoted": true,
+      "links": [
+        {
+          "index": 159,
+          "label": "subsection (1)",
+          "ref": "p04138",
+          "span": [
+            74597,
+            74611
+          ],
+          "destination": [
+            73822,
+            74003
+          ]
+        },
+        {
+          "index": 160,
+          "label": "(b)",
+          "ref": "p04163",
+          "span": [
+            74612,
+            74616
+          ],
+          "destination": [
+            74348,
+            74447
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "pair",
+      "source": "p04223",
+      "quoted": true,
+      "links": [
+        {
+          "index": 162,
+          "label": "subsection (2)",
+          "ref": "p04172",
+          "span": [
+            75768,
+            75782
+          ],
+          "destination": [
+            74553,
+            74655
+          ]
+        },
+        {
+          "index": 163,
+          "label": "(b)",
+          "ref": "p04210",
+          "span": [
+            75783,
+            75787
+          ],
+          "destination": [
+            75451,
+            75721
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-1",
+      "quoted": false,
+      "links": [
+        {
+          "index": 316,
+          "label": "this Schedule",
+          "ref": "schedule-1",
+          "span": [
+            177073,
+            177086
+          ],
+          "destination": [
+            163687,
+            176902
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-6",
+      "quoted": false,
+      "links": [
+        {
+          "index": 333,
+          "label": "this Schedule",
+          "ref": "schedule-1",
+          "span": [
+            179181,
+            179194
+          ],
+          "destination": [
+            163687,
+            176902
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-9",
+      "quoted": false,
+      "links": [
+        {
+          "index": 347,
+          "label": "this Schedule",
+          "ref": "schedule-1",
+          "span": [
+            182452,
+            182465
+          ],
+          "destination": [
+            163687,
+            176902
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-10",
+      "quoted": false,
+      "links": [
+        {
+          "index": 354,
+          "label": "This Part",
+          "ref": "schedule-2-part-2",
+          "span": [
+            182616,
+            182625
+          ],
+          "destination": [
+            179082,
+            182512
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-10",
+      "quoted": false,
+      "links": [
+        {
+          "index": 355,
+          "label": "this Schedule",
+          "ref": "schedule-1",
+          "span": [
+            182628,
+            182641
+          ],
+          "destination": [
+            163687,
+            176902
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-19-4",
+      "quoted": false,
+      "links": [
+        {
+          "index": 381,
+          "label": "this paragraph",
+          "ref": "schedule-2-paragraph-8",
+          "span": [
+            196134,
+            196148
+          ],
+          "destination": [
+            181231,
+            182415
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-19-4",
+      "quoted": false,
+      "links": [
+        {
+          "index": 382,
+          "label": "this paragraph",
+          "ref": "schedule-2-paragraph-8",
+          "span": [
+            196360,
+            196374
+          ],
+          "destination": [
+            181231,
+            182415
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-19-5",
+      "quoted": false,
+      "links": [
+        {
+          "index": 383,
+          "label": "this paragraph",
+          "ref": "schedule-2-paragraph-8",
+          "span": [
+            196442,
+            196456
+          ],
+          "destination": [
+            181231,
+            182415
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-20-5",
+      "quoted": false,
+      "links": [
+        {
+          "index": 384,
+          "label": "this paragraph",
+          "ref": "schedule-2-paragraph-8",
+          "span": [
+            197794,
+            197808
+          ],
+          "destination": [
+            181231,
+            182415
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-20-5",
+      "quoted": false,
+      "links": [
+        {
+          "index": 385,
+          "label": "this paragraph",
+          "ref": "schedule-2-paragraph-8",
+          "span": [
+            198020,
+            198034
+          ],
+          "destination": [
+            181231,
+            182415
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-20-6",
+      "quoted": false,
+      "links": [
+        {
+          "index": 386,
+          "label": "this paragraph",
+          "ref": "schedule-2-paragraph-8",
+          "span": [
+            198102,
+            198116
+          ],
+          "destination": [
+            181231,
+            182415
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-21",
+      "quoted": false,
+      "links": [
+        {
+          "index": 387,
+          "label": "This Part",
+          "ref": "schedule-2-part-2",
+          "span": [
+            198337,
+            198346
+          ],
+          "destination": [
+            179082,
+            182512
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-21",
+      "quoted": false,
+      "links": [
+        {
+          "index": 388,
+          "label": "this Schedule",
+          "ref": "schedule-1",
+          "span": [
+            198349,
+            198362
+          ],
+          "destination": [
+            163687,
+            176902
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "test": "self",
+      "source": "schedule-10-paragraph-13-10",
+      "quoted": false,
+      "links": [
+        {
+          "index": 957,
+          "label": "This paragraph",
+          "ref": "schedule-10-paragraph-12",
+          "span": [
+            408881,
+            408895
+          ],
+          "destination": [
+            405241,
+            405467
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/21/enacted",
+      "test": "self",
+      "source": "section-32-4",
+      "quoted": false,
+      "links": [
+        {
+          "index": 266,
+          "label": "this subsection",
+          "ref": "section-32-3",
+          "span": [
+            46979,
+            46994
+          ],
+          "destination": [
+            46539,
+            46789
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/21/enacted",
+      "test": "self",
+      "source": "section-46-3",
+      "quoted": false,
+      "links": [
+        {
+          "index": 424,
+          "label": "this section",
+          "ref": "section-45",
+          "span": [
+            75450,
+            75462
+          ],
+          "destination": [
+            72003,
+            74724
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/21/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-17-1",
+      "quoted": false,
+      "links": [
+        {
+          "index": 1013,
+          "label": "This paragraph",
+          "ref": "schedule-2-paragraph-31",
+          "span": [
+            175715,
+            175729
+          ],
+          "destination": [
+            184220,
+            185632
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/21/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-17-5",
+      "quoted": false,
+      "links": [
+        {
+          "index": 1014,
+          "label": "this paragraph",
+          "ref": "schedule-2-paragraph-31",
+          "span": [
+            176525,
+            176539
+          ],
+          "destination": [
+            184220,
+            185632
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/21/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-17-7",
+      "quoted": false,
+      "links": [
+        {
+          "index": 1018,
+          "label": "this paragraph",
+          "ref": "schedule-2-paragraph-31",
+          "span": [
+            177029,
+            177043
+          ],
+          "destination": [
+            184220,
+            185632
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/21/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-17-7-b",
+      "quoted": false,
+      "links": [
+        {
+          "index": 1019,
+          "label": "this paragraph",
+          "ref": "schedule-2-paragraph-31-7-b",
+          "span": [
+            177164,
+            177178
+          ],
+          "destination": [
+            185334,
+            185532
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/21/enacted",
+      "test": "pair",
+      "source": "schedule-9-paragraph-7-2-b",
+      "quoted": false,
+      "links": [
+        {
+          "index": 1228,
+          "label": "(2)",
+          "ref": "schedule-9-paragraph-2-2",
+          "span": [
+            222331,
+            222335
+          ],
+          "destination": [
+            211630,
+            212067
+          ]
+        },
+        {
+          "index": 1229,
+          "label": "(c)",
+          "ref": "schedule-7-paragraph-2-2-c",
+          "span": [
+            222336,
+            222340
+          ],
+          "destination": [
+            202219,
+            202274
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/21/enacted",
+      "test": "pair",
+      "source": "schedule-9-paragraph-7-2-d",
+      "quoted": false,
+      "links": [
+        {
+          "index": 1236,
+          "label": "paragraph 3",
+          "ref": "schedule-9-paragraph-3",
+          "span": [
+            222403,
+            222414
+          ],
+          "destination": [
+            212092,
+            216103
+          ]
+        },
+        {
+          "index": 1237,
+          "label": "(b)",
+          "ref": "schedule-7-paragraph-3-b",
+          "span": [
+            222415,
+            222419
+          ],
+          "destination": [
+            203929,
+            204086
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/26/enacted",
+      "test": "pair",
+      "source": "schedule-6-paragraph-2-c",
+      "quoted": false,
+      "links": [
+        {
+          "index": 1762,
+          "label": "(5)",
+          "ref": "p00779",
+          "span": [
+            454345,
+            454349
+          ],
+          "destination": [
+            9348,
+            9702
+          ]
+        },
+        {
+          "index": 1763,
+          "label": "(a)",
+          "ref": "p24020",
+          "span": [
+            454350,
+            454354
+          ],
+          "destination": [
+            453823,
+            454093
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/36/enacted",
+      "test": "pair",
+      "source": "section-64-2-b",
+      "quoted": true,
+      "links": [
+        {
+          "index": 879,
+          "label": "(4)",
+          "ref": "p09907",
+          "span": [
+            193925,
+            193929
+          ],
+          "destination": [
+            193692,
+            193891
+          ]
+        },
+        {
+          "index": 880,
+          "label": "(a)",
+          "ref": "p10118",
+          "span": [
+            193930,
+            193934
+          ],
+          "destination": [
+            198536,
+            198579
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/36/enacted",
+      "test": "pair",
+      "source": "section-64-3-b",
+      "quoted": true,
+      "links": [
+        {
+          "index": 881,
+          "label": "(9)",
+          "ref": "p09949",
+          "span": [
+            194735,
+            194739
+          ],
+          "destination": [
+            194501,
+            194700
+          ]
+        },
+        {
+          "index": 882,
+          "label": "(a)",
+          "ref": "p10118",
+          "span": [
+            194740,
+            194744
+          ],
+          "destination": [
+            198536,
+            198579
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/2/enacted",
+      "test": "pair",
+      "source": "section-8-3-b",
+      "quoted": false,
+      "links": [
+        {
+          "index": 2,
+          "label": "(2)",
+          "ref": "section-4-2",
+          "span": [
+            20653,
+            20657
+          ],
+          "destination": [
+            10263,
+            10566
+          ]
+        },
+        {
+          "index": 3,
+          "label": "(b)",
+          "ref": "section-5-2-b",
+          "span": [
+            20658,
+            20662
+          ],
+          "destination": [
+            13055,
+            13547
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/4/enacted",
+      "test": "self",
+      "source": "section-48-1",
+      "quoted": false,
+      "links": [
+        {
+          "index": 110,
+          "label": "this Part",
+          "ref": "part-6",
+          "span": [
+            72231,
+            72240
+          ],
+          "destination": [
+            51042,
+            53926
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/4/enacted",
+      "test": "self",
+      "source": "section-48-3",
+      "quoted": false,
+      "links": [
+        {
+          "index": 112,
+          "label": "this section",
+          "ref": "section-31",
+          "span": [
+            73232,
+            73244
+          ],
+          "destination": [
+            40620,
+            42404
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/4/enacted",
+      "test": "self",
+      "source": "section-48-3",
+      "quoted": false,
+      "links": [
+        {
+          "index": 113,
+          "label": "this Part",
+          "ref": "part-6",
+          "span": [
+            73383,
+            73392
+          ],
+          "destination": [
+            51042,
+            53926
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/4/enacted",
+      "test": "self",
+      "source": "section-58-1-a",
+      "quoted": false,
+      "links": [
+        {
+          "index": 167,
+          "label": "this Part",
+          "ref": "part-6",
+          "span": [
+            85682,
+            85691
+          ],
+          "destination": [
+            51042,
+            53926
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/4/enacted",
+      "test": "self",
+      "source": "section-58-1-b",
+      "quoted": false,
+      "links": [
+        {
+          "index": 168,
+          "label": "this Part",
+          "ref": "part-6",
+          "span": [
+            85789,
+            85798
+          ],
+          "destination": [
+            51042,
+            53926
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/4/enacted",
+      "test": "self",
+      "source": "section-58-2",
+      "quoted": false,
+      "links": [
+        {
+          "index": 169,
+          "label": "this section",
+          "ref": "section-41",
+          "span": [
+            85868,
+            85880
+          ],
+          "destination": [
+            60846,
+            63317
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/4/enacted",
+      "test": "self",
+      "source": "section-58-3",
+      "quoted": false,
+      "links": [
+        {
+          "index": 170,
+          "label": "this section",
+          "ref": "section-41",
+          "span": [
+            85972,
+            85984
+          ],
+          "destination": [
+            60846,
+            63317
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/4/enacted",
+      "test": "self",
+      "source": "section-58-10",
+      "quoted": false,
+      "links": [
+        {
+          "index": 174,
+          "label": "this section",
+          "ref": "section-41",
+          "span": [
+            87248,
+            87260
+          ],
+          "destination": [
+            60846,
+            63317
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/4/enacted",
+      "test": "self",
+      "source": "section-58-11",
+      "quoted": false,
+      "links": [
+        {
+          "index": 176,
+          "label": "this section",
+          "ref": "section-41",
+          "span": [
+            87371,
+            87383
+          ],
+          "destination": [
+            60846,
+            63317
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/8/enacted",
+      "test": "self",
+      "source": "section-28-5",
+      "quoted": false,
+      "links": [
+        {
+          "index": 242,
+          "label": "this section",
+          "ref": "section-27",
+          "span": [
+            74669,
+            74681
+          ],
+          "destination": [
+            72292,
+            73699
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/11/enacted",
+      "test": "pair",
+      "source": "section-4-2",
+      "quoted": false,
+      "links": [
+        {
+          "index": 21,
+          "label": "subsection (1)",
+          "ref": "section-1-1",
+          "span": [
+            3788,
+            3802
+          ],
+          "destination": [
+            675,
+            771
+          ]
+        },
+        {
+          "index": 22,
+          "label": "(a)",
+          "ref": "section-4-1-a",
+          "span": [
+            3803,
+            3807
+          ],
+          "destination": [
+            3446,
+            3526
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/11/enacted",
+      "test": "self",
+      "source": "section-58",
+      "quoted": false,
+      "links": [
+        {
+          "index": 157,
+          "label": "this Part",
+          "ref": "part-1",
+          "span": [
+            60407,
+            60416
+          ],
+          "destination": [
+            597,
+            32695
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/12/enacted",
+      "test": "pair",
+      "source": "section-17-4",
+      "quoted": false,
+      "links": [
+        {
+          "index": 38,
+          "label": "Subsection (3)",
+          "ref": "section-15-3",
+          "span": [
+            19729,
+            19743
+          ],
+          "destination": [
+            16719,
+            16855
+          ]
+        },
+        {
+          "index": 39,
+          "label": "(b)",
+          "ref": "section-17-3-b",
+          "span": [
+            19744,
+            19748
+          ],
+          "destination": [
+            19428,
+            19558
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/13/enacted",
+      "test": "self",
+      "source": "p04273",
+      "quoted": true,
+      "links": [
+        {
+          "index": 480,
+          "label": "this section",
+          "ref": "p04232",
+          "span": [
+            84309,
+            84321
+          ],
+          "destination": [
+            83179,
+            83754
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/15/enacted",
+      "test": "pair",
+      "source": "section-21-4-a",
+      "quoted": false,
+      "links": [
+        {
+          "index": 337,
+          "label": "(3)",
+          "ref": "schedule-2-paragraph-3-3",
+          "span": [
+            106175,
+            106179
+          ],
+          "destination": [
+            182641,
+            182848
+          ]
+        },
+        {
+          "index": 338,
+          "label": "(b)",
+          "ref": "section-14-3-b",
+          "span": [
+            106180,
+            106184
+          ],
+          "destination": [
+            76296,
+            76422
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/15/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-16-2",
+      "quoted": false,
+      "links": [
+        {
+          "index": 605,
+          "label": "this Part",
+          "ref": "schedule-2-part-11",
+          "span": [
+            199292,
+            199301
+          ],
+          "destination": [
+            290467,
+            291642
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/15/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-17-1",
+      "quoted": false,
+      "links": [
+        {
+          "index": 606,
+          "label": "this Part",
+          "ref": "schedule-2-part-11",
+          "span": [
+            199820,
+            199829
+          ],
+          "destination": [
+            290467,
+            291642
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/15/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-17-6",
+      "quoted": false,
+      "links": [
+        {
+          "index": 617,
+          "label": "this Part",
+          "ref": "schedule-2-part-11",
+          "span": [
+            201279,
+            201288
+          ],
+          "destination": [
+            290467,
+            291642
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/15/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-26-3-a",
+      "quoted": false,
+      "links": [
+        {
+          "index": 763,
+          "label": "this Part",
+          "ref": "schedule-2-part-11",
+          "span": [
+            214093,
+            214102
+          ],
+          "destination": [
+            290467,
+            291642
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/15/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-27",
+      "quoted": false,
+      "links": [
+        {
+          "index": 768,
+          "label": "this Part",
+          "ref": "schedule-2-part-11",
+          "span": [
+            214211,
+            214220
+          ],
+          "destination": [
+            290467,
+            291642
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/15/enacted",
+      "test": "self",
+      "source": "schedule-2-paragraph-61-3",
+      "quoted": false,
+      "links": [
+        {
+          "index": 1009,
+          "label": "this paragraph",
+          "ref": "schedule-2-paragraph-58-3-a",
+          "span": [
+            256911,
+            256925
+          ],
+          "destination": [
+            253089,
+            253150
+          ]
+        }
+      ]
+    }
+  ],
+  "credit": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "example": {
+    "document": "ukpga/2025/26/enacted",
+    "indices": [
+      1762,
+      1763
+    ],
+    "source": "schedule-6-paragraph-2-c",
+    "original_subsection": "p00779",
+    "original_a_id": null,
+    "replacement_a_id": "p24020",
+    "replacement_host": "schedule-6-paragraph-2-b",
+    "scope": "A reading of paragraph 2 for an existing tenancy. The Lean check concerns physical nesting only."
+  },
+  "proof": {
+    "source": "Certificate.lean.gz",
+    "uncompressed_sha256": "910f521d1cfdb15d07238f1c65e5b84ed279517b88b0b3d191d205f7ff27837c",
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "theorems": [
+      "Lexfold.Certificate.Forest.nested_iff",
+      "Lexfold.Certificate.Forest.adjacent_iff",
+      "Lexfold.Annual.annual"
+    ],
+    "scope": "Structural theorems for balanced forests and counts on projected rows. File selection, parsing, lookup, normalisation and interpretation are outside the proof."
+  },
+  "comparison": "The other pass agrees on each link, quotation marker, nearest source ID, resolved target ID and kind, adjacency, nesting and self-reference containment. Literal labels are a separate study."
+}

@@ -1,0 +1,64 @@
+{
+  "edition": "2025-01-01",
+  "locations": {
+    "2023-04-05": {
+      "73.3": "2022 wording",
+      "73.7": "absent"
+    },
+    "2023-04-06": {
+      "73.3": "points and move note",
+      "73.7": "2022 wording"
+    },
+    "2025-01-01": {
+      "73.3": "points and move note",
+      "73.7": "2022 wording"
+    }
+  },
+  "moved_text_sha256": "5751b799a7ec6f45c314cf71f29f8071c1f9b4ca2493cf59f5a17aa85a35a660",
+  "table_last_three_rows": [
+    [
+      "5",
+      "Family proceedings",
+      "Courts Act 2003, s.75"
+    ],
+    [
+      "6",
+      "Adoption proceedings",
+      "... or Adoption and Children Act 2002, s.141 or Courts Act 2003, s.75"
+    ],
+    [
+      "7",
+      "Election petitions in the High Court",
+      "Representation of the People Act 1983, s.182"
+    ]
+  ],
+  "narrow_results": {
+    "73.3/8": "points and move note",
+    "73.7/8": 404,
+    "2.1/5/2": [
+      "5",
+      "Family proceedings"
+    ],
+    "2.1/6/2": 404,
+    "2.1/7/2": 404
+  },
+  "intervals_in_days": {
+    "73.7-1": 21,
+    "73.7-2": 28,
+    "73.10-2": 28,
+    "73.7-5": 21,
+    "73.7-6-a": 2,
+    "73.10A-2": 7
+  },
+  "example_dates": {
+    "order": "2024-11-06",
+    "service_by": "2024-11-27",
+    "file_by": "2024-12-04",
+    "bank_served": "2024-11-18",
+    "bank_objection_by": "2024-12-16",
+    "alternative_hearing": "2024-12-18",
+    "alternative_service_by": "2024-11-26",
+    "alternative_objection_by": "2024-12-10",
+    "alternative_filing_example": "2024-12-13"
+  }
+}

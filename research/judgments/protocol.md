@@ -1,0 +1,17 @@
+# How useful is the word “overruled”?
+
+Working plan set on 13 December 2026 before counting or classifying matches. This is an internal plan, with no independent registration. One technical inspection of the Court’s HTML for UKSC/2023/0111 (a 2026 decision) established what the metadata and judgment body look like.
+
+## Frame
+
+Use the United Kingdom Supreme Court’s own public sitemap and its public HTML judgments. Keep only /cases/judgments/ entries with a court case identifier, recording exclusions. Use no data from Find Case Law for this exercise. Check the Court’s terms of use and record its attribution. Do not archive or republish full reasons, quoted third-party material or identifying facts. Keep a ledger of stable URLs, dates, neutral citations, hashes and results. Do not infer missing reasons from another publication or from a press summary.
+
+The main period is the full calendar year of 2025. Select by the neutral citation year, check against the actual day of judgment, group joined appeals and duplicate pages by neutral citation and reconcile gaps and conflicting copies. Do not equate a case number beginning 2025 with a judgment in that year. Treat any interval without public HTML as missing. If the frame permits, compare with the preceding year and a later, incomplete, period up to 1 December 2026. Report problems before drawing conclusions.
+
+## Test
+
+1. Search the supplied reasons, including headings and quoted passages, excluding introductory web navigation, summaries and party lists. The first screen is a case-insensitive word search for overrule, overrules, overruled or overruling. The second adds disapprove, disapproves, disapproved, disapproving, “wrongly decided”, “should no longer be followed”, “should not be followed” and a form of “depart from” (optionally “a” or “its” after “from” need not be present). Include inflections of depart, with up to three intervening words before “from”. Keep both the hits and the judgments without them.
+2. Independently read the passages in context. Which words express a present conclusion of the majority that an identifiable earlier judicial proposition is wrong as law and ought no longer be followed? Count this even if only part of the earlier decision falls. Record separate explanations for refusals, invitations and submissions, reports of past treatment, other uses and lone views. An ordinary reversal of the decision on appeal, distinguishing a case, a mere criticism and a change directed at legislation do not qualify. Set uncertain instances aside by name. Check each positive and borderline reading against the surrounding reasons, speakers and majority alignment, with paragraph numbers. Use a second reader before publication.
+3. Count distinct judgments as the main unit. Also report differences between literal word matches, screens and the final editorial readings. A judgment qualifies for a screen only where one of its matches supports a qualifying conclusion. Separately ask how often a reader opening an entire matching judgment could find such a conclusion anywhere among the reviewed passages. Search results can include several different treatments or earlier rulings. The wider screen is a sensitivity check. It supplies no gold standard for decisions outside both searches and no estimate of recall for the law as a whole.
+
+The question is whether these expressions can stand in for an editorial judgment, not which UK precedents remain binding today. The classification is the authors’ legal reading for research, subject to review.

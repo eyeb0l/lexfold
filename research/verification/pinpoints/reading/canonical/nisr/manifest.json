@@ -1,0 +1,32 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:40:25+00:00",
+        "url": "https://www.legislation.gov.uk/nisr/2017/190/made"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/nisr/2017/190/made",
+    "file": "1.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:40:25+00:00",
+    "sha256": "01a8e1d85b98a596371f0eaef313b6e5c9e0605fdce838bbde7b9b7ef6885f79",
+    "url": "https://www.legislation.gov.uk/nisr/2017/190/made"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:40:31+00:00",
+        "url": "https://www.legislation.gov.uk/nisr/2022/132/made"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/nisr/2022/132/made",
+    "file": "2.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:40:31+00:00",
+    "sha256": "d61758ff877e847fe070c44194bdd832b05496c520f072a5b2bd3bf67c44679b",
+    "url": "https://www.legislation.gov.uk/nisr/2022/132/made"
+  }
+}

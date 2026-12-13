@@ -1,0 +1,941 @@
+{
+  "01.html": {
+    "attempts": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T14:46:32+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/11/2016-05-30"
+      }
+    ],
+    "http": 404,
+    "observed": "2026-12-13T14:46:32+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/11/2016-05-30"
+  },
+  "02.html": {
+    "attempts": [
+      {
+        "http": 504,
+        "observed": "2026-12-13T14:46:47+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/11/2016-05-31"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:52:45+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/11/2016-05-31"
+      }
+    ],
+    "file": "02.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:52:45+00:00",
+    "sha256": "b8d666754c90b3ccb8f1a7bab7a1aeaacb61d102a888f89459febccf70b5aebf",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/11/2016-05-31"
+  },
+  "03.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:50:53+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/1/1997-03-31"
+      }
+    ],
+    "file": "03.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:50:53+00:00",
+    "sha256": "ca0a60a19bf2b6158d7e5e5a17363916637a00331be343ab257ac0cbcb5f17a1",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/1/1997-03-31"
+  },
+  "04.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:50:59+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/1/1997-04-01"
+      }
+    ],
+    "file": "04.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:50:59+00:00",
+    "sha256": "5c1163049e8d1f2798c0f471017fe0f06ceaff3303682a4338ae8b209323a6c3",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/1/1997-04-01"
+  },
+  "05.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:52:02+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/15/1997-03-31"
+      }
+    ],
+    "file": "05.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:52:02+00:00",
+    "sha256": "23c74e58fb0dcadd6facfac0c4370de21f7e921fe0795cacd11568032a321db9",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/15/1997-03-31"
+  },
+  "06.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:52:08+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/15/1997-04-01"
+      }
+    ],
+    "file": "06.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:52:08+00:00",
+    "sha256": "afd917803e498eb1d1de68ab5dfd37df6daa849c7c40b460cb4046374195d3f3",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/15/1997-04-01"
+  },
+  "07.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:51:05+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/2/1997-03-31"
+      }
+    ],
+    "file": "07.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:51:05+00:00",
+    "sha256": "ebc6a810a141c01ae11c76e95e8a4b6a4cfb3374ffa81752c47edfae8f11ea65",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/2/1997-03-31"
+  },
+  "08.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:51:11+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/2/1997-04-01"
+      }
+    ],
+    "file": "08.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:51:11+00:00",
+    "sha256": "77926fef0d949e7398f7c3da8162edacc0f4cb0ebd66a09d06ebcd7ee07cd0e3",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/2/1997-04-01"
+  },
+  "09.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:52:14+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/20/1997-03-31"
+      }
+    ],
+    "file": "09.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:52:14+00:00",
+    "sha256": "6597d634897caeaefa78288921c0731e6b306b0d1a9d747e8ccd9d280726233b",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/20/1997-03-31"
+  },
+  "10.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:52:19+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/20/1997-04-01"
+      }
+    ],
+    "file": "10.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:52:19+00:00",
+    "sha256": "790e33672a4766a4e635d651d34e50f71c90633fcff3b10d36e1046a95c679e1",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/20/1997-04-01"
+  },
+  "11.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:51:16+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/3/1997-03-31"
+      }
+    ],
+    "file": "11.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:51:16+00:00",
+    "sha256": "7c63e11d60e053c5ba7b4474dc478a6b926c1adbd80b5915c0c9062cb6a05bd7",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/3/1997-03-31"
+  },
+  "12.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:51:22+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/3/1997-04-01"
+      }
+    ],
+    "file": "12.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:51:22+00:00",
+    "sha256": "73c6a36269b6030e572dde1001aac6243e877dccb33cc58ffa657dd7086799a1",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/3/1997-04-01"
+  },
+  "13.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:51:28+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/3A/1997-03-31"
+      }
+    ],
+    "file": "13.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:51:28+00:00",
+    "sha256": "96895414e341caae68dedf7fea168a3c5cad084a98b8f2b6daa95ebcf74ea3c5",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/3A/1997-03-31"
+  },
+  "14.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:51:34+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/3A/1997-04-01"
+      }
+    ],
+    "file": "14.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:51:34+00:00",
+    "sha256": "38fb0a6e98181b4e23c7ce531aa4f790855b80087354cbb75929bc44f0b43a17",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/3A/1997-04-01"
+  },
+  "15.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:51:39+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/6/1997-03-31"
+      }
+    ],
+    "file": "15.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:51:39+00:00",
+    "sha256": "e7caafe87aa1febd6db6d6f144933fda591b5e48ae9506e334c080810b2456e3",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/6/1997-03-31"
+  },
+  "16.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:51:45+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/6/1997-04-01"
+      }
+    ],
+    "file": "16.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:51:45+00:00",
+    "sha256": "54183952f4f927abca403d57e246f475e3c3b75d13b300c029f93790a93b89fc",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/6/1997-04-01"
+  },
+  "17.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:51:51+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/7/1997-03-31"
+      }
+    ],
+    "file": "17.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:51:51+00:00",
+    "sha256": "a8af92b5f218775be495f3b02d5c54cd6e1ecb6e7ed9ec7fd504297233a2c374",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/7/1997-03-31"
+  },
+  "18.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:51:57+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/7/1997-04-01"
+      }
+    ],
+    "file": "18.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:51:57+00:00",
+    "sha256": "40400de22ab84440a89418c634b1bab7d2342cd2534d08f1fb401dc3b6550475",
+    "url": "https://www.legislation.gov.uk/ukpga/1972/70/schedule/17/paragraph/7/1997-04-01"
+  },
+  "19.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:50:29+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/10/1998-11-18"
+      }
+    ],
+    "file": "19.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:50:29+00:00",
+    "sha256": "0f4d4307d4b242bdbc0dfb75e0231a359fa0ed561f8be8ffaecd1cb7476bb79b",
+    "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/10/1998-11-18"
+  },
+  "20.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:50:35+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/10/1998-11-19"
+      }
+    ],
+    "file": "20.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:50:35+00:00",
+    "sha256": "879a08c7dec9d85b70e827de0e9f75f31e176be1ebcb01d1e74119b304ae8c52",
+    "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/10/1998-11-19"
+  },
+  "21.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:50:41+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/12/1998-11-18"
+      }
+    ],
+    "file": "21.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:50:41+00:00",
+    "sha256": "11e74b1a692700c4ad4aa050ee95f72216bbe0d2b35f3dad480a62027e8a5192",
+    "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/12/1998-11-18"
+  },
+  "22.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:50:47+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/12/1998-11-19"
+      }
+    ],
+    "file": "22.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:50:47+00:00",
+    "sha256": "d03f2c7b0c77603aa1f0c7224dc692ca4416bc1b7ca2cd2d6fdf23a5e0ef63f9",
+    "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/12/1998-11-19"
+  },
+  "23.html": {
+    "attempts": [
+      {
+        "http": 502,
+        "observed": "2026-12-13T14:50:07+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/2/1998-11-18"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:52:40+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/2/1998-11-18"
+      }
+    ],
+    "file": "23.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:52:40+00:00",
+    "sha256": "3796583eb86475a88d3b01ca4ca3c232e4dc70b116f283e16ebbcff4a148842f",
+    "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/2/1998-11-18"
+  },
+  "24.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:50:22+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/2/1998-11-19"
+      }
+    ],
+    "file": "24.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:50:22+00:00",
+    "sha256": "cc0e3ecdd6d102e8c0f0f5944f3b8233c5525f0b2cad4fbd6e994b6b446edd73",
+    "url": "https://www.legislation.gov.uk/ukpga/1984/27/schedule/12/paragraph/2/1998-11-19"
+  },
+  "25.html": {
+    "attempts": [
+      {
+        "http": 504,
+        "observed": "2026-12-13T14:47:53+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/5/paragraph/10/1998-10-31"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:53:15+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/5/paragraph/10/1998-10-31"
+      }
+    ],
+    "file": "25.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:53:15+00:00",
+    "sha256": "6cc4f634cda65ccdc4df6000b4acc58856c607fc509e8de55d18e3479ec35d7b",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/5/paragraph/10/1998-10-31"
+  },
+  "26.html": {
+    "attempts": [
+      {
+        "http": 504,
+        "observed": "2026-12-13T14:48:08+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/5/paragraph/10/1998-11-01"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:53:20+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/5/paragraph/10/1998-11-01"
+      }
+    ],
+    "file": "26.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:53:20+00:00",
+    "sha256": "66021c8dfe9c0e87925a656663f35e05cb6293d3a9eadfcefa8ccf4400977748",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/5/paragraph/10/1998-11-01"
+  },
+  "27.html": {
+    "attempts": [
+      {
+        "http": 500,
+        "observed": "2026-12-13T14:48:33+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/43/schedule/10/paragraph/15/2006-09-30"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:53:26+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/43/schedule/10/paragraph/15/2006-09-30"
+      }
+    ],
+    "file": "27.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:53:26+00:00",
+    "sha256": "a3700897250fc81b6d4ff6b8341ac180f6fb33784152c34f661e629b5971aedb",
+    "url": "https://www.legislation.gov.uk/ukpga/1990/43/schedule/10/paragraph/15/2006-09-30"
+  },
+  "28.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:48:56+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/43/schedule/10/paragraph/15/2006-10-01"
+      }
+    ],
+    "file": "28.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:48:56+00:00",
+    "sha256": "06e18227a34fca756183a2c89bbb6001011dfd288f1aba3b8828fcc0e82c1f1a",
+    "url": "https://www.legislation.gov.uk/ukpga/1990/43/schedule/10/paragraph/15/2006-10-01"
+  },
+  "29.html": {
+    "attempts": [
+      {
+        "http": 504,
+        "observed": "2026-12-13T14:47:02+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/16/2004-09-27"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:52:51+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/16/2004-09-27"
+      }
+    ],
+    "file": "29.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:52:51+00:00",
+    "sha256": "2261b76a565940a7629b7acc5218c6a9d71917ef8153b9d017751db08f125c82",
+    "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/16/2004-09-27"
+  },
+  "30.html": {
+    "attempts": [
+      {
+        "http": 504,
+        "observed": "2026-12-13T14:47:17+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/16/2004-09-28"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:52:57+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/16/2004-09-28"
+      }
+    ],
+    "file": "30.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:52:57+00:00",
+    "sha256": "fbef69b24615ca4c54aadf78bc24c8d76b9cbe06ffcdc2765bcc34c4b55e935b",
+    "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/16/2004-09-28"
+  },
+  "31.html": {
+    "attempts": [
+      {
+        "http": 502,
+        "observed": "2026-12-13T14:47:23+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/42/2004-09-27"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:53:03+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/42/2004-09-27"
+      }
+    ],
+    "file": "31.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:53:03+00:00",
+    "sha256": "746faab651d80fa32384556d6381ecfe85c79f61532e50bd5f67664206e76b83",
+    "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/42/2004-09-27"
+  },
+  "32.html": {
+    "attempts": [
+      {
+        "http": 504,
+        "observed": "2026-12-13T14:47:38+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/42/2004-09-28"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:53:09+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/42/2004-09-28"
+      }
+    ],
+    "file": "32.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:53:09+00:00",
+    "sha256": "a9994eab03de37e3e9df2cc422f374815dcef802e4257a46de2e84e6bfef3c0c",
+    "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/42/2004-09-28"
+  },
+  "33.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:49:22+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2003/44/schedule/17/paragraph/53/2008-07-13"
+      }
+    ],
+    "file": "33.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:49:22+00:00",
+    "sha256": "164e45c05936625106274001300952f77f0cadd4072d3df89fe48962d1f642a3",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/44/schedule/17/paragraph/53/2008-07-13"
+  },
+  "34.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:50:02+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2003/44/schedule/17/paragraph/53/2008-07-14"
+      }
+    ],
+    "file": "34.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:50:02+00:00",
+    "sha256": "ad939e83e8c59cc06615c0d826b6c6294a691590665d7d142033960ac9247499",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/44/schedule/17/paragraph/53/2008-07-14"
+  },
+  "35.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:54:12+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/29/schedule/2/paragraph/50/2026-07-05"
+      }
+    ],
+    "file": "35.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:54:12+00:00",
+    "sha256": "17703b7d70cae20f242a0c3a675e0360c3e2248ba382537d1b779a2241b2b032",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/29/schedule/2/paragraph/50/2026-07-05"
+  },
+  "36.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:54:18+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/29/schedule/2/paragraph/50/2026-07-06"
+      }
+    ],
+    "file": "36.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:54:18+00:00",
+    "sha256": "720135add1f22fdb6e3cb1d0df54841c8786db882625d8a8db4434ee4ed996ba",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/29/schedule/2/paragraph/50/2026-07-06"
+  },
+  "37.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:56:53+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/11/paragraph/5/2025-02-23"
+      }
+    ],
+    "file": "37.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:56:53+00:00",
+    "sha256": "43ff53c25e80405421fab895161a18ff117bece00d22c669eaa651110e17d4c5",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/11/paragraph/5/2025-02-23"
+  },
+  "38.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:56:58+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/11/paragraph/5/2025-02-24"
+      }
+    ],
+    "file": "38.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:56:58+00:00",
+    "sha256": "5ef3ecf5e08249a7d038ae12265ce903e7a13c08cb4f7037b2b9249ee63262b1",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/11/paragraph/5/2025-02-24"
+  },
+  "39.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:55:20+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/2/paragraph/16/2025-02-23"
+      }
+    ],
+    "file": "39.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:55:20+00:00",
+    "sha256": "b35ba165be2a81e0050504871cf802924549f3e7e6c1f8043325b73392bfd91c",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/2/paragraph/16/2025-02-23"
+  },
+  "40.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:55:26+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/2/paragraph/16/2025-02-24"
+      }
+    ],
+    "file": "40.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:55:26+00:00",
+    "sha256": "f1f3c11bd771889de66ea946ed21195f37aa47630ff5bcad09b5e38f5a562065",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/2/paragraph/16/2025-02-24"
+  },
+  "41.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:55:31+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/2/paragraph/18/2025-02-23"
+      }
+    ],
+    "file": "41.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:55:31+00:00",
+    "sha256": "40e4653db4e3c2d20a4c41a4c3aba47cb929ff5c248e4f4e84c481355366a5ca",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/2/paragraph/18/2025-02-23"
+  },
+  "42.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:55:37+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/2/paragraph/18/2025-02-24"
+      }
+    ],
+    "file": "42.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:55:37+00:00",
+    "sha256": "878f944620eb357d97e377851668eac358865787959b811e4750e00d029f41e2",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/2/paragraph/18/2025-02-24"
+  },
+  "43.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:55:42+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/13/2025-02-23"
+      }
+    ],
+    "file": "43.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:55:42+00:00",
+    "sha256": "19f36fee9c882262b8b6bb2cbbca89f629f4b3c954e3afe3040c1b06b60db69b",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/13/2025-02-23"
+  },
+  "44.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:55:48+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/13/2025-02-24"
+      }
+    ],
+    "file": "44.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:55:48+00:00",
+    "sha256": "ca38e593b5a244af61169b3e19f86c532974f1797f51ef6dd95af1d0cf91a524",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/13/2025-02-24"
+  },
+  "45.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:55:53+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/16/2025-02-23"
+      }
+    ],
+    "file": "45.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:55:53+00:00",
+    "sha256": "ef1e7c61746cfc1f7f27a656178cf80d072451cf63d3bf054982e71cde41b3ce",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/16/2025-02-23"
+  },
+  "46.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:55:59+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/16/2025-02-24"
+      }
+    ],
+    "file": "46.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:55:59+00:00",
+    "sha256": "ba22406c527abcb6b5b46754edc58b6f62ab56afe08e2158d7fdadac8f8ffa77",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/16/2025-02-24"
+  },
+  "47.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:56:04+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/30/2025-02-23"
+      }
+    ],
+    "file": "47.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:56:04+00:00",
+    "sha256": "f751b55223304b3bf20905c0705d08f730fb0500ccfd416b0b6e7f8760b517ae",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/30/2025-02-23"
+  },
+  "48.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:56:10+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/30/2025-02-24"
+      }
+    ],
+    "file": "48.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:56:10+00:00",
+    "sha256": "75bcd8e3cadc4393dc83d380aa7fdcff8701bba38a332e30fe1fa91a5e8b8c8b",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/30/2025-02-24"
+  },
+  "49.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:56:16+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/32/2025-02-23"
+      }
+    ],
+    "file": "49.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:56:16+00:00",
+    "sha256": "cde5e4ae84a540e55ec079f3a64dd966f269cc7888c53664efafd229c9990d1e",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/32/2025-02-23"
+  },
+  "50.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:56:21+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/32/2025-02-24"
+      }
+    ],
+    "file": "50.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:56:21+00:00",
+    "sha256": "3d406240c41ae4cd281d0e128e652d1b834058a63baa228a76bf2272a79a3e7a",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/32/2025-02-24"
+  },
+  "51.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:56:27+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/45/2025-02-23"
+      }
+    ],
+    "file": "51.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:56:27+00:00",
+    "sha256": "19c222b843d824c03f0439aa0eff90535e3469cf4a3f91133fb167519538ec9c",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/45/2025-02-23"
+  },
+  "52.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:56:33+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/45/2025-02-24"
+      }
+    ],
+    "file": "52.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:56:33+00:00",
+    "sha256": "5bcb88a344b8616c5d1322dc6594f6b24522f71b3e71173e667e0b2c9064da00",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/45/2025-02-24"
+  },
+  "53.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:56:38+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/7/paragraph/10/2025-02-23"
+      }
+    ],
+    "file": "53.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:56:38+00:00",
+    "sha256": "9f2193592dd65dd41bafc4883cff21622b0feaf4d291054bf0ba7a5fd09b066f",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/7/paragraph/10/2025-02-23"
+  },
+  "54.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:56:44+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/7/paragraph/10/2025-02-24"
+      }
+    ],
+    "file": "54.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:56:44+00:00",
+    "sha256": "3eabb63af8e2577116442f9986e0f86e4158401a92c5bebe34c9937d3a1f7446",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/7/paragraph/10/2025-02-24"
+  },
+  "55.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:55:09+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/119/2025-02-23"
+      }
+    ],
+    "file": "55.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:55:09+00:00",
+    "sha256": "4f332be9095bc0d0f9107dd70a7acc0f4990e9be63eba7c96dc1161c2492b314",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/119/2025-02-23"
+  },
+  "56.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:55:15+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/119/2025-02-24"
+      }
+    ],
+    "file": "56.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:55:15+00:00",
+    "sha256": "0fc6c62abbbcc112fc596d7e8484fd02d971403094436c883e2264ea91cb336a",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/119/2025-02-24"
+  },
+  "57.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:54:24+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/22/2025-02-23"
+      }
+    ],
+    "file": "57.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:54:24+00:00",
+    "sha256": "852e6335732910a49e6e641485ef8c6b7fed49256ccd0b837c4797f8726603f3",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/22/2025-02-23"
+  },
+  "58.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:54:30+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/22/2025-02-24"
+      }
+    ],
+    "file": "58.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:54:30+00:00",
+    "sha256": "0d96998258837b134ef16b0474d72999f152d4314c4afd3977dc21cf0bfbf42c",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/22/2025-02-24"
+  },
+  "59.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:54:35+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/36/2025-02-23"
+      }
+    ],
+    "file": "59.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:54:35+00:00",
+    "sha256": "d73e20ea816a8682e13da78259727fcfae6d004b65c78d9f23cffb5eefb182f1",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/36/2025-02-23"
+  },
+  "60.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:54:41+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/36/2025-02-24"
+      }
+    ],
+    "file": "60.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:54:41+00:00",
+    "sha256": "5b8e8970bacb0f028fc1eb7f47b13a0fafe029abdad99ac8d75ad12f7d9a4fd9",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/36/2025-02-24"
+  },
+  "61.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:54:46+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/46/2025-02-23"
+      }
+    ],
+    "file": "61.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:54:46+00:00",
+    "sha256": "a56d78c941c5c119456e4368ad62c02f13e6ac7b54b3396de1ae89c06c31db95",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/46/2025-02-23"
+  },
+  "62.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:54:52+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/46/2025-02-24"
+      }
+    ],
+    "file": "62.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:54:52+00:00",
+    "sha256": "5186c6d20d19425af731189e9b4af6cd3e35b67aecaea96290cc1c0d0c366230",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/46/2025-02-24"
+  },
+  "63.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:54:58+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/99/2025-02-23"
+      }
+    ],
+    "file": "63.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:54:58+00:00",
+    "sha256": "21017ada3a8bdca9516fd8d363810312b31f015fc52b4eba538fe6a7d38037e1",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/99/2025-02-23"
+  },
+  "64.html": {
+    "attempts": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T14:55:03+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/99/2025-02-24"
+      }
+    ],
+    "file": "64.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T14:55:03+00:00",
+    "sha256": "aff8b0235099a9faf37788eeb01d1d0ab2053d6f8712ad703c9938537036a0ce",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/99/2025-02-24"
+  }
+}

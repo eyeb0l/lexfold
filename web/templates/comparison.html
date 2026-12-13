@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters, provision %}
+{% block main %}
+{{ intro(title, 'We compared the wording at each dated legislative reference in the reform proposals and drafts. The dates are 1 January 2025 and 1 December 2026.', [('report','Research'),('changes',chapters.changes.title)]) }}
+<div class="measurements">
+  {% for kind, title in statuses.items() %}
+  <a href="?status={{ kind }}#evidence"><strong>{{ data.summary[kind] }}</strong><span>{{ title }} {{ icon('down',15) }}</span></a>
+  {% endfor %}
+</div>
+<div class="explainer">
+  <p>Matching words may operate differently if another provision has changed. Different words can leave a proposal intact. For each draft we distinguish the place it would amend from other references in its supporting material. <a href="changes.html">Read the findings and method</a>.</p>
+  <p class="small">The extracts show runs of changed text. Deletions are struck through and additions are underlined. Follow both dated links to see the provision in context. <a href="downloads/changes.json">Download all comparisons</a>.</p>
+</div>
+<section id="evidence">
+  <h2>All {{ data.summary.total }} references</h2>
+  {{ filters('comparison','Find a reference', options,'Act, section or phrase') }}
+  <div id="comparison" data-page-size="25" class="collection registers">
+    {% for r in rows %}
+    <details id="{{ r.id }}" data-item data-record="{{ r.records|join('|') }}" data-status="{{ r.status }}">
+      <summary><span class="summary-title">{{ r.title }}<small>{{ r.provision }}{% if r.amendment_site %} · Proposed amendment here{% endif %}</small></span><span class="state {{ r.status }}">{{ statuses[r.status] }}</span></summary>
+      <div class="record-body">
+        <p>{{ r.reason }}{% if r.note %} <a href="{{ r.note }}.html">Read “{{ chapters[r.note].title }}”</a>{% endif %}</p>
+        <div class="subnav">
+          <a href="{{ r.before_url }}">1 January 2025 {{ icon('leave',15) }}</a>
+          <a href="{{ r.after_url }}">1 December 2026 {{ icon('leave',15) }}</a>
+        </div>
+        {% for segment in r.segments %}
+        <section class="difference">
+          <h3>{{ segment.label }}</h3>
+          <div class="parallel">
+            {% for date, text, url, ids in [('1 January 2025',segment.first,r.before_url,segment.before_ids),('1 December 2026',segment.second,r.after_url,segment.after_ids)] %}
+            <section><h4>{% if ids %}{{ provision(url,ids[0],date) }}{% else %}{{ date }}{% endif %}</h4>
+              {% if text %}<p>{{ text }}</p>{% else %}<p class="small">No corresponding text in this passage.</p>{% endif %}
+            </section>
+            {% endfor %}
+          </div>
+        </section>
+        {% endfor %}
+        <ul class="link-list">
+          {% for k in r.records %}<li><a href="{{ k }}.html">{{ k }} · {{ items[k] }}</a></li>{% endfor %}
+        </ul>
+        <a class="small" href="#{{ r.id }}">Link to this record</a>
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% block main %}
+{{ intro(title,'Read the instruction beside the link. In one Act, even the choice between 2 and II determines whether the page opens.',[('report','Research'),('acts','Acts and Measures of 2025')]) }}
+<nav class="subnav" aria-label="Check the evidence">
+  <a href="acts.html">Read the legislation {{ icon('east',15) }}</a>
+  <a href="quotations.html">The first 140 readings {{ icon('east',15) }}</a>
+  <a href="downloads/outward.json" download>{{ icon('download',15) }} Outward links</a>
+  <a href="downloads/ranges.json" download>{{ icon('download',15) }} Ranges</a>
+  <a href="downloads/instructions.json" download>{{ icon('download',15) }} Instructions</a>
+  <a href="downloads/further-readings.json" download>{{ icon('download',15) }} Quotation readings</a>
+</nav>
+<div class="measurements">
+  <a href="?group=outward#checks"><strong>30</strong><span>Outward links to check {{ icon('down',14) }}</span></a>
+  <a href="?group=local#checks"><strong>13</strong><span>Ranges and instructions {{ icon('down',14) }}</span></a>
+  <a href="?group=quotes#checks"><strong>69</strong><span>Further quotation readings {{ icon('down',14) }}</span></a>
+</div>
+<div class="explainer">
+  <p>We compared 6,040 outward links with the source XML. We checked selected destinations online. The 30 warnings concern 20 addresses. The same address can be right elsewhere. Some problems <a href="safeguards.html">have no link at all</a>.</p>
+  <p><a href="?group=range#checks">Four references</a> at the ends of ranges lead to an earlier section in the same Act. <a href="?group=scope#checks">Nine more</a> raise a question about which provision the words would amend.</p>
+  <p>The 69 readings include <a href="?group=primary#checks">11 links to other quotations</a> with an explicit cue such as “subsection”, <a href="?group=wider#checks">13 using a wider test</a>, <a href="?group=ordinary#checks">25 leading out of the quotations</a> and <a href="?group=context#checks">20 selected comparisons</a>. Some support the published link.</p>
+</div>
+<section id="checks" class="decisions">
+  <h2>Check a reference</h2>
+  <p class="small">The two sequences start at one in each text. “Link” counts internal references. “Outward” counts addresses written as paths or URLs, even when they lead back to the same Act.</p>
+  {{ filters('marks','Find a note',options,'Act, passage, address or phrase') }}
+  <div id="marks" class="collection" data-page-size="12">
+    {% for r in rows %}
+    <details id="{{ r.code }}" data-item data-group="{{ r.group }}{% if r.later is defined %}|quotes{% elif r.group in ('range','scope') %}|local{% endif %}" data-act="{{ r.act }}" data-result="{{ r.kind }}" data-search="{{ r.search }}">
+      <summary>
+        <span class="cite">{{ r.label }}<small>{{ r.number }}</small></span>
+        <span class="case-name">{{ r.title }}<small>{{ r.place }}</small></span>
+        <span class="outcome{% if r.kind != 'recorded' %} split{% endif %}">{{ r.description }}<small>{{ r.group_title }}</small></span>
+      </summary>
+      <div class="case-detail">
+        <div>
+          <h3>Why check this link?</h3>
+          {% if not r.out %}<blockquote>{{ r.left }}<mark>{{ r.label }}</mark>{{ r.right }}</blockquote>{% endif %}
+          <p>{{ r.reason }}</p>
+          {% if r.later is defined %}<p class="small">On the page dated 1 December 2026, the reference {{ 'still led to the same address' if r.later=='same' else 'appeared as plain text' }}.</p>{% endif %}
+          <dl class="compare-links">
+            <dt>Published address</dt>
+            <dd>{% if r.kind in ['http','prose'] %}{{ r.href|replace('https://www.legislation.gov.uk','') }}{% else %}<a href="{{ r.original }}">{{ r.href|replace('https://www.legislation.gov.uk','') }}</a>{% endif %}</dd>
+            {% if r.suggested and r.suggested!=r.original %}
+            <dt>Compare with</dt>
+            <dd><a href="{{ r.suggested }}">{{ r.suggested|replace('https://www.legislation.gov.uk','') }}</a></dd>
+            {% endif %}
+          </dl>
+        </div>
+        <div class="court-files">
+          <h3>Read the words</h3>
+          <a href="{{ r.reader }}">Start at {{ r.number|lower }} {{ icon('east',14) }}</a>
+          {% for url,label in r.papers %}<a href="{{ url }}">{{ label }}</a>{% endfor %}
+          <a href="{{ r.source }}/data.xml">XML as enacted</a>
+          <a href="#{{ r.code }}">Link to this note</a>
+        </div>
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+<section class="note-links">
+  <h2>How to read the numbers</h2>
+  <p>These are AI readings with the links visible. No occurrence here repeats one of the <a href="pointers.html">54 initial checks</a> or <a href="quotations.html">140 earlier readings</a>. A single instruction can contain several links. None of these counts estimates an error rate.</p>
+</section>
+{% endblock %}

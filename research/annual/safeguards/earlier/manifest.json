@@ -1,0 +1,62 @@
+{
+  "1.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:14:06+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/2023-11-28/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/2023-11-28/data.xml",
+    "file": "1.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:14:06+00:00",
+    "sha256": "184b723448e5ffd58f2df97f44737433760ac9c4077691eba9553a54bd1dc5ef",
+    "url": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/2023-11-28/data.xml"
+  },
+  "2.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:14:12+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/2026-12-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/2026-12-01/data.xml",
+    "file": "2.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:14:12+00:00",
+    "sha256": "7639d8052016d52d3f0800471e29a387006cdfff5c0b6448b61cf9c38880de28",
+    "url": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/2026-12-01/data.xml"
+  },
+  "3.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:14:18+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/enacted/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/enacted/data.xml",
+    "file": "3.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:14:18+00:00",
+    "sha256": "1a156064f59144f4d67994ddacfc63a494f96bb0f549b21539d1ade23d0c508d",
+    "url": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/enacted/data.xml"
+  },
+  "4.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:14:24+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/113/2026-12-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/26/section/113/2026-12-01/data.xml",
+    "file": "4.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:14:24+00:00",
+    "sha256": "511a23d013dc9f56b39145cf857603702983aabb034b3b9988b5201d0f7c4fe4",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/113/2026-12-01/data.xml"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "comparison": {
+    "groups": {
+      "earlier": 6,
+      "extension": 2,
+      "2_periods": 225,
+      "3_periods": 7182,
+      "4_periods": 5184,
+      "5_periods": 1944,
+      "large": 4
+    },
+    "rows": 14547,
+    "restart_with_claim": {
+      "positive": 1400,
+      "zero": 793,
+      "negative": 1399
+    },
+    "requests_sha256": "dfff36b1c27e9445ac6247c894637c009b25fbacf0f99f3ad6115d24d117f6d8",
+    "trace_sha256": "075a560737ec3a0292dd1050a87642d57d5dc72eb9167c04c580abdbd9b528ef"
+  },
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "id": "reconcile",
+        "line": 36,
+        "meaning": "Any intermediate claim pattern yields the final cap less the opening deduction."
+      },
+      {
+        "id": "lost_opening",
+        "line": 57,
+        "meaning": "Losing the opening deduction when AP2 is unclaimed adds E once."
+      },
+      {
+        "id": "no_excess",
+        "line": 67,
+        "meaning": "This extra amount vanishes exactly for an AP2 claim or a zero E."
+      },
+      {
+        "id": "previous_period",
+        "line": 90,
+        "meaning": "Deducting every previous entitlement loses the increases on skipped periods."
+      },
+      {
+        "id": "increasing",
+        "line": 100,
+        "meaning": "Cumulative Step 3 cannot fall under the fixed cost assumptions."
+      },
+      {
+        "id": "skipped_steps",
+        "line": 110,
+        "meaning": "The shortfall is non-negative and zero only if each skipped increase is zero."
+      },
+      {
+        "id": "link",
+        "line": 127,
+        "meaning": "Connect the revised two-period switch to both paths through the next claim."
+      },
+      {
+        "id": "loss",
+        "line": 136,
+        "meaning": "Dropping the old costs reduces AP3 by E plus the exact gain from pooling."
+      },
+      {
+        "id": "restart_bounds",
+        "line": 151,
+        "meaning": "The loss is between the old limits and exceeds E precisely at a strict crossing."
+      },
+      {
+        "id": "upper_edge",
+        "line": 166,
+        "meaning": "Characterise equality at the larger old limit."
+      },
+      {
+        "id": "positive_pair",
+        "line": 174,
+        "meaning": "Both outcomes can be strictly positive. Test exactly when."
+      },
+      {
+        "id": "omit_both",
+        "line": 183,
+        "meaning": "After a skipped AP2, dropping both costs and offset loses exactly at a crossing."
+      }
+    ],
+    "controls": [
+      "Substitute the immediately preceding period.",
+      "Add a premise to the missed AP2 statement.",
+      "Reverse the intermediate claim flag."
+    ],
+    "invalid_rows": 9,
+    "inputs": {
+      "../test-plan.md": "cbe6a4983a48a2cab0a94fc7fde458c952cb243df829f33eab61d85989603eb1",
+      "../results.json": "b6012d03fad399167a48e14667e5e5921b56e81ee89a66affc3a921972a60a66",
+      "../../model/cases.json": "53ae48e2656227bc40447352d8d78f532d1d0065780be2ee220ac462fce180c6",
+      "../../model/results.json": "a44795d957d06257795e1406f0b9a560eab6cb344a902917b501d44e5c23118e",
+      "ledger.py": "b835f4bc175abae220a2c5c91dc7b2b225f9df78bba7935670578140069f314e",
+      "verify.py": "b62ad70d4aff488b7087e40f5eae5bad2a065d98867861d9a1830edf0c1ebdd9",
+      "test_carry.py": "57596cb10c86537df8d8aeae273dded438aab9251b94c9cb0543a171027cecb2",
+      "../../../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92",
+      "../../model/Switch.lean": "99bf6edfa422bcd453ce437dd951ade3279ee8fe9f2c5b4384ef1ee1aab15b95",
+      "Carry.lean": "d5ba1141bca35568b38ccb83e72ee8fe4bbed1fe2ece842ab1bd3fe2e3364c67",
+      "Statements.lean": "469b03ae04da42a2bb9fe5d4a3135b599acb75205a53843ccc3ce052b597246a",
+      "Trace.lean": "752974c9977666fc67e1a488dd51493b93fe57b1f31b9eebcef328bcafa99927"
+    }
+  }
+}

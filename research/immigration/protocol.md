@@ -1,0 +1,7 @@
+# Choosing an edition of the Immigration Rules
+
+The original dossier used HC 590. We know that example and have seen the collection headings, the December 2025 attachment list and the beginning and contents headings of the accessible text of HC 1491. This is a follow-up audit of published instructions.
+
+Use the Home Office’s collection on GOV.UK. Take every statement listed under 2025. Check the instructions under Implementation against the paragraph identifiers in the rest of each document. Inspect the same evidence in the preceding calendar year and in 2026 up to and including 1 December as comparisons. Keep post-cut-off publications and any missing versions identifiable. Take the accessible text of each statement, record the versions and changes listed, consult the laid PDF or correction notice for anomalies and identify any differences that could affect the result.
+
+Ask what an editor must know to select the applicable wording for a single change. Record examples of different triggers and times, including any condition relating to a different person. Try to change one fact at a time while keeping the date of the main application fixed. Treat the statements as amending texts, not complete editions of the rules. Report anomalies as leads until cross-checked. Keep unexpressed conditions and legal discretion outside any mechanical comparison. Do not make a recommendation about a real application.

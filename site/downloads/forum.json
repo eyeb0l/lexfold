@@ -1,0 +1,4165 @@
+{
+  "sources": {
+    "index": {
+      "url": "https://jcpc.uk/sitemap.xml",
+      "sha256": "bde88185bceb3d6f0ea25bffb3f39c690c26f0845149336c18407129c494b15c",
+      "http": 200,
+      "bytes": 352640,
+      "observed": "2026-12-13T03:24:14+00:00",
+      "file": "sitemap.xml"
+    },
+    "documents": {
+      "willers-docket": {
+        "url": "https://supremecourt.uk/cases/uksc-2015-0154",
+        "sha256": "5bcf39f0674d5b29a6e0f52bbdce930866e785c0951e8eb4ca2034dc1bbb233c",
+        "http": 200,
+        "bytes": 135114,
+        "observed": "2026-12-13T03:23:28+00:00",
+        "file": "willers.html",
+        "reading": "One UKSC case page carries two judgments, one on liability and one on the status of Board decisions.",
+        "links": [
+          "https://supremecourt.uk/uploads/uksc_2015_0154_judgment_f8ea579496.pdf",
+          "https://supremecourt.uk/uploads/uksc_2015_0154a_judgment_41d44310af.pdf"
+        ],
+        "citations": [
+          "[2016] UKSC 43",
+          "[2016] UKSC 44"
+        ]
+      },
+      "liability": {
+        "url": "https://supremecourt.uk/uploads/uksc_2015_0154_judgment_f8ea579496.pdf",
+        "sha256": "300e6d4ca7445ccc61456ea56e251ffcb8219ec795772472f8fc618a5426c80e",
+        "http": 200,
+        "bytes": 484074,
+        "observed": "2026-12-13T03:27:46+00:00",
+        "file": "liability.pdf",
+        "citation": "[2016] UKSC 43",
+        "date": "2016-07-20",
+        "reading": "Willers v Joyce. Lord Toulson distinguishes want of reasonable and probable cause from malice.",
+        "pins": [
+          {
+            "page": 22,
+            "start": "54",
+            "anchor": "separate requirements",
+            "page_sha256": "91dce6c26066e5f7483221baed4c37f170eb9d8fc9bdd97a7f5b94958386db7a"
+          },
+          {
+            "page": 22,
+            "start": "55",
+            "anchor": "Malice is an additional requirement",
+            "page_sha256": "91dce6c26066e5f7483221baed4c37f170eb9d8fc9bdd97a7f5b94958386db7a"
+          }
+        ],
+        "pages": 67
+      },
+      "willers": {
+        "url": "https://supremecourt.uk/uploads/uksc_2015_0154a_judgment_41d44310af.pdf",
+        "sha256": "01aa183a7088aa080046d9bca0d558052425ac89843f8276d880da310a368ccd",
+        "http": 200,
+        "bytes": 126116,
+        "observed": "2026-12-13T03:23:30+00:00",
+        "file": "willers.pdf",
+        "citation": "[2016] UKSC 44",
+        "date": "2016-07-20",
+        "reading": "Willers v Joyce (No 2). The Supreme Court states the normal position, rejects prediction, then describes an exception on English law. Its observations on Scotland and Northern Ireland were provisional.",
+        "pins": [
+          {
+            "page": 5,
+            "start": "12",
+            "anchor": "not a UK court",
+            "page_sha256": "2c8e5da5b598174b97501bc817f51e8cc8dea0ec4b39a8726407e0b6f0603e41"
+          },
+          {
+            "page": 7,
+            "start": "16",
+            "anchor": "normally be expected",
+            "page_sha256": "8130f9ec60784c6114a5b26cf3007a9ec4af228cf298ea0fdbda3ed99a6ca5f1"
+          },
+          {
+            "page": 7,
+            "start": "18",
+            "anchor": "foregone conclusion",
+            "page_sha256": "8130f9ec60784c6114a5b26cf3007a9ec4af228cf298ea0fdbda3ed99a6ca5f1"
+          },
+          {
+            "page": 8,
+            "start": "20",
+            "anchor": "3.1.3 and 4.2.2",
+            "page_sha256": "31bf08d52d2a6c82ebec4b703f96da43661270bfa56f3853077279e140cee0e6"
+          },
+          {
+            "page": 8,
+            "start": "21",
+            "anchor": "expressly direct",
+            "page_sha256": "31bf08d52d2a6c82ebec4b703f96da43661270bfa56f3853077279e140cee0e6"
+          },
+          {
+            "page": 8,
+            "start": "22",
+            "anchor": "not discussed in argument",
+            "page_sha256": "31bf08d52d2a6c82ebec4b703f96da43661270bfa56f3853077279e140cee0e6"
+          },
+          {
+            "page": 9,
+            "anchor": "I would have thought",
+            "page_sha256": "e44eb75b5eae4f5c7de37e866ef2ec756e7ffb7d3316a4fa0f11b679dea7d844"
+          }
+        ],
+        "pages": 9
+      },
+      "broad": {
+        "url": "https://jcpc.uk/uploads/jcpc_2020_0043_judgment_bb94c31ecc.pdf",
+        "sha256": "f6c9cae0acc166c289956b1585713aa968822fee7a31a6203236da9db5442d86",
+        "http": 200,
+        "bytes": 575569,
+        "observed": "2026-12-13T03:23:32+00:00",
+        "file": "broad.pdf",
+        "citation": "[2021] UKPC 24",
+        "date": "2021-10-04",
+        "reading": "Broad Idea. A party sought a direction. The Board maintained the service rule and the majority rejected limits on injunctive power. Sir Geoffrey Vos disputed the need to decide the power question. No express English direction identified.",
+        "pins": [
+          {
+            "page": 3,
+            "start": "2",
+            "anchor": "should not now be disturbed",
+            "page_sha256": "445cbdf0753f94918fa4f28a69e412e79fadadd23340d7991c9690559ea960d6"
+          },
+          {
+            "page": 49,
+            "start": "120",
+            "anchor": "legally unsound",
+            "page_sha256": "efa8545c5d4f3691a99a6c9621d0f19ec16e4dda40413aafe0e97de3a56bca7a"
+          },
+          {
+            "page": 49,
+            "start": "121",
+            "anchor": "both appeals should be dismissed",
+            "page_sha256": "efa8545c5d4f3691a99a6c9621d0f19ec16e4dda40413aafe0e97de3a56bca7a"
+          },
+          {
+            "page": 50,
+            "start": "123",
+            "anchor": "follow that departure",
+            "page_sha256": "c1ad53d0b5810c114dc2deb27dd04e86005fdac2b9024254b97d75b8e7f66748"
+          },
+          {
+            "page": 80,
+            "start": "219",
+            "anchor": "disagree",
+            "page_sha256": "96f560963ac6a59c266cc523e8125d0017852d862729d969efc0cfec2b4598cb"
+          },
+          {
+            "page": 81,
+            "start": "221",
+            "anchor": "powerful obiter dicta",
+            "page_sha256": "ca707a8aeb667036e58a00b1106224cb876545d9b23f2fab11e1e172fe02004a"
+          }
+        ],
+        "direction": false,
+        "disposition": "dismiss both",
+        "pages": 85,
+        "traces": {
+          "2016": 5,
+          "2016 uksc": 1,
+          "2018": 12,
+          "2018 ac 843": 1,
+          "england": 8,
+          "england and": 2,
+          "england and wales": 22,
+          "willers": 1
+        },
+        "appeal": "0043 of 2020 and 0073 of 2020",
+        "parties_sha256": "74f59a5970b311690f4fa608be44830bb90be6a9b766688ab9f43b7833e5a807",
+        "origin": "the Court of Appeal of the Eastern Caribbean Supreme Court (British Virgin Islands)",
+        "panel": [
+          "Lord Reed",
+          "Lord Hodge",
+          "Lord Briggs",
+          "Lord Sales",
+          "Lord Hamblen",
+          "Lord Leggatt",
+          "Sir Geoffrey Vos"
+        ],
+        "heard": "16 and 17 February 2021",
+        "party_request_identified": true
+      },
+      "wolverhampton": {
+        "url": "https://supremecourt.uk/uploads/uksc_2022_0046_judgment_c92e09ba1d.pdf",
+        "sha256": "a8a51b272353711d041071d50b0c93b56a0020b6d210f1970f6dbc8c72313650",
+        "http": 200,
+        "bytes": 472726,
+        "observed": "2026-12-13T03:24:11+00:00",
+        "file": "wolverhampton.pdf",
+        "citation": "[2023] UKSC 47",
+        "date": "2023-11-29",
+        "reading": "Wolverhampton. The Supreme Court discusses the majority reasoning in Broad Idea and the rejection of the suggested limit on the power to grant injunctions.",
+        "pins": [
+          {
+            "page": 17,
+            "start": "43",
+            "anchor": "rejected such a rigid doctrine",
+            "page_sha256": "e5c4f079acf200bdc7104c4157dee47037b0e628df7aff81d0a2e0070507a801"
+          },
+          {
+            "page": 51,
+            "start": "148",
+            "anchor": "majority of the Board",
+            "page_sha256": "22805842904da09fa0e78725d2890739397a738a0c0930624448099e43d186f9"
+          },
+          {
+            "page": 53,
+            "start": "153",
+            "anchor": "recent express rejection",
+            "page_sha256": "8ca2a1c7981c81b4f11c8dc1a95516e36dfea34e6535cbfc0670ab4a02085fd9"
+          }
+        ],
+        "pages": 77
+      },
+      "malice": {
+        "url": "https://jcpc.uk/uploads/jcpc_2021_0046_judgment_a6a278c2e6.pdf",
+        "sha256": "eee1e65a43fa0b944cea86762ec4f31289d4dc21df43e0f74b86b685a5855e01",
+        "http": 200,
+        "bytes": 275895,
+        "observed": "2026-12-13T03:27:45+00:00",
+        "file": "malice.pdf",
+        "citation": "[2024] UKPC 1",
+        "date": "2024-01-25",
+        "reading": "Attorney General of Trinidad and Tobago v Maharaj. The Willers references concern the tort of malicious prosecution.",
+        "pins": [
+          {
+            "page": 4,
+            "start": "10",
+            "anchor": "[2016] UKSC 43",
+            "page_sha256": "1172f6b96c4e59ef9792169f52a1ec20e5b45b88fcf9fc664342ad8fd633e4e7"
+          },
+          {
+            "page": 4,
+            "start": "11",
+            "anchor": "element of malice",
+            "page_sha256": "1172f6b96c4e59ef9792169f52a1ec20e5b45b88fcf9fc664342ad8fd633e4e7"
+          },
+          {
+            "page": 4,
+            "start": "12",
+            "anchor": "Lord Toulson",
+            "page_sha256": "1172f6b96c4e59ef9792169f52a1ec20e5b45b88fcf9fc664342ad8fd633e4e7"
+          },
+          {
+            "page": 21,
+            "start": "80",
+            "anchor": "dismisses the appeal",
+            "page_sha256": "b4f90a7fc586cfbf745f11fc39fc1bd66e9205eb38721ba57a7026bd3cc593e6"
+          }
+        ],
+        "direction": false,
+        "disposition": "dismiss",
+        "pages": 21,
+        "traces": {
+          "2016": 1,
+          "2016 uksc 43": 1,
+          "2018 ac": 1,
+          "willers": 3
+        },
+        "appeal": "0046 of 2021",
+        "parties_sha256": "c7bad9f37dd47d74dbc75c3fa62bcc30b48748beb7498c462dd8e49d17d42ecf",
+        "origin": "the Court of Appeal of the Republic of Trinidad and Tobago",
+        "panel": [
+          "Lord Briggs",
+          "Lord Kitchin",
+          "Lord Burrows",
+          "Lady Rose",
+          "Lord Richards"
+        ],
+        "heard": "1 February 2023"
+      },
+      "sian": {
+        "url": "https://jcpc.uk/uploads/jcpc_2023_0055_judgment_d6a878d50e.pdf",
+        "sha256": "514803c1486d6490c6c44e80bf57c26cdcca76f34559e0b6e7da30ecbfd76568",
+        "http": 200,
+        "bytes": 383929,
+        "observed": "2026-12-13T03:23:36+00:00",
+        "file": "sian.pdf",
+        "citation": "[2024] UKPC 16",
+        "date": "2024-06-19",
+        "reading": "Sian Participation. The Board directs an end to the Salford Estates practice in England and Wales. It addresses generally worded arbitration and exclusive jurisdiction clauses, reserving wording directed to winding-up petitions. Paragraphs 111 and 112 address the separate question of appeal value.",
+        "pins": [
+          {
+            "page": 29,
+            "start": "99",
+            "anchor": "BVI law",
+            "page_sha256": "a43fb422adc3bab4a6ea500125e23ea2f25304905d3fc04198f12834d2d4f9b0"
+          },
+          {
+            "page": 32,
+            "start": "111",
+            "anchor": "value threshold",
+            "page_sha256": "a7f060abbc179f50ca1887ab9869e83a356149583d74ff7fc7882de81d7109be"
+          },
+          {
+            "page": 36,
+            "start": "123",
+            "anchor": "appeal be dismissed",
+            "page_sha256": "a0c435e33d8c8978ac296ec9a9b29fe399864bc35cb79c3f6b1fed8aa8b56e8a"
+          },
+          {
+            "page": 36,
+            "start": "124",
+            "anchor": "Salford Estates",
+            "page_sha256": "a0c435e33d8c8978ac296ec9a9b29fe399864bc35cb79c3f6b1fed8aa8b56e8a"
+          },
+          {
+            "page": 36,
+            "start": "125",
+            "anchor": "direction should be given",
+            "page_sha256": "a0c435e33d8c8978ac296ec9a9b29fe399864bc35cb79c3f6b1fed8aa8b56e8a"
+          },
+          {
+            "page": 37,
+            "anchor": "it so directs",
+            "page_sha256": "54ef63e52c03e05c69cc68f9c24a93e6670202df7269039b4cd50cbf6a3c61cb"
+          },
+          {
+            "page": 37,
+            "start": "126",
+            "anchor": "exclusive jurisdiction clause",
+            "page_sha256": "54ef63e52c03e05c69cc68f9c24a93e6670202df7269039b4cd50cbf6a3c61cb"
+          },
+          {
+            "page": 37,
+            "start": "127",
+            "anchor": "generally worded",
+            "page_sha256": "54ef63e52c03e05c69cc68f9c24a93e6670202df7269039b4cd50cbf6a3c61cb"
+          }
+        ],
+        "direction": true,
+        "disposition": "dismiss",
+        "pages": 37,
+        "traces": {
+          "2016": 2,
+          "2016 uksc 44": 1,
+          "2018": 2,
+          "2018 ac 843": 1,
+          "2024": 3,
+          "england": 5,
+          "england and": 1,
+          "england and wales": 7,
+          "sian": 5,
+          "willers": 2
+        },
+        "appeal": "55 of 2023",
+        "parties_sha256": "00a0e5ef5586969d5fc11b3ce61e069a2b89e98d73e99baf44a7ef33ec39d68c",
+        "origin": "the Court of Appeal of the Eastern Caribbean Supreme Court (British Virgin Islands)",
+        "panel": [
+          "Lord Reed",
+          "Lord Lloyd-Jones",
+          "Lord Briggs",
+          "Lord Hamblen",
+          "Lord Burrows"
+        ],
+        "heard": "19 March 2024",
+        "binding_english_precedent": "Salford Estates"
+      },
+      "picken": {
+        "url": "https://www.judiciary.uk/wp-content/uploads/2024/12/Aabar-Holdings-v-Glencore-Glasenberg-and-others.pdf",
+        "sha256": "67e4cf86c538fdabeba046c1fcb07e9b55f8ca368c9ddfc53a55c506fb257456",
+        "http": 200,
+        "bytes": 690183,
+        "observed": "2026-12-13T03:26:12+00:00",
+        "file": "picken.pdf",
+        "citation": "[2024] EWHC 3046 (Comm)",
+        "date": "2024-11-27",
+        "reading": "Aabar. Picken J rejects the Shareholder Rule and then discusses the alternative on the assumption it exists.",
+        "pins": [
+          {
+            "page": 35,
+            "start": "117",
+            "anchor": "unjustifiable and should no longer be applied",
+            "page_sha256": "0f9a14d0bd4b9b655d1b1c94da576d7c5f0c369623710c07fca3dee69520e128"
+          },
+          {
+            "page": 35,
+            "start": "118",
+            "anchor": "Alternatively",
+            "page_sha256": "0f9a14d0bd4b9b655d1b1c94da576d7c5f0c369623710c07fca3dee69520e128"
+          }
+        ],
+        "pages": 46
+      },
+      "aabar": {
+        "url": "https://supremecourt.uk/cases/uksc-2025-0012",
+        "sha256": "47edcbac05400e48f5744d647b3020bd17309a23eaa63c765db4fe3e869759c0",
+        "http": 200,
+        "bytes": 113686,
+        "observed": "2026-12-13T03:23:48+00:00",
+        "file": "aabar.html",
+        "reading": "Aabar. Permission to bypass the Court of Appeal refused. The Supreme Court anticipated that Jardine would help resolve or clarify matters.",
+        "citation": "UKSC/2025/0012",
+        "date": "2025-02-07",
+        "panel": [
+          "Lord Briggs",
+          "Lord Leggatt",
+          "Lord Burrows"
+        ],
+        "decision": "Refused",
+        "reasons_sha256": "9553216a560c8d230845d3daaad2685b3c3431314acdd4aac71cdd566d4c05b6",
+        "reasons_traces": {
+          "jardine": 1,
+          "jardine strategic": 1
+        }
+      },
+      "cross": {
+        "url": "https://supremecourt.uk/cases/uksc-2025-0009",
+        "sha256": "9c53f2efd1e1bfbdc960695f3d81e5d25b732e22ff28b18db0e937ae67ac0e8c",
+        "http": 200,
+        "bytes": 111567,
+        "observed": "2026-12-13T03:23:56+00:00",
+        "file": "cross.html",
+        "reading": "Glencore. Permission for the linked direct appeal refused on the same stated grounds.",
+        "citation": "UKSC/2025/0009",
+        "date": "2025-02-07",
+        "panel": [
+          "Lord Briggs",
+          "Lord Leggatt",
+          "Lord Burrows"
+        ],
+        "decision": "Refused",
+        "reasons_sha256": "9553216a560c8d230845d3daaad2685b3c3431314acdd4aac71cdd566d4c05b6",
+        "reasons_traces": {
+          "jardine": 1,
+          "jardine strategic": 1
+        }
+      },
+      "rubis-pre": {
+        "url": "https://jcpc.uk/uploads/jcpc_2024_0031_judgment_b9f060cd2d.pdf",
+        "sha256": "e48f5f6d701e01b64653a79cf3841af070c4764afff574e0089815999bd5b503",
+        "http": 200,
+        "bytes": 308344,
+        "observed": "2026-12-13T03:31:43+00:00",
+        "file": "rubis-pre.pdf",
+        "citation": "[2025] UKPC 13",
+        "date": "2025-03-18",
+        "reading": "Rubis Bahamas v Russell. The preliminary judgment cites Sian paragraphs 111 and 112 on the threshold for an appeal as of right.",
+        "pins": [
+          {
+            "page": 3,
+            "start": "1",
+            "anchor": "appeal as of right",
+            "page_sha256": "8ef7b5bcabc0add43d75bad23ecfbacf08bdeee3b4ad9aa9f56211e2c0f66725"
+          },
+          {
+            "page": 16,
+            "start": "51",
+            "anchor": "paras 111-112",
+            "page_sha256": "54868ed7d54b0753064b1b63eb53b0ef656809b9a0d2f8001c08c935186a4e06"
+          },
+          {
+            "page": 16,
+            "start": "51",
+            "anchor": "value threshold",
+            "page_sha256": "54868ed7d54b0753064b1b63eb53b0ef656809b9a0d2f8001c08c935186a4e06"
+          },
+          {
+            "page": 20,
+            "start": "71",
+            "anchor": "full appeal will follow",
+            "page_sha256": "0ea17a26146de7a5d7216af4cc4cb3b7b4d763e2a3bdc15715f7eaa82896e9f1"
+          }
+        ],
+        "direction": false,
+        "disposition": "appeal as of right",
+        "pages": 20,
+        "traces": {
+          "2024": 5,
+          "2024 ukpc 16": 1,
+          "sian participation": 1
+        },
+        "appeal": "0031 of 2024",
+        "parties_sha256": "a955d4a15fdbb1a4d6e99cbb264fce906014ed1b6c5450df2c725eadbf506c10",
+        "origin": "the Court of Appeal of the Commonwealth of The Bahamas",
+        "panel": [
+          "Lord Lloyd-Jones",
+          "Lord Briggs",
+          "Lord Hamblen",
+          "Lord Stephens",
+          "Lady Rose",
+          "Lord Richards",
+          "Lady Simler"
+        ],
+        "heard": "27 January 2025"
+      },
+      "first": {
+        "url": "https://jcpc.uk/uploads/jcpc_2024_0009_judgment_updated_741b66ab36.pdf",
+        "sha256": "ad09a153c224d575563aff8195c605042a4e290bc882f7c4e29eb9b646725d20",
+        "http": 200,
+        "bytes": 278629,
+        "observed": "2026-12-13T03:23:39+00:00",
+        "file": "first.pdf",
+        "citation": "[2025] UKPC 33",
+        "date": "2025-07-24",
+        "reading": "Jardine. The Board dismisses the company’s appeal over entitlement to seek appraisal and the assessment of fair value under Bermudian law.",
+        "pins": [
+          {
+            "page": 18,
+            "start": "57",
+            "anchor": "on an objective basis",
+            "page_sha256": "1b3c407d37ddd2fd7857d1e51305757a081c6071e09bdf380a485993f883842e"
+          },
+          {
+            "page": 18,
+            "start": "58",
+            "anchor": "dismiss this appeal",
+            "page_sha256": "1b3c407d37ddd2fd7857d1e51305757a081c6071e09bdf380a485993f883842e"
+          }
+        ],
+        "direction": false,
+        "disposition": "dismiss",
+        "pages": 18,
+        "traces": {
+          "2018": 2,
+          "jardine": 15,
+          "jardine strategic": 22
+        },
+        "appeal": "0009 of 2024",
+        "parties_sha256": "dda5ff22f5a9bc78000c2a4eb530a6fce1dbad0e5723eb3a83f1eb0fcfd30d52",
+        "origin": "the Court of Appeal for Bermuda",
+        "panel": [
+          "Lord Briggs",
+          "Lord Leggatt",
+          "Lord Burrows",
+          "Lady Rose",
+          "Lord Richards"
+        ],
+        "heard": "5 March 2025"
+      },
+      "second": {
+        "url": "https://jcpc.uk/uploads/jcpc_2024_0077_judgment_701b311f53.pdf",
+        "sha256": "767c1eb60cda4d86a02e10cff9f55ad0eb27343022d59f9d5b0be085c9287325",
+        "http": 200,
+        "bytes": 348580,
+        "observed": "2026-12-13T03:23:42+00:00",
+        "file": "second.pdf",
+        "citation": "[2025] UKPC 34",
+        "date": "2025-07-24",
+        "reading": "Jardine (No 2). The Board advises allowing the first ground and expressly abolishes the Shareholder Rule for litigation in England and Wales, despite uncertainty about any binding English appellate authority supporting it.",
+        "pins": [
+          {
+            "page": 3,
+            "start": "4",
+            "anchor": "legal advice",
+            "page_sha256": "8476bb02037040b82440dc4ecc885cec0949121466225193bedaec794fe09af7"
+          },
+          {
+            "page": 4,
+            "start": "8",
+            "anchor": "override privilege",
+            "page_sha256": "0df72da15edf5d2daabe3269d196fe14128677ddd5a57c41ffefa99a72b9e4ff"
+          },
+          {
+            "page": 4,
+            "start": "9",
+            "anchor": "give a direction",
+            "page_sha256": "0df72da15edf5d2daabe3269d196fe14128677ddd5a57c41ffefa99a72b9e4ff"
+          },
+          {
+            "page": 5,
+            "start": "10",
+            "anchor": "separate proceedings",
+            "page_sha256": "4e80d60db99707df461faefbc57c4e23a8982a5d4ca52e15b371d3b24b1878b8"
+          },
+          {
+            "page": 17,
+            "start": "44",
+            "anchor": "could if appropriate",
+            "page_sha256": "31049e04b4e7ecc30f8ffeaaa649b94f56dd479d82f998d3d0949c6fd4b89d19"
+          },
+          {
+            "page": 33,
+            "start": "102",
+            "anchor": "allow the appeal",
+            "page_sha256": "f5e093295da090e5bec08b376a8d1e46820470fc91976e1118a9d3d6c61a9eec"
+          },
+          {
+            "page": 34,
+            "start": "106",
+            "anchor": "Neither",
+            "page_sha256": "b1178dbeca2032bb48118e46aa7d02f994c9dfecc64dd9c4c1652883457ca2ac"
+          },
+          {
+            "page": 35,
+            "start": "112",
+            "anchor": "it is uncertain",
+            "page_sha256": "0638be00ec7491d1e36bd64d4e12f6be1977b329533dc4a9af1028d87fc47b8b"
+          },
+          {
+            "page": 35,
+            "start": "113",
+            "anchor": "Woodhouse",
+            "page_sha256": "0638be00ec7491d1e36bd64d4e12f6be1977b329533dc4a9af1028d87fc47b8b"
+          },
+          {
+            "page": 35,
+            "start": "113",
+            "anchor": "the Board so declares",
+            "page_sha256": "0638be00ec7491d1e36bd64d4e12f6be1977b329533dc4a9af1028d87fc47b8b"
+          }
+        ],
+        "direction": true,
+        "disposition": "allow on ground 1",
+        "pages": 35,
+        "traces": {
+          "2016": 1,
+          "2016 uksc 44": 2,
+          "2018": 2,
+          "2018 ac 843": 2,
+          "2024": 7,
+          "2025": 3,
+          "england": 4,
+          "england and": 1,
+          "england and wales": 20,
+          "jardine": 20,
+          "jardine strategic": 40,
+          "willers": 5
+        },
+        "appeal": "0077 of 2024",
+        "parties_sha256": "dda5ff22f5a9bc78000c2a4eb530a6fce1dbad0e5723eb3a83f1eb0fcfd30d52",
+        "origin": "the Court of Appeal for Bermuda",
+        "panel": [
+          "Lord Briggs",
+          "Lord Leggatt",
+          "Lord Burrows",
+          "Lady Rose",
+          "Lord Richards"
+        ],
+        "heard": "6 March 2025",
+        "note1": {
+          "page": 23,
+          "sha256": "82f8c72e10f49df115282ef74eff98ce72c1c415b7791276c355cd642b7f6bdf",
+          "traces": {
+            "jardine strategic": 4
+          }
+        },
+        "party_request_identified": true,
+        "binding_english_precedent": "uncertain"
+      },
+      "jw": {
+        "url": "https://supremecourt.uk/uploads/uksc_2023_0152_judgment_6ae4ed1945.pdf",
+        "sha256": "ff27eccce363c24446122bd5f59eedd50ab9e55f107fa556179ddb0a43957650",
+        "http": 200,
+        "bytes": 459951,
+        "observed": "2026-12-13T03:24:07+00:00",
+        "file": "jw.pdf",
+        "citation": "[2025] UKSC 42",
+        "date": "2025-11-20",
+        "reading": "Jwanczuk. The Supreme Court examines the relations between parallel domestic appellate courts in the three UK legal systems. It does not settle the reach of either selected Board direction in Northern Ireland.",
+        "pins": [
+          {
+            "page": 19,
+            "start": "58",
+            "anchor": "distinct legal systems",
+            "page_sha256": "9e72e8c305f77fd8acf508ceb7f3dfb8c7868410bdcff25e789215e6f866b5a5"
+          },
+          {
+            "page": 21,
+            "start": "61",
+            "anchor": "comity and good sense",
+            "page_sha256": "eff1c742cee533b925f1f6db3354d438ff1df3de99ad66549ac65228579e7aa4"
+          },
+          {
+            "page": 34,
+            "start": "101",
+            "anchor": "decisions which they consider to be wrong",
+            "page_sha256": "ce382e2060f21b5692c920c2c6fe12ea37d4ba1397502f7880e8f75e99f5dc42"
+          }
+        ],
+        "pages": 51
+      },
+      "suisse": {
+        "url": "https://jcpc.uk/uploads/jcpc_2024_0022_0035_judgment_7bcd2fdec1.pdf",
+        "sha256": "b2482ca2b0a97c4fa9d3ab4392b1c2ba868ef22603dcd96592e60ab60f2d8d7a",
+        "http": 200,
+        "bytes": 529350,
+        "observed": "2026-12-13T03:32:51+00:00",
+        "file": "suisse.pdf",
+        "citation": "[2025] UKPC 53",
+        "date": "2025-11-24",
+        "reading": "Credit Suisse Life v Ivanishvili. The Board states a conclusion on deceit in England and Wales and Bermuda and rejects the Bermudian appellate holding. The claim still fails on limitation. No express English direction identified.",
+        "pins": [
+          {
+            "page": 4,
+            "start": "6",
+            "anchor": "Court of Appeal",
+            "page_sha256": "e02b1600247033d93900d2ca1739658aa125ca5c05639c8d42283ccf07738f00"
+          },
+          {
+            "page": 49,
+            "start": "179",
+            "anchor": "under the law of England and Wales and of Bermuda",
+            "page_sha256": "21ca0bdce80de9a3267bbd429f949e84e81c06e56d36b31cb26e8d8c1b7ede14"
+          },
+          {
+            "page": 67,
+            "start": "247",
+            "anchor": "was wrong",
+            "page_sha256": "a67ad9513a30df8149ef06ddde0d33962298d2f664e0904ccc325e64f9b0a2fe"
+          },
+          {
+            "page": 68,
+            "anchor": "prescribed by Georgian law",
+            "page_sha256": "23162ae3fe83303fc91e5cb17092cb114bb892a988a57d06c775ef8f6912693b"
+          },
+          {
+            "page": 68,
+            "start": "248",
+            "anchor": "dismiss the cross-appeal",
+            "page_sha256": "23162ae3fe83303fc91e5cb17092cb114bb892a988a57d06c775ef8f6912693b"
+          }
+        ],
+        "direction": false,
+        "disposition": "allow in part and dismiss cross-appeal",
+        "pages": 68,
+        "traces": {
+          "2016": 3,
+          "2018": 5,
+          "2024": 3,
+          "2025": 2,
+          "england": 9,
+          "england and wales": 11
+        },
+        "appeal": "0022 of 2024 and 0035 of 2024",
+        "parties_sha256": "95ec106c32f38441a09b46e6ecb676cfe0316fa60397e43a6041da7004d82926",
+        "origin": "the Court of Appeal for Bermuda",
+        "panel": [
+          "Lord Hodge",
+          "Lord Briggs",
+          "Lord Leggatt",
+          "Lord Richards",
+          "Lady Simler"
+        ],
+        "heard": "16, 17, 18 and 19 June 2025"
+      },
+      "rubis-docket": {
+        "url": "https://jcpc.uk/cases/jcpc-2024-0031",
+        "sha256": "b529ecd97eeab82157a3b2ed8f82f00c66dc8179e12a98053b81dd32668686f9",
+        "http": 200,
+        "bytes": 159936,
+        "observed": "2026-12-13T03:31:41+00:00",
+        "file": "rubis.html",
+        "reading": "One JCPC case page links the preliminary and full decisions in Rubis. Only the preliminary one has a matching judgment HTML page on this site.",
+        "links": [
+          "https://jcpc.uk/uploads/jcpc_2024_0031_judgment_b9f060cd2d.pdf",
+          "https://jcpc.uk/cases/judgments/jcpc-2024-0031",
+          "https://jcpc.uk/uploads/jcpc_2024_0031_judgment_full_06bb4ed4a2.pdf"
+        ],
+        "citations": [
+          "[2025] UKPC 13",
+          "[2026] UKPC 9"
+        ]
+      },
+      "rubis-full": {
+        "url": "https://jcpc.uk/uploads/jcpc_2024_0031_judgment_full_06bb4ed4a2.pdf",
+        "sha256": "94b9763f2ae74f1bcfd4df9c0c526399c2be8d1e9600a4447330673f981cd080",
+        "http": 200,
+        "bytes": 384084,
+        "observed": "2026-12-13T03:31:44+00:00",
+        "file": "rubis-full.pdf",
+        "citation": "[2026] UKPC 9",
+        "date": "2026-03-13",
+        "reading": "Rubis Bahamas v Russell. Full judgment examined separately because this citation is missing in the judgment HTML series.",
+        "pins": [
+          {
+            "page": 3,
+            "start": "1",
+            "anchor": "petrol service station",
+            "page_sha256": "0585d65c4ed40a696ca64c78ee49a8a076ab0419d66d5d828448a91b9c57c00b"
+          },
+          {
+            "page": 41,
+            "start": "136",
+            "anchor": "allow the appeal and remit",
+            "page_sha256": "35c16ba1e16c01e232f86dadfbca6db7771c37aae26dd69bc5c22e437710e6d3"
+          }
+        ],
+        "direction": false,
+        "disposition": "allow and remit",
+        "pages": 41,
+        "traces": {
+          "2018": 1,
+          "2024": 3,
+          "2025": 4,
+          "2025 ukpc": 1,
+          "england and wales": 4
+        },
+        "appeal": "0031 of 2024",
+        "parties_sha256": "9757a3c05b6c69126977a8f42956c367a37cdd7b0bf9621ade06a28021a5ec1a",
+        "origin": "the Court of Appeal of the Commonwealth of The Bahamas",
+        "panel": [
+          "Lord Briggs",
+          "Lord Sales",
+          "Lord Leggatt",
+          "Lord Burrows",
+          "Lady Rose"
+        ],
+        "heard": "14 October 2025"
+      },
+      "return": {
+        "url": "https://www.judiciary.uk/wp-content/uploads/2026/04/FL-2022-000024-Judgment-Final.pdf",
+        "sha256": "c6803255b55296c8fe3d1874e36822791cd5c99cd8647f7a215ef87bc7cb5333",
+        "http": 200,
+        "bytes": 398956,
+        "observed": "2026-12-13T03:26:13+00:00",
+        "file": "return.pdf",
+        "citation": "[2026] EWHC 877 (Comm)",
+        "date": "2026-04-16",
+        "reading": "Aabar. Picken J records the Board’s agreement. He turns to internal communications within the client group. Paragraph 8 describes the position Glencore withdrew.",
+        "pins": [
+          {
+            "page": 3,
+            "start": "1",
+            "anchor": "Privy Council subsequently agreed",
+            "page_sha256": "cddf288f04aeeb20e6c3e9f07f791dd517fd9194afb12697f5df0272db7eb8ec"
+          },
+          {
+            "page": 3,
+            "start": "2",
+            "anchor": "internal communications",
+            "page_sha256": "cddf288f04aeeb20e6c3e9f07f791dd517fd9194afb12697f5df0272db7eb8ec"
+          },
+          {
+            "page": 3,
+            "start": "8",
+            "anchor": "no longer assert privilege",
+            "page_sha256": "cddf288f04aeeb20e6c3e9f07f791dd517fd9194afb12697f5df0272db7eb8ec"
+          },
+          {
+            "page": 4,
+            "start": "9",
+            "anchor": "client group",
+            "page_sha256": "81d95dacba90b8919c1c6b205e02752022af2b2829dfcf5c77a8757f7d829186"
+          }
+        ],
+        "pages": 26
+      },
+      "lecture-page": {
+        "url": "https://supremecourt.uk/speeches/speech-lord-doherty-28052026",
+        "sha256": "56c5c9010bc317540e56dee35b733c35aa9b2862ffca66e67c0bee738318362a",
+        "http": 200,
+        "bytes": 80856,
+        "observed": "2026-12-13T03:27:18+00:00",
+        "file": "doherty-index.html",
+        "reading": "The published date belongs to the lecture page. It supplies the date used here for the lecture.",
+        "links": [
+          "https://supremecourt.uk/uploads/speech_lord_doherty_28052026_4922534e29.pdf"
+        ],
+        "date": "2026-05-28"
+      },
+      "lecture": {
+        "url": "https://supremecourt.uk/uploads/speech_lord_doherty_28052026_4922534e29.pdf",
+        "sha256": "a14b543d448391cb2f2ce761c40a4c4e7b2c4cc3a88f318bf3dbdf55fb6345dc",
+        "http": 200,
+        "bytes": 220346,
+        "observed": "2026-12-13T03:36:02+00:00",
+        "file": "lecture.pdf",
+        "citation": "A View from the Thames",
+        "date": "2026-05-28",
+        "reading": "Lord Doherty’s Lord Rodger Memorial Lecture. Note 50 cites Sian paragraph 125. Note 51 on the territorial comparison cites the Supreme Court in Willers paragraph 22.",
+        "pins": [
+          {
+            "page": 13,
+            "anchor": "The Board indicated",
+            "page_sha256": "a23e7c9e0a3d76ac3b38eca40bbf5658dfcfe0a072895aafc618ce25ffb99d62"
+          },
+          {
+            "page": 13,
+            "anchor": "para 125",
+            "page_sha256": "a23e7c9e0a3d76ac3b38eca40bbf5658dfcfe0a072895aafc618ce25ffb99d62"
+          },
+          {
+            "page": 14,
+            "anchor": "51 Willers v Joyce (No2), para 22",
+            "page_sha256": "588da4ca4ba23e4c8412764fbd29abfb16a8e35ff8f3a20fcb59e9b2bd48d460"
+          }
+        ],
+        "pages": 17
+      },
+      "directions-page": {
+        "url": "https://jcpc.uk/appeal-process/practice-directions",
+        "sha256": "e34053118c80f2abb6b1e9cfcce55de7ab525d391a56c76cfcece27b5cdc9ae1",
+        "http": 200,
+        "bytes": 724108,
+        "observed": "2026-12-13T03:23:21+00:00",
+        "file": "pd.html",
+        "reading": "The live JCPC Practice Directions page linked the December 2026 edition on the day of observation.",
+        "links": [
+          "https://jcpc.uk/uploads/JCPC_Practice_Directions_December_2026_4d06152524.pdf"
+        ]
+      },
+      "pd": {
+        "url": "https://jcpc.uk/uploads/JCPC_Practice_Directions_December_2026_4d06152524.pdf",
+        "sha256": "26d64c03b40136bb130b9bf13f642eb0e0c72e7b9c4a301f3f93a2da65c50506",
+        "http": 200,
+        "bytes": 2736118,
+        "observed": "2026-12-13T03:23:23+00:00",
+        "file": "pd.pdf",
+        "citation": "PRACTICE DIRECTIONS",
+        "date": "2026-12",
+        "reading": "December edition, as linked on 13 December. Notices of invitations to depart at the application, appeal and written case stages. This record does not date those provisions to the 2016 litigation.",
+        "pins": [
+          {
+            "page": 1,
+            "anchor": "December 2026",
+            "page_sha256": "86ff985df95af1a18c58bd7987ea6982a0614f006c7f18460b3c00577f80da26"
+          },
+          {
+            "page": 32,
+            "start": "3.16",
+            "anchor": "Willers v Joyce",
+            "page_sha256": "9160e12d07caa7e41d77723d206380a35433fcbe378d957a7a673031f42b5eb2"
+          },
+          {
+            "page": 32,
+            "start": "3.17",
+            "anchor": "its own decisions",
+            "page_sha256": "9160e12d07caa7e41d77723d206380a35433fcbe378d957a7a673031f42b5eb2"
+          },
+          {
+            "page": 41,
+            "start": "4.8",
+            "anchor": "Willers v Joyce",
+            "page_sha256": "48ef8ddf63e4e35a57911f831d29b9f195af16e3b930675d1a43e15bc2e7a64e"
+          },
+          {
+            "page": 41,
+            "start": "4.9",
+            "anchor": "notice of appeal",
+            "page_sha256": "48ef8ddf63e4e35a57911f831d29b9f195af16e3b930675d1a43e15bc2e7a64e"
+          },
+          {
+            "page": 54,
+            "start": "5.19",
+            "anchor": "separate paragraph",
+            "page_sha256": "6d93e4c493cc1235837b37e19f5b82a7ee428544e72530148926dc555f51377b"
+          },
+          {
+            "page": 54,
+            "start": "5.19",
+            "anchor": "notify the Registrar",
+            "page_sha256": "6d93e4c493cc1235837b37e19f5b82a7ee428544e72530148926dc555f51377b"
+          }
+        ],
+        "pages": 85
+      }
+    },
+    "html": [
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0044",
+        "sha256": "f5f47139ec57a8738c41c34d2d5cc755265efd2a03b2555c1578916a062c7cca",
+        "http": 200,
+        "bytes": 179921,
+        "observed": "2026-12-13T03:24:52+00:00",
+        "file": "jcpc-2023-0044.html",
+        "case": "JCPC/2023/0044",
+        "citation": "[2024] UKPC 11",
+        "date": "2024-05-21",
+        "body_sha256": "f10bcedb3c41d9f6125cddb56f025c9b65eba6e1ffd4d7607fcf918033030a3d",
+        "characters": 28659,
+        "traces": {
+          "2016": 1,
+          "2018": 1,
+          "2018 ac": 1,
+          "2024": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0040",
+        "sha256": "4d9e80cf9d2b9df8a8c7a290028271f5048ef949db592dbddfeb86991781c1f2",
+        "http": 200,
+        "bytes": 299531,
+        "observed": "2026-12-13T03:24:54+00:00",
+        "file": "jcpc-2022-0040.html",
+        "case": "JCPC/2022/0040",
+        "citation": "[2024] UKPC 27",
+        "date": "2024-08-13",
+        "body_sha256": "a5988783dc5e9c51ee9270e7ebfdd769b90138af182b548eae47bc23e0196f20",
+        "characters": 72762,
+        "traces": {
+          "2018": 12,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2018-0108",
+        "sha256": "25d1f26899e10ac43aa2abc13fc435622e78955a90a0a81afc65906dd31e0074",
+        "http": 200,
+        "bytes": 282597,
+        "observed": "2026-12-13T03:24:55+00:00",
+        "file": "jcpc-2018-0108.html",
+        "case": "JCPC/2018/0108",
+        "citation": "[2024] UKPC 14",
+        "date": "2024-06-11",
+        "body_sha256": "11c171d23b191d44b0bd6557cee41ac92b6e5b731bee1fade0cd73ff838694e8",
+        "characters": 64518,
+        "traces": {
+          "2016": 4,
+          "2016 uksc": 1,
+          "2018": 3,
+          "england": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0007",
+        "sha256": "25cb35e8e3f849400a0c207d8f02ba7c8d30cca8b0a655c1e5566804c43e3689",
+        "http": 200,
+        "bytes": 272279,
+        "observed": "2026-12-13T03:24:57+00:00",
+        "file": "jcpc-2023-0007.html",
+        "case": "JCPC/2023/0007",
+        "citation": "[2024] UKPC 21",
+        "date": "2024-07-18",
+        "body_sha256": "6c00d45cd7809a8b35acab16e6efb306d9608e89d5bc2f87c9fdea33d30cd5d3",
+        "characters": 56635,
+        "traces": {
+          "2016": 1,
+          "2024": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0010",
+        "sha256": "541fc330fc6cd0de7bd02f920e914fbde7649a1afb3b9e259b7d7655f2f10178",
+        "http": 200,
+        "bytes": 191566,
+        "observed": "2026-12-13T03:24:58+00:00",
+        "file": "jcpc-2023-0010.html",
+        "case": "JCPC/2023/0010",
+        "citation": "[2024] UKPC 20",
+        "date": "2024-07-04",
+        "body_sha256": "25aed9f6bc7e95d74733dc773c79b1e92c04922c087d773087bbcdb7d4313837",
+        "characters": 35140,
+        "traces": {
+          "2018": 3,
+          "2024": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2020-0078",
+        "sha256": "5f0bf0ca45c0d3ab6af143a276032d14f285cce5423edba65fd4ce489f8bf3e4",
+        "http": 200,
+        "bytes": 145446,
+        "observed": "2026-12-13T03:25:00+00:00",
+        "file": "jcpc-2020-0078.html",
+        "case": "JCPC/2020/0078",
+        "citation": "[2024] UKPC 18",
+        "date": "2024-06-27",
+        "body_sha256": "76113586bf3f90d88827ab7422c21da1098379aafad91ea59f65b41ec58973ea",
+        "characters": 16704,
+        "traces": {}
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2021-0046",
+        "sha256": "fb1f2850cce335702f992ddfb236bd0abf5a3a14fb5697c692005930451ad19d",
+        "http": 200,
+        "bytes": 235835,
+        "observed": "2026-12-13T03:25:01+00:00",
+        "file": "jcpc-2021-0046.html",
+        "case": "JCPC/2021/0046",
+        "citation": "[2024] UKPC 1",
+        "date": "2024-01-25",
+        "body_sha256": "b3798f8b2825e56ef9aec8e6e5ad9f8eb0ce34ae7ea5808cd2f383c7b8993ce0",
+        "characters": 52468,
+        "traces": {
+          "2016": 1,
+          "2016 uksc 43": 1,
+          "2018 ac": 1,
+          "willers": 3
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0027",
+        "sha256": "0b9a06c4d98e405d64f3ae80148051dc85eec4e15e324b5df73f32ae4bddadf1",
+        "http": 200,
+        "bytes": 217199,
+        "observed": "2026-12-13T03:25:03+00:00",
+        "file": "jcpc-2022-0027.html",
+        "case": "JCPC/2022/0027",
+        "citation": "[2024] UKPC 2",
+        "date": "2024-02-20",
+        "body_sha256": "0a74d9d8264b536379285a0e5c8a1758d2d7841f2967c2940947c4fc25c3caf3",
+        "characters": 46826,
+        "traces": {
+          "2018": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2021-0116",
+        "sha256": "587f6bcdfa2862c8478581b69bba58ad384019cb2199a1d173fe39337a572da3",
+        "http": 200,
+        "bytes": 232213,
+        "observed": "2026-12-13T03:25:05+00:00",
+        "file": "jcpc-2021-0116.html",
+        "case": "JCPC/2021/0116",
+        "citation": "[2024] UKPC 3",
+        "date": "2024-02-27",
+        "body_sha256": "21f5b717dfe660ada3b67fc502ae351337b7948e89720e3978da11d29c202347",
+        "characters": 46688,
+        "traces": {
+          "2018": 26,
+          "england": 1,
+          "england and wales": 3
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2021-0060",
+        "sha256": "f77f4242dc87f33e7e8d5d5e73c9cedd5782b345c04d5b03d2892179bc28520b",
+        "http": 200,
+        "bytes": 153111,
+        "observed": "2026-12-13T03:25:06+00:00",
+        "file": "jcpc-2021-0060.html",
+        "case": "JCPC/2021/0060",
+        "citation": "[2024] UKPC 4",
+        "date": "2024-03-05",
+        "body_sha256": "6025a183db952ab6c19546394909baaab8f377afa1f0be6b477605687b78dd1a",
+        "characters": 20723,
+        "traces": {
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0022",
+        "sha256": "6660b51cc600482525079c4ab0eacbacffd3681c49463dac8a4644756b8503b8",
+        "http": 200,
+        "bytes": 141128,
+        "observed": "2026-12-13T03:25:08+00:00",
+        "file": "jcpc-2022-0022.html",
+        "case": "JCPC/2022/0022",
+        "citation": "[2024] UKPC 5",
+        "date": "2024-03-14",
+        "body_sha256": "bb5362add08f03afb93378fc2c4c0a628461b7817b1104d4a9dd6a04827c7954",
+        "characters": 19169,
+        "traces": {
+          "2016": 1,
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0049",
+        "sha256": "cb8c48911967b1beba077f6a06ac3b3a837d68d3fa2e0bbe66a6f5296bd6ded2",
+        "http": 200,
+        "bytes": 214484,
+        "observed": "2026-12-13T03:25:09+00:00",
+        "file": "jcpc-2022-0049.html",
+        "case": "JCPC/2022/0049",
+        "citation": "[2024] UKPC 6",
+        "date": "2024-03-14",
+        "body_sha256": "e4c78fd67003daccff9fdd5f0b0226fe9e0ac1c67b33103b467c4cc7ecaf9453",
+        "characters": 44505,
+        "traces": {
+          "2018": 1,
+          "2024": 1,
+          "england and wales": 3
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2021-0044",
+        "sha256": "893c7f237e7c29b13a9682567b02a4e3d635f8718f74eae277dba6b32dc182c5",
+        "http": 200,
+        "bytes": 248527,
+        "observed": "2026-12-13T03:25:11+00:00",
+        "file": "jcpc-2021-0044.html",
+        "case": "JCPC/2021/0044",
+        "citation": "[2024] UKPC 7",
+        "date": "2024-03-28",
+        "body_sha256": "b9c082384581497f7e515f37a82f004ae07c869a2b2f432bcad7c42d43ad7b9d",
+        "characters": 53937,
+        "traces": {
+          "2018": 60,
+          "england": 3
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0044",
+        "sha256": "4ae45310f0f455488d93838ffd4b68672e81b9c18835395f63401aec750a1697",
+        "http": 200,
+        "bytes": 227564,
+        "observed": "2026-12-13T03:25:12+00:00",
+        "file": "jcpc-2022-0044.html",
+        "case": "JCPC/2022/0044",
+        "citation": "[2024] UKPC 8",
+        "date": "2024-04-09",
+        "body_sha256": "0f4795e396e836cc9b23cf97cd06d0ac5782bd94c78202d83f8802fd864c76cb",
+        "characters": 50548,
+        "traces": {
+          "2016": 1,
+          "2018": 3
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0073",
+        "sha256": "d090e2f4cce9c643c2631904e6a2e90e6b7ba8da79324fe4527d136f3a1b2467",
+        "http": 200,
+        "bytes": 734891,
+        "observed": "2026-12-13T03:25:14+00:00",
+        "file": "jcpc-2022-0073.html",
+        "case": "JCPC/2022/0073",
+        "citation": "[2024] UKPC 9",
+        "date": "2024-04-22",
+        "body_sha256": "96e8589869a07eba7768b9806e6cfe82b93bda098ee2a750c6767f6b9d2569e1",
+        "characters": 209770,
+        "traces": {
+          "2016": 7,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0083",
+        "sha256": "7fb0f3192ab3c4c9f04301241b03fbb1f524e70291bbc4321d48dc77aa157435",
+        "http": 200,
+        "bytes": 247499,
+        "observed": "2026-12-13T03:25:16+00:00",
+        "file": "jcpc-2022-0083.html",
+        "case": "JCPC/2022/0083",
+        "citation": "[2024] UKPC 12",
+        "date": "2024-05-23",
+        "body_sha256": "0aa3ceb34652cbf8c6b5fde8e45dada44c23c381721d324ed58aab6624c005a0",
+        "characters": 52370,
+        "traces": {
+          "2016 uksc": 1,
+          "england and": 1,
+          "england and wales": 6
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0043",
+        "sha256": "722dbf0aa0e4cd0b1a6a401ff59d52f8f53638efff91167d073eeb98c7c2f64a",
+        "http": 200,
+        "bytes": 221062,
+        "observed": "2026-12-13T03:25:17+00:00",
+        "file": "jcpc-2022-0043.html",
+        "case": "JCPC/2022/0043",
+        "citation": "[2024] UKPC 13",
+        "date": "2024-05-30",
+        "body_sha256": "8b8297c168130606e5bf929296d7823c482bf99ff466f562a483b41f00a2870a",
+        "characters": 45507,
+        "traces": {
+          "2018": 2,
+          "2024": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2020-0027",
+        "sha256": "5534242a714be1958ea8df204b8f3356d2e2289128cec4b33c2b5fd529d3bdc4",
+        "http": 200,
+        "bytes": 260043,
+        "observed": "2026-12-13T03:25:19+00:00",
+        "file": "jcpc-2020-0027.html",
+        "case": "JCPC/2020/0027",
+        "citation": "[2024] UKPC 15",
+        "date": "2024-06-18",
+        "body_sha256": "3d57ab1818d533f7b7f1a68a19abb4f36032154ac7af5efcf66c3515c00e6354",
+        "characters": 53973,
+        "traces": {
+          "2018": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0055",
+        "sha256": "0aec4c3a67fa00cfdfbb9e46b23837ee40f16a3dc8cfa6421459fa55c7e6bbcb",
+        "http": 200,
+        "bytes": 349565,
+        "observed": "2026-12-13T03:25:20+00:00",
+        "file": "jcpc-2023-0055.html",
+        "case": "JCPC/2023/0055",
+        "citation": "[2024] UKPC 16",
+        "date": "2024-06-19",
+        "body_sha256": "8e914b24686a44a91cdd95c1ff4ec5528f27dbc08d8364c9b968b161ba76a879",
+        "characters": 86633,
+        "traces": {
+          "2016": 2,
+          "2016 uksc 44": 1,
+          "2018": 2,
+          "2018 ac 843": 1,
+          "2024": 3,
+          "england": 5,
+          "england and": 1,
+          "england and wales": 7,
+          "sian": 5,
+          "willers": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0050",
+        "sha256": "f3d88b893f7256ad94e86c926fa1b16d361e681f704591fc822f453c5dd26f5c",
+        "http": 200,
+        "bytes": 182103,
+        "observed": "2026-12-13T03:25:22+00:00",
+        "file": "jcpc-2022-0050.html",
+        "case": "JCPC/2022/0050",
+        "citation": "[2024] UKPC 17",
+        "date": "2024-06-25",
+        "body_sha256": "b50ea5f975912bdb356dfc5ea841ea1b775164cf6b3a55bf5b3070dbdc254b48",
+        "characters": 34250,
+        "traces": {}
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0070",
+        "sha256": "ef3be1c0299690d3a231972c8f604c036a9c47d3f0b1af6e72e65c5b8fa86b77",
+        "http": 200,
+        "bytes": 281808,
+        "observed": "2026-12-13T03:25:23+00:00",
+        "file": "jcpc-2023-0070.html",
+        "case": "JCPC/2023/0070",
+        "citation": "[2024] UKPC 19",
+        "date": "2024-07-04",
+        "body_sha256": "d8711f19ea8929fc6868232b78a9bddd22084d290b7915556eb20f1c3fe51399",
+        "characters": 60260,
+        "traces": {
+          "2016": 2,
+          "2018": 10,
+          "2024": 2,
+          "2024 ukpc": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0100",
+        "sha256": "9622c65e12470760e7e9dbb076a3de0ca0ab027d5e05acd7d9059627e5c7bdb0",
+        "http": 200,
+        "bytes": 219591,
+        "observed": "2026-12-13T03:25:25+00:00",
+        "file": "jcpc-2022-0100.html",
+        "case": "JCPC/2022/0100",
+        "citation": "[2024] UKPC 22",
+        "date": "2024-07-25",
+        "body_sha256": "ee244b2f82b8a0a3bc9a04b3934d705c638abdcbbe69f9a0920184a96cc0c89e",
+        "characters": 46555,
+        "traces": {
+          "england": 1,
+          "england and": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2021-0114",
+        "sha256": "99259a3197366f51cbef766631832e6053413af25905888c448e0ebf5d139430",
+        "http": 200,
+        "bytes": 242057,
+        "observed": "2026-12-13T03:25:27+00:00",
+        "file": "jcpc-2021-0114.html",
+        "case": "JCPC/2021/0114",
+        "citation": "[2024] UKPC 23",
+        "date": "2024-07-30",
+        "body_sha256": "1c0a3781012dc7144fa19eb6c8e86d76666c7a8184d5c503ab5e9cbf54bf4086",
+        "characters": 55242,
+        "traces": {
+          "2016": 2,
+          "2018": 1,
+          "2024": 1,
+          "england": 4
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0077",
+        "sha256": "42261a0a2eaa17b1c513c4dffb0ef94a76b69da5fce130c7c3ea534c9bd1fee8",
+        "http": 200,
+        "bytes": 200761,
+        "observed": "2026-12-13T03:25:28+00:00",
+        "file": "jcpc-2022-0077.html",
+        "case": "JCPC/2022/0077",
+        "citation": "[2024] UKPC 24",
+        "date": "2024-08-01",
+        "body_sha256": "196fd0af2c3e9722b578e6381a6e932b27db84c0f0f6f8c596e5105aed0ce188",
+        "characters": 37276,
+        "traces": {
+          "2016": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0056",
+        "sha256": "c0f40e568293c1889fd5da641ca305a8a664964bd655c096ceed7a851ea6e973",
+        "http": 200,
+        "bytes": 142908,
+        "observed": "2026-12-13T03:25:30+00:00",
+        "file": "jcpc-2023-0056.html",
+        "case": "JCPC/2023/0056",
+        "citation": "[2024] UKPC 25",
+        "date": "2024-08-01",
+        "body_sha256": "c570a3839fff41d9e28619994699aa00cc1186868cffda09a75d75e13e492b3e",
+        "characters": 19824,
+        "traces": {}
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0076",
+        "sha256": "e0e92e92d846d651359a852738fe210ce68e84c04e009dd30f4c58f31c5069ba",
+        "http": 200,
+        "bytes": 192180,
+        "observed": "2026-12-13T03:25:31+00:00",
+        "file": "jcpc-2022-0076.html",
+        "case": "JCPC/2022/0076",
+        "citation": "[2024] UKPC 26",
+        "date": "2024-08-05",
+        "body_sha256": "579cc4809d89cb9db8ed659c1abe32149f936b2fae402b8cb75ebc68ba38912a",
+        "characters": 36619,
+        "traces": {
+          "2018": 4,
+          "england": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0051",
+        "sha256": "fb0eddfd5a9823d3e6e0c6d77198bdc4ebbf5f0a26c7806014e2bf63ee46af94",
+        "http": 200,
+        "bytes": 297083,
+        "observed": "2026-12-13T03:25:33+00:00",
+        "file": "jcpc-2024-0051.html",
+        "case": "JCPC/2024/0051",
+        "citation": "[2024] UKPC 28",
+        "date": "2024-09-16",
+        "body_sha256": "2cb8c520abcfbaaae3fe2b28378508addbb821d0ebeac206aa2ee65804e66ea7",
+        "characters": 71060,
+        "traces": {
+          "2024": 5
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0084",
+        "sha256": "5cdcc5244e46a9e016d860265f912a4f8095fbb17df31e7577fc78cc87c63431",
+        "http": 200,
+        "bytes": 191081,
+        "observed": "2026-12-13T03:25:35+00:00",
+        "file": "jcpc-2022-0084.html",
+        "case": "JCPC/2022/0084",
+        "citation": "[2024] UKPC 29",
+        "date": "2024-09-18",
+        "body_sha256": "d7d7d83cbe75bc529eec79e23fce5189f3ddc9daa476156090841927465bf584",
+        "characters": 35927,
+        "traces": {
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2021-0095",
+        "sha256": "bb88df58b7a102650fb064a08bf826dde52ce5a1256a1194809b0d0e726fcb21",
+        "http": 200,
+        "bytes": 208019,
+        "observed": "2026-12-13T03:25:36+00:00",
+        "file": "jcpc-2021-0095.html",
+        "case": "JCPC/2021/0095",
+        "citation": "[2024] UKPC 30",
+        "date": "2024-09-24",
+        "body_sha256": "b91dcf2cbfe1fbf16a5efd3f71af5c2866b2285510e48f2399bcd5386e818abc",
+        "characters": 38068,
+        "traces": {
+          "2016": 13,
+          "2018": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0005",
+        "sha256": "d7887bd14763a6e4b5dbb82d66700496197916c9f7a8ccecaa9f0c4b7a072f0e",
+        "http": 200,
+        "bytes": 183120,
+        "observed": "2026-12-13T03:25:38+00:00",
+        "file": "jcpc-2022-0005.html",
+        "case": "JCPC/2022/0005",
+        "citation": "[2024] UKPC 31",
+        "date": "2024-10-15",
+        "body_sha256": "5acce63894f092ce4a0fee7af3b1a2e64a8fd4b455e9623dd0e241089d673f33",
+        "characters": 33749,
+        "traces": {
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0045",
+        "sha256": "f155d97054700d4bb2dedef6d62a9addace2eee44282447620989d4c7579878c",
+        "http": 200,
+        "bytes": 256739,
+        "observed": "2026-12-13T03:25:39+00:00",
+        "file": "jcpc-2023-0045.html",
+        "case": "JCPC/2023/0045",
+        "citation": "[2024] UKPC 32",
+        "date": "2024-10-28",
+        "body_sha256": "b39b3173520d8e2540a1bddfdb5d845512e16d7c494392ca4c96c3d65aac14ce",
+        "characters": 56330,
+        "traces": {
+          "2016": 1,
+          "2018": 2,
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0031",
+        "sha256": "a2714de7d0c06c5d60a77d0339ea6efc9602ea426b9b6db03738e269907966fc",
+        "http": 200,
+        "bytes": 312807,
+        "observed": "2026-12-13T03:25:41+00:00",
+        "file": "jcpc-2023-0031.html",
+        "case": "JCPC/2023/0031",
+        "citation": "[2024] UKPC 33",
+        "date": "2024-10-29",
+        "body_sha256": "6e0fa79f436659774a5b410852b990ddf5dac7db32aa18af73bf9aeaa23b1fec",
+        "characters": 77014,
+        "traces": {
+          "2016": 10,
+          "2018": 3,
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0046",
+        "sha256": "f007b5e71ad611ef56b465bdb87f9a40be32ade9d88046ab6cca2edec1d35f4a",
+        "http": 200,
+        "bytes": 240246,
+        "observed": "2026-12-13T03:25:42+00:00",
+        "file": "jcpc-2022-0046.html",
+        "case": "JCPC/2022/0046",
+        "citation": "[2024] UKPC 34",
+        "date": "2024-10-31",
+        "body_sha256": "41c7633b588aec169b29267e819faa46a63d8423ef7586e865ac0b14785e8bac",
+        "characters": 51973,
+        "traces": {
+          "2016": 4,
+          "2024": 11
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0112",
+        "sha256": "6320886891182fcf78adaf186f1d185cde34e3617f0660856d63a5d9c0013240",
+        "http": 200,
+        "bytes": 192716,
+        "observed": "2026-12-13T03:25:44+00:00",
+        "file": "jcpc-2023-0112.html",
+        "case": "JCPC/2023/0112",
+        "citation": "[2024] UKPC 35",
+        "date": "2024-10-31",
+        "body_sha256": "1ba94cef69439ae4c3ca4ac36cf75c66651c11bb6ddfb12420db1429a71226df",
+        "characters": 35041,
+        "traces": {
+          "2016": 1,
+          "2018": 4,
+          "england": 2,
+          "england and": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0002",
+        "sha256": "e34f959c91f0f6aed50878d128c82a3cfaa54786e1dd7a67dc2b027cf8f4966d",
+        "http": 200,
+        "bytes": 277747,
+        "observed": "2026-12-13T03:25:45+00:00",
+        "file": "jcpc-2023-0002.html",
+        "case": "JCPC/2023/0002",
+        "citation": "[2024] UKPC 36",
+        "date": "2024-11-14",
+        "body_sha256": "26e8c6d89c4a78407249549d2f8920643ada953f9383fa9489cf013811957908",
+        "characters": 71655,
+        "traces": {
+          "2016": 2,
+          "2018": 13,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0042",
+        "sha256": "71282ba860173e271a3435381fc8550141196d80a8d89c4a7c1fba196f534861",
+        "http": 200,
+        "bytes": 172503,
+        "observed": "2026-12-13T03:25:47+00:00",
+        "file": "jcpc-2023-0042.html",
+        "case": "JCPC/2023/0042",
+        "citation": "[2024] UKPC 37",
+        "date": "2024-11-21",
+        "body_sha256": "00970715ed990a3cf2771b84502e473cec4980bc3c4fd96c4fc728c4bf89e4e8",
+        "characters": 29250,
+        "traces": {
+          "2016": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0040",
+        "sha256": "ac6b9a4674abcac3a17e4db507349b1d0066f535f56b8316b2218404eef11b04",
+        "http": 200,
+        "bytes": 176158,
+        "observed": "2026-12-13T03:25:48+00:00",
+        "file": "jcpc-2023-0040.html",
+        "case": "JCPC/2023/0040",
+        "citation": "[2024] UKPC 10",
+        "date": "2024-05-14",
+        "body_sha256": "3fbd413b47607501e4eea63e00149ef3dff0be7e6ad6937cac35bfcd8688b72b",
+        "characters": 29295,
+        "traces": {
+          "2018": 1,
+          "england": 3,
+          "england and": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0086",
+        "sha256": "00a006f3078158069e527b24a8f5c3943295f84ba67472cc1a5b4e2fdba5cbdb",
+        "http": 200,
+        "bytes": 168119,
+        "observed": "2026-12-13T03:25:50+00:00",
+        "file": "jcpc-2023-0086.html",
+        "case": "JCPC/2023/0086",
+        "citation": "[2024] UKPC 38",
+        "date": "2024-11-28",
+        "body_sha256": "e6783125b32cb4733299e90aa841ae354d06d5998fc34d642c7b26fd2c41ac4d",
+        "characters": 28393,
+        "traces": {
+          "2018": 4
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2021-0068",
+        "sha256": "b1573455100f561b6aba0c1df180f213ad84e5f1b93e14f4744db81e87b75040",
+        "http": 200,
+        "bytes": 139933,
+        "observed": "2026-12-13T03:25:51+00:00",
+        "file": "jcpc-2021-0068.html",
+        "case": "JCPC/2021/0068",
+        "citation": "[2024] UKPC 39",
+        "date": "2024-12-05",
+        "body_sha256": "812368f959852f0badac8aed67edb81346c65cc8766d9fe823822355c8a9cf97",
+        "characters": 16308,
+        "traces": {
+          "2018": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0109",
+        "sha256": "52833a8367653679e0728973e7cd6188149c48c5f4d843bfe0a0c1dd44ec2038",
+        "http": 200,
+        "bytes": 208856,
+        "observed": "2026-12-13T03:25:53+00:00",
+        "file": "jcpc-2022-0109.html",
+        "case": "JCPC/2022/0109",
+        "citation": "[2024] UKPC 40",
+        "date": "2024-12-17",
+        "body_sha256": "e1b2bdefb9f2b4492fa200701f33d9d88a10dc4f6aa342271969ad440835fddd",
+        "characters": 38723,
+        "traces": {
+          "2024": 1,
+          "england": 3,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0049",
+        "sha256": "f4875e139ab9ab3f44ec6fb5f5ffe6b2328e46639c9a169b699979a5f4204523",
+        "http": 200,
+        "bytes": 235178,
+        "observed": "2026-12-13T03:25:54+00:00",
+        "file": "jcpc-2024-0049.html",
+        "case": "JCPC/2024/0049",
+        "citation": "[2024] UKPC 41",
+        "date": "2024-12-19",
+        "body_sha256": "0041b94bb34ee385f6ded82a6134ab44f427eec9efb487625a3b7fb7d998f39d",
+        "characters": 52583,
+        "traces": {
+          "2024": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0046",
+        "sha256": "5a67bbf57fac7ba7dc27128af0fec090b9eeca42c27c977efdcf6e5d5e985f2a",
+        "http": 200,
+        "bytes": 149729,
+        "observed": "2026-12-13T03:25:56+00:00",
+        "file": "jcpc-2023-0046.html",
+        "case": "JCPC/2023/0046",
+        "citation": "[2025] UKPC 1",
+        "date": "2025-01-03",
+        "body_sha256": "e76a2247e8507bad521d31e2c5995630180fc83bd0ffc175a2b38f89aacceefc",
+        "characters": 21529,
+        "traces": {
+          "2018": 10
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0105",
+        "sha256": "3be3c3f8c0ce34ad7c114f3e9317336b7a56514a7a2220f4607fcbed5c1e3c89",
+        "http": 200,
+        "bytes": 185478,
+        "observed": "2026-12-13T03:25:58+00:00",
+        "file": "jcpc-2023-0105.html",
+        "case": "JCPC/2023/0105",
+        "citation": "[2025] UKPC 2",
+        "date": "2025-01-14",
+        "body_sha256": "bbaaf6599ba98eb84a065395d1cf9c0f1dd20454a7030d0d41eae6ec5046e740",
+        "characters": 27528,
+        "traces": {
+          "2018": 1,
+          "2024": 24
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0041",
+        "sha256": "dd96f9f1f2c811c0cc7c1c319872e1a95102b316819a47882e0de16dd643496f",
+        "http": 200,
+        "bytes": 282023,
+        "observed": "2026-12-13T03:25:59+00:00",
+        "file": "jcpc-2022-0041.html",
+        "case": "JCPC/2022/0041",
+        "citation": "[2025] UKPC 3",
+        "date": "2025-01-16",
+        "body_sha256": "a3a2b78f49bc949c7ba1b26e02e4b757f532589641f9a55694a11626b74e84ce",
+        "characters": 69177,
+        "traces": {
+          "2016": 4,
+          "2018": 17,
+          "2024": 1,
+          "2024 ukpc": 1,
+          "2025": 1,
+          "england": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0062",
+        "sha256": "6430049a9368097439aec3f3be5a6542090a1d2a424c740f067b11f99efde8f5",
+        "http": 200,
+        "bytes": 281996,
+        "observed": "2026-12-13T03:26:01+00:00",
+        "file": "jcpc-2022-0062.html",
+        "case": "JCPC/2022/0062",
+        "citation": "[2025] UKPC 3",
+        "date": "2025-01-16",
+        "body_sha256": "30079cd9169e7db2c16a02ba8c3ee77566f76b55796f512feadfd37bb205feb0",
+        "characters": 69181,
+        "traces": {
+          "2016": 4,
+          "2018": 17,
+          "2024": 1,
+          "2024 ukpc": 1,
+          "2025": 1,
+          "england": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0057",
+        "sha256": "e681703c452420c62b3237b903bea5b6ab69edefac0beabd8f9984704378c5b8",
+        "http": 200,
+        "bytes": 206784,
+        "observed": "2026-12-13T03:26:02+00:00",
+        "file": "jcpc-2024-0057.html",
+        "case": "JCPC/2024/0057",
+        "citation": "[2025] UKPC 4",
+        "date": "2025-01-28",
+        "body_sha256": "8c5a6f0ea7d89b36b6f4b023e4b5f74c661f313e29e99c3acf00d5ee9b6ec57b",
+        "characters": 42551,
+        "traces": {
+          "2018": 2,
+          "2024": 21
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2020-0091",
+        "sha256": "4068c5f1d1bcf98757347a104950f2706270b02db70c56ea5e4848d428a5b2c7",
+        "http": 200,
+        "bytes": 224171,
+        "observed": "2026-12-13T03:26:04+00:00",
+        "file": "jcpc-2020-0091.html",
+        "case": "JCPC/2020/0091",
+        "citation": "[2025] UKPC 5",
+        "date": "2025-01-30",
+        "body_sha256": "845c3b37f1df5c7911ea365a5464e179b9a8a70f44c01806fe8f9a05772a76fe",
+        "characters": 46591,
+        "traces": {
+          "2016": 7,
+          "2024": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0088",
+        "sha256": "90b16039ba91730fdfee219728e4c9ea070e85dd83dcd84fd570e87b38bc2762",
+        "http": 200,
+        "bytes": 218655,
+        "observed": "2026-12-13T03:26:05+00:00",
+        "file": "jcpc-2023-0088.html",
+        "case": "JCPC/2023/0088",
+        "citation": "[2025] UKPC 6",
+        "date": "2025-02-06",
+        "body_sha256": "133e1059f814fc387e9f771a5e055217c7edd0f09d519ae664fe6d9f57d27bd8",
+        "characters": 44814,
+        "traces": {
+          "2018": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2020-0003",
+        "sha256": "70d4306f4a1ab23fc6cd597b78f238f47f5abedcbea48e0bad423771533d25b9",
+        "http": 200,
+        "bytes": 230680,
+        "observed": "2026-12-13T03:26:07+00:00",
+        "file": "jcpc-2020-0003.html",
+        "case": "JCPC/2020/0003",
+        "citation": "[2025] UKPC 8",
+        "date": "2025-02-11",
+        "body_sha256": "6f3c09982fa8fdf6988f1b3546bd496fed60165ba0e9cd276f097a7a3e9a73b2",
+        "characters": 46020,
+        "traces": {
+          "2024": 1,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0019",
+        "sha256": "2b09172db6421a454668b713785bf22814547a310bd5af9cc5006a0b92e47eec",
+        "http": 200,
+        "bytes": 244415,
+        "observed": "2026-12-13T03:26:09+00:00",
+        "file": "jcpc-2023-0019.html",
+        "case": "JCPC/2023/0019",
+        "citation": "[2025] UKPC 7",
+        "date": "2025-02-11",
+        "body_sha256": "381ce46346b1d17961a04151818dff0add5333086863385b946935daa51d31ce",
+        "characters": 52963,
+        "traces": {
+          "2016": 4,
+          "2018": 2,
+          "2024": 1,
+          "2024 ukpc": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2021-0066",
+        "sha256": "0e1a6cf0a599e461229735bbff03becd2eb3a2bbfe2e82bf99aa65defd313921",
+        "http": 200,
+        "bytes": 188362,
+        "observed": "2026-12-13T03:26:10+00:00",
+        "file": "jcpc-2021-0066.html",
+        "case": "JCPC/2021/0066",
+        "citation": "[2025] UKPC 9",
+        "date": "2025-02-18",
+        "body_sha256": "6f916b83c5e3570b120241ffae280ec75da156a5339778ea5b03e1a846c7fb4e",
+        "characters": 35951,
+        "traces": {
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0116",
+        "sha256": "31f8f432b75fb84fabf0c5111bf81a1c47d5ccc855ec138de931fdf2d000c07b",
+        "http": 200,
+        "bytes": 141179,
+        "observed": "2026-12-13T03:26:12+00:00",
+        "file": "jcpc-2023-0116.html",
+        "case": "JCPC/2023/0116",
+        "citation": "[2025] UKPC 10",
+        "date": "2025-02-20",
+        "body_sha256": "7e90cd2f6d48f7b4ccd20a26e3ef8874f9f187577a292675eb568b1e2905204d",
+        "characters": 19189,
+        "traces": {
+          "2018": 3,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0008",
+        "sha256": "bcd8e068bc3f6277b63233aeceb388eb9c3eda23109c84e6dc3166c67676385f",
+        "http": 200,
+        "bytes": 187513,
+        "observed": "2026-12-13T03:26:14+00:00",
+        "file": "jcpc-2023-0008.html",
+        "case": "JCPC/2023/0008",
+        "citation": "[2025] UKPC 11",
+        "date": "2025-03-10",
+        "body_sha256": "bb5e15b8bdecf405625d97bc39a9166f48e9a46171895f1e043de40896c096c9",
+        "characters": 32749,
+        "traces": {
+          "2016": 29,
+          "2018": 2,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0018",
+        "sha256": "095ffb442f718b4fe5874e42428734a435df554c2dc6a69cbd0c275711c078a7",
+        "http": 200,
+        "bytes": 484219,
+        "observed": "2026-12-13T03:26:15+00:00",
+        "file": "jcpc-2023-0018.html",
+        "case": "JCPC/2023/0018",
+        "citation": "[2025] UKPC 12",
+        "date": "2025-03-11",
+        "body_sha256": "d3ffc43ee2fe96667fe830cdd216cc4c674a7f43420f613413dc5aeb2d61b0ce",
+        "characters": 129361,
+        "traces": {
+          "2018": 6,
+          "2024": 2,
+          "2025": 3
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0079",
+        "sha256": "c310e601e562fe6b0894c156fb3c2a8da0f2b5061a7ae5dde8cb493ba83de01e",
+        "http": 200,
+        "bytes": 390133,
+        "observed": "2026-12-13T03:26:17+00:00",
+        "file": "jcpc-2022-0079.html",
+        "case": "JCPC/2022/0079",
+        "citation": "[2025] UKPC 14",
+        "date": "2025-03-24",
+        "body_sha256": "75fb5e1c5f900133e91c66bb552c7f64b724dab73049e2c11f5fce44906dc1ca",
+        "characters": 108050,
+        "traces": {
+          "2016": 48,
+          "2016 uksc": 1,
+          "2018": 1,
+          "2018 ac": 1,
+          "2024 ukpc": 1,
+          "2025": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0016",
+        "sha256": "8678204996ba0e244a91e6d0929c6c5aa0c6e9f74f65c8adcde0aa6703e6121a",
+        "http": 200,
+        "bytes": 238733,
+        "observed": "2026-12-13T03:26:18+00:00",
+        "file": "jcpc-2024-0016.html",
+        "case": "JCPC/2024/0016",
+        "citation": "[2025] UKPC 15",
+        "date": "2025-03-24",
+        "body_sha256": "5040673b6764be05e85ea9592d4b34f8174cf89a2d843979b2293ae25015261e",
+        "characters": 53636,
+        "traces": {
+          "2016": 1,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0119",
+        "sha256": "5c08694719c34e4cbbae3464a643f2d143abd6790ae477efa2b6384044a9e3bc",
+        "http": 200,
+        "bytes": 144162,
+        "observed": "2026-12-13T03:26:20+00:00",
+        "file": "jcpc-2023-0119.html",
+        "case": "JCPC/2023/0119",
+        "citation": "[2025] UKPC 16",
+        "date": "2025-04-03",
+        "body_sha256": "6b58aba90521afe0e37439289ae50b126c5b1aa4e6232c0b7bae2f04670030c9",
+        "characters": 19823,
+        "traces": {
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0096",
+        "sha256": "8f9c6c911cfd439fa8d496ad5558af6639cd5379e8f2da3dae890cf360c7c21d",
+        "http": 200,
+        "bytes": 177158,
+        "observed": "2026-12-13T03:26:21+00:00",
+        "file": "jcpc-2023-0096.html",
+        "case": "JCPC/2023/0096",
+        "citation": "[2025] UKPC 17",
+        "date": "2025-04-08",
+        "body_sha256": "ddc28a646e4bc4fb26d0b1b1f75ec220a637f3a3228e315e4b54912510c17f7d",
+        "characters": 30793,
+        "traces": {
+          "2016": 1,
+          "2025": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0104",
+        "sha256": "db9348fd2bf265516f8d090bf3228ec4262c2a6d9def2cb7a6039dbf7fdfed98",
+        "http": 200,
+        "bytes": 209560,
+        "observed": "2026-12-13T03:26:23+00:00",
+        "file": "jcpc-2023-0104.html",
+        "case": "JCPC/2023/0104",
+        "citation": "[2025] UKPC 18",
+        "date": "2025-04-15",
+        "body_sha256": "6b392fecfdac47a747f9108d628836213117570a0593d61f0a533b662dd3f8ba",
+        "characters": 43590,
+        "traces": {
+          "2016": 2,
+          "2018": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0072",
+        "sha256": "a7cec7635d54b3a42cdb307aa6a7b0fd6eddaa5e4019d5280b28738fcc6ec309",
+        "http": 200,
+        "bytes": 215905,
+        "observed": "2026-12-13T03:26:24+00:00",
+        "file": "jcpc-2023-0072.html",
+        "case": "JCPC/2023/0072",
+        "citation": "[2025] UKPC 19",
+        "date": "2025-04-17",
+        "body_sha256": "c13904176ac52c64463bb69fa0f03d58ad824f08c5b40477f279dfd2f28ddf71",
+        "characters": 44757,
+        "traces": {
+          "2024 ukpc": 1,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0073",
+        "sha256": "6f288b4073ce6a85614dab4aa0eec9a90dd4e4df5286f621133d8118726ef371",
+        "http": 200,
+        "bytes": 215933,
+        "observed": "2026-12-13T03:26:26+00:00",
+        "file": "jcpc-2023-0073.html",
+        "case": "JCPC/2023/0073",
+        "citation": "[2025] UKPC 19",
+        "date": "2025-04-17",
+        "body_sha256": "c13904176ac52c64463bb69fa0f03d58ad824f08c5b40477f279dfd2f28ddf71",
+        "characters": 44757,
+        "traces": {
+          "2024 ukpc": 1,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0054",
+        "sha256": "bf4df87bcd3b402f55869544cabe204af89ed18e30d9f2a4e43bf384d315dc99",
+        "http": 200,
+        "bytes": 268915,
+        "observed": "2026-12-13T03:26:27+00:00",
+        "file": "jcpc-2022-0054.html",
+        "case": "JCPC/2022/0054",
+        "citation": "[2025] UKPC 20",
+        "date": "2025-04-22",
+        "body_sha256": "9d6b378cba230d98b9be65f8ee7c4fcae3b7eee9a016a95d716df1d320ae1b37",
+        "characters": 60838,
+        "traces": {
+          "2016": 2,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2021-0117",
+        "sha256": "e18168b45481de6bfb1153596ffd425456e672e0ece885b44ae181793e3049a1",
+        "http": 200,
+        "bytes": 293736,
+        "observed": "2026-12-13T03:26:29+00:00",
+        "file": "jcpc-2021-0117.html",
+        "case": "JCPC/2021/0117",
+        "citation": "[2025] UKPC 21",
+        "date": "2025-04-22",
+        "body_sha256": "395dfa9b6b950e91f595fcb5dee8ccabca38f9ea57f0bf8b6e407cd7334fee90",
+        "characters": 71288,
+        "traces": {
+          "2016": 1,
+          "2018": 3,
+          "2024": 8,
+          "2024 ukpc": 1,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0095",
+        "sha256": "4a3508b7c49d392e9030603c8bf2645fe05ddffc19a87c7c74dc6858f2533e46",
+        "http": 200,
+        "bytes": 209825,
+        "observed": "2026-12-13T03:26:31+00:00",
+        "file": "jcpc-2023-0095.html",
+        "case": "JCPC/2023/0095",
+        "citation": "[2025] UKPC 22",
+        "date": "2025-04-28",
+        "body_sha256": "a755c00a59d5a6ba3ec03467b1980eb01a78ebd338a8dff0c26caca0eb6ecffd",
+        "characters": 42035,
+        "traces": {
+          "2016": 1,
+          "2018": 1,
+          "2025": 3
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0033",
+        "sha256": "341d79ac902d48fc185243fb3750f4a459598e49494c7ceb52726b1721cf54bd",
+        "http": 200,
+        "bytes": 266686,
+        "observed": "2026-12-13T03:26:32+00:00",
+        "file": "jcpc-2024-0033.html",
+        "case": "JCPC/2024/0033",
+        "citation": "[2025] UKPC 23",
+        "date": "2025-05-15",
+        "body_sha256": "f857577ffd1c8a36bd0aa9206571a04e074098e901068b227cff00f924419c94",
+        "characters": 62161,
+        "traces": {
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0115",
+        "sha256": "52af0fb2d8472205a8b9f2d03ae0db4f6a2375d7fe99e67321edb236af47c454",
+        "http": 200,
+        "bytes": 175501,
+        "observed": "2026-12-13T03:26:34+00:00",
+        "file": "jcpc-2023-0115.html",
+        "case": "JCPC/2023/0115",
+        "citation": "[2025] UKPC 24",
+        "date": "2025-05-29",
+        "body_sha256": "fe729d8f3f9004ef23ddff98e6725537e8c59fdd33b01fa7062818799d378c23",
+        "characters": 30139,
+        "traces": {
+          "2016": 18,
+          "2018": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0012",
+        "sha256": "b58930e0fd4a6816696ffde1c89678f901783b9046d747a24e74eeb845bf22f1",
+        "http": 200,
+        "bytes": 167442,
+        "observed": "2026-12-13T03:26:35+00:00",
+        "file": "jcpc-2024-0012.html",
+        "case": "JCPC/2024/0012",
+        "citation": "[2025] UKPC 25",
+        "date": "2025-06-16",
+        "body_sha256": "549a3e84e00395476f8cb395636dfc7928c5ce810fe0f78459eb1d0263432093",
+        "characters": 25420,
+        "traces": {
+          "2018": 1,
+          "2024 ukpc": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0097",
+        "sha256": "87545fb53b31c0b65c1dc740b5a58761affcb47b58b653678bf51d77a32f852f",
+        "http": 200,
+        "bytes": 249885,
+        "observed": "2026-12-13T03:26:37+00:00",
+        "file": "jcpc-2023-0097.html",
+        "case": "JCPC/2023/0097",
+        "citation": "[2025] UKPC 27",
+        "date": "2025-06-23",
+        "body_sha256": "c0348110a6e6484a00642cc2f3c2c0485be0a9eb5df7a145f0d14dff575e84d7",
+        "characters": 55211,
+        "traces": {
+          "2016": 2,
+          "2018": 4,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0079",
+        "sha256": "6deed67a215431b1704dc85612d91b8fea7d55fe03127a9152d72b70073ada9f",
+        "http": 200,
+        "bytes": 141824,
+        "observed": "2026-12-13T03:26:38+00:00",
+        "file": "jcpc-2023-0079.html",
+        "case": "JCPC/2023/0079",
+        "citation": "[2025] UKPC 26",
+        "date": "2025-06-19",
+        "body_sha256": "d900b7c1048cc6c0a36f54acb40dfa5b8595acc661f9bf41271accb49a263f97",
+        "characters": 20035,
+        "traces": {
+          "2025": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0044",
+        "sha256": "055ed28d63971feba09e0d008354f37d18ad3a0516e68cc8b88b21dbc2016a9a",
+        "http": 200,
+        "bytes": 324283,
+        "observed": "2026-12-13T03:26:40+00:00",
+        "file": "jcpc-2024-0044.html",
+        "case": "JCPC/2024/0044",
+        "citation": "[2025] UKPC 28",
+        "date": "2025-06-24",
+        "body_sha256": "a945aebb95f3e6b41acd5f78784ba19fcf7308555481fbb6a315d779adffa0ba",
+        "characters": 79529,
+        "traces": {
+          "2016": 3,
+          "2018": 34,
+          "2024": 22,
+          "2025": 2,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0114",
+        "sha256": "1be310588816d7539af41ca0c63d47739de3dd967e189a7199ddbdcfd55d52bb",
+        "http": 200,
+        "bytes": 188510,
+        "observed": "2026-12-13T03:26:41+00:00",
+        "file": "jcpc-2023-0114.html",
+        "case": "JCPC/2023/0114",
+        "citation": "[2025] UKPC 29",
+        "date": "2025-06-25",
+        "body_sha256": "857a8f571435ab727922bd33239154239b045755162223b4f00720b00d775bf9",
+        "characters": 33187,
+        "traces": {
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0005",
+        "sha256": "8802c93e64ffad2bae5fd22f1ff9ebe46cfe6e1bcdae6f67c2447980bfbbb1ec",
+        "http": 200,
+        "bytes": 247516,
+        "observed": "2026-12-13T03:26:43+00:00",
+        "file": "jcpc-2024-0005.html",
+        "case": "JCPC/2024/0005",
+        "citation": "[2025] UKPC 30",
+        "date": "2025-06-30",
+        "body_sha256": "3986c172c4f3a52e56676bf168de351fb75aaff036c29f2f25d23ddb5c1a13b4",
+        "characters": 54906,
+        "traces": {
+          "2018": 5,
+          "2018 ac": 1,
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0037",
+        "sha256": "521d512922ae0f8c0d276265e5c31d1fcdf91582d18dce20b33b4b5eea155c1b",
+        "http": 200,
+        "bytes": 267953,
+        "observed": "2026-12-13T03:26:44+00:00",
+        "file": "jcpc-2024-0037.html",
+        "case": "JCPC/2024/0037",
+        "citation": "[2025] UKPC 32",
+        "date": "2025-07-07",
+        "body_sha256": "af435f5245dc0a3cc39ed9117a53e10efd93bbc2d502964b6a3a2a591eec29e2",
+        "characters": 64813,
+        "traces": {
+          "2018": 1,
+          "2025": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0009",
+        "sha256": "6b05ba0d98f1c04da8522a3b958afef2217afdf469c669c0d2d06350665398a9",
+        "http": 200,
+        "bytes": 204665,
+        "observed": "2026-12-13T03:26:46+00:00",
+        "file": "jcpc-2024-0009.html",
+        "case": "JCPC/2024/0009",
+        "citation": "[2025] UKPC 33",
+        "date": "2025-07-24",
+        "body_sha256": "d12ddb44544997c4cf53c86f2ebe429153e0fdb8ebc62f6884f953875d9b327c",
+        "characters": 41782,
+        "traces": {
+          "2018": 2,
+          "2025": 1,
+          "jardine": 15,
+          "jardine strategic": 22
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0077",
+        "sha256": "ca34f433027768930c28efd44f73325d5f21b59dac8b54d52507d3de75198ebd",
+        "http": 200,
+        "bytes": 340813,
+        "observed": "2026-12-13T03:24:32+00:00",
+        "file": "jcpc-2024-0077.html",
+        "case": "JCPC/2024/0077",
+        "citation": "[2025] UKPC 34",
+        "date": "2025-07-24",
+        "body_sha256": "9fc2d5d7fbe28844d24c044168db98a5208adec17384382a7232aa67b2e64d57",
+        "characters": 89774,
+        "traces": {
+          "2016": 1,
+          "2016 uksc 44": 2,
+          "2018": 2,
+          "2018 ac 843": 2,
+          "2024": 7,
+          "2025": 4,
+          "england": 4,
+          "england and": 1,
+          "england and wales": 20,
+          "jardine": 20,
+          "jardine strategic": 36,
+          "willers": 5
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0107",
+        "sha256": "d7a01f6ed77523d6759ee1a6e5b783e5b14e1f66f7835f7477e807d7e9232bbe",
+        "http": 200,
+        "bytes": 256635,
+        "observed": "2026-12-13T03:26:47+00:00",
+        "file": "jcpc-2022-0107.html",
+        "case": "JCPC/2022/0107",
+        "citation": "[2025] UKPC 35",
+        "date": "2025-07-31",
+        "body_sha256": "efa59beee526bf0f4c220e3b033e8aadf122ea112bd55d1a239e44cca63575b1",
+        "characters": 52596,
+        "traces": {
+          "2016": 3,
+          "2018": 8,
+          "2025": 4,
+          "england": 1,
+          "england and wales": 5
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0089",
+        "sha256": "103bfb5878462feb03b2c9df90ed5c20f3959af36a5bdd71c45c2e436b3d7a32",
+        "http": 200,
+        "bytes": 122764,
+        "observed": "2026-12-13T03:26:49+00:00",
+        "file": "jcpc-2023-0089.html",
+        "case": "JCPC/2023/0089",
+        "citation": "[2025] UKPC 36",
+        "date": "2025-08-05",
+        "body_sha256": "5b5d0a0f76ca0105fc7f36e265c8b68f6ae551edfb86e746acb6fb12c1eb5be7",
+        "characters": 10868,
+        "traces": {
+          "2016": 1,
+          "2018": 2,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0064",
+        "sha256": "15c6245bab381e25e747841a2fb44aacc53901f60ca2c944ae5bf4887c984d78",
+        "http": 200,
+        "bytes": 157754,
+        "observed": "2026-12-13T03:26:50+00:00",
+        "file": "jcpc-2024-0064.html",
+        "case": "JCPC/2024/0064",
+        "citation": "[2025] UKPC 37",
+        "date": "2025-08-05",
+        "body_sha256": "097071dfae9a69ef541f664b41f80894ad91603c10f3c21b5f4d99ee74afd726",
+        "characters": 23421,
+        "traces": {
+          "2016": 1,
+          "2025": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0039",
+        "sha256": "0df20fbe82bf8c8bdd89793bfdb45ed83c617491b262e7383174f308c256327e",
+        "http": 200,
+        "bytes": 182730,
+        "observed": "2026-12-13T03:26:52+00:00",
+        "file": "jcpc-2024-0039.html",
+        "case": "JCPC/2024/0039",
+        "citation": "[2025] UKPC 38",
+        "date": "2025-08-13",
+        "body_sha256": "fdc7a26be362d4ffc641bfccbcbadec4ead0e11f287e9c4d50032dc8a33a586e",
+        "characters": 27807,
+        "traces": {
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0047",
+        "sha256": "bebaea4eaa637ea91b8ba0188bae08e5504f8b7386279eb85eeaadc357aaff28",
+        "http": 200,
+        "bytes": 276257,
+        "observed": "2026-12-13T03:26:53+00:00",
+        "file": "jcpc-2024-0047.html",
+        "case": "JCPC/2024/0047",
+        "citation": "[2025] UKPC 39",
+        "date": "2025-08-18",
+        "body_sha256": "5ae20fccf68f4aa025612175dc4f659ef9ddce6c89767e670f04fe5971d1f6b2",
+        "characters": 60827,
+        "traces": {
+          "2016": 2,
+          "2018": 2,
+          "2024": 4,
+          "2025": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0106",
+        "sha256": "b22aa06c9595e69cae51a4b48a9b9098c447cd380ce6d075e321e9343b41b0bb",
+        "http": 200,
+        "bytes": 213061,
+        "observed": "2026-12-13T03:26:55+00:00",
+        "file": "jcpc-2023-0106.html",
+        "case": "JCPC/2023/0106",
+        "citation": "[2025] UKPC 40",
+        "date": "2025-09-11",
+        "body_sha256": "433921815525568a87aca016e603539e58703b6ca171bb946c6780dc055691cf",
+        "characters": 44819,
+        "traces": {
+          "2016": 1,
+          "2018": 2,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0010",
+        "sha256": "4d4621f326773f23fae7dfba306aeb9cfdf36bbd87ce250352b5a3f7e480a6a5",
+        "http": 200,
+        "bytes": 212881,
+        "observed": "2026-12-13T03:26:57+00:00",
+        "file": "jcpc-2024-0010.html",
+        "case": "JCPC/2024/0010",
+        "citation": "[2025] UKPC 40",
+        "date": "2025-09-11",
+        "body_sha256": "433921815525568a87aca016e603539e58703b6ca171bb946c6780dc055691cf",
+        "characters": 44819,
+        "traces": {
+          "2016": 1,
+          "2018": 2,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0021",
+        "sha256": "5b44ca84a93bf0dec2d2bef96ec6ea54391a8fab8364adf2cbe7237c16593fab",
+        "http": 200,
+        "bytes": 196367,
+        "observed": "2026-12-13T03:26:58+00:00",
+        "file": "jcpc-2024-0021.html",
+        "case": "JCPC/2024/0021",
+        "citation": "[2025] UKPC 42",
+        "date": "2025-09-16",
+        "body_sha256": "626f43ea7f7006f06de53c3e01da32c1f48aa651a2ce08654f43366e1027b51e",
+        "characters": 37804,
+        "traces": {
+          "2016": 3,
+          "2018": 1,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0071",
+        "sha256": "95b252c3660a8141c830ac5d115c9f22b3b1a1da631355d4a8f99f7869e57da4",
+        "http": 200,
+        "bytes": 403310,
+        "observed": "2026-12-13T03:27:00+00:00",
+        "file": "jcpc-2023-0071.html",
+        "case": "JCPC/2023/0071",
+        "citation": "[2025] UKPC 41",
+        "date": "2025-09-16",
+        "body_sha256": "7ea745b313c635a5c1528c14ee2da9c9bb6ee9c409f022a9885a047cd06c522d",
+        "characters": 113869,
+        "traces": {
+          "2016": 3,
+          "2018": 21,
+          "england and": 1,
+          "england and wales": 5
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0006",
+        "sha256": "678641c9a2832d924f7255864a7bc7193035e994485316f1d81d315d39ccc89d",
+        "http": 200,
+        "bytes": 166828,
+        "observed": "2026-12-13T03:27:01+00:00",
+        "file": "jcpc-2024-0006.html",
+        "case": "JCPC/2024/0006",
+        "citation": "[2025] UKPC 43",
+        "date": "2025-09-22",
+        "body_sha256": "af3e097dffc8a804da8a6e27f8f9eb9897ee6b22f0fbf8c0abb56eff0e70cfa1",
+        "characters": 26340,
+        "traces": {
+          "2016": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0080",
+        "sha256": "a5c00de7735d40f151c237843520ffb5a61eabfc89f4444deefde7f855cb8261",
+        "http": 200,
+        "bytes": 239256,
+        "observed": "2026-12-13T03:27:03+00:00",
+        "file": "jcpc-2023-0080.html",
+        "case": "JCPC/2023/0080",
+        "citation": "[2025] UKPC 44",
+        "date": "2025-09-25",
+        "body_sha256": "a432d14b0e02d9ad70ac6788306d09d5d8f7a5c54fa87d42e0cc4b3209fc1165",
+        "characters": 52196,
+        "traces": {
+          "2018": 8,
+          "2025": 1,
+          "england": 2,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0045",
+        "sha256": "59525a44201469075f161cd7e1b6b512366613446ef7e266562af3039fbe0cd0",
+        "http": 200,
+        "bytes": 248042,
+        "observed": "2026-12-13T03:27:05+00:00",
+        "file": "jcpc-2024-0045.html",
+        "case": "JCPC/2024/0045",
+        "citation": "[2025] UKPC 45",
+        "date": "2025-09-25",
+        "body_sha256": "6d1e44af896998332ce1731a2ec6cd5af3c926b962117f511e9795d5db990f6e",
+        "characters": 54727,
+        "traces": {
+          "2016": 1,
+          "2018": 3,
+          "2024": 1,
+          "2024 ukpc": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0020",
+        "sha256": "6a216891b6a948c944f7e3aeb3fd5c4f9ec7696524a9669ef0b87c5888c5c3f6",
+        "http": 200,
+        "bytes": 213882,
+        "observed": "2026-12-13T03:27:06+00:00",
+        "file": "jcpc-2024-0020.html",
+        "case": "JCPC/2024/0020",
+        "citation": "[2025] UKPC 46",
+        "date": "2025-09-25",
+        "body_sha256": "12d3eac844025e37869e28ecf2d86c3eff7657e23092c33c60cec8dabcd5cff3",
+        "characters": 42761,
+        "traces": {
+          "2016": 10,
+          "2018": 3
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0107",
+        "sha256": "c3094c3d71f250e994dd6962aecd8ac98dd431a19c8da6ce673d7eebd73dcb09",
+        "http": 200,
+        "bytes": 164491,
+        "observed": "2026-12-13T03:27:08+00:00",
+        "file": "jcpc-2023-0107.html",
+        "case": "JCPC/2023/0107",
+        "citation": "[2025] UKPC 47",
+        "date": "2025-09-30",
+        "body_sha256": "f1dbe56d4aec8054cd5407e9d6790b390cee232e6047231ede6d13bd41dde53e",
+        "characters": 25551,
+        "traces": {
+          "2016": 2,
+          "2018": 3,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0091",
+        "sha256": "d36a4adddd22de961770bf43655cbb10d20b2c33eebd66d05dc7aea98d0ce877",
+        "http": 200,
+        "bytes": 298619,
+        "observed": "2026-12-13T03:27:09+00:00",
+        "file": "jcpc-2023-0091.html",
+        "case": "JCPC/2023/0091",
+        "citation": "[2025] UKPC 48",
+        "date": "2025-09-30",
+        "body_sha256": "0b557fe1c45ecc00450e1b26fbd3cb8a6b30ade8e2d821070d32a873ae974f1d",
+        "characters": 81405,
+        "traces": {
+          "2016": 18,
+          "2018": 4
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0014",
+        "sha256": "9afe67041fb59adca49d19e19c9397d76f08bc8501c42ee08d05cc1394aec22b",
+        "http": 200,
+        "bytes": 112548,
+        "observed": "2026-12-13T03:27:11+00:00",
+        "file": "jcpc-2024-0014.html",
+        "case": "JCPC/2024/0014",
+        "citation": "[2025] UKPC 49",
+        "date": "2025-07-24",
+        "body_sha256": "3fbe47820425cb6d28d1ed187a3bca4b57deaa088114bf58cb7f0cf9ee219be3",
+        "characters": 8870,
+        "traces": {
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0020",
+        "sha256": "c8a91687287e8a1ed50c55718ed93b49faba79f9e529afc5e6307650dd65f622",
+        "http": 200,
+        "bytes": 623116,
+        "observed": "2026-12-13T03:27:12+00:00",
+        "file": "jcpc-2023-0020.html",
+        "case": "JCPC/2023/0020",
+        "citation": "[2025] UKPC 50",
+        "date": "2025-10-08",
+        "body_sha256": "fcad919c87621985f564a3a8f00fa89b8e13752a2b834fe81e000a8d59cc35cb",
+        "characters": 185113,
+        "traces": {
+          "2016": 5,
+          "2018": 12,
+          "2024": 2,
+          "2025": 1,
+          "2025 ukpc": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0109",
+        "sha256": "7760b0c27918d7e690df9e531b80680232750a5612ac6dd36d26c7f8cfd70f1b",
+        "http": 200,
+        "bytes": 187917,
+        "observed": "2026-12-13T03:27:14+00:00",
+        "file": "jcpc-2023-0109.html",
+        "case": "JCPC/2023/0109",
+        "citation": "[2025] UKPC 51",
+        "date": "2025-10-30",
+        "body_sha256": "54ec2e98df8c4175a9cbcc3ff7d7d70efb5eeb114b1071b0425821280999788d",
+        "characters": 33886,
+        "traces": {
+          "2016": 18,
+          "2024 ukpc": 1,
+          "2025 ukpc": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0050",
+        "sha256": "1bcb9b1830cc5c7ad2d962370393c413a62b00f6fab3479a58e3478433f502b3",
+        "http": 200,
+        "bytes": 124391,
+        "observed": "2026-12-13T03:27:15+00:00",
+        "file": "jcpc-2024-0050.html",
+        "case": "JCPC/2024/0050",
+        "citation": "[2025] UKPC 52",
+        "date": "2025-10-30",
+        "body_sha256": "8a88ebbaf4ada613972ba7afab6fef097cf4acfe0b1d4288a5ff3a7eaff5dc36",
+        "characters": 13339,
+        "traces": {
+          "2018": 1,
+          "2025 ukpc": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0022",
+        "sha256": "0663f4e7045be24acca48defa2e722c78a89700b88c8b8fc31dc5e56f20ee29f",
+        "http": 200,
+        "bytes": 600043,
+        "observed": "2026-12-13T03:27:17+00:00",
+        "file": "jcpc-2024-0022.html",
+        "case": "JCPC/2024/0022",
+        "citation": "[2025] UKPC 53",
+        "date": "2025-11-24",
+        "body_sha256": "53eca0ac4fa40817a0f5398769f0ef285aa8ecc62dcc0f2aa94028c962f8a6f3",
+        "characters": 181157,
+        "traces": {
+          "2016": 3,
+          "2018": 5,
+          "2024": 3,
+          "2025": 2,
+          "2025 ukpc": 1,
+          "england": 9,
+          "england and wales": 11
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0035",
+        "sha256": "8c9040d9a5204164a1629a4a5fba8c3e818a8af5e64d0196423786d7efaba749",
+        "http": 200,
+        "bytes": 596400,
+        "observed": "2026-12-13T03:27:19+00:00",
+        "file": "jcpc-2024-0035.html",
+        "case": "JCPC/2024/0035",
+        "citation": "[2025] UKPC 53",
+        "date": "2025-11-24",
+        "body_sha256": "53eca0ac4fa40817a0f5398769f0ef285aa8ecc62dcc0f2aa94028c962f8a6f3",
+        "characters": 181157,
+        "traces": {
+          "2016": 3,
+          "2018": 5,
+          "2024": 3,
+          "2025": 2,
+          "2025 ukpc": 1,
+          "england": 9,
+          "england and wales": 11
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0005",
+        "sha256": "e7008c3899b839b899f0b937bae64c1e572ddc9ed2884e1e27186337fec24f65",
+        "http": 200,
+        "bytes": 213642,
+        "observed": "2026-12-13T03:27:20+00:00",
+        "file": "jcpc-2025-0005.html",
+        "case": "JCPC/2025/0005",
+        "citation": "[2025] UKPC 54",
+        "date": "2025-11-24",
+        "body_sha256": "f24aa17b831b9e6918c915cf3d9d4c61445ab666348f219dc96c0f67b26bd01d",
+        "characters": 42000,
+        "traces": {
+          "2024": 1,
+          "2025": 1,
+          "2025 ukpc": 1,
+          "england": 11,
+          "england and wales": 9
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0048",
+        "sha256": "957e89631acdd256f625697a5edfc6cf7530a7129a80bb19b76dece2ea84ac13",
+        "http": 200,
+        "bytes": 186787,
+        "observed": "2026-12-13T03:27:22+00:00",
+        "file": "jcpc-2023-0048.html",
+        "case": "JCPC/2023/0048",
+        "citation": "[2025] UKPC 55",
+        "date": "2025-11-24",
+        "body_sha256": "a31138595861d2f9bbb9bb304da6fcb9475cf59f6629f93155eedf7566045d23",
+        "characters": 25620,
+        "traces": {
+          "2016": 6,
+          "2025 ukpc": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0007",
+        "sha256": "8d2ac5de5b6c37034a6bd85fdd85058f02c398906fbc131df9f173b0cf6c634c",
+        "http": 200,
+        "bytes": 274771,
+        "observed": "2026-12-13T03:27:23+00:00",
+        "file": "jcpc-2024-0007.html",
+        "case": "JCPC/2024/0007",
+        "citation": "[2025] UKPC 56",
+        "date": "2025-11-27",
+        "body_sha256": "0b7630d9710972b550bbd353b746f862d370c934f8046d160ed8e4330f6e6943",
+        "characters": 63626,
+        "traces": {
+          "2016": 14,
+          "2018": 2,
+          "2024": 1,
+          "2024 ukpc": 1,
+          "2025": 1,
+          "2025 ukpc": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0063",
+        "sha256": "da20bc78b8f1ee941c78c454fd19648bc9637b170411f94d080ade720c5def46",
+        "http": 200,
+        "bytes": 167469,
+        "observed": "2026-12-13T03:27:25+00:00",
+        "file": "jcpc-2024-0063.html",
+        "case": "JCPC/2024/0063",
+        "citation": "[2025] UKPC 57",
+        "date": "2025-12-01",
+        "body_sha256": "4b7b7c03adbf3e56355e3891aa5c3e4a5720776747645e41b2bea2196abbbb6e",
+        "characters": 27620,
+        "traces": {
+          "2025": 1,
+          "2025 ukpc": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0043",
+        "sha256": "0f157c8bbe67178ac4e73a5d42781c4420c18f4ce6725c0f69d5a954c88a2704",
+        "http": 200,
+        "bytes": 254202,
+        "observed": "2026-12-13T03:27:27+00:00",
+        "file": "jcpc-2024-0043.html",
+        "case": "JCPC/2024/0043",
+        "citation": "[2025] UKPC 58",
+        "date": "2025-12-02",
+        "body_sha256": "7b9bd6672a126d0ea721236b3b77260697808e258ccb7db85865b05f8fde3738",
+        "characters": 52672,
+        "traces": {
+          "2016 uksc": 1,
+          "2018": 9,
+          "2024": 3,
+          "2025": 1,
+          "2025 ukpc": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0036",
+        "sha256": "26190789d33206accce6595c62732493e0e0d01c9a95b2ae17b71db41ad63a33",
+        "http": 200,
+        "bytes": 240589,
+        "observed": "2026-12-13T03:27:28+00:00",
+        "file": "jcpc-2025-0036.html",
+        "case": "JCPC/2025/0036",
+        "citation": "[2026] UKPC 1",
+        "date": "2026-01-19",
+        "body_sha256": "63cf315c278fa2b1c6eb9ba9d2dfffb6e6cbc813c694682721ad54e1f0829b81",
+        "characters": 48923,
+        "traces": {
+          "2016": 1,
+          "2018": 1,
+          "2024": 1,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0062",
+        "sha256": "631042b825f400a3fcb7c4c742679176a28969717906091dca4fe6220c613163",
+        "http": 200,
+        "bytes": 313438,
+        "observed": "2026-12-13T03:27:30+00:00",
+        "file": "jcpc-2024-0062.html",
+        "case": "JCPC/2024/0062",
+        "citation": "[2026] UKPC 2",
+        "date": "2026-01-22",
+        "body_sha256": "cef5c3bf2d68ce7e74f86b5a375b0ef2b73b0c970c4eac0923f3d041da72e1ac",
+        "characters": 76373,
+        "traces": {
+          "2016": 1,
+          "2018": 2,
+          "2025": 4,
+          "2025 ukpc": 2,
+          "england": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2022-0011",
+        "sha256": "d2128ce8286b4bfafb31de94675465cf4f24e7e3c63bebe0c2b7e290d83a7ad6",
+        "http": 200,
+        "bytes": 197128,
+        "observed": "2026-12-13T03:27:31+00:00",
+        "file": "jcpc-2022-0011.html",
+        "case": "JCPC/2022/0011",
+        "citation": "[2026] UKPC 3",
+        "date": "2026-01-28",
+        "body_sha256": "7e4d6854f4ff1eeeeff91f2b26a29823fe958221b2b39cf04ef29c5e91f7af8b",
+        "characters": 39219,
+        "traces": {
+          "2024": 1,
+          "2025": 1,
+          "england": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0015",
+        "sha256": "ff7632d50c6bee943c749baf5ff47453030a66f4e68d1d282e4c09b0dd266054",
+        "http": 200,
+        "bytes": 231570,
+        "observed": "2026-12-13T03:27:33+00:00",
+        "file": "jcpc-2024-0015.html",
+        "case": "JCPC/2024/0015",
+        "citation": "[2026] UKPC 4",
+        "date": "2026-02-03",
+        "body_sha256": "f5152bb63e57df9742cfa542a34250b94288f956e09a37d5e45fc1cd4685e2a2",
+        "characters": 50773,
+        "traces": {
+          "2024": 2,
+          "2024 ukpc": 1,
+          "2025": 11,
+          "2025 ukpc": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0077",
+        "sha256": "88c4cc5340f8b68b24e491ebc5a043710a3b6ddf2712d958fd06c027e22724ac",
+        "http": 200,
+        "bytes": 154973,
+        "observed": "2026-12-13T03:27:34+00:00",
+        "file": "jcpc-2023-0077.html",
+        "case": "JCPC/2023/0077",
+        "citation": "[2026] UKPC 5",
+        "date": "2026-02-09",
+        "body_sha256": "aab5edf978b595d2e2abdd339f18fd313b0cacb462d6c9842eeae4f868b3a2d5",
+        "characters": 23953,
+        "traces": {}
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0054",
+        "sha256": "ae5eb4d967ccd05b4267e8bddc764a880d49e04aafeb11d2807801c8a527b1bd",
+        "http": 200,
+        "bytes": 202520,
+        "observed": "2026-12-13T03:27:36+00:00",
+        "file": "jcpc-2024-0054.html",
+        "case": "JCPC/2024/0054",
+        "citation": "[2026] UKPC 6",
+        "date": "2026-02-23",
+        "body_sha256": "989419c6d1d6419f796a9105fb7c6dadf4b845aab037dba5309a6f3d0cc6ad3f",
+        "characters": 39883,
+        "traces": {
+          "2016": 4,
+          "2018": 2,
+          "2024": 1,
+          "2025 ukpc": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0066",
+        "sha256": "2b9841f9cb232c7d69e2d728d56596f4554bf2f62bdfce91a437b31961894e8c",
+        "http": 200,
+        "bytes": 263286,
+        "observed": "2026-12-13T03:27:38+00:00",
+        "file": "jcpc-2024-0066.html",
+        "case": "JCPC/2024/0066",
+        "citation": "[2026] UKPC 7",
+        "date": "2026-02-26",
+        "body_sha256": "4529828a8526617a1b33923c8be461eeb9696d9a6b705278496582c5177fcd2c",
+        "characters": 60363,
+        "traces": {
+          "2016": 1,
+          "2018": 3,
+          "2024": 1,
+          "2025": 1,
+          "2025 ukpc": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0092",
+        "sha256": "2156e98e71063a84ead4580063ac6dde0395b539b0db7257174ce54bab4286ee",
+        "http": 200,
+        "bytes": 247444,
+        "observed": "2026-12-13T03:27:39+00:00",
+        "file": "jcpc-2024-0092.html",
+        "case": "JCPC/2024/0092",
+        "citation": "[2026] UKPC 8",
+        "date": "2026-03-02",
+        "body_sha256": "18e4c02eb076b286bfbfe90eefe023323f2a61c321680bd6580709ae3c6e9d55",
+        "characters": 57954,
+        "traces": {
+          "2016": 2,
+          "2018": 2,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0031",
+        "sha256": "a97f6ed5f43d3c77617f8728ca62eab83b975392322f283d1e4b290e6a6b7b0a",
+        "http": 200,
+        "bytes": 222560,
+        "observed": "2026-12-13T03:27:41+00:00",
+        "file": "jcpc-2024-0031.html",
+        "case": "JCPC/2024/0031",
+        "citation": "[2025] UKPC 13",
+        "date": "2025-03-18",
+        "body_sha256": "3615dc5f81b2f2fc395e868554ce5b501290a4053a1d2ffbf3ceba7348e3d50b",
+        "characters": 45293,
+        "traces": {
+          "2024": 5,
+          "2024 ukpc 16": 1,
+          "2025": 1,
+          "sian participation": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0004",
+        "sha256": "6b4a995e8d86b184054b8da445b814d811de1cf8e1c387c08e712fd0deef93dc",
+        "http": 200,
+        "bytes": 145466,
+        "observed": "2026-12-13T03:27:42+00:00",
+        "file": "jcpc-2025-0004.html",
+        "case": "JCPC/2025/0004",
+        "citation": "[2026] UKPC 10",
+        "date": "2026-03-17",
+        "body_sha256": "98ddf7f4a64ae8b5da9e111c3c6b0f4e3580fa37b6e93218f715ea8ef4ee1020",
+        "characters": 19596,
+        "traces": {
+          "england and": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0094",
+        "sha256": "60a888eaad201df975d5a9275af7d5979d0135796c3db4a8fd08f0ebbc983d3d",
+        "http": 200,
+        "bytes": 356005,
+        "observed": "2026-12-13T03:27:44+00:00",
+        "file": "jcpc-2024-0094.html",
+        "case": "JCPC/2024/0094",
+        "citation": "[2026] UKPC 11",
+        "date": "2026-03-19",
+        "body_sha256": "0c90173e9da88eb8444186b8c9f5a40549649d08a59651a66ecf819273ca89a6",
+        "characters": 91987,
+        "traces": {
+          "2016": 1,
+          "2018": 3,
+          "2025": 6,
+          "england": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0018",
+        "sha256": "b4bc904f300de9845b7877426844a7277f414e9088a3f8071c6cfb412b34d7b1",
+        "http": 200,
+        "bytes": 207408,
+        "observed": "2026-12-13T03:27:45+00:00",
+        "file": "jcpc-2025-0018.html",
+        "case": "JCPC/2025/0018",
+        "citation": "[2026] UKPC 12",
+        "date": "2026-04-13",
+        "body_sha256": "dc4429cf44893843ed9d3d6e51a7fc4f5e7954678e8601a6a098cb07f221eb6f",
+        "characters": 40489,
+        "traces": {
+          "2018": 2,
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0019",
+        "sha256": "e5975681a8958e4e8d2015d8408e565b7273e07c11b231fd5e7d8bbc5d0ce475",
+        "http": 200,
+        "bytes": 207486,
+        "observed": "2026-12-13T03:27:47+00:00",
+        "file": "jcpc-2025-0019.html",
+        "case": "JCPC/2025/0019",
+        "citation": "[2026] UKPC 12",
+        "date": "2026-04-13",
+        "body_sha256": "dc4429cf44893843ed9d3d6e51a7fc4f5e7954678e8601a6a098cb07f221eb6f",
+        "characters": 40489,
+        "traces": {
+          "2018": 2,
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0102",
+        "sha256": "40719aeedce81415af16bc6658315cf614679bffb11e6f99385c1d26defcf697",
+        "http": 200,
+        "bytes": 211180,
+        "observed": "2026-12-13T03:27:48+00:00",
+        "file": "jcpc-2024-0102.html",
+        "case": "JCPC/2024/0102",
+        "citation": "[2026] UKPC 13",
+        "date": "2026-04-13",
+        "body_sha256": "32084b9a19f69ab275f45570b49a16637d96359f707859f916f6eb9d953093a4",
+        "characters": 46851,
+        "traces": {
+          "2018": 1,
+          "2024": 1,
+          "england and": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-1001",
+        "sha256": "5d9dbe2a163580fe8a9c9598050f3004c6850d4b84505e8676cffe3ddca6775a",
+        "http": 200,
+        "bytes": 260345,
+        "observed": "2026-12-13T03:27:50+00:00",
+        "file": "jcpc-2024-1001.html",
+        "case": "JCPC/2024/1001",
+        "citation": "[2026] UKPC 14",
+        "date": "2026-04-14",
+        "body_sha256": "5687a8b5edb05248c329a25d8fedf71aa3b2f3c974ba1111a0293fae6320dc1b",
+        "characters": 56657,
+        "traces": {
+          "2018": 1,
+          "2025": 4
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0069",
+        "sha256": "bd16c04499c289049f0d60cdc57572831181268f937fabef6c1f84181949a4d3",
+        "http": 200,
+        "bytes": 232319,
+        "observed": "2026-12-13T03:27:51+00:00",
+        "file": "jcpc-2024-0069.html",
+        "case": "JCPC/2024/0069",
+        "citation": "[2026] UKPC 15",
+        "date": "2026-04-16",
+        "body_sha256": "6c5a5871399b54961e513d3241e5fc95d316b1d46fc8aff8dc85c18fb734b17e",
+        "characters": 40263,
+        "traces": {
+          "2024": 4,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0075",
+        "sha256": "742edab61aafdefc7d74526a63fbc944db646e3c5722167727127671eff1ca62",
+        "http": 200,
+        "bytes": 178694,
+        "observed": "2026-12-13T03:27:53+00:00",
+        "file": "jcpc-2024-0075.html",
+        "case": "JCPC/2024/0075",
+        "citation": "[2026] UKPC 16",
+        "date": "2026-04-23",
+        "body_sha256": "b58fec55c1a8dde1b5185a801b30695b0885e162bbc8301dfda71fabfe9fc530",
+        "characters": 30435,
+        "traces": {
+          "2024 ukpc": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0040",
+        "sha256": "ea14fc377549ab59d647ad94d73644da2451a0a40e24cf7e6f7f90840f7ed095",
+        "http": 200,
+        "bytes": 181195,
+        "observed": "2026-12-13T03:27:54+00:00",
+        "file": "jcpc-2024-0040.html",
+        "case": "JCPC/2024/0040",
+        "citation": "[2026] UKPC 17",
+        "date": "2026-04-29",
+        "body_sha256": "08ed15e4640d25dda889769c3e08d00e7585604a936b22fb41fcce22e431c77e",
+        "characters": 32757,
+        "traces": {
+          "2016": 1,
+          "2025": 1,
+          "2025 ukpc": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0103",
+        "sha256": "8c8940757427ffd2838c9a616b6ff03d1b0169d234e2a65c61071ab42a5725ac",
+        "http": 200,
+        "bytes": 218388,
+        "observed": "2026-12-13T03:27:56+00:00",
+        "file": "jcpc-2023-0103.html",
+        "case": "JCPC/2023/0103",
+        "citation": "[2026] UKPC 18",
+        "date": "2026-04-29",
+        "body_sha256": "af476b0c052d03eda93f0311873abb72f0de0d0913a44905693fee4a8ecbfcaf",
+        "characters": 33484,
+        "traces": {
+          "2016": 2,
+          "2018": 3
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0067",
+        "sha256": "00954048e2a96961c2c1d2e5787db821ccab394cd3334f5ab59f7a6a0f370f9e",
+        "http": 200,
+        "bytes": 163063,
+        "observed": "2026-12-13T03:27:57+00:00",
+        "file": "jcpc-2023-0067.html",
+        "case": "JCPC/2023/0067",
+        "citation": "[2026] UKPC 19",
+        "date": "2026-04-29",
+        "body_sha256": "5e5e5b5975a7863141f65e353db9940df6bee5cb012f9ddef3acc8d0015833fa",
+        "characters": 21395,
+        "traces": {}
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0087",
+        "sha256": "cefb8823a4561edfe98f24fae8d324c9b30ce32b66829e75dd0c426b983ad2f5",
+        "http": 200,
+        "bytes": 270460,
+        "observed": "2026-12-13T03:27:59+00:00",
+        "file": "jcpc-2024-0087.html",
+        "case": "JCPC/2024/0087",
+        "citation": "[2026] UKPC 20",
+        "date": "2026-05-11",
+        "body_sha256": "c5c4a205aa77b57512b14322d01f12b8cad593d343e26859d060d747608d8030",
+        "characters": 58935,
+        "traces": {
+          "2016": 3,
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0088",
+        "sha256": "b2d82edf68e200e57e141d04b3d8d9988d44589f9f4537c0cfe9527dff9ce0da",
+        "http": 200,
+        "bytes": 271019,
+        "observed": "2026-12-13T03:28:00+00:00",
+        "file": "jcpc-2024-0088.html",
+        "case": "JCPC/2024/0088",
+        "citation": "[2026] UKPC 20",
+        "date": "2026-05-11",
+        "body_sha256": "c5c4a205aa77b57512b14322d01f12b8cad593d343e26859d060d747608d8030",
+        "characters": 58935,
+        "traces": {
+          "2016": 3,
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0043",
+        "sha256": "9ecaf0e46c5c7ebe15673c88b145650dd0a1ffa204659847994d335b86dafa1a",
+        "http": 200,
+        "bytes": 243323,
+        "observed": "2026-12-13T03:28:02+00:00",
+        "file": "jcpc-2025-0043.html",
+        "case": "JCPC/2025/0043",
+        "citation": "[2026] UKPC 21",
+        "date": "2026-05-14",
+        "body_sha256": "6a01846704ed2499bf2a5fd77f571aea962eedf70a366267b997bc6116d99d84",
+        "characters": 54167,
+        "traces": {
+          "2016": 3,
+          "2018": 2,
+          "2024": 4,
+          "2025": 1,
+          "2025 ukpc": 1,
+          "england": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0044",
+        "sha256": "7d4402ba3b5e48d1e6419335efed188dc81748616db40d6e1ee76f14b2a6db89",
+        "http": 200,
+        "bytes": 243351,
+        "observed": "2026-12-13T03:28:04+00:00",
+        "file": "jcpc-2025-0044.html",
+        "case": "JCPC/2025/0044",
+        "citation": "[2026] UKPC 21",
+        "date": "2026-05-14",
+        "body_sha256": "6a01846704ed2499bf2a5fd77f571aea962eedf70a366267b997bc6116d99d84",
+        "characters": 54167,
+        "traces": {
+          "2016": 3,
+          "2018": 2,
+          "2024": 4,
+          "2025": 1,
+          "2025 ukpc": 1,
+          "england": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0022",
+        "sha256": "509fd25f452e7561ad5d47939ea6bf63caaade4e53d858c831f29bad86914e7e",
+        "http": 200,
+        "bytes": 422982,
+        "observed": "2026-12-13T03:28:05+00:00",
+        "file": "jcpc-2025-0022.html",
+        "case": "JCPC/2025/0022",
+        "citation": "[2026] UKPC 22",
+        "date": "2026-05-22",
+        "body_sha256": "85793350029646f227ac403ba63cba38eb1e9670443652439e2faa04c9528752",
+        "characters": 119450,
+        "traces": {
+          "2016": 1,
+          "2016 uksc": 1,
+          "2018": 1,
+          "2018 ac": 1,
+          "2024": 4,
+          "2025": 2,
+          "england": 1,
+          "england and wales": 10
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0007",
+        "sha256": "77984c7f881796a92db5584ef35a855b831f56439f4551c7351dd2442c8f9c96",
+        "http": 200,
+        "bytes": 211962,
+        "observed": "2026-12-13T03:28:07+00:00",
+        "file": "jcpc-2025-0007.html",
+        "case": "JCPC/2025/0007",
+        "citation": "[2026] UKPC 23",
+        "date": "2026-06-04",
+        "body_sha256": "fa72f19f053dc82478b57c37eca7dea4cfb1f728335552cee6234c0cd374212b",
+        "characters": 35382,
+        "traces": {
+          "2016": 1,
+          "2024": 4,
+          "england and wales": 3
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0029",
+        "sha256": "3931c4c405a21dc6cbc49dd32f1c1f686555447c5c60cb33f8adc7808a3032fe",
+        "http": 200,
+        "bytes": 152319,
+        "observed": "2026-12-13T03:28:08+00:00",
+        "file": "jcpc-2025-0029.html",
+        "case": "JCPC/2025/0029",
+        "citation": "[2026] UKPC 25",
+        "date": "2026-06-11",
+        "body_sha256": "9de16085dacd0d6b27aa99bff513b83a4697f959490ce40a889d69b13d216b6a",
+        "characters": 20630,
+        "traces": {
+          "2016": 3,
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0015",
+        "sha256": "3e4f184c7d9e089f2bc0e20a910392954902d7a7a6ade2857a85bb7602cfebb3",
+        "http": 200,
+        "bytes": 196674,
+        "observed": "2026-12-13T03:28:10+00:00",
+        "file": "jcpc-2025-0015.html",
+        "case": "JCPC/2025/0015",
+        "citation": "[2026] UKPC 24",
+        "date": "2026-06-11",
+        "body_sha256": "1026e4bf5fd0b13927cdd7e3869388122efaa33950cdccd893cacf3f6774879d",
+        "characters": 39126,
+        "traces": {
+          "2016": 1,
+          "2018": 3,
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0085",
+        "sha256": "e9c07d26694ed5706496bc1afd04721b6ac2d553cb88fc2e6e71ee43fa94c791",
+        "http": 200,
+        "bytes": 205548,
+        "observed": "2026-12-13T03:28:11+00:00",
+        "file": "jcpc-2024-0085.html",
+        "case": "JCPC/2024/0085",
+        "citation": "[2026] UKPC 26",
+        "date": "2026-06-11",
+        "body_sha256": "a161aa09068101a10e3e0fcbcee8edba8c428a5b829c942f0c73b4f94f50e3bf",
+        "characters": 39300,
+        "traces": {
+          "2018 ac": 1,
+          "2024": 2,
+          "2025": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0103",
+        "sha256": "b360b1dda917f758e4dbc3622205b25be0edbbc97497315946c7515e7322fdcd",
+        "http": 200,
+        "bytes": 153861,
+        "observed": "2026-12-13T03:28:13+00:00",
+        "file": "jcpc-2025-0103.html",
+        "case": "JCPC/2025/0103",
+        "citation": "[2026] UKPC 27",
+        "date": "2026-06-30",
+        "body_sha256": "61882e8c6a92b5318f41c0a397bd99df60a4b898f4809f02bc25bc69aca76d1e",
+        "characters": 21338,
+        "traces": {
+          "2018": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2023-0087",
+        "sha256": "7015f4de3f66b66a903fffcd2c233c7253d0719d5e3edaf8c9ed3fe6294193cd",
+        "http": 200,
+        "bytes": 198134,
+        "observed": "2026-12-13T03:28:14+00:00",
+        "file": "jcpc-2023-0087.html",
+        "case": "JCPC/2023/0087",
+        "citation": "[2026] UKPC 29",
+        "date": "2026-07-29",
+        "body_sha256": "b0eb0760ba4db5b44440eeeef26b8ab953a4a82111a9d9bfdd2c472f4b640e6f",
+        "characters": 33780,
+        "traces": {
+          "2025": 1,
+          "england": 6
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0086",
+        "sha256": "6fb512245839726169a1b16a8c34e7eb6a4d64b78a90b40ee0ce13c6430bf494",
+        "http": 200,
+        "bytes": 134364,
+        "observed": "2026-12-13T03:28:16+00:00",
+        "file": "jcpc-2024-0086.html",
+        "case": "JCPC/2024/0086",
+        "citation": "[2026] UKPC 28",
+        "date": "2026-08-12",
+        "body_sha256": "795909fc7ab1f59ee681225a80a604653d05bed210acc8e57c677800aee04788",
+        "characters": 14762,
+        "traces": {
+          "2024": 2,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0047",
+        "sha256": "29f4b7eb98191fa5d5640da5b54378510e03de4ea6fcc43e8b77f48d0cbfd5e2",
+        "http": 200,
+        "bytes": 176809,
+        "observed": "2026-12-13T03:28:17+00:00",
+        "file": "jcpc-2025-0047.html",
+        "case": "JCPC/2025/0047",
+        "citation": "[2026] UKPC 30",
+        "date": "2026-08-20",
+        "body_sha256": "2b43a5a76e43433cda3841d63b7cafe456601d9fd17bf813057f24c608aa57b9",
+        "characters": 25001,
+        "traces": {
+          "2018": 4,
+          "2024": 1,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0063",
+        "sha256": "39b6623d03356e0beb76a95fa6d80962dc0a950b2def5a8e1d7d4157092e98ad",
+        "http": 200,
+        "bytes": 257721,
+        "observed": "2026-12-13T03:28:19+00:00",
+        "file": "jcpc-2025-0063.html",
+        "case": "JCPC/2025/0063",
+        "citation": "[2026] UKPC 31",
+        "date": "2026-08-28",
+        "body_sha256": "8a824513fc20efce25e2918002c558d8b458a0d6008f0499784af9fc475442e5",
+        "characters": 60165,
+        "traces": {
+          "2016": 5,
+          "2024": 1,
+          "2025": 1,
+          "2025 ukpc": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0065",
+        "sha256": "1f00838b81f195dc35614e1d71d7331b2fd4a0300ba8999b52ccca4171b91a5e",
+        "http": 200,
+        "bytes": 257741,
+        "observed": "2026-12-13T03:28:20+00:00",
+        "file": "jcpc-2025-0065.html",
+        "case": "JCPC/2025/0065",
+        "citation": "[2026] UKPC 31",
+        "date": "2026-08-28",
+        "body_sha256": "8a824513fc20efce25e2918002c558d8b458a0d6008f0499784af9fc475442e5",
+        "characters": 60165,
+        "traces": {
+          "2016": 5,
+          "2024": 1,
+          "2025": 1,
+          "2025 ukpc": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0065-a",
+        "sha256": "a996012da06c02495a5164fe97af3d239b502ccddba251b60c512c79160bb31a",
+        "http": 200,
+        "bytes": 257166,
+        "observed": "2026-12-13T03:28:22+00:00",
+        "file": "jcpc-2025-0065-a.html",
+        "case": "JCPC/2025/0065/A",
+        "citation": "[2026] UKPC 31",
+        "date": "2026-08-28",
+        "body_sha256": "8a824513fc20efce25e2918002c558d8b458a0d6008f0499784af9fc475442e5",
+        "characters": 60165,
+        "traces": {
+          "2016": 5,
+          "2024": 1,
+          "2025": 1,
+          "2025 ukpc": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0040",
+        "sha256": "9879524c90f730dbb19f3cbb86a6d0e9d762e4a561e63b6051e8729c84b86682",
+        "http": 200,
+        "bytes": 206823,
+        "observed": "2026-12-13T03:28:23+00:00",
+        "file": "jcpc-2025-0040.html",
+        "case": "JCPC/2025/0040",
+        "citation": "[2026] UKPC 32",
+        "date": "2026-09-16",
+        "body_sha256": "53ff86aa12d4fba3a93e4289f157ae33ef96897512d7e6ede7c6bc6b675b5e8e",
+        "characters": 39736,
+        "traces": {
+          "2016": 1,
+          "2024": 3,
+          "england": 2,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0050",
+        "sha256": "f5b0a48aeac751dc72f0cca20e9f025f94258b07f4d361fa1cb769dcdd5f5dcb",
+        "http": 200,
+        "bytes": 223606,
+        "observed": "2026-12-13T03:28:25+00:00",
+        "file": "jcpc-2025-0050.html",
+        "case": "JCPC/2025/0050",
+        "citation": "[2026] UKPC 33",
+        "date": "2026-09-21",
+        "body_sha256": "4669a308608b98a17eb0e8b67fea1dde5dbc6127db63b48d6bb7f83ca55f991b",
+        "characters": 44802,
+        "traces": {
+          "2016": 1,
+          "2018": 2,
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0023",
+        "sha256": "5e9ba5c676f074f806a729673cb3ea89441646f399ec564aaff6dbce0aef1306",
+        "http": 200,
+        "bytes": 179378,
+        "observed": "2026-12-13T03:28:27+00:00",
+        "file": "jcpc-2024-0023.html",
+        "case": "JCPC/2024/0023",
+        "citation": "[2025] UKPC 31",
+        "date": "2025-07-03",
+        "body_sha256": "e20c66d4e40b03a4958945df708e337e919087da23fb3c3930e3d0b55f782332",
+        "characters": 31131,
+        "traces": {
+          "2016": 4,
+          "2024": 1,
+          "2024 ukpc": 1,
+          "2025 ukpc": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2019-0118",
+        "sha256": "b78b4e43888c97f9b0fb26d977ec58d05c20942e8f530c00a2acd0e04dfea36b",
+        "http": 200,
+        "bytes": 145775,
+        "observed": "2026-12-13T03:28:28+00:00",
+        "file": "jcpc-2019-0118.html",
+        "case": "JCPC/2019/0118",
+        "citation": "[2026] UKPC 34",
+        "date": "2026-10-06",
+        "body_sha256": "166db092aafa7284a3cfc52a9c9a5da89867e8fcbea2ee7129057bef247af580",
+        "characters": 17023,
+        "traces": {
+          "2016": 1,
+          "2018": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0031",
+        "sha256": "5ff53539d6d8b55dbfb23eeb96f8e76b7d238c8e6f34c7f0240505a1750bf78f",
+        "http": 200,
+        "bytes": 248424,
+        "observed": "2026-12-13T03:28:30+00:00",
+        "file": "jcpc-2025-0031.html",
+        "case": "JCPC/2025/0031",
+        "citation": "[2026] UKPC 36",
+        "date": "2026-10-22",
+        "body_sha256": "54cb2b30149ee451c4ab8f057306b0f1af5816f5d317a2000ec401e5f740db58",
+        "characters": 52419,
+        "traces": {
+          "2016": 2,
+          "2024": 1,
+          "2025": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0085",
+        "sha256": "dc8f24359b34166449deceadeb887ec6036cbc97db572fbf4fbd0b81b0aa26a0",
+        "http": 200,
+        "bytes": 126156,
+        "observed": "2026-12-13T03:28:31+00:00",
+        "file": "jcpc-2025-0085.html",
+        "case": "JCPC/2025/0085",
+        "citation": "[2026] UKPC 35",
+        "date": "2026-10-29",
+        "body_sha256": "6e3b91bba46800193e0232a6dae53f56b268db3c27daa3da0eae4360eedd50fb",
+        "characters": 13064,
+        "traces": {
+          "2018": 1,
+          "2024": 3
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0094",
+        "sha256": "8f8891c50d645ec1b20e399f15394ff590e9dee11f1deff8ba4feb14c3028491",
+        "http": 200,
+        "bytes": 132090,
+        "observed": "2026-12-13T03:28:33+00:00",
+        "file": "jcpc-2025-0094.html",
+        "case": "JCPC/2025/0094",
+        "citation": "[2026] UKPC 37",
+        "date": "2026-11-09",
+        "body_sha256": "a999e3bd1cf989109ae4b182456136f7e57281c40048fd142192b36eaef24898",
+        "characters": 16514,
+        "traces": {
+          "2016": 3,
+          "2018": 1,
+          "2024": 3
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0095",
+        "sha256": "26abc5401e566975d6445c9966f85f9571db0d506d0dc2bd20f24df91392ecab",
+        "http": 200,
+        "bytes": 333487,
+        "observed": "2026-12-13T03:28:34+00:00",
+        "file": "jcpc-2025-0095.html",
+        "case": "JCPC/2025/0095",
+        "citation": "[2026] UKPC 38",
+        "date": "2026-11-10",
+        "body_sha256": "6facc4c6ccf6763a050f09924477d892f5bb73dce340016fc57d3f698b6890a0",
+        "characters": 77166,
+        "traces": {
+          "2016": 1,
+          "2018": 3,
+          "2024": 1,
+          "2025": 2,
+          "england": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0119",
+        "sha256": "ae3d4f1e7e0012cd36b46f581511aa0f081d284322ff4ac0fca32ed3c1634f11",
+        "http": 200,
+        "bytes": 160057,
+        "observed": "2026-12-13T03:28:36+00:00",
+        "file": "jcpc-2025-0119.html",
+        "case": "JCPC/2025/0119",
+        "citation": "[2026] UKPC 39",
+        "date": "2026-11-13",
+        "body_sha256": "221dc1462c40d616b9e170f296ebae118afaa1ec7a94a5bd3b4484e9b88ad833",
+        "characters": 24807,
+        "traces": {
+          "2016": 6,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0020",
+        "sha256": "4cfedeb9c54de7a7adbb2e29fe04ab6b18365b4e88421b05b5d38035c0abf90b",
+        "http": 200,
+        "bytes": 398056,
+        "observed": "2026-12-13T03:28:37+00:00",
+        "file": "jcpc-2025-0020.html",
+        "case": "JCPC/2025/0020",
+        "citation": "[2026] UKPC 40",
+        "date": "2026-11-17",
+        "body_sha256": "c8d1893f057e3a2bc2c86293206a422cb91edf04b2a7d2222bf59e5e7430c8ae",
+        "characters": 113102,
+        "traces": {
+          "2016": 6,
+          "2016 uksc": 2,
+          "2018 ac": 3,
+          "2024": 1,
+          "2025": 2,
+          "2025 ukpc": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0021",
+        "sha256": "dfe65ac0dbf805312a5e4f818f652a5eb218b82f672533025d2b8424e8f43703",
+        "http": 200,
+        "bytes": 398038,
+        "observed": "2026-12-13T03:28:39+00:00",
+        "file": "jcpc-2025-0021.html",
+        "case": "JCPC/2025/0021",
+        "citation": "[2026] UKPC 40",
+        "date": "2026-11-17",
+        "body_sha256": "c8d1893f057e3a2bc2c86293206a422cb91edf04b2a7d2222bf59e5e7430c8ae",
+        "characters": 113102,
+        "traces": {
+          "2016": 6,
+          "2016 uksc": 2,
+          "2018 ac": 3,
+          "2024": 1,
+          "2025": 2,
+          "2025 ukpc": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0072",
+        "sha256": "6543475e5d5585e5d3b29f7a7aa9b218a0719882e0ba74bfde54430638478bcf",
+        "http": 200,
+        "bytes": 392972,
+        "observed": "2026-12-13T03:28:40+00:00",
+        "file": "jcpc-2025-0072.html",
+        "case": "JCPC/2025/0072",
+        "citation": "[2026] UKPC 41",
+        "date": "2026-11-17",
+        "body_sha256": "6e68005db4118850ee4a3d7f128f4cb454a3ea02b71888ffcb26751ef66a43e3",
+        "characters": 108037,
+        "traces": {
+          "2016": 8,
+          "2018": 2,
+          "2024": 2,
+          "2025": 4
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0073",
+        "sha256": "66be4876d1954d7173b58616756cd96f3560ead2e432d38b81109a700bfe66b7",
+        "http": 200,
+        "bytes": 392927,
+        "observed": "2026-12-13T03:28:42+00:00",
+        "file": "jcpc-2025-0073.html",
+        "case": "JCPC/2025/0073",
+        "citation": "[2026] UKPC 41",
+        "date": "2026-11-17",
+        "body_sha256": "6e68005db4118850ee4a3d7f128f4cb454a3ea02b71888ffcb26751ef66a43e3",
+        "characters": 108037,
+        "traces": {
+          "2016": 8,
+          "2018": 2,
+          "2024": 2,
+          "2025": 4
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0074",
+        "sha256": "7fcfe23dca9fb5cf54eddf496e0a9165bae8b4e26be6c1a873ff786c558cce3e",
+        "http": 200,
+        "bytes": 392982,
+        "observed": "2026-12-13T03:28:44+00:00",
+        "file": "jcpc-2025-0074.html",
+        "case": "JCPC/2025/0074",
+        "citation": "[2026] UKPC 41",
+        "date": "2026-11-17",
+        "body_sha256": "6e68005db4118850ee4a3d7f128f4cb454a3ea02b71888ffcb26751ef66a43e3",
+        "characters": 108037,
+        "traces": {
+          "2016": 8,
+          "2018": 2,
+          "2024": 2,
+          "2025": 4
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2024-0095",
+        "sha256": "ed0637e85c776246544f271356afaa888eec26a1a3505cd4cd80fa279ff5417c",
+        "http": 200,
+        "bytes": 141537,
+        "observed": "2026-12-13T03:28:45+00:00",
+        "file": "jcpc-2024-0095.html",
+        "case": "JCPC/2024/0095",
+        "citation": "[2026] UKPC 42",
+        "date": "2026-11-19",
+        "body_sha256": "484c17569e11f477a87786148e3c15f95b0019771fed76b8a860b8106193d7b8",
+        "characters": 17813,
+        "traces": {
+          "2018": 5,
+          "2024": 2,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0039",
+        "sha256": "5541ec8fa38582b4c5562077a6d8f0cb256b5a33c2cb0e6bc21e61027b72ff49",
+        "http": 200,
+        "bytes": 180007,
+        "observed": "2026-12-13T03:28:47+00:00",
+        "file": "jcpc-2025-0039.html",
+        "case": "JCPC/2025/0039",
+        "citation": "[2026] UKPC 43",
+        "date": "2026-11-25",
+        "body_sha256": "e4fb6c14c5e0d40babcbff16963206dfa715730c30be06c30d92ef5f98c5f2da",
+        "characters": 31879,
+        "traces": {
+          "2016": 5,
+          "2018": 2,
+          "2024": 4,
+          "2024 ukpc": 1,
+          "england and wales": 2
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0107",
+        "sha256": "b6838038b11e257c080fa9a4c1bbbedf59912749bc17a4ac951488b7963f7450",
+        "http": 200,
+        "bytes": 134337,
+        "observed": "2026-12-13T03:28:48+00:00",
+        "file": "jcpc-2025-0107.html",
+        "case": "JCPC/2025/0107",
+        "citation": "[2026] UKPC 45",
+        "date": "2026-11-25",
+        "body_sha256": "22e22ffba882f38da2468c3d0134eecea5b00675b8528669e47813c92dfc1246",
+        "characters": 17036,
+        "traces": {
+          "2016": 9,
+          "2024": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0113",
+        "sha256": "d6b0e579860e9990f43eadfd0a0233a5611964acd1f1c19cc1a51cfe143d3396",
+        "http": 200,
+        "bytes": 171350,
+        "observed": "2026-12-13T03:28:50+00:00",
+        "file": "jcpc-2025-0113.html",
+        "case": "JCPC/2025/0113",
+        "citation": "[2026] UKPC 44",
+        "date": "2026-11-25",
+        "body_sha256": "423b3502cdc0d800a5f89110ad0ccee4577a45118d59cfe4af0305a8e9db10b1",
+        "characters": 29883,
+        "traces": {
+          "2016": 1,
+          "2024": 1,
+          "2025": 1,
+          "2025 ukpc": 1,
+          "england and wales": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0070",
+        "sha256": "84c3e708d5e55ffedca3cc49487f7d9d11956fd7632fb250205740881632a6c2",
+        "http": 200,
+        "bytes": 127868,
+        "observed": "2026-12-13T03:28:51+00:00",
+        "file": "jcpc-2025-0070.html",
+        "case": "JCPC/2025/0070",
+        "citation": "[2026] UKPC 46",
+        "date": "2026-12-03",
+        "body_sha256": "f1e6d87b1040b5f12d4ff9beef9d60b60659090ef9455ad31bf67f3fa4b21597",
+        "characters": 13816,
+        "traces": {
+          "2024": 2,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0087",
+        "sha256": "4d7611f27ad1b3cbebfcf89291e1a45898cac98a598c2c0244a890697456f2d3",
+        "http": 200,
+        "bytes": 190795,
+        "observed": "2026-12-13T03:28:53+00:00",
+        "file": "jcpc-2025-0087.html",
+        "case": "JCPC/2025/0087",
+        "citation": "[2026] UKPC 48",
+        "date": "2026-12-03",
+        "body_sha256": "c39f27a940bca011b000b1a36598f484299622bd147f1be72040dc6f848adc22",
+        "characters": 31729,
+        "traces": {
+          "2016": 1,
+          "2018": 21,
+          "2025": 1
+        }
+      },
+      {
+        "url": "https://jcpc.uk/cases/judgments/jcpc-2025-0118",
+        "sha256": "5a45af62c72cb914a26e51224641e37a25f60ee800ec859c3f1f091438f8b764",
+        "http": 200,
+        "bytes": 213101,
+        "observed": "2026-12-13T03:28:55+00:00",
+        "file": "jcpc-2025-0118.html",
+        "case": "JCPC/2025/0118",
+        "citation": "[2026] UKPC 47",
+        "date": "2026-12-03",
+        "body_sha256": "2099eedaf0ef5572bad344a3ab3e1e76a8a5482b77c7640c344b4af341a3e71c",
+        "characters": 44004,
+        "traces": {
+          "2018": 1,
+          "2025": 1
+        }
+      }
+    ]
+  },
+  "findings": {
+    "screen": {
+      "pages": 158,
+      "distinct": 146,
+      "start": "2024-01-25",
+      "end": "2026-12-03",
+      "series": {
+        "2024": {
+          "distinct": 41,
+          "high": 41,
+          "gaps": []
+        },
+        "2025": {
+          "distinct": 58,
+          "high": 58,
+          "gaps": []
+        },
+        "2026": {
+          "distinct": 47,
+          "high": 48,
+          "gaps": [
+            9
+          ]
+        }
+      },
+      "repeated": {
+        "[2025] UKPC 3": {
+          "cases": [
+            "JCPC/2022/0041",
+            "JCPC/2022/0062"
+          ],
+          "bodies": 2
+        },
+        "[2025] UKPC 19": {
+          "cases": [
+            "JCPC/2023/0072",
+            "JCPC/2023/0073"
+          ],
+          "bodies": 1
+        },
+        "[2025] UKPC 40": {
+          "cases": [
+            "JCPC/2023/0106",
+            "JCPC/2024/0010"
+          ],
+          "bodies": 1
+        },
+        "[2025] UKPC 53": {
+          "cases": [
+            "JCPC/2024/0022",
+            "JCPC/2024/0035"
+          ],
+          "bodies": 1
+        },
+        "[2026] UKPC 12": {
+          "cases": [
+            "JCPC/2025/0018",
+            "JCPC/2025/0019"
+          ],
+          "bodies": 1
+        },
+        "[2026] UKPC 20": {
+          "cases": [
+            "JCPC/2024/0087",
+            "JCPC/2024/0088"
+          ],
+          "bodies": 1
+        },
+        "[2026] UKPC 21": {
+          "cases": [
+            "JCPC/2025/0043",
+            "JCPC/2025/0044"
+          ],
+          "bodies": 1
+        },
+        "[2026] UKPC 31": {
+          "cases": [
+            "JCPC/2025/0063",
+            "JCPC/2025/0065",
+            "JCPC/2025/0065/A"
+          ],
+          "bodies": 1
+        },
+        "[2026] UKPC 40": {
+          "cases": [
+            "JCPC/2025/0020",
+            "JCPC/2025/0021"
+          ],
+          "bodies": 1
+        },
+        "[2026] UKPC 41": {
+          "cases": [
+            "JCPC/2025/0072",
+            "JCPC/2025/0073",
+            "JCPC/2025/0074"
+          ],
+          "bodies": 1
+        }
+      },
+      "probes": {
+        "willers": {
+          "pages_total": 10,
+          "occurrences": 10,
+          "citations": [
+            "[2024] UKPC 1",
+            "[2024] UKPC 16",
+            "[2025] UKPC 34"
+          ]
+        },
+        "2016 uksc 44": {
+          "pages_total": 3,
+          "occurrences": 3,
+          "citations": [
+            "[2024] UKPC 16",
+            "[2025] UKPC 34"
+          ]
+        },
+        "sian participation": {
+          "pages_total": 1,
+          "occurrences": 1,
+          "citations": [
+            "[2025] UKPC 13"
+          ]
+        },
+        "2024 ukpc 16": {
+          "pages_total": 1,
+          "occurrences": 1,
+          "citations": [
+            "[2025] UKPC 13"
+          ]
+        },
+        "jardine strategic": {
+          "pages_total": 58,
+          "occurrences": 58,
+          "citations": [
+            "[2025] UKPC 33",
+            "[2025] UKPC 34"
+          ]
+        },
+        "2025 ukpc 34": {
+          "pages_total": 0,
+          "occurrences": 0,
+          "citations": []
+        },
+        "england and wales": {
+          "pages_total": 149,
+          "occurrences": 134,
+          "citations": [
+            "[2024] UKPC 3",
+            "[2024] UKPC 4",
+            "[2024] UKPC 6",
+            "[2024] UKPC 9",
+            "[2024] UKPC 10",
+            "[2024] UKPC 11",
+            "[2024] UKPC 12",
+            "[2024] UKPC 13",
+            "[2024] UKPC 14",
+            "[2024] UKPC 15",
+            "[2024] UKPC 16",
+            "[2024] UKPC 21",
+            "[2024] UKPC 22",
+            "[2024] UKPC 27",
+            "[2024] UKPC 31",
+            "[2024] UKPC 35",
+            "[2024] UKPC 36",
+            "[2024] UKPC 40",
+            "[2025] UKPC 5",
+            "[2025] UKPC 14",
+            "[2025] UKPC 17",
+            "[2025] UKPC 26",
+            "[2025] UKPC 28",
+            "[2025] UKPC 31",
+            "[2025] UKPC 34",
+            "[2025] UKPC 35",
+            "[2025] UKPC 37",
+            "[2025] UKPC 39",
+            "[2025] UKPC 41",
+            "[2025] UKPC 44",
+            "[2025] UKPC 45",
+            "[2025] UKPC 47",
+            "[2025] UKPC 51",
+            "[2025] UKPC 53",
+            "[2025] UKPC 54",
+            "[2025] UKPC 58",
+            "[2026] UKPC 4",
+            "[2026] UKPC 8",
+            "[2026] UKPC 17",
+            "[2026] UKPC 22",
+            "[2026] UKPC 23",
+            "[2026] UKPC 26",
+            "[2026] UKPC 31",
+            "[2026] UKPC 32",
+            "[2026] UKPC 36",
+            "[2026] UKPC 39",
+            "[2026] UKPC 43",
+            "[2026] UKPC 44"
+          ]
+        },
+        "england & wales": {
+          "pages_total": 0,
+          "occurrences": 0,
+          "citations": []
+        },
+        "2018 ac 843": {
+          "pages_total": 3,
+          "occurrences": 3,
+          "citations": [
+            "[2024] UKPC 16",
+            "[2025] UKPC 34"
+          ]
+        },
+        "2016 uksc 43": {
+          "pages_total": 1,
+          "occurrences": 1,
+          "citations": [
+            "[2024] UKPC 1"
+          ]
+        }
+      },
+      "england_wales": {
+        "citations": 48,
+        "occurrences": 134
+      }
+    },
+    "comparison": {
+      "board_readings": [
+        "broad",
+        "malice",
+        "sian",
+        "rubis-pre",
+        "first",
+        "second",
+        "suisse",
+        "rubis-full"
+      ],
+      "express": [
+        "second",
+        "sian"
+      ],
+      "checks": {
+        "no Board judgment": {
+          "extra": [],
+          "missed": [
+            "second",
+            "sian"
+          ]
+        },
+        "mentions Willers": {
+          "extra": [
+            "broad",
+            "malice"
+          ],
+          "missed": []
+        },
+        "names England and Wales": {
+          "extra": [
+            "broad",
+            "rubis-full",
+            "suisse"
+          ],
+          "missed": []
+        },
+        "cites [2016] UKSC 44": {
+          "extra": [],
+          "missed": []
+        },
+        "cites [2016] UKSC 44 or [2018] AC 843": {
+          "extra": [
+            "broad"
+          ],
+          "missed": []
+        }
+      },
+      "witnesses": {
+        "direction_despite_dismissal": [
+          "sian"
+        ],
+        "request_without_direction": [
+          "broad"
+        ],
+        "request_with_direction": [
+          "second"
+        ],
+        "direction_despite_uncertain_precedent": [
+          "second"
+        ]
+      },
+      "common_cover_fields": {
+        "date": "2025-07-24",
+        "origin": "the Court of Appeal for Bermuda",
+        "panel": [
+          "Lord Briggs",
+          "Lord Leggatt",
+          "Lord Burrows",
+          "Lady Rose",
+          "Lord Richards"
+        ],
+        "parties_sha256": "dda5ff22f5a9bc78000c2a4eb530a6fce1dbad0e5723eb3a83f1eb0fcfd30d52"
+      },
+      "least_errors_on_those_fields": 1,
+      "permission_panel": [
+        "Lord Briggs",
+        "Lord Leggatt",
+        "Lord Burrows"
+      ],
+      "pdf_minus_html": {
+        "second": {
+          "jardine strategic": 4
+        }
+      }
+    },
+    "shareholder_records": {
+      "2025-01-01": {
+        "records": [
+          "picken"
+        ],
+        "shareholder_direction": false
+      },
+      "2025-02-07": {
+        "records": [
+          "picken",
+          "aabar",
+          "cross"
+        ],
+        "shareholder_direction": false
+      },
+      "2025-07-23": {
+        "records": [
+          "picken",
+          "aabar",
+          "cross"
+        ],
+        "shareholder_direction": false
+      },
+      "2025-07-24": {
+        "records": [
+          "picken",
+          "aabar",
+          "cross",
+          "first",
+          "second"
+        ],
+        "shareholder_direction": true
+      },
+      "2026-04-16": {
+        "records": [
+          "picken",
+          "aabar",
+          "cross",
+          "first",
+          "second",
+          "return"
+        ],
+        "shareholder_direction": true
+      }
+    }
+  }
+}

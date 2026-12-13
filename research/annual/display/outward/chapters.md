@@ -1,0 +1,5 @@
+# Another parallel phrase
+
+13 December 2026. While checking printed pinpoints we noticed a further parallel phrase in the Public Authorities (Fraud, Error and Recovery) Act 2025. We already know the two readings in section 28 of the Terrorism (Protection of Premises) Act and section 132 of the Renters’ Rights Act. This is a short supplementary comparison before drawing any wider inference.
+
+Take the same 73 whole XML texts. Count every occurrence of the exact English sequence “Parts 1 to 7 or Chapter” ignoring case and normalising whitespace in the primary text. Locate each occurrence in its own Text element. Flag a phrase crossing an element boundary, more than one in a line or any line which does not identify the Investigatory Powers Act 2016. Keep insertions and directions separate. Record the enclosing numbered provision, the printed words and any marked addresses in that line. Compare each variant against its printed counterpart where accessible. This checks how the phrase is used in the year studied. It cannot determine what Parliament intended or how to correct it.

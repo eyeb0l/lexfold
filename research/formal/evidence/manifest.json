@@ -1,0 +1,86 @@
+{
+  "cra19": {
+    "file": "cra19.xml.gz",
+    "observed": "2026-12-13",
+    "sha256": "586cdbe19db32700e62f9ec90d4f8635649e0670a19fd323ee2387d5e9b332d0",
+    "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19/2025-01-01/data.xml"
+  },
+  "cra20": {
+    "file": "cra20.xml.gz",
+    "observed": "2026-12-13",
+    "sha256": "6877df75d824ffb3f5d24e16f18ee67739690bf20aa0877ea39ce71608734207",
+    "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/20/2025-01-01/data.xml"
+  },
+  "cra22": {
+    "file": "cra22.xml.gz",
+    "observed": "2026-12-13",
+    "sha256": "ff4043b72ab54be768e2dee139ca072c62db45cbf6c48bf108efe16076e3bf0d",
+    "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01/data.xml"
+  },
+  "cra23": {
+    "file": "cra23.xml.gz",
+    "observed": "2026-12-13",
+    "sha256": "437092cadb0ce188dda5f9ea7f64b37b5ef3f8dcd5a5c45352f6b3ccfba6724c",
+    "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23/2025-01-01/data.xml"
+  },
+  "cra_start": {
+    "file": "cra_start.xml.gz",
+    "observed": "2026-12-13",
+    "sha256": "2fadf7cab9ed26ba73f4abde4b8843d38755f8a9f21070920d68c31d5f55265e",
+    "url": "https://www.legislation.gov.uk/uksi/2015/1630/made/data.xml"
+  },
+  "fraction_change": {
+    "file": "fraction_change.xml.gz",
+    "observed": "2026-12-13",
+    "sha256": "ffc8d69f5a20f68a26cb6a50d1b4d983409565a1d9360bb8cb928d30fc12e4a4",
+    "url": "https://www.legislation.gov.uk/uksi/1997/2491/made/data.xml"
+  },
+  "gate": {
+    "file": "gate.xml.gz",
+    "observed": "2026-12-13",
+    "sha256": "aed120e47dab5d11c152ca0fd68a86cabec73aa8443591d4d06ff503754a96a2",
+    "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01/data.xml"
+  },
+  "money_change": {
+    "file": "money_change.xml.gz",
+    "observed": "2026-12-13",
+    "sha256": "38c3c99f3cf9f4675ba037940f5e08cd5362df9ef3c0efa52f4345ce29fa9a92",
+    "url": "https://www.legislation.gov.uk/uksi/2008/838/made/data.xml"
+  },
+  "original": {
+    "file": "original.xml.gz",
+    "observed": "2026-12-13",
+    "sha256": "e1536b46c1cfe3c619f50b27d492b849d7962deba92c8165031ed33bc441a9ef",
+    "url": "https://www.legislation.gov.uk/uksi/1996/1654/made/data.xml"
+  },
+  "salf": {
+    "file": "salf.json.gz",
+    "observed": "2026-12-13",
+    "sha256": "1afc60ef65da7fcfd1a7180e289b0a87e5e0f0aec7f405133a55da82011bcf59",
+    "url": "https://www.gov.uk/api/content/hmrc-internal-manuals/self-assessment-legal-framework/salf303"
+  },
+  "sam": {
+    "file": "sam.json.gz",
+    "observed": "2026-12-13",
+    "sha256": "3b245bc0f82ff289aa885ffcb35f8e42ef4e8ec61cc0dc443aae6c9209b37524",
+    "url": "https://www.gov.uk/api/content/hmrc-internal-manuals/self-assessment-manual/sam121490"
+  },
+  "spec2025": {
+    "file": "spec2025.json.gz",
+    "observed": "2026-12-13",
+    "sha256": "798865fccbfe8db4b9a19ab6590a66f4d22f969f6d3798b79794fe46215cb3d0",
+    "url": "https://www.gov.uk/api/content/government/publications/self-assessment-technical-specifications-2025-for-individual-returns"
+  },
+  "spec2026": {
+    "file": "spec2026.json.gz",
+    "observed": "2026-12-13",
+    "sha256": "2730bc410e683aec6af84d51ab5a23d1bbb7bfa53c8aa72f83331803b6d12e41",
+    "url": "https://www.gov.uk/api/content/government/publications/self-assessment-technical-specifications-2026-for-individual-returns"
+  },
+  "trf": {
+    "file": "trf.xml.gz",
+    "observed": "2026-12-13",
+    "sha256": "1eeec04a8800985f6ce045d65e9ae6123b1d9368aa8887ea7a549009bee79d49",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/enacted/data.xml"
+  }
+}

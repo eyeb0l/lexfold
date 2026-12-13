@@ -1,0 +1,77 @@
+{
+  "1.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:04:00+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/212A/2025-10-26/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2004/34/section/212A/2025-10-26/data.xml",
+    "file": "1.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:04:00+00:00",
+    "sha256": "b3500d4b3e8fb6969ee27bf2d2f4e8c7c7187c36b486013b6868b4fc976cfbdd",
+    "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/212A/2025-10-26/data.xml"
+  },
+  "2.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:04:06+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/237/2025-10-26/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2004/34/section/237/2025-10-26/data.xml",
+    "file": "2.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:04:06+00:00",
+    "sha256": "27af8269745b42218848c5207860c8d99a090387c8da69afdb2919fc788669f0",
+    "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/237/2025-10-26/data.xml"
+  },
+  "3.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:04:11+00:00",
+        "url": "https://www.legislation.gov.uk/asp/2025/4/section/18/enacted"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/asp/2025/4/section/18/enacted",
+    "file": "3.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:04:11+00:00",
+    "sha256": "0580e36ad03e9b3a090dc30a560291c42614ed591ff45594297324e536d26bf5",
+    "url": "https://www.legislation.gov.uk/asp/2025/4/section/18/enacted"
+  },
+  "4.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:04:17+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/36/section/76/enacted"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/36/section/76/enacted",
+    "file": "4.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:04:17+00:00",
+    "sha256": "207961eed06859d26558944cb7ce1f1170747eda653eae1039ab978308ac0299",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/36/section/76/enacted"
+  },
+  "5.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:04:22+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/134/enacted"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/26/section/134/enacted",
+    "file": "5.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:04:22+00:00",
+    "sha256": "c82fa0bbc0247ce0a75d4e0d37de3161f748ee34e3802bc6fd381f1e2b1cc9bf",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/134/enacted"
+  }
+}

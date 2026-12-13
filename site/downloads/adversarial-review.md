@@ -4,12 +4,12 @@ Each catalogue proposal and each major draft went to an AI investigator who did 
 
 ## Changes to wording and scope
 
-- **An open-ended repair.** An early draft risked implying that a consumer’s statutory waiting period could operate only if goods had already been returned or replaced. The revised provision preserves a period with a beginning and an end, including the case still awaiting return. The calculations test completed episodes and separately check a pending episode. Multiple repairs and disputed facts still require legal judgment. Consumer draft and objection (see DR-CON-01)
-- **A later court hearing.** A rewrite of the Sentencing Code's entry rule referred more narrowly to the conviction. Separate review identified the case of later proceedings in relation to a sentence and the cost of changing subsection numbers. The revision keeps the original entry rule, both branches of continued operation and their numbers. The remaining simplification is small enough that retaining the present section is a credible outcome. Sentencing draft (see DR-SENT-01)
-- **Service under an order.** The rules for serving a claim form do not answer every question about later documents. A court order can govern the method or deemed date. The civil draft now describes that boundary and limits the model to a permitted method in an ordinary domestic case. Civil procedure draft (see CJ-D1)
-- **A duty to avoid duplication already exists.** An environmental assessment proposal initially understated the obligation to take account of other available assessments. Review narrowed it to recording which inputs were accepted, rejected or updated and why. The counterexample is a reused estimate whose underlying assumptions no longer fit the project. Environmental assessment (see ENV-02)
-- **A corporate signature.** A deposit information check could accidentally impose an extra signature formality. The dossier now includes the authority on corporate landlords and tests a valid single signature. Prescribed information (see HOU-03)
-- **The boundary of repeal.** The replacement of a compensation-assessment provision in England and Wales and Northern Ireland did not replace the Scottish version. The proposed repeal is confined to the spent instruction in the former territories and expressly saves continuing results and historic proceedings. The distinction matters even if nobody can identify a current pending case. Repeal investigation (see A repeal under scrutiny)
+- **An open-ended repair.** An early draft risked implying that a consumer’s statutory waiting period could operate only if goods had already been returned or replaced. The revised provision preserves a period with a beginning and an end, including the case still awaiting return. The calculations test completed episodes and separately check a pending episode. Multiple repairs and disputed facts still require legal judgment. Consumer draft and objection (website · DR-CON-01, `DR-CON-01.html`)
+- **A later court hearing.** A rewrite of the Sentencing Code's entry rule referred more narrowly to the conviction. Separate review identified the case of later proceedings in relation to a sentence and the cost of changing subsection numbers. The revision keeps the original entry rule, both branches of continued operation and their numbers. The remaining simplification is small enough that retaining the present section is a credible outcome. Sentencing draft (website · DR-SENT-01, `DR-SENT-01.html`)
+- **Service under an order.** The rules for serving a claim form do not answer every question about later documents. A court order can govern the method or deemed date. The civil draft now describes that boundary and limits the model to a permitted method in an ordinary domestic case. Civil procedure draft (website · CJ-D1, `CJ-D1.html`)
+- **A duty to avoid duplication already exists.** An environmental assessment proposal initially understated the obligation to take account of other available assessments. Review narrowed it to recording which inputs were accepted, rejected or updated and why. The counterexample is a reused estimate whose underlying assumptions no longer fit the project. Environmental assessment (website · ENV-02, `ENV-02.html`)
+- **A corporate signature.** A deposit information check could accidentally impose an extra signature formality. The dossier now includes the authority on corporate landlords and tests a valid single signature. Prescribed information (website · HOU-03, `HOU-03.html`)
+- **The boundary of repeal.** The reviewers first confined repeal to England and Wales and Northern Ireland and added an express saving for earlier proceedings. The December review went further. There is a question about the continuing operation of the amendment even in those places. Why we now favour an annotation (website · REP-01, `REP-01.html#reassessment`)
 
 ## Proposals withheld
 
@@ -21,7 +21,7 @@ Finite rule comparisons do not reproduce litigation, prove absence of a saved po
 
 ## The tests also changed the dataset
 
-A reviewer found that independently inheriting the start and end of an editorial interval from different XML ancestors created artificial reversed dates. The revised extractor takes them as a pair and flags directly supplied reversed intervals. A second extraction pass found references in tables outside the original traversal. The public graph preserves the original measurement perimeter and reports the additional observations separately. Graph comparison (see Testing the dependency graph)
+A reviewer found that independently inheriting the start and end of an editorial interval from different XML ancestors created artificial reversed dates. The revised extractor takes them as a pair and flags directly supplied reversed intervals. A second extraction pass found references in tables outside the original traversal. The public graph preserves the original measurement perimeter and reports the additional observations separately. Graph comparison (website · What the citation graph misses, `graph.html`)
 
 
 ## LX-IMM-01
@@ -33,7 +33,7 @@ Checked HC 590 Implementation. Its 4 April certificate block covers applications
 Revised and verified. The dossier now identifies the appropriate legislative basis, including laying rules where applicable. The worked example remains confined to the specified changes and makes no claim about actual errors.
 
 - [Statement of changes to the Immigration Rules: HC 590, 14 March 2024 (accessible version) - GOV.UK](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-590-14-march-2024/statement-of-changes-to-the-immigration-rules-hc-590-14-march-2024-accessible-version)
-- [Immigration Act 1971 · section / 3 / 2025-01-01](https://www.legislation.gov.uk/ukpga/1971/77/section/3/2025-01-01)
+- [Immigration Act 1971 · section 3 · 1 January 2025](https://www.legislation.gov.uk/ukpga/1971/77/section/3/2025-01-01)
 - [R (Alvi) v Secretary of State for the Home Department [2012] UKSC 33](https://supremecourt.uk/uploads/uksc_2011_0182_judgment_9be2bb232f.pdf)
 
 ## LX-CRIM-01
@@ -44,9 +44,9 @@ Read Sentencing Act 2020 s 2(1)–(3), pre-consolidation Act s 1(2)–(7) and Sc
 
 Retain the per-offence scrutiny sheet as a test of entry and routing. It cannot calculate an individual sentence. Require specific Schedule 1 or regulation checks where relevant to the worked example.
 
-- [Sentencing Act 2020 · section / 2 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01)
-- [Sentencing (Pre-consolidation Amendments) Act 2020 · section / 1 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2020/9/section/1/2025-01-01)
-- [Sentencing (Pre-consolidation Amendments) Act 2020 · schedule / 1 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2020/9/schedule/1/2025-01-01)
+- [Sentencing Act 2020 · section 2 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01)
+- [Sentencing (Pre-consolidation Amendments) Act 2020 · section 1 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2020/9/section/1/2025-01-01)
+- [Sentencing (Pre-consolidation Amendments) Act 2020 · schedule 1 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2020/9/schedule/1/2025-01-01)
 
 ## DR-SENT-01
 
@@ -56,7 +56,7 @@ Compared each limb with the dated s 2. Subsection (2)(b) expressly addresses a s
 
 Revised and verified. The text restores the original exclusion wording and preserves all three subsection numbers. The original wording concern is resolved. Enactment and practitioner-readability testing remain open.
 
-- [Sentencing Act 2020 · section / 2 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01)
+- [Sentencing Act 2020 · section 2 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01)
 
 ## TX-01
 
@@ -66,10 +66,10 @@ Checked TMA s 59A(1)(a)–(d), (8)–(10), the 1996 original and both changing S
 
 Accept the editorial action first. No claim about incorrect tax collected or the population at exact equality. Different adjusted deductions or a direction can change a real result.
 
-- [Taxes Management Act 1970 · s 59A(1)–(6), (8)–(10), including retrospective adjustments](https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01)
-- [Income Tax (Payments on Account) Regulations 1996 · regs 1–4, as made](https://www.legislation.gov.uk/uksi/1996/1654/made)
-- [Income Tax (Payments on Account) (Amendment) Regulations 1997 · regs 1–2, change of denominator](https://www.legislation.gov.uk/uksi/1997/2491/made)
-- [Income Tax (Payments on Account) (Amendment) Regulations 2008 · regs 1–2, applies from tax year 2009–10](https://www.legislation.gov.uk/uksi/2008/838/made)
+- [Taxes Management Act 1970 · section 59A · 1 January 2025](https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01)
+- [The Income Tax (Payments on Account) Regulations 1996 · as made](https://www.legislation.gov.uk/uksi/1996/1654/made)
+- [The Income Tax (Payments on Account)(Amendment) Regulations 1997 · as made](https://www.legislation.gov.uk/uksi/1997/2491/made)
+- [The Income Tax (Payments on Account) (Amendment) Regulations 2008 · as made](https://www.legislation.gov.uk/uksi/2008/838/made)
 - [HMRC Self Assessment Manual, SAM121490 · Third paragraph, 80% test. Live publication inspected after the cut-off.](https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam121490)
 
 ## TX-D1
@@ -80,10 +80,10 @@ Compared draft regs 1–4 against 1996 reg 1(2)–(3), 1997 reg 2, 2008 regs 1�
 
 The two prescribed values survive. Retain as a conditional remake. Historic effects and wider application to other collection machinery still require enactment audit, even if a future commencement falls at a tax-year boundary.
 
-- [Taxes Management Act 1970 · s 59A(1)–(6), (8)–(10), including retrospective adjustments](https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01)
-- [Income Tax (Payments on Account) Regulations 1996 · regs 1–4, as made](https://www.legislation.gov.uk/uksi/1996/1654/made)
-- [Income Tax (Payments on Account) (Amendment) Regulations 1997 · regs 1–2, change of denominator](https://www.legislation.gov.uk/uksi/1997/2491/made)
-- [Income Tax (Payments on Account) (Amendment) Regulations 2008 · regs 1–2, applies from tax year 2009–10](https://www.legislation.gov.uk/uksi/2008/838/made)
+- [Taxes Management Act 1970 · section 59A · 1 January 2025](https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01)
+- [The Income Tax (Payments on Account) Regulations 1996 · as made](https://www.legislation.gov.uk/uksi/1996/1654/made)
+- [The Income Tax (Payments on Account)(Amendment) Regulations 1997 · as made](https://www.legislation.gov.uk/uksi/1997/2491/made)
+- [The Income Tax (Payments on Account) (Amendment) Regulations 2008 · as made](https://www.legislation.gov.uk/uksi/2008/838/made)
 
 ## EM-01
 
@@ -93,7 +93,7 @@ At [93] in PGMOL the Supreme Court remitted the remaining whole-contract questio
 
 Retain only user-controlled facts with dates, capacity to disagree and separate legal enquiries. No single status indicator or enforcement inference.
 
-- [Employment Rights Act 1996 · s 230(1)–(3), (6)–(7), including extended definitions](https://www.legislation.gov.uk/ukpga/1996/18/section/230/2025-01-01)
+- [Employment Rights Act 1996 · section 230 · 1 January 2025](https://www.legislation.gov.uk/ukpga/1996/18/section/230/2025-01-01)
 - [Commissioners for His Majesty’s Revenue and Customs v Professional Game Match Officials Ltd - UK Supreme Court](https://supremecourt.uk/cases/judgments/uksc-2021-0220)
 - [HMRC, Check Employment Status for Tax usage data · Sections 2 and 3.1, completed uses from 25 November 2019 to 31 August 2021, outcomes by intermediary](https://www.gov.uk/government/publications/check-employment-status-for-tax-cest-2019-enhancement/check-employment-status-for-tax-cest-usage-data)
 
@@ -105,9 +105,9 @@ Compared reg 12(1)–(5). Aggregation across employers is explicit for the young
 
 Supported as a scoped guide. Require the two jobs to be on the same day and keep special provisions for particular workers explicit. Evidence does not quantify denied opportunities.
 
-- [Working Time Regulations 1998 · reg 12(1)–(5), breaks including young workers](https://www.legislation.gov.uk/uksi/1998/1833/regulation/12/2025-01-01)
-- [Working Time Regulations 1998 · reg 21, special cases subject to reg 24](https://www.legislation.gov.uk/uksi/1998/1833/regulation/21/2025-01-01)
-- [Working Time Regulations 1998 · reg 24(a)–(b), equivalent rest and exceptional protection](https://www.legislation.gov.uk/uksi/1998/1833/regulation/24/2025-01-01)
+- [The Working Time Regulations 1998 · regulation 12 · 1 January 2025](https://www.legislation.gov.uk/uksi/1998/1833/regulation/12/2025-01-01)
+- [The Working Time Regulations 1998 · regulation 21 · 1 January 2025](https://www.legislation.gov.uk/uksi/1998/1833/regulation/21/2025-01-01)
+- [The Working Time Regulations 1998 · regulation 24 · 1 January 2025](https://www.legislation.gov.uk/uksi/1998/1833/regulation/24/2025-01-01)
 - [Grange v Abellio London Ltd, UKEAT/0130/16/DA · [43]–[47], employer arrangements and opportunities for rest, remittal](https://assets.publishing.service.gov.uk/media/58b030b6ed915d603800006b/Mr_L_Grange_v_Abellio_London_Ltd_UKEAT_0130_16_DA.pdf)
 
 ## SS-01
@@ -118,9 +118,9 @@ Read reg 61(2)–(7). A missing HMRC report is usually nil, but failure-to-repor
 
 Retain explanations of the actual determination, the discretion used and the route to query. Separate historical failure from unknown incidence since the 2020 amendment.
 
-- [Universal Credit Regulations 2013 · reg 21(1)–(3D), assessment periods including exceptions](https://www.legislation.gov.uk/uksi/2013/376/regulation/21/2025-01-01)
-- [Universal Credit Regulations 2013 · reg 61(1)–(8), exceptions, reallocation and consequential adjustments](https://www.legislation.gov.uk/uksi/2013/376/regulation/61/2025-01-01)
-- [Universal Credit (Earned Income) Amendment Regulations 2020 · regs 1–2 and explanatory note](https://www.legislation.gov.uk/uksi/2020/1138/made)
+- [The Universal Credit Regulations 2013 · regulation 21 · 1 January 2025](https://www.legislation.gov.uk/uksi/2013/376/regulation/21/2025-01-01)
+- [The Universal Credit Regulations 2013 · regulation 61 · 1 January 2025](https://www.legislation.gov.uk/uksi/2013/376/regulation/61/2025-01-01)
+- [Universal Credit (Earned Income) Amendment Regulations 2020 · as made](https://www.legislation.gov.uk/uksi/2020/1138/made)
 - [SSWP v Johnson [2020] EWCA Civ 778 · [46]–[50], [103]–[110]; remedy limited to monthly non-banking day problem](https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/778)
 
 ## RG-01
@@ -131,8 +131,8 @@ Section 8(1) requires currency as well as a usable public website. Subsection (3
 
 Keep the central index secondary. Pilot fields can have six absence categories without declaring all six absent. Preserve co-regulator attribution and source date.
 
-- [Professional Qualifications Act 2022 · s 8(1)–(6): positive duties, six express absence statements, joint regulators, territorial functions](https://www.legislation.gov.uk/ukpga/2022/20/section/8/2025-01-01)
-- [Professional Qualifications Act 2022 · s 21(1)(d), (3), (4)(c), commencement](https://www.legislation.gov.uk/ukpga/2022/20/section/21/2025-01-01)
+- [Professional Qualifications Act 2022 · section 8 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2022/20/section/8/2025-01-01)
+- [Professional Qualifications Act 2022 · section 21 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2022/20/section/21/2025-01-01)
 
 ## RG-02
 
@@ -142,8 +142,8 @@ Checked s 9(1)–(5). Where the individual makes the request, information must b
 
 Support routing existing requests. No independent entitlement to copies under this provision, blanket transfer or statutory power to standardise another regulator’s decision.
 
-- [Professional Qualifications Act 2022 · s 9(1)–(5), domestic information exchange and data protection](https://www.legislation.gov.uk/ukpga/2022/20/section/9/2025-01-01)
-- [Professional Qualifications Act 2022 commencement regulations · reg 3(a), s 9 effective 28 October 2022](https://www.legislation.gov.uk/uksi/2022/936/made)
+- [Professional Qualifications Act 2022 · section 9 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2022/20/section/9/2025-01-01)
+- [Professional Qualifications Act 2022 commencement regulations · as made](https://www.legislation.gov.uk/uksi/2022/936/made)
 
 ## PR-01
 
@@ -153,9 +153,9 @@ SI 2024/716 reg 5(2), (3)(c)–(e), (4) distinguishes submission, actual publica
 
 Accept a field recording the actual legal trigger and proof rather than a mandatory notice identifier for every file. Keep separate legal review for cross-border procurements and no claim of universal UK coverage.
 
-- [Procurement Act 2023 commencement and saving provisions · reg 5(2)–(5), trigger-specific savings for the 2015 regime](https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01)
-- [Procurement Act 2023 amended commencement and saving provisions · regs 1–2, revised February date and changed limits](https://www.legislation.gov.uk/uksi/2024/959/made)
-- [Public Contracts Regulations 2015 · reg 1, extent, application and commencement](https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01)
+- [The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2024 · regulation 5 · 1 January 2025](https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01)
+- [Procurement Act 2023 amended commencement and saving provisions · as made](https://www.legislation.gov.uk/uksi/2024/959/made)
+- [The Public Contracts Regulations 2015 · regulation 1 · 1 January 2025](https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01)
 
 ## PR-02
 
@@ -165,8 +165,8 @@ Read reg 84(1)–(4), (7)–(9). The framework exception in (2) is limited to co
 
 Retain the internal mapping and versioned report. Do not assume that a public notice is a complete report or that all framework call-offs are excepted.
 
-- [Public Contracts Regulations 2015 · reg 84(1)–(4), (7)–(9), report exception, reference to published notice, separate retention](https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01)
-- [Procurement Act 2023 commencement and saving provisions · reg 5(2)–(5), trigger-specific savings for the 2015 regime](https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01)
+- [The Public Contracts Regulations 2015 · regulation 84 · 1 January 2025](https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01)
+- [The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2024 · regulation 5 · 1 January 2025](https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01)
 
 ## CJ-01
 
@@ -176,9 +176,9 @@ Checked r 6.20, which gives methods and special company/LLP routes; r 6.27 appli
 
 Author revised the dossier with rr 6.20 and 6.27. Retain document classification, authority to serve and court orders before any date computation. Barton illustrates the claim-form boundary only.
 
-- [Civil Procedure Rules 1998 · r 6.20, permitted methods for other documents](https://www.legislation.gov.uk/uksi/1998/3132/rule/6.20/2025-01-01)
-- [Civil Procedure Rules 1998 · r 6.27, application of alternative-service order to any document](https://www.legislation.gov.uk/uksi/1998/3132/rule/6.27/2025-01-01)
-- [Civil Procedure Rules 1998 · r 6.15(4)(b), order specifies deemed date](https://www.legislation.gov.uk/uksi/1998/3132/rule/6.15/2025-01-01)
+- [The Civil Procedure Rules 1998 · rule 6.20 · 1 January 2025](https://www.legislation.gov.uk/uksi/1998/3132/rule/6.20/2025-01-01)
+- [The Civil Procedure Rules 1998 · rule 6.27 · 1 January 2025](https://www.legislation.gov.uk/uksi/1998/3132/rule/6.27/2025-01-01)
+- [The Civil Procedure Rules 1998 · rule 6.15 · 1 January 2025](https://www.legislation.gov.uk/uksi/1998/3132/rule/6.15/2025-01-01)
 
 ## CJ-D1
 
@@ -188,9 +188,9 @@ Compared each r 6.26 table row, SI 2011/88 r 4(p), and r 6.2. Fax fallback uses 
 
 Author clarified second calendar day and added the order counterexample. Retain the fax-specific wording and separate commencement saving. Do not promote the exercise as an exhaustive timetable or a settled interpretation of a transmission spanning midnight.
 
-- [Civil Procedure Rules 1998 · r 6.26 table and introductory text as presented in point-in-time consolidation](https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01)
-- [Civil Procedure (Amendment) Rules 2011 · r 4(p), insertion after the words “claim form, served”](https://www.legislation.gov.uk/uksi/2011/88/rule/4/made)
-- [Civil Procedure Rules 1998 · r 6.2(a)–(b), relevant local bank holidays and business day](https://www.legislation.gov.uk/uksi/1998/3132/rule/6.2/2025-01-01)
+- [The Civil Procedure Rules 1998 · rule 6.26 · 1 January 2025](https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01)
+- [Civil Procedure (Amendment) Rules 2011 · rule 4 · as made](https://www.legislation.gov.uk/uksi/2011/88/rule/4/made)
+- [The Civil Procedure Rules 1998 · rule 6.2 · 1 January 2025](https://www.legislation.gov.uk/uksi/1998/3132/rule/6.2/2025-01-01)
 
 ## HOU-01
 
@@ -200,10 +200,10 @@ Schedule 2 paragraph 7 is limited to the amount applied in accordance with 6(b),
 
 Retain as a conditional option. Compare the present editorial note with the draft from both a Housing Act and Fees Act starting point before legislative time is committed.
 
-- [Housing Act 2004 · section / 212 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2004/34/section/212/2025-01-01)
-- [Housing Act 2004 · section / 213 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2004/34/section/213/2025-01-01)
-- [Tenant Fees Act 2019 · schedule / 2 / paragraph / 6 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/6/2025-01-01)
-- [Tenant Fees Act 2019 · schedule / 2 / paragraph / 7 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/7/2025-01-01)
+- [Housing Act 2004 · section 212 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2004/34/section/212/2025-01-01)
+- [Housing Act 2004 · section 213 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2004/34/section/213/2025-01-01)
+- [Tenant Fees Act 2019 · schedule 2 paragraph 6 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/6/2025-01-01)
+- [Tenant Fees Act 2019 · schedule 2 paragraph 7 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/7/2025-01-01)
 
 ## HOU-D1
 
@@ -213,11 +213,11 @@ Paragraph 7 speaks of the amount applied and section 213 as a whole. The draft k
 
 The narrow correspondence survives these counterexamples. Keep its existing qualification that facts and historic savings are unmodelled. The dated rendering cannot certify the external applying instruments or future Bill.
 
-- [Housing Act 2004 · section / 212 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2004/34/section/212/2025-01-01)
-- [Housing Act 2004 · section / 213 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2004/34/section/213/2025-01-01)
-- [Tenant Fees Act 2019 · schedule / 2 / paragraph / 6 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/6/2025-01-01)
-- [Tenant Fees Act 2019 · schedule / 2 / paragraph / 7 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/7/2025-01-01)
-- [Tenant Fees Act 2019 · section / 28 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2019/4/section/28/2025-01-01)
+- [Housing Act 2004 · section 212 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2004/34/section/212/2025-01-01)
+- [Housing Act 2004 · section 213 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2004/34/section/213/2025-01-01)
+- [Tenant Fees Act 2019 · schedule 2 paragraph 6 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/6/2025-01-01)
+- [Tenant Fees Act 2019 · schedule 2 paragraph 7 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/7/2025-01-01)
+- [Tenant Fees Act 2019 · section 28 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2019/4/section/28/2025-01-01)
 
 ## HOU-02
 
@@ -227,10 +227,10 @@ NI Act 2022 s 5 changed 14 to 28 days and 28 to 35 days, brought into operation 
 
 Retain the per-jurisdiction pilot. Include an explicitly historic case requiring a date check and a Scottish instalment case before any automated deadline is shown.
 
-- [Private Tenancies Act (Northern Ireland) 2022 · section / 5 / 2025-01-01](https://www.legislation.gov.uk/nia/2022/20/section/5/2025-01-01)
-- [The Tenancy Deposit Schemes (Scotland) Regulations 2011 · regulation / 3 / 2025-01-01](https://www.legislation.gov.uk/ssi/2011/176/regulation/3/2025-01-01)
-- [The Tenancy Deposit Schemes (Scotland) Regulations 2011 · regulation / 42 / 2025-01-01](https://www.legislation.gov.uk/ssi/2011/176/regulation/42/2025-01-01)
-- [Renting Homes (Wales) Act 2016 · section / 45 / 2025-01-01](https://www.legislation.gov.uk/anaw/2016/1/section/45/2025-01-01)
+- [Private Tenancies Act (Northern Ireland) 2022 · section 5 · 1 January 2025](https://www.legislation.gov.uk/nia/2022/20/section/5/2025-01-01)
+- [The Tenancy Deposit Schemes (Scotland) Regulations 2011 · regulation 3 · 1 January 2025](https://www.legislation.gov.uk/ssi/2011/176/regulation/3/2025-01-01)
+- [The Tenancy Deposit Schemes (Scotland) Regulations 2011 · regulation 42 · 1 January 2025](https://www.legislation.gov.uk/ssi/2011/176/regulation/42/2025-01-01)
+- [Renting Homes (Wales) Act 2016 · section 45 · 1 January 2025](https://www.legislation.gov.uk/anaw/2016/1/section/45/2025-01-01)
 
 ## HOU-03
 
@@ -241,7 +241,7 @@ Northwood Solihull Ltd v Fearn [2022] EWCA Civ 40, paras 34, 46, 50–54, consid
 Add this judgment and a valid single-signatory case. Keep the identity and capacity of the signatory as evidence, with no default demand for two company signatories. The amended dossier includes the judgment and excludes an additional signature filter.
 
 - [Northwood (Solihull) Ltd v Fearn - Find Case Law - The National Archives](https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/40)
-- [The Housing (Tenancy Deposits) (Prescribed Information) Order 2007 · article / 2 / 2025-01-01](https://www.legislation.gov.uk/uksi/2007/797/article/2/2025-01-01)
+- [The Housing (Tenancy Deposits) (Prescribed Information) Order 2007 · article 2 · 1 January 2025](https://www.legislation.gov.uk/uksi/2007/797/article/2/2025-01-01)
 
 ## PLN-01
 
@@ -251,9 +251,9 @@ SI 2001/24 art 2 substitutes the recorder in s 8(2) only, for works within art 1
 
 Retain the named-body change as a consultation candidate. Require recipient and timing to be tested separately. Preserve s 8(5)–(6).
 
-- [Planning (Listed Buildings and Conservation Areas) Act 1990 · section / 8 / 2025-01-01](https://www.legislation.gov.uk/ukpga/1990/9/section/8/2025-01-01)
-- [The Authorisation of Works (Listed Buildings) (England) Order 2001 · made](https://www.legislation.gov.uk/uksi/2001/24/made)
-- [Historic Environment (Wales) Act 2023 · section / 97 / 2025-01-01](https://www.legislation.gov.uk/asc/2023/3/section/97/2025-01-01)
+- [Planning (Listed Buildings and Conservation Areas) Act 1990 · section 8 · 1 January 2025](https://www.legislation.gov.uk/ukpga/1990/9/section/8/2025-01-01)
+- [The Authorisation of Works (Listed Buildings) (England) Order 2001 · as made](https://www.legislation.gov.uk/uksi/2001/24/made)
+- [Historic Environment (Wales) Act 2023 · section 97 · 1 January 2025](https://www.legislation.gov.uk/asc/2023/3/section/97/2025-01-01)
 
 ## PLN-D1
 
@@ -263,9 +263,9 @@ Clause 3(2) expressly carries the legal effect of earlier notices and statements
 
 The specified transition and timing tests survive. Before tabling obtain counsel’s view on phased works spanning commencement and on other instruments that reproduce the former name. Limit proof to the cited English operation.
 
-- [Planning (Listed Buildings and Conservation Areas) Act 1990 · section / 8 / 2025-01-01](https://www.legislation.gov.uk/ukpga/1990/9/section/8/2025-01-01)
-- [The Authorisation of Works (Listed Buildings) (England) Order 2001 · made](https://www.legislation.gov.uk/uksi/2001/24/made)
-- [Historic Environment (Wales) Act 2023 · section / 97 / 2025-01-01](https://www.legislation.gov.uk/asc/2023/3/section/97/2025-01-01)
+- [Planning (Listed Buildings and Conservation Areas) Act 1990 · section 8 · 1 January 2025](https://www.legislation.gov.uk/ukpga/1990/9/section/8/2025-01-01)
+- [The Authorisation of Works (Listed Buildings) (England) Order 2001 · as made](https://www.legislation.gov.uk/uksi/2001/24/made)
+- [Historic Environment (Wales) Act 2023 · section 97 · 1 January 2025](https://www.legislation.gov.uk/asc/2023/3/section/97/2025-01-01)
 
 ## PLN-02
 
@@ -275,9 +275,9 @@ Schedule 14 paragraphs 1–3 preserve correspondence and supplement Legislation 
 
 Preserve the executed file and qualify the mapping by date, provision, context and language. The claim about the principal consent provisions survives.
 
-- [Historic Environment (Wales) Act 2023 · schedule / 14 / 2025-01-01](https://www.legislation.gov.uk/asc/2023/3/schedule/14/2025-01-01)
-- [The Historic Environment (Wales) Act 2023 (Commencement) Order 2024 · made](https://www.legislation.gov.uk/wsi/2024/860/made)
-- [Historic Environment (Wales) Act 2023 · section / 97 / 2025-01-01](https://www.legislation.gov.uk/asc/2023/3/section/97/2025-01-01)
+- [Historic Environment (Wales) Act 2023 · schedule 14 · 1 January 2025](https://www.legislation.gov.uk/asc/2023/3/schedule/14/2025-01-01)
+- [The Historic Environment (Wales) Act 2023 (Commencement) Order 2024 · as made](https://www.legislation.gov.uk/wsi/2024/860/made)
+- [Historic Environment (Wales) Act 2023 · section 97 · 1 January 2025](https://www.legislation.gov.uk/asc/2023/3/section/97/2025-01-01)
 
 ## PLN-03
 
@@ -288,7 +288,7 @@ Dill v Secretary of State [2020] UKSC 20, paras 23–28 and 34–36, distinguish
 Retain the bounded English pilot. Label reconstructed reasons, preserve the challenge route and avoid negative inferences about unmentioned items.
 
 - [Dill v Secretary of State for Housing, Communities and Local Government and another - Find Case Law - The National Archives](https://caselaw.nationalarchives.gov.uk/uksc/2020/20)
-- [Planning (Listed Buildings and Conservation Areas) Act 1990 · section / 1 / 2025-01-01](https://www.legislation.gov.uk/ukpga/1990/9/section/1/2025-01-01)
+- [Planning (Listed Buildings and Conservation Areas) Act 1990 · section 1 · 1 January 2025](https://www.legislation.gov.uk/ukpga/1990/9/section/1/2025-01-01)
 
 ## ENV-01
 
@@ -298,8 +298,8 @@ SI 2024/44 regs 2–4 distinguishes route and traces the first permission in a s
 
 Keep explicit scope, original dates, positive conditions and an unknown result for untraceable ancestry. Do not label the development environmentally exempt on this evidence.
 
-- [The Environment Act 2021 (Commencement No. 8 and Transitional Provisions) Regulations 2024 · made](https://www.legislation.gov.uk/uksi/2024/44/made)
-- [The Biodiversity Gain Requirements (Exemptions) Regulations 2024 · regulation / 3 / 2025-01-01](https://www.legislation.gov.uk/uksi/2024/47/regulation/3/2025-01-01)
+- [The Environment Act 2021 (Commencement No. 8 and Transitional Provisions) Regulations 2024 · as made](https://www.legislation.gov.uk/uksi/2024/44/made)
+- [The Biodiversity Gain Requirements (Exemptions) Regulations 2024 · regulation 3 · 1 January 2025](https://www.legislation.gov.uk/uksi/2024/47/regulation/3/2025-01-01)
 
 ## ENV-02
 
@@ -309,8 +309,8 @@ Regulation 18(4)(c) of SI 2017/571 already requires the preparer to take account
 
 Revise the baseline and the claim to originality. Test whether a public record of the inputs accepted and rejected improves scrutiny of compliance with an existing duty. Do not claim a new power to reuse or count all avoided duplication as a benefit of Lexfold. The amended dossier cites regulation 18(4)(c) and confines the proposed innovation to traceability.
 
-- [The Town and Country Planning (Environmental Impact Assessment) Regulations 2017 · regulation / 18 / 2025-01-01](https://www.legislation.gov.uk/uksi/2017/571/regulation/18/2025-01-01)
-- [The Town and Country Planning (Environmental Impact Assessment) Regulations 2017 · regulation / 27 / 2025-01-01](https://www.legislation.gov.uk/uksi/2017/571/regulation/27/2025-01-01)
+- [The Town and Country Planning (Environmental Impact Assessment) Regulations 2017 · regulation 18 · 1 January 2025](https://www.legislation.gov.uk/uksi/2017/571/regulation/18/2025-01-01)
+- [The Town and Country Planning (Environmental Impact Assessment) Regulations 2017 · regulation 27 · 1 January 2025](https://www.legislation.gov.uk/uksi/2017/571/regulation/27/2025-01-01)
 - [R (on the application of Finch on behalf of the Weald Action Group) v Surrey County Council and others - Find Case Law - The National Archives](https://caselaw.nationalarchives.gov.uk/uksc/2024/20)
 
 ## LOC-01
@@ -321,9 +321,9 @@ Reg 7(4) requires an independent statutory requirement to produce a record conta
 
 Retain the linked-record approach. Require proof of the other statutory duty and effective access during the full period. An existing voluntary note is a counterexample.
 
-- [The Openness of Local Government Bodies Regulations 2014 · regulation / 7 / 2025-01-01](https://www.legislation.gov.uk/uksi/2014/2095/regulation/7/2025-01-01)
-- [The Openness of Local Government Bodies Regulations 2014 · regulation / 8 / 2025-01-01](https://www.legislation.gov.uk/uksi/2014/2095/regulation/8/2025-01-01)
-- [The Openness of Local Government Bodies Regulations 2014 · regulation / 9 / 2025-01-01](https://www.legislation.gov.uk/uksi/2014/2095/regulation/9/2025-01-01)
+- [The Openness of Local Government Bodies Regulations 2014 · regulation 7 · 1 January 2025](https://www.legislation.gov.uk/uksi/2014/2095/regulation/7/2025-01-01)
+- [The Openness of Local Government Bodies Regulations 2014 · regulation 8 · 1 January 2025](https://www.legislation.gov.uk/uksi/2014/2095/regulation/8/2025-01-01)
+- [The Openness of Local Government Bodies Regulations 2014 · regulation 9 · 1 January 2025](https://www.legislation.gov.uk/uksi/2014/2095/regulation/9/2025-01-01)
 
 ## TRA-01
 
@@ -333,9 +333,9 @@ RTRA 1984 s 15(7)–(8) differentiates works and non-works danger notices and th
 
 Keep explicit instrument, operative date, actual end and successor instrument. Treat an unknown end as requiring verification; avoid a computed reopening instruction based only on a statutory maximum.
 
-- [Road Traffic Regulation Act 1984 · section / 15 / 2025-01-01](https://www.legislation.gov.uk/ukpga/1984/27/section/15/2025-01-01)
-- [Automated Vehicles Act 2024 · section / 93 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2024/10/section/93/2025-01-01)
-- [Automated Vehicles Act 2024 · section / 99 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2024/10/section/99/2025-01-01)
+- [Road Traffic Regulation Act 1984 · section 15 · 1 January 2025](https://www.legislation.gov.uk/ukpga/1984/27/section/15/2025-01-01)
+- [Automated Vehicles Act 2024 · section 93 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2024/10/section/93/2025-01-01)
+- [Automated Vehicles Act 2024 · section 99 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2024/10/section/99/2025-01-01)
 
 ## LX-MAINT-01
 
@@ -345,9 +345,9 @@ Statute Law (Repeals) Act 2013 Sch 2 expressly preserves the Royal Philanthropic
 
 Use one substantive saved status and one surviving order as controls. Require evidence from the affected institutions and record non-response. Publish only material compatible with confidence and data-protection duties. The revised evidence now identifies both types of surviving effect and retains consultation and redaction safeguards.
 
-- [Statute Law (Repeals) Act 2013 · schedule / 2 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2013/2/schedule/2/2025-01-01)
-- [Statute Law (Repeals) Act 2013 · section / 2 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2013/2/section/2/2025-01-01)
-- [Interpretation Act 1978 · section / 16 / 2025-01-01](https://www.legislation.gov.uk/ukpga/1978/30/section/16/2025-01-01)
+- [Statute Law (Repeals) Act 2013 · schedule 2 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2013/2/schedule/2/2025-01-01)
+- [Statute Law (Repeals) Act 2013 · section 2 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2013/2/section/2/2025-01-01)
+- [Interpretation Act 1978 · section 16 · 1 January 2025](https://www.legislation.gov.uk/ukpga/1978/30/section/16/2025-01-01)
 
 ## LX-MAINT-02
 
@@ -358,8 +358,8 @@ The Commons Library’s 11 November 2024 briefing, Appendix 2, describes the Tab
 Position the pilot as a supplement to existing documents, ideally as extra fields or worked cases in them. Evaluate detection of a seeded change against those existing documents, not against no information. Explicitly flag the applicable procedural route. The revision now explicitly places the proposed worked cases alongside the Table of Origins and section 1 memorandum.
 
 - [House of Commons Library · Consolidation Bills](https://researchbriefings.files.parliament.uk/documents/SN07156/SN07156.pdf)
-- [Consolidation of Enactments (Procedure) Act 1949](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/33/section/1/2025-01-01)
-- [Legislation (Wales) Act 2019 · section / 2 / 2025-01-01](https://www.legislation.gov.uk/anaw/2019/4/section/2/2025-01-01)
+- [Consolidation of Enactments (Procedure) Act 1949 · section 1 · 1 January 2025](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/33/section/1/2025-01-01)
+- [Legislation (Wales) Act 2019 · section 2 · 1 January 2025](https://www.legislation.gov.uk/anaw/2019/4/section/2/2025-01-01)
 
 ## REP-01
 
@@ -370,13 +370,13 @@ The Twentieth Report draft schedule lists s 28 without territorial qualification
 The narrowed and expressly saved conditional candidate survives. Do not infer that the original Commission draft would by itself have extinguished Scottish compensation rights. Test a pre-commencement entitlement with a later assessment. Offer territorial annotations first, as the split-extent repeal adds search complexity and the navigational benefit remains unmeasured.
 
 - [Statute Law Repeals · Twentieth Report, Cm 9059](https://assets.publishing.service.gov.uk/media/5a81913a40f0b6230269801b/49556_Cm_9059_Law_Commission_Accessible_WEB.pdf)
-- [Criminal Appeal Act 1995 · section / 28 / 2025-01-01](https://www.legislation.gov.uk/ukpga/1995/35/section/28/2025-01-01)
-- [Criminal Appeal Act 1995 · section / 33 / 2025-01-01](https://www.legislation.gov.uk/ukpga/1995/35/section/33/2025-01-01)
-- [Criminal Justice Act 1988 · section / 133 / 2025-01-01](https://www.legislation.gov.uk/ukpga/1988/33/section/133/2025-01-01)
-- [Criminal Justice and Immigration Act 2008 · section / 61 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2008/4/section/61/2025-01-01)
-- [Criminal Justice and Immigration Act 2008 · schedule / 27 / paragraph / 22 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2008/4/schedule/27/paragraph/22/2025-01-01)
-- [The Criminal Justice and Immigration Act 2008 (Commencement No. 4 and Saving Provision) Order 2008 · made](https://www.legislation.gov.uk/uksi/2008/2993/made)
-- [Criminal Justice and Licensing (Scotland) Act 2010 · section / 113 / 2025-01-01](https://www.legislation.gov.uk/asp/2010/13/section/113/2025-01-01)
+- [Criminal Appeal Act 1995 · section 28 · 1 January 2025](https://www.legislation.gov.uk/ukpga/1995/35/section/28/2025-01-01)
+- [Criminal Appeal Act 1995 · section 33 · 1 January 2025](https://www.legislation.gov.uk/ukpga/1995/35/section/33/2025-01-01)
+- [Criminal Justice Act 1988 · section 133 · 1 January 2025](https://www.legislation.gov.uk/ukpga/1988/33/section/133/2025-01-01)
+- [Criminal Justice and Immigration Act 2008 · section 61 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2008/4/section/61/2025-01-01)
+- [Criminal Justice and Immigration Act 2008 · schedule 27 paragraph 22 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2008/4/schedule/27/paragraph/22/2025-01-01)
+- [The Criminal Justice and Immigration Act 2008 (Commencement No. 4 and Saving Provision) Order 2008 · as made](https://www.legislation.gov.uk/uksi/2008/2993/made)
+- [Criminal Justice and Licensing (Scotland) Act 2010 · section 113 · 1 January 2025](https://www.legislation.gov.uk/asp/2010/13/section/113/2025-01-01)
 
 ## INF-01
 
@@ -386,8 +386,8 @@ Regulation 5 lacks FOIA s 8’s writing condition. The Home Office notice makes 
 
 Retain staff-side item-by-item pilot, private responses and original receipt. Count directions of actual correction separately in evaluation.
 
-- [Freedom of Information Act 2000 · section / 8 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2000/36/section/8/2025-01-01)
-- [The Environmental Information Regulations 2004 · regulation / 5 / 2025-01-01](https://www.legislation.gov.uk/uksi/2004/3391/regulation/5/2025-01-01)
+- [Freedom of Information Act 2000 · section 8 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2000/36/section/8/2025-01-01)
+- [The Environmental Information Regulations 2004 · regulation 5 · 1 January 2025](https://www.legislation.gov.uk/uksi/2004/3391/regulation/5/2025-01-01)
 - [Home Office | ICO](https://ico.org.uk/action-weve-taken/decision-notices/2024/07/ic-277736-j5z7/)
 - [Cabinet Office | ICO](https://ico.org.uk/action-weve-taken/decision-notices/2024/01/ic-176096-y7h5/)
 
@@ -399,8 +399,8 @@ Regulation 11(4) contains both promptness and an outer ceiling. Scottish reg 16(
 
 Retain a dated, jurisdiction-specific notice. The proposal is a test of understanding; cases of delay do not prove drafting caused delay.
 
-- [The Environmental Information Regulations 2004 · regulation / 11 / 2025-01-01](https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01)
-- [The Environmental Information (Scotland) Regulations 2004 · regulation / 16 / 2025-01-01](https://www.legislation.gov.uk/ssi/2004/520/regulation/16/2025-01-01)
+- [The Environmental Information Regulations 2004 · regulation 11 · 1 January 2025](https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01)
+- [The Environmental Information (Scotland) Regulations 2004 · regulation 16 · 1 January 2025](https://www.legislation.gov.uk/ssi/2004/520/regulation/16/2025-01-01)
 - [Cheshire West and Chester Council | ICO](https://ico.org.uk/action-weve-taken/decision-notices/2022/08/ic-111462-p2k5/)
 
 ## INF-03
@@ -421,8 +421,8 @@ SI 2024/342, reg 3 new para 4A(2)(b),(c) refers to para 4(2)(a)–(f). Paragraph
 
 Revised to identify the separate and combined tests. Keep retrospective sampling of legally specified decisions and record any access bias caused by sampling only recorded cases.
 
-- [The Data Protection Act 2018 (Amendment of Schedule 2 Exemptions) Regulations 2024 · made](https://www.legislation.gov.uk/uksi/2024/342/made)
-- [Data Protection Act 2018 · schedule / 2 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2018/12/schedule/2/2025-01-01)
+- [The Data Protection Act 2018 (Amendment of Schedule 2 Exemptions) Regulations 2024 · as made](https://www.legislation.gov.uk/uksi/2024/342/made)
+- [Data Protection Act 2018 · schedule 2 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2018/12/schedule/2/2025-01-01)
 
 ## DAT-02
 
@@ -432,8 +432,8 @@ The explicit deemed commencement in DUAA 2025 s 78(5) reaches 1 January 2024 and
 
 Retain clearly distinguished legally effective and contemporary-evidence views. Do not assert how the 2025 Act affects proceedings beyond its actual terms.
 
-- [Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (United Kingdom General Data Protection Regulation) (Text with EEA relevance) · article / 15 / 2025-01-01](https://www.legislation.gov.uk/eur/2016/679/article/15/2025-01-01)
-- [Data (Use and Access) Act 2025 · section / 78 / enacted](https://www.legislation.gov.uk/ukpga/2025/18/section/78/enacted)
+- [Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (United Kingdom General Data Protection Regulation)(Text with EEA relevance) · article 15 · 1 January 2025](https://www.legislation.gov.uk/eur/2016/679/article/15/2025-01-01)
+- [Data (Use and Access) Act 2025 · section 78 · as enacted](https://www.legislation.gov.uk/ukpga/2025/18/section/78/enacted)
 
 ## CON-01
 
@@ -443,8 +443,8 @@ CRA s 22(7) is conditional on nonconformity of goods supplied in response. Secti
 
 Retain pilot with conditional language and separate assessment of facts. Changes to the draft waiting-period boundary recorded under DR-CON-01.
 
-- [Consumer Rights Act 2015 · section / 22 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01)
-- [Consumer Rights Act 2015 · section / 23 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2015/15/section/23/2025-01-01)
+- [Consumer Rights Act 2015 · section 22 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01)
+- [Consumer Rights Act 2015 · section 23 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2015/15/section/23/2025-01-01)
 
 ## CON-02
 
@@ -454,8 +454,8 @@ CCR reg 28(1)(b) is an exclusion from Part 3 for specified goods. CRA s 19(3) re
 
 Retain separate, nonexclusive entry questions and human escalation. Product type and method of payment alone cannot establish rights.
 
-- [The Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013 · regulation / 28 / 2025-01-01](https://www.legislation.gov.uk/uksi/2013/3134/regulation/28/2025-01-01)
-- [Consumer Rights Act 2015 · section / 19 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2015/15/section/19/2025-01-01)
+- [The Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013 · regulation 28 · 1 January 2025](https://www.legislation.gov.uk/uksi/2013/3134/regulation/28/2025-01-01)
+- [Consumer Rights Act 2015 · section 19 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2015/15/section/19/2025-01-01)
 
 ## CO-01
 
@@ -465,9 +465,9 @@ SI 2024/1303 regs 2(2), 3(1)–(3), 9 tie the purpose of the assumed prior facts
 
 Retain with an explicit financial year and relief, independently checked the illustration; do not output audit exemption from a size result alone.
 
-- [Companies Act 2006 · section / 382 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2006/46/section/382/2025-01-01)
-- [Companies Act 2006 · section / 478 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2006/46/section/478/2025-01-01)
-- [The Companies (Accounts and Reports) (Amendment and Transitional Provision) Regulations 2024 · made](https://www.legislation.gov.uk/uksi/2024/1303/made)
+- [Companies Act 2006 · section 382 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2006/46/section/382/2025-01-01)
+- [Companies Act 2006 · section 478 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2006/46/section/478/2025-01-01)
+- [The Companies (Accounts and Reports) (Amendment and Transitional Provision) Regulations 2024 · as made](https://www.legislation.gov.uk/uksi/2024/1303/made)
 
 ## FIN-01
 
@@ -477,7 +477,7 @@ FSMA s 19 distinguishes authorised and exempt persons. The two named FCA warning
 
 Retain only as a behavioural trial which measures correct contact verification and can stop on false confidence.
 
-- [Financial Services and Markets Act 2000 · section / 19 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2000/8/section/19/2025-01-01)
+- [Financial Services and Markets Act 2000 · section 19 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2000/8/section/19/2025-01-01)
 - [Financial Compliance Agency (clone of an FCA authorised firm) | FCA](https://www.fca.org.uk/news/warnings/financial-compliance-agency-clone-fca-authorised-firm)
 - [www.fcmlimited.com (clone of FCA authorised firm) | FCA](https://www.fca.org.uk/news/warnings/wwwfcmlimitedcom-clone-fca-authorised-firm)
 
@@ -489,8 +489,8 @@ CCA s 75(3)(b) applies the limit to the cash price for the single item. Sections
 
 Retain item-level and party-level fields, no automatic adverse answer on country or deposit and specialist route where the connection is contested.
 
-- [Consumer Credit Act 1974 · section / 75 / 2025-01-01](https://www.legislation.gov.uk/ukpga/1974/39/section/75/2025-01-01)
-- [Consumer Credit Act 1974 · section / 12 / 2025-01-01](https://www.legislation.gov.uk/ukpga/1974/39/section/12/2025-01-01)
+- [Consumer Credit Act 1974 · section 75 · 1 January 2025](https://www.legislation.gov.uk/ukpga/1974/39/section/75/2025-01-01)
+- [Consumer Credit Act 1974 · section 12 · 1 January 2025](https://www.legislation.gov.uk/ukpga/1974/39/section/12/2025-01-01)
 - [Office of Fair Trading v Lloyds TSB Bank plc · House of Lords judgment](https://publications.parliament.uk/pa/ld200607/ldjudgmt/jd071031/lloyds-1.htm)
 
 ## DR-INF-01
@@ -501,8 +501,8 @@ The original reg 11(1) uses appearances while (2) uses belief; (4) requires acti
 
 Revised to preserve the original first-stage threshold. The receipt event, promptness and required corrective notice survive. Full enactment still requires clearance of external cross-references.
 
-- [The Environmental Information Regulations 2004 · regulation / 11 / 2025-01-01](https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01)
-- [The Environmental Information Regulations 2004 · regulation / 18 / 2025-01-01](https://www.legislation.gov.uk/uksi/2004/3391/regulation/18/2025-01-01)
+- [The Environmental Information Regulations 2004 · regulation 11 · 1 January 2025](https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01)
+- [The Environmental Information Regulations 2004 · regulation 18 · 1 January 2025](https://www.legislation.gov.uk/uksi/2004/3391/regulation/18/2025-01-01)
 
 ## DR-CON-01
 
@@ -512,8 +512,8 @@ CRA s 22(8) defines when the period begins and ends separately. The end may neve
 
 Revised to reinstate the begin/end structure and test an open waiting period. Reran eight test methods covering the two drafts, including 28,365 completed repair and 6,144 EIR combinations. Outside the single completed repair examples, retain a legal review before enactment.
 
-- [Consumer Rights Act 2015 · section / 22 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01)
-- [Consumer Rights Act 2015 · section / 23 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2015/15/section/23/2025-01-01)
+- [Consumer Rights Act 2015 · section 22 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01)
+- [Consumer Rights Act 2015 · section 23 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2015/15/section/23/2025-01-01)
 
 ## INF-04
 
@@ -523,7 +523,7 @@ FOIA s 50(2)(a) qualifies the duty to decide in the absence of exhaustion of a c
 
 Retain the reminder and access audit. The suggested statutory option is conditional on showing that actual refusal solely for non-exhaustion after 40 days denies access. Preserve discretion to accept earlier complaints and assess the EIR application separately.
 
-- [Freedom of Information Act 2000 · section / 50 / 2025-01-01](https://www.legislation.gov.uk/ukpga/2000/36/section/50/2025-01-01)
-- [Independent Freedom of Information Commission Report.pdf](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/504139/Independent_Freedom_of_Information_Commission_Report.pdf)
+- [Freedom of Information Act 2000 · section 50 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2000/36/section/50/2025-01-01)
+- [Independent Commission on Freedom of Information · Report](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/504139/Independent_Freedom_of_Information_Commission_Report.pdf)
 - [Freedom of Information statistics: annual 2023 bulletin - GOV.UK](https://www.gov.uk/government/statistics/freedom-of-information-statistics-annual-2023/freedom-of-information-statistics-annual-2023-bulletin)
 - [ICO decision IC-296282-R4L3 · outstanding internal review](https://ico.org.uk/media2/migrated/decision-notices/4031590/ic-296282-r4l3.pdf)

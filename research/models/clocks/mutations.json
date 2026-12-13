@@ -1,0 +1,62 @@
+[
+  {
+    "change": "Allow exactly 4.30 pm as same-day service",
+    "claim": "Service.restatement",
+    "old": "sec ≥ 59400",
+    "new": "sec > 59400",
+    "term": "draft every id .electronic 0 59400 0",
+    "args": "allOpen .electronic 0 59400 0",
+    "before": "1",
+    "after": "0"
+  },
+  {
+    "change": "Count two business days for post and document exchange",
+    "claim": "Service.restatement",
+    "old": "m = .exchange then roll (d + 2)",
+    "new": "m = .exchange then roll (roll (d + 1) + 1)",
+    "term": "draft (exceptDate 1) (skipDate 1) .post 0 0 0",
+    "args": "(validSkip 1) .post 0 0 0",
+    "before": "2",
+    "after": "3"
+  },
+  {
+    "change": "Discard the separate fax transmission date",
+    "claim": "Service.restatement",
+    "old": "let base := if m = .fax then sent else d",
+    "new": "let base := if m = .fax ∧ sent = d then sent else d",
+    "term": "draft every id .fax 3 59400 2",
+    "args": "allOpen .fax 3 59400 2",
+    "before": "3",
+    "after": "4"
+  },
+  {
+    "change": "Use the running total through the action date",
+    "claim": "Review.restatement",
+    "old": "decide (intervening days t a < 40)",
+    "new": "decide (tally days (a + 1) - tally days (t + 1) ≤ 40)",
+    "term": "draft (exceptDate 41) 0 41",
+    "args": "(validSkip 41) 0 41",
+    "before": "false",
+    "after": "true"
+  },
+  {
+    "change": "Count the trigger as day one",
+    "claim": "Review.ordinalCut",
+    "old": "tally days a - tally days (t + 1)",
+    "new": "tally days a - tally days t",
+    "term": "intervening every 0 40",
+    "args": "allOpen 0 40 39",
+    "before": "39",
+    "after": "40"
+  },
+  {
+    "change": "Reject an action on the fortieth working date",
+    "claim": "Review.restatement",
+    "old": "decide (a ≤ ordinal roll t 40)",
+    "new": "decide (a < ordinal roll t 40)",
+    "term": "source id 0 40",
+    "args": "allOpen 0 40",
+    "before": "true",
+    "after": "false"
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:15:45+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/12/section/2/enacted"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/12/section/2/enacted",
+    "file": "1.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:15:45+00:00",
+    "sha256": "7db262bfd5a3f3cb47340eb12041fe1779754359a6c557ab8227d0f32fb03bc1",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/12/section/2/enacted"
+  },
+  "10.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:16:38+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1/chapter/4"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1/chapter/4",
+    "file": "10.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:16:38+00:00",
+    "sha256": "63eb594dd3723d12f0a8b4fe7fea0596f546f6dcce37318bec0b6c2aad7d842c",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1/chapter/4"
+  },
+  "11.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:16:44+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1/chapter/6"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1/chapter/6",
+    "file": "11.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:16:44+00:00",
+    "sha256": "5cf00d4fd4e11820aba0c8099f7e0451ca2922f5b76bac4f7e62222598c6d051",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1/chapter/6"
+  },
+  "12.html": {
+    "chain": [
+      {
+        "http": 301,
+        "observed": "2026-12-13T07:16:49+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2018/12/"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:16:54+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2018/12"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2018/12",
+    "file": "12.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:16:54+00:00",
+    "sha256": "b77140f83c73529531e9fc6477af859671836fa945e847745bcbfd712a6c9c16",
+    "url": "https://www.legislation.gov.uk/ukpga/2018/12/"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T07:15:50+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/2"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/2",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T07:15:50+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/2"
+  },
+  "3.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:15:56+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/II"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/II",
+    "file": "3.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:15:56+00:00",
+    "sha256": "580d2fccd2d00eba9152c62fc51bc4a22c4e5fbcb4d0a78abb6ea0dddeac50ff",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/II"
+  },
+  "4.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:16:03+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/7"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2016/25/part/7",
+    "file": "4.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:16:03+00:00",
+    "sha256": "1cc741809529b576c52743db744f56650b97290ada91d327be1637b246672891",
+    "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/7"
+  },
+  "5.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:16:09+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/9/chapter/1"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2016/25/part/9/chapter/1",
+    "file": "5.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:16:09+00:00",
+    "sha256": "ed693d4fb8c4206538044cfe60e47fb1a89ca53d1c4c65d168c65bc7b398d2dd",
+    "url": "https://www.legislation.gov.uk/ukpga/2016/25/part/9/chapter/1"
+  },
+  "6.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:16:14+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1992/7/section/9"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1992/7/section/9",
+    "file": "6.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:16:14+00:00",
+    "sha256": "b5249f1e5f7181c98f35e0c17c48badcf3eb12d561cc55f6a75bb1e6bd6a69de",
+    "url": "https://www.legislation.gov.uk/ukpga/1992/7/section/9"
+  },
+  "7.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:16:20+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1",
+    "file": "7.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:16:20+00:00",
+    "sha256": "7f064fbd9248d90e4277f2635dec2f248282e552693bbf45ffcb1b86b7dc0553",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1"
+  },
+  "8.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:16:26+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1/chapter/1"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1/chapter/1",
+    "file": "8.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:16:26+00:00",
+    "sha256": "61cff8d361022448887246b82efe726e2393d81a72d3934c7c662bd5edfa23d6",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1/chapter/1"
+  },
+  "9.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:16:32+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1/chapter/3"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1/chapter/3",
+    "file": "9.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:16:32+00:00",
+    "sha256": "550039b657e80024d93b13f885e8a4d94e1ae951b496c65e43980ca97f4fd057",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/41/schedule/7/part/A1/chapter/3"
+  }
+}

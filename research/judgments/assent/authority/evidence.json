@@ -1,0 +1,109 @@
+{
+  "checked": "2026-12-13",
+  "scope": "Editorial reading of selected judicial reasons from proceedings in England and Wales. The examples concern attribution and precedent. No human legal review or complete search of subsequent treatment.",
+  "method": "Checked the four later Supreme Court judgments in the local table with target 2025-10 and read beyond each neutral citation. Searched public judgments for Rukhadze and Recovery Partners with causation, Lord Briggs, Lady Rose, allowance and account of profits. Selected two further High Court examples. Searched for majority ratio, concurrence, obiter and multiple grounds, then checked the cited judicial passages. Access and indexing vary.",
+  "local": [
+    "../headings/register.json",
+    "../attribution/passages.tsv",
+    "../../chronology/uses.tsv",
+    "../issues/positions.json",
+    "../second/reading.json"
+  ],
+  "sources": [
+    {
+      "title": "Johnson v Unisys Ltd [2001] UKHL 13",
+      "url": "https://publications.parliament.uk/pa/ld200001/ldjudgmt/jd010322/johnso-1.htm",
+      "pins": ["1–2", "15–16"],
+      "proposition": "Lord Bingham joined two speeches. Lord Nicholls gave his own reasons for dismissal. In a separate opinion Lord Steyn examined the precise scope of general concurrence in Addis, drawing on Lord Reid in Broome v Cassell at page 1087.",
+      "limit": "Lord Steyn describes himself as the dissenter in Dunnachie at [10]. His reading of Addis is his own."
+    },
+    {
+      "title": "Johnson v Unisys Ltd [2001] UKHL 13",
+      "url": "https://publications.parliament.uk/pa/ld200001/ldjudgmt/jd010322/johnso-3.htm",
+      "pins": ["54–58", "67–68"],
+      "proposition": "Lord Hoffmann commented on compensation for distress although the cap already applied. Lord Millett expressed full agreement with his speech.",
+      "limit": "Attributing the comment to both joiners requires an inference. The central question concerned a parallel remedy at common law."
+    },
+    {
+      "title": "Dunnachie v Kingston-upon-Hull City Council [2004] UKHL 36",
+      "url": "https://publications.parliament.uk/pa/ld200304/ldjudgmt/jd040715/dunn-1.htm",
+      "pins": ["1", "5", "8–13"],
+      "proposition": "Lord Steyn held the Johnson observation obiter even allowing for inferred agreement. He considered what had been argued and how Lord Hoffmann introduced the comment. At [8] he records different Court of Appeal majorities on the two issues.",
+      "limit": "The account of the Court of Appeal is Lord Steyn’s. His recollection about other judges at [10] cannot be substituted for their published reasons."
+    },
+    {
+      "title": "Unger v Ul-Hasan [2023] UKSC 22",
+      "url": "https://supremecourt.uk/uploads/uksc_2021_0159_judgment_f4870aba65.pdf#page=17",
+      "pins": ["48–53"],
+      "proposition": "Lord Stephens identified two grounds on which all three judges in Sugden relied. One concerned the terms of the maintenance order, the other the statutory power to make it.",
+      "limit": "This depends on actual reliance. It supplies no presumption that every hypothetical or alternative argument is a ground of decision."
+    },
+    {
+      "title": "Bilta (UK) Ltd v Nazir (No 2) [2015] UKSC 23",
+      "url": "https://supremecourt.uk/uploads/uksc_2013_0206_judgment_afd95e020f.pdf#page=10",
+      "pins": ["24–30", "50", "79–81", "153–155"],
+      "proposition": "Lord Sumption inferred agreement from Lord Walker’s discussion of attribution in Stone & Rolls. Lord Neuberger rejected that inference and considered Lord Phillips’s view on direct responsibility obiter. Lords Toulson and Hodge found no majority ratio beyond the result on the facts.",
+      "limit": "The last view belongs to the two judges who expressed it. Lord Neuberger accepted two of Lord Sumption’s three propositions, with qualifications."
+    },
+    {
+      "title": "Singularis Holdings Ltd v Daiwa Capital Markets Europe Ltd [2019] UKSC 50",
+      "url": "https://supremecourt.uk/uploads/uksc_2018_0039_judgment_1769ebe74a.pdf#page=12",
+      "pins": ["29–35"],
+      "proposition": "Lady Hale, with the other four justices, traced the readings of Stone & Rolls in Bilta and rejected automatic attribution irrespective of context and purpose.",
+      "limit": "The two points recounted at [31] correspond to Lord Sumption’s second and third points in Bilta [80]."
+    },
+    {
+      "title": "Rukhadze v Recovery Partners GP Ltd [2025] UKSC 10",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0062",
+      "pins": ["heading before 1", "2", "6", "36–41", "47–48", "57", "302–307"],
+      "proposition": "Lord Briggs preferred enforcement of an existing duty and said the appellants would fail even on the other analysis. Lady Rose agreed on dismissal and set aside the choice between explanations.",
+      "limit": "Permission to challenge the 25 per cent allowance had been refused. Agreement on dismissal supplies no vote on the other propositions."
+    },
+    {
+      "title": "Stevens v Hotel Portfolio II UK Ltd [2025] UKSC 28",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0142",
+      "pins": ["21", "25–28", "42–44"],
+      "localCitation": {"source": "2025-28", "paragraph": 21},
+      "proposition": "At [28] Lord Briggs expressly attributes the distinct duty to the Rukhadze majority and draws an analogy with a constructive trust.",
+      "limit": "The later question concerns compensation for loss after dissipation. The but-for comparison at [43] concerns that loss."
+    },
+    {
+      "title": "Hopcraft v Close Brothers Ltd and joined appeals [2025] UKSC 33",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0157",
+      "pins": ["68–72"],
+      "localCitation": {"source": "2025-33", "paragraph": 69},
+      "proposition": "At [72] the court points to Rukhadze [40] on fully informed consent to keeping a profit.",
+      "limit": "This does not attribute the application to the proposed profit-sharing bargain to each judge."
+    },
+    {
+      "title": "Mitchell v Al Jaber [2025] UKSC 43",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0075",
+      "pins": ["4", "38", "109–113"],
+      "localCitation": {"source": "2025-43", "paragraph": 38},
+      "proposition": "At [111] the court identifies the duty analysis as the decision of the Rukhadze majority while considering the fiduciary’s responsibility to explain events.",
+      "limit": "The evidential issue concerned loss and supervening events. The reference to profits supports the reasoning by analogy."
+    },
+    {
+      "title": "Saxon Woods Investments Ltd v Costa [2026] UKSC 21",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0149",
+      "pins": ["heading before 1", "54–56"],
+      "localCitation": {"source": "2026-21", "paragraph": 55},
+      "proposition": "Lady Rose joined Lord Briggs’s judgment. He used Rukhadze as an illustration of objective assessment of fiduciary duties.",
+      "limit": "The later byline does not retrospectively change her separate reasons in Rukhadze."
+    },
+    {
+      "title": "Fisher v Dinwoodie [2026] EWHC 370 (Ch)",
+      "url": "https://tanfieldchambers.co.uk/wp-content/uploads/2026/03/Fisher-v-Dinwoodie-account-jt-approved.pdf#page=26",
+      "pins": ["1", "63", "79", "93–97", "101", "111–112"],
+      "proposition": "On appeal from the County Court, Sir Anthony Mann applied the factual connection test from Rukhadze [36]. He upheld the connection and remitted the allowance issue, drawing the allowance principles from the Court of Appeal.",
+      "limit": "Approved judgment hosted by counsel’s chambers. Both parties accepted the test. The introduction at [93] says paragraph 6, while the quotation itself identifies paragraph 36. The latter matches the Supreme Court text."
+    },
+    {
+      "title": "Hipgnosis Music Ltd v Mercuriadis [2026] EWHC 1500 (Ch)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2026/1500",
+      "pins": ["143–144", "291", "298", "332", "335–336", "366"],
+      "proposition": "Adam Johnson J identified four judges behind Rukhadze [36] and separately used Lord Leggatt’s reasoning at [137] about how a director became aware of an opportunity.",
+      "limit": "The judge dismissed the claims. His analysis of the scope of a possible account at [335]–[336] assumes liability expressly declined at [332]."
+    }
+  ]
+}

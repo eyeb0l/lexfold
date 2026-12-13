@@ -1,0 +1,865 @@
+{
+  "coverage": {
+    "acts": 15,
+    "notices": 12,
+    "no_notice_link": [
+      1,
+      7,
+      15
+    ],
+    "posted_after_assent": 12,
+    "posted_in_2026": 8,
+    "observed": "2026-12-13",
+    "dated_edition": "2026-12-01"
+  },
+  "scope": "The final version panels for the 15 Acts in the 2025 Scottish series. Selected comparisons follow the annual survey. A missing link says nothing about changes outside the panel or the legal effect of any provision.",
+  "register": [
+    {
+      "number": 1,
+      "title": "Prisoners (Early Release) (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/1/contents/enacted",
+      "passed": "2024-11-26",
+      "assent": "2025-01-22",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/prisoners-early-release-scotland-bill",
+      "page_sha256": "522834521136fd32812e99c5a0548cdd88c7b1f0ea06cbd144f34578d71bd846",
+      "notice": null,
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/prisoners-early-release-scotland-bill/stage-3/bill-as-passed.pdf",
+        "posted": "2024-11-26"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/1/enacted/data.xml",
+        "sha256": "f485d9013cd44a5c5f57d3b082c5c192adcd63c1f326bd0da3addb6c48d21c44"
+      }
+    },
+    {
+      "number": 2,
+      "title": "Social Security (Amendment) (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/2/contents/enacted",
+      "passed": "2024-12-03",
+      "assent": "2025-01-23",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/social-security-amendment-scotland-bill",
+      "page_sha256": "c3bc7ce6ef492b73124a829147f20f935837b5d6b22204d8d671b1e62cd58fd0",
+      "notice": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/social-security-amendment-scotland-bill/stage-3/printing-changes.pdf",
+        "posted": "2025-07-17",
+        "bill_number": "SP Bill 35B"
+      },
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/social-security-amendment-scotland-bill/stage-3/bill-as-passed.pdf",
+        "posted": "2024-12-03"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/2/enacted/data.xml",
+        "sha256": "866b42de279b85ac477a7f08d18bd82ca23c72cf8f5d7a9eae5819bef3c9c282"
+      }
+    },
+    {
+      "number": 3,
+      "title": "Judicial Factors (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/3/contents/enacted",
+      "passed": "2024-12-10",
+      "assent": "2025-01-27",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/judicial-factors-scotland-bill",
+      "page_sha256": "fcfc0d410606288837c138ba6c278d3255a8480d2c9b7df243090c97469af2ea",
+      "notice": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/judicial-factors-scotland-bill/stage-3/judicial-factors-scotland-bill--printing-changes.pdf",
+        "posted": "2026-03-25",
+        "bill_number": "SP Bill 40B"
+      },
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/judicial-factors-scotland-bill/stage-3/bill-as-passed.pdf",
+        "posted": "2024-12-10"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/3/enacted/data.xml",
+        "sha256": "495d009c996f69920a9757b76c592608982c3314e886601a0f66040bebe73ecf"
+      }
+    },
+    {
+      "number": 4,
+      "title": "Scottish Elections (Representation and Reform) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/4/enacted",
+      "passed": "2024-12-17",
+      "assent": "2025-01-29",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/scottish-elections-representation-and-reform-bill",
+      "page_sha256": "91da656371be46cdfb8d485586f5a550f70fc0f0ecb2e0675e0d3d9ee982148c",
+      "notice": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/stage-3/spbill42bpcs062024.pdf",
+        "posted": "2026-06-24",
+        "bill_number": "SP Bill 42B"
+      },
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/stage-3/bill-as-passed.pdf",
+        "posted": "2024-12-17"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/4/enacted/data.xml",
+        "sha256": "7da7c1bc95a902f2fe6606c25b832c2c6441ff510b414527be5c15874db7adb9"
+      }
+    },
+    {
+      "number": 5,
+      "title": "Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/5/contents/enacted",
+      "passed": "2025-01-15",
+      "assent": "2025-03-04",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/police-ethics-conduct-and-scrutiny-scotland-bill",
+      "page_sha256": "7239f58e249b44ed8ed5c4bcff65e53a6332d37f05881c0b4b5feb91400a8b4e",
+      "notice": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/police-ethics-conduct-and-scrutiny-scotland-bill/stage-3/spbill29bpcs062025.pdf",
+        "posted": "2025-07-10",
+        "bill_number": "SP Bill 29B"
+      },
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/police-ethics-conduct-and-scrutiny-scotland-bill/stage-3/bill-as-passed.pdf",
+        "posted": "2025-01-15"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/5/enacted/data.xml",
+        "sha256": "b0b5e4d833c54fa7989bdcfca2e756ee3399154bf14207d3b22a51a9542ae2e2"
+      }
+    },
+    {
+      "number": 6,
+      "title": "Welfare of Dogs (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/6/enacted",
+      "passed": "2025-01-23",
+      "assent": "2025-03-19",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/welfare-of-dogs-scotland-bill",
+      "page_sha256": "3dc887983cb6a4c3ee104efc52bc406990e71b996a5099cc095bc35f7cb5f1ad",
+      "notice": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/welfare-of-dogs-scotland-bill/stage-3/spbill32bpcs062025.pdf",
+        "posted": "2025-09-19",
+        "bill_number": "SP Bill 32B"
+      },
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/welfare-of-dogs-scotland-bill/stage-3/bill-as-passed.pdf",
+        "posted": "2025-01-24"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/6/enacted/data.xml",
+        "sha256": "d5b5814b733d68c903f98d941fda4c02f7976c86fab9181c0788db81703e999e"
+      }
+    },
+    {
+      "number": 7,
+      "title": "Budget (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/7/contents/enacted",
+      "passed": "2025-02-25",
+      "assent": "2025-03-28",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/budget-scotland-no4-bill-session-6",
+      "page_sha256": "fb951407466e216a443050dd9dafaec16249e49ef6e3b124bc3b5915fa99c848",
+      "notice": null,
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/budget-scotland-no4-bill/stage-3/bill-as-passed.pdf",
+        "posted": "2025-02-25"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/7/enacted/data.xml",
+        "sha256": "5a2e6be76a1357834469b1d2a113149e74cf1ea22cf9825d928f91cd58b69610"
+      }
+    },
+    {
+      "number": 8,
+      "title": "Regulation of Legal Services (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/8/contents/enacted",
+      "passed": "2025-05-20",
+      "assent": "2025-06-27",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/regulation-of-legal-services-scotland-bill",
+      "page_sha256": "03280d391b69d3a9e3305660ddace4f421d744ada395f48093a0e715c64bfa01",
+      "notice": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/regulation-of-legal-services-scotland-bill/stage-3/spbill25bpcs062025.pdf",
+        "posted": "2026-07-30",
+        "bill_number": "SP Bill 25B"
+      },
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/regulation-of-legal-services-scotland-bill/stage-3/spbill25bs062025.pdf",
+        "posted": "2025-05-20"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/8/enacted/data.xml",
+        "sha256": "a4bc9df71d8fb866e365f060d33c024ed03904aaff97c4b58035e7c53e385e7b"
+      }
+    },
+    {
+      "number": 9,
+      "title": "Care Reform (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/9/enacted",
+      "passed": "2025-06-10",
+      "assent": "2025-07-22",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/care-reform-scotland-bill",
+      "page_sha256": "5fd5838628392e0185c7521aa9a74210feb2625ec50544a4f20ad838c1ef654d",
+      "notice": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/national-care-service-scotland-bill/stage-3/care-reform--printing-changes.pdf",
+        "posted": "2025-07-31",
+        "bill_number": "SP Bill 17B"
+      },
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/national-care-service-scotland-bill/stage-3/spbill17bs062025.pdf",
+        "posted": "2025-06-10"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/9/enacted/data.xml",
+        "sha256": "75695119db47af981ecc1bfa0051cfde378e7d3520e7e110f4a543ee9511912b"
+      }
+    },
+    {
+      "number": 10,
+      "title": "Scottish Languages Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/10/contents/enacted",
+      "passed": "2025-06-17",
+      "assent": "2025-07-31",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/scottish-languages-bill",
+      "page_sha256": "565f8c8217d302abbab87ea3545bc968ad6b739419296b78ff525fcb7cd2adb6",
+      "notice": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-languages-bill/stage-3/spbill39bpcs062025.pdf",
+        "posted": "2026-03-02",
+        "bill_number": "SP Bill 39B"
+      },
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-languages-bill/stage-3/spbill39bs062025.pdf",
+        "posted": "2025-06-17"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/10/enacted/data.xml",
+        "sha256": "fbb8d2d81036d25094fe5c435efdfa2fcf2ee0c4aa91a1e4ff0a9bd486ff4a35"
+      }
+    },
+    {
+      "number": 11,
+      "title": "Education (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/11/contents/enacted",
+      "passed": "2025-06-25",
+      "assent": "2025-08-06",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/education-scotland-bill",
+      "page_sha256": "87383f67a9e4283d599363209eb1cc218e5533ecb90c4f6f8071aa8b372a5e58",
+      "notice": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/education-scotland-bill/stage-3/education-scotland-bill--printing-points.pdf",
+        "posted": "2026-05-12",
+        "bill_number": "SP Bill 49B"
+      },
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/education-scotland-bill/stage-3/spbill49bs062025.pdf",
+        "posted": "2025-06-25"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/11/enacted/data.xml",
+        "sha256": "3fc1432e0b9d3e9d071cb82d52199b560a65a071b14cf652664beb506a9c8882"
+      }
+    },
+    {
+      "number": 12,
+      "title": "Victims, Witnesses, and Justice Reform (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/12/enacted",
+      "passed": "2025-09-17",
+      "assent": "2025-10-30",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/victims-witnesses-and-justice-reform-scotland-bill",
+      "page_sha256": "983ded1ef5e39d2e147d3054450055fa92014534eec18a9bd5433cf8095932b9",
+      "notice": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/victims-witnesses-and-justice-reform-scotland-bill/stage-3/victims-witnesses-and-justice-reform-scotland-bill-printing-point-document.pdf",
+        "posted": "2026-03-25",
+        "bill_number": "SP Bill 26B"
+      },
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/victims-witnesses-and-justice-reform-scotland-bill/stage-3/spbill26bs062025.pdf",
+        "posted": "2025-09-17"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/12/enacted/data.xml",
+        "sha256": "a6f02e8c2cf8a18c292436059801ca9313c9f8c5624c59db8b56e36bd7506d98"
+      }
+    },
+    {
+      "number": 13,
+      "title": "Housing (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/13/contents/enacted",
+      "passed": "2025-09-30",
+      "assent": "2025-11-06",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/housing-scotland-bill-session-6",
+      "page_sha256": "48aa63c42e73067902b5969a0d74cd82cf28c5a30075ed679206b8b32dd36277",
+      "notice": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/housing-scotland-bill/stage-3/spbill45bpcs062025.pdf",
+        "posted": "2026-06-01",
+        "bill_number": "SP Bill 45B"
+      },
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/housing-scotland-bill/stage-3/spbill45bs062025.pdf",
+        "posted": "2025-09-30"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/13/enacted/data.xml",
+        "sha256": "05daa2921ebf29735032ec3bc49291b050c2f1e3ff8aef187ed78d4fbf7e8b5b"
+      }
+    },
+    {
+      "number": 14,
+      "title": "Criminal Justice Modernisation and Abusive Domestic Behaviour Reviews (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/14/contents/enacted",
+      "passed": "2025-10-07",
+      "assent": "2025-11-19",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/criminal-justice-modernisation-and-abusive-domestic-behaviour-reviews-scotland-bill",
+      "page_sha256": "28038ea4c05c2965f6f3edc9271cb099c36f9d0fc763d8205877a060ce4040f5",
+      "notice": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/criminal-justice-modernisation-and-abusive-domestic-behaviour-reviews-scotland-bill/stage-3/spbill52bpcs062025.pdf",
+        "posted": "2026-05-26",
+        "bill_number": "SP Bill 52B"
+      },
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/criminal-justice-modernisation-and-abusive-domestic-behaviour-reviews-scotland-bill/stage-3/spbill52bs062025.pdf",
+        "posted": "2025-10-07"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/14/enacted/data.xml",
+        "sha256": "765505fe96d1ba290ee44dede2328d77b0cf6f57c13eb8d24e2612a1baaf7e63"
+      }
+    },
+    {
+      "number": 15,
+      "title": "Land Reform (Scotland) Act 2025",
+      "act": "https://www.legislation.gov.uk/asp/2025/15/enacted",
+      "passed": "2025-11-05",
+      "assent": "2025-12-16",
+      "bill_page": "https://www.parliament.scot/bills-and-laws/bills/s6/land-reform-scotland-bill",
+      "page_sha256": "1bd3c5947e7c0b04ecef0fd0336e4d7cb18b0692f781492c1db5cc37742e9d6c",
+      "notice": null,
+      "bill": {
+        "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/land-reform-scotland-bill/stage-3/spbill44bs062025corrected.pdf",
+        "posted": "2025-12-01"
+      },
+      "xml": {
+        "url": "https://www.legislation.gov.uk/asp/2025/15/enacted/data.xml",
+        "sha256": "bf707e597d01ecae9b3b4fa6863fe46c68dfc230e245abead69abaef74563460"
+      }
+    }
+  ],
+  "additional_sources": [
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/social-security-amendment-scotland-bill/stage-3/bill-as-passed.pdf",
+      "sha256": "1fbe53e0d843bdf2f2324e065077612c09ce2638d2e862d44079074336a0bfb7",
+      "pages": 58,
+      "pages_to_check": [
+        9,
+        10,
+        13
+      ]
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asp/2025/2/pdfs/asp_20250002_en.pdf",
+      "sha256": "074d946403a15420a310bf7e45331b76089e281813a361b898fda6ff470b0572",
+      "pages": 59,
+      "pages_to_check": [
+        11,
+        12,
+        15
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/victims-witnesses-and-justice-reform-scotland-bill/stage-3/spbill26bs062025.pdf",
+      "sha256": "f350fa66da2d6b43de61fd4c82fd817fd2900fcb9fca99dacfa47935b493ff68",
+      "pages": 128,
+      "pages_to_check": [
+        54,
+        78
+      ]
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asp/2025/12/pdfs/asp_20250012_en.pdf",
+      "sha256": "939868b49ab05f31cb7102ce99cd62d73156b70cf8bc63b22e97627b25925117",
+      "pages": 129,
+      "pages_to_check": [
+        56,
+        57,
+        80
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/social-security-amendment-scotland-bill/stage-3/printing-changes.pdf",
+      "sha256": "1e50c095006787d6d96bef7fa4c98f7b66bf78a3454bb981b5650d4a1c255c0d",
+      "pages": 2,
+      "pages_to_check": [
+        1
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/judicial-factors-scotland-bill/stage-3/judicial-factors-scotland-bill--printing-changes.pdf",
+      "sha256": "4c0ffd551315ea3d70a288ce041ba9eb3fd4548efc07c869e57406339362eeef",
+      "pages": 1,
+      "pages_to_check": [
+        1
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-elections-representation-and-reform-bill/stage-3/spbill42bpcs062024.pdf",
+      "sha256": "7e753469e2dbf36c78f536d7b5e3493d1aad8cc2cc23234097e833ec43a12b33",
+      "pages": 2,
+      "pages_to_check": [
+        1
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/police-ethics-conduct-and-scrutiny-scotland-bill/stage-3/spbill29bpcs062025.pdf",
+      "sha256": "ebc6af4424fe497d6dffe54cb58103a9084452d61aafb7f4da8fd998181975c6",
+      "pages": 1,
+      "pages_to_check": [
+        1
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/welfare-of-dogs-scotland-bill/stage-3/spbill32bpcs062025.pdf",
+      "sha256": "9d04baf9aa5ae026a7901d769b128b0f3948153e824cae8ef3094464bba37d34",
+      "pages": 1,
+      "pages_to_check": [
+        1
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/regulation-of-legal-services-scotland-bill/stage-3/spbill25bpcs062025.pdf",
+      "sha256": "6cf767599ec7459d15af020d95ada2740d1550b9e2f0822d19b63157aac229e7",
+      "pages": 8,
+      "pages_to_check": [
+        1
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/national-care-service-scotland-bill/stage-3/care-reform--printing-changes.pdf",
+      "sha256": "c16891fbefb5455705e3b2a9cc074d31fb5e72851d0abfa1d60ef286da17519f",
+      "pages": 3,
+      "pages_to_check": [
+        1
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/scottish-languages-bill/stage-3/spbill39bpcs062025.pdf",
+      "sha256": "36305cc4cfe34e2aa1be793e190d6b7d6b2ed43f778ddb8c15bf9b776cb4bbc7",
+      "pages": 2,
+      "pages_to_check": [
+        1
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/education-scotland-bill/stage-3/education-scotland-bill--printing-points.pdf",
+      "sha256": "d1415fb57a86ab7ae076f22e7f369202988a1dd748078427e10332b22d450e17",
+      "pages": 2,
+      "pages_to_check": [
+        1,
+        2
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/victims-witnesses-and-justice-reform-scotland-bill/stage-3/victims-witnesses-and-justice-reform-scotland-bill-printing-point-document.pdf",
+      "sha256": "01aba9584614f9214454a17f818b41f76a8897408fb7ad5f0220b7356783f329",
+      "pages": 3,
+      "pages_to_check": [
+        1,
+        2
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/housing-scotland-bill/stage-3/spbill45bpcs062025.pdf",
+      "sha256": "c041ebf26ae7ec85b18209c0b2976c3b8ab46ee5e2414ec2f2c4cc2994bfa8ac",
+      "pages": 3,
+      "pages_to_check": [
+        1
+      ]
+    },
+    {
+      "url": "https://www.parliament.scot/-/media/files/legislation/bills/s6-bills/criminal-justice-modernisation-and-abusive-domestic-behaviour-reviews-scotland-bill/stage-3/spbill52bpcs062025.pdf",
+      "sha256": "54446a894250c14656a658259e471ca9e1ebff19616d849b110cf2d422dbff91",
+      "pages": 2,
+      "pages_to_check": [
+        1
+      ]
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asp/2025/2/2026-12-01/data.xml",
+      "sha256": "aea1439271514372375aee2593a15571498b1c6c829c63ce6989507e136e1de1"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asp/2018/9/section/41/2026-12-01/data.xml",
+      "sha256": "2365fe2eb7a3e929280f99539d96229e4fc59e5ce29a356eadc729850123327b"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asp/2025/2/section/4/2026-12-01/data.xml",
+      "sha256": "8b622a55cb23404f9bfa01c86fd7dbad419b9ffd96d284e033d6a9e6eca1f2af"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asp/2025/2/section/5/2026-12-01/data.xml",
+      "sha256": "55514ecd2a3a080c1dfa06cf82522e3096edd4058e3fc000826f8100e8f6fe56"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asp/2025/2/section/8/2026-12-01/data.xml",
+      "sha256": "6ff0bb927a340a606cb70589a6f3962bfa9070a64e359db4472a703f4606a561"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asp/2025/2/section/8/enacted",
+      "sha256": "47ee83686cf0702061d45eee3c9b6d57fa581521c3d61fb5e22ab9b2573259bd"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asp/2025/2/section/8/2026-12-01",
+      "sha256": "85c4855b4ea3e48f5199a2ae5ca88cee94e55a9cbdf89fe4f8f1625e2c08a6bb"
+    }
+  ],
+  "social_security": {
+    "bill": "SP Bill 35B, 3A and 4 on printed pages 7 and 8, then 7(3)(b) on 11",
+    "act": "2025 asp 2, 4 and 5 on printed pages 7 and 8, then 8(3)(b) on 11",
+    "notice": "Bill page 11 lines 25 and 26 on notice page 1 deal with headings.",
+    "printed_reference": "4(2)(b)(i)",
+    "editions": {
+      "enacted": [
+        {
+          "label": "section 4",
+          "target": "section-4",
+          "number": "4",
+          "href": "/asp/2025/2/section/4/enacted"
+        },
+        {
+          "label": "(2)",
+          "target": "section-4-2",
+          "number": "2",
+          "href": "/asp/2025/2/section/4/2/enacted"
+        },
+        {
+          "label": "(b)",
+          "target": "section-5-2-b",
+          "number": "b",
+          "href": "/asp/2025/2/section/5/2/b/enacted"
+        },
+        {
+          "label": "(i)",
+          "target": "section-5-2-b-i",
+          "number": "i",
+          "href": "/asp/2025/2/section/5/2/b/i/enacted"
+        }
+      ],
+      "2026-12-01": [
+        {
+          "label": "section 4",
+          "target": "section-4",
+          "number": "4",
+          "href": "/asp/2025/2/section/4/2026-12-01"
+        },
+        {
+          "label": "(2)",
+          "target": "section-4-2",
+          "number": "2",
+          "href": "/asp/2025/2/section/4/2/2026-12-01"
+        },
+        {
+          "label": "(b)",
+          "target": "section-5-2-b",
+          "number": "b",
+          "href": "/asp/2025/2/section/5/2/b/2026-12-01"
+        },
+        {
+          "label": "(i)",
+          "target": "section-5-2-b-i",
+          "number": "i",
+          "href": "/asp/2025/2/section/5/2/b/i/2026-12-01"
+        }
+      ]
+    },
+    "unapplied_effects": [
+      {
+        "Row": "20",
+        "AffectingProvisions": "s. 5(2)(b)(i)",
+        "AffectedProvisions": "s. 41(4)(b)(i)",
+        "Type": "words inserted",
+        "EffectId": "key-168c3c301f1fa795a70552839f630ea3"
+      },
+      {
+        "Row": "56",
+        "AffectingProvisions": "s. 8(3)(b)",
+        "AffectedProvisions": "s. 41(4)(b)(i)",
+        "Type": "words inserted",
+        "EffectId": "key-b8e5a42605d852acad063cf104f3ec1c"
+      }
+    ],
+    "reading": "The relevant insertion is in section 5. The shared target in the effects data does not establish commencement or correct the print."
+  },
+  "selected_number_checks": {
+    "agrees": 5,
+    "differs": 2,
+    "unlinked": 2
+  },
+  "selected_changes": [
+    {
+      "act": 3,
+      "notice_pdf_page": 1,
+      "bill_location": "38",
+      "bill_printed_page": 24,
+      "bill_line": 21,
+      "source": "section-41-5",
+      "wording": "subsection (4)(a)",
+      "selected_label": "(a)",
+      "destination": "section-41-4-a",
+      "number_check": "agrees",
+      "all_source_links": [
+        {
+          "label": "subsection (4)",
+          "target": "section-41-4",
+          "number": "4"
+        },
+        {
+          "label": "(a)",
+          "target": "section-41-4-a",
+          "number": "a"
+        }
+      ]
+    },
+    {
+      "act": 4,
+      "notice_pdf_page": 1,
+      "bill_location": "2ZB",
+      "bill_printed_page": 3,
+      "bill_line": 35,
+      "source": "section-4-2-c-i",
+      "wording": "(2)(b)(iii) or (iv)",
+      "selected_label": "(iii)",
+      "destination": "section-4-2-b-iv",
+      "number_check": "differs",
+      "all_source_links": [
+        {
+          "label": "subsection (2)",
+          "target": "section-4-2",
+          "number": "2"
+        },
+        {
+          "label": "(b)",
+          "target": "section-4-2-b",
+          "number": "b"
+        },
+        {
+          "label": "(iii)",
+          "target": "section-4-2-b-iv",
+          "number": "iv"
+        },
+        {
+          "label": "(iv)",
+          "target": "section-4-2-b-iv",
+          "number": "iv"
+        }
+      ]
+    },
+    {
+      "act": 4,
+      "notice_pdf_page": 1,
+      "bill_location": "2ZC",
+      "bill_printed_page": 4,
+      "bill_line": 29,
+      "source": "section-5-2-c-i",
+      "wording": "(2)(b)(ii)",
+      "selected_label": "(ii)",
+      "destination": "section-5-2-b-i",
+      "number_check": "differs",
+      "all_source_links": [
+        {
+          "label": "subsection (2)",
+          "target": "section-5-2",
+          "number": "2"
+        },
+        {
+          "label": "(b)",
+          "target": "section-5-2-b",
+          "number": "b"
+        },
+        {
+          "label": "(ii)",
+          "target": "section-5-2-b-i",
+          "number": "i"
+        }
+      ]
+    },
+    {
+      "act": 8,
+      "notice_pdf_page": 1,
+      "bill_location": "8",
+      "bill_printed_page": 5,
+      "bill_line": 35,
+      "source": "section-7-4",
+      "wording": "subsection (6) of that section",
+      "selected_label": "subsection (6)",
+      "destination": "section-28-6",
+      "number_check": "agrees",
+      "all_source_links": [
+        {
+          "label": "section 28",
+          "target": "section-28",
+          "number": "28"
+        },
+        {
+          "label": "subsection (6)",
+          "target": "section-28-6",
+          "number": "6"
+        }
+      ]
+    },
+    {
+      "act": 8,
+      "notice_pdf_page": 1,
+      "bill_location": "8",
+      "bill_printed_page": 6,
+      "bill_line": 35,
+      "source": "section-7-10-b",
+      "wording": "consultation under subsection (9)",
+      "selected_label": "subsection (9)",
+      "destination": "section-7-9",
+      "number_check": "agrees",
+      "all_source_links": [
+        {
+          "label": "subsection (9)",
+          "target": "section-7-9",
+          "number": "9"
+        }
+      ]
+    },
+    {
+      "act": 11,
+      "notice_pdf_page": 1,
+      "bill_location": "7",
+      "bill_printed_page": 3,
+      "bill_line": 23,
+      "source": "section-7-1-b",
+      "wording": "(see subsection (2))",
+      "selected_label": null,
+      "destination": null,
+      "number_check": "unlinked",
+      "all_source_links": []
+    },
+    {
+      "act": 11,
+      "notice_pdf_page": 1,
+      "bill_location": "14",
+      "bill_printed_page": 10,
+      "bill_line": 35,
+      "source": "section-16-11",
+      "wording": "under subsection (8)(b)",
+      "selected_label": "(b)",
+      "destination": "section-16-8-b",
+      "number_check": "agrees",
+      "all_source_links": [
+        {
+          "label": "Subsections (2)",
+          "target": "section-16-2",
+          "number": "2"
+        },
+        {
+          "label": "(6)",
+          "target": "section-16-6",
+          "number": "6"
+        },
+        {
+          "label": "(8)",
+          "target": "section-16-8",
+          "number": "8"
+        },
+        {
+          "label": "subsection (8)",
+          "target": "section-16-8",
+          "number": "8"
+        },
+        {
+          "label": "(b)",
+          "target": "section-16-8-b",
+          "number": "b"
+        },
+        {
+          "label": "subsection (1)",
+          "target": "section-16-1",
+          "number": "1"
+        }
+      ]
+    },
+    {
+      "act": 11,
+      "notice_pdf_page": 2,
+      "bill_location": "Schedule 1",
+      "bill_printed_page": 34,
+      "bill_line": 19,
+      "source": "schedule-1-paragraph-2-1-c",
+      "wording": "paragraph 8(1)(a)",
+      "selected_label": "(a)",
+      "destination": "schedule-1-paragraph-8-1-a",
+      "number_check": "agrees",
+      "all_source_links": [
+        {
+          "label": "paragraph 8",
+          "target": "schedule-1-paragraph-8",
+          "number": "8"
+        },
+        {
+          "label": "(1)",
+          "target": "schedule-1-paragraph-8-1",
+          "number": "1"
+        },
+        {
+          "label": "(a)",
+          "target": "schedule-1-paragraph-8-1-a",
+          "number": "a"
+        }
+      ]
+    },
+    {
+      "act": 12,
+      "notice_pdf_page": 2,
+      "bill_location": "60A",
+      "bill_printed_page": 70,
+      "bill_line": 21,
+      "source": "section-96-9",
+      "wording": "section 94(2)(a)(i)",
+      "selected_label": null,
+      "destination": null,
+      "number_check": "unlinked",
+      "all_source_links": [
+        {
+          "label": "subsection (8)",
+          "target": "section-96-8",
+          "number": "8"
+        }
+      ]
+    }
+  ],
+  "same_words_in_asp12_section_95_1": [
+    {
+      "label": "section 94",
+      "target": "section-94",
+      "number": "94"
+    },
+    {
+      "label": "(2)",
+      "target": "section-94-2",
+      "number": "2"
+    },
+    {
+      "label": "(a)",
+      "target": "section-94-2-a",
+      "number": "a"
+    },
+    {
+      "label": "(i)",
+      "target": "section-94-2-a-i",
+      "number": "i"
+    }
+  ],
+  "asp12_section_61_4": {
+    "printed": "22G(7) refers to (6)(b)",
+    "local": "22G(6)(b), supporter",
+    "destination": "22F(9)(b), screen",
+    "links": [
+      {
+        "label": "Subsection (6)",
+        "target": "p04729",
+        "number": "9"
+      },
+      {
+        "label": "(b)",
+        "target": "p04738",
+        "number": "b"
+      }
+    ]
+  },
+  "licences": [
+    "Contains information licensed under the Scottish Parliament Copyright Licence (https://www.parliament.scot/about/copyright).",
+    "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)."
+  ]
+}

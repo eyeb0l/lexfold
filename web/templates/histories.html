@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, contents %}
+{% block main %}
+{{ intro(title, data.intro, [('report','Research'), ('authority',chapter.title)]) }}
+<div class="reading-grid">
+  {{ contents(outline, [('authority.html','Read the study'),('downloads/authority.json','Get the records')], 'Three histories') }}
+  <div class="workbook">
+    {% for item in data.histories %}
+    <section class="tool-section" id="{{ item.id }}">
+      <h2>{{ item.title }}</h2>
+      <p class="case-question">{{ item.question }}</p>
+      <p class="case-summary">{{ item.answer }}</p>
+      <ol class="timeline">
+        {% for event in item.events %}
+        <li id="{{ event.id }}"{% if event.date > data.baseline %} class="later"{% endif %}>
+          <span class="event-dot" aria-hidden="true"></span><span class="event-line" aria-hidden="true"></span>
+          <div class="event-date">
+            <a href="#{{ event.id }}" aria-label="{{ event.date|date }} · {{ event.label }}"><time datetime="{{ event.date }}">{{ event.date|date }}</time></a>
+            {% if event.date > data.baseline %}<span>After the baseline</span>{% endif %}
+          </div>
+          <h3>{{ event.label }}</h3>
+          <div class="event-actor">{{ event.actor }}<br>{{ event.scope }}</div>
+          <p>{{ event.claim }}</p>
+          {% if event.target is defined %}<p class="event-link">{{ event.relation|capitalize }} the earlier point in <a href="#{{ event.target }}">{{ labels[event.target] }}</a></p>{% endif %}
+          <details class="passages">
+            <summary>Read the {{ 'passage' if event.evidence|length == 1 else event.evidence|length|string + ' passages' }}<span class="sr"> for {{ event.label }}</span></summary>
+            {% for extract in event.evidence %}
+            {% set ref = data.sources[extract.source] %}
+            <figure>
+              <blockquote>“{{ extract.quote }}”</blockquote>
+              <figcaption><a href="{{ extract.href }}">{{ ref.title }}, {{ extract.pinpoint }} {{ icon('leave',15) }}</a>
+              {% if ref.date is defined %}<span>{% if ref.date > event.date %}Later account dated {% else %}Judgment dated {% endif %}{{ ref.date|date }}</span>{% endif %}
+              </figcaption>
+            </figure>
+            {% endfor %}
+          </details>
+        </li>
+        {% endfor %}
+      </ol>
+      <aside class="challenge">
+        <h3>Try a different fact</h3>
+        <p>{{ item.test.question }}</p>
+        <details><summary>Compare your answer</summary><p>{{ item.test.answer }}</p></details>
+        {% if item.id == 'pleural-plaques' %}
+        <form id="settlement" class="experiment" hidden>
+          <label>Date the claim was settled<input name="settled" type="date" value="2010-07-01" min="0001-01-01" max="{{ data.baseline }}"></label>
+          <p class="small">Assume no earlier determination, one settlement and the position at {{ data.baseline|date }}. Only the section 4(3)(a) exception is tested.</p>
+          <div role="status" aria-live="polite" aria-atomic="true"></div>
+          <p class="small"><a href="downloads/Savings.lean">Read the Lean proof</a> for both settlements and determinations, including cases with missing evidence.</p>
+        </form>
+        {% endif %}
+      </aside>
+      <p class="caution">{{ item.limit }}</p>
+      <p class="small">Related proposals</p>
+      <ul class="link-list">{% for id in item.related %}<li><a href="{{ id }}.html">{{ guide[id].question }}</a></li>{% endfor %}</ul>
+    </section>
+    {% endfor %}
+    <section class="tool-section" id="dates">
+      <h2>Which account was available?</h2>
+      <p class="case-question">The Court of Appeal decided <i>Jwanczuk</i> in 2023. Can we show that step using only the judgments in this selection dated by 1 January 2025?</p>
+      <p>Eleven of the sixteen judicial events had happened by then. Ten have a supporting judgment here dated by then. Our account of the <a href="#jwanczuk-follow">remaining event</a> comes from a later Supreme Court judgment. The original Court of Appeal decision already existed.</p>
+      <form class="experiment" id="account-dates" hidden>
+        <div class="inputs">
+          <label>Events up to and including<input name="events" value="{{ data.baseline }}" type="date" min="0001-01-01" max="{{ data.observed }}" required></label>
+          <label>Judgments dated on or before<input name="sources" value="{{ data.baseline }}" type="date" min="0001-01-01" max="{{ data.observed }}" required></label>
+        </div>
+        <div class="date-presets">
+          <button type="button" data-when="baseline">Both at the baseline</button>
+          <button type="button" data-when="review">Allow later accounts</button>
+          <button type="button" data-when="all">Include all events</button>
+        </div>
+        <div class="answer" role="status" aria-atomic="true"></div>
+      </form>
+      <p class="small">This table checks the dates of the event and its supporting judgment. The full histories above always include later developments. Judgment dates cannot tell us the date on which someone could first obtain a copy. <a href="downloads/History.lean" download>See the proof</a>.</p>
+      <ol class="account-list">
+        {% for r in dated %}
+        <li data-occurred="{{ r.event.date }}" data-witness="{{ r.source.date }}">
+          <div>
+            <a href="#{{ r.event.id }}">{{ r.event.label }}</a>
+            <span class="small">Event {{ r.event.date|date }} · Account {{ r.source.date|date }}</span>
+          </div>
+          <span class="date-status">{% if r.event.date > data.baseline %}Later event{% elif r.source.date > data.baseline %}Later account{% else %}Included{% endif %}</span>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+    <p class="small">These readings were checked on {{ data.observed|date }}. Judgment excerpts and legislation © Crown copyright where indicated. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Employment Appeal Tribunal excerpts © EAT.</p>
+  </div>
+</div>
+{% endblock %}

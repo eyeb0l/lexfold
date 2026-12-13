@@ -5,6 +5,7 @@ import collections
 import concurrent.futures
 import gzip
 import hashlib
+import io
 import json
 from pathlib import Path
 import re
@@ -181,12 +182,11 @@ def main():
         except FileNotFoundError:
             missing.append(key)
     payload = {"cutoff": DATE, "missing": missing, "records": records}
-    (DATA / "corpus.json.gz").write_bytes(
-        gzip.compress(
-            json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode(),
-            mtime=0,
-        )
-    )
+    # gzip.compress varies its header and default level between Python releases.
+    out = io.BytesIO()
+    with gzip.GzipFile(filename="", mode="wb", fileobj=out, compresslevel=9, mtime=0) as stream:
+        stream.write(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode())
+    (DATA / "corpus.json.gz").write_bytes(out.getvalue())
     print(
         len(records),
         "documents;",

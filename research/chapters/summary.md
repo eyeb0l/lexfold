@@ -1,29 +1,50 @@
 # Which law applies?
 
-A reader can have the right Act open and still reach the wrong answer. A transfer of functions can change the identity of the authority named on the page. An application made after a rule changes can still fall under its predecessor. A deadline can apply to only part of a payment. These are tractable problems of legal architecture. The evidence supports testing targeted changes to how rules are connected, presented and maintained. It does not support a national estimate of savings or a programme of repeal by volume.
+A dog attacks livestock. After a conviction, can the court order the offender to pay the cost of seizing and keeping the dog? The printed Act points to section 2(8). On the web page we saved, clicking the **8** took us to the right provision. Clicking the **2** left us where we were.
 
-## Three findings with practical consequences
+There are two sections numbered 2 with the same heading on that page. One tells the reader to put the other into an older Act. The expense provision depends on the power in the inserted text. [Try the two links](act-ukpga-32.html#ref-15) in our repaired copy or [compare it with the original](addresses.html).
 
-**A cash threshold has two boundaries.** On the simple facts of £5,000 assessed and £4,000 deducted, the £1,000 difference meets both statutory minima for payments on account. The two thresholds were altered by different instruments. HMRC manual pages consulted during research express the percentage boundary differently. A calculator can appear correct on either side while failing at equality. Check the amending instruments, then test the boundary against both manuals before advancing a consolidation. This is evidence of a discrepancy in presentation; the study found no evidence that a taxpayer was charged incorrectly as a result. [Read the tax dossier](TX-01.html)
+Lexfold investigates what it takes to get from a question like this to a defensible answer. Sometimes an editor can fix the problem without changing a word of law. Sometimes a short sentence hides a choice that only the facts of the case can settle.
 
-**A register of links can omit the controlling rule.** Within the sampled Freedom of Information Act 2000 text, no tagged citation was recovered by the provision extractor. Section 40 nonetheless expressly depends on the Data Protection Act 2018. Across the 61-instrument sample, 341 directed pairs of sampled instruments were found by matching full titles but missed by the tagged-link method. The statistic describes the performance of two extractors on one corpus. A court may need a third source that neither extractor recognises. [Inspect the atlas](atlas.html)
+## A repair we could test
 
-**The relevant date belongs to an event, sometimes to another person.** For specified paragraphs of immigration statement HC 590, a qualifying certificate issued before 4 April 2024 can preserve the earlier rules, including for a linked partner or dependent child. Under English deposit law, the agreement date fixes deemed receipt, for section 213, of the amount applied with consent towards the tenancy deposit. A separate payment can have a different receipt date. The common opportunity is to present the trigger, scope and exception together. A standard date field shared across regimes loses information. [Immigration dossier](LX-IMM-01.html) · [Deposit dossier](HOU-01.html)
+We followed 19,976 internal links in the bodies and schedules of [the 2025 primary legislation collection](acts.html). Every one had a unique destination in the underlying XML. On the saved web pages 2,040 asked for addresses that were missing.
 
-## Decisions
+Putting back **515 addresses** in local copies let all 2,040 links find their recorded destinations in three browsers. The publisher’s pages are unchanged. We still need to find out whether readers reach better answers.
 
-Start with reversible checks on tax thresholds, editorial amendment placement and status-dependent deadlines. Make readers work through realistic files, including partial payments, different territories and disputed evidence. Compare the existing text, a better editorial presentation and the proposed wording. Advance legislative change only where counsel can account for rights, powers, older cases and external references, and the change offers an advantage over maintaining the existing law. [Implementation roadmap](roadmap.html)
+There is a second, harder problem. [Section 40 of the Freedom of Information Act 2000](atlas-ukpga-2000-36.html#to-ukpga-2018-12) names the Data Protection Act 2018. A search confined to marked citations in the original sample missed the connection. Looking for full titles found [341 more pairs of instruments](graph.html#a-matched-comparison). Each is a lead. Someone still has to read the words to see what the other Act does.
 
-Keep distinct statutory protections where their differences serve different functions. A public information request and a request for the applicant’s personal data have different audiences. A company register entry does not answer a financial authorisation or identity question. An ordinary court service rule for documents after a claim has begun cannot safely answer how to serve the claim form itself. These examples tell against a universal deadline, identity or compliance rule. [Reform catalogue](catalogue.html)
+## When £900 produces two answers
 
-## Reach of the conclusion
+Suppose last year’s income tax assessment was £5,000 and £4,000 was deducted at source. The remaining £1,000 sits exactly on both thresholds for payments on account. It qualifies. Two HMRC manuals describe the percentage boundary differently. We found no evidence that the discrepancy caused a wrong bill.
 
-The strongest evidence concerns the existence of individual mismatches and the feasibility of testing them. It is weaker on the frequency of mistakes, the cost to affected people and the performance of alternative wording. No field experiment, independent human peer review or exhaustive UK-wide legislative inventory underlies the findings. The edition fixes a historical baseline of 1 January 2025. Later-retrieved material is identified where it sheds light on a presentation problem. Recheck later law before considering implementation.
+Now put £900 in each of two different boxes on the file.
 
-## Two tests of the wider claim
+| What the £900 represents | Result on the assumed facts |
+| --- | --- |
+| The balance left last year, instead of £1,000 | Below the cash threshold. No payments on account. |
+| This year’s estimated balance in a valid reduction claim, after last year’s £1,000 passed both tests | Two payments of £450. |
 
-Across 39 monitored authorities, the proportion of eligible information requests handled in time fell by 4.64 percentage points between Q3 2023 and Q3 2024. In a two-group decomposition, the changing share of requests received by The National Archives accounts arithmetically for 3.43 points. The other 38 bodies combined improved. A fall in a headline rate is poor evidence that statutory complexity caused delay. The employment-status study reaches a related conclusion: whether intermediary engagements appear harder to classify depends in part on the mix of workers and hirers using the tool. [Information-request study](timeliness.html) · [Employment-status study](outcomes.html)
+[Read the tax dossier](TX-01.html) or [check the threshold calculation](formal.html). We prepared a short card to help a reader decide which figure matters. [Testing the trial itself](fieldwork.html) exposed a shortcut that could pass every original file and fail on a new one. No participants have taken the trial.
 
-The strongest repeal candidate is correspondingly modest. The 2015 joint repeals report treated an earlier compensation provision as superseded. Examination of the Scottish text and a later Scottish amendment shows a limit to that explanation. A geographically confined repeal of the spent amending instruction, with express savings for its results, could accompany future revision. There is little case for spending parliamentary time on it alone. [Repeal investigation](repeal.html) · [Selected changes since 2025](updates.html)
+## When a court counts flats
 
-Shared language also supplies an unreliable shortcut. In the sample, 159 defined labels had an identical normalised formula in at least two instruments. For vehicle weighing, identical wording about a road leads to different harbour-operation definitions in Great Britain and Northern Ireland. The legal work begins after the match. [Definitions study and statutory examples](definitions.html)
+Four of the five flats in a building have qualifying tenants. Two have joined a company that wants to take over management. Half the qualifying tenants have joined. Has the company got enough members?
+
+[One paragraph of a Supreme Court judgment](management.html) suggests yes. The statutory test on these facts gives **no**. We can prove exactly when the shortcut changes the count. Whether the freeholder could object to a missing invitation was a separate legal question.
+
+A search for forms of the word *overrule* illustrates the same need to read around a passage. It picked out six Supreme Court judgments in 2025. In all six we found an earlier view the majority rejected. Only once did the matched words themselves do that work. [See what reading the other 43 judgments added](opening.html).
+
+## A repeal to leave alone
+
+We put [the proposed repeal of a compensation provision](REP-01.html#reassessment) on hold. The old rule has a distinct life in Scotland. Elsewhere a decision taken years ago can still send an assessor back to it. [The earlier draft](repeal.html#what-the-earlier-draft-protected) remains available so that the risk can be checked.
+
+Of [35 proposals reconsidered](reassessment.html), we kept 15, narrowed 18, replaced one and paused that repeal. These are editorial decisions about what deserves further work. No draft has professional clearance.
+
+## What the evidence can support
+
+The original legal baseline is **1 January 2025**. A separate [comparison with 1 December 2026](changes.html) checked 125 places cited in the research. At 24 the supplied text changed, 97 matched and four comparisons remain unresolved. A match cannot tell us that the same people or events are still covered.
+
+The strongest findings identify particular ways to get a question wrong. We know much less about how often that happens or how much a remedy would help. Even [twelve quarters of information-request figures](followup.html) leave a simple question open. Did the share answered in full and in time rise or fall between the summers of 2024 and 2025?
+
+[How to read the evidence](method.html) distinguishes what we observed, what we inferred and what you can check for yourself. The [catalogue](catalogue.html) and [implementation plan](roadmap.html) set out the next decisions.

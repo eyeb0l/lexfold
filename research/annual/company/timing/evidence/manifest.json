@@ -1,0 +1,28 @@
+{
+  "claims-later.xml": {
+    "file": "claims-later.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:06:24+00:00",
+    "sha256": "7c12f399584b11262623d42456233110aaf47ea1a86dea5f93032ba10577479b",
+    "url": "https://www.legislation.gov.uk/ukpga/1998/36/schedule/18/part/9D/2026-12-01/data.xml"
+  },
+  "claims.xml": {
+    "file": "claims.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:06:18+00:00",
+    "sha256": "9510d85326f88b9f0c35454d8d25363811646b9e87747c0d8550ef758ccf03c8",
+    "url": "https://www.legislation.gov.uk/ukpga/1998/36/schedule/18/part/9D/2025-03-20/data.xml"
+  },
+  "film-later.xml": {
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T08:06:13+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/1985/21/schedule/1/paragraph/3/2026-12-01/data.xml"
+  },
+  "film.xml": {
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T08:06:07+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/1985/21/schedule/1/paragraph/3/2025-03-20/data.xml"
+  }
+}

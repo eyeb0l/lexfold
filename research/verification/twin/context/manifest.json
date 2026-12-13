@@ -1,0 +1,58 @@
+{
+  "citizen-start.pdf": {
+    "file": "citizen-start.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:55:23+00:00",
+    "sha256": "5d5e0343e4fb6dbf00757d4f06685c480904f4c423662b755523a2454e344dff",
+    "url": "https://www.legislation.gov.uk/uksi/2002/1252/pdfs/uksi_20021252_en.pdf"
+  },
+  "citizen.xml": {
+    "file": "citizen.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:55:18+00:00",
+    "sha256": "8af6d187943564ac2bd5333cba4f232f2801495fcaaa6f722b9f8999a005423d",
+    "url": "https://www.legislation.gov.uk/ukpga/2002/8/section/3/enacted/data.xml"
+  },
+  "deeming.xml": {
+    "file": "deeming.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:55:12+00:00",
+    "sha256": "bfa5378aefa66fdc2e73feaf32e2335b070137eeafc0a18e50b68fd3b1f09168",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/2/2025-01-01/data.xml"
+  },
+  "early.xml": {
+    "file": "early.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:54:22+00:00",
+    "sha256": "ebe67822f74c6e509f9861ac497130d2561fe14b2d2d5f6004ad90545875f09c",
+    "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/18/2021-12-01/data.xml"
+  },
+  "naturalise.xml": {
+    "file": "naturalise.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:54:17+00:00",
+    "sha256": "ac0260c80a43ba156994a6d49e1f947624af35f4b410895b1768c67ac411ff87",
+    "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/18/2025-01-01/data.xml"
+  },
+  "obtain.xml": {
+    "file": "obtain.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:54:27+00:00",
+    "sha256": "bf212ab7d05f1f41f4073ae094a9d58a779de1ca09773bead574ba6f39220597",
+    "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/5/2025-01-01/data.xml"
+  },
+  "omits.pdf": {
+    "file": "omits.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:55:28+00:00",
+    "sha256": "41949dc86b3402dc918a2386df511fa82698a71883dced36c4ee2b14eb7f6007",
+    "url": "https://www.legislation.gov.uk/uksi/2020/1309/pdfs/uksi_20201309_en.pdf"
+  },
+  "part-four.xml": {
+    "file": "part-four.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:54:33+00:00",
+    "sha256": "e66e6c2c9eb18e565315cf834f0c8618803498b73b310cfbc653a370858cf03a",
+    "url": "https://www.legislation.gov.uk/ukpga/1981/61/part/IV/2025-01-01/data.xml"
+  }
+}

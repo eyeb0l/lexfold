@@ -1,0 +1,2597 @@
+{
+  "adaptive": {
+    "depth": 4,
+    "fixed": {
+      "1": "YYNNNY",
+      "10": "YYYYYN",
+      "11": "NNNNNN",
+      "12": "YNNNNN",
+      "2": "YYYNNY",
+      "3": "YYYYNY",
+      "4": "YYYYYY",
+      "5": "NNNNNY",
+      "6": "YNNNNY",
+      "7": "YYNNNN",
+      "8": "YYYNNN",
+      "9": "YYYYNN"
+    },
+    "logical_patterns": 64,
+    "order": [
+      "0001",
+      "0002",
+      "0012",
+      "0022",
+      "0122",
+      "1000"
+    ],
+    "paths": {
+      "1": "YNYY",
+      "10": "NYYY",
+      "11": "NNN",
+      "12": "NNYN",
+      "2": "YYN",
+      "3": "YYYN",
+      "4": "YYYY",
+      "5": "YNN",
+      "6": "YNYN",
+      "7": "NNYY",
+      "8": "NYN",
+      "9": "NYYN"
+    },
+    "reachable_patterns": 12,
+    "steps": {
+      "": {
+        "candidates": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "example": "1000"
+      },
+      "N": {
+        "candidates": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "example": "0012"
+      },
+      "NN": {
+        "candidates": [
+          7,
+          11,
+          12
+        ],
+        "example": "0001"
+      },
+      "NNN": {
+        "candidates": [
+          11
+        ],
+        "rule": 11
+      },
+      "NNY": {
+        "candidates": [
+          7,
+          12
+        ],
+        "example": "0002"
+      },
+      "NNYN": {
+        "candidates": [
+          12
+        ],
+        "rule": 12
+      },
+      "NNYY": {
+        "candidates": [
+          7
+        ],
+        "rule": 7
+      },
+      "NY": {
+        "candidates": [
+          8,
+          9,
+          10
+        ],
+        "example": "0022"
+      },
+      "NYN": {
+        "candidates": [
+          8
+        ],
+        "rule": 8
+      },
+      "NYY": {
+        "candidates": [
+          9,
+          10
+        ],
+        "example": "0122"
+      },
+      "NYYN": {
+        "candidates": [
+          9
+        ],
+        "rule": 9
+      },
+      "NYYY": {
+        "candidates": [
+          10
+        ],
+        "rule": 10
+      },
+      "Y": {
+        "candidates": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "example": "0012"
+      },
+      "YN": {
+        "candidates": [
+          1,
+          5,
+          6
+        ],
+        "example": "0001"
+      },
+      "YNN": {
+        "candidates": [
+          5
+        ],
+        "rule": 5
+      },
+      "YNY": {
+        "candidates": [
+          1,
+          6
+        ],
+        "example": "0002"
+      },
+      "YNYN": {
+        "candidates": [
+          6
+        ],
+        "rule": 6
+      },
+      "YNYY": {
+        "candidates": [
+          1
+        ],
+        "rule": 1
+      },
+      "YY": {
+        "candidates": [
+          2,
+          3,
+          4
+        ],
+        "example": "0022"
+      },
+      "YYN": {
+        "candidates": [
+          2
+        ],
+        "rule": 2
+      },
+      "YYY": {
+        "candidates": [
+          3,
+          4
+        ],
+        "example": "0122"
+      },
+      "YYYN": {
+        "candidates": [
+          3
+        ],
+        "rule": 3
+      },
+      "YYYY": {
+        "candidates": [
+          4
+        ],
+        "rule": 4
+      }
+    }
+  },
+  "calendar": {
+    "dates": [
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-10-29",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": false,
+        "same_event_reading": false
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-10-30",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-10-31",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-01",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-02",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-03",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-04",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-05",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-06",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-07",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-08",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-09",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-10",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-11",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-12",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-13",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-14",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-15",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-16",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-17",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-18",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-19",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-20",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-21",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-22",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-23",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-24",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-25",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-26",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-27",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-28",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-29",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-11-30",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-01",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-02",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-03",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-04",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-05",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-06",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-07",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-08",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-09",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-10",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-11",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-12",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-13",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-14",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-15",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-16",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-17",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-18",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-19",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-20",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-21",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-22",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-23",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-24",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-25",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-26",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-27",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-28",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-29",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-30",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2024-12-31",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-01",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-02",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-03",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-04",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-05",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-06",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-07",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-08",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-09",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-10",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-11",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-12",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-13",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-14",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-15",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-16",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-17",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-18",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-19",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-20",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-21",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-22",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-23",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-24",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-25",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-26",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-27",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-28",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-29",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-30",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-01-31",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-01",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-02",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-03",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-04",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-05",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-06",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-07",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-08",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-09",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-10",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-11",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-12",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-13",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-14",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-15",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-16",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-17",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-18",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-19",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-20",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-21",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-22",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-23",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-24",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-25",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-26",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-27",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-02-28",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-01",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-02",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-03",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-04",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-05",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-06",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-07",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-08",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-09",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-10",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-11",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-12",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-13",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-14",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-15",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-16",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-17",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-18",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": true,
+        "day": "2025-03-19",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-03-20",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-03-21",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-03-22",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-03-23",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-03-24",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-03-25",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-03-26",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-03-27",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-03-28",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-03-29",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-03-30",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-03-31",
+        "enhanced_claim_allowed_by_date": false,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-01",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-02",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-03",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-04",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-05",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-06",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-07",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-08",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-09",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-10",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-11",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-12",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-13",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-14",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-15",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-16",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-17",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-18",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-19",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-20",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-21",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-22",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-23",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-24",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-25",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-26",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-27",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-28",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-29",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": true,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-04-30",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": false,
+        "same_event_reading": true
+      },
+      {
+        "claim_under_earlier_text": false,
+        "day": "2025-05-01",
+        "enhanced_claim_allowed_by_date": true,
+        "legal": false,
+        "same_event_reading": false
+      }
+    ],
+    "elapsed_days": 182,
+    "first_reliance": "2025-04-01",
+    "gap": 12,
+    "last": "2025-04-29",
+    "omitted_for_claims": "2025-03-20",
+    "opened": "2024-10-30"
+  },
+  "documents": "706ef33f109aaec8debac16730bd775848e90443026bebf28988f4a4d0fb4fbe",
+  "examples": {
+    "declined": {
+      "decision": "2025-06-16",
+      "existing_at_decision": true,
+      "granted": false,
+      "low_application": "2025-04-29",
+      "ordinary_application": "2024-10-29",
+      "outcome": "overlap-permitted",
+      "previous": {
+        "2024-11-30": "no-change-by-section-15-7",
+        "2025-05-31": "no-change-by-section-15-7",
+        "2025-06-16": "no-change-by-section-15-7",
+        "2025-06-30": "no-change-by-section-15-7"
+      }
+    },
+    "early": {
+      "decision": "2024-12-09",
+      "existing_at_decision": true,
+      "granted": false,
+      "low_application": "2024-10-29",
+      "ordinary_application": "2024-09-04",
+      "outcome": "before-opening",
+      "previous": {
+        "2024-11-30": "no-change-by-section-15-7",
+        "2025-05-31": "no-change-by-section-15-7",
+        "2025-06-16": "no-change-by-section-15-7",
+        "2025-06-30": "no-change-by-section-15-7"
+      }
+    },
+    "expired": {
+      "decision": "2025-06-16",
+      "existing_at_decision": false,
+      "granted": true,
+      "low_application": "2025-04-30",
+      "ordinary_application": "2024-09-04",
+      "outcome": "no-overlap",
+      "previous": {
+        "2024-11-30": "no-change-by-section-15-7",
+        "2025-05-31": "no-change-by-section-15-7",
+        "2025-06-16": "no-change-by-section-15-7",
+        "2025-06-30": "no-change-by-section-15-7"
+      }
+    },
+    "last": {
+      "decision": "2025-06-16",
+      "existing_at_decision": true,
+      "granted": true,
+      "low_application": "2025-04-29",
+      "ordinary_application": "2024-10-29",
+      "outcome": "overlap-permitted",
+      "previous": {
+        "2024-11-30": "saved",
+        "2025-05-31": "saved",
+        "2025-06-16": "order-needed",
+        "2025-06-30": "not-saved"
+      }
+    },
+    "next": {
+      "decision": "2025-06-16",
+      "existing_at_decision": true,
+      "granted": false,
+      "low_application": "2025-04-30",
+      "ordinary_application": "2024-10-29",
+      "outcome": "window-closed",
+      "previous": {
+        "2024-11-30": "no-change-by-section-15-7",
+        "2025-05-31": "no-change-by-section-15-7",
+        "2025-06-16": "no-change-by-section-15-7",
+        "2025-06-30": "no-change-by-section-15-7"
+      }
+    },
+    "opening": {
+      "decision": "2024-12-09",
+      "existing_at_decision": true,
+      "granted": true,
+      "low_application": "2024-10-30",
+      "ordinary_application": "2024-09-04",
+      "outcome": "overlap-permitted",
+      "previous": {
+        "2024-11-30": "saved",
+        "2025-05-31": "not-saved",
+        "2025-06-16": "not-saved",
+        "2025-06-30": "not-saved"
+      }
+    },
+    "ordinary": {
+      "decision": "2025-06-16",
+      "existing_at_decision": true,
+      "granted": false,
+      "low_application": "2025-04-29",
+      "ordinary_application": "2024-10-30",
+      "outcome": "ordinary-too-late",
+      "previous": {
+        "2024-11-30": "no-change-by-section-15-7",
+        "2025-05-31": "no-change-by-section-15-7",
+        "2025-06-16": "no-change-by-section-15-7",
+        "2025-06-30": "no-change-by-section-15-7"
+      }
+    }
+  },
+  "experiment": {
+    "cases": {
+      "0000": {
+        "events": {
+          "application": "2025-03-03",
+          "decision": "2025-04-22",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-10-16"
+        },
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "0001": {
+        "events": {
+          "application": "2025-03-03",
+          "decision": "2025-04-30",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-10-16"
+        },
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      },
+      "0002": {
+        "events": {
+          "application": "2025-03-03",
+          "decision": "2025-06-16",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-10-16"
+        },
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "0011": {
+        "events": {
+          "application": "2025-04-30",
+          "decision": "2025-04-30",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-10-16"
+        },
+        "passes": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      },
+      "0012": {
+        "events": {
+          "application": "2025-04-30",
+          "decision": "2025-06-16",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-10-16"
+        },
+        "passes": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "0022": {
+        "events": {
+          "application": "2025-05-06",
+          "decision": "2025-06-16",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-10-16"
+        },
+        "passes": [
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "0111": {
+        "events": {
+          "application": "2025-04-30",
+          "decision": "2025-04-30",
+          "enquiry": "2025-04-30",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-10-16"
+        },
+        "passes": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true
+        ]
+      },
+      "0112": {
+        "events": {
+          "application": "2025-04-30",
+          "decision": "2025-06-16",
+          "enquiry": "2025-04-30",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-10-16"
+        },
+        "passes": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false
+        ]
+      },
+      "0122": {
+        "events": {
+          "application": "2025-05-06",
+          "decision": "2025-06-16",
+          "enquiry": "2025-04-30",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-10-16"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false
+        ]
+      },
+      "0222": {
+        "events": {
+          "application": "2025-05-06",
+          "decision": "2025-06-16",
+          "enquiry": "2025-05-01",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-10-16"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1000": {
+        "events": {
+          "application": "2025-03-03",
+          "decision": "2025-04-22",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1001": {
+        "events": {
+          "application": "2025-03-03",
+          "decision": "2025-04-30",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1002": {
+        "events": {
+          "application": "2025-03-03",
+          "decision": "2025-06-16",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1011": {
+        "events": {
+          "application": "2025-04-30",
+          "decision": "2025-04-30",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1012": {
+        "events": {
+          "application": "2025-04-30",
+          "decision": "2025-06-16",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1022": {
+        "events": {
+          "application": "2025-05-06",
+          "decision": "2025-06-16",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1111": {
+        "events": {
+          "application": "2025-04-30",
+          "decision": "2025-04-30",
+          "enquiry": "2025-04-30",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1112": {
+        "events": {
+          "application": "2025-04-30",
+          "decision": "2025-06-16",
+          "enquiry": "2025-04-30",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1122": {
+        "events": {
+          "application": "2025-05-06",
+          "decision": "2025-06-16",
+          "enquiry": "2025-04-30",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1222": {
+        "events": {
+          "application": "2025-05-06",
+          "decision": "2025-06-16",
+          "enquiry": "2025-05-01",
+          "ordinary_application": "2024-09-04",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "2000": {
+        "events": {
+          "application": "2025-03-03",
+          "decision": "2025-04-22",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-10-30",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "2001": {
+        "events": {
+          "application": "2025-03-03",
+          "decision": "2025-04-30",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-10-30",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "2002": {
+        "events": {
+          "application": "2025-03-03",
+          "decision": "2025-06-16",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-10-30",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "2011": {
+        "events": {
+          "application": "2025-04-30",
+          "decision": "2025-04-30",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-10-30",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "2012": {
+        "events": {
+          "application": "2025-04-30",
+          "decision": "2025-06-16",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-10-30",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "2022": {
+        "events": {
+          "application": "2025-05-06",
+          "decision": "2025-06-16",
+          "enquiry": "2025-02-03",
+          "ordinary_application": "2024-10-30",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "2111": {
+        "events": {
+          "application": "2025-04-30",
+          "decision": "2025-04-30",
+          "enquiry": "2025-04-30",
+          "ordinary_application": "2024-10-30",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "2112": {
+        "events": {
+          "application": "2025-04-30",
+          "decision": "2025-06-16",
+          "enquiry": "2025-04-30",
+          "ordinary_application": "2024-10-30",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "2122": {
+        "events": {
+          "application": "2025-05-06",
+          "decision": "2025-06-16",
+          "enquiry": "2025-04-30",
+          "ordinary_application": "2024-10-30",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "2222": {
+        "events": {
+          "application": "2025-05-06",
+          "decision": "2025-06-16",
+          "enquiry": "2025-05-01",
+          "ordinary_application": "2024-10-30",
+          "ordinary_grant": "2024-11-22"
+        },
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "regimes": {
+      "any": {
+        "classes": 30,
+        "distinct_decision": false,
+        "distinct_enquiry": false,
+        "examples": [
+          [
+            "0002",
+            "0022",
+            "0111",
+            "1000"
+          ]
+        ],
+        "indispensable": {
+          "1000": [
+            [
+              5,
+              11
+            ]
+          ]
+        },
+        "panels_tested": 131072,
+        "sampled": 5863,
+        "separating_by_size": {
+          "10": 5216,
+          "11": 4852,
+          "12": 3257,
+          "13": 1565,
+          "14": 526,
+          "15": 118,
+          "16": 16,
+          "17": 1,
+          "4": 1,
+          "5": 23,
+          "6": 186,
+          "7": 806,
+          "8": 2190,
+          "9": 4027
+        },
+        "size": 17,
+        "smallest": 4
+      },
+      "distinct": {
+        "classes": 21,
+        "distinct_decision": true,
+        "distinct_enquiry": true,
+        "examples": [
+          [
+            "0001",
+            "0002",
+            "0012",
+            "0022",
+            "0122",
+            "1000"
+          ]
+        ],
+        "indispensable": {
+          "0001": [
+            [
+              11,
+              12
+            ]
+          ],
+          "0002": [
+            [
+              7,
+              12
+            ]
+          ],
+          "0012": [
+            [
+              7,
+              8
+            ]
+          ],
+          "0022": [
+            [
+              8,
+              9
+            ]
+          ],
+          "0122": [
+            [
+              9,
+              10
+            ]
+          ],
+          "1000": [
+            [
+              5,
+              11
+            ]
+          ]
+        },
+        "panels_tested": 2048,
+        "sampled": 2772,
+        "separating_by_size": {
+          "10": 5,
+          "11": 1,
+          "6": 1,
+          "7": 5,
+          "8": 10,
+          "9": 10
+        },
+        "size": 11,
+        "smallest": 6
+      },
+      "later_application": {
+        "classes": 24,
+        "distinct_decision": false,
+        "distinct_enquiry": true,
+        "examples": [
+          [
+            "0002",
+            "0011",
+            "0022",
+            "0122",
+            "1000"
+          ]
+        ],
+        "indispensable": {
+          "0022": [
+            [
+              8,
+              9
+            ]
+          ],
+          "0122": [
+            [
+              9,
+              10
+            ]
+          ],
+          "1000": [
+            [
+              5,
+              11
+            ]
+          ]
+        },
+        "panels_tested": 8192,
+        "sampled": 4092,
+        "separating_by_size": {
+          "10": 86,
+          "11": 40,
+          "12": 10,
+          "13": 1,
+          "5": 1,
+          "6": 10,
+          "7": 40,
+          "8": 86,
+          "9": 110
+        },
+        "size": 13,
+        "smallest": 5
+      },
+      "later_decision": {
+        "classes": 24,
+        "distinct_decision": true,
+        "distinct_enquiry": false,
+        "examples": [
+          [
+            "0001",
+            "0002",
+            "0022",
+            "0112",
+            "1000"
+          ]
+        ],
+        "indispensable": {
+          "0001": [
+            [
+              11,
+              12
+            ]
+          ],
+          "0002": [
+            [
+              7,
+              12
+            ]
+          ],
+          "1000": [
+            [
+              5,
+              11
+            ]
+          ]
+        },
+        "panels_tested": 8192,
+        "sampled": 4092,
+        "separating_by_size": {
+          "10": 86,
+          "11": 40,
+          "12": 10,
+          "13": 1,
+          "5": 1,
+          "6": 10,
+          "7": 40,
+          "8": 86,
+          "9": 110
+        },
+        "size": 13,
+        "smallest": 5
+      }
+    },
+    "rules": [
+      {
+        "id": 1,
+        "last": "2025-04-29",
+        "later": "application",
+        "ordinary": "ordinary_application"
+      },
+      {
+        "id": 2,
+        "last": "2025-04-30",
+        "later": "application",
+        "ordinary": "ordinary_application"
+      },
+      {
+        "id": 3,
+        "last": "2025-04-29",
+        "later": "enquiry",
+        "ordinary": "ordinary_application"
+      },
+      {
+        "id": 4,
+        "last": "2025-04-30",
+        "later": "enquiry",
+        "ordinary": "ordinary_application"
+      },
+      {
+        "id": 5,
+        "last": "2025-04-29",
+        "later": "decision",
+        "ordinary": "ordinary_application"
+      },
+      {
+        "id": 6,
+        "last": "2025-04-30",
+        "later": "decision",
+        "ordinary": "ordinary_application"
+      },
+      {
+        "id": 7,
+        "last": "2025-04-29",
+        "later": "application",
+        "ordinary": "ordinary_grant"
+      },
+      {
+        "id": 8,
+        "last": "2025-04-30",
+        "later": "application",
+        "ordinary": "ordinary_grant"
+      },
+      {
+        "id": 9,
+        "last": "2025-04-29",
+        "later": "enquiry",
+        "ordinary": "ordinary_grant"
+      },
+      {
+        "id": 10,
+        "last": "2025-04-30",
+        "later": "enquiry",
+        "ordinary": "ordinary_grant"
+      },
+      {
+        "id": 11,
+        "last": "2025-04-29",
+        "later": "decision",
+        "ordinary": "ordinary_grant"
+      },
+      {
+        "id": 12,
+        "last": "2025-04-30",
+        "later": "decision",
+        "ordinary": "ordinary_grant"
+      }
+    ],
+    "sampled": 5863
+  }
+}

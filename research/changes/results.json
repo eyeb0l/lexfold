@@ -1,0 +1,5725 @@
+{
+  "baseline": "2025-01-01",
+  "comparison": "2026-12-01",
+  "summary": {
+    "total": 125,
+    "changed": 24,
+    "same": 97,
+    "unresolved": 4
+  },
+  "draft_summary": {
+    "total": 51,
+    "changed": 11,
+    "same": 40,
+    "unresolved": 0
+  },
+  "by_draft": {
+    "CJ-D1": {
+      "total": 9,
+      "changed": 0,
+      "same": 9,
+      "unresolved": 0
+    },
+    "DR-CON-01": {
+      "total": 8,
+      "changed": 0,
+      "same": 8,
+      "unresolved": 0
+    },
+    "DR-INF-01": {
+      "total": 6,
+      "changed": 2,
+      "same": 4,
+      "unresolved": 0
+    },
+    "DR-SENT-01": {
+      "total": 3,
+      "changed": 0,
+      "same": 3,
+      "unresolved": 0
+    },
+    "HOU-D1": {
+      "total": 12,
+      "changed": 8,
+      "same": 4,
+      "unresolved": 0
+    },
+    "PLN-D1": {
+      "total": 10,
+      "changed": 1,
+      "same": 9,
+      "unresolved": 0
+    },
+    "TX-D1": {
+      "total": 3,
+      "changed": 0,
+      "same": 3,
+      "unresolved": 0
+    }
+  },
+  "amendment_summary": {
+    "total": 7,
+    "changed": 1,
+    "same": 6,
+    "unresolved": 0
+  },
+  "rows": [
+    {
+      "id": "anaw-2016-1-section-45",
+      "draft": null,
+      "dossiers": [
+        "HOU-02"
+      ],
+      "areas": [
+        "Housing and residential tenancies"
+      ],
+      "title": "Renting Homes (Wales) Act 2016",
+      "provision": "Section 45",
+      "before_url": "https://www.legislation.gov.uk/anaw/2016/1/section/45/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/anaw/2016/1/section/45/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "anaw-2019-4-section-2",
+      "draft": null,
+      "dossiers": [
+        "LX-MAINT-02"
+      ],
+      "areas": [
+        "Legislative maintenance"
+      ],
+      "title": "Legislation (Wales) Act 2019",
+      "provision": "Section 2",
+      "before_url": "https://www.legislation.gov.uk/anaw/2019/4/section/2/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/anaw/2019/4/section/2/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-2-3-d",
+          "label": "Section 2(3)(d)",
+          "before": "facilitate use of the Welsh language.",
+          "after": "facilitate use of the Welsh language;",
+          "before_ids": [
+            "section-2-3-d"
+          ],
+          "after_ids": [
+            "section-2-3-d"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-2-3-e",
+          "label": "Section 2(3)(e)",
+          "before": null,
+          "after": "resolve any ambiguities, and correct any errors, in Welsh law.",
+          "before_ids": [],
+          "after_ids": [
+            "section-2-3-e"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The accessibility programme gains an express task of resolving ambiguities and correcting errors in Welsh law. The change applies to programmes for later Senedd terms.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/asc/2025/3/section/6"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "asc-2023-3-schedule-14",
+      "draft": null,
+      "dossiers": [
+        "PLN-02"
+      ],
+      "areas": [],
+      "title": "Historic Environment (Wales) Act 2023",
+      "provision": "Schedule 14",
+      "before_url": "https://www.legislation.gov.uk/asc/2023/3/schedule/14/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/asc/2023/3/schedule/14/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "asc-2023-3-section-88",
+      "draft": "PLN-D1",
+      "dossiers": [
+        "PLN-02"
+      ],
+      "areas": [
+        "Planning and built heritage"
+      ],
+      "title": "Historic Environment (Wales) Act 2023",
+      "provision": "Section 88",
+      "before_url": "https://www.legislation.gov.uk/asc/2023/3/section/88/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/asc/2023/3/section/88/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-88-4",
+          "label": "Section 88(4)",
+          "before": null,
+          "after": "This section is subject to section 20(1)(c)(ii)of the Infrastructure (Wales) Act 2024 (authorisation by listed building consent not required for development to the extent that infrastructure consent is required).",
+          "before_ids": [],
+          "after_ids": [
+            "section-88-4"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "A new subsection directs readers to the infrastructure consent exception. The Welsh and English descriptions name different consents. The English recording-body draft would leave this Welsh provision alone.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/asc/2024/3/schedule/3/paragraph/15/4"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "asc-2023-3-section-89",
+      "draft": "PLN-D1",
+      "dossiers": [
+        "PLN-01",
+        "PLN-02"
+      ],
+      "areas": [
+        "Planning and built heritage"
+      ],
+      "title": "Historic Environment (Wales) Act 2023",
+      "provision": "Section 89",
+      "before_url": "https://www.legislation.gov.uk/asc/2023/3/section/89/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/asc/2023/3/section/89/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "asc-2023-3-section-97",
+      "draft": "PLN-D1",
+      "dossiers": [
+        "PLN-01",
+        "PLN-02"
+      ],
+      "areas": [
+        "Planning and built heritage"
+      ],
+      "title": "Historic Environment (Wales) Act 2023",
+      "provision": "Section 97",
+      "before_url": "https://www.legislation.gov.uk/asc/2023/3/section/97/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/asc/2023/3/section/97/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "asp-2002-13-section-21",
+      "draft": null,
+      "dossiers": [
+        "INF-04"
+      ],
+      "areas": [],
+      "title": "Freedom of Information (Scotland) Act 2002",
+      "provision": "Section 21",
+      "before_url": "https://www.legislation.gov.uk/asp/2002/13/section/21/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/asp/2002/13/section/21/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        3,
+        3
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "asp-2010-13-section-113",
+      "draft": null,
+      "dossiers": [
+        "REP-01"
+      ],
+      "areas": [],
+      "title": "Criminal Justice and Licensing (Scotland) Act 2010",
+      "provision": "Section 113",
+      "before_url": "https://www.legislation.gov.uk/asp/2010/13/section/113/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/asp/2010/13/section/113/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "eur-2016-679-article-15",
+      "draft": null,
+      "dossiers": [
+        "DAT-01",
+        "DAT-02",
+        "INF-01"
+      ],
+      "areas": [
+        "Data protection and digital regulation"
+      ],
+      "title": "Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (United Kingdom General Data Protection Regulation) (Text with EEA relevance)",
+      "provision": "Article 15",
+      "before_url": "https://www.legislation.gov.uk/eur/2016/679/article/15/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/eur/2016/679/article/15/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "article-15-1-f",
+          "label": "Article 15(1)(f)",
+          "before": "the right to lodge a complaint with the Commissioner;",
+          "after": "the right to make a complaint to the Commission under section 165 of the 2018 Act;",
+          "before_ids": [
+            "article-15-1-f"
+          ],
+          "after_ids": [
+            "article-15-1-f"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "article-15-1-h",
+          "label": "Article 15(1)(h)",
+          "before": "the existence of automated decision-making, including profiling, referred to in Article 22(1) and (4) and, at least in those cases, meaningful information about the logic involved, as well as the significance and the envisaged consequences of such processing for the data subject.",
+          "after": "the existence of automated decision-making, including profiling, which is subject to the requirement to provide safeguards under Article 22C and, at least in those cases, meaningful information about the logic involved, as well as the significance and the envisaged consequences of such processing for the data subject.",
+          "before_ids": [
+            "article-15-1-h"
+          ],
+          "after_ids": [
+            "article-15-1-h"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "article-15-2",
+          "label": "Article 15(2)",
+          "before": "Where personal data are transferred to a third country or to an international organisation, the data subject shall have the right to be informed of the appropriate safeguards pursuant to Article 46 relating to the transfer.",
+          "after": "Where personal data are transferred to a third country or to an international organisation in reliance on Article 46, the data subject shall have the right to be informed of the safeguards provided in accordance with Article 46(1A)(a)(i) or (b)(i) for the purposes of the transfer.",
+          "before_ids": [
+            "article-15-2"
+          ],
+          "after_ids": [
+            "article-15-2"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "article-15-1-ea",
+          "label": "Article 15(1)(ea)",
+          "before": null,
+          "after": "the right to make a complaint to the controller under section 164A of the 2018 Act;",
+          "before_ids": [],
+          "after_ids": [
+            "article-15-1-ea"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The changes concern complaints, automated decisions and overseas transfers. The retrospective search provision already appears in the earlier reconstruction.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/schedule/10/paragraph/5/2",
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/schedule/10/paragraph/5/3",
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/schedule/6/paragraph/5",
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/schedule/9/paragraph/4/a",
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/schedule/9/paragraph/4/b",
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/3/paragraph/41/4/d"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "nisi-2006-1459-article-5B",
+      "draft": null,
+      "dossiers": [
+        "HOU-02"
+      ],
+      "areas": [
+        "Housing and residential tenancies"
+      ],
+      "title": "The Private Tenancies (Northern Ireland) Order 2006",
+      "provision": "Article 5B",
+      "before_url": "https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ssi-2004-520-regulation-16",
+      "draft": "DR-INF-01",
+      "dossiers": [
+        "INF-02"
+      ],
+      "areas": [
+        "Public access to information"
+      ],
+      "title": "The Environmental Information (Scotland) Regulations 2004",
+      "provision": "Regulation 16",
+      "before_url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/16/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/16/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ssi-2011-176-regulation-3",
+      "draft": null,
+      "dossiers": [
+        "HOU-02"
+      ],
+      "areas": [
+        "Housing and residential tenancies"
+      ],
+      "title": "The Tenancy Deposit Schemes (Scotland) Regulations 2011",
+      "provision": "Regulation 3",
+      "before_url": "https://www.legislation.gov.uk/ssi/2011/176/regulation/3/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ssi/2011/176/regulation/3/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ssi-2011-176-regulation-42",
+      "draft": null,
+      "dossiers": [
+        "HOU-02"
+      ],
+      "areas": [
+        "Housing and residential tenancies"
+      ],
+      "title": "The Tenancy Deposit Schemes (Scotland) Regulations 2011",
+      "provision": "Regulation 42",
+      "before_url": "https://www.legislation.gov.uk/ssi/2011/176/regulation/42/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ssi/2011/176/regulation/42/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1970-9-section-59A",
+      "draft": "TX-D1",
+      "dossiers": [
+        "TX-01"
+      ],
+      "areas": [
+        "Taxation"
+      ],
+      "title": "Taxes Management Act 1970",
+      "provision": "Section 59A",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1971-77-section-3",
+      "draft": null,
+      "dossiers": [
+        "LX-IMM-01"
+      ],
+      "areas": [
+        "Immigration and nationality"
+      ],
+      "title": "Immigration Act 1971",
+      "provision": "Section 3",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1971/77/section/3/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1971/77/section/3/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-3-1-c-iv",
+          "label": "Section 3(1)(c)(iv)",
+          "before": "a condition requiring him to report to an immigration officer or the Secretary of State; and",
+          "after": "a condition requiring him to report to an immigration officer or the Secretary of State; ...",
+          "before_ids": [
+            "section-3-1-c-iv"
+          ],
+          "after_ids": [
+            "section-3-1-c-iv"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1-c-v",
+          "label": "Section 3(1)(c)(v)",
+          "before": "a condition about residence.",
+          "after": "a condition about residence;",
+          "before_ids": [
+            "section-3-1-c-v"
+          ],
+          "after_ids": [
+            "section-3-1-c-v"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1-c-vi",
+          "label": "Section 3(1)(c)(vi)",
+          "before": null,
+          "after": "an electronic monitoring condition (see Schedule 1A);",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1-c-vi"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1-c-vii",
+          "label": "Section 3(1)(c)(vii)",
+          "before": null,
+          "after": "a condition requiring the person to be at a particular place between particular times, either on particular days or on any day;",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1-c-vii"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1-c-viii",
+          "label": "Section 3(1)(c)(viii)",
+          "before": null,
+          "after": "a condition requiring the person to remain within a particular area;",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1-c-viii"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1-c-ix",
+          "label": "Section 3(1)(c)(ix)",
+          "before": null,
+          "after": "a condition prohibiting the person from being in a particular area;",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1-c-ix"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1-c-x",
+          "label": "Section 3(1)(c)(x)",
+          "before": null,
+          "after": "such other conditions as the Secretary of State thinks fit.",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1-c-x"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1A",
+          "label": "Section 3(1A)",
+          "before": null,
+          "after": "A condition under any of sub-paragraphs (vi) to (x) of subsection (1)(c) may be attached to limited leave to enter or remain in the United Kingdom given to a person only if the Secretary of State considers that—",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1A"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1A-a",
+          "label": "Section 3(1A)(a)",
+          "before": null,
+          "after": "the person poses a threat to national security,",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1A-a"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1A-b",
+          "label": "Section 3(1A)(b)",
+          "before": null,
+          "after": "the person poses a threat to the safety of the public, a section of the public, a particular individual or particular individuals,",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1A-b"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1A-c",
+          "label": "Section 3(1A)(c)",
+          "before": null,
+          "after": "the person has committed an offence that is specified, or falls within a description specified, in Schedule 1 to the Serious Crime Act 2007 (serious offences),",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1A-c"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1A-d",
+          "label": "Section 3(1A)(d)",
+          "before": null,
+          "after": "the person has committed—",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1A-d"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1A-d-i",
+          "label": "Section 3(1A)(d)(i)",
+          "before": null,
+          "after": "an offence that is specified in Part 2 of Schedule 18 to the Sentencing Code (specified sexual offences),",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1A-d-i"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1A-d-ii",
+          "label": "Section 3(1A)(d)(ii)",
+          "before": null,
+          "after": "a sexual offence for the purposes of section 210A of the Criminal Procedure (Scotland) Act 1995 (extended sentences), or",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1A-d-ii"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1A-d-iii",
+          "label": "Section 3(1A)(d)(iii)",
+          "before": null,
+          "after": "an offence that is specified in Part 2 of Schedule 2 to the Criminal Justice (Northern Ireland) Order 2008 (S.I. 2008/1216 (N.I. 1)) (specified sexual offences), or",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1A-d-iii"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1A-e",
+          "label": "Section 3(1A)(e)",
+          "before": null,
+          "after": "the person—",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1A-e"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1A-e-i",
+          "label": "Section 3(1A)(e)(i)",
+          "before": null,
+          "after": "has committed, or is suspected of having committed, an offence outside the United Kingdom, and",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1A-e-i"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1A-e-ii",
+          "label": "Section 3(1A)(e)(ii)",
+          "before": null,
+          "after": "the act constituting the offence would, if it had been done in any part of the United Kingdom, have constituted an offence within paragraph (c) or (d) (other than an offence within paragraph (xxviii) of the definition of “sexual offence” in section 210A(10) of the Criminal Procedure (Scotland) Act 2010).",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1A-e-ii"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-3-1B",
+          "label": "Section 3(1B)",
+          "before": null,
+          "after": "For the purposes of subsection (1A)(e) an act punishable under the law in force in a country or territory outside the United Kingdom constitutes an offence under that law however it is described in that law.",
+          "before_ids": [],
+          "after_ids": [
+            "section-3-1B"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The list of possible conditions on limited leave expands. Subsections (1A) and (1B) qualify the new powers.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2025/31/section/46/2/a/i",
+        "https://www.legislation.gov.uk/id/ukpga/2025/31/section/46/2/a/ii",
+        "https://www.legislation.gov.uk/id/ukpga/2025/31/section/46/2/b"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1974-39-section-12",
+      "draft": null,
+      "dossiers": [
+        "FIN-02"
+      ],
+      "areas": [],
+      "title": "Consumer Credit Act 1974",
+      "provision": "Section 12",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1974/39/section/12/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1974/39/section/12/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1974-39-section-75",
+      "draft": null,
+      "dossiers": [
+        "FIN-02"
+      ],
+      "areas": [],
+      "title": "Consumer Credit Act 1974",
+      "provision": "Section 75",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1974/39/section/75/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1974/39/section/75/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1978-30-section-14",
+      "draft": "TX-D1",
+      "dossiers": [],
+      "areas": [],
+      "title": "Interpretation Act 1978",
+      "provision": "Section 14",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1978/30/section/14/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1978/30/section/14/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1978-30-section-16",
+      "draft": null,
+      "dossiers": [
+        "LX-MAINT-01",
+        "REP-01"
+      ],
+      "areas": [
+        "Legislative maintenance"
+      ],
+      "title": "Interpretation Act 1978",
+      "provision": "Section 16",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1984-27-section-14",
+      "draft": null,
+      "dossiers": [
+        "TRA-01"
+      ],
+      "areas": [
+        "Road traffic regulation"
+      ],
+      "title": "Road Traffic Regulation Act 1984",
+      "provision": "Section 14",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1984/27/section/14/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1984/27/section/14/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1984-27-section-15",
+      "draft": null,
+      "dossiers": [
+        "TRA-01"
+      ],
+      "areas": [
+        "Road traffic regulation"
+      ],
+      "title": "Road Traffic Regulation Act 1984",
+      "provision": "Section 15",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1984/27/section/15/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1984/27/section/15/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1988-33-section-133",
+      "draft": null,
+      "dossiers": [
+        "REP-01"
+      ],
+      "areas": [],
+      "title": "Criminal Justice Act 1988",
+      "provision": "Section 133",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1988/33/section/133/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1988/33/section/133/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-133-h",
+          "label": "Section 133(5)(h) · E+W+N.I.",
+          "before": "on an appeal under Schedule 9 to the National Security Act 2023.",
+          "after": "on an appeal under section 33D or Schedule 9 to the National Security Act 2023.",
+          "before_ids": [
+            "section-133-h"
+          ],
+          "after_ids": [
+            "section-133-h"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-133-5-h",
+          "label": "Section 133(5)(h) · S",
+          "before": "on an appeal under Schedule 9 to the National Security Act 2023.",
+          "after": "on an appeal under section 33D or Schedule 9 to the National Security Act 2023.",
+          "before_ids": [
+            "section-133-5-h"
+          ],
+          "after_ids": [
+            "section-133-5-h"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "Both territorial versions add section 33D as a route to reversal. The assessment provisions considered in REP-01 match within each version.",
+      "variants": [
+        "E+W+N.I.",
+        "S"
+      ],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2026/24/schedule/paragraph/4"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1990-8-schedule-7A-paragraph-13",
+      "draft": null,
+      "dossiers": [
+        "ENV-01"
+      ],
+      "areas": [
+        "Environmental assessment and biodiversity"
+      ],
+      "title": "Town and Country Planning Act 1990",
+      "provision": "Schedule 7A, paragraph 13",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1990/8/schedule/7A/paragraph/13/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1990/8/schedule/7A/paragraph/13/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1990-8-schedule-7A-paragraph-2",
+      "draft": null,
+      "dossiers": [
+        "ENV-01"
+      ],
+      "areas": [],
+      "title": "Town and Country Planning Act 1990",
+      "provision": "Schedule 7A, paragraph 2",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1990/8/schedule/7A/paragraph/2/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1990/8/schedule/7A/paragraph/2/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1990-9-section-1",
+      "draft": null,
+      "dossiers": [
+        "PLN-03"
+      ],
+      "areas": [],
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "provision": "Section 1",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/1/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/1/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1990-9-section-7",
+      "draft": "PLN-D1",
+      "dossiers": [
+        "PLN-01",
+        "PLN-03"
+      ],
+      "areas": [
+        "Planning and built heritage"
+      ],
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "provision": "Section 7",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/7/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/7/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1990-9-section-8",
+      "draft": "PLN-D1",
+      "dossiers": [
+        "PLN-01"
+      ],
+      "areas": [
+        "Planning and built heritage"
+      ],
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "provision": "Section 8",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/8/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/8/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": true
+    },
+    {
+      "id": "ukpga-1990-9-section-9",
+      "draft": "PLN-D1",
+      "dossiers": [
+        "PLN-01",
+        "PLN-03"
+      ],
+      "areas": [],
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "provision": "Section 9",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/9/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/9/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1990-9-section-91",
+      "draft": "PLN-D1",
+      "dossiers": [
+        "PLN-01"
+      ],
+      "areas": [
+        "Planning and built heritage"
+      ],
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "provision": "Section 91",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/91/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/91/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1990-9-section-92",
+      "draft": "PLN-D1",
+      "dossiers": [],
+      "areas": [],
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "provision": "Section 92",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/92/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/92/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1990-9-section-93",
+      "draft": "PLN-D1",
+      "dossiers": [
+        "PLN-01"
+      ],
+      "areas": [],
+      "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+      "provision": "Section 93",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1990/9/section/93/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1995-35-section-28",
+      "draft": null,
+      "dossiers": [
+        "REP-01"
+      ],
+      "areas": [],
+      "title": "Criminal Appeal Act 1995",
+      "provision": "Section 28",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1995/35/section/28/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1995/35/section/28/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1995-35-section-33",
+      "draft": null,
+      "dossiers": [
+        "REP-01"
+      ],
+      "areas": [],
+      "title": "Criminal Appeal Act 1995",
+      "provision": "Section 33",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1995/35/section/33/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1995/35/section/33/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1996-18-section-230",
+      "draft": null,
+      "dossiers": [
+        "EM-01"
+      ],
+      "areas": [
+        "Employment"
+      ],
+      "title": "Employment Rights Act 1996",
+      "provision": "Section 230",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1996/18/section/230/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1996/18/section/230/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-1997-12-section-2",
+      "draft": "CJ-D1",
+      "dossiers": [
+        "CJ-01"
+      ],
+      "areas": [],
+      "title": "Civil Procedure Act 1997",
+      "provision": "Section 2",
+      "before_url": "https://www.legislation.gov.uk/ukpga/1997/12/section/2/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/1997/12/section/2/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2000-36-section-10",
+      "draft": null,
+      "dossiers": [
+        "INF-02",
+        "INF-03"
+      ],
+      "areas": [],
+      "title": "Freedom of Information Act 2000",
+      "provision": "Section 10",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/10/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/10/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-10-5-b",
+          "label": "Section 10(5)(b)",
+          "before": "confer a discretion on the Commissioner.",
+          "after": "confer a discretion on the Commission.",
+          "before_ids": [
+            "section-10-5-b"
+          ],
+          "after_ids": [
+            "section-10-5-b"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "Under subsection (5)(b), regulations may now confer a discretion on the Commission. The ordinary response deadline in subsection (1) matches.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/2/paragraph/12/2"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2000-36-section-17",
+      "draft": null,
+      "dossiers": [
+        "INF-04"
+      ],
+      "areas": [],
+      "title": "Freedom of Information Act 2000",
+      "provision": "Section 17",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/17/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/17/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2000-36-section-39",
+      "draft": null,
+      "dossiers": [
+        "INF-01"
+      ],
+      "areas": [],
+      "title": "Freedom of Information Act 2000",
+      "provision": "Section 39",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/39/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/39/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2000-36-section-40",
+      "draft": null,
+      "dossiers": [
+        "INF-01"
+      ],
+      "areas": [
+        "Data protection and digital regulation"
+      ],
+      "title": "Freedom of Information Act 2000",
+      "provision": "Section 40",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/40/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/40/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-40-4A-b",
+          "label": "Section 40(4A)(b)",
+          "before": "on a request under section 45(1)(b) of that Act (law enforcement processing: right of access by the data subject), the information would be withheld in reliance on subsection (4) of that section.",
+          "after": "on a request under section 45(1)(b) of that Act (law enforcement processing: right of access by the data subject), the information would be withheld in reliance on section 45(4) or 78A of that Act.",
+          "before_ids": [
+            "section-40-4A-b"
+          ],
+          "after_ids": [
+            "section-40-4A-b"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-40-5B-d",
+          "label": "Section 40(5B)(d)",
+          "before": "on a request under section 45(1)(a) of the Data Protection Act 2018 (law enforcement processing: right of access by the data subject), the information would be withheld in reliance on subsection (4) of that section.",
+          "after": "on a request under section 45(1)(a) of the Data Protection Act 2018 (law enforcement processing: right of access by the data subject), the information would be withheld in reliance on section 45(4) or 78A of that Act.",
+          "before_ids": [
+            "section-40-5B-d"
+          ],
+          "after_ids": [
+            "section-40-5B-d"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-40-8",
+          "label": "Section 40(8)",
+          "before": "In determining for the purposes of this section whether the lawfulness principle in Article 5(1)(a) of the UK GDPR would be contravened by the disclosure of information, Article 6(1) of the UK GDPR (lawfulness) is to be read as if the second sub-paragraph (disapplying the legitimate interests gateway in relation to public authorities) were omitted.",
+          "after": "In determining for the purposes of this section whether the lawfulness principle in Article 5(1)(a) of the UK GDPR would be contravened by the disclosure of information, Article 6(1) of the UK GDPR (lawfulness) is to be read as if the second sub-paragraph (disapplying the legitimate interests gateways in relation to public authorities) disapplied only the gateway in point (ea) (recognised legitimate interests).",
+          "before_ids": [
+            "section-40-8"
+          ],
+          "after_ids": [
+            "section-40-8"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The law enforcement passages now refer to section 78A as well as section 45(4). The legitimate interests rule also changes.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/section/70/9/a",
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/section/88/11"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2000-36-section-45",
+      "draft": null,
+      "dossiers": [
+        "INF-04"
+      ],
+      "areas": [],
+      "title": "Freedom of Information Act 2000",
+      "provision": "Section 45",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/45/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/45/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-45-4",
+          "label": "Section 45(4)",
+          "before": "Before issuing or revising any code under this section, the Minister for the Cabinet Office shall consult the Commissioner.",
+          "after": "Before issuing or revising any code under this section, the Minister for the Cabinet Office shall consult the Commission.",
+          "before_ids": [
+            "section-45-4"
+          ],
+          "after_ids": [
+            "section-45-4"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The change identifies the Information Commission as the body to consult about the code of practice.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/2/paragraph/12/8"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2000-36-section-50",
+      "draft": null,
+      "dossiers": [
+        "INF-04"
+      ],
+      "areas": [],
+      "title": "Freedom of Information Act 2000",
+      "provision": "Section 50",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/50/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/50/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-50-1",
+          "label": "Section 50(1)",
+          "before": "Any person (in this section referred to as “the complainant”) may apply to the Commissioner for a decision whether, in any specified respect, a request for information made by the complainant to a public authority has been dealt with in accordance with the requirements of Part I.",
+          "after": "Any person (in this section referred to as “the complainant”) may apply to the Commission for a decision whether, in any specified respect, a request for information made by the complainant to a public authority has been dealt with in accordance with the requirements of Part I.",
+          "before_ids": [
+            "section-50-1"
+          ],
+          "after_ids": [
+            "section-50-1"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-50-2",
+          "label": "Section 50(2)",
+          "before": "On receiving an application under this section, the Commissioner shall make a decision unless it appears to him—",
+          "after": "On receiving an application under this section, the Commission shall make a decision unless it appears to the Commission—",
+          "before_ids": [
+            "section-50-2"
+          ],
+          "after_ids": [
+            "section-50-2"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-50-3",
+          "label": "Section 50(3)",
+          "before": "Where the Commissioner has received an application under this section, he shall either—",
+          "after": "Where the Commission has received an application under this section, the Commission shall either—",
+          "before_ids": [
+            "section-50-3"
+          ],
+          "after_ids": [
+            "section-50-3"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-50-3-a",
+          "label": "Section 50(3)(a)",
+          "before": "notify the complainant that he has not made any decision under this section as a result of the application and of his grounds for not doing so, or",
+          "after": "notify the complainant that it has not made any decision under this section as a result of the application and of the grounds for not doing so, or",
+          "before_ids": [
+            "section-50-3-a"
+          ],
+          "after_ids": [
+            "section-50-3-a"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-50-3-b",
+          "label": "Section 50(3)(b)",
+          "before": "serve notice of his decision (in this Act referred to as a “decision notice”) on the complainant and the public authority.",
+          "after": "serve notice of its decision (in this Act referred to as a “decision notice”) on the complainant and the public authority.",
+          "before_ids": [
+            "section-50-3-b"
+          ],
+          "after_ids": [
+            "section-50-3-b"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-50-4",
+          "label": "Section 50(4)",
+          "before": "Where the Commissioner decides that a public authority—",
+          "after": "Where the Commission decides that a public authority—",
+          "before_ids": [
+            "section-50-4"
+          ],
+          "after_ids": [
+            "section-50-4"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The Commission replaces the Commissioner in the decision procedure. Transitional provision carries existing business across.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/2/paragraph/12/12/b",
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/2/paragraph/12/12/c/i",
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/2/paragraph/12/12/c/ii",
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/2/paragraph/12/12/d/i/aa",
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/2/paragraph/12/12/d/i/bb",
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/2/paragraph/12/12/d/ii/aa",
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/2/paragraph/12/12/d/ii/bb",
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/2/paragraph/12/12/d/iii",
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/2/paragraph/12/12/e"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2000-36-section-8",
+      "draft": null,
+      "dossiers": [
+        "INF-01"
+      ],
+      "areas": [],
+      "title": "Freedom of Information Act 2000",
+      "provision": "Section 8",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/8/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2000/36/section/8/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2000-8-section-19",
+      "draft": null,
+      "dossiers": [
+        "FIN-01"
+      ],
+      "areas": [
+        "Banking and financial services"
+      ],
+      "title": "Financial Services and Markets Act 2000",
+      "provision": "Section 19",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2000/8/section/19/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2000/8/section/19/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2000-8-section-22",
+      "draft": null,
+      "dossiers": [
+        "FIN-01"
+      ],
+      "areas": [
+        "Banking and financial services"
+      ],
+      "title": "Financial Services and Markets Act 2000",
+      "provision": "Section 22",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2000/8/section/22/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2000/8/section/22/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [
+        "E+W+S",
+        "N.I."
+      ],
+      "retained": [
+        2,
+        2
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2000-8-section-347",
+      "draft": null,
+      "dossiers": [
+        "FIN-01"
+      ],
+      "areas": [
+        "Banking and financial services"
+      ],
+      "title": "Financial Services and Markets Act 2000",
+      "provision": "Section 347",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2000/8/section/347/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2000/8/section/347/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        2,
+        2
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2000-8-section-39",
+      "draft": null,
+      "dossiers": [
+        "FIN-01"
+      ],
+      "areas": [
+        "Banking and financial services"
+      ],
+      "title": "Financial Services and Markets Act 2000",
+      "provision": "Section 39",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2000/8/section/39/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2000/8/section/39/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2004-34-section-212",
+      "draft": "HOU-D1",
+      "dossiers": [
+        "HOU-01"
+      ],
+      "areas": [
+        "Housing and residential tenancies"
+      ],
+      "title": "Housing Act 2004",
+      "provision": "Section 212",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/212/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/212/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-212-1",
+          "label": "Section 212(1)",
+          "before": "The Secretary of State must make arrangements for securing that one or more tenancy deposit schemes are available for the purpose of safeguarding tenancy deposits paid in connection with shorthold tenancies.",
+          "after": "The Secretary of State must make arrangements for securing that one or more tenancy deposit schemes are available for the purpose of safeguarding tenancy deposits paid in connection with assured tenancies.",
+          "before_ids": [
+            "section-212-1"
+          ],
+          "after_ids": [
+            "section-212-1"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-212-2-a",
+          "label": "Section 212(2)(a)",
+          "before": "is made for the purpose of safeguarding tenancy deposits paid in connection with shorthold tenancies and facilitating the resolution of disputes arising in connection with such deposits, and",
+          "after": "is made for the purpose of safeguarding tenancy deposits paid in connection with assured tenancies and facilitating the resolution of disputes arising in connection with such deposits, and",
+          "before_ids": [
+            "section-212-2-a"
+          ],
+          "after_ids": [
+            "section-212-2-a"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-212-8",
+          "label": "Section 212(8)",
+          "before": null,
+          "after": "“assured tenancy” means an assured tenancy within the meaning of Chapter 1 of Part 1 of the Housing Act 1988 (for transitional provision see Schedule 6 to the Renters’ Rights Act 2025);",
+          "before_ids": [],
+          "after_ids": [
+            "section-212-8"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            2,
+            2
+          ]
+        },
+        {
+          "anchor": "section-212-8",
+          "label": "Section 212(8)",
+          "before": "“shorthold tenancy” means an assured shorthold tenancy of a dwelling-house in England within the meaning of Chapter 2 of Part 1 of the Housing Act 1988 (c. 50);\n“tenancy deposit”, in relation to a shorthold tenancy, means any money intended to be held (by the landlord or otherwise) as security for—",
+          "after": "“tenancy deposit”, in relation to an assured tenancy, means any money intended to be held (by the landlord or otherwise) as security for—",
+          "before_ids": [
+            "section-212-8"
+          ],
+          "after_ids": [
+            "section-212-8"
+          ],
+          "before_blocks": [
+            5,
+            6
+          ],
+          "after_blocks": [
+            6,
+            6
+          ]
+        },
+        {
+          "anchor": "section-212-9-a",
+          "label": "Section 212(9)(a)",
+          "before": "references to a landlord or landlords in relation to any shorthold tenancy or tenancies include references to a person or persons acting on his or their behalf in relation to the tenancy or tenancies, and",
+          "after": "references to a landlord or landlords in relation to any assured tenancy or tenancies include references to a person or persons acting on his or their behalf in relation to the tenancy or tenancies, and",
+          "before_ids": [
+            "section-212-9-a"
+          ],
+          "after_ids": [
+            "section-212-9-a"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The deposit scheme provisions and definitions move from shorthold to assured tenancies, subject to the commencement and transitional rules.",
+      "variants": [],
+      "retained": [
+        0,
+        9
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/2/a",
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/2/b",
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/2/c/i",
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/2/c/ii",
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/2/c/iii",
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/2/d"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2004-34-section-213",
+      "draft": "HOU-D1",
+      "dossiers": [
+        "HOU-01",
+        "HOU-02",
+        "HOU-03"
+      ],
+      "areas": [
+        "Housing and residential tenancies"
+      ],
+      "title": "Housing Act 2004",
+      "provision": "Section 213",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/213/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/213/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-213-1",
+          "label": "Section 213(1)",
+          "before": "Any tenancy deposit paid to a person in connection with a shorthold tenancy must, as from the time when it is received, be dealt with in accordance with an authorised scheme.",
+          "after": "Any tenancy deposit paid to a person in connection with an assured tenancy must, as from the time when it is received, be dealt with in accordance with an authorised scheme.",
+          "before_ids": [
+            "section-213-1"
+          ],
+          "after_ids": [
+            "section-213-1"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-213-2",
+          "label": "Section 213(2)",
+          "before": "No person may require the payment of a tenancy deposit in connection with a shorthold tenancy which is not to be subject to the requirement in subsection (1).",
+          "after": "No person may require the payment of a tenancy deposit in connection with an assured tenancy which is not to be subject to the requirement in subsection (1).",
+          "before_ids": [
+            "section-213-2"
+          ],
+          "after_ids": [
+            "section-213-2"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-213-3",
+          "label": "Section 213(3)",
+          "before": "Where a landlord receives a tenancy deposit in connection with a shorthold tenancy, the initial requirements of an authorised scheme must be complied with by the landlord in relation to the deposit within the period of 30 days beginning with the date on which it is received.",
+          "after": "Where a landlord receives a tenancy deposit in connection with an assured tenancy, the initial requirements of an authorised scheme must be complied with by the landlord in relation to the deposit within the period of 30 days beginning with the date on which it is received.",
+          "before_ids": [
+            "section-213-3"
+          ],
+          "after_ids": [
+            "section-213-3"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-213-7",
+          "label": "Section 213(7)",
+          "before": "No person may, in connection with a shorthold tenancy, require a deposit which consists of property other than money.",
+          "after": "No person may, in connection with an assured tenancy, require a deposit which consists of property other than money.",
+          "before_ids": [
+            "section-213-7"
+          ],
+          "after_ids": [
+            "section-213-7"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The tenancy category changes in four subsections. The 30-day wording in subsection (3) and the proposed insertion point after subsection (6) survive.",
+      "variants": [],
+      "retained": [
+        0,
+        4
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/3"
+      ],
+      "amendment_site": true
+    },
+    {
+      "id": "ukpga-2004-34-section-214",
+      "draft": "HOU-D1",
+      "dossiers": [
+        "HOU-01",
+        "HOU-03"
+      ],
+      "areas": [],
+      "title": "Housing Act 2004",
+      "provision": "Section 214",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/214/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/214/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-214-1",
+          "label": "Section 214(1)",
+          "before": "Where a tenancy deposit has been paid in connection with a shorthold tenancy on or after 6 April 2007 , the tenant or any relevant person (as defined by section 213(10)) may make an application to the county court on the grounds—",
+          "after": "Where a tenancy deposit has been paid in connection with an assured tenancy , the tenant or any relevant person (as defined by section 213(10)) may make an application to the county court on the grounds—",
+          "before_ids": [
+            "section-214-1"
+          ],
+          "after_ids": [
+            "section-214-1"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-214-5",
+          "label": "Section 214(5)",
+          "before": "Where any deposit given in connection with a shorthold tenancy could not be lawfully required as a result of section 213(7), the property in question is recoverable from the person holding it by the person by whom it was given as a deposit.",
+          "after": "Where any deposit given in connection with an assured tenancy could not be lawfully required as a result of section 213(7), the property in question is recoverable from the person holding it by the person by whom it was given as a deposit.",
+          "before_ids": [
+            "section-214-5"
+          ],
+          "after_ids": [
+            "section-214-5"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-214-1ZA",
+          "label": "Section 214(1ZA)",
+          "before": null,
+          "after": "In relation to a tenancy that, immediately before the commencement date, was an assured shorthold tenancy, subsection (1) applies as if after “assured tenancy”, in the first place it occurs, there were inserted “on or after 6 April 2007”.",
+          "before_ids": [],
+          "after_ids": [
+            "section-214-1ZA"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-214-1ZB",
+          "label": "Section 214(1ZB)",
+          "before": null,
+          "after": "In subsection (1ZA)—\n“assured shorthold tenancy” means an assured shorthold tenancy within the meaning of Chapter 2 of Part 1 of the Housing Act 1988 as it had effect before the amendments made by the Renters’ Rights Act 2025;\n“the commencement date” has the meaning given by section 146(3) of the Renters’ Rights Act 2025.",
+          "before_ids": [],
+          "after_ids": [
+            "section-214-1ZB"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            3
+          ]
+        }
+      ],
+      "reason": "The route to a county court order is recast for assured tenancies. New subsections address tenancies that were assured shortholds immediately before commencement.",
+      "variants": [],
+      "retained": [
+        0,
+        3
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/4/a/i",
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/4/a/ii",
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/4/b",
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/4/c"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2004-34-section-215",
+      "draft": "HOU-D1",
+      "dossiers": [
+        "HOU-01",
+        "HOU-03"
+      ],
+      "areas": [],
+      "title": "Housing Act 2004",
+      "provision": "Section 215",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-215-1n1",
+          "label": "Section 215(1)",
+          "before": "Subject to subsection (2A), if (whether before, on or after 6 April 2007) a tenancy deposit has been paid in connection with a shorthold tenancy, no section 21 notice may be given in relation to the tenancy at a time when the deposit is not being held in accordance with an authorised scheme.",
+          "after": "Where a tenancy deposit has been paid in connection with an assured tenancy, the court may make an order for possession of the dwelling-house let on the assured tenancy only if the tenancy deposit is being held in accordance with an authorised scheme.",
+          "before_ids": [
+            "section-215-1"
+          ],
+          "after_ids": [
+            "section-215-1n1"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-215-1A",
+          "label": "Section 215(1A)",
+          "before": "Subject to subsection (2A), if a tenancy deposit has been paid in connection with a shorthold tenancy on or after 6 April 2007, no section 21 notice may be given in relation to the tenancy at a time when section 213(3) has not been complied with in relation to the deposit.",
+          "after": null,
+          "before_ids": [
+            "section-215-1A"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215-2n1",
+          "label": "Section 215(2)",
+          "before": "Subject to subsection (2A), If section 213(6) is not complied with in relation to a deposit given in connection with a shorthold tenancy, no section 21 notice may be given in relation to the tenancy until such time as section 213(6)(a) is complied with.",
+          "after": "Where a tenancy deposit has been paid in connection with an assured tenancy, the court may make an order for possession of the dwelling-house let on the assured tenancy only if such requirements of the scheme as fell to be complied with by the landlord on receiving the tenancy deposit have been complied with (whether or not within the period mentioned by section 213(3)) in relation to the tenancy deposit.",
+          "before_ids": [
+            "section-215-2"
+          ],
+          "after_ids": [
+            "section-215-2n1"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-215-2A",
+          "label": "Section 215(2A)",
+          "before": "Subsections (1) , (1A) and (2) do not apply in a case where—",
+          "after": null,
+          "before_ids": [
+            "section-215-2A"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215-2A-a",
+          "label": "Section 215(2A)(a)",
+          "before": "the deposit has been returned to the tenant in full or with such deductions as are agreed between the landlord and tenant, or",
+          "after": null,
+          "before_ids": [
+            "section-215-2A-a"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215-2A-b",
+          "label": "Section 215(2A)(b)",
+          "before": "an application to the county court has been made under section 214(1) and has been determined by the court, withdrawn or settled by agreement between the parties.",
+          "after": null,
+          "before_ids": [
+            "section-215-2A-b"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215-3n1",
+          "label": "Section 215(3)",
+          "before": "If any deposit given in connection with a shorthold tenancy could not be lawfully required as a result of section 213(7), no section 21 notice may be given in relation to the tenancy until such time as the property in question is returned to the person by whom it was given as a deposit.",
+          "after": "Where a tenancy deposit has been paid in connection with an assured tenancy, the court may make an order for possession of the dwelling-house let on the assured tenancy only if the requirements of section 213(5) and (6)(a) have been complied with.",
+          "before_ids": [
+            "section-215-3"
+          ],
+          "after_ids": [
+            "section-215-3n1"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-215-4n1",
+          "label": "Section 215(4)",
+          "before": "In subsection (3) “deposit” has the meaning given by section 213(8).",
+          "after": "Subsections (1) to (3) do not apply in relation to an order for possession made on Ground 7A or 14 in Schedule 2 to the Housing Act 1988 (whether or not any other grounds for possession are met).",
+          "before_ids": [
+            "section-215-4"
+          ],
+          "after_ids": [
+            "section-215-4n1"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-215-5n1",
+          "label": "Section 215(5)",
+          "before": "In this section a “section 21 notice” means a notice under section 21(1)(b) or (4)(a) of the Housing Act 1988 (recovery of possession on termination of shorthold tenancy).",
+          "after": "Subsections (1) to (3) do not apply where—",
+          "before_ids": [
+            "section-215-5"
+          ],
+          "after_ids": [
+            "section-215-5n1"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-215-5-a",
+          "label": "Section 215(5)(a)",
+          "before": null,
+          "after": "the tenancy deposit has been returned to the tenant in full or with such deductions as are agreed between the landlord and tenant, or",
+          "before_ids": [],
+          "after_ids": [
+            "section-215-5-a"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-215-5-b",
+          "label": "Section 215(5)(b)",
+          "before": null,
+          "after": "an application to the county court has been made under section 214(1) and has been determined by that court, withdrawn or settled by agreement between the parties.",
+          "before_ids": [],
+          "after_ids": [
+            "section-215-5-b"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-215-6",
+          "label": "Section 215(6)",
+          "before": null,
+          "after": "If any deposit given in connection with an assured tenancy could not be lawfully required as a result of section 213(7), the court may not make an order for possession of the dwelling-house let on the assured tenancy until the property in question is returned to the person by whom it was given as a deposit.",
+          "before_ids": [],
+          "after_ids": [
+            "section-215-6"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-215-7",
+          "label": "Section 215(7)",
+          "before": null,
+          "after": "In subsection (6) “deposit” has the meaning given by section 213(8).",
+          "before_ids": [],
+          "after_ids": [
+            "section-215-7"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-215-8",
+          "label": "Section 215(8)",
+          "before": null,
+          "after": "In relation to an assured tenancy that was entered into before the commencement date, subsection (2) is to be read as if the words “on or after 6 April 2007” were inserted after “assured tenancy” in the first place it occurs.",
+          "before_ids": [],
+          "after_ids": [
+            "section-215-8"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-215-9",
+          "label": "Section 215(9)",
+          "before": null,
+          "after": "See also paragraph 11 of Schedule 6 to the Renters’ Rights Act 2025 (disapplication of amendments to this Chapter in relation to a tenancy that immediately before the commencement date was an assured tenancy other than an assured shorthold tenancy).",
+          "before_ids": [],
+          "after_ids": [
+            "section-215-9"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-215-10",
+          "label": "Section 215(10)",
+          "before": null,
+          "after": "In this section—\n“assured shorthold tenancy” means an assured shorthold tenancy within the meaning of Chapter 2 of Part 1 of the Housing Act 1988 as it had effect before the amendments made by the Renters’ Rights Act 2025;\n“the commencement date” has the meaning given by section 146(3) of the Renters’ Rights Act 2025;\n“the court” means a court having jurisdiction to make an order for possession of a dwelling-house let on an assured tenancy (see section 40 of the Housing Act 1988);\n“dwelling-house” has the same meaning as in Part 1 of the Housing Act 1988 (see section 45 of that Act).",
+          "before_ids": [],
+          "after_ids": [
+            "section-215-10"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            5
+          ]
+        }
+      ],
+      "reason": "The replaced text restricts possession orders, with exceptions. Earlier cases may still depend on the previous text.",
+      "variants": [],
+      "retained": [
+        0,
+        27
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/5"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2004-34-section-215A",
+      "draft": "HOU-D1",
+      "dossiers": [],
+      "areas": [],
+      "title": "Housing Act 2004",
+      "provision": "Section 215A",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215A/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215A/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-215A-1",
+          "label": "Section 215A(1)",
+          "before": "This section applies where—",
+          "after": null,
+          "before_ids": [
+            "section-215A-1"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-1-a",
+          "label": "Section 215A(1)(a)",
+          "before": "before 6 April 2007, a tenancy deposit has been received by a landlord in connection with a fixed term shorthold tenancy,",
+          "after": null,
+          "before_ids": [
+            "section-215A-1-a"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-1-b",
+          "label": "Section 215A(1)(b)",
+          "before": "on or after that date, a periodic shorthold tenancy is deemed to arise under section 5 of the Housing Act 1988 on the coming to an end of the fixed term tenancy,",
+          "after": null,
+          "before_ids": [
+            "section-215A-1-b"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-1-c",
+          "label": "Section 215A(1)(c)",
+          "before": "on the coming to an end of the fixed term tenancy, all or part of the deposit paid in connection with the fixed term tenancy is held in connection with the periodic tenancy, and",
+          "after": null,
+          "before_ids": [
+            "section-215A-1-c"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-1-d",
+          "label": "Section 215A(1)(d)",
+          "before": "the requirements of section 213(3), (5) and (6) have not been complied with by the landlord in relation to the deposit held in connection with the periodic tenancy.",
+          "after": null,
+          "before_ids": [
+            "section-215A-1-d"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-2",
+          "label": "Section 215A(2)",
+          "before": "If, on the commencement date—\nsection 213 applies in respect of the deposit that continues to be held in connection with the periodic tenancy, and any additional deposit held in connection with that tenancy, with the modifications set out in subsection (3).",
+          "after": null,
+          "before_ids": [
+            "section-215A-2"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            2
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-2-a",
+          "label": "Section 215A(2)(a)",
+          "before": "the periodic tenancy is in existence, and",
+          "after": null,
+          "before_ids": [
+            "section-215A-2-a"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-2-b",
+          "label": "Section 215A(2)(b)",
+          "before": "all or part of the deposit paid in connection with the fixed term tenancy continues to be held in connection with the periodic tenancy,",
+          "after": null,
+          "before_ids": [
+            "section-215A-2-b"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-3",
+          "label": "Section 215A(3)",
+          "before": "The modifications are that, instead of the things referred to in section 213(3) and (5) being required to be done within the time periods set out in section 213(3) and (6)(b), those things are required to be done—",
+          "after": null,
+          "before_ids": [
+            "section-215A-3"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-3-a",
+          "label": "Section 215A(3)(a)",
+          "before": "before the end of the period of 90 days beginning with the commencement date, or",
+          "after": null,
+          "before_ids": [
+            "section-215A-3-a"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-3-b",
+          "label": "Section 215A(3)(b)",
+          "before": "(if earlier) before the first day after the commencement date on which a court does any of the following in respect of the periodic tenancy—",
+          "after": null,
+          "before_ids": [
+            "section-215A-3-b"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-3-b-i",
+          "label": "Section 215A(3)(b)(i)",
+          "before": "determines an application under section 214 or decides an appeal against a determination under that section;",
+          "after": null,
+          "before_ids": [
+            "section-215A-3-b-i"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-3-b-ii",
+          "label": "Section 215A(3)(b)(ii)",
+          "before": "makes a determination as to whether to make an order for possession in proceedings under section 21 of the Housing Act 1988 or decides an appeal against such a determination.",
+          "after": null,
+          "before_ids": [
+            "section-215A-3-b-ii"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-4",
+          "label": "Section 215A(4)",
+          "before": "If, on the commencement date—\nthe requirements of section 213(3), (5) and (6) are treated as if they had been complied with by the landlord in relation to any deposit that was held in connection with the periodic tenancy.",
+          "after": null,
+          "before_ids": [
+            "section-215A-4"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            2
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-4-a",
+          "label": "Section 215A(4)(a)",
+          "before": "the periodic tenancy is no longer in existence, or",
+          "after": null,
+          "before_ids": [
+            "section-215A-4-a"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-4-b",
+          "label": "Section 215A(4)(b)",
+          "before": "no deposit continues to be held in connection with the periodic tenancy,",
+          "after": null,
+          "before_ids": [
+            "section-215A-4-b"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-215A-5",
+          "label": "Section 215A(5)",
+          "before": "In this section “the commencement date” means the date on which the Deregulation Act 2015 is passed.",
+          "after": null,
+          "before_ids": [
+            "section-215A-5"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": null
+        }
+      ],
+      "reason": "The amendment omits this section for specified purposes. The publisher retains its wording for cases in which it can still matter.",
+      "variants": [],
+      "retained": [
+        0,
+        39
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": false,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/6"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2004-34-section-215B",
+      "draft": "HOU-D1",
+      "dossiers": [
+        "HOU-01",
+        "HOU-03"
+      ],
+      "areas": [],
+      "title": "Housing Act 2004",
+      "provision": "Section 215B",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215B/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215B/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-215B-1-a",
+          "label": "Section 215B(1)(a)",
+          "before": "on or after 6 April 2007, a tenancy deposit has been received by a landlord in connection with a shorthold tenancy (“the original tenancy”),",
+          "after": "on or after 6 April 2007, a tenancy deposit has been received by a landlord in connection with an assured tenancy (“the original tenancy”),",
+          "before_ids": [
+            "section-215B-1-a"
+          ],
+          "after_ids": [
+            "section-215B-1-a"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-215B-1-d",
+          "label": "Section 215B(1)(d)",
+          "before": "a new shorthold tenancy comes into being on the coming to an end of the original tenancy or a tenancy that replaces the original tenancy (directly or indirectly),",
+          "after": "a new assured tenancy comes into being on the coming to an end of the original tenancy or a tenancy that replaces the original tenancy (directly or indirectly),",
+          "before_ids": [
+            "section-215B-1-d"
+          ],
+          "after_ids": [
+            "section-215B-1-d"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "Subsection (1) changes the tenancy category for the original and replacement tenancies.",
+      "variants": [],
+      "retained": [
+        0,
+        2
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/7/b/i",
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/26/7/b/ii"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2005-11-section-5",
+      "draft": "TX-D1",
+      "dossiers": [],
+      "areas": [],
+      "title": "Commissioners for Revenue and Customs Act 2005",
+      "provision": "Section 5",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2005/11/section/5/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2005/11/section/5/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2006-46-section-15",
+      "draft": null,
+      "dossiers": [
+        "FIN-01"
+      ],
+      "areas": [],
+      "title": "Companies Act 2006",
+      "provision": "Section 15",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/15/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/15/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2006-46-section-16",
+      "draft": null,
+      "dossiers": [
+        "FIN-01"
+      ],
+      "areas": [
+        "Banking and financial services"
+      ],
+      "title": "Companies Act 2006",
+      "provision": "Section 16",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/16/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/16/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2006-46-section-382",
+      "draft": null,
+      "dossiers": [
+        "CO-01"
+      ],
+      "areas": [
+        "Companies and corporate governance"
+      ],
+      "title": "Companies Act 2006",
+      "provision": "Section 382",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/382/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/382/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-382-3",
+          "label": "Section 382(3), row 1, cell 2",
+          "before": "Not more than £10.2 million",
+          "after": "Not more than £15 million",
+          "before_ids": [
+            "section-382-3"
+          ],
+          "after_ids": [
+            "section-382-3"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-382-3",
+          "label": "Section 382(3), row 2, cell 2",
+          "before": "Not more than £5.1 million",
+          "after": "Not more than £7.5 million",
+          "before_ids": [
+            "section-382-3"
+          ],
+          "after_ids": [
+            "section-382-3"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The small-company turnover and balance sheet ceilings rise. Both changes occur in the table. Check when the financial year began.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": false,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/uksi/2024/1303/regulation/9/1/a",
+        "https://www.legislation.gov.uk/id/uksi/2024/1303/regulation/9/1/b"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2006-46-section-383",
+      "draft": null,
+      "dossiers": [
+        "CO-01"
+      ],
+      "areas": [
+        "Companies and corporate governance"
+      ],
+      "title": "Companies Act 2006",
+      "provision": "Section 383",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/383/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/383/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-383-4",
+          "label": "Section 383(4), row 1, cell 2",
+          "before": "Not more than £10.2 million net (or £12.2 million gross)",
+          "after": "Not more than £15 million net (or £18 million gross)",
+          "before_ids": [
+            "section-383-4"
+          ],
+          "after_ids": [
+            "section-383-4"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "section-383-4",
+          "label": "Section 383(4), row 2, cell 2",
+          "before": "Not more than £5.1 million net (or £6.1 million gross)",
+          "after": "Not more than £7.5 million net (or £9 million gross)",
+          "before_ids": [
+            "section-383-4"
+          ],
+          "after_ids": [
+            "section-383-4"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The table changes both net and gross thresholds for small groups. The employee figure matches.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": false,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/uksi/2024/1303/regulation/9/2/a",
+        "https://www.legislation.gov.uk/id/uksi/2024/1303/regulation/9/2/b"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2006-46-section-384",
+      "draft": null,
+      "dossiers": [
+        "CO-01"
+      ],
+      "areas": [
+        "Companies and corporate governance"
+      ],
+      "title": "Companies Act 2006",
+      "provision": "Section 384",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/384/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/384/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [
+        "E+W+S",
+        "N.I."
+      ],
+      "retained": [
+        2,
+        2
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2006-46-section-477",
+      "draft": null,
+      "dossiers": [
+        "CO-01"
+      ],
+      "areas": [
+        "Companies and corporate governance"
+      ],
+      "title": "Companies Act 2006",
+      "provision": "Section 477",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/477/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/477/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2006-46-section-478",
+      "draft": null,
+      "dossiers": [
+        "CO-01"
+      ],
+      "areas": [],
+      "title": "Companies Act 2006",
+      "provision": "Section 478",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/478/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/478/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [
+        "E+W+S",
+        "N.I."
+      ],
+      "retained": [
+        1,
+        1
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2006-46-section-479",
+      "draft": null,
+      "dossiers": [
+        "CO-01"
+      ],
+      "areas": [],
+      "title": "Companies Act 2006",
+      "provision": "Section 479",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/479/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2006/46/section/479/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2008-4-schedule-27-paragraph-22",
+      "draft": null,
+      "dossiers": [
+        "REP-01"
+      ],
+      "areas": [],
+      "title": "Criminal Justice and Immigration Act 2008",
+      "provision": "Schedule 27, paragraph 22",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2008/4/schedule/27/paragraph/22/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2008/4/schedule/27/paragraph/22/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2008-4-section-61",
+      "draft": null,
+      "dossiers": [
+        "REP-01"
+      ],
+      "areas": [],
+      "title": "Criminal Justice and Immigration Act 2008",
+      "provision": "Section 61",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2008/4/section/61/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2008/4/section/61/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2013-2-schedule-2",
+      "draft": null,
+      "dossiers": [
+        "LX-MAINT-01"
+      ],
+      "areas": [
+        "Legislative maintenance"
+      ],
+      "title": "Statute Law (Repeals) Act 2013",
+      "provision": "Schedule 2",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2013/2/schedule/2/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2013/2/schedule/2/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2013-2-section-1",
+      "draft": null,
+      "dossiers": [
+        "LX-MAINT-01"
+      ],
+      "areas": [
+        "Legislative maintenance"
+      ],
+      "title": "Statute Law (Repeals) Act 2013",
+      "provision": "Section 1",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2013/2/section/1/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2013/2/section/1/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2015-15-section-19",
+      "draft": "DR-CON-01",
+      "dossiers": [
+        "CON-01",
+        "CON-02",
+        "FIN-02"
+      ],
+      "areas": [
+        "Consumer protection"
+      ],
+      "title": "Consumer Rights Act 2015",
+      "provision": "Section 19",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2015-15-section-20",
+      "draft": "DR-CON-01",
+      "dossiers": [
+        "CON-01"
+      ],
+      "areas": [],
+      "title": "Consumer Rights Act 2015",
+      "provision": "Section 20",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/20/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/20/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2015-15-section-21",
+      "draft": "DR-CON-01",
+      "dossiers": [],
+      "areas": [],
+      "title": "Consumer Rights Act 2015",
+      "provision": "Section 21",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/21/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/21/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2015-15-section-22",
+      "draft": "DR-CON-01",
+      "dossiers": [
+        "CON-01",
+        "CON-02"
+      ],
+      "areas": [
+        "Consumer protection"
+      ],
+      "title": "Consumer Rights Act 2015",
+      "provision": "Section 22",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": true
+    },
+    {
+      "id": "ukpga-2015-15-section-23",
+      "draft": "DR-CON-01",
+      "dossiers": [
+        "CON-01"
+      ],
+      "areas": [],
+      "title": "Consumer Rights Act 2015",
+      "provision": "Section 23",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2015-15-section-24",
+      "draft": "DR-CON-01",
+      "dossiers": [
+        "CON-01"
+      ],
+      "areas": [],
+      "title": "Consumer Rights Act 2015",
+      "provision": "Section 24",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2015-15-section-31",
+      "draft": "DR-CON-01",
+      "dossiers": [
+        "CON-02"
+      ],
+      "areas": [],
+      "title": "Consumer Rights Act 2015",
+      "provision": "Section 31",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/31/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2015/15/section/31/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2018-12-schedule-2",
+      "draft": null,
+      "dossiers": [
+        "DAT-01"
+      ],
+      "areas": [],
+      "title": "Data Protection Act 2018",
+      "provision": "Schedule 2",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/2/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/2/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "schedule-2-paragraph-1-b-ii",
+          "label": "Schedule 2, paragraph 1(b)(ii)",
+          "before": "Article 5(1)(b) (purpose limitation).",
+          "after": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+          "before_ids": [
+            "schedule-2-paragraph-1-b-ii"
+          ],
+          "after_ids": [
+            "schedule-2-paragraph-1-b-ii"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "schedule-2-paragraph-2-1-a",
+          "label": "Schedule 2, paragraph 2(1)(a)",
+          "before": "the prevention or detection of crime,",
+          "after": "the prevention , investigation or detection of crime,",
+          "before_ids": [
+            "schedule-2-paragraph-2-1-a"
+          ],
+          "after_ids": [
+            "schedule-2-paragraph-2-1-a"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "schedule-2-paragraph-3-2-b-ii",
+          "label": "Schedule 2, paragraph 3(2)(b)(ii)",
+          "before": "the prevention or detection of crime or apprehension or prosecution of offenders, where the offence concerned involves the unlawful use of public money or an unlawful claim for payment out of public money.",
+          "after": "the prevention , investigation or detection of crime or apprehension or prosecution of offenders, where the offence concerned involves the unlawful use of public money or an unlawful claim for payment out of public money.",
+          "before_ids": [
+            "schedule-2-paragraph-3-2-b-ii"
+          ],
+          "after_ids": [
+            "schedule-2-paragraph-3-2-b-ii"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "schedule-2-paragraph-11",
+          "label": "Schedule 2, paragraph 11, table 2, row 2, cell 1",
+          "before": "1. The Commissioner.",
+          "after": "1. The Commission .",
+          "before_ids": [
+            "schedule-2-paragraph-11"
+          ],
+          "after_ids": [
+            "schedule-2-paragraph-11"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "schedule-2-paragraph-26-9-c-ii",
+          "label": "Schedule 2, paragraph 26(9)(c)(ii)",
+          "before": "Article 36 (requirement for controller to consult Commissioner prior to high risk processing);",
+          "after": "Article 36 (requirement for controller to consult Commission prior to high risk processing);",
+          "before_ids": [
+            "schedule-2-paragraph-26-9-c-ii"
+          ],
+          "after_ids": [
+            "schedule-2-paragraph-26-9-c-ii"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "schedule-2-paragraph-26-9-d",
+          "label": "Schedule 2, paragraph 26(9)(d)",
+          "before": "in Chapter V of the UK GDPR (transfers of data to third countries etc), Article 44 (general principles for transfers);",
+          "after": "in Chapter V of the UK GDPR (transfers of data to third countries etc), Article 44A (general principles for transfers);",
+          "before_ids": [
+            "schedule-2-paragraph-26-9-d"
+          ],
+          "after_ids": [
+            "schedule-2-paragraph-26-9-d"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "schedule-2-paragraph-27-3-a",
+          "label": "Schedule 2, paragraph 27(3)(a)",
+          "before": "the personal data is processed in accordance with Article 89(1) of the UK GDPR (as supplemented by section 19), and",
+          "after": "the personal data is processed in accordance with Article 84B of the UK GDPR, and",
+          "before_ids": [
+            "schedule-2-paragraph-27-3-a"
+          ],
+          "after_ids": [
+            "schedule-2-paragraph-27-3-a"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "schedule-2-paragraph-28-3",
+          "label": "Schedule 2, paragraph 28(3)",
+          "before": "The exemption in sub-paragraph (1) is available only where the personal data is processed in accordance with Article 89(1) of the UK GDPR (as supplemented by section 19).",
+          "after": "The exemption in sub-paragraph (1) is available only where the personal data is processed in accordance with Article 84B of the UK GDPR.",
+          "before_ids": [
+            "schedule-2-paragraph-28-3"
+          ],
+          "after_ids": [
+            "schedule-2-paragraph-28-3"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "Several exemptions and cross-references change, including provisions on crime, research and archiving. The table also names the new Commission.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/schedule/11/paragraph/29/2",
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/schedule/11/paragraph/29/3",
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/schedule/9/paragraph/24",
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/section/71/10",
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/section/87/2/c/i",
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/section/87/2/c/ii",
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/2/paragraph/23/3"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2019-4-schedule-2-paragraph-6",
+      "draft": "HOU-D1",
+      "dossiers": [
+        "HOU-01"
+      ],
+      "areas": [
+        "Housing and residential tenancies"
+      ],
+      "title": "Tenant Fees Act 2019",
+      "provision": "Schedule 2, paragraph 6",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/6/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/6/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2019-4-schedule-2-paragraph-7",
+      "draft": "HOU-D1",
+      "dossiers": [
+        "HOU-01",
+        "HOU-02"
+      ],
+      "areas": [
+        "Housing and residential tenancies"
+      ],
+      "title": "Tenant Fees Act 2019",
+      "provision": "Schedule 2, paragraph 7",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/7/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/7/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": true
+    },
+    {
+      "id": "ukpga-2019-4-section-28",
+      "draft": "HOU-D1",
+      "dossiers": [
+        "HOU-01"
+      ],
+      "areas": [],
+      "title": "Tenant Fees Act 2019",
+      "provision": "Section 28",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2019/4/section/28/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2019/4/section/28/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "section-28-1",
+          "label": "Section 28(1)",
+          "before": "“assured shorthold tenancy” has the same meaning as in Part 1 of the Housing Act 1988;",
+          "after": "“assured tenancy” means an assured tenancy within the meaning of Chapter 1 of Part 1 of the Housing Act 1988 (for transitional provision see Schedule 6 to the Renters’ Rights Act 2025);",
+          "before_ids": [
+            "section-28-1"
+          ],
+          "after_ids": [
+            "section-28-1"
+          ],
+          "before_blocks": [
+            2,
+            2
+          ],
+          "after_blocks": [
+            2,
+            2
+          ]
+        },
+        {
+          "anchor": "section-28-1",
+          "label": "Section 28(1)",
+          "before": "“long lease” means a lease which—\nis a long lease for the purposes of Chapter 1 of Part 1 of the Leasehold Reform, Housing and Urban Development Act 1993, or\nin the case of a shared ownership lease (within the meaning given by section 7(7) of that Act), would be a lease within paragraph (a) if the tenant's total share (within the meaning given by that section) were 100%;",
+          "after": null,
+          "before_ids": [
+            "section-28-1"
+          ],
+          "after_ids": [],
+          "before_blocks": [
+            23,
+            25
+          ],
+          "after_blocks": null
+        },
+        {
+          "anchor": "section-28-1",
+          "label": "Section 28(1)",
+          "before": "an assured shorthold tenancy other than—\na tenancy of social housing, or\na tenancy which is a long lease,",
+          "after": "an assured tenancy other than a tenancy of social housing,",
+          "before_ids": [
+            "section-28-1"
+          ],
+          "after_ids": [
+            "section-28-1"
+          ],
+          "before_blocks": [
+            32,
+            34
+          ],
+          "after_blocks": [
+            29,
+            29
+          ]
+        }
+      ],
+      "reason": "The definition of tenancy changes. Read the revised scope alongside the transitional rules before applying the holding deposit provisions.",
+      "variants": [],
+      "retained": [
+        0,
+        12
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/27/3/a",
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/27/3/b",
+        "https://www.legislation.gov.uk/id/ukpga/2025/26/section/27/3/c"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2020-17-section-2",
+      "draft": "DR-SENT-01",
+      "dossiers": [
+        "LX-CRIM-01",
+        "LX-MAINT-02"
+      ],
+      "areas": [
+        "Criminal law and sentencing"
+      ],
+      "title": "Sentencing Act 2020",
+      "provision": "Section 2",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": true
+    },
+    {
+      "id": "ukpga-2020-9-schedule-1",
+      "draft": "DR-SENT-01",
+      "dossiers": [
+        "LX-CRIM-01"
+      ],
+      "areas": [
+        "Criminal law and sentencing"
+      ],
+      "title": "Sentencing (Pre-consolidation Amendments) Act 2020",
+      "provision": "Schedule 1",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2020/9/schedule/1/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2020/9/schedule/1/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2020-9-section-1",
+      "draft": "DR-SENT-01",
+      "dossiers": [
+        "LX-CRIM-01",
+        "LX-MAINT-02"
+      ],
+      "areas": [
+        "Criminal law and sentencing"
+      ],
+      "title": "Sentencing (Pre-consolidation Amendments) Act 2020",
+      "provision": "Section 1",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2020/9/section/1/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2020/9/section/1/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2022-20-section-21",
+      "draft": null,
+      "dossiers": [
+        "RG-01"
+      ],
+      "areas": [
+        "Occupational regulation"
+      ],
+      "title": "Professional Qualifications Act 2022",
+      "provision": "Section 21",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2022/20/section/21/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2022/20/section/21/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2022-20-section-8",
+      "draft": null,
+      "dossiers": [
+        "RG-01"
+      ],
+      "areas": [
+        "Occupational regulation"
+      ],
+      "title": "Professional Qualifications Act 2022",
+      "provision": "Section 8",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2022/20/section/8/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2022/20/section/8/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2022-20-section-9",
+      "draft": null,
+      "dossiers": [
+        "RG-02"
+      ],
+      "areas": [
+        "Occupational regulation"
+      ],
+      "title": "Professional Qualifications Act 2022",
+      "provision": "Section 9",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2022/20/section/9/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2022/20/section/9/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2023-54-section-2",
+      "draft": null,
+      "dossiers": [
+        "PR-01"
+      ],
+      "areas": [
+        "Public procurement"
+      ],
+      "title": "Procurement Act 2023",
+      "provision": "Section 2",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2023/54/section/2/2026-12-01",
+      "status": "unresolved",
+      "segments": [],
+      "reason": "2025-01-01: The returned text starts on 2025-02-24, after this date.",
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2024-10-section-93",
+      "draft": null,
+      "dossiers": [
+        "TRA-01"
+      ],
+      "areas": [
+        "Road traffic regulation"
+      ],
+      "title": "Automated Vehicles Act 2024",
+      "provision": "Section 93",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2024/10/section/93/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2024/10/section/93/2026-12-01",
+      "status": "unresolved",
+      "segments": [],
+      "reason": "2025-01-01: The returned text starts on 2026-05-15, after this date.",
+      "amendment_site": false
+    },
+    {
+      "id": "ukpga-2024-10-section-99",
+      "draft": null,
+      "dossiers": [
+        "TRA-01"
+      ],
+      "areas": [
+        "Road traffic regulation"
+      ],
+      "title": "Automated Vehicles Act 2024",
+      "provision": "Section 99",
+      "before_url": "https://www.legislation.gov.uk/ukpga/2024/10/section/99/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/ukpga/2024/10/section/99/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-1998-1833-regulation-12",
+      "draft": null,
+      "dossiers": [
+        "EM-02"
+      ],
+      "areas": [
+        "Employment"
+      ],
+      "title": "The Working Time Regulations 1998",
+      "provision": "Regulation 12",
+      "before_url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/12/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/12/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-1998-1833-regulation-21",
+      "draft": null,
+      "dossiers": [
+        "EM-02"
+      ],
+      "areas": [
+        "Employment"
+      ],
+      "title": "The Working Time Regulations 1998",
+      "provision": "Regulation 21",
+      "before_url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/21/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/21/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-1998-1833-regulation-24",
+      "draft": null,
+      "dossiers": [
+        "EM-02"
+      ],
+      "areas": [
+        "Employment"
+      ],
+      "title": "The Working Time Regulations 1998",
+      "provision": "Regulation 24",
+      "before_url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/24/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/24/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-1998-3132-rule-6.14",
+      "draft": "CJ-D1",
+      "dossiers": [
+        "CJ-01"
+      ],
+      "areas": [
+        "Civil procedure and access to justice"
+      ],
+      "title": "The Civil Procedure Rules 1998",
+      "provision": "Rule 6.14",
+      "before_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.14/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.14/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-1998-3132-rule-6.15",
+      "draft": "CJ-D1",
+      "dossiers": [
+        "CJ-01"
+      ],
+      "areas": [],
+      "title": "The Civil Procedure Rules 1998",
+      "provision": "Rule 6.15",
+      "before_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.15/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.15/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-1998-3132-rule-6.2",
+      "draft": "CJ-D1",
+      "dossiers": [
+        "CJ-01"
+      ],
+      "areas": [],
+      "title": "The Civil Procedure Rules 1998",
+      "provision": "Rule 6.2",
+      "before_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.2/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.2/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-1998-3132-rule-6.20",
+      "draft": "CJ-D1",
+      "dossiers": [
+        "CJ-01"
+      ],
+      "areas": [],
+      "title": "The Civil Procedure Rules 1998",
+      "provision": "Rule 6.20",
+      "before_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.20/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.20/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-1998-3132-rule-6.26",
+      "draft": "CJ-D1",
+      "dossiers": [
+        "CJ-01"
+      ],
+      "areas": [
+        "Civil procedure and access to justice"
+      ],
+      "title": "The Civil Procedure Rules 1998",
+      "provision": "Rule 6.26",
+      "before_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": true
+    },
+    {
+      "id": "uksi-1998-3132-rule-6.27",
+      "draft": "CJ-D1",
+      "dossiers": [
+        "CJ-01"
+      ],
+      "areas": [],
+      "title": "The Civil Procedure Rules 1998",
+      "provision": "Rule 6.27",
+      "before_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.27/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.27/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-1998-3132-rule-7.5",
+      "draft": "CJ-D1",
+      "dossiers": [
+        "CJ-01"
+      ],
+      "areas": [
+        "Civil procedure and access to justice"
+      ],
+      "title": "The Civil Procedure Rules 1998",
+      "provision": "Rule 7.5",
+      "before_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/7.5/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/7.5/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2004-3391-regulation-11",
+      "draft": "DR-INF-01",
+      "dossiers": [
+        "INF-02",
+        "INF-03",
+        "INF-04"
+      ],
+      "areas": [],
+      "title": "The Environmental Information Regulations 2004",
+      "provision": "Regulation 11",
+      "before_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": true
+    },
+    {
+      "id": "uksi-2004-3391-regulation-13",
+      "draft": null,
+      "dossiers": [
+        "INF-01"
+      ],
+      "areas": [
+        "Data protection and digital regulation"
+      ],
+      "title": "The Environmental Information Regulations 2004",
+      "provision": "Regulation 13",
+      "before_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/13/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/13/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "regulation-13-6",
+          "label": "Regulation 13(6)",
+          "before": "In determining for the purposes of this regulation whether the lawfulness principle in Article 5(1)(a) of the UK GDPR would be contravened by the disclosure of information, Article 6(1) of the UK GDPR (lawfulness) is to be read as if the second sub-paragraph (disapplying the legitimate interests gateway in relation to public authorities) were omitted.",
+          "after": "In determining for the purposes of this regulation whether the lawfulness principle in Article 5(1)(a) of the UK GDPR would be contravened by the disclosure of information, Article 6(1) of the UK GDPR (lawfulness) is to be read as if the second sub-paragraph (disapplying the legitimate interests gateways in relation to public authorities) disapplied only the gateway in point (ea) (recognised legitimate interests).",
+          "before_ids": [
+            "regulation-13-6"
+          ],
+          "after_ids": [
+            "regulation-13-6"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The legitimate interests rule changes. The revised text still omits two substitutions directed by section 88 of the 2025 Act. See the separate comparison of all eight targets.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/ukpga/2025/18/section/70/9/c"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2004-3391-regulation-14",
+      "draft": "DR-INF-01",
+      "dossiers": [
+        "INF-02"
+      ],
+      "areas": [],
+      "title": "The Environmental Information Regulations 2004",
+      "provision": "Regulation 14",
+      "before_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/14/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/14/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2004-3391-regulation-18",
+      "draft": "DR-INF-01",
+      "dossiers": [
+        "INF-02"
+      ],
+      "areas": [],
+      "title": "The Environmental Information Regulations 2004",
+      "provision": "Regulation 18",
+      "before_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/18/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/18/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "regulation-18-10",
+          "label": "Regulation 18(10)",
+          "before": "Section 76(1) of the Act (disclosure of information between Commissioner and ombudsmen) shall apply to any information obtained by, or furnished to, the Commissioner under or for the purposes of these Regulations.",
+          "after": "Section 76(1) of the Act (disclosure of information between Commission and ombudsmen) shall apply to any information obtained by, or furnished to, the Commission under or for the purposes of these Regulations.",
+          "before_ids": [
+            "regulation-18-10"
+          ],
+          "after_ids": [
+            "regulation-18-10"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The information-sharing provision now refers to the Commission. The two review deadlines are in regulation 11.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/3/paragraph/8/3/c"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2004-3391-regulation-2",
+      "draft": "DR-INF-01",
+      "dossiers": [
+        "INF-01"
+      ],
+      "areas": [
+        "Public access to information"
+      ],
+      "title": "The Environmental Information Regulations 2004",
+      "provision": "Regulation 2",
+      "before_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/2/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/2/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "regulation-2-1",
+          "label": "Regulation 2(1)",
+          "before": "“the Commissioner” means the Information Commissioner;",
+          "after": "“the Commission” means the Information Commission;\n...",
+          "before_ids": [
+            "regulation-2-1"
+          ],
+          "after_ids": [
+            "regulation-2-1"
+          ],
+          "before_blocks": [
+            5,
+            5
+          ],
+          "after_blocks": [
+            5,
+            6
+          ]
+        }
+      ],
+      "reason": "The definition of the regulator changes to the Information Commission. The definition of working day matches.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/3/paragraph/8/2/a",
+        "https://www.legislation.gov.uk/id/uksi/2026/386/schedule/3/paragraph/8/2/b"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2004-3391-regulation-5",
+      "draft": "DR-INF-01",
+      "dossiers": [
+        "INF-01"
+      ],
+      "areas": [
+        "Data protection and digital regulation"
+      ],
+      "title": "The Environmental Information Regulations 2004",
+      "provision": "Regulation 5",
+      "before_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/5/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/5/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2004-3391-regulation-7",
+      "draft": null,
+      "dossiers": [
+        "INF-03"
+      ],
+      "areas": [],
+      "title": "The Environmental Information Regulations 2004",
+      "provision": "Regulation 7",
+      "before_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/7/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/7/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2007-797-article-2",
+      "draft": "HOU-D1",
+      "dossiers": [
+        "HOU-03"
+      ],
+      "areas": [],
+      "title": "The Housing (Tenancy Deposits) (Prescribed Information) Order 2007",
+      "provision": "Article 2",
+      "before_url": "https://www.legislation.gov.uk/uksi/2007/797/article/2/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2007/797/article/2/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "article-2-1-c",
+          "label": "Article 2(1)(c) · E",
+          "before": "the procedures that apply under the scheme by which an amount in respect of a deposit may be paid or repaid to the tenant at the end of the shorthold tenancy (“the tenancy”);",
+          "after": "the procedures that apply under the scheme by which an amount in respect of a deposit may be paid or repaid to the tenant at the end of the assured tenancy (“the tenancy”);",
+          "before_ids": [
+            "article-2-1-c"
+          ],
+          "after_ids": [
+            "article-2-1-c"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "reason": "The English rule changes the tenancy description for private assured tenancies. Revocation in Wales had already taken effect at both dates.",
+      "variants": [
+        "E",
+        "W"
+      ],
+      "retained": [
+        54,
+        58
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": false
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/uksi/2026/325/regulation/7"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2012-2089-regulation-13",
+      "draft": null,
+      "dossiers": [
+        "LOC-01"
+      ],
+      "areas": [
+        "Local government decisions"
+      ],
+      "title": "The Local Authorities (Executive Arrangements) (Meetings and Access to Information) (England) Regulations 2012",
+      "provision": "Regulation 13",
+      "before_url": "https://www.legislation.gov.uk/uksi/2012/2089/regulation/13/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2012/2089/regulation/13/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2013-2148-schedule-1",
+      "draft": "PLN-D1",
+      "dossiers": [],
+      "areas": [],
+      "title": "The Town and Country Planning (Isles of Scilly) Order 2013",
+      "provision": "Schedule 1",
+      "before_url": "https://www.legislation.gov.uk/uksi/2013/2148/schedule/1/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2013/2148/schedule/1/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2013-3134-regulation-28",
+      "draft": null,
+      "dossiers": [
+        "CON-02"
+      ],
+      "areas": [
+        "Consumer protection"
+      ],
+      "title": "The Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013",
+      "provision": "Regulation 28",
+      "before_url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/28/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/28/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2013-3134-regulation-29",
+      "draft": null,
+      "dossiers": [
+        "CON-02"
+      ],
+      "areas": [],
+      "title": "The Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013",
+      "provision": "Regulation 29",
+      "before_url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/29/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/29/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2013-3134-regulation-30",
+      "draft": null,
+      "dossiers": [
+        "CON-02"
+      ],
+      "areas": [],
+      "title": "The Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013",
+      "provision": "Regulation 30",
+      "before_url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/30/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/30/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2013-376-regulation-21",
+      "draft": null,
+      "dossiers": [
+        "SS-01"
+      ],
+      "areas": [
+        "Social security"
+      ],
+      "title": "The Universal Credit Regulations 2013",
+      "provision": "Regulation 21",
+      "before_url": "https://www.legislation.gov.uk/uksi/2013/376/regulation/21/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2013/376/regulation/21/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2013-376-regulation-61",
+      "draft": null,
+      "dossiers": [
+        "SS-01"
+      ],
+      "areas": [
+        "Social security"
+      ],
+      "title": "The Universal Credit Regulations 2013",
+      "provision": "Regulation 61",
+      "before_url": "https://www.legislation.gov.uk/uksi/2013/376/regulation/61/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2013/376/regulation/61/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2014-2095-regulation-6",
+      "draft": null,
+      "dossiers": [
+        "LOC-01"
+      ],
+      "areas": [
+        "Local government decisions"
+      ],
+      "title": "The Openness of Local Government Bodies Regulations 2014",
+      "provision": "Regulation 6",
+      "before_url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/6/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/6/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2014-2095-regulation-7",
+      "draft": null,
+      "dossiers": [
+        "LOC-01"
+      ],
+      "areas": [
+        "Local government decisions"
+      ],
+      "title": "The Openness of Local Government Bodies Regulations 2014",
+      "provision": "Regulation 7",
+      "before_url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/7/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/7/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2014-2095-regulation-8",
+      "draft": null,
+      "dossiers": [
+        "LOC-01"
+      ],
+      "areas": [
+        "Local government decisions"
+      ],
+      "title": "The Openness of Local Government Bodies Regulations 2014",
+      "provision": "Regulation 8",
+      "before_url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/8/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/8/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2014-2095-regulation-9",
+      "draft": null,
+      "dossiers": [
+        "LOC-01"
+      ],
+      "areas": [
+        "Local government decisions"
+      ],
+      "title": "The Openness of Local Government Bodies Regulations 2014",
+      "provision": "Regulation 9",
+      "before_url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/9/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/9/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2015-102-regulation-1",
+      "draft": null,
+      "dossiers": [
+        "PR-01",
+        "PR-02"
+      ],
+      "areas": [
+        "Public procurement"
+      ],
+      "title": "The Public Contracts Regulations 2015 (revoked)",
+      "provision": "Regulation 1",
+      "before_url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2026-12-01",
+      "status": "unresolved",
+      "segments": [],
+      "reason": "2026-12-01: The publisher marks the target as repealed. Check the savings.",
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2015-102-regulation-84",
+      "draft": null,
+      "dossiers": [
+        "PR-02"
+      ],
+      "areas": [
+        "Public procurement"
+      ],
+      "title": "The Public Contracts Regulations 2015 (revoked)",
+      "provision": "Regulation 84",
+      "before_url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01",
+      "status": "unresolved",
+      "segments": [],
+      "reason": "2026-12-01: The publisher marks the target as repealed. Check the savings.",
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2015-1630-article-6",
+      "draft": "DR-CON-01",
+      "dossiers": [
+        "CON-01"
+      ],
+      "areas": [],
+      "title": "The Consumer Rights Act 2015 (Commencement No. 3, Transitional Provisions, Savings and Consequential Amendments) Order 2015",
+      "provision": "Article 6",
+      "before_url": "https://www.legislation.gov.uk/uksi/2015/1630/article/6/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2015/1630/article/6/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2016-1024-schedule-4",
+      "draft": "CJ-D1",
+      "dossiers": [
+        "CJ-01"
+      ],
+      "areas": [],
+      "title": "The Insolvency (England and Wales) Rules 2016",
+      "provision": "Schedule 4",
+      "before_url": "https://www.legislation.gov.uk/uksi/2016/1024/schedule/4/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2016/1024/schedule/4/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2017-571-regulation-18",
+      "draft": null,
+      "dossiers": [
+        "ENV-02"
+      ],
+      "areas": [],
+      "title": "The Town and Country Planning (Environmental Impact Assessment) Regulations 2017",
+      "provision": "Regulation 18",
+      "before_url": "https://www.legislation.gov.uk/uksi/2017/571/regulation/18/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2017/571/regulation/18/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2017-571-regulation-26",
+      "draft": null,
+      "dossiers": [
+        "ENV-02"
+      ],
+      "areas": [
+        "Environmental assessment and biodiversity"
+      ],
+      "title": "The Town and Country Planning (Environmental Impact Assessment) Regulations 2017",
+      "provision": "Regulation 26",
+      "before_url": "https://www.legislation.gov.uk/uksi/2017/571/regulation/26/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2017/571/regulation/26/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2017-571-regulation-4",
+      "draft": null,
+      "dossiers": [
+        "ENV-02"
+      ],
+      "areas": [
+        "Environmental assessment and biodiversity"
+      ],
+      "title": "The Town and Country Planning (Environmental Impact Assessment) Regulations 2017",
+      "provision": "Regulation 4",
+      "before_url": "https://www.legislation.gov.uk/uksi/2017/571/regulation/4/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2017/571/regulation/4/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2024-47-regulation-3",
+      "draft": null,
+      "dossiers": [
+        "ENV-01"
+      ],
+      "areas": [
+        "Environmental assessment and biodiversity"
+      ],
+      "title": "The Biodiversity Gain Requirements (Exemptions) Regulations 2024",
+      "provision": "Regulation 3",
+      "before_url": "https://www.legislation.gov.uk/uksi/2024/47/regulation/3/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2024/47/regulation/3/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "uksi-2024-716-regulation-5",
+      "draft": null,
+      "dossiers": [
+        "PR-01",
+        "PR-02"
+      ],
+      "areas": [
+        "Public procurement"
+      ],
+      "title": "The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2024",
+      "provision": "Regulation 5",
+      "before_url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01",
+      "status": "changed",
+      "segments": [
+        {
+          "anchor": "regulation-5-1",
+          "label": "Regulation 5(1)",
+          "before": "Despite the revocation of the 2015 Regulations by section 119(1) of, and paragraph 5 of Schedule 11 to, the Act, those Regulations continue to apply, as modified by paragraph (4)(b) and (c), in respect of procurement procedures, contracts, framework agreements and dynamic purchasing systems in any of the circumstances described in paragraphs (2) and (3).",
+          "after": "Despite the revocation of the 2015 Regulations by section 119(1) of, and paragraph 5 of Schedule 11 to, the Act, those Regulations continue to apply, as modified by paragraph (4)(b) , (c), (d) and (e), in respect of procurement procedures, contracts, framework agreements and dynamic purchasing systems in any of the circumstances described in paragraphs (2) and (3).",
+          "before_ids": [
+            "regulation-5-1"
+          ],
+          "after_ids": [
+            "regulation-5-1"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "regulation-5-4-c-iii",
+          "label": "Regulation 5(4)(c)(iii)",
+          "before": "in paragraph (11), the definition of “financial year” were omitted.",
+          "after": "in paragraph (11), the definition of “financial year” were omitted ;",
+          "before_ids": [
+            "regulation-5-4-c-iii"
+          ],
+          "after_ids": [
+            "regulation-5-4-c-iii"
+          ],
+          "before_blocks": [
+            1,
+            1
+          ],
+          "after_blocks": [
+            1,
+            1
+          ]
+        },
+        {
+          "anchor": "regulation-5-4-d",
+          "label": "Regulation 5(4)(d)",
+          "before": null,
+          "after": "in relation to framework agreements, Schedule 4A to the 2015 Regulations (international trade agreements) is to be read as if, at the end was inserted—\nStrategic Partnership and Cooperation Agreement between the United Kingdom of Great Britain and Northern Ireland and the Republic of Kazakhstan signed at Astana on 24th April 2024.\nAgreement on Partnership and Cooperation between the Government of the United Kingdom of Great Britain and Northern Ireland and the Government of the Republic of Iraq signed at London on 14th January 2025.\nComprehensive Economic and Trade Agreement between the Government of the United Kingdom of Great Britain and Northern Ireland and the Government of the Republic of India, signed at Buckinghamshire on 24th July 2025.",
+          "before_ids": [],
+          "after_ids": [
+            "regulation-5-4-d"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            4
+          ]
+        },
+        {
+          "anchor": "regulation-5-4-e",
+          "label": "Regulation 5(4)(e)",
+          "before": null,
+          "after": "in relation to dynamic purchasing systems, Schedule 4A to the 2015 Regulations is to be read as if, at the end was inserted—\nAgreement on Partnership and Cooperation between the Government of the United Kingdom of Great Britain and Northern Ireland and the Government of the Republic of Iraq signed at London on 14th January 2025.\nComprehensive Economic and Trade Agreement between the Government of the United Kingdom of Great Britain and Northern Ireland and the Government of the Republic of India, signed at Buckinghamshire on 24th July 2025.",
+          "before_ids": [],
+          "after_ids": [
+            "regulation-5-4-e"
+          ],
+          "before_blocks": null,
+          "after_blocks": [
+            1,
+            3
+          ]
+        }
+      ],
+      "reason": "The saving itself changes. Specified international agreements are added for framework agreements and dynamic purchasing systems.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": true,
+        "all_text": true,
+        "without_cells": true,
+        "ignore_extent": true
+      },
+      "new_operative_links": [
+        "https://www.legislation.gov.uk/id/uksi/2025/1337/regulation/3/2/a",
+        "https://www.legislation.gov.uk/id/uksi/2025/1337/regulation/3/2/b",
+        "https://www.legislation.gov.uk/id/uksi/2026/297/regulation/4/2/a",
+        "https://www.legislation.gov.uk/id/uksi/2026/297/regulation/4/2/b"
+      ],
+      "amendment_site": false
+    },
+    {
+      "id": "wsi-2022-1172-regulation-8",
+      "draft": "HOU-D1",
+      "dossiers": [
+        "HOU-02"
+      ],
+      "areas": [],
+      "title": "The Renting Homes (Wales) Act 2016 (Saving and Transitional Provisions) Regulations 2022",
+      "provision": "Regulation 8",
+      "before_url": "https://www.legislation.gov.uk/wsi/2022/1172/regulation/8/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/wsi/2022/1172/regulation/8/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    },
+    {
+      "id": "wsi-2022-1172-regulation-9",
+      "draft": "HOU-D1",
+      "dossiers": [],
+      "areas": [],
+      "title": "The Renting Homes (Wales) Act 2016 (Saving and Transitional Provisions) Regulations 2022",
+      "provision": "Regulation 9",
+      "before_url": "https://www.legislation.gov.uk/wsi/2022/1172/regulation/9/2025-01-01",
+      "after_url": "https://www.legislation.gov.uk/wsi/2022/1172/regulation/9/2026-12-01",
+      "status": "same",
+      "segments": [],
+      "reason": "The compared wording matches at both dates.",
+      "variants": [],
+      "retained": [
+        0,
+        0
+      ],
+      "sensitivity": {
+        "main": false,
+        "all_text": false,
+        "without_cells": false,
+        "ignore_extent": false
+      },
+      "new_operative_links": [],
+      "amendment_site": false
+    }
+  ]
+}

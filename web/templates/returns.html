@@ -1,0 +1,70 @@
+{% macro integer(n) %}{{ '{:,}'.format(n) }}{% endmacro %}
+<figure class="returns" id="possible-returns">
+  <figcaption>Which replies were late?</figcaption>
+  <p>Keep each body’s published totals for July to September fixed. Change which outcomes count as in time. The three examples use the highest possible count of timely full grants and partial withholdings in one year and the lowest in the other.</p>
+  <div class="return-presets" hidden>
+    <div role="group" aria-label="Choose a possible allocation">
+      <button type="button" data-example="0" aria-pressed="true">First example</button>
+      <button type="button" data-example="1" aria-pressed="false">Reverse the Archives</button>
+      <button type="button" data-example="2" aria-pressed="false">Fewest falls</button>
+    </div>
+    <label class="return-policy"><input type="checkbox" name="extension"><span>Count unfinished cases as in time only on a permitted extension</span></label>
+  </div>
+  <p class="return-choice" data-choice>Upper limit for qualifying replies in time in 2024, lower in 2025 at all 39 bodies.</p>
+  <div class="return-compare">
+    {% for s in data.series %}
+    <section data-series="{{ s.key }}">
+      <h3>{{ s.title }} <span>and in time</span></h3>
+      <p class="return-effect"><strong data-change>{{ s.change }}</strong> percentage points</p>
+      {% for count in s.counts %}
+      <div class="return-line">
+        <span>{{ 2024+loop.index0 }}</span>
+        <div aria-hidden="true"><i style="width:{{ s.bars[loop.index0]|round(5) }}%"></i></div>
+        <b>{{ s.rates[loop.index0] }}</b>
+        <small><span>{{ integer(count) }}</span> of {{ integer(data.eligible[loop.index0]) }}</small>
+      </div>
+      {% endfor %}
+      <p class="return-falls"><strong data-fell>{{ s.falls }}</strong> of 39 bodies fall<br><span data-five>{{ s.five }}</span> by at least five points</p>
+    </section>
+    {% endfor %}
+  </div>
+  <p class="return-scale">Both charts run from 0 to 40%. Changes use unrounded rates.</p>
+  <p class="return-both"><strong data-both>{{ data.both }}</strong> bodies fall on both measures.</p>
+  <p data-pending>{{ data.pending[0] }} unfinished cases count as meeting the deadline in 2024 and {{ data.pending[1] }} in 2025.</p>
+  <div class="return-focus" hidden>
+    <label>Look inside one return
+      <select name="office">
+        {% for name in data.names %}<option value="{{ loop.index0 }}"{% if name==data.office %} selected{% endif %}>{{ name }}</option>{% endfor %}
+      </select>
+    </label>
+    <button type="button" data-flip>Reverse this body</button>
+  </div>
+  <p data-order hidden></p>
+  <p class="return-sample" data-body>{{ data.office }} · Of the full grants and partial withholdings, 516 are in time in 2024 and 3,162 in 2025.</p>
+  <details>
+    <summary>Check the two tables</summary>
+    <p>The totals at the bottom and to the right are fixed. The inner cells show one way the figures can fit together. Both the deadline and extension columns count as in time.</p>
+    {% for period in data.periods %}
+    {% set cells=data.cells[loop.index0] %}
+    <div class="return-sheet">
+      <table>
+        <caption><span>{{ data.office }}</span> · {{ period }}</caption>
+        <thead><tr><th scope="col">Outcome</th><th scope="col">Met</th><th scope="col">Extended</th><th scope="col">Late</th><th scope="col">Total</th></tr></thead>
+        <tbody>
+          {% for label in data.terms %}
+          {% set values=cells[loop.index0::6] %}
+          <tr><th scope="row">{{ label }}</th>{% for n in values %}<td>{{ integer(n) }}</td>{% endfor %}<td>{{ integer(values|sum) }}</td></tr>
+          {% endfor %}
+        </tbody>
+        <tfoot>
+          <tr><th scope="row">Total</th>{% for i in [0,6,12] %}<td>{{ integer(cells[i:i+6]|sum) }}</td>{% endfor %}<td>{{ integer(cells|sum) }}</td></tr>
+        </tfoot>
+      </table>
+    </div>
+    {% endfor %}
+    <a href="downloads/foi-example.csv" download>Download the possible tables for every body</a>
+  </details>
+  <p class="return-save" hidden><a data-share>Link to this example</a> <button type="button" data-reset>Reset</button></p>
+  <div class="sr" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script type="application/json">{{ data.records|tojson }}</script>
+</figure>

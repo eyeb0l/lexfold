@@ -1,0 +1,40 @@
+<figure id="judge-by-judge" class="assent positions">
+  <figcaption>Four opinions on thirteen questions</figcaption>
+  <p>Each count includes the three judges who agreed with Lord Briggs. It gives the number of judges the first reader could put down as saying <strong>yes</strong> without drawing a further inference. Four would be a majority.</p>
+  <p>Open a question to compare the readings. The paragraph numbers take you to the page where each paragraph begins. The two readers differ over
+    {% for row in data.rows if row.changed %}{% if not loop.first %}{{ ' and ' if loop.last else ', ' }}{% endif %}<a href="#opinion-{{ row.key }}">{{ {'remedial-effect':'remedial effect','causal-role':'causation','but-for':'the ‘but for’ test','allowance':'the allowance'}[row.key] }}</a>{% endfor %}.</p>
+  <details class="assent-key">
+    <summary>What do the answers mean?</summary>
+    <p><strong>Yes</strong> means the reader found support. <strong>No</strong> means a contrary view. A <strong>qualified</strong> answer falls short of agreeing to the full proposition. <strong>Inferred</strong> applies a wider reason to this particular question.</p>
+    <p><strong>Reserved</strong> means the writer expressly leaves the question open. <strong>Silent</strong> means the reader found no view of the judge’s own. The first reader sometimes cites a passage to explain that choice. The second leaves the paragraph numbers blank in those cases.</p>
+  </details>
+  {% for row in data.rows %}
+  <details id="opinion-{{ row.key }}" class="opinion">
+    <summary>
+      <span>{{ row.title }}{% if row.changed %}<small>Readers differ</small>{% endif %}</span>
+      <span class="opinion-count">{{ row.yes }} <span class="sr">yes </span>of 7</span>
+    </summary>
+    <p class="opinion-claim">{{ row.statement }}</p>
+    {% for writer in row.panel %}
+    <div class="opinion-writer">
+      <h3>{{ writer.name }}{% if loop.first %}<small>with Reed, Hodge and Richards</small>{% endif %}</h3>
+      <div>
+      {% for r in writer.readings %}
+        <div class="opinion-reading">
+          <h4>{{ 'First' if loop.first else 'Second' }} reading <strong{% if writer.changed %} class="changed"{% endif %}>{{ r.answer|capitalize }}</strong></h4>
+          <p>{{ r.reason }}</p>
+          {% if r.pins %}
+          <div class="opinion-pins">
+            {% for pin in r.pins %}<a href="{{ data.pdf }}#page={{ data.pages.paragraphs[pin|string] }}"><span class="sr">Paragraph </span>[{{ pin }}]<span class="sr"> on PDF page {{ data.pages.paragraphs[pin|string] }}</span></a>{% endfor %}
+          </div>
+          {% endif %}
+        </div>
+      {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+    <a class="opinion-link" href="#opinion-{{ row.key }}">Link to this question</a>
+  </details>
+  {% endfor %}
+  <p class="join-key">Download the <a href="downloads/assent-first.json" download>first reading</a>, the <a href="downloads/assent-second.json" download>second reading</a> and the <a href="downloads/assent.json" download>counts and page references</a>.</p>
+</figure>

@@ -1,0 +1,65 @@
+{
+  "mapping26": {
+    "observed": "2026-12-13",
+    "publication": "spec2026",
+    "sha256": "2dd915eb84284f55fe82c2d9b480c2e05ba941e200c223392484319782f5b526",
+    "url": "https://assets.publishing.service.gov.uk/media/69c26e8dcfa346b9d4704b3f/Calculate_Tax_and_NIC_MTR_version_1.5.1a.odt",
+    "xml": {
+      "content.xml": "57f0679d30b5d8c1fbc4f1c6d403a0a1dd8b50523c4f1f50fc09d2eced8f9e29"
+    }
+  },
+  "stage25": {
+    "observed": "2026-12-13",
+    "publication": "spec2025",
+    "sha256": "7fe9273c6a303d1ae74c8a7d6b4dc2e683933c367735d3092eaf3055a267cfaf",
+    "url": "https://assets.publishing.service.gov.uk/media/679ba67b6bb4c44f0805e835/MTR-Stage-13-2024-25-v1.0.0a.odt",
+    "xml": {
+      "content.xml": "5842298f16e2278582570deab1f9ceee35baae8b7a6460e841b7ada36e9d5158"
+    }
+  },
+  "stage26": {
+    "observed": "2026-12-13",
+    "publication": "spec2026",
+    "sha256": "a81f5c5e558a2879df579e835130828656a1dcddb0c93aa21eb0fb8b5ffe8570",
+    "url": "https://assets.publishing.service.gov.uk/media/699315137149b335a315b487/Payments_on_Account__Stage_13__Tax_and_NIC_calculation_version_1.0.0a.odt",
+    "xml": {
+      "content.xml": "18628123683d17984919056142793c1c5707ab962170ca7f99d99c823304446e"
+    }
+  },
+  "test154": {
+    "observed": "2026-12-13",
+    "publication": "spec2026",
+    "sha256": "bfa2909ebf2f53ffa1a8fc1e0a50cbed500304cc8b5951dec1282ce293b37204",
+    "url": "https://assets.publishing.service.gov.uk/media/69c26d79b920af63be1c7720/Test_Case_Generator__Tester__MTR_version1.5.4.xlsm",
+    "xml": {
+      "xl/_rels/workbook.xml.rels": "a9068d36502da1ee36f7e7c93397762f3efc94552b2e8cca7dd654579426f280",
+      "xl/workbook.xml": "c1470aab71c32f3b3e8f4f94f05f2226ea3c2b05aa0544398128dfe11d4b103e",
+      "xl/worksheets/sheet2.xml": "66d5d8e0cea969ff4450a1241e08f3daae714cb8d1a8f5374671159dd9b8eb02",
+      "xl/worksheets/sheet71.xml": "31cc602cc517b8800cc93cfc0d9a9c56cf17d93bb8c145496b9e72069827737c"
+    }
+  },
+  "test240": {
+    "observed": "2026-12-13",
+    "publication": "spec2025",
+    "sha256": "080b396ae0cb1e10b502b8196d4eaa1c22dd2c0cab849310715339b1aee95811",
+    "url": "https://assets.publishing.service.gov.uk/media/67d9960569606cdea9e087a8/MTR-Tester-2024-25-v2.4.0.xlsm",
+    "xml": {
+      "xl/_rels/workbook.xml.rels": "bf09cb455676ddbe7a6f05c6ec379e06ddb5009108051920def71febe8eb7f77",
+      "xl/workbook.xml": "92a2365a3a878ca47311de32e9029d0f24367738a56824c1dffc7e373989d0d9",
+      "xl/worksheets/sheet2.xml": "8d4231c355e599dd15923fe9f743127a355aabe8abb2e60f8629aae418f7cad2",
+      "xl/worksheets/sheet71.xml": "8fbccf81a75f1f6801885b1b1c6143e978c626a579b22ba34102aa9e836bfc7a"
+    }
+  },
+  "test241": {
+    "observed": "2026-12-13",
+    "publication": "spec2025",
+    "sha256": "0e5a550a664959990c7ea8208a7727b64157a2fd9b86a9e5ddc1e44a07d48c3f",
+    "url": "https://assets.publishing.service.gov.uk/media/67d99627b1857deda3da01a4/MTR-Tester-2024-25-v2.4.1.xlsm",
+    "xml": {
+      "xl/_rels/workbook.xml.rels": "a9068d36502da1ee36f7e7c93397762f3efc94552b2e8cca7dd654579426f280",
+      "xl/workbook.xml": "ead05fdb5c3ff757830a98ef014610efd8b8481d5602689f1f518e330d32913e",
+      "xl/worksheets/sheet2.xml": "eeb71866f87a93424c775c9ff31fe775ebf3fc7660f04f3c042d22089cf592ab",
+      "xl/worksheets/sheet71.xml": "8c2f8604ed01fd64a66924fa3264730784221dbd4f6a542c9ae5d8dd22aaf659"
+    }
+  }
+}

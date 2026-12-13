@@ -1,0 +1,43 @@
+{
+  "ukpga/1974/39/section/11/2026-12-01": {
+    "file": "ukpga-1974-39-section-11-2026-12-01.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:24:24+00:00",
+    "previous_attempt": {
+      "failure": "curl exited 28",
+      "http": 0,
+      "observed": "2026-12-13T03:23:54+00:00",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/11/2026-12-01/data.xml"
+    },
+    "sha256": "6dbc4690a13446a4c360a85e05753f95fc36254c82948a9e2a800f9923eefdf1",
+    "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/11/2026-12-01/data.xml"
+  },
+  "ukpga/1974/39/section/189/2026-12-01": {
+    "file": "ukpga-1974-39-section-189-2026-12-01.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:24:10+00:00",
+    "sha256": "7cbbd889c4376a7b2de9ba35d1264dec2f4132e6bff57e096aaa53a5a4b06bd6",
+    "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/189/2026-12-01/data.xml"
+  },
+  "ukpga/2006/46/section/476/2026-12-01": {
+    "file": "ukpga-2006-46-section-476-2026-12-01.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T02:48:50+00:00",
+    "sha256": "9151cacd8ebb9c84844d2b5a08c378ee6fe5eb8ad7d66676e2d0586867056685",
+    "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/476/2026-12-01/data.xml"
+  },
+  "uksi/2001/544/article/60F/2026-12-01": {
+    "file": "uksi-2001-544-article-60F-2026-12-01.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:24:05+00:00",
+    "sha256": "dcc0bfd3ab9f3424d82fb03a81bf38ea505c7d731897662020df7bec9e096ed0",
+    "url": "https://www.legislation.gov.uk/uksi/2001/544/article/60F/2026-12-01/data.xml"
+  },
+  "uksi/2025/859/made": {
+    "file": "uksi-2025-859-made.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:24:00+00:00",
+    "sha256": "ffd438aac50a97e4079449de477109eb3aeb276dd2a2522c338103b3e3a3e919",
+    "url": "https://www.legislation.gov.uk/uksi/2025/859/made/data.xml"
+  }
+}

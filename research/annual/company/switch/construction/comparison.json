@@ -1,0 +1,47 @@
+[
+  {
+    "first": {
+      "formula": "E×R",
+      "uses_to_date": false
+    },
+    "index_and_omission": "15",
+    "index_ref": "section 1195(2)",
+    "paragraph_21_1_b": "15",
+    "relief": "film tax relief",
+    "section_in_21_3_and_4": "1200",
+    "subsequent": {
+      "formula": "(E×R)-P",
+      "uses_to_date": true
+    }
+  },
+  {
+    "first": {
+      "formula": "E",
+      "uses_to_date": false
+    },
+    "index_and_omission": "15A",
+    "index_ref": "section 1216C(2)",
+    "paragraph_21_1_b": "15A",
+    "relief": "television tax relief",
+    "section_in_21_3_and_4": "1216CG",
+    "subsequent": {
+      "formula": "E−P",
+      "uses_to_date": true
+    }
+  },
+  {
+    "first": {
+      "formula": "E",
+      "uses_to_date": false
+    },
+    "index_and_omission": "15B",
+    "index_ref": "section 1217C(2)",
+    "paragraph_21_1_b": "15",
+    "relief": "video games tax relief",
+    "section_in_21_3_and_4": "1217CG",
+    "subsequent": {
+      "formula": "E−P",
+      "uses_to_date": true
+    }
+  }
+]

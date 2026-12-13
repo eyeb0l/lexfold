@@ -1,0 +1,7 @@
+# Additional checks
+
+13 December 2026. The first pass over the primary HTML found 1,490 complete pairs, five more with missing High Court divisions and no report-first pair. The first PDF pass agrees on those sequences after allowing four joined words in HTML. The article front matter can include the Court's own number, the appendices include citations, and three unpaired report forms disappear between PDF and HTML. These findings informed the following extensions.
+
+1. Use the 97 passages already identified as citing another decision within this collection, including citations after the hearing. How many carry an adjacent report citation, and is the proportion the same for earlier or later authorities? Check independently by HTML position. Do not assume that an unpaired authority is unreported. Do not infer publication timing from a report's year.
+2. Use the full core register. Are any neutral or report years later than the citing decision's year? Do any report years precede the neutral year? Check conspicuous differences individually, keeping a lawful explanation open. This is an exploratory screen. The year check cannot date when a judgment or a report was available to the court.
+3. Inspect the effect of shared reports under a mapping restricted to judgments of one court and the effect of comparing only the number. Check alleged duplicates in appendices. Keep grouped issues distinct from individual occurrences.

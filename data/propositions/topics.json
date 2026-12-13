@@ -1,0 +1,236 @@
+{
+  "Dates and eligibility": [
+    {
+      "file": "Membership.lean",
+      "article": "management",
+      "question": "Half the flats or half the qualifying tenants?",
+      "example": "Five flats. Four qualifying tenants. Two have joined the company. Keeping the special rule for two tenants, this is the smallest building in the model where changing the denominator changes the answer.",
+      "limit": "Each qualifying tenant holds just one flat. The count alone cannot decide whether a claim notice is valid or who may object."
+    },
+    {
+      "file": "Review.lean",
+      "article": "boundaries",
+      "question": "Can three examples distinguish eight readings?",
+      "example": "An assessment of £5,000 with £4,000 deducted sits on both thresholds. An answer of no leaves open which equality was excluded. A set of three examples separates every reading.",
+      "limit": "The tests take the assessment and deductions as given."
+    },
+    {
+      "file": "Thresholds.lean",
+      "article": "formal",
+      "question": "When do two deadlines coincide?",
+      "example": "If a customer asks for a repair on day 24 of a 30-day period, two ways of counting agree. Asking earlier exposes the days lost by always allowing just seven days on return.",
+      "limit": "The file also checks the income tax thresholds. Neither calculation decides whether someone qualifies."
+    },
+    {
+      "file": "Clocks.lean",
+      "article": "clocks",
+      "question": "Does a working-day count tell you whether you are late?",
+      "example": "A council receives representations on 17 January 2025. The fortieth working day is 14 March. A count can still say 40 on the Monday after the deadline.",
+      "limit": "The same file covers service. It assumes the right recipient, method and calendar for each comparison."
+    },
+    {
+      "file": "Place.lean",
+      "article": "place",
+      "question": "What disappears when payments are added together?",
+      "example": "Two instalments of a deposit can have different dates of receipt. One total cannot always recover how much has reached day 30. Totals for each day can.",
+      "limit": "The English deposit and demolition notice comparisons use the January 2025 rules and stated facts about consent and authority."
+    },
+    {
+      "file": "Entries.lean",
+      "article": "convictions",
+      "question": "Which conviction starts the clock?",
+      "example": "An order on 2 December 2020 treats someone as just convicted. In the example the actual conviction on 30 November still controls the route into sentencing law.",
+      "limit": "The comparison needs the right conviction for each offence. A separate test picks a surcharge table."
+    },
+    {
+      "file": "Dates.lean",
+      "article": "balance",
+      "question": "Can the release dates agree but the expiry dates differ?",
+      "example": "Two calculations can give 2 November as the release day. Only one pushes the original sentence expiry forward. The file also tests what happens if departure from prison precedes departure from the country.",
+      "limit": "The calculations assume ordered whole dates. The law determines which rule to use."
+    }
+  ],
+  "Reading legislation": [
+    {
+      "file": "Destinations.lean",
+      "article": "van#how-many-checks-would-catch-it",
+      "question": "Can two links confirm each other and both be wrong?",
+      "example": "Four changes to the tax rules for cars and vans produce four pairs of links. Both addresses move together. Checking either middle row exposes the exchange.",
+      "limit": "The calculation takes the sequence and the written instructions as given. It can compare addresses without making a request to the publisher."
+    },
+    {
+      "file": "Quotation.lean",
+      "article": "blocks",
+      "question": "Can a longer quotation fix a wrong link?",
+      "example": "Two references to (5) point to the same destination. One stays within the amendment, the other crosses out. Even the full marked paragraphs are identical.",
+      "limit": "The bounds apply to 140 selected marks and a specified set of inputs. They depend on the reading of each passage."
+    },
+    {
+      "file": "Certificate.lean",
+      "article": "certificate",
+      "question": "How can a machine tell whether one paragraph contains another?",
+      "example": "Give each opening and closing tag a number. The endpoints test nesting and adjacency. A separate calculation checks the totals for 19,542 links in 67 editions.",
+      "limit": "Python extracts the rows. Lean never reads the XML or decides whether a link is legally right."
+    },
+    {
+      "file": "Scope.lean",
+      "article": "ranges#why-only-87-links",
+      "question": "Does a change reach subsection (3)?",
+      "example": "Two instructions in the Renters’ Rights Act 2025 begin at (2) and end at (4). One says “and”. The other says “to”. Only the second includes (3).",
+      "limit": "The link comparison uses 87 short references for which a receiving section has been identified."
+    },
+    {
+      "file": "Detours.lean",
+      "article": "earlier-text",
+      "question": "Can two lost links cost two extra steps?",
+      "example": "Both lost references end at the Employment Rights Act 1996. Each has a two-step alternative. A shortest route never has to make both detours.",
+      "limit": "The proof checks the two encoded maps. A route says nothing about which rule governs a person’s employment."
+    },
+    {
+      "file": "Routes.lean",
+      "article": "territories",
+      "question": "Which territorial version should open?",
+      "example": "Two matching entries produce a conflict even if both have the same identifier. Adding more entries cannot resolve it.",
+      "limit": "The lookup checks country labels. Whether the provision applies to the facts is a separate question."
+    }
+  ],
+  "The creative tax credits": [
+    {
+      "file": "Timing.lean",
+      "article": "certificates",
+      "question": "Can an expired certificate still count?",
+      "example": "An interim certificate expires in January. The special rule can preserve it for a March claim if it covered the end of the period. Moving the start of that period forward by a day can remove the exception.",
+      "limit": "The model separates certificate dates, later loss and reassessment. Other filing and eligibility conditions remain."
+    },
+    {
+      "file": "Filing.lean",
+      "article": "filing",
+      "question": "What can an accepted filing tell us?",
+      "example": "One certificate in force at period end and upload, but expired by filing, can pass four different checks. Three carefully chosen cases distinguish all five candidates.",
+      "limit": "These are predictions for specified rules. No return was submitted."
+    },
+    {
+      "file": "Windows.lean",
+      "article": "conversion",
+      "question": "How many films would test the deadline?",
+      "example": "If enquiry, application and decision may all occur on 30 April, four carefully chosen files distinguish twelve possible date checks. On separate days, six are needed.",
+      "limit": "The proof covers a fixed set of files. It cannot tell us whether same-day processing was available or which check an official used."
+    },
+    {
+      "file": "Switch.lean",
+      "article": "switch",
+      "question": "Could a change in what counts reverse the result?",
+      "example": "For each £1 of old worldwide costs in the example, the old calculation yields 26p, current costs alone give 36p and the revised calculation gives 48p.",
+      "limit": "These are bases for a calculation. The file assumes the costs qualify and does not determine a payment."
+    },
+    {
+      "file": "Inputs.lean",
+      "article": "totals",
+      "question": "What if both studios report the same figures?",
+      "example": "A cap hides £100,000 of European spending. Two histories that fit the same selected totals give revised bases of £600,000 and £700,000.",
+      "limit": "These bounds concern the figures selected for the exercise. The authorities may have other information."
+    },
+    {
+      "file": "Carry.lean",
+      "article": "switch#what-happens-in-a-third-period",
+      "question": "Where does a missed claim go?",
+      "example": "Keep the opening deduction until the first actual claim. Later claims can skip periods without changing the total. Let that deduction lapse and the sum can rise by exactly the amount lost.",
+      "limit": "The proof compares readings of the opening rule. It leaves the choice between them open."
+    }
+  ],
+  "Judgments and reasons": [
+    {
+      "file": "Assent.lean",
+      "article": "assent#cover-the-names",
+      "question": "What did seven judges agree on?",
+      "example": "In Rukhadze all seven dismiss the appeal. Four prefer enforcement of an existing duty. Counting an alternative argument as a vote for it reverses that majority.",
+      "limit": "The proofs take the reading of each judge’s reasons and agreements as input."
+    },
+    {
+      "file": "Liberty.lean",
+      "article": "liberty",
+      "question": "What survives an overruling?",
+      "example": "The Supreme Court changes the test for deprivation of liberty. All the selected passages together still allow either answer for the person in the earlier case.",
+      "limit": "The model tests the force of particular statements and inferences. It cannot assess a person’s circumstances."
+    },
+    {
+      "file": "Boundary.lean",
+      "article": "boundary",
+      "question": "May ten years of reasonable belief end before the application?",
+      "example": "Belief lasts ten years and possession continues for another year. Keeping only the last ten years of the history loses the difference between the two readings.",
+      "limit": "The question is the timing of belief. The other conditions for registration are separate."
+    },
+    {
+      "file": "Authority.lean",
+      "article": "authority",
+      "question": "Can a court follow a case and reject it?",
+      "example": "Agnew approves a factual enquiry into links between deductions and rejects an automatic three-month cut-off. One label for the whole case loses one of those answers.",
+      "limit": "The file checks selected readings and compares two statutory savings. It relies on the record of each legal event."
+    },
+    {
+      "file": "Timeline.lean",
+      "article": "chronology",
+      "question": "Had the Court delivered the cited judgment by the last sitting?",
+      "example": "In 62 of 92 pairs the cited judgment was delivered before the last hearing day in the later case. In one more it was delivered that day. Dates alone leave the order open.",
+      "limit": "Delivery dates do not show what counsel read or what the court asked for."
+    },
+    {
+      "file": "Language.lean",
+      "article": "limits",
+      "question": "Which rejections can a word count miss?",
+      "example": "Match five separate expression counts against examples from the other two years. That opens two judgments. Matching the total alone opens 32. Both methods miss all eleven judgments where both readers found a rejection in the matched words.",
+      "limit": "The bound depends on the selected judgments, features and readings of the passages."
+    },
+    {
+      "file": "Fractions.lean",
+      "article": "opening",
+      "question": "How much does the wider search add?",
+      "example": "Suppose both searches miss a disputed judgment. Counting it against one search and leaving it out for the other can exaggerate how much the wider search helps.",
+      "limit": "We allow each disputed judgment to go either way. The proof cannot settle an interpretation or identify mistakes shared by both readings."
+    },
+    {
+      "file": "Opening.lean",
+      "article": "opening",
+      "question": "How much can the wider search add?",
+      "example": "Of the 15 extra judgments in 2025, both readings find a rejection in four. Three are unresolved. The wider search still misses eight others where both readings find one.",
+      "limit": "The proof takes the search decisions and paired readings as inputs. A different point in the same case might justify a different answer."
+    },
+    {
+      "file": "Contribution.lean",
+      "article": "contribution",
+      "question": "Which comes first, agreement or payment?",
+      "example": "A firm pays the compensation on day seven. With the amount agreed on day three, the Court’s reading gives day three. Without an agreement, the same payment supplies day seven.",
+      "limit": "This assumes one compensatory sum, established liabilities and no judgment or award. It cannot fix a deadline or decide whether anything counted as a payment."
+    },
+    {
+      "file": "Pairs.lean",
+      "article": "reports#what-a-single-answer-costs",
+      "question": "Can one report number name two decisions?",
+      "example": "In Potanina, [2010] 1 AC 628 appears next to two different case numbers. Requiring unique lookups in both directions across the register loses at least eight observations.",
+      "limit": "The study concerns recorded citations. Checking what each printed report contains would require the reports themselves."
+    }
+  ],
+  "Evidence and uncertainty": [
+    {
+      "file": "Overlap.lean",
+      "article": "followup",
+      "question": "How much can two totals tell us?",
+      "example": "If 3,402 requests had a selected outcome and only 240 were late, at least 3,162 had that outcome and were recorded in time. The bounds can be reached.",
+      "limit": "The counts alone cannot identify the individual requests or the value of the information released."
+    },
+    {
+      "file": "Corrections.lean",
+      "article": "employment",
+      "question": "How much information must an editor keep?",
+      "example": "Three values suffice to store a fixed involvement band. If either of two answers may be cleared later, seven values are necessary even for the two printed rows.",
+      "limit": "The model accepts the table and the correction policy. It makes no finding about employment status."
+    },
+    {
+      "file": "Envelope.lean",
+      "article": "fieldwork#what-would-count-as-an-improvement",
+      "question": "How much could missing answers change a trial?",
+      "example": "Count readers with a material error once. If a reader has unfinished work and no recorded error, both outcomes remain possible. Assigning all such errors to one side gives an extreme comparison.",
+      "limit": "This is a plan for a study. There are no participant results."
+    }
+  ]
+}

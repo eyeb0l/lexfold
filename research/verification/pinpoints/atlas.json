@@ -1,0 +1,75 @@
+{
+  "amendments_sha256": "f21ab1a381188613e38a2122abf4d55588d3c891afbfa797b43779c4ea03270a",
+  "captions_sha256": "a3b657eeea979c73db4c30f092a8fb28fff691e852bf8e59120b2085e558d03b",
+  "destinations": 1704,
+  "instruments": 58,
+  "instruments_sha256": "6806f9e8bded215a5014eb1f6e053881bd08bca3ff639b0b93bedb5f8f110c0e",
+  "inventory_sha256": "196d56b57bfa9325998dc6dc74aba4cefa5bf9459664bf26f42c7238e2087f22",
+  "matches": {
+    "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2025-01-01#section-25-2A-b": [
+      {
+        "extent": "E+W+S+N.I.",
+        "opening": "b a person who is a British subject by virtue of Part 4 of the British Nationality Act 1981 and who…",
+        "text_sha256": "3e5408cd3aa06405baf3121b85d979275319b91eb595706145d156f2e8f6a926",
+        "version": ""
+      },
+      {
+        "extent": "E+W+S+N.I.",
+        "opening": "b a person who is a British overseas territories citizen by virtue of a connection with Gibraltar.",
+        "text_sha256": "3f1d964485d2351f6a26ddd984b175353b09c6be70bec992772d83aba87fc2dd",
+        "version": ""
+      }
+    ],
+    "https://www.legislation.gov.uk/ukpga/1972/70/section/79/2025-01-01#section-79-2B-a": [
+      {
+        "extent": "E",
+        "opening": "a is not a person who requires leave under the Immigration Act 1971 to enter or remain in the…",
+        "text_sha256": "8963a3dc73832ccd927ee49cd314b197a65604df8e38a664f1e37ee388217112",
+        "version": ""
+      },
+      {
+        "extent": "W",
+        "opening": "a is not a person who requires leave under the Immigration Act 1971 to enter or remain in the…",
+        "text_sha256": "8963a3dc73832ccd927ee49cd314b197a65604df8e38a664f1e37ee388217112",
+        "version": "v10001"
+      }
+    ],
+    "https://www.legislation.gov.uk/ukpga/1972/70/section/79/2025-01-01#section-79-2C": [
+      {
+        "extent": "E",
+        "opening": "2C But a person is not a qualifying Commonwealth citizen by virtue of subsection (2B)(a) if he does…",
+        "text_sha256": "7666544dbb270f89ba0cbebd0712ce13995e6b6b3dd640baccbf2b6d32042a8b",
+        "version": ""
+      },
+      {
+        "extent": "W",
+        "opening": "2C But a person is not a qualifying Commonwealth citizen by virtue of subsection (2B)(a) if he does…",
+        "text_sha256": "7666544dbb270f89ba0cbebd0712ce13995e6b6b3dd640baccbf2b6d32042a8b",
+        "version": "v10001"
+      }
+    ],
+    "https://www.legislation.gov.uk/ukpga/1984/27/section/55/2025-01-01#section-55-8": [
+      {
+        "extent": "E+W",
+        "opening": "8 For the purpose of enabling Transport for London and any other London authorities to discharge…",
+        "text_sha256": "db4516662df8be78816f36dbf5452ef0dd1f8a8ad5862fac75d2bf35682addb3",
+        "version": ""
+      },
+      {
+        "extent": "S",
+        "opening": "8 For the purpose of enabling Transport for London and any other London authorities to discharge…",
+        "text_sha256": "db4516662df8be78816f36dbf5452ef0dd1f8a8ad5862fac75d2bf35682addb3",
+        "version": "v00106"
+      }
+    ]
+  },
+  "occurrences": 1853,
+  "overrides": {
+    "heading and identifier": 2,
+    "identifier": 10,
+    "section heading": 21
+  },
+  "overrides_sha256": "fc3c47db2e7459204565b924d3eb4a3575bdd480c3627f1b18beb5e3e84c9046",
+  "repeals_sha256": "cfa9f07b9a7bf7ae54770e35e2827faee5c85ae6a431bd319faab4fd60e7a854",
+  "sensitivity_sha256": "51462c17799d596d5ba6f88c0c438444409bd234769bd30d6eaff5496781f4b1"
+}

@@ -1,9 +1,498 @@
 <!doctype html>
 <html lang="en-GB">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Research report in Project Lexfold’s historical research edition."><meta name="theme-color" content="#f7f5ee"><title>Research report · Project Lexfold</title><link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
-<body><a class="skip" href="#main">Skip to content</a>
-<div class="folio"><div>Independent legislative research</div><div>Historical edition <b>1 January 2025</b></div></div>
-<header><div class="mast"><a class="brand" href="index.html" aria-label="Project Lexfold home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Lexfold</a><nav aria-label="Publication"><a aria-current="page" href="report.html">Report</a><a  href="areas.html">Areas of law</a><a  href="catalogue.html">Proposals</a><a  href="drafts.html">Drafts</a><a  href="atlas.html">Atlas</a><a  href="sources.html">Sources</a></nav></div></header>
-<main id="main" tabindex="-1"><div class="bodyhead"><div class="eyebrow">Research publication</div><h1>The Lexfold report</h1><p class="lede">An investigation of where legislative complexity changes a practical answer, where it protects a legitimate distinction, and how to tell the difference.</p></div><div class="links"><a class="button" href="summary.html">Executive summary</a><a class="" href="downloads/report.md">Download the complete report</a></div><div class="sectiontop"><h2>Analysis</h2></div><article class="entry" data-item ><span class="meta">Chapter</span><h2><a class="rowtitle" href="summary.html">Executive summary</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Chapter</span><h2><a class="rowtitle" href="history.html">Previous reforms and comparators</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Chapter</span><h2><a class="rowtitle" href="graph.html">Testing the dependency graph</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Chapter</span><h2><a class="rowtitle" href="definitions.html">Comparing statutory definitions</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Chapter</span><h2><a class="rowtitle" href="method.html">Methodology and limitations</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Chapter</span><h2><a class="rowtitle" href="impact.html">Costs and distribution</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Chapter</span><h2><a class="rowtitle" href="roadmap.html">Implementation roadmap</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Chapter</span><h2><a class="rowtitle" href="review.html">Critical review</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Chapter</span><h2><a class="rowtitle" href="repeal.html">A repeal under scrutiny</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Chapter</span><h2><a class="rowtitle" href="outcomes.html">Observed outcomes</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Chapter</span><h2><a class="rowtitle" href="timeliness.html">Information request outcomes</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Chapter</span><h2><a class="rowtitle" href="updates.html">Changes since the baseline</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Research</span><h2><a class="rowtitle" href="areas.html">Sector findings and proposals</a></h2><small></small></article><article class="entry" data-item ><span class="meta">Drafting</span><h2><a class="rowtitle" href="drafts.html">Legislative text and outcome tests</a></h2><small></small></article></main>
-<footer><a class="footbrand" href="index.html">Project Lexfold</a><p>Independent, AI-assisted research on UK legislation. Historical law at 1 January 2025. Draft clauses are proposals.</p><div><a href="method.html">Methodology</a> <a href="review.html">Critical review</a> <a href="downloads.html">Downloads</a></div></footer>
-</body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A guide to Lexfold’s studies of UK legislation, precedent and the evidence for reform.">
+  <meta name="theme-color" content="#fafaf6">
+  <title>Research — Lexfold</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/lookup.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="sprite">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.25"/><path d="m16 16 5.1 5.1"/></symbol>
+    <symbol id="i-east" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-west" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+    <symbol id="i-leave" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v14M6 10l6 6 6-6M3 17v4h18v-4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M1.5 4c4-1 7-.25 10.5 2 3.5-2.25 6.5-3 10.5-2v15C18.5 18 15 18.75 12 21 9 18.75 5.5 18 1.5 19zM12 6v15"/></symbol>
+    <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5m-.5 7h.5M3 19h.5"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5zM9 11h6m-6 5h6M14 2v5h5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="7" width="12" height="14" rx="1.5"/><path d="M16 7V3H4v14h4"/></symbol>
+    <symbol id="i-tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-top" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+  </defs>
+</svg>
+<header class="masthead" id="top">
+  <div class="wrap mast">
+    <a class="brand" href="index.html" aria-label="Lexfold home"><img src="assets/mark.svg" width="40" height="40" alt="">Lexfold</a>
+    <nav id="main-nav" aria-label="Main">
+      <a href="report.html" aria-current="page">Research</a>
+      <a href="areas.html">Areas of law</a>
+      <a href="catalogue.html">Proposals</a>
+      <a href="drafts.html">Drafts</a>
+      <a href="atlas.html">Atlas</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <div class="utility">
+      <a class="search-link" href="search.html" aria-label="Search Lexfold" ><svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-search"/></svg> <span>Search</span></a>
+      <button hidden class="menu-toggle" aria-controls="main-nav" aria-expanded="false"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span>Menu</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+<div class="page-head"><h1>Research</h1><p class="standfirst">Read the findings in order, or start with a question. The evidence behind each study is available to inspect and reuse.</p></div>
+
+<div class="reading-grid">
+  <nav class="rail" aria-label="Research sections">
+    <div class="contents">
+      <a href="#start-here">Start here</a>
+      <a href="#reading-a-judgment">Reading a judgment</a>
+      <a href="#testing-the-drafts">Testing the drafts</a>
+      <a href="#following-a-reference">Following a reference</a>
+      <a href="#a-claim-for-tax-relief">A claim for tax relief</a>
+      <a href="#when-the-law-changes">When the law changes</a>
+      <a href="#inside-the-atlas">Inside the atlas</a>
+      <a href="#which-text-applies">Which text applies?</a>
+      <a href="#what-can-be-measured">What can be measured</a>
+      <a href="#reform-in-practice">Reform in practice</a>
+      <a href="#fieldwork">Fieldwork and drafts</a>
+      <div class="other-links"><a download href="downloads/report.md"><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Full report in Markdown</a></div>
+    </div>
+  </nav>
+  <div>
+    <section class="reading-group" id="start-here">
+      <h2>Start here</h2>
+      <a class="row" href="summary.html">
+  <div><h3>Which law applies?</h3><p>The findings, the decisions they affect and the limits of the evidence.</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="method.html">
+  <div><h3>How to read the evidence</h3><p>What the historical date means, how the sample was chosen and how to challenge the findings.</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    </section>
+    <section class="reading-group" id="reading-a-judgment">
+      <h2>Reading a judgment</h2>
+      <a class="row" href="judgments.html">
+  <div><h3>Who said “overruled”?</h3><p>The Supreme Court used forms of one word 26 times in 2025. Only once did the court use it to reject an earlier decision.</p></div>
+<small>9 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="opening.html">
+  <div><h3>Six good leads, one good quotation</h3><p>All six judgments were worth opening. Only one quotation did the work. Two readings of every case show how much a longer list still leaves out.</p></div>
+<small>12 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="assent.html">
+  <div><h3>Who agreed with whom?</h3><p>One judge appears on both sides in the Court’s own summary. In a second appeal, all seven agree on the result. Which reasons command a majority?</p></div>
+<small>6 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="editions.html">
+  <div><h3>Both copies send you to the wrong paragraph</h3><p>A cross-reference in a Supreme Court judgment points one paragraph too far. The same problem survives in both editions. Would a second copy help?</p></div>
+<small>6 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="reports.html">
+  <div><h3>Which paragraph 31?</h3><p>Two courts. The same case, report reference and paragraph number. Why does keeping as many entries as possible in an index lose a useful citation?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="follow.html">
+  <div><h3>A full stop in paragraph 12</h3><p>A judgment with 36 paragraphs asks you to look at paragraph 72. The easier mistake to miss is the reference to paragraph 12.</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="contribution.html">
+  <div><h3>Two references to paragraph 228</h3><p>A firm agrees compensation on Monday and pays on Friday. When does the clock start if the agreement never happened?</p></div>
+<small>7 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="chronology.html">
+  <div><h3>The case that arrived a week before judgment</h3><p>What is missing from a file closed on the last hearing day? Follow the cases delivered while the court was considering its decision.</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="limits.html">
+  <div><h3>The list that missed all eleven</h3><p>An editor uses two years of decisions to pick judgments to read in a third. Why does the list miss all eleven?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="statutes.html">
+  <div><h3>What did the Court do with the citation?</h3><p>Two searches find exactly 95 links between cases and legislation. Which two links changed places?</p></div>
+<small>11 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="forum.html">
+  <div><h3>Five judges, two judgments, one direction</h3><p>The same five judges heard two appeals between the same parties. In which did they give a direction to the English courts?</p></div>
+<small>6 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="boundary.html">
+  <div><h3>Which ten years count?</h3><p>A survey challenges a long-standing belief about a garden. Which of eleven years should the tribunal count?</p></div>
+<small>12 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="liberty.html">
+  <div><h3>What an overruling leaves open</h3><p>The Northern Ireland reference removes a test for deprivation of liberty. What did the court leave undecided?</p></div>
+<small>10 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="authority.html">
+  <div><h3>What survives a later ruling?</h3><p>Follow the part of a ruling that survived and the part a later court rejected.</p></div>
+<small>8 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="management.html">
+  <div><h3>Half of what?</h3><p>A missed invitation at Cresta Court and a choice between counting flats and counting tenants.</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="service.html">
+  <div><h3>Serving a creditor abroad</h3><p>Does a creditor need permission to serve a bank abroad? The case predates a change to the rules, and a misplaced paragraph later moved.</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="suspension.html">
+  <div><h3>When the judge reached for the table</h3><p>Two judges consulted the same table before ordering immediate custody. Why did the route to the table change between hearings?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    </section>
+    <section class="reading-group" id="testing-the-drafts">
+      <h2>Testing the drafts</h2>
+      <a class="row" href="formal.html">
+  <div><h3>A penny and a day</h3><p>Two ways to misread a tax threshold, and the time a customer can lose after a failed repair.</p></div>
+<small>7 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="boundaries.html">
+  <div><h3>Who is in at exactly £1,000?</h3><p>Three examples distinguish eight possible readings of the tax rules. Then a different test asks who qualifies for a repair.</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="fieldwork.html">
+  <div><h3>Would a check card prevent a wrong payment?</h3><p>Two records disagree. The checker needs to wait for one payment but can give a figure for another. Would the proposed trial spot the difference?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="clocks.html">
+  <div><h3>Does St Patrick’s Day count in London?</h3><p>On the same Monday an email counts as served and an English council is already late. Which calendar should each use?</p></div>
+<small>7 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="recipient.html">
+  <div><h3>The envelope at the bank</h3><p>A cashier refuses an envelope. A security officer accepts it. Has a bank been served, and would the answer change under the proposed wording?</p></div>
+<small>6 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="representations.html">
+  <div><h3>Why 25 April was too late</h3><p>A council counts 30 working days. The Commissioner counts 43. Their calendars agree. Which email started the review?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="place.html">
+  <div><h3>What must survive a shorter rule?</h3><p>Split one deposit across two days, then check which public body needs to see a demolition notice.</p></div>
+<small>9 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="convictions.html">
+  <div><h3>Two convictions on the same day</h3><p>Two people are convicted on the same day. Why does the surcharge table give them different figures?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    </section>
+    <section class="reading-group" id="following-a-reference">
+      <h2>Following a reference</h2>
+      <a class="row" href="addresses.html">
+  <div><h3>Two clicks on section 2(8)</h3><p>Three links point to a rule about detaining a dog. How can two of them work when the section itself seems to be missing?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="blocks.html">
+  <div><h3>Which paragraph (5)?</h3><p>Two definitions in a Universal Credit Act say exactly the same thing. One click takes a reader across the Irish Sea.</p></div>
+<small>7 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="safeguards.html">
+  <div><h3>Which Chapter 9?</h3><p>A housing Act points to a chapter that does not exist. What would a council’s information notice authorise?</p></div>
+<small>7 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="annual.html">
+  <div><h3>The correction that stopped at the link</h3><p>In a Scottish Act two different links lead to the same place. Parliament’s printing records explain why those particular numbers matter.</p></div>
+<small>7 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="certificate.html">
+  <div><h3>Can we prove where a link goes?</h3><p>Can we check thousands of destinations in Lean? One rule about rent shows where a proof has to stop.</p></div>
+<small>3 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="printing.html">
+  <div><h3>One citation, two sections</h3><p>A reference begins in section 4 and ends in section 5. Which number leads to the words that Parliament meant to change?</p></div>
+<small>3 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="ranges.html">
+  <div><h3>Which (3) goes into the Housing Act?</h3><p>Two numbers lead to the right provisions. The word between them decides whether you should also take a third. Try reading the changes to English housing law.</p></div>
+<small>6 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="football.html">
+  <div><h3>The link that moved with the wrong paragraph</h3><p>A provision about a board points to a different panel. When the paragraphs moved, which one did the link follow?</p></div>
+<small>3 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="paired.html">
+  <div><h3>Which subsection (3)?</h3><p>In two languages the words say subsection (3). When is it safe to look for the number in the section in front of you?</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="titles.html">
+  <div><h3>The same section of which Act?</h3><p>Two Acts with the same name, two sections numbered 1. When would correcting a year introduce a mistake?</p></div>
+<small>7 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="references.html">
+  <div><h3>The thirtieth item is paragraph (xxviii)</h3><p>Two paragraphs name the same Scottish Act with different years. A second trap waits inside the definition.</p></div>
+<small>8 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    </section>
+    <section class="reading-group" id="a-claim-for-tax-relief">
+      <h2>A claim for tax relief</h2>
+      <a class="row" href="certificates.html">
+  <div><h3>The certificate that expired in January</h3><p>A developer supplies its certificate in January. It expires before the claim in March. Could it still count?</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="filing.html">
+  <div><h3>What would one accepted claim prove?</h3><p>Three dates, five different checks. How many cases does it take to work out which check someone used?</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="paperwork.html">
+  <div><h3>Where did the (1) come from?</h3><p>The filing rules name paragraph 83WA(1). What if the paragraph has no such number?</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="developer.html">
+  <div><h3>Whose return counts for a video game?</h3><p>One games studio makes the claim. Another finishes the game and files the certificate. Which return determines whether the first studio keeps the credit?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="conversion.html">
+  <div><h3>Did the window close on 29 or 30 April?</h3><p>An application arrives on 30 April. HMRC says to get in touch before 1 May. Is the producer already a day late?</p></div>
+<small>8 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="switch.html">
+  <div><h3>The missing B in a tax calculation</h3><p>Parliament located a games tax relief in the part about films. Which of the studio’s costs can it bring into a new scheme?</p></div>
+<small>7 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="totals.html">
+  <div><h3>Can the same totals give two answers?</h3><p>Give one studio two spending histories with identical totals. Which earlier record changes the qualifying amount by £100,000?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    </section>
+    <section class="reading-group" id="when-the-law-changes">
+      <h2>When the law changes</h2>
+      <a class="row" href="verbs.html">
+  <div><h3>Where did the extra “do” come from?</h3><p>An early removal power in England and Wales comes with an extra verb. Where did it enter the sentence?</p></div>
+<small>2 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="departure.html">
+  <div><h3>A night before the flight</h3><p>Suppose a prisoner leaves prison on Monday and the UK on Tuesday. If the law changes overnight, which date counts?</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="balance.html">
+  <div><h3>Two calculations, one release date</h3><p>Two rules predict release on 2 November. Only the expiry date gives away which one was used.</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    </section>
+    <section class="reading-group" id="inside-the-atlas">
+      <h2>Inside the atlas</h2>
+      <a class="row" href="repeat.html">
+  <div><h3>Asking twice for the same law</h3><p>Two copies of the same Act share a modification date, 197 records of changes and every statutory word. One gives a new commencement date.</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="narrow.html">
+  <div><h3>The paragraph that came back first</h3><p>Subsection (4) is about electronic monitoring. Its official address delivers a paragraph on drug testing. What else did the narrower requests leave out?</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="detached.html">
+  <div><h3>Where does subsection (2) end?</h3><p>Two requests for a definition each return the right subsection. One contains just three words. Where did the list go?</p></div>
+<small>3 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="allowances.html">
+  <div><h3>Northern Ireland in the wrong list</h3><p>The list excludes Northern Ireland. Why do its two definitions send you to a Northern Ireland Order?</p></div>
+<small>3 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="insertions.html">
+  <div><h3>Where did the fifth “or van” come from?</h3><p>An amendment to the rules for company vehicles names subsection (2). How did the same change reach (3)?</p></div>
+<small>3 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="twin.html">
+  <div><h3>Which paragraph (b)?</h3><p>Two paragraphs share the same letter. A search that finds only one changes whose nationality counts in an immigration offence.</p></div>
+<small>3 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="graph.html">
+  <div><h3>What the citation graph misses</h3><p>The references a search for titles finds and the ones no title can reveal.</p></div>
+<small>3 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="earlier-text.html">
+  <div><h3>When the words disappear</h3><p>A rule about continuous employment is still in the XML. The dated page shows a row of dots. What happens to a map built from those words?</p></div>
+<small>6 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="intervals.html">
+  <div><h3>A 2016 end date for words added in 2022</h3><p>A note says Parliament changed the words in 2022. The official file gives them an end date in 2016. What did readers see on 842 dated pages?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="van.html">
+  <div><h3>Two wrong links that agree</h3><p>Follow the links beside a change to the company van rules. Each one can confirm the other and still leave you looking at the wrong vehicle.</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="edges.html">
+  <div><h3>One regulation, two ways to apply it</h3><p>Two numbers, one EU Regulation and two different reasons to apply it. How many connections should an index show?</p></div>
+<small>4 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="codes.html">
+  <div><h3>Two exceptions, one destination</h3><p>Both exceptions lead to a real list of panels. Which one is missing? Try the same test on a tax index and a rule about service.</p></div>
+<small>8 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="definitions.html">
+  <div><h3>When the same definition changes meaning</h3><p>Identical wording about a road leads to different definitions on either side of the Irish Sea.</p></div>
+<small>8 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="bilingual.html">
+  <div><h3>Which Act does “that Act” mean?</h3><p>An amendment puts a second Act between a definition and its source. The Welsh wording helps an English reader recover the reference.</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    </section>
+    <section class="reading-group" id="which-text-applies">
+      <h2>Which text applies?</h2>
+      <a class="row" href="territories.html">
+  <div><h3>One section, several versions</h3><p>An agenda in Wales, a stray dog in Scotland and a test of every linked territorial version in the sample.</p></div>
+<small>7 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="changes.html">
+  <div><h3>When does a draft need another look?</h3><p>Compare the provisions cited by the reform proposals at two dates and trace the changes back to their sources.</p></div>
+<small>9 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="notices.html">
+  <div><h3>Which amendments are overdue?</h3><p>Five notices flag substitutions. On the page, the old words survive in all five. What should you do with the text on 1 December 2026?</p></div>
+<small>6 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="immigration.html">
+  <div><h3>One application, two editions</h3><p>Two changes to one immigration route take effect on the same day. Do both apply to someone already waiting for a decision?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="omissions.html">
+  <div><h3>Nine changes missing from the lists</h3><p>Nine changes appear in the next edition of the Rules. What can we establish about the day they took effect?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="appeal.html">
+  <div><h3>Which appeal quashes the conviction?</h3><p>An amendment to compensation law points to an appeal. Which tribunal can actually quash the conviction?</p></div>
+<small>6 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="masked.html">
+  <div><h3>One amendment, eight destinations</h3><p>One instruction to replace eight phrases in six provisions. Why did only three change?</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="welsh.html">
+  <div><h3>The right number, the wrong consent</h3><p>Check a Welsh planning cross-reference against both languages of the legislation.</p></div>
+<small>5 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    </section>
+    <section class="reading-group" id="what-can-be-measured">
+      <h2>What can be measured</h2>
+      <a class="row" href="timeliness.html">
+  <div><h3>Who received the requests?</h3><p>How a fall in the headline response rate can conceal an improvement across most of the sample taken together.</p></div>
+<small>6 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="followup.html">
+  <div><h3>The missing column in the FOI tables</h3><p>Twelve quarters of information requests show why an improvement in timeliness need not mean more people got an answer.</p></div>
+<small>7 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="employment.html">
+  <div><h3>Who paid the helper?</h3><p>In HMRC’s published tables, who pays a helper can change the answer. What happens when someone corrects a fact?</p></div>
+<small>6 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="outcomes.html">
+  <div><h3>Who leaves an employment-status check without an answer?</h3><p>How the mix of people using HMRC’s status tool changes the apparent difficulty of a decision.</p></div>
+<small>7 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    </section>
+    <section class="reading-group" id="reform-in-practice">
+      <h2>Reform in practice</h2>
+      <a class="row" href="repeal.html">
+  <div><h3>Two tests for obsolete legislation</h3><p>Would a decision on entitlement in November 2008 affect the amount of compensation assessed later?</p></div>
+<small>7 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="history.html">
+  <div><h3>What earlier reforms tell us</h3><p>What became of earlier reforms, from the Sentencing Code to level crossings.</p></div>
+<small>6 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="impact.html">
+  <div><h3>Who would gain, and how would we know?</h3><p>How to measure serious errors, time, costs and who bears them.</p></div>
+<small>3 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="roadmap.html">
+  <div><h3>From evidence to implementation</h3><p>Which proposals merit a correction, a trial or a place in a future Bill.</p></div>
+<small>3 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="review.html">
+  <div><h3>What changed under scrutiny?</h3><p>The objections that changed the proposals and the questions left for specialist review.</p></div>
+<small>3 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="updates.html">
+  <div><h3>What has changed since the baseline?</h3><p>Selected developments after January 2025 that affect the earlier research.</p></div>
+<small>2 min</small>  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    </section>
+    <section class="reading-group" id="fieldwork">
+      <h2>Fieldwork and drafts</h2>
+      <a class="row" href="decisions.html">
+  <div><h3>Search the Supreme Court judgments</h3></div>
+  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="acts.html">
+  <div><h3>Read the Acts and Measures of 2025</h3></div>
+  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="pointers.html">
+  <div><h3>Check links inside the Acts of 2025</h3></div>
+  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="areas.html">
+  <div><h3>Studies by area of law</h3></div>
+  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="catalogue.html">
+  <div><h3>The reform catalogue</h3></div>
+  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="reassessment.html">
+  <div><h3>December decisions on all 35 proposals</h3></div>
+  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="proof-library.html">
+  <div><h3>The proof library</h3><p>Read the conclusions, inspect the Lean or check one study independently.</p></div>
+  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="proofs.html">
+  <div><h3>Seven drafts put to the test</h3></div>
+  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+      <a class="row" href="drafts.html">
+  <div><h3>Read the proposed clauses</h3></div>
+  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a>
+    </section>
+  </div>
+</div>
+</main>
+<footer class="page-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div>
+        <a href="index.html" class="brand"><img src="assets/mark.svg" width="30" height="30" alt="">Lexfold</a>
+        <p>Independent, AI-assisted research on UK legislation. The studies use the law at <strong>1 January 2025</strong> unless a later date is given. This is research, not legal advice.</p>
+      </div>
+      <nav aria-label="About the research">
+        <a href="method.html">How we work</a>
+        <a href="updates.html">Later developments</a>
+        <a href="review.html">Critical review</a>
+        <a href="downloads.html#credits">Credits and reuse</a>
+      </nav>
+      <nav aria-label="Research materials">
+        <a href="proof-library.html">The proof library</a>
+        <a href="downloads.html">Data and downloads</a>
+        <a href="sources.html">Source library</a>
+        <a href="search.html">Search the publication</a>
+      </nav>
+    </div>
+    <div class="colophon"><span>December 2026 edition</span><a href="#top">Back to top <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-top"/></svg></a></div>
+  </div>
+</footer>
+<dialog id="quick-search" aria-labelledby="quick-title">
+  <div class="modal-head"><h2 id="quick-title">Search Lexfold</h2><button type="button" data-close aria-label="Close search"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button></div>
+  <form action="search.html" method="get" role="search" data-search-form>
+    <label class="search-box"><svg class="icon" width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><input type="search" name="q" aria-label="Search all research" placeholder="Try a case, Act or question" autocomplete="off"></label>
+    <p role="status" class="search-status"></p>
+    <div class="results"></div>
+    <button class="more-results" type="submit">Open full search <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></button>
+  </form>
+</dialog>
+</body>
+</html>

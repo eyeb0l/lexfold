@@ -1,0 +1,115 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% block main %}
+{{ intro(title, 'Did the court reject an earlier rule? Read the passage in its setting. The index includes all ' + data.totals.judgments|string + ' judgments in the study, even those where neither search found a word.', [('report','Research'),('judgments',chapters.judgments.title)]) }}
+<div class="subnav">
+  <a href="#readings">Find by name or subject {{ icon('down',16) }}</a>
+  <a href="readings.html">Two readings of each judgment</a>
+  <a href="paragraphs.html">Find a paragraph</a>
+  <a href="judgments.html">Findings and method {{ icon('east',16) }}</a>
+  <a href="downloads/judgments.json" download>{{ icon('download',16) }} Judgment data</a>
+  <a href="authorities.html">Legislation in judgments</a>
+  <a href="hearing-dates.html">Citations by date</a>
+  <a href="histories.html">Trace an earlier decision</a>
+</div>
+<section class="case-map" aria-labelledby="choose-cite">
+  <div class="map-key">
+    <h2 id="choose-cite">Jump to a citation</h2>
+    <ul>
+      {% for symbol, label in [('agreed','Direct match'),('split','Readers differed'),('matched','Other match'),('absent','No match')] %}
+        <li><span class="square {{ symbol }}" aria-hidden="true"></span>{{ label }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="case-years">
+    {% for year, meta in data.by_year.items() %}
+      <div>
+        <h3><a href="?year={{ year }}#readings">[{{ year }}] UKSC</a>{% if year == '2026' %} <small>to 1 Dec</small>{% endif %}</h3>
+        <div class="case-nums">
+        {% for r in rows if r.year == year|int %}
+          <a href="#{{ r.anchor }}" class="square {{ r.status }}" title="{{ r.short }} · {{ r.label }}" aria-label="{{ r.citation }} · {{ r.short }} · {{ r.label }}{% if r.status == 'absent' %} · No match{% endif %}">{{ r.number }}</a>
+        {% endfor %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+  <p class="small">A direct match means both AI readers found the majority rejecting an earlier legal proposition in the matched words. The grid records the searches. The notes also cover passages outside them.</p>
+</section>
+<section id="readings" class="decisions">
+  <h2>Read the reasons</h2>
+  <p class="small">Try <a href="?year=2025&amp;term=overrule#readings">the six 2025 judgments that use ‘overrule’</a>, <a href="?reading=split#readings">the two disputed readings</a> or <a href="?term=none#readings">the 63 judgments outside both searches</a>.</p>
+  {{ filters('judgments','Find a judgment',options,'Name, subject or citation') }}
+  <div id="judgments" class="collection" data-page-size="25">
+    {% for r in rows %}
+      <details id="{{ r.anchor }}" data-item data-year="{{ r.year }}" data-term="{{ r.terms }}" data-reading="{{ r.categories }}" data-search="{{ r.search }}">
+        <summary>
+          <span class="cite">{{ r.citation }}<small>{{ r.handed|date }}</small></span>
+          <span class="case-name">{{ r.short }}<small>{{ r.topic }}</small></span>
+          <span class="outcome {{ r.status }}">{{ r.label }}<small>{{ (r.matches|length|string + ' match' + ('' if r.matches|length==1 else 'es')) if r.matches else 'Outside both searches' }}</small></span>
+        </summary>
+        <div class="case-detail">
+          <div>
+            {% if r.matches %}
+              <h3>What the search found</h3>
+              <p>{{ r.reading }}</p>
+              <p class="small">See {{ 'paragraphs ' if r.pinpoints[:1].isdigit() else '' }}{{ r.pinpoints }}.</p>
+              <h3>Second reading</h3>
+              <p>{{ r.second.reason }}</p>
+              {% if r.status == 'split' %}
+                <p class="caution">The second reader counts a direct rejection. The first keeps this case separate. <a href="judgments.html#change-the-year">How this affects the counts</a>.</p>
+              {% elif r.second.context == 'uncertain' %}
+                <p class="caution">The effect of a passage elsewhere in the judgment remains open to interpretation.</p>
+              {% elif r.second.context == 'yes' and not r.second.wide %}
+                <p class="caution">The second reader identified a rejection elsewhere in the passages reviewed.</p>
+              {% endif %}
+            {% else %}
+              <h3>Beyond the searches</h3>
+              <p>{{ r.followup.explanation }}</p>
+              <p class="small">Reasons by {{ r.followup.reasons_by }} · See paragraphs {{ r.followup.paragraphs }}.</p>
+              <p><a href="{{ r.pdf }}#page={{ r.followup.page }}">Read paragraph {{ r.followup.focus }} in the PDF {{ icon('leave',15) }}</a></p>
+              <p class="small">A further AI reader checked this decision separately. This was a targeted review. An absence of findings leaves the question open.</p>
+            {% endif %}
+            {% if r.instruments %}
+            <h3>Legislation in the atlas</h3>
+            <ul class="link-list">{% for law in r.instruments %}<li><a href="authorities.html#{{ law.id }}">{{ law.title }}</a>{% if law.reading %} · {{ law.label }}{% endif %}</li>{% endfor %}</ul>
+            {% endif %}
+            {% for label, references in [('Cites', r.cites),('Cited by', r.incoming)] if references %}
+              <h3>{{ label }} in this collection</h3>
+              <ul class="link-list">{% for anchor, name, citation in references %}<li><a href="hearing-dates.html#{{ anchor }}">{{ name }} {{ citation }}</a></li>{% endfor %}</ul>
+            {% endfor %}
+            {% if r.related %}<a class="more" href="{{ r.related[0]|url }}">{{ r.related[1] }} {{ icon('east',17) }}</a>{% endif %}
+          </div>
+          <div class="court-files">
+            <h3>Beyond the search terms</h3>
+            <a href="readings.html#case-{{ r.key }}">Compare both readings and the objections {{ icon('east',16) }}</a>
+            <h3>Hearing and reasons</h3>
+            <p class="small">Heard {{ r.hearing.evidence.hearing }}<br>Reasons given {{ r.handed|date }}</p>
+            {% if r.hearing.note %}<p class="small">{{ r.hearing.note }}</p>{% endif %}
+            {% if r.cites %}<a href="hearing-dates.html?case={{ r.key }}#calendar">Inspect the dates of the cases cited</a>{% endif %}
+            <h3>Original judgment</h3>
+            <a href="paragraphs.html?case={{ r.key }}#lookup">Find a paragraph</a>
+            <a href="{{ r.pdf }}">Court PDF {{ icon('leave',15) }}</a>
+            {% for href, label in r.case_pages %}<a href="{{ href }}">{{ label }} {{ icon('leave',15) }}</a>{% endfor %}
+            {% if r.variant %}<p class="small">{{ r.variant }} The search hits agree.</p>{% endif %}
+            <a href="#{{ r.anchor }}">Link to this reading</a>
+          </div>
+        </div>
+        {% if r.matches %}
+        <details class="hit-list">
+          <summary>Expressions, paragraphs and PDF pages<span class="sr"> in {{ r.citation }}</span></summary>
+          <p class="small">In order of appearance. A marked row identifies a passage used as evidence for a direct or disputed reading. Repeated expressions can occur in one paragraph.</p>
+          <ol>
+            {% for hit in r.matches %}<li{% if hit.selected %} class="selected"{% endif %}>
+              <span>{{ hit.expression }}{% if hit.selected %}<strong>{{ 'Disputed' if r.status == 'split' else 'Evidence' }}</strong>{% endif %}</span>
+              <span>{% if hit.pin.startswith('h') %}Heading before {{ hit.pin[1:] }}{% else %}Paragraph {{ hit.pin }}{% endif %}</span>
+              <a href="{{ r.pdf }}#page={{ hit.page }}">PDF p. {{ hit.page }} {{ icon('leave',14) }}</a>
+            </li>{% endfor %}
+          </ol>
+        </details>
+        {% endif %}
+      </details>
+    {% endfor %}
+  </div>
+</section>
+<p class="note-links small">The Court may publish several case pages for one judgment. Each neutral citation appears here once. Search terms and short names are editorial aids. <a href="judgments.html#how-to-check-us">Sources, scope and limitations</a>.</p>
+{% endblock %}

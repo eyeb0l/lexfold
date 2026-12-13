@@ -1,0 +1,65 @@
+{
+  "amended.xml": {
+    "file": "amended.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:30:06+00:00",
+    "sha256": "5cbbb7c9462ba6f884948bdc9750d6c419c8b1440cf116779a916cc0b625dc74",
+    "url": "https://www.legislation.gov.uk/uksi/2024/320/2025-04-15/data.xml"
+  },
+  "before.xml": {
+    "file": "before.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:29:56+00:00",
+    "sha256": "3255010584bfbab5381bfd4c5cbe879d8711a9f113ef8adb1c9fad7f06a82a85",
+    "url": "https://www.legislation.gov.uk/uksi/2024/320/2025-03-19/data.xml"
+  },
+  "december.xml": {
+    "file": "december.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:30:17+00:00",
+    "sha256": "55f363167936dd6ec890861bd8be019fc843739536c373f49c680a51d154b9e5",
+    "url": "https://www.legislation.gov.uk/uksi/2024/320/2026-12-01/data.xml"
+  },
+  "first.pdf": {
+    "file": "first.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:30:28+00:00",
+    "sha256": "e88b7c450a175c1c47aad65171388928026c7ea5f49415c188d98a831ade8b89",
+    "url": "https://www.legislation.gov.uk/uksi/2025/383/pdfs/uksi_20250383_en.pdf"
+  },
+  "first.xml": {
+    "file": "first.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:30:01+00:00",
+    "sha256": "f4501aef177d8326d70050021b23541d2f803c97f6ddca956b6a9d5e71b10250",
+    "url": "https://www.legislation.gov.uk/uksi/2025/383/made/data.xml"
+  },
+  "made.pdf": {
+    "file": "made.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:30:22+00:00",
+    "sha256": "7200389f29810917a0786d1bcbef4ce26c37d3f8aacfd803e6a8929c2970820d",
+    "url": "https://www.legislation.gov.uk/uksi/2024/320/pdfs/uksi_20240320_en.pdf"
+  },
+  "made.xml": {
+    "file": "made.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:29:51+00:00",
+    "sha256": "3813c0f6f8df278f38a349f2730722645c51c1dd7a529923c3ce437d2df42c69",
+    "url": "https://www.legislation.gov.uk/uksi/2024/320/made/data.xml"
+  },
+  "second.pdf": {
+    "file": "second.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:30:33+00:00",
+    "sha256": "e1fad40b2362cbb080641bbbd496d30085e12403b9ccdbc049ecc3afbc63b5de",
+    "url": "https://www.legislation.gov.uk/uksi/2026/249/pdfs/uksi_20260249_en.pdf"
+  },
+  "second.xml": {
+    "file": "second.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:30:12+00:00",
+    "sha256": "90b1f7c5ce3a35cdda502d6cfb49c0ce51877d114368bb7cb46f4c4a21acb4e8",
+    "url": "https://www.legislation.gov.uk/uksi/2026/249/made/data.xml"
+  }
+}

@@ -1,34 +1,56 @@
 # How to read the evidence
 
-The legal baseline is **1 January 2025**. It gives every field the same historical question and puts recently enacted regimes alongside their transitional predecessors. The texts were collected in November 2026. Later official editorial work, retrospective amendments and present-day metadata can appear in an earlier dated view. The baseline does not describe current obligations. A reference to later guidance identifies evidence about presentation and cannot establish what a person saw in 2025.
+Take a claim that a rule changed. Which words changed? On what day? For which people? Could someone acting that day have found the text we are reading now?
 
-## Four different difficulties
+Those questions need different evidence. A dated Act can include an editor’s later correction. A new Act can leave the old rule in force for a particular transaction. A correct quotation can come from the losing side in a judgment.
 
-| Dimension | Observable question | What would test its consequences? |
-|---|---|---|
-| Structural | Which texts and versions must be opened to answer a specified question? | Record necessary documents on a verified path, then compare the errors of readers using alternative presentations. |
-| Semantic | Does the same expression select the same people, events or days in context? | Test one fact on either side of the boundary, including statutory exceptions and judicial qualifications. |
-| Procedural | Who must act, when, and with what evidence? | Follow actual transactions, separating waiting time from time spent by each party. |
-| Practical | Who suffers if the answer is wrong or arrives late? | Examine correction, appeal, exclusion and costs by user group, including people who abandon a process. |
+## Start with the date
 
-We do not add these dimensions. A dense but stable professional code and a short, frequently misunderstood citizen-facing deadline cannot be ranked on a common scale without deciding whose time, risk and rights count most.
+The original studies ask a common historical question at **1 January 2025**. We collected those texts in November 2026. The publisher can reconstruct an earlier version using material that became available later. Treat the date of the law, the date of the event and the date of observation separately.
 
-## The computational perimeter
+The follow-up studies use their own dates. [The comparison of cited provisions](comparison.html) takes two dated views, 1 January 2025 and 1 December 2026. It covers 125 distinct locations in 51 instruments cited 262 times. A whole schedule and a single paragraph each count as one location. Of the 51 locations cited by the seven drafts, 11 changed. Only seven were places the drafts would amend directly. [One of those seven changed](changes.html#one-insertion-point-different-tenancies).
 
-The sample deliberately includes Westminster Acts, Acts of the devolved legislatures, orders and statutory instruments. It is a set of institutional and sectoral contrasts, selected by title before graph extraction. It is neither a random sample nor a denominator for the entire statute book. English-language revised CLML is the measurement surface. Welsh-language divergence, local and private Acts, case law, regulator handbooks and much delegated law lie outside the graph.
+A later decision can also change the reading of words that stayed the same. Before using a proposal, check its [reassessment](reassessment.html), [later developments](updates.html) and the law for the facts and date in question. No study here supplies a comprehensive current citator.
 
-The unit is an addressable P1 XML element, commonly a section, regulation or schedule paragraph. We count occurrences outside quoted amendment blocks and alternate-version containers. A repealed stub or a prospective provision can still have an address. Heading and extent use ancestor markup where present. The date bounds come as one pair from the nearest element declaring either bound. An unspecified bound remains unknown. This avoids constructing an impossible interval by joining dates from different levels. Extent identifies the legal systems of which a provision forms part. Application can turn on the location of land, a public authority, a person, an event or a saving. We make no automatic inference of territorial application or commencement. The raw XML preserves alternative versions, commencement and editorial annotations that the compact table omits.
+## Choose the right collection
 
-We count explicit citation, citation sub-reference and internal-link elements inside addressable provisions. Independently we match the normalised full titles of other sample instruments inside Text elements. Title matching ignores case and a leading “The”. It misses abbreviations, renumbered provisions, anaphora and references to out-of-sample titles. It can find a mention with no substantive dependency. A citation in legislative text may amend, define, except, cite a historic rule or merely supply a name. The graph groups identifiable targets by instrument, retaining originating provision addresses and detection method. Bare fragment identifiers and unfamiliar URI schemes that the normaliser cannot classify remain in the downloaded corpus. Open-text requirements and judicial authorities have no automatic edge.
+| Question | Where to look | What to watch for |
+| --- | --- | --- |
+| What else must I open to understand this section? | [The original atlas](atlas.html) of 61 selected instruments | A title can be mentioned without controlling the answer. An essential connection can go unmarked. |
+| Does the published link take me to the words it names? | [Primary legislation for 2025](acts.html), 68 enactments in 73 texts | An address can work perfectly and still point to the wrong paragraph. |
+| Whose view is this, and what did the court decide? | [Two readings of 130 Supreme Court judgments](readings.html) | Check the issue, the judge, who agreed and the actual order. It covers 2024, 2025 and 2026 up to and including 1 December. |
+| Would a different presentation prevent error? | [A proposed reader study](fieldwork.html) | The files, marking rules and simulated checks are available. We have no participant results. |
 
-The effects list is a retrieval-time editorial feed attached to a historical document. It can include later enactments, duplicates, non-textual effects or changes marked as not requiring application. Its rows do not measure amendment frequency at the baseline. The preambles of sampled instruments preserve evidence of makers and enabling powers; no universal current-owner classifier is claimed. Checksums cover the uncompressed XML. Rebuilding from the included captures is a replication. Refetching is a new observation.
+These collections answer different questions. A count of links, time spent finding a rule and the cost of a missed deadline each matter in their own right. We have no defensible way to combine them into a single score for an Act.
 
-## From a lead to a recommendation
+## Follow a claim back to the words
 
-For each candidate we ask for an identifiable decision, a plausible error pathway, the legal source that resolves it, a counterexample and an implementer. A legal proposition can be well established when both the prevalence of error and the benefit of intervention remain unknown. An editorial defect is evidence about the text. It is not a finding that courts, authorities or claimants have in fact reached the wrong result. The dossiers label factual observations, interpretations, proposals and confidence separately. Where there is no material identified judgment, the textual exercise makes no judicial prediction. Research does not include a comprehensive citator search for every provision.
+[Lexifina’s account of formalising US case law in Lean](https://lexifina.com/blog/formalizing-all-us-case-law-in-lean) suggested a useful discipline. Identify a proposition, keep the passage that supports it and make the reasoning open to challenge. The courts, powers and rules for following precedent have to be established for the system hearing the case. [Two appeals heard by the same five judges](forum.html) show why the name of the court matters.
 
-The initial ambition of around fifty proposals was a search target. Several superficially similar opportunities collapse into a single underlying intervention. Some are unsupported by evidence about real users; others require a substantive political choice. The catalogue counts identified interventions once, including trials subject to explicit gates. We give no national savings figure. Dated snapshots and finite models do not warrant an opinion on any individual case.
+For the Supreme Court readings we kept the web and PDF answers separately. [Open the two accounts](opening.html), follow the paragraph numbers and look at the reasons either side. An argument made by counsel, a comment in passing and a ground of decision can each use exactly the words a search is looking for.
 
-The compensation investigation supplies a concrete test of the alternate-version exclusion. In the dated XML for Criminal Justice Act 1988 s 133, the Scottish section group is in a Versions element. The main group cannot answer the Scottish question. A complete jurisdiction-aware corpus must preserve alternatives and link them back to the affected location; this edition's counts deliberately describe the main extraction surface. [Read the territorial test](repeal.html)
+The readers were AI systems. Different assignments can repeat the same mistake. Where we could not verify an earlier judgment we kept the gap visible. An agreement rate measures what those assignments returned. A lawyer still needs to check the characterisation, its scope and any subsequent treatment.
 
-An additional integrity check found nine reversed date intervals in the source elements themselves. The compact records retain the supplied dates and flag these cases with `invertedSourceInterval`. They cannot support date arithmetic. The initial pipeline had also combined boundaries from separate ancestors; that error was corrected before publication. XHTML tables are examined in a separate sensitivity analysis. [Results and counterexamples](graph.html)
+## Try to break the rule
+
+In [the right-to-manage example](management.html), we chose a simple building with a different qualifying tenant for each qualifying flat. Then we asked how often replacing the number of flats with the number of tenants could change a calculation. The [proof register](proofs.html) shows the assumptions and statements alongside the Lean source.
+
+Lean checks what follows from the definitions we wrote. It cannot establish that they are a complete reading of the Act. A separate implementation can expose a programming error. Both implementations can share a mistaken reading. Change one fact, look for the smallest disagreement and take it back to the source.
+
+## How we counted the original atlas
+
+We chose Westminster and devolved legislation, orders and statutory instruments by title for comparison across fields. The sample favours contrasts. It cannot supply a UK rate. We measured English-language revised legislation in the publisher’s XML format, CLML. [Welsh texts](bilingual.html), [alternative versions](repeal.html) and [tables](graph.html) need separate checks.
+
+The unit is an addressable `P1` element, usually a section, regulation or schedule paragraph. We exclude quoted amendments and alternate-version containers. A repealed stub or a provision yet to commence can still have an address. For section 133 of the Criminal Justice Act 1988, the Scottish text sits in a separate version. The main text alone cannot answer the Scottish question.
+
+We take both date limits from the nearest element giving either one and leave a missing value unknown. Nine intervals run backwards in the source. We preserve them with the flag `invertedSourceInterval` and exclude them from date arithmetic. Extent identifies a legal system. Application can depend on where a property lies, who made a decision or whether a saving covers the event.
+
+We count marked citations, citation sub-references and internal links within those provisions. A second search looks for full titles of other sampled instruments in text elements, ignoring case and an initial “The”. It misses abbreviations, indirect references and titles outside the sample. [Compare the two searches](graph.html#a-matched-comparison) before interpreting a blank entry.
+
+The publisher’s lists of effects record what was available when we collected the files. They can include duplicates, later legislation and changes that leave the words intact. Counting those rows would give a misleading measure of amendment at the baseline.
+
+## From a finding to a proposal
+
+For each proposal we ask who faces a decision, what could go wrong, which source resolves the question, what example would defeat the proposed remedy and who could put it into practice. The [critical reviews](review.html) retain objections. The [decisions on the proposals](reassessment.html) record what changed as a result of further work.
+
+To repeat an observation use the [frozen research files](downloads.html). The XML digests cover the decompressed files. A fresh request to the publisher creates new evidence. Neither a working link nor a matching digest settles the interpretation.

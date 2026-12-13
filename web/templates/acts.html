@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% block main %}
+{{ intro(title, 'Read the wording as it stood when each law was passed. The collection covers 68 Acts and Measures, with the five Senedd Acts in both Welsh and English.', [('report','Research')]) }}
+<nav class="subnav" aria-label="About these texts">
+  <a href="addresses.html">How we restored the links {{ icon('east',15) }}</a>
+  <a href="pointers.html">Compare the published links {{ icon('east',15) }}</a>
+  <a href="annotations.html">Reading notes {{ icon('east',15) }}</a>
+  <a href="#reading-notes">About the reading copies {{ icon('down',15) }}</a>
+</nav>
+<section aria-labelledby="find-act">
+  <h2 id="find-act">Find a text</h2>
+  {{ filters('books','Title or reference',options,'e.g. Arbitration or ukpga/2025/4') }}
+  <div id="books" class="book-shelf">
+  {% for item in items %}
+    <article data-item data-series="{{ item.series }}" data-language="{{ item.lang }}" data-links="{{ item.facets }}" data-search="{{ item.search }}">
+      <div class="book-series">{{ item.act }}<span>{{ item.category }}</span></div>
+      <div class="book-name"><h3 lang="{{ item.lang }}"><a href="{{ item.key }}.html">{{ item.title }} {{ icon('east',18) }}</a></h3>
+        {% if item.warnings %}<a class="warning-link" href="{{ item.key }}.html#outward-notes">{{ item.warnings|length }} outward {{ 'link' if item.warnings|length==1 else 'links' }} to check</a>{% endif %}
+        {% if item.alternate %}<a lang="{{ 'cy' if item.lang == 'en' else 'en' }}" href="{{ item.alternate[1] }}.html">{{ item.alternate[0] }}</a>{% endif %}
+        <a href="{{ item.inventory }}">Evidence</a> <a href="{{ item.official }}">Original {{ icon('leave',13) }}</a>
+      </div>
+      <div class="book-count">{{ item.links|num if item.links else 'No' }} internal {{ 'link' if item.links == 1 else 'links' }}
+        {% if item.first %}<a href="{{ item.key }}.html#ref-{{ item.first }}">{{ item.restored|num }} to restored addresses {{ icon('east',14) }}</a>{% endif %}
+        {% if item.outward %}<span>{{ item.outward|num }} outward {{ 'link' if item.outward == 1 else 'links' }}</span>{% endif %}
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+</section>
+<section class="reading-notes" id="reading-notes">
+  <h2>About the reading copies</h2>
+  <p>These unofficial copies show the texts as enacted. A provision may have changed, been repealed or never come into force. Check the original and any later changes before relying on a passage.</p>
+  <p>We kept the words on the published whole-document pages and followed all 19,976 internal links. On those pages, 2,040 links had no destination. In these copies a dotted underline marks a link to one of the 515 addresses we could restore from the XML. A double line marks a published address used more than once. We take you to its first occurrence.</p>
+  <p>The 6,040 outward links lead online. In the Links panel, choose Outward links and search by wording, address or number. For example, <a href="act-ukpga-8.html#out-53">out-53 in the Finance Act</a> is one of <a href="annotations.html?group=outward#checks">30 links with warnings</a>. Each text numbers its outward links separately.</p>
+  <p>The destination can still be wrong. Try <a href="act-ukpga-22.html#ref-40">one definition in the Universal Credit Act</a> and <a href="quotations.html#mark-329550f8">compare the two schedules</a>. Words without links still matter, especially in the Senedd and Northern Ireland Assembly texts.</p>
+  <p><a href="#find-act">Back to the list {{ icon('top',15) }}</a></p>
+</section>
+{% endblock %}

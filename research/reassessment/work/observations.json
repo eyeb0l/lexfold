@@ -1,0 +1,324 @@
+{
+  "TX-01/4": {
+    "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam1010",
+    "observed": "2026-12-13T02:57:23+00:00",
+    "http": 200,
+    "sha256": "e8ff5ff4d0539ed237bc0a04ac18cfaf15d8b60c578153b199ba85118abe5702",
+    "counts": {
+      "0": [
+        1,
+        1
+      ]
+    }
+  },
+  "TX-01/5": {
+    "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam121490",
+    "observed": "2026-12-13T02:57:23+00:00",
+    "http": 200,
+    "sha256": "17c8266a2dfc56f600102c5d06a2476070c93203b07139d7fa9361fbd250e993",
+    "counts": {
+      "0": [
+        1,
+        1
+      ]
+    }
+  },
+  "TX-01/6": {
+    "url": "https://assets.publishing.service.gov.uk/media/69c4fc274a06660f0854422a/SA110-Notes-2026.pdf",
+    "observed": "2026-12-13T02:57:23+00:00",
+    "http": 200,
+    "sha256": "28df0929333ef9ccc1b46e79086b4a51d6c80c67dd35e001f7a073ca39b7d7a5",
+    "counts": {
+      "26": [
+        1,
+        1
+      ],
+      "27": [
+        1,
+        1
+      ]
+    }
+  },
+  "EM-01/1": {
+    "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11170",
+    "observed": "2026-12-13T02:57:23+00:00",
+    "http": 200,
+    "sha256": "e3ff2ad748316e563507241a6c1f872e7f33f5e8d380a1ccac5584f4588fce63",
+    "counts": {
+      "0": [
+        1,
+        2,
+        1
+      ]
+    }
+  },
+  "EM-01/2": {
+    "url": "https://www.gov.uk/government/publications/help-to-comply-with-the-reformed-off-payroll-working-rules-ir35-gfc4/making-status-determinations-part-8",
+    "observed": "2026-12-13T02:57:24+00:00",
+    "http": 200,
+    "sha256": "5ff1ad6039c555695e532bb7e812745db7d62b59604be4c1a5675e904f96818c",
+    "counts": {
+      "0": [
+        2,
+        1
+      ]
+    }
+  },
+  "EM-01/3": {
+    "url": "https://www.gov.uk/government/publications/employment-status-and-employment-rights/employment-status-and-rights-support-for-individuals",
+    "observed": "2026-12-13T02:57:24+00:00",
+    "http": 200,
+    "sha256": "ae550c09bfdc86a79fe34b733b0a9581e7f1f9ec610165f7411f8ab54b3d3770",
+    "counts": {
+      "0": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "EM-02/1": {
+    "url": "https://assets.publishing.service.gov.uk/media/6992d282ceeaa48d377f6b8f/Mr_A_Forkuoh_v_DRS_Kent_Limites_6009169-2025_reserved_judgment.pdf",
+    "observed": "2026-12-13T02:57:24+00:00",
+    "http": 200,
+    "sha256": "d9e5d74b855e05e732fe9453f38389999bc9a793e64445784d60eba5a574b823",
+    "counts": {
+      "5": [
+        1
+      ],
+      "9": [
+        1,
+        1
+      ]
+    }
+  },
+  "EM-02/2": {
+    "url": "https://assets.publishing.service.gov.uk/media/599d779fe5274a28b579096c/Mr_L_Grange_v_Abellio_London_Ltd_2303118-2014_Remedy.pdf",
+    "observed": "2026-12-13T02:57:24+00:00",
+    "http": 200,
+    "sha256": "26bb3f881b75b602bb54218d6c3effa87927f9c0a36fb212755bee873e0c9205",
+    "counts": {
+      "4": [
+        1
+      ]
+    }
+  },
+  "EM-02/3": {
+    "url": "https://assets.publishing.service.gov.uk/media/5c800fb5ed915d07d5dd1b2a/Mr_L_Grange_v_Abellio_London_Ltd_UKEAT_0304_17_JOJ.pdf",
+    "observed": "2026-12-13T02:57:24+00:00",
+    "http": 200,
+    "sha256": "a08cd07f03ccba0f8ffd9f41d527f80a485ed6657d03002b234f8a5256172ab5",
+    "counts": {
+      "8": [
+        1
+      ],
+      "23": [
+        1,
+        1
+      ]
+    }
+  },
+  "SS-01/1": {
+    "url": "https://assets.publishing.service.gov.uk/media/6b0991e044b16eb36a9dc0ab/UA-2025-001710-USTA.pdf",
+    "observed": "2026-12-13T02:57:24+00:00",
+    "http": 200,
+    "sha256": "11393c9481723f7c470937397fa8a13e6372da6a693511aba5bfe38bd26e39b4",
+    "counts": {
+      "2": [
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      "10": [
+        1
+      ],
+      "11": [
+        1
+      ],
+      "13": [
+        1
+      ]
+    }
+  },
+  "SS-01/2": {
+    "url": "https://www.gov.uk/administrative-appeals-tribunal-decisions/lisa-riley-v-secretary-of-state-for-work-and-pensions-uc-2026-ukut-415-aac",
+    "observed": "2026-12-13T02:57:24+00:00",
+    "http": 200,
+    "sha256": "5d7d00f74c9993afc9f4d5d4babf0805eee5f586f743abcf186daa7d528e9207",
+    "counts": {
+      "0": [
+        1,
+        2
+      ]
+    }
+  },
+  "SS-01/4": {
+    "url": "https://www.gov.uk/guidance/universal-credit-and-earnings",
+    "observed": "2026-12-13T02:57:25+00:00",
+    "http": 200,
+    "sha256": "235f49d76e3aa3f3c7f9d1c7486078b682a92f4f0ed5ceba395933cd56415b15",
+    "counts": {
+      "0": [
+        1,
+        1
+      ]
+    }
+  },
+  "RG-01/1": {
+    "url": "https://www.sra.org.uk/news/news/releases/sqe-2026",
+    "observed": "2026-12-13T02:57:25+00:00",
+    "http": 200,
+    "sha256": "d4cb52c52e4cac1b3c0ca5f9f129ada25b2c931f24fc6e97a5829d15095abda6",
+    "counts": {
+      "0": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "RG-01/2": {
+    "url": "https://www.regulated-professions.service.gov.uk/professions/solicitor-1",
+    "observed": "2026-12-13T02:57:25+00:00",
+    "http": 200,
+    "sha256": "caa6ecbbe40a96dfeaf8cbe377fe6894ad9defac5f64b180aa7c18655ddd7d58",
+    "counts": {
+      "0": [
+        2,
+        4,
+        1
+      ]
+    }
+  },
+  "RG-01/4": {
+    "url": "https://www.gov.uk/government/publications/professional-qualifications-act-2022-guidance-for-regulators/professional-qualifications-act-2022-guidance-duties-on-regulators-to-publish-information-on-requirements-to-practise-section-8",
+    "observed": "2026-12-13T02:57:25+00:00",
+    "http": 200,
+    "sha256": "d5b31fb7a1e338a7c92c12ff8ec177981139fdb153c6923a43a8a8fa20602349",
+    "counts": {
+      "0": [
+        1
+      ]
+    }
+  },
+  "RG-02/1": {
+    "url": "https://lawsoc-ni.org/assets/general/files/Admission-Handbook-Qualified-Reciprocal-Solicitor-LSNI.pdf",
+    "observed": "2026-12-13T02:57:26+00:00",
+    "http": 200,
+    "sha256": "69d90f960157de12129f933975b30d77fb709cb5e10aeaacde0977bc6e8c37d4",
+    "counts": {
+      "4": [
+        1
+      ],
+      "6": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "RG-02/2": {
+    "url": "https://lawsoc-ni.org/becoming-a-solicitor/qualified-solicitor/qualified-reciprocal-solicitor",
+    "observed": "2026-12-13T02:57:26+00:00",
+    "http": 200,
+    "sha256": "a63887184335cd3c274b910986f80404ccae2cf2b1d075031aed51669beea30f",
+    "counts": {
+      "0": [
+        1,
+        2
+      ]
+    }
+  },
+  "RG-02/3": {
+    "url": "https://www.sra.org.uk/solicitors/certificates/certificate-good-standing/",
+    "observed": "2026-12-13T02:57:26+00:00",
+    "http": 200,
+    "sha256": "9c6fb2bd71f89c94842c18d67ec3a4d6f4584409af26f1f94135abe72d0696a9",
+    "counts": {
+      "0": [
+        1,
+        1
+      ]
+    }
+  },
+  "PR-01/2": {
+    "url": "https://www.noecpc.nhs.uk/contracts/immersive-simulation-and-related-technologies-dps/",
+    "observed": "2026-12-13T02:57:26+00:00",
+    "http": 200,
+    "sha256": "6542ac1e33cb264dcfa46a39241bce897446682a030b2739c5c512b3b9ddc7ab",
+    "counts": {
+      "0": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "CJ-01/1": {
+    "url": "https://www.gov.uk/government/publications/money-claim-online-user-guide/money-claim-online-mcol-user-guide",
+    "observed": "2026-12-13T02:57:27+00:00",
+    "http": 200,
+    "sha256": "4f5ff4a042abf73e5ab8b46d3af9535137332f44245fa17f98d8d25e626cc5d4",
+    "counts": {
+      "0": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "CJ-01/2": {
+    "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07/pd_part07e",
+    "observed": "2026-12-13T02:57:27+00:00",
+    "http": 200,
+    "sha256": "02bccf9c6617ed4610088bf4aea1c19692e20259bb35814f01ba2a43892c5936",
+    "counts": {
+      "0": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "CJ-01/3": {
+    "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07",
+    "observed": "2026-12-13T02:57:27+00:00",
+    "http": 200,
+    "sha256": "1e8aaf4a327d0a8dfeae5a9dd0d6ede13ea986824e5d22671a1397b633d99df7",
+    "counts": {
+      "0": [
+        1,
+        1
+      ]
+    }
+  },
+  "CJ-01/4": {
+    "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part02",
+    "observed": "2026-12-13T02:57:27+00:00",
+    "http": 200,
+    "sha256": "fea86300e545c139b1346d591b654745281dce42242177fc1c4cfe80c9ae881e",
+    "counts": {
+      "0": [
+        2,
+        1,
+        2
+      ]
+    }
+  },
+  "CJ-01/5": {
+    "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06",
+    "observed": "2026-12-13T02:57:28+00:00",
+    "http": 200,
+    "sha256": "b654603920aa86f7a4a8fd37187fa0ced53d505ddb08d1a11601ebe8789e746d",
+    "counts": {
+      "0": [
+        1
+      ]
+    }
+  }
+}

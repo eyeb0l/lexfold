@@ -1,0 +1,2056 @@
+{
+  "affected_side_F": {
+    "heading_page_section_ids": {
+      "1179DT": [
+        "section-1179DR",
+        "section-1179DS",
+        "section-1179DT",
+        "section-1179DU",
+        "section-1179DV"
+      ],
+      "1179FL": [
+        "section-1179FL"
+      ]
+    },
+    "links": 43,
+    "missing_from_part": [
+      "ukpga/2009/4/section/1179DJ/3/a/b",
+      "ukpga/2009/4/section/1179FC/3/a/b"
+    ],
+    "notes_by_number_of_affected_links": {
+      "0": 4,
+      "1": 35,
+      "2": 4
+    },
+    "same_marked_and_cited_set": 30
+  },
+  "calculation": {
+    "finite_check": {
+      "masked": 546,
+      "partial": 3356,
+      "same_input": 3025,
+      "unchanged_difference": 14248
+    },
+    "worked": [
+      {
+        "before": 100,
+        "european_before": 90,
+        "since": 100,
+        "step_2": [
+          120,
+          150
+        ],
+        "step_3": [
+          "120",
+          "150"
+        ],
+        "uk_before": 60,
+        "uk_since": 60
+      },
+      {
+        "before": 100,
+        "european_before": 90,
+        "since": 100,
+        "step_2": [
+          155,
+          170
+        ],
+        "step_3": [
+          "155",
+          "160"
+        ],
+        "uk_before": 75,
+        "uk_since": 80
+      },
+      {
+        "before": 100,
+        "european_before": 90,
+        "since": 100,
+        "step_2": [
+          170,
+          180
+        ],
+        "step_3": [
+          "160",
+          "160"
+        ],
+        "uk_before": 80,
+        "uk_since": 90
+      },
+      {
+        "before": 100,
+        "european_before": 60,
+        "since": 100,
+        "step_2": [
+          150,
+          120
+        ],
+        "step_3": [
+          "150",
+          "120"
+        ],
+        "uk_before": 90,
+        "uk_since": 60
+      }
+    ]
+  },
+  "ledger": {
+    "key-01681364e54169dbf35cba45ca251a5e": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DN/1/b"
+      ],
+      "associated": [],
+      "collection": "later",
+      "first_seen_in_sample": "prior",
+      "marked": [
+        "1179DN/1/b"
+      ],
+      "markers": {
+        "Substitution": 1
+      },
+      "note": "Word in s. 1179DN(1)(b) substituted (with effect in accordance with s. 15 of the amending Act) by Finance (No. 2) Act 2024 (c. 12), s. 14(3)",
+      "source": "ukpga/2024/12/section/14/3",
+      "type": "F"
+    },
+    "key-04804769ed5a6702c391a60e577d3b45": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179EC/2/aa"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/33/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "later",
+      "marked": [
+        "1179EC/2/aa"
+      ],
+      "markers": {
+        "Addition": 2
+      },
+      "note": "S. 1179EC(2)(aa) inserted (with effect in accordance with s. 33(6) of the amending Act) by Finance Act 2026 (c. 11), s. 33(2)(b)(6)",
+      "source": "ukpga/2026/11/section/33/2/b",
+      "type": "F"
+    },
+    "key-06d896e69e0e85081035ff46ecab77ea": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179CE/5",
+        "ukpga/2009/4/section/1179CE/6"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/31/3"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "later",
+      "marked": [
+        "1179CE/5",
+        "1179CE/6"
+      ],
+      "markers": {
+        "Addition": 12
+      },
+      "note": "S. 1179CE(5)(6) inserted (with effect in accordance with s. 31(3) of the amending Act) by Finance Act 2026 (c. 11), s. 31(2)(3)",
+      "source": "ukpga/2026/11/section/31/2",
+      "type": "F"
+    },
+    "key-0b829aceea9b57e3fcf9a695a8a4ba46": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179EC/6A",
+        "ukpga/2009/4/section/1179EC/6B"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/33/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "later",
+      "marked": [
+        "1179EC/6A",
+        "1179EC/6B"
+      ],
+      "markers": {
+        "Addition": 12
+      },
+      "note": "S. 1179EC(6A)(6B) inserted (with effect in accordance with s. 33(6) of the amending Act) by Finance Act 2026 (c. 11), s. 33(5)(6)",
+      "source": "ukpga/2026/11/section/33/5",
+      "type": "F"
+    },
+    "key-0c1486afd417bc4a6913df99fdcb37b9": {
+      "absent": [],
+      "affected": [],
+      "associated": [
+        "ukpga/2025/8/section/27/14"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179DJA/9"
+      ],
+      "markers": {
+        "Substitution": 1
+      },
+      "note": "Words in s. 1179DJA(9) substituted (20.3.2025) by Finance Act 2025 (c. 8), s. 27(12) (with s. 27(14))",
+      "source": "ukpga/2025/8/section/27/12",
+      "type": "F"
+    },
+    "key-15ebb201a94b488542ac57ee263fec87": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179EC/4"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/33/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "later",
+      "marked": [
+        "1179EC/4"
+      ],
+      "markers": {
+        "Substitution": 1
+      },
+      "note": "Words in s. 1179EC(4) substituted (with effect in accordance with s. 33(6) of the amending Act) by Finance Act 2026 (c. 11), s. 33(4)(a)(6)",
+      "source": "ukpga/2026/11/section/33/4/a",
+      "type": "F"
+    },
+    "key-27258acfc32ca744a409d0a89d4a1fcf": {
+      "absent": [],
+      "affected": [],
+      "associated": [
+        "ukpga/2025/8/section/26/2",
+        "ukpga/2025/8/section/26/3"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179EC"
+      ],
+      "markers": {
+        "Addition": 85
+      },
+      "note": "S. 1179EC inserted (with effect in accordance with s. 26(2) of the amending Act) by Finance Act 2025 (c. 8), s. 26(1)(2) (with s. 26(3))",
+      "source": "ukpga/2025/8/section/26/1",
+      "type": "F"
+    },
+    "key-2ecf7488a78195e97c3aae693e3a45c2": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DV/5A"
+      ],
+      "associated": [],
+      "collection": "later",
+      "first_seen_in_sample": "prior",
+      "marked": [
+        "1179DV/5A"
+      ],
+      "markers": {
+        "Addition": 2
+      },
+      "note": "S. 1179DV(5A) inserted (with effect in accordance with s. 15 of the amending Act) by Finance (No. 2) Act 2024 (c. 12), s. 14(5)(c)",
+      "source": "ukpga/2024/12/section/14/5/c",
+      "type": "F"
+    },
+    "key-2ee8caa7eeaf49c40e21e93620f4783e": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DJ/2"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/27/14"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179DJ/2"
+      ],
+      "markers": {
+        "Substitution": 1
+      },
+      "note": "Words in s. 1179DJ(2) substituted for s. 1179DJ(2)(a)(b) (20.3.2025) by virtue of Finance Act 2025 (c. 8), s. 27(3) (with s. 27(14))",
+      "source": "ukpga/2025/8/section/27/3",
+      "type": "F"
+    },
+    "key-2f0eac37ba158de991604259402344ab": {
+      "absent": [],
+      "affected": [],
+      "associated": [
+        "ukpga/2024/3/schedule/2/paragraph/16/1",
+        "ukpga/2024/3/schedule/2/paragraph/17",
+        "ukpga/2024/3/schedule/2/paragraph/25"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "prior",
+      "marked": [
+        "part/14A"
+      ],
+      "markers": {
+        "Addition": 1883
+      },
+      "note": "Pt. 14A inserted (22.2.2024) by Finance Act 2024 (c. 3), Sch. 2 para. 1 (with Sch. 2 paras. 16(1), 17-25)",
+      "source": "ukpga/2024/3/schedule/2/paragraph/1",
+      "type": "F"
+    },
+    "key-38cbdb5077235befb5e759eff2cd4e50": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DX/3"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/28/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179DX/3"
+      ],
+      "markers": {
+        "CommentaryRef": 1
+      },
+      "note": "S. 1179DX(3) omitted (20.3.2025) by virtue of Finance Act 2025 (c. 8), s. 28(3) (with s. 28(6))",
+      "source": "ukpga/2025/8/section/28/3",
+      "type": "F"
+    },
+    "key-39637eb64f2b02d1c0629777b197385f": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179AA/7"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/27/14"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179AA/7/a"
+      ],
+      "markers": {
+        "Addition": 1
+      },
+      "note": "Words in s. 1179AA(7) renumbered as s. 1179AA(7)(a) (20.3.2025) by Finance Act 2025 (c. 8), s. 27(1)(b) (with s. 27(14))",
+      "source": "ukpga/2025/8/section/27/1/b",
+      "type": "F"
+    },
+    "key-40843b1171d813bdde577cc555d05f39": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179FP/3"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/28/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179FP/3"
+      ],
+      "markers": {
+        "CommentaryRef": 1
+      },
+      "note": "S. 1179FP(3) omitted (20.3.2025) by virtue of Finance Act 2025 (c. 8), s. 28(5) (with s. 28(6))",
+      "source": "ukpga/2025/8/section/28/5",
+      "type": "F"
+    },
+    "key-4292a073437adfde2c62aad5184224e8": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DV/3/a"
+      ],
+      "associated": [],
+      "collection": "later",
+      "first_seen_in_sample": "prior",
+      "marked": [
+        "1179DV/3/a"
+      ],
+      "markers": {
+        "Addition": 1
+      },
+      "note": "Words in s. 1179DV(3)(a) inserted (with effect in accordance with s. 15 of the amending Act) by Finance (No. 2) Act 2024 (c. 12), s. 14(5)(b)",
+      "source": "ukpga/2024/12/section/14/5/b",
+      "type": "F"
+    },
+    "key-45a1b95cff96f4423c19d539fb7bd3c5": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/part/14A/chapter/4/crossheading/qualifying-expenditure-and-rate-of-credit"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/28/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179DT"
+      ],
+      "markers": {
+        "Addition": 1
+      },
+      "note": "Words in s. 1179DT heading inserted (20.3.2025) by Finance Act 2025 (c. 8), s. 28(2)(a) (with s. 28(6))",
+      "source": "ukpga/2025/8/section/28/2/a",
+      "type": "F"
+    },
+    "key-45bfd1135c61f95be5d243f65e236bad": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179EC/4"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/33/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "later",
+      "marked": [
+        "1179EC/4"
+      ],
+      "markers": {
+        "CommentaryRef": 1
+      },
+      "note": "Words in s. 1179EC(4) omitted (with effect in accordance with s. 33(6) of the amending Act) by virtue of Finance Act 2026 (c. 11), s. 33(4)(b)(i)(6)",
+      "source": "ukpga/2026/11/section/33/4/b/i",
+      "type": "F"
+    },
+    "key-45fb7e1a9edcf6165b3701d20e7d8ae4": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179FC/6"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/27/14"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179FC/6"
+      ],
+      "markers": {
+        "Substitution": 1
+      },
+      "note": "Words in s. 1179FC(6) substituted (20.3.2025) by Finance Act 2025 (c. 8), s. 27(10) (with s. 27(14))",
+      "source": "ukpga/2025/8/section/27/10",
+      "type": "F"
+    },
+    "key-4c1095c63a1e4edfef8684f997375d0b": {
+      "absent": [],
+      "affected": [],
+      "associated": [
+        "uksi/2024/1009/regulation/1/1"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "prior",
+      "marked": [
+        "1179DJA/4/a"
+      ],
+      "markers": {
+        "CommentaryRef": 1
+      },
+      "note": "S. 1179DJA(4)(a) modified (30.10.2024) by The Corporation Tax (Certification as Low-Budget Film) Regulations 2024 (S.I. 2024/1009), regs. 1(1), 3",
+      "source": "uksi/2024/1009/regulation/3",
+      "type": "C"
+    },
+    "key-62b38ab1c0e034d792c11cb31ee9ed5a": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DT"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/28/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179DT/1"
+      ],
+      "markers": {
+        "Addition": 1
+      },
+      "note": "S. 1179DT renumbered as s. 1179DT(1) (20.3.2025) by Finance Act 2025 (c. 8), s. 28(2)(b) (with s. 28(6))",
+      "source": "ukpga/2025/8/section/28/2/b",
+      "type": "F"
+    },
+    "key-644f3238bf73eae490cc7f3b61c96945": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179CA/1"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/32/4"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "later",
+      "marked": [
+        "1179CA/1"
+      ],
+      "markers": {
+        "CommentaryRef": 1
+      },
+      "note": "S. 1179CA(1) modified (with effect in accordance with s. 32(4) of the amending Act) by 2009 c. 4, Sch. 2 para. 24A (as inserted by Finance Act 2026 (c. 11), s. 32(2)(4))",
+      "source": "ukpga/2026/11/section/32/2",
+      "type": "C"
+    },
+    "key-6848800ba86e456db01786a4879b03f7": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179AA/7/b"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/27/14"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179AA/7/a",
+        "1179AA/7/b"
+      ],
+      "markers": {
+        "Addition": 3
+      },
+      "note": "S. 1179AA(7)(b) inserted (20.3.2025) by Finance Act 2025 (c. 8), s. 27(1)(c) (with s. 27(14))",
+      "source": "ukpga/2025/8/section/27/1/c",
+      "type": "F"
+    },
+    "key-6e774c6cedd47b607961d1bad9dc664a": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179FC/7",
+        "ukpga/2009/4/section/1179FC/8"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/27/14",
+        "ukpga/2025/8/section/27/15"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179FC/7",
+        "1179FC/8"
+      ],
+      "markers": {
+        "Substitution": 4
+      },
+      "note": "S. 1179FC(7)(8) substituted (20.3.2025) by Finance Act 2025 (c. 8), s. 27(11) (with s. 27(14)(15))",
+      "source": "ukpga/2025/8/section/27/11",
+      "type": "F"
+    },
+    "key-747218b15f0d8749c0af771ca785bbd0": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DV/2/a"
+      ],
+      "associated": [],
+      "collection": "later",
+      "first_seen_in_sample": "prior",
+      "marked": [
+        "1179DV/2/a"
+      ],
+      "markers": {
+        "Addition": 1
+      },
+      "note": "Words in s. 1179DV(2)(a) inserted (with effect in accordance with s. 15 of the amending Act) by Finance (No. 2) Act 2024 (c. 12), s. 14(5)(a)",
+      "source": "ukpga/2024/12/section/14/5/a",
+      "type": "F"
+    },
+    "key-7be3775f9213e9ecd38b822affd51967": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179FL"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/28/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179FL"
+      ],
+      "markers": {
+        "Addition": 1
+      },
+      "note": "Words in s. 1179FL heading inserted (20.3.2025) by Finance Act 2025 (c. 8), s. 28(4)(a) (with s. 28(6))",
+      "source": "ukpga/2025/8/section/28/4/a",
+      "type": "F"
+    },
+    "key-8cd524b3b29999d50b5cc7122e2c74a6": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DJ/6"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/27/14"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179DJ/6"
+      ],
+      "markers": {
+        "Substitution": 1
+      },
+      "note": "Words in s. 1179DJ(6) substituted (20.3.2025) by Finance Act 2025 (c. 8), s. 27(5) (with s. 27(14))",
+      "source": "ukpga/2025/8/section/27/5",
+      "type": "F"
+    },
+    "key-9410b6d55c3b14826f318747038ee6a1": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179EC/4"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/33/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "later",
+      "marked": [
+        "1179EC/4"
+      ],
+      "markers": {
+        "CommentaryRef": 1
+      },
+      "note": "Words in s. 1179EC(4) omitted (with effect in accordance with s. 33(6) of the amending Act) by virtue of Finance Act 2026 (c. 11), s. 33(4)(b)(ii)(6)",
+      "source": "ukpga/2026/11/section/33/4/b/ii",
+      "type": "F"
+    },
+    "key-9de6070082cea0d334a27721408ef1a0": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179FC/2"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/27/14"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179FC/2"
+      ],
+      "markers": {
+        "Substitution": 1
+      },
+      "note": "Words in s. 1179FC(2) substituted for s. 1179FC(2)(a)(b) (20.3.2025) by virtue of Finance Act 2025 (c. 8), s. 27(8) (with s. 27(14))",
+      "source": "ukpga/2025/8/section/27/8",
+      "type": "F"
+    },
+    "key-a711aaa4cc13f00b8a94352773073083": {
+      "absent": [],
+      "affected": [
+        "ukpga/2024/3/schedule/2/paragraph/18/5/b"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/32/4"
+      ],
+      "collection": "current",
+      "first_seen_in_sample": "current",
+      "marked": [
+        "Sch2/18/5/b"
+      ],
+      "markers": {
+        "Substitution": 1
+      },
+      "note": "Word in Sch. 2 para. 18(5)(b) substituted (with effect in accordance with s. 32(4) of the amending Act) by Finance Act 2026 (c. 11), s. 32(3)(4)",
+      "source": "ukpga/2026/11/section/32/3",
+      "type": "F"
+    },
+    "key-aa3b56292e81528be539d656b118b435": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179FL/a"
+      ],
+      "associated": [
+        "ukpga/2024/3/schedule/1/paragraph/16",
+        "uksi/2024/286/regulation/2"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "prior",
+      "marked": [
+        "1179FL/a"
+      ],
+      "markers": {
+        "CommentaryRef": 1
+      },
+      "note": "S. 1179FL(a) omitted (with effect in relation to accounting periods beginning on or after 1.4.2024) by virtue of Finance Act 2024 (c. 3), Sch. 1 paras. 12(2)(b), 16; S.I. 2024/286, reg. 2",
+      "source": "ukpga/2024/3/schedule/1/paragraph/12/2/b",
+      "type": "F"
+    },
+    "key-ac346c71a7518c3af25c0cc4ab565078": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179EC/2"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/33/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "later",
+      "marked": [
+        "1179EC/2/a"
+      ],
+      "markers": {
+        "CommentaryRef": 1
+      },
+      "note": "Word in s. 1179EC(2) omitted (with effect in accordance with s. 33(6) of the amending Act) by virtue of Finance Act 2026 (c. 11), s. 33(2)(a)(6)",
+      "source": "ukpga/2026/11/section/33/2/a",
+      "type": "F"
+    },
+    "key-be5bbab4832dbb0b7baa9ada51857928": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179FL/2"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/28/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179FL/2"
+      ],
+      "markers": {
+        "Addition": 2
+      },
+      "note": "S. 1179FL(2) inserted (20.3.2025) by Finance Act 2025 (c. 8), s. 28(4)(c) (with s. 28(6))",
+      "source": "ukpga/2025/8/section/28/4/c",
+      "type": "F"
+    },
+    "key-c47f97965b1976f9a4200bd303c1d157": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179EC/3/b/i"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/33/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "later",
+      "marked": [
+        "1179EC/3/b/i"
+      ],
+      "markers": {
+        "Substitution": 2
+      },
+      "note": "S. 1179EC(3)(b)(i) substituted (with effect in accordance with s. 33(6) of the amending Act) by Finance Act 2026 (c. 11), s. 33(3)(6)",
+      "source": "ukpga/2026/11/section/33/3",
+      "type": "F"
+    },
+    "key-c5d75e6cab22fe3f6f1aa6612ac8d1b1": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DT/a"
+      ],
+      "associated": [
+        "ukpga/2024/3/schedule/1/paragraph/16",
+        "uksi/2024/286/regulation/2"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "prior",
+      "marked": [
+        "1179DT/a"
+      ],
+      "markers": {
+        "CommentaryRef": 1
+      },
+      "note": "S. 1179DT(a) omitted (with effect in relation to accounting periods beginning on or after 1.4.2024) by virtue of Finance Act 2024 (c. 3), Sch. 1 paras. 12(2)(a), 16; S.I. 2024/286, reg. 2",
+      "source": "ukpga/2024/3/schedule/1/paragraph/12/2/a",
+      "type": "F"
+    },
+    "key-ca1e6226b1536f4c40af92bde6225d4c": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DR/2"
+      ],
+      "associated": [],
+      "collection": "later",
+      "first_seen_in_sample": "prior",
+      "marked": [
+        "1179DR/2"
+      ],
+      "markers": {
+        "Addition": 6
+      },
+      "note": "S. 1179DR(2) inserted (with effect in accordance with s. 15 of the amending Act) by Finance (No. 2) Act 2024 (c. 12), s. 14(4)(b)",
+      "source": "ukpga/2024/12/section/14/4/b",
+      "type": "F"
+    },
+    "key-cff3474ba44fdf42bb95da00360b4241": {
+      "absent": [],
+      "affected": [
+        "ukpga/2024/3/schedule/2/paragraph/24A"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/32/4"
+      ],
+      "collection": "current",
+      "first_seen_in_sample": "current",
+      "marked": [
+        "Sch2/24A"
+      ],
+      "markers": {
+        "Addition": 14
+      },
+      "note": "Sch. 2 para. 24A and cross-heading inserted (with effect in accordance with s. 32(4) of the amending Act) by Finance Act 2026 (c. 11), s. 32(2)(4)",
+      "source": "ukpga/2026/11/section/32/2",
+      "type": "F"
+    },
+    "key-d742ba52da31688d87bfc55f5e7f34d1": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179EC/2/b"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/33/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "later",
+      "marked": [
+        "1179EC/2/b"
+      ],
+      "markers": {
+        "Substitution": 1
+      },
+      "note": "Words in s. 1179EC(2)(b) substituted (with effect in accordance with s. 33(6) of the amending Act) by Finance Act 2026 (c. 11), s. 33(2)(c)(ii)(6)",
+      "source": "ukpga/2026/11/section/33/2/c/ii",
+      "type": "F"
+    },
+    "key-d97efad112f643c74d60f73506d7099d": {
+      "absent": [
+        "ukpga/2009/4/section/1179FC/3/a/b"
+      ],
+      "affected": [
+        "ukpga/2009/4/section/1179FC/3/a/b"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/27/14"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179FC/3/a",
+        "1179FC/3/b"
+      ],
+      "markers": {
+        "Substitution": 4
+      },
+      "note": "S. 1179FC(3)(a)(b) substituted (20.3.2025) by virtue of Finance Act 2025 (c. 8), s. 27(9) (with s. 27(14))",
+      "source": "ukpga/2025/8/section/27/9",
+      "type": "F"
+    },
+    "key-dd2ac314296073da50456da723fea327": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DJ/7",
+        "ukpga/2009/4/section/1179DJ/8"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/27/14",
+        "ukpga/2025/8/section/27/15"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179DJ/7",
+        "1179DJ/8"
+      ],
+      "markers": {
+        "Substitution": 4
+      },
+      "note": "S. 1179DJ(7)(8) substituted (20.3.2025) by Finance Act 2025 (c. 8), s. 27(6) (with s. 27(14)(15))",
+      "source": "ukpga/2025/8/section/27/6",
+      "type": "F"
+    },
+    "key-df45585f0be4f0bcb3f696de2de8e469": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DT/2"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/28/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179DT/2"
+      ],
+      "markers": {
+        "Addition": 2
+      },
+      "note": "S. 1179DT(2) inserted (20.3.2025) by Finance Act 2025 (c. 8), s. 28(2)(c) (with s. 28(6))",
+      "source": "ukpga/2025/8/section/28/2/c",
+      "type": "F"
+    },
+    "key-e149cb3c3210efbaa7dd86ddf8414a3a": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DR"
+      ],
+      "associated": [
+        "ukpga/2024/12/section/15"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "prior",
+      "marked": [
+        "1179DR/1"
+      ],
+      "markers": {
+        "Addition": 1
+      },
+      "note": "S. 1179DR renumbered as s. 1179DR(1) (with effect in accordance with s. 15 of the amending Act) by Finance (No. 2) Act 2024 (c. 12), s. 14(4)(a)",
+      "source": "ukpga/2024/12/section/14/4/a",
+      "type": "F"
+    },
+    "key-e9b7c1c18871c8ddb5ab6f632edfc361": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179EC/2/b"
+      ],
+      "associated": [
+        "ukpga/2026/11/section/33/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "later",
+      "marked": [
+        "1179EC/2/b"
+      ],
+      "markers": {
+        "CommentaryRef": 1
+      },
+      "note": "Words in s. 1179EC(2)(b) omitted (with effect in accordance with s. 33(6) of the amending Act) by virtue of Finance Act 2026 (c. 11), s. 33(2)(c)(i)(6)",
+      "source": "ukpga/2026/11/section/33/2/c/i",
+      "type": "F"
+    },
+    "key-f2af7c67dd691a851cd94416832f5599": {
+      "absent": [],
+      "affected": [],
+      "associated": [],
+      "collection": "later",
+      "first_seen_in_sample": "prior",
+      "marked": [
+        "1179DJA"
+      ],
+      "markers": {
+        "Addition": 63
+      },
+      "note": "S. 1179DJA inserted (with effect in accordance with s. 15 of the amending Act) by Finance (No. 2) Act 2024 (c. 12), s. 14(2)",
+      "source": "ukpga/2024/12/section/14/2",
+      "type": "F"
+    },
+    "key-f59ee695a905d2420f77c9da5cfed211": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179FL"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/28/6"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179FL/1"
+      ],
+      "markers": {
+        "Addition": 1
+      },
+      "note": "S. 1179FL renumbered as s. 1179FL(1) (20.3.2025) by Finance Act 2025 (c. 8), s. 28(4)(b) (with s. 28(6))",
+      "source": "ukpga/2025/8/section/28/4/b",
+      "type": "F"
+    },
+    "key-fb59d025a8f84083b88bd1f1467b544f": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179AE/2"
+      ],
+      "associated": [],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179AE/2"
+      ],
+      "markers": {
+        "Substitution": 1
+      },
+      "note": "Words in s. 1179AE(2) substituted (20.3.2025) by Finance Act 2025 (c. 8), s. 85(2)",
+      "source": "ukpga/2025/8/section/85/2",
+      "type": "F"
+    },
+    "key-fd0885565ed2de9bf52a0f6802048ca0": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179DV/6"
+      ],
+      "associated": [],
+      "collection": "later",
+      "first_seen_in_sample": "prior",
+      "marked": [
+        "1179DV/6"
+      ],
+      "markers": {
+        "Substitution": 1
+      },
+      "note": "Words in s. 1179DV(6) substituted (with effect in accordance with s. 15 of the amending Act) by Finance (No. 2) Act 2024 (c. 12), s. 14(5)(d)",
+      "source": "ukpga/2024/12/section/14/5/d",
+      "type": "F"
+    },
+    "key-fd5dff5d6a20d8830cd19fec4720f234": {
+      "absent": [
+        "ukpga/2009/4/section/1179DJ/3/a/b"
+      ],
+      "affected": [
+        "ukpga/2009/4/section/1179DJ/3/a/b"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/27/14"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179DJ/3/a",
+        "1179DJ/3/b"
+      ],
+      "markers": {
+        "Substitution": 4
+      },
+      "note": "S. 1179DJ(3)(a)(b) substituted (20.3.2025) by virtue of Finance Act 2025 (c. 8), s. 27(4) (with s. 27(14))",
+      "source": "ukpga/2025/8/section/27/4",
+      "type": "F"
+    },
+    "key-fdcfdaab224d1e71868c258cdf32f03a": {
+      "absent": [],
+      "affected": [
+        "ukpga/2009/4/section/1179AA/7"
+      ],
+      "associated": [
+        "ukpga/2025/8/section/27/14"
+      ],
+      "collection": "later",
+      "first_seen_in_sample": "assent",
+      "marked": [
+        "1179AA/7"
+      ],
+      "markers": {
+        "Addition": 1
+      },
+      "note": "S. 1179AA(7) punctuation mark inserted (20.3.2025) by Finance Act 2025 (c. 8), s. 27(1)(a) (with s. 27(14))",
+      "source": "ukpga/2025/8/section/27/1/a",
+      "type": "F"
+    }
+  },
+  "neighbourhood": {
+    "chapter_3": {
+      "film tax relief": {
+        "identified_part": "15",
+        "paragraph_21": "15"
+      },
+      "television tax relief": {
+        "identified_part": "15A",
+        "paragraph_21": "15A"
+      },
+      "video games tax relief": {
+        "identified_part": "15B",
+        "paragraph_21": "15"
+      }
+    },
+    "explicit_references": {
+      "current": [
+        "schedule-2-paragraph-21-3",
+        "schedule-2-paragraph-21-4",
+        "schedule-2-paragraph-24A-2"
+      ],
+      "later": [
+        "section-1179DR-2",
+        "section-1179DV-1",
+        "section-1179EC-4",
+        "section-1179FN-1"
+      ],
+      "lowfilm": [
+        "regulation-3-1",
+        "regulation-3-2",
+        "schedule-paragraph-6-a"
+      ]
+    }
+  },
+  "notes_by_collection": {
+    "assent": {
+      "C": 1,
+      "F": 33
+    },
+    "current": {
+      "F": 2
+    },
+    "later": {
+      "C": 2,
+      "F": 43
+    },
+    "prior": {
+      "C": 1,
+      "F": 11
+    }
+  },
+  "part_14A_sections": {
+    "assent": 76,
+    "later": 76,
+    "prior": 75
+  },
+  "part_5_views": {
+    "links": [
+      {
+        "label": "1179B",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06412",
+        "schedule_href": "#p06412",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-16-1",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06414",
+        "schedule_href": "#p06414",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-16-1",
+        "target_tag": "P2"
+      },
+      {
+        "label": "3",
+        "part_href": "/ukpga/2024/3/schedule/2/part/3/2025-03-20",
+        "part_target_count": null,
+        "quoted": false,
+        "ref": "schedule-2-part-3",
+        "schedule_href": "#schedule-2-part-3",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-16-2",
+        "target_tag": "Part"
+      },
+      {
+        "label": "4",
+        "part_href": "/ukpga/2024/3/schedule/2/part/4/2025-03-20",
+        "part_target_count": null,
+        "quoted": false,
+        "ref": "schedule-2-part-4",
+        "schedule_href": "#schedule-2-part-4",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-16-2",
+        "target_tag": "Part"
+      },
+      {
+        "label": "1179B",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06412",
+        "schedule_href": "#p06412",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-18-1",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06414",
+        "schedule_href": "#p06414",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-18-1",
+        "target_tag": "P2"
+      },
+      {
+        "label": "14A",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06244",
+        "schedule_href": "#p06244",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-18-1-a",
+        "target_tag": "Part"
+      },
+      {
+        "label": "1179B",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06412",
+        "schedule_href": "#p06412",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-18-2",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06414",
+        "schedule_href": "#p06414",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-18-2",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(3)",
+        "part_href": "#schedule-2-paragraph-18-3",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-18-3",
+        "schedule_href": "#schedule-2-paragraph-18-3",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-18-2",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(4)",
+        "part_href": "#schedule-2-paragraph-18-4",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-18-4",
+        "schedule_href": "#schedule-2-paragraph-18-4",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-18-2",
+        "target_tag": "P2"
+      },
+      {
+        "label": "1179B",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06412",
+        "schedule_href": "#p06412",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-18-3",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06414",
+        "schedule_href": "#p06414",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-18-3",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(4)",
+        "part_href": "#schedule-2-paragraph-18-4",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-18-4",
+        "schedule_href": "#schedule-2-paragraph-18-4",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-18-3",
+        "target_tag": "P2"
+      },
+      {
+        "label": "14A",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06244",
+        "schedule_href": "#p06244",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-18-4-a",
+        "target_tag": "Part"
+      },
+      {
+        "label": "1179B",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06412",
+        "schedule_href": "#p06412",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-18-4-a",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06414",
+        "schedule_href": "#p06414",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-18-4-a",
+        "target_tag": "P2"
+      },
+      {
+        "label": "19",
+        "part_href": "#schedule-2-paragraph-19",
+        "part_target_count": 2,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-19",
+        "schedule_href": "#schedule-2-paragraph-19",
+        "schedule_target_count": 2,
+        "source": "schedule-2-paragraph-18-5-b",
+        "target_tag": "P1"
+      },
+      {
+        "label": "24",
+        "part_href": "#schedule-2-paragraph-24",
+        "part_target_count": 2,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-24",
+        "schedule_href": "#schedule-2-paragraph-24",
+        "schedule_target_count": 2,
+        "source": "schedule-2-paragraph-18-5-b",
+        "target_tag": "P1"
+      },
+      {
+        "label": "1179B",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06412",
+        "schedule_href": "#p06412",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-18-6-a-i",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06414",
+        "schedule_href": "#p06414",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-18-6-a-i",
+        "target_tag": "P2"
+      },
+      {
+        "label": "1179B",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06412",
+        "schedule_href": "#p06412",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-18-6-a-ii",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06414",
+        "schedule_href": "#p06414",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-18-6-a-ii",
+        "target_tag": "P2"
+      },
+      {
+        "label": "1179B",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06412",
+        "schedule_href": "#p06412",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-18-6-a-iii",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06414",
+        "schedule_href": "#p06414",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-18-6-a-iii",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(2)",
+        "part_href": "#schedule-2-paragraph-19-2",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-19-2",
+        "schedule_href": "#schedule-2-paragraph-19-2",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-19-1",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(3)",
+        "part_href": "#schedule-2-paragraph-19-3",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-19-3",
+        "schedule_href": "#schedule-2-paragraph-19-3",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-19-1",
+        "target_tag": "P2"
+      },
+      {
+        "label": "1179B",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06412",
+        "schedule_href": "#p06412",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-19-3",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06414",
+        "schedule_href": "#p06414",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-19-3",
+        "target_tag": "P2"
+      },
+      {
+        "label": "18",
+        "part_href": "#schedule-2-paragraph-18",
+        "part_target_count": 2,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-18",
+        "schedule_href": "#schedule-2-paragraph-18",
+        "schedule_target_count": 2,
+        "source": "schedule-2-paragraph-19-4",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(2)",
+        "part_href": "#schedule-2-paragraph-20-2",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-20-2",
+        "schedule_href": "#schedule-2-paragraph-20-2",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-20-1",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(5)",
+        "part_href": "#schedule-2-paragraph-20-5",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-20-5",
+        "schedule_href": "#schedule-2-paragraph-20-5",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-20-1",
+        "target_tag": "P2"
+      },
+      {
+        "label": "14A",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06244",
+        "schedule_href": "#p06244",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-20-1-b",
+        "target_tag": "Part"
+      },
+      {
+        "label": "1179BA",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06435",
+        "schedule_href": "#p06435",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-20-3",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(2)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06451",
+        "schedule_href": "#p06451",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-20-3",
+        "target_tag": "P2"
+      },
+      {
+        "label": "1179BB",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06480",
+        "schedule_href": "#p06480",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-20-4-b",
+        "target_tag": "P1"
+      },
+      {
+        "label": "1179BB",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06480",
+        "schedule_href": "#p06480",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-20-5",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(3)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06498",
+        "schedule_href": "#p06498",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-20-5",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(3)",
+        "part_href": "#schedule-2-paragraph-21-3",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-21-3",
+        "schedule_href": "#schedule-2-paragraph-21-3",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-21-1",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(4)",
+        "part_href": "#schedule-2-paragraph-21-4",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-21-4",
+        "schedule_href": "#schedule-2-paragraph-21-4",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-21-1",
+        "target_tag": "P2"
+      },
+      {
+        "label": "3",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06797",
+        "schedule_href": "#p06797",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-21-1-a",
+        "target_tag": "Chapter"
+      },
+      {
+        "label": "14A",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06244",
+        "schedule_href": "#p06244",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-21-1-a",
+        "target_tag": "Part"
+      },
+      {
+        "label": "(1)",
+        "part_href": "#schedule-2-paragraph-21-1",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-21-1",
+        "schedule_href": "#schedule-2-paragraph-21-1",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-21-2",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(a)",
+        "part_href": "#schedule-2-paragraph-21-1-a",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-21-1-a",
+        "schedule_href": "#schedule-2-paragraph-21-1-a",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-21-2",
+        "target_tag": "P3"
+      },
+      {
+        "label": "(1)",
+        "part_href": "#schedule-2-paragraph-21-1",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-21-1",
+        "schedule_href": "#schedule-2-paragraph-21-1",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-21-2",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(b)",
+        "part_href": "#schedule-2-paragraph-21-1-b",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-21-1-b",
+        "schedule_href": "#schedule-2-paragraph-21-1-b",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-21-2",
+        "target_tag": "P3"
+      },
+      {
+        "label": "1179CA",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06840",
+        "schedule_href": "#p06840",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-21-3",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06842",
+        "schedule_href": "#p06842",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-21-3",
+        "target_tag": "P2"
+      },
+      {
+        "label": "1179CA",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06840",
+        "schedule_href": "#p06840",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-21-4",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06842",
+        "schedule_href": "#p06842",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-21-4",
+        "target_tag": "P2"
+      },
+      {
+        "label": "Part 14A",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06244",
+        "schedule_href": "#p06244",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-22-1-a",
+        "target_tag": "Part"
+      },
+      {
+        "label": "Part 14A",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06244",
+        "schedule_href": "#p06244",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-22-1-b",
+        "target_tag": "Part"
+      },
+      {
+        "label": "1179DK",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p07725",
+        "schedule_href": "#p07725",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-22-1-b",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p07727",
+        "schedule_href": "#p07727",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-22-1-b",
+        "target_tag": "P2"
+      },
+      {
+        "label": "1179DL",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p07749",
+        "schedule_href": "#p07749",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-22-1-b",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(7)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p07793",
+        "schedule_href": "#p07793",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-22-1-b",
+        "target_tag": "P2"
+      },
+      {
+        "label": "1179FD",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p08601",
+        "schedule_href": "#p08601",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-22-1-b",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p08603",
+        "schedule_href": "#p08603",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-22-1-b",
+        "target_tag": "P2"
+      },
+      {
+        "label": "1179FE",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p08625",
+        "schedule_href": "#p08625",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-22-1-b",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(7)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p08669",
+        "schedule_href": "#p08669",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-22-1-b",
+        "target_tag": "P2"
+      },
+      {
+        "label": "14A",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06244",
+        "schedule_href": "#p06244",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-22-2",
+        "target_tag": "Part"
+      },
+      {
+        "label": "1179DM",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p07812",
+        "schedule_href": "#p07812",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-22-2",
+        "target_tag": "P1"
+      },
+      {
+        "label": "1179FF",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p08688",
+        "schedule_href": "#p08688",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-22-2",
+        "target_tag": "P1"
+      },
+      {
+        "label": "1179DM",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p07812",
+        "schedule_href": "#p07812",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-22-3",
+        "target_tag": "P1"
+      },
+      {
+        "label": "1179FF",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p08688",
+        "schedule_href": "#p08688",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-22-3",
+        "target_tag": "P1"
+      },
+      {
+        "label": "1179DM",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p07812",
+        "schedule_href": "#p07812",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-22-5",
+        "target_tag": "P1"
+      },
+      {
+        "label": "1179FF",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p08688",
+        "schedule_href": "#p08688",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-22-5",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(3)",
+        "part_href": "#schedule-2-paragraph-24-3",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-24-3",
+        "schedule_href": "#schedule-2-paragraph-24-3",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-24-1",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(4)",
+        "part_href": "#schedule-2-paragraph-24-4",
+        "part_target_count": 1,
+        "quoted": false,
+        "ref": "schedule-2-paragraph-24-4",
+        "schedule_href": "#schedule-2-paragraph-24-4",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-24-1",
+        "target_tag": "P2"
+      },
+      {
+        "label": "1179B",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06412",
+        "schedule_href": "#p06412",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-24-1-a",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06414",
+        "schedule_href": "#p06414",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-24-1-a",
+        "target_tag": "P2"
+      },
+      {
+        "label": "1179FH",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p08739",
+        "schedule_href": "#p08739",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-24-4",
+        "target_tag": "P1"
+      },
+      {
+        "label": "1179BG",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06714",
+        "schedule_href": "#p06714",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-25-1",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06716",
+        "schedule_href": "#p06716",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-25-1",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(a)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06719",
+        "schedule_href": "#p06719",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-25-1",
+        "target_tag": "P3"
+      },
+      {
+        "label": "1179BG",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06714",
+        "schedule_href": "#p06714",
+        "schedule_target_count": 0,
+        "source": "schedule-2-paragraph-25-2",
+        "target_tag": "P1"
+      },
+      {
+        "label": "(1)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06716",
+        "schedule_href": "#p06716",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-25-2",
+        "target_tag": "P2"
+      },
+      {
+        "label": "(d)",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06731",
+        "schedule_href": "#p06731",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-25-2",
+        "target_tag": "P3"
+      },
+      {
+        "label": "14A",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06244",
+        "schedule_href": "#p06244",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-25-3",
+        "target_tag": "Part"
+      },
+      {
+        "label": "14A",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06244",
+        "schedule_href": "#p06244",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-25-4",
+        "target_tag": "Part"
+      },
+      {
+        "label": "14A",
+        "part_href": "",
+        "part_target_count": null,
+        "quoted": true,
+        "ref": "p06244",
+        "schedule_href": "#p06244",
+        "schedule_target_count": 1,
+        "source": "schedule-2-paragraph-25-5",
+        "target_tag": "Part"
+      }
+    ],
+    "unchanged_other_Ref_label_pairs": 368,
+    "versions": {
+      "2025-03-20": {
+        "part_html": {
+          "body_anchors": 81,
+          "empty": 61,
+          "ids_1": 15,
+          "ids_2": 3,
+          "page": 2
+        },
+        "whole_html": {
+          "body_anchors": 81,
+          "ids_0": 28,
+          "ids_1": 50,
+          "ids_2": 3
+        },
+        "xml_internal": 81
+      },
+      "2025-11-25": {
+        "xml_internal": 81
+      },
+      "2025-11-26": {
+        "part_html": {
+          "body_anchors": 81,
+          "empty": 61,
+          "ids_1": 15,
+          "ids_2": 3,
+          "page": 2
+        },
+        "xml_internal": 81
+      },
+      "2026-03-17": {
+        "part_html": {
+          "body_anchors": 81,
+          "empty": 61,
+          "ids_1": 15,
+          "ids_2": 3,
+          "page": 2
+        },
+        "xml_internal": 81
+      },
+      "2026-03-18": {
+        "part_html": {
+          "body_anchors": 0,
+          "editorial_anchors": 12
+        },
+        "xml_internal": 0
+      },
+      "2026-12-01": {
+        "part_html": {
+          "body_anchors": 0,
+          "editorial_anchors": 12
+        },
+        "whole_html": {
+          "body_anchors": 0,
+          "editorial_anchors": 12
+        },
+        "xml_internal": 0
+      },
+      "enacted": {
+        "part_html": {
+          "body_anchors": 81,
+          "empty": 61,
+          "ids_1": 15,
+          "ids_2": 3,
+          "page": 2
+        },
+        "xml_internal": 81
+      }
+    }
+  }
+}

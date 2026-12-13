@@ -1,0 +1,88 @@
+{
+  "citation": "[2025] UKSC 10",
+  "questions": 13,
+  "writers": [
+    "Lord Briggs",
+    "Lord Leggatt",
+    "Lord Burrows",
+    "Lady Rose"
+  ],
+  "comparisons": 52,
+  "agreements": 48,
+  "disagreements": [
+    {
+      "id": "remedial-effect",
+      "writer": "Lady Rose",
+      "first": {
+        "answer": "reserved",
+        "pins": [
+          303,
+          304
+        ]
+      },
+      "second": {
+        "answer": "silent",
+        "pins": []
+      }
+    },
+    {
+      "id": "causal-role",
+      "writer": "Lady Rose",
+      "first": {
+        "answer": "qualified",
+        "pins": [
+          305,
+          306
+        ]
+      },
+      "second": {
+        "answer": "silent",
+        "pins": []
+      }
+    },
+    {
+      "id": "but-for",
+      "writer": "Lady Rose",
+      "first": {
+        "answer": "qualified",
+        "pins": [
+          305,
+          307,
+          324,
+          329
+        ]
+      },
+      "second": {
+        "answer": "no",
+        "pins": [
+          307,
+          324,
+          329
+        ]
+      }
+    },
+    {
+      "id": "allowance",
+      "writer": "Lady Rose",
+      "first": {
+        "answer": "silent",
+        "pins": [
+          304
+        ]
+      },
+      "second": {
+        "answer": "inferred",
+        "pins": [
+          304,
+          324
+        ]
+      }
+    }
+  ],
+  "inputs": {
+    "../issues/positions.json": "bbe8143508b644385d1e4e76aa6f15a3d5b5a722f38da349297929772e4fda78",
+    "protocol.md": "0a2e329dc08cd0f2c737d25d18257b83dff0454bebedb2693324ab02ee55f1be",
+    "questions.json": "8d1e02f7df2dcee3f2646f8c12f138a6033defd33a9eb83e02d1cb0fd3f500ff",
+    "reading.json": "a02a5a7f03c4bd5a34ec0c8e25cd549535ac05723b0075a3f4a9556ef24c0dbb"
+  }
+}

@@ -1,6 +1,6 @@
 # Who received the requests?
 
-The share of requests answered in time fell from **79.80% to 75.17%** across the bodies monitored by the Cabinet Office. Remove The National Archives from both periods and the remaining bodies’ combined rate rose from **89.84% to 90.81%**. It matters where requests arrived. The direction of the national headline and the direction in the rest of the monitored population can differ even with the same legal framework. The figures describe the monitored population only. [Cabinet Office quarterly bulletin, sections 2–3 and monitoring notes](https://www.gov.uk/government/statistics/freedom-of-information-statistics-july-to-september-2024/freedom-of-information-statistics-july-to-september-2024-bulletin)
+The share of eligible requests recorded as in time fell from **79.80% to 75.17%** across the bodies monitored by the Cabinet Office. Remove The National Archives from both periods and the remaining bodies’ combined rate rose from **89.84% to 90.81%**. The difference matters when deciding what to fix. The average can fall because more requests go to one organisation, even as the rest of the monitored group improves. [Cabinet Office quarterly bulletin, sections 2–3 and monitoring notes](https://www.gov.uk/government/statistics/freedom-of-information-statistics-july-to-september-2024/freedom-of-information-statistics-july-to-september-2024-bulletin)
 
 | Group | In time / eligible, Q3 2023 | Rate | In time / eligible, Q3 2024 | Rate |
 |---|---:|---:|---:|---:|
@@ -8,7 +8,9 @@ The share of requests answered in time fell from **79.80% to 75.17%** across the
 | Other 38 monitored bodies combined | 11,649 / 12,967 | 89.84% | 10,915 / 12,020 | 90.81% |
 | All 39 | 14,763 / 18,499 | 79.80% | 14,873 / 19,786 | 75.17% |
 
-The denominator excludes on-hold and lapsed cases. The numerator includes responses meeting the 20-day deadline and cases with a permitted extension. Consequently the eligible denominators are smaller than the counts of all requests received. An extension and a late response are different categories in this release. Rates here are recalculated from integer counts, before rounding. Each body contributes in proportion to its eligible requests. [December 2024 release dataset](https://assets.publishing.service.gov.uk/media/67570940f96f5424a4b877d2/foi-statistics-q3-2024-published-data.csv)
+The denominator excludes on-hold and lapsed cases. For the numerator we added the release’s deadline-met column and its permitted extensions. Requests in the second category can still be open. Even the first column needs care. The [workbook notes for the Archives](https://assets.publishing.service.gov.uk/media/67570967a63e1781efb877d0/foi-statistics-q3-2024-statistical-tables.ods) describe a 30-day basis for archival information, although the column label refers to 20 days. A count of cases recorded in time therefore cannot tell us how many people had received a final answer. We calculated rates from the unrounded counts. Each body contributes in proportion to its eligible requests. [December 2024 release dataset](https://assets.publishing.service.gov.uk/media/67570940f96f5424a4b877d2/foi-statistics-q3-2024-published-data.csv)
+
+A year later both movements went into reverse. The [twelve-quarter follow-up](followup.html) tests which bodies could change the direction of the headline and how much we can infer about disclosure.
 
 ## The importance of the changing mix
 

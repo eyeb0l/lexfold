@@ -1,0 +1,9 @@
+{
+  "Lexfold.Detours.distance_formula": "If every deleted arrow ends at the same vertex, an original walk of at most n steps exists exactly when a retained walk fits that limit or one deleted arrow between two retained walks fits it.",
+  "Lexfold.Detours.one_target": "For deletions into one vertex, reachability is unchanged and each shortest distance rises by at most b exactly when every deleted arrow has a replacement of at most b + 1 steps in the retained graph.",
+  "Lexfold.Detours.many_targets": "List every deletion target. If each missing arrow can be replaced in the final graph in at most one step plus its target’s allowance, the sum of the listed allowances bounds every increase in shortest distance and reachability is unchanged.",
+  "Lexfold.Detours.chain": "Give each of k consecutive blocks of b + 1 steps a direct arrow. Removing the shortcuts takes the end-to-end distance from k to k + k × b. For positive b, exactly k distinct targets lose an arrow.",
+  "Lexfold.Detours.sharp": "In the chain of k blocks the smallest allowance covering all shortest distances is k × b. Two targets with one extra step each can therefore require two extra steps overall.",
+  "Lexfold.Detours.certificate": "The Housing Act 1988 and Environmental Protection Act 1990 lose direct links to the Employment Rights Act 1996. Their only two-step alternatives go through the Social Security Contributions and Benefits Act 1992 and the Local Government Act 1972 respectively.",
+  "Lexfold.Detours.dated": "For the two encoded graphs of 61 instruments, reachability is the same and the smallest allowance covering all increases in shortest distance is one step."
+}

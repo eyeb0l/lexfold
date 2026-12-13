@@ -1,0 +1,40 @@
+<figure class="filing" id="five-checks" data-checks>
+  <figcaption>Which check fits the answers?</figcaption>
+  <div class="try-filing" hidden>
+    <p>Suppose you can observe the answer to the date question alone. Choose an answer for any of these three cases.</p>
+    {% for r in data.cases[:3] %}
+    <fieldset>
+      <legend>{{ loop.index }}. {{ r.title }}</legend>
+      <div>{% for val, caption in [('-', 'Unknown'),('1','Yes'),('0','No')] %}
+        <label><input type="radio" name="{{ r.id }}" value="{{ val }}"{% if loop.first %} checked{% endif %}><span>{{ caption }}</span></label>
+      {% endfor %}</div>
+    </fieldset>
+    {% endfor %}
+    <div class="candidate-state"><span role="status"></span><button type="button" class="clear-filing">Reset</button></div>
+  </div>
+  <table>
+    <caption>Predictions for the three cases</caption>
+    <thead><tr>
+      <th scope="col">Check</th>
+      {% for r in data.cases[:3] %}<th scope="col">{{ loop.index }}<span class="sr">. {{ r.title }}</span></th>{% endfor %}
+    </tr></thead>
+    <tbody>
+      {% for r in data.rules %}
+      <tr data-answers="{{ r.key }}">
+        <th scope="row">{{ r.title }}<small>{{ r.note }}</small><span class="check-fit" hidden></span></th>
+        {% for answer in r['values'][:3] %}<td>{{ 'Yes' if answer else 'No' }}</td>{% endfor %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <details class="filing-dates">
+    <summary>See the dates for all six cases</summary>
+    {% for r in data.cases %}
+    <div>
+      <h3>{{ loop.index }}. {{ r.title }}</h3>
+      <p>{{ 'Game' if r.scheme=='game' else 'Film' }} interim in force from {{ r.effective|date }} to {{ r.through|date }} inclusive. Form sent {{ r.upload|date }}.{% if r.completed %} Film completed {{ r.completed|date }}. Final certificate issued {{ r.next_day|date }}.{% endif %}</p>
+      <p>In force on {% if r.pattern == '111' %}all three days{% elif r.pattern=='000' %}none of the three days{% else %}{{ 'the last day of the period' if r.facts[0] else '' }}{{ ' and ' if r.facts[0] and r.facts[1] else '' }}{{ 'the upload day' if r.facts[1] else '' }}{{ ' and the filing day' if r.facts[2] else '' }} only{% endif %}.</p>
+    </div>
+    {% endfor %}
+  </details>
+</figure>

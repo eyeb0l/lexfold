@@ -1,0 +1,8 @@
+{
+  "Lexfold.Fractions.rectangle": "Every pair of whole numbers between the definite and possible hit and miss counts can occur, and no other pair can occur.",
+  "Lexfold.Fractions.nonempty": "There is a choice with at least one positive judgment exactly when at least one judgment is definitely positive or unresolved.",
+  "Lexfold.Fractions.sharp": "Whenever a positive judgment is possible, the stated lower and upper shares of positives opened by the search bound every non-empty choice and both are attained.",
+  "Lexfold.Fractions.split_hits": "If the wider search opens everything the narrower one opens, its hits on any one choice of positives consist of the narrower search’s hits plus those opened only by the wider search.",
+  "Lexfold.Fractions.gain": "For nested searches with at least one possible positive, counting only judgments opened by the wider search alone gives the exact minimum and maximum gain in the share of positives opened.",
+  "Lexfold.Fractions.incompatible": "If each search has a definite hit and both miss the same unresolved judgment, no single choice of positives can give the first search its minimum share and the second its maximum."
+}

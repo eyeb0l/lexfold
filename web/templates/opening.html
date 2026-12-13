@@ -1,0 +1,50 @@
+{% from 'icons.html' import icon %}
+<section class="yield-check" id="compare" hidden aria-labelledby="compare-title">
+  <h3 id="compare-title">Try a different reading</h3>
+  <form>
+    <div class="opening-choices">
+      <label>Judgments
+        <select name="period">
+          {% for value,label in data.years %}<option value="{{ value }}">{{ label }}</option>{% endfor %}
+          <option value="all">All three periods</option>
+        </select>
+      </label>
+      <label>What counts as a rejection?
+        <select name="rule" aria-describedby="rule-note">
+          {% for value,label,help in data.rules %}<option value="{{ value }}" data-help="{{ help }}">{{ label }}</option>{% endfor %}
+        </select>
+      </label>
+    </div>
+    <p id="rule-note"></p>
+    <div class="rate-table">
+      <div class="rate-heading" aria-hidden="true"><span>Search</span><span>Of all positives</span><span>Of files opened</span></div>
+      {% for field,label in [('narrow','Overrule'),('wide','Five word groups')] %}
+      <div class="rate-line" data-bar="{{ field }}">
+        <a href="readings.html#register">{{ label }} {{ icon('east',14) }}</a>
+        {% for metric,caption in [('coverage','Of all positives'), ('yield','Of files opened')] %}
+        <div data-measure="{{ metric }}">
+          <span class="rate-caption">{{ caption }}</span>
+          <b></b><span class="rate-strip" aria-hidden="true"><span></span></span>
+        </div>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+    <p class="rate-summary" role="status" aria-atomic="true"></p>
+    <details class="open-decisions">
+      <summary>Which doubtful cases count?<span data-number></span></summary>
+      <p>Tick a judgment to count it as a rejection. Open its name to read the two arguments.</p>
+      <div class="check-actions">
+        <button type="button" data-fill="all">Count all</button>
+        <button type="button" data-fill="none">Count none</button>
+        <button type="button" data-fill="added">Count only the extra hits</button>
+      </div>
+      <fieldset>
+        <legend class="sr">Count these judgments as rejections</legend>
+        <div data-choices></div>
+      </fieldset>
+    </details>
+    <div class="link-bar"><a href="#compare" data-permalink>Link to this comparison</a><button type="reset">Reset</button></div>
+  </form>
+  <script type="application/json" id="pair-results">{{ data.cases|tojson }}</script>
+</section>

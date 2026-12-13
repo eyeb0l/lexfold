@@ -1,0 +1,1138 @@
+{
+  "controls": [
+    {
+      "affected": {
+        "final": "https://www.legislation.gov.uk/ukpga/2003/1/section/114#section-114-2-a",
+        "http": 200,
+        "link": "https://www.legislation.gov.uk/id/ukpga/2003/1/section/114/2/a",
+        "mode": "fragment",
+        "suffix": "a",
+        "wording": [
+          "(a)sections 120 to 148 provide for [F2an amount in respect of] the benefit of the car to be treated as earnings,"
+        ]
+      },
+      "instruction": {
+        "final": "https://www.legislation.gov.uk/ukpga/2017/10/schedule/2/paragraph/19#schedule-2-paragraph-19-a",
+        "http": 200,
+        "link": "https://www.legislation.gov.uk/id/ukpga/2017/10/schedule/2/paragraph/19/a",
+        "mode": "fragment",
+        "suffix": "a",
+        "wording": [
+          "19U.K.In section 114 (cars, vans and related benefits), in subsection (2)—",
+          "(a)in paragraph (a), for “the cash equivalent of” substitute “ an amount in respect of ”;"
+        ]
+      },
+      "label": "Sch. 2 para. 19(a)",
+      "letter": "a",
+      "mark": "F2",
+      "note": "key-82700264fa1d44a7fa4a7db58a342211",
+      "subject": "s. 114(2)(a)"
+    },
+    {
+      "affected": {
+        "final": "https://www.legislation.gov.uk/ukpga/2003/1/section/114#section-114-2-c",
+        "http": 200,
+        "link": "https://www.legislation.gov.uk/id/ukpga/2003/1/section/114/2/c",
+        "mode": "fragment",
+        "suffix": "c",
+        "wording": [
+          "(c)sections 154 to [F4159] provide for [F5an amount in respect of] the benefit of the van to be treated as earnings[F6; and"
+        ]
+      },
+      "instruction": {
+        "final": "https://www.legislation.gov.uk/ukpga/2017/10/schedule/2/paragraph/19#schedule-2-paragraph-19-c",
+        "http": 200,
+        "link": "https://www.legislation.gov.uk/id/ukpga/2017/10/schedule/2/paragraph/19/c",
+        "mode": "fragment",
+        "suffix": "c",
+        "wording": [
+          "19U.K.In section 114 (cars, vans and related benefits), in subsection (2)—",
+          "(c)in paragraph (c), for “the cash equivalent of” substitute “ an amount in respect of ”;"
+        ]
+      },
+      "label": "Sch. 2 para. 19(b)",
+      "letter": "b",
+      "mark": "F3",
+      "note": "key-58e287d605b9708e24a8870d86e51642",
+      "subject": "s. 114(2)(b)"
+    },
+    {
+      "affected": {
+        "final": "https://www.legislation.gov.uk/ukpga/2003/1/section/114#section-114-2-b",
+        "http": 200,
+        "link": "https://www.legislation.gov.uk/id/ukpga/2003/1/section/114/2/b",
+        "mode": "fragment",
+        "suffix": "b",
+        "wording": [
+          "(b)sections 149 to 153 provide for [F3an amount in respect of] the benefit of any fuel provided for the car to be treated as earnings, ..."
+        ]
+      },
+      "instruction": {
+        "final": "https://www.legislation.gov.uk/ukpga/2017/10/schedule/2/paragraph/19#schedule-2-paragraph-19-b",
+        "http": 200,
+        "link": "https://www.legislation.gov.uk/id/ukpga/2017/10/schedule/2/paragraph/19/b",
+        "mode": "fragment",
+        "suffix": "b",
+        "wording": [
+          "19U.K.In section 114 (cars, vans and related benefits), in subsection (2)—",
+          "(b)in paragraph (b), for “the cash equivalent of” substitute “ an amount in respect of ”;"
+        ]
+      },
+      "label": "Sch. 2 para. 19(c)",
+      "letter": "c",
+      "mark": "F6",
+      "note": "key-01f3b8fee1a93e2e715d0c3282d45696",
+      "subject": "s. 114(2)(c)"
+    },
+    {
+      "affected": {
+        "final": "https://www.legislation.gov.uk/ukpga/2003/1/section/114/2/d",
+        "http": 404,
+        "link": "https://www.legislation.gov.uk/id/ukpga/2003/1/section/114/2/d",
+        "mode": "missing",
+        "suffix": "d",
+        "wording": []
+      },
+      "instruction": {
+        "final": "https://www.legislation.gov.uk/ukpga/2017/10/schedule/2/paragraph/19#schedule-2-paragraph-19-d",
+        "http": 200,
+        "link": "https://www.legislation.gov.uk/id/ukpga/2017/10/schedule/2/paragraph/19/d",
+        "mode": "fragment",
+        "suffix": "d",
+        "wording": [
+          "19U.K.In section 114 (cars, vans and related benefits), in subsection (2)—",
+          "(d)in paragraph (d), for “the cash equivalent of” substitute “ an amount in respect of ”."
+        ]
+      },
+      "label": "Sch. 2 para. 19(d)",
+      "letter": "d",
+      "mark": "F8",
+      "note": "key-80e2a7df6b494de251c9d5539bc706a2",
+      "subject": "s. 114(2)(d)"
+    }
+  ],
+  "day": "2025-01-01",
+  "findings": {
+    "lead": 1,
+    "missing": 1,
+    "other": 26,
+    "same": 7
+  },
+  "initial": 10,
+  "manifest": "57b8c98d0a732e04943326b93cff49d4fefc7b3e782bc67f995f533b9ce4533e",
+  "new_hosts": 10,
+  "previous": 7,
+  "response_counts": {
+    "200": 9,
+    "404": 1
+  },
+  "rows": [
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-6-paragraph-10-10",
+        "instruction": [
+          "10(1)Schedule 4A (maritime enforcement powers) is amended as follows.",
+          "(10)In paragraph 23(2), after the opening words insert—"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/6/paragraph/10/enacted#schedule-6-paragraph-10-10"
+      },
+      "encoded": "Sch. 6 para. 10(3)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/6/paragraph/10#schedule-6-paragraph-10-3",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/23/2025-01-01#commentary-M_F_fd0fe7b8-b1a0-4842-c6ad-e9d0e421d8d9",
+      "mark": "F4",
+      "mode": "fragment",
+      "note": "M_F_fd0fe7b8-b1a0-4842-c6ad-e9d0e421d8d9",
+      "path": "/id/ukpga/2022/36/schedule/6/paragraph/10/3",
+      "printed": "Sch. 6 para. 10(10)",
+      "reached": [
+        "10(1)Schedule 4A (maritime enforcement powers) is amended as follows.",
+        "(3)In paragraph 2(1)(a), for “25 or 25A” substitute “24B, 25 or 25A of this Act or section 21 of the 2006 Act”."
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/6/paragraph/10/3",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 23(2)",
+      "text": "Words in Sch. 4A para. 23(2) inserted (12.4.2023) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 6 para. 10(10); S.I. 2023/283, reg. 3(b)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-6-paragraph-10-2",
+        "instruction": [
+          "10(1)Schedule 4A (maritime enforcement powers) is amended as follows.",
+          "(2)In paragraph 1(2), after the opening words insert—"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/6/paragraph/10/enacted#schedule-6-paragraph-10-2"
+      },
+      "encoded": "Sch. 6 para. 10(3)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/6/paragraph/10#schedule-6-paragraph-10-3",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/1/2025-01-01#commentary-M_F_bde6535b-061a-4275-d509-ddc3e0375c5c",
+      "mark": "F4",
+      "mode": "fragment",
+      "note": "M_F_bde6535b-061a-4275-d509-ddc3e0375c5c",
+      "path": "/id/ukpga/2022/36/schedule/6/paragraph/10/3",
+      "printed": "Sch. 6 para. 10(2)",
+      "reached": [
+        "10(1)Schedule 4A (maritime enforcement powers) is amended as follows.",
+        "(3)In paragraph 2(1)(a), for “25 or 25A” substitute “24B, 25 or 25A of this Act or section 21 of the 2006 Act”."
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/6/paragraph/10/3",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 1(2)",
+      "text": "Words in Sch. 4A para. 1(2) inserted (12.4.2023) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 6 para. 10(2); S.I. 2023/283, reg. 3(b)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-6-paragraph-10-3",
+        "instruction": [
+          "10(1)Schedule 4A (maritime enforcement powers) is amended as follows.",
+          "(3)In paragraph 2(1)(a), for “25 or 25A” substitute “24B, 25 or 25A of this Act or section 21 of the 2006 Act”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/6/paragraph/10/enacted#schedule-6-paragraph-10-3"
+      },
+      "encoded": "Sch. 6 para. 10(3)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/6/paragraph/10#schedule-6-paragraph-10-3",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/2/2025-01-01#commentary-key-97eebea19d54d8f16254008cd19b6319",
+      "mark": "F2",
+      "mode": "fragment",
+      "note": "key-97eebea19d54d8f16254008cd19b6319",
+      "path": "/id/ukpga/2022/36/schedule/6/paragraph/10/3",
+      "printed": "Sch. 6 para. 10(3)",
+      "reached": [
+        "10(1)Schedule 4A (maritime enforcement powers) is amended as follows.",
+        "(3)In paragraph 2(1)(a), for “25 or 25A” substitute “24B, 25 or 25A of this Act or section 21 of the 2006 Act”."
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/6/paragraph/10/3",
+      "response": 200,
+      "result": "same",
+      "subject": "Sch. 4A para. 2(1)(a)",
+      "text": "Words in Sch. 4A para. 2(1)(a) substituted (12.4.2023) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 6 para. 10(3); S.I. 2023/283, reg. 3(b)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-6-paragraph-10-4",
+        "instruction": [
+          "10(1)Schedule 4A (maritime enforcement powers) is amended as follows.",
+          "(4)In paragraph 3(1)(a), for “25, 25A and 25B” substitute “24B, 25, 25A or 25B of this Act or section 21 of the 2006 Act”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/6/paragraph/10/enacted#schedule-6-paragraph-10-4"
+      },
+      "encoded": "Sch. 6 para. 10(3)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/6/paragraph/10#schedule-6-paragraph-10-3",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/3/2025-01-01#commentary-M_F_4aae6ec3-6b1a-4d53-8a50-453264f515f3",
+      "mark": "F2",
+      "mode": "fragment",
+      "note": "M_F_4aae6ec3-6b1a-4d53-8a50-453264f515f3",
+      "path": "/id/ukpga/2022/36/schedule/6/paragraph/10/3",
+      "printed": "Sch. 6 para. 10(4)",
+      "reached": [
+        "10(1)Schedule 4A (maritime enforcement powers) is amended as follows.",
+        "(3)In paragraph 2(1)(a), for “25 or 25A” substitute “24B, 25 or 25A of this Act or section 21 of the 2006 Act”."
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/6/paragraph/10/3",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 3(1)(a)",
+      "text": "Words in Sch. 4A para. 3(1)(a) substituted (12.4.2023) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 6 para. 10(4); S.I. 2023/283, reg. 3(b)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-6-paragraph-10-5",
+        "instruction": [
+          "10(1)Schedule 4A (maritime enforcement powers) is amended as follows.",
+          "(5)In paragraph 4(1), for “25, 25A or 25B” substitute “24B, 25, 25A or 25B of this Act or section 21 of the 2006 Act”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/6/paragraph/10/enacted#schedule-6-paragraph-10-5"
+      },
+      "encoded": "Sch. 6 para. 10(3)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/6/paragraph/10#schedule-6-paragraph-10-3",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/4/2025-01-01#commentary-M_F_d34b44a9-af5a-48ec-f77a-6f955babd740",
+      "mark": "F2",
+      "mode": "fragment",
+      "note": "M_F_d34b44a9-af5a-48ec-f77a-6f955babd740",
+      "path": "/id/ukpga/2022/36/schedule/6/paragraph/10/3",
+      "printed": "Sch. 6 para. 10(5)",
+      "reached": [
+        "10(1)Schedule 4A (maritime enforcement powers) is amended as follows.",
+        "(3)In paragraph 2(1)(a), for “25 or 25A” substitute “24B, 25 or 25A of this Act or section 21 of the 2006 Act”."
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/6/paragraph/10/3",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 4(1)",
+      "text": "Words in Sch. 4A para. 4(1) substituted (12.4.2023) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 6 para. 10(5); S.I. 2023/283, reg. 3(b)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-6-paragraph-10-6",
+        "instruction": [
+          "10(1)Schedule 4A (maritime enforcement powers) is amended as follows.",
+          "(6)In paragraph 12(2), after the opening words insert—"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/6/paragraph/10/enacted#schedule-6-paragraph-10-6"
+      },
+      "encoded": "Sch. 6 para. 10(3)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/6/paragraph/10#schedule-6-paragraph-10-3",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/12/2025-01-01#commentary-M_F_450175a4-16b5-43b5-c0fc-8ffd47202337",
+      "mark": "F4",
+      "mode": "fragment",
+      "note": "M_F_450175a4-16b5-43b5-c0fc-8ffd47202337",
+      "path": "/id/ukpga/2022/36/schedule/6/paragraph/10/3",
+      "printed": "Sch. 6 para. 10(6)",
+      "reached": [
+        "10(1)Schedule 4A (maritime enforcement powers) is amended as follows.",
+        "(3)In paragraph 2(1)(a), for “25 or 25A” substitute “24B, 25 or 25A of this Act or section 21 of the 2006 Act”."
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/6/paragraph/10/3",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 12(2)",
+      "text": "Words in Sch. 4A para. 12(2) inserted (12.4.2023) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 6 para. 10(6); S.I. 2023/283, reg. 3(b)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-11-a",
+        "instruction": [
+          "11In paragraph 1(1)—",
+          "(a)omit “immigration officers,” and"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-11-a"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/1/2025-01-01#commentary-M_F_ab38a78c-9611-4f2c-c33e-7703bcf15e0f",
+      "mark": "F2",
+      "mode": "fragment",
+      "note": "M_F_ab38a78c-9611-4f2c-c33e-7703bcf15e0f",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 11(a)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "same",
+      "subject": "Sch. 4A para. 1(1)",
+      "text": "Words in Sch. 4A para. 1(1) omitted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 11(a); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-11-b",
+        "instruction": [
+          "11In paragraph 1(1)—",
+          "(b)omit “and enforcement officers”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-11-b"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/1/2025-01-01#commentary-M_F_f1e0d6e2-39f1-4cf9-9ed2-b9ca84324b40",
+      "mark": "F3",
+      "mode": "fragment",
+      "note": "M_F_f1e0d6e2-39f1-4cf9-9ed2-b9ca84324b40",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 11(b)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 1(1)",
+      "text": "Words in Sch. 4A para. 1(1) omitted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 11(b); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-12-a",
+        "instruction": [
+          "12In paragraph 4—",
+          "(a)in sub-paragraph (2) omit “constable or”, and"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-12-a"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/4/2025-01-01#commentary-M_F_36a46d35-e349-4e8b-9b6e-6cf137a6e75c",
+      "mark": "F3",
+      "mode": "fragment",
+      "note": "M_F_36a46d35-e349-4e8b-9b6e-6cf137a6e75c",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 12(a)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 4(2)",
+      "text": "Words in Sch. 4A para. 4(2) omitted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 12(a); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-12-b",
+        "instruction": [
+          "12In paragraph 4—",
+          "(b)in sub-paragraph (3) omit “constable or”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-12-b"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/4/2025-01-01#commentary-M_F_17077421-f273-4cfc-cdf7-0c7d8801afe1",
+      "mark": "F4",
+      "mode": "fragment",
+      "note": "M_F_17077421-f273-4cfc-cdf7-0c7d8801afe1",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 12(b)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 4(3)",
+      "text": "Words in Sch. 4A para. 4(3) omitted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 12(b); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-13-a",
+        "instruction": [
+          "13In paragraph 6—",
+          "(a)omit sub-paragraph (5), and"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-13-a"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/6/2025-01-01#commentary-M_F_2d934930-7e42-42b0-bfa9-cd34c5c4465b",
+      "mark": "F2",
+      "mode": "fragment",
+      "note": "M_F_2d934930-7e42-42b0-bfa9-cd34c5c4465b",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 13(a)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 6(5)",
+      "text": "Sch. 4A para. 6(5) omitted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 13(a); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-13-b",
+        "instruction": [
+          "13In paragraph 6—",
+          "(b)in sub-paragraph (6), for the words from “Where” to “the document” substitute “A nationality document that has been seized and retained by a relevant officer”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-13-b"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/6/2025-01-01#commentary-M_F_8721f1e9-a474-433c-90ee-7309c2befa37",
+      "mark": "F3",
+      "mode": "fragment",
+      "note": "M_F_8721f1e9-a474-433c-90ee-7309c2befa37",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 13(b)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 6(6)",
+      "text": "Words in Sch. 4A para. 6(6) substituted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 13(b); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-14-a",
+        "instruction": [
+          "14In paragraph 12(1)—",
+          "(a)omit “immigration officers,”, and"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-14-a"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/12/2025-01-01#commentary-M_F_b23b72b7-e9b8-403a-f948-8d589868d2e9",
+      "mark": "F2",
+      "mode": "fragment",
+      "note": "M_F_b23b72b7-e9b8-403a-f948-8d589868d2e9",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 14(a)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 12(1)",
+      "text": "Words in Sch. 4A para. 12(1) omitted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 14(a); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-14-b",
+        "instruction": [
+          "14In paragraph 12(1)—",
+          "(b)omit “and enforcement officers”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-14-b"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/12/2025-01-01#commentary-M_F_8d6302f3-1a41-445e-d83f-77003eb1eda8",
+      "mark": "F3",
+      "mode": "fragment",
+      "note": "M_F_8d6302f3-1a41-445e-d83f-77003eb1eda8",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 14(b)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 12(1)",
+      "text": "Words in Sch. 4A para. 12(1) omitted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 14(b); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-15-a",
+        "instruction": [
+          "15In paragraph 17—",
+          "(a)omit sub-paragraph (5), and"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-15-a"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/17/2025-01-01#commentary-M_F_4a2f9c39-5f67-4f2f-e98d-e23569c331ac",
+      "mark": "F2",
+      "mode": "fragment",
+      "note": "M_F_4a2f9c39-5f67-4f2f-e98d-e23569c331ac",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 15(a)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 17(5)",
+      "text": "Sch. 4A para. 17(5) omitted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 15(a); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-15-b",
+        "instruction": [
+          "15In paragraph 17—",
+          "(b)in sub-paragraph (6), for the words from “Where” to “the document” substitute “A nationality document that has been seized and retained by a relevant officer”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-15-b"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/17/2025-01-01#commentary-M_F_4bff4f3e-1fce-4bc0-9ebe-f7ae6166b9cb",
+      "mark": "F3",
+      "mode": "fragment",
+      "note": "M_F_4bff4f3e-1fce-4bc0-9ebe-f7ae6166b9cb",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 15(b)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 17(6)",
+      "text": "Words in Sch. 4A para. 17(6) substituted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 15(b); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-16-a",
+        "instruction": [
+          "16In paragraph 23—",
+          "(a)omit “immigration officers,” and"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-16-a"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/23/2025-01-01#commentary-M_F_7aefa7b5-dabd-40b4-d50d-a3d65e873ba8",
+      "mark": "F2",
+      "mode": "fragment",
+      "note": "M_F_7aefa7b5-dabd-40b4-d50d-a3d65e873ba8",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 16(a)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 23",
+      "text": "Words in Sch. 4A para. 23 omitted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 16(a); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-16-b",
+        "instruction": [
+          "16In paragraph 23—",
+          "(b)omit “and enforcement officers”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-16-b"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/23/2025-01-01#commentary-M_F_95674fd6-daf3-45bd-9277-9bb679cadda1",
+      "mark": "F3",
+      "mode": "fragment",
+      "note": "M_F_95674fd6-daf3-45bd-9277-9bb679cadda1",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 16(b)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 23",
+      "text": "Words in Sch. 4A para. 23 omitted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 16(b); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-18-a",
+        "instruction": [
+          "18In paragraph 28—",
+          "(a)omit sub-paragraph (5), and"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-18-a"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/28/2025-01-01#commentary-M_F_9c1bf77b-d82e-4266-afc0-8370a78ca3c5",
+      "mark": "F2",
+      "mode": "fragment",
+      "note": "M_F_9c1bf77b-d82e-4266-afc0-8370a78ca3c5",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 18(a)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 28(5)",
+      "text": "Sch. 4A para. 28(5) omitted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 18(a); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/1971/77",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-18-b",
+        "instruction": [
+          "18In paragraph 28—",
+          "(b)in sub-paragraph (6), for the words from “Where” to “the document” substitute “A nationality document that has been seized and retained by a relevant officer”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/enacted#schedule-7-paragraph-18-b"
+      },
+      "encoded": "Sch. 7 para. 11(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2022/36/schedule/7/paragraph/11#schedule-7-paragraph-11-a",
+      "host": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/28/2025-01-01#commentary-M_F_ca7efbd9-b313-42ab-f46a-07ed457c61cb",
+      "mark": "F3",
+      "mode": "fragment",
+      "note": "M_F_ca7efbd9-b313-42ab-f46a-07ed457c61cb",
+      "path": "/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "printed": "Sch. 7 para. 18(b)",
+      "reached": [
+        "11U.K.In paragraph 1(1)—",
+        "(a)omit “immigration officers,” and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2022/36/schedule/7/paragraph/11/a",
+      "response": 200,
+      "result": "other",
+      "subject": "Sch. 4A para. 28(6)",
+      "text": "Words in Sch. 4A para. 28(6) substituted (28.6.2022) by Nationality and Borders Act 2022 (c. 36), s. 87(1), Sch. 7 para. 18(b); S.I. 2022/590, regs. 1(2), 2, Sch. 1 para. 22 (with Sch. 2 para. 8)",
+      "title": "Immigration Act 1971"
+    },
+    {
+      "act": "ukpga/2000/8",
+      "enacted": {
+        "anchor": "schedule-9-paragraph-30-2",
+        "instruction": [
+          "30(1)Section 391 (publication) is amended as follows.",
+          "(2)For subsection (1) substitute—"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2012/21/schedule/9/paragraph/30/enacted#schedule-9-paragraph-30-2"
+      },
+      "encoded": "Sch. 9 para. 30(2)",
+      "final": "https://www.legislation.gov.uk/ukpga/2012/21/schedule/9/paragraph/30#schedule-9-paragraph-30-2",
+      "host": "https://www.legislation.gov.uk/ukpga/2000/8/section/391/2025-01-01#commentary-key-54ec5efae09bec7f12d456e44e457bc8",
+      "mark": "F1",
+      "mode": "fragment",
+      "note": "key-54ec5efae09bec7f12d456e44e457bc8",
+      "path": "/id/ukpga/2012/21/schedule/9/paragraph/30/2",
+      "printed": "Sch. 9 para. 30(2)",
+      "reached": [
+        "30(1)Section 391 (publication) is amended as follows.U.K.",
+        "(2)For subsection (1) substitute—"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2012/21/schedule/9/paragraph/30/2",
+      "response": 200,
+      "result": "same",
+      "subject": "S. 391(1)(1ZA)(1ZB)",
+      "text": "S. 391(1)(1ZA)(1ZB) substituted for s. 391(1) (1.4.2013) by Financial Services Act 2012 (c. 21), s. 122(3), Sch. 9 para. 30(2) (with Sch. 20); S.I. 2013/423, art. 3, Sch.",
+      "title": "Financial Services and Markets Act 2000"
+    },
+    {
+      "act": "ukpga/2000/8",
+      "enacted": {
+        "anchor": "schedule-9-paragraph-30-3",
+        "instruction": [
+          "30(1)Section 391 (publication) is amended as follows.",
+          "(3)In subsections (1A), (2) and (3), for “Authority” substitute “regulator giving the notice”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2012/21/schedule/9/paragraph/30/enacted#schedule-9-paragraph-30-3"
+      },
+      "encoded": "Sch. 9 para. 30(2)",
+      "final": "https://www.legislation.gov.uk/ukpga/2012/21/schedule/9/paragraph/30#schedule-9-paragraph-30-2",
+      "host": "https://www.legislation.gov.uk/ukpga/2000/8/section/391/2025-01-01#commentary-key-46434d355d128a50b04f2b6c5f1832b8",
+      "mark": "F11",
+      "mode": "fragment",
+      "note": "key-46434d355d128a50b04f2b6c5f1832b8",
+      "path": "/id/ukpga/2012/21/schedule/9/paragraph/30/2",
+      "printed": "Sch. 9 para. 30(3)",
+      "reached": [
+        "30(1)Section 391 (publication) is amended as follows.U.K.",
+        "(2)For subsection (1) substitute—"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2012/21/schedule/9/paragraph/30/2",
+      "response": 200,
+      "result": "other",
+      "subject": "s. 391(2)",
+      "text": "Words in s. 391(2) substituted (1.4.2013) by Financial Services Act 2012 (c. 21), s. 122(3), Sch. 9 para. 30(3) (with Sch. 20); S.I. 2013/423, art. 3, Sch.",
+      "title": "Financial Services and Markets Act 2000"
+    },
+    {
+      "act": "ukpga/2000/8",
+      "enacted": {
+        "anchor": "schedule-9-paragraph-30-3",
+        "instruction": [
+          "30(1)Section 391 (publication) is amended as follows.",
+          "(3)In subsections (1A), (2) and (3), for “Authority” substitute “regulator giving the notice”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2012/21/schedule/9/paragraph/30/enacted#schedule-9-paragraph-30-3"
+      },
+      "encoded": "Sch. 9 para. 30(2)",
+      "final": "https://www.legislation.gov.uk/ukpga/2012/21/schedule/9/paragraph/30#schedule-9-paragraph-30-2",
+      "host": "https://www.legislation.gov.uk/ukpga/2000/8/section/391/2025-01-01#commentary-key-4f52a796d914623656fd8c6920f6be76",
+      "mark": "F12",
+      "mode": "fragment",
+      "note": "key-4f52a796d914623656fd8c6920f6be76",
+      "path": "/id/ukpga/2012/21/schedule/9/paragraph/30/2",
+      "printed": "Sch. 9 para. 30(3)",
+      "reached": [
+        "30(1)Section 391 (publication) is amended as follows.U.K.",
+        "(2)For subsection (1) substitute—"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2012/21/schedule/9/paragraph/30/2",
+      "response": 200,
+      "result": "other",
+      "subject": "s. 391(3)",
+      "text": "Words in s. 391(3) substituted (1.4.2013) by Financial Services Act 2012 (c. 21), s. 122(3), Sch. 9 para. 30(3) (with Sch. 20); S.I. 2013/423, art. 3, Sch.",
+      "title": "Financial Services and Markets Act 2000"
+    },
+    {
+      "act": "ukpga/2000/8",
+      "enacted": {
+        "anchor": "schedule-9-paragraph-30-3",
+        "instruction": [
+          "30(1)Section 391 (publication) is amended as follows.",
+          "(3)In subsections (1A), (2) and (3), for “Authority” substitute “regulator giving the notice”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2012/21/schedule/9/paragraph/30/enacted#schedule-9-paragraph-30-3"
+      },
+      "encoded": "Sch. 9 para. 30(2)",
+      "final": "https://www.legislation.gov.uk/ukpga/2012/21/schedule/9/paragraph/30#schedule-9-paragraph-30-2",
+      "host": "https://www.legislation.gov.uk/ukpga/2000/8/section/391/2025-01-01#commentary-key-5bb48f5f6db5eb45354ca1cd66904905",
+      "mark": "F10",
+      "mode": "fragment",
+      "note": "key-5bb48f5f6db5eb45354ca1cd66904905",
+      "path": "/id/ukpga/2012/21/schedule/9/paragraph/30/2",
+      "printed": "Sch. 9 para. 30(3)",
+      "reached": [
+        "30(1)Section 391 (publication) is amended as follows.U.K.",
+        "(2)For subsection (1) substitute—"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2012/21/schedule/9/paragraph/30/2",
+      "response": 200,
+      "result": "other",
+      "subject": "s. 391(1A)",
+      "text": "Words in s. 391(1A) substituted (1.4.2013) by Financial Services Act 2012 (c. 21), s. 122(3), Sch. 9 para. 30(3) (with Sch. 20); S.I. 2013/423, art. 3, Sch.",
+      "title": "Financial Services and Markets Act 2000"
+    },
+    {
+      "act": "ukpga/2003/1",
+      "enacted": {
+        "anchor": "section-24-14",
+        "instruction": [
+          "(12)Section 142 (car first registered before 1st January 1998: the appropriate percentage) is amended in accordance with subsections (13) and (14).",
+          "(14)In subsection (3), for “32%” substitute “37%”."
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2014/26/section/24/enacted#section-24-14"
+      },
+      "encoded": "s. 24(12)",
+      "final": "https://www.legislation.gov.uk/ukpga/2014/26/section/24#section-24-12",
+      "host": "https://www.legislation.gov.uk/ukpga/2003/1/section/142/2025-01-01#commentary-key-603b09eb6e8667ad5a9be9026921f63f",
+      "mark": "F4",
+      "mode": "fragment",
+      "note": "key-603b09eb6e8667ad5a9be9026921f63f",
+      "path": "/id/ukpga/2014/26/section/24/12",
+      "printed": "s. 24(14)",
+      "reached": [
+        "(12)Section 142 (car first registered before 1st January 1998: the appropriate percentage) is amended in accordance with subsections (13) and (14)."
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2014/26/section/24/12",
+      "response": 200,
+      "result": "lead",
+      "subject": "s. 142(3)",
+      "text": "Word in s. 142(3) substituted (with effect in accordance with s. 24(17) of the amending Act) by Finance Act 2014 (c. 26), s. 24(14)",
+      "title": "Income Tax (Earnings and Pensions) Act 2003"
+    },
+    {
+      "act": "ukpga/2003/1",
+      "enacted": {
+        "anchor": "schedule-2-paragraph-19-c",
+        "instruction": [
+          "19In section 114 (cars, vans and related benefits), in subsection (2)—",
+          "(c)in paragraph (c), for “the cash equivalent of” substitute “an amount in respect of”;"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2017/10/schedule/2/paragraph/19/enacted#schedule-2-paragraph-19-c"
+      },
+      "encoded": "Sch. 2 para. 19(b)",
+      "final": "https://www.legislation.gov.uk/ukpga/2017/10/schedule/2/paragraph/19#schedule-2-paragraph-19-b",
+      "host": "https://www.legislation.gov.uk/ukpga/2003/1/section/114/2025-01-01#commentary-key-01f3b8fee1a93e2e715d0c3282d45696",
+      "mark": "F6",
+      "mode": "fragment",
+      "note": "key-01f3b8fee1a93e2e715d0c3282d45696",
+      "path": "/id/ukpga/2017/10/schedule/2/paragraph/19/b",
+      "printed": "Sch. 2 para. 19(c)",
+      "reached": [
+        "19U.K.In section 114 (cars, vans and related benefits), in subsection (2)—",
+        "(b)in paragraph (b), for “the cash equivalent of” substitute “ an amount in respect of ”;"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2017/10/schedule/2/paragraph/19/b",
+      "response": 200,
+      "result": "other",
+      "subject": "s. 114(2)(c)",
+      "text": "Words in s. 114(2)(c) substituted (with effect in accordance with Sch. 2 para. 62 of the amending Act) by Finance Act 2017 (c. 10), Sch. 2 para. 19(c)",
+      "title": "Income Tax (Earnings and Pensions) Act 2003"
+    },
+    {
+      "act": "ukpga/2003/1",
+      "enacted": {
+        "anchor": "schedule-2-paragraph-19-b",
+        "instruction": [
+          "19In section 114 (cars, vans and related benefits), in subsection (2)—",
+          "(b)in paragraph (b), for “the cash equivalent of” substitute “an amount in respect of”;"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2017/10/schedule/2/paragraph/19/enacted#schedule-2-paragraph-19-b"
+      },
+      "encoded": "Sch. 2 para. 19(c)",
+      "final": "https://www.legislation.gov.uk/ukpga/2017/10/schedule/2/paragraph/19#schedule-2-paragraph-19-c",
+      "host": "https://www.legislation.gov.uk/ukpga/2003/1/section/114/2025-01-01#commentary-key-58e287d605b9708e24a8870d86e51642",
+      "mark": "F3",
+      "mode": "fragment",
+      "note": "key-58e287d605b9708e24a8870d86e51642",
+      "path": "/id/ukpga/2017/10/schedule/2/paragraph/19/c",
+      "printed": "Sch. 2 para. 19(b)",
+      "reached": [
+        "19U.K.In section 114 (cars, vans and related benefits), in subsection (2)—",
+        "(c)in paragraph (c), for “the cash equivalent of” substitute “ an amount in respect of ”;"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2017/10/schedule/2/paragraph/19/c",
+      "response": 200,
+      "result": "other",
+      "subject": "s. 114(2)(b)",
+      "text": "Words in s. 114(2)(b) substituted (with effect in accordance with Sch. 2 para. 62 of the amending Act) by Finance Act 2017 (c. 10), Sch. 2 para. 19(b)",
+      "title": "Income Tax (Earnings and Pensions) Act 2003"
+    },
+    {
+      "act": "ukpga/2003/1",
+      "enacted": {
+        "anchor": "schedule-6-paragraph-3-2",
+        "instruction": [
+          "3(1)Section 554C (relevant steps: payment of sum, transfer of asset etc.) is amended as follows.",
+          "(2)In subsection (1), after paragraph (a) insert—"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2017/10/schedule/6/paragraph/3/enacted#schedule-6-paragraph-3-2"
+      },
+      "encoded": "Sch. 6 para. 3(2)",
+      "final": "https://www.legislation.gov.uk/ukpga/2017/10/schedule/6/paragraph/3#schedule-6-paragraph-3-2",
+      "host": "https://www.legislation.gov.uk/ukpga/2003/1/section/554C/2025-01-01#commentary-key-3b8104d4e85a4664debf6b6a79d2eb00",
+      "mark": "F2",
+      "mode": "fragment",
+      "note": "key-3b8104d4e85a4664debf6b6a79d2eb00",
+      "path": "/id/ukpga/2017/10/schedule/6/paragraph/3/2",
+      "printed": "Sch. 6 para. 3(2)",
+      "reached": [
+        "3(1)Section 554C (relevant steps: payment of sum, transfer of asset etc.) is amended as follows.U.K.",
+        "(2)In subsection (1), after paragraph (a) insert—"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2017/10/schedule/6/paragraph/3/2",
+      "response": 200,
+      "result": "same",
+      "subject": "S. 554C(1)(aa)(ab)",
+      "text": "S. 554C(1)(aa)(ab) inserted (with effect in accordance with Sch. 6 para. 13 of the amending Act) by Finance Act 2017 (c. 10), Sch. 6 para. 3(2)",
+      "title": "Income Tax (Earnings and Pensions) Act 2003"
+    },
+    {
+      "act": "ukpga/2003/1",
+      "enacted": {
+        "anchor": "schedule-6-paragraph-3-3",
+        "instruction": [
+          "3(1)Section 554C (relevant steps: payment of sum, transfer of asset etc.) is amended as follows.",
+          "(3)After subsection (3) insert—"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2017/10/schedule/6/paragraph/3/enacted#schedule-6-paragraph-3-3"
+      },
+      "encoded": "Sch. 6 para. 3(2)",
+      "final": "https://www.legislation.gov.uk/ukpga/2017/10/schedule/6/paragraph/3#schedule-6-paragraph-3-2",
+      "host": "https://www.legislation.gov.uk/ukpga/2003/1/section/554C/2025-01-01#commentary-key-026666db320c2fe9ddbe4fe44f884cf3",
+      "mark": "F3",
+      "mode": "fragment",
+      "note": "key-026666db320c2fe9ddbe4fe44f884cf3",
+      "path": "/id/ukpga/2017/10/schedule/6/paragraph/3/2",
+      "printed": "Sch. 6 para. 3(3)",
+      "reached": [
+        "3(1)Section 554C (relevant steps: payment of sum, transfer of asset etc.) is amended as follows.U.K.",
+        "(2)In subsection (1), after paragraph (a) insert—"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2017/10/schedule/6/paragraph/3/2",
+      "response": 200,
+      "result": "other",
+      "subject": "S. 554C(3A)-(3C)",
+      "text": "S. 554C(3A)-(3C) inserted (with effect in accordance with Sch. 6 para. 13 of the amending Act) by Finance Act 2017 (c. 10), Sch. 6 para. 3(3)",
+      "title": "Income Tax (Earnings and Pensions) Act 2003"
+    },
+    {
+      "act": "ukpga/2007/3",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-17",
+        "instruction": [
+          "17In section 209 (disposal of shares), after subsection (5) insert—"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2012/14/schedule/7/paragraph/17/enacted"
+      },
+      "encoded": "Sch. 7 para. 9",
+      "final": "https://www.legislation.gov.uk/ukpga/2012/14/schedule/7/paragraph/9",
+      "host": "https://www.legislation.gov.uk/ukpga/2007/3/section/209/2025-01-01#commentary-M_F_11d2a343-c224-4218-aca9-c59134a3c497",
+      "mark": "F4",
+      "mode": "whole",
+      "note": "M_F_11d2a343-c224-4218-aca9-c59134a3c497",
+      "path": "/id/ukpga/2012/14/schedule/7/paragraph/9",
+      "printed": "Sch. 7 para. 17",
+      "reached": [
+        "9U.K.After section 178 insert—"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2012/14/schedule/7/paragraph/9",
+      "response": 200,
+      "result": "other",
+      "subject": "S. 209(6)",
+      "text": "S. 209(6) inserted (with effect in accordance with Sch. 7 para. 22 of the amending Act) by Finance Act 2012 (c. 14), Sch. 7 para. 17",
+      "title": "Income Tax Act 2007"
+    },
+    {
+      "act": "ukpga/2007/3",
+      "enacted": {
+        "anchor": "schedule-7-paragraph-9",
+        "instruction": [
+          "9After section 178 insert—"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2012/14/schedule/7/paragraph/9/enacted"
+      },
+      "encoded": "Sch. 7 para. 9",
+      "final": "https://www.legislation.gov.uk/ukpga/2012/14/schedule/7/paragraph/9",
+      "host": "https://www.legislation.gov.uk/ukpga/2007/3/section/178A/2025-01-01#commentary-key-f00d6e91085e0de697e0e4b94304ea1e",
+      "mark": "F1",
+      "mode": "whole",
+      "note": "key-f00d6e91085e0de697e0e4b94304ea1e",
+      "path": "/id/ukpga/2012/14/schedule/7/paragraph/9",
+      "printed": "Sch. 7 para. 9",
+      "reached": [
+        "9U.K.After section 178 insert—"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2012/14/schedule/7/paragraph/9",
+      "response": 200,
+      "result": "same",
+      "subject": "S. 178A",
+      "text": "S. 178A inserted (17.7.2012) (with effect in accordance with Sch. 7 para. 22 of the amending Act) by Finance Act 2012 (c. 14), Sch. 7 para. 9",
+      "title": "Income Tax Act 2007"
+    },
+    {
+      "act": "ukpga/2007/3",
+      "enacted": {
+        "anchor": "schedule-6-paragraph-12-a",
+        "instruction": [
+          "12In section 297A (the number of employees requirement)—",
+          "(a)in subsections (1) and (2) for “250” substitute “the permitted limit”, and"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2015/33/schedule/6/paragraph/12/enacted#schedule-6-paragraph-12-a"
+      },
+      "encoded": "Sch. 6 para. 12(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2015/33/schedule/6/paragraph/12#schedule-6-paragraph-12-a",
+      "host": "https://www.legislation.gov.uk/ukpga/2007/3/section/297A/2025-01-01#commentary-key-6af30cecea7cfe6326ebee376d811860",
+      "mark": "F2",
+      "mode": "fragment",
+      "note": "key-6af30cecea7cfe6326ebee376d811860",
+      "path": "/id/ukpga/2015/33/schedule/6/paragraph/12/a",
+      "printed": "Sch. 6 para. 12(a)",
+      "reached": [
+        "12U.K.In section 297A (the number of employees requirement)—",
+        "(a)in subsections (1) and (2) for “250” substitute “ the permitted limit ”, and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2015/33/schedule/6/paragraph/12/a",
+      "response": 200,
+      "result": "same",
+      "subject": "s. 297A(1)",
+      "text": "Words in s. 297A(1) substituted (with effect in accordance with Sch. 6 para. 23(3) of the amending Act) by Finance (No. 2) Act 2015 (c. 33), Sch. 6 para. 12(a)",
+      "title": "Income Tax Act 2007"
+    },
+    {
+      "act": "ukpga/2007/3",
+      "enacted": {
+        "anchor": "schedule-6-paragraph-12-a",
+        "instruction": [
+          "12In section 297A (the number of employees requirement)—",
+          "(a)in subsections (1) and (2) for “250” substitute “the permitted limit”, and"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2015/33/schedule/6/paragraph/12/enacted#schedule-6-paragraph-12-a"
+      },
+      "encoded": "Sch. 6 para. 12(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2015/33/schedule/6/paragraph/12#schedule-6-paragraph-12-a",
+      "host": "https://www.legislation.gov.uk/ukpga/2007/3/section/297A/2025-01-01#commentary-key-a940ef25f0b4f76a196a00d3168373aa",
+      "mark": "F3",
+      "mode": "fragment",
+      "note": "key-a940ef25f0b4f76a196a00d3168373aa",
+      "path": "/id/ukpga/2015/33/schedule/6/paragraph/12/a",
+      "printed": "Sch. 6 para. 12(a)",
+      "reached": [
+        "12U.K.In section 297A (the number of employees requirement)—",
+        "(a)in subsections (1) and (2) for “250” substitute “ the permitted limit ”, and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2015/33/schedule/6/paragraph/12/a",
+      "response": 200,
+      "result": "same",
+      "subject": "s. 297A(2)",
+      "text": "Words in s. 297A(2) substituted (with effect in accordance with Sch. 6 para. 23(3) of the amending Act) by Finance (No. 2) Act 2015 (c. 33), Sch. 6 para. 12(a)",
+      "title": "Income Tax Act 2007"
+    },
+    {
+      "act": "ukpga/2007/3",
+      "enacted": {
+        "anchor": "schedule-6-paragraph-12-b",
+        "instruction": [
+          "12In section 297A (the number of employees requirement)—",
+          "(b)after subsection (3) insert—"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2015/33/schedule/6/paragraph/12/enacted#schedule-6-paragraph-12-b"
+      },
+      "encoded": "Sch. 6 para. 12(a)",
+      "final": "https://www.legislation.gov.uk/ukpga/2015/33/schedule/6/paragraph/12#schedule-6-paragraph-12-a",
+      "host": "https://www.legislation.gov.uk/ukpga/2007/3/section/297A/2025-01-01#commentary-key-0b2dc0b66d457d014b3b43ff155f58e9",
+      "mark": "F4",
+      "mode": "fragment",
+      "note": "key-0b2dc0b66d457d014b3b43ff155f58e9",
+      "path": "/id/ukpga/2015/33/schedule/6/paragraph/12/a",
+      "printed": "Sch. 6 para. 12(b)",
+      "reached": [
+        "12U.K.In section 297A (the number of employees requirement)—",
+        "(a)in subsections (1) and (2) for “250” substitute “ the permitted limit ”, and"
+      ],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2015/33/schedule/6/paragraph/12/a",
+      "response": 200,
+      "result": "other",
+      "subject": "S. 297A(3A)(3B)",
+      "text": "S. 297A(3A)(3B) inserted (with effect in accordance with Sch. 6 para. 23(3) of the amending Act) by Finance (No. 2) Act 2015 (c. 33), Sch. 6 para. 12(b)",
+      "title": "Income Tax Act 2007"
+    },
+    {
+      "act": "ukpga/2007/3",
+      "enacted": {
+        "anchor": "schedule-8-paragraph-17-1",
+        "instruction": [
+          "17(1)In section 834 (residence of personal representatives), at the end insert—",
+          "17(1)In section 834 (residence of personal representatives), at the end insert—"
+        ],
+        "url": "https://www.legislation.gov.uk/ukpga/2017/32/schedule/8/paragraph/17/enacted#schedule-8-paragraph-17-1"
+      },
+      "encoded": "Sch. 8 para. 17(5)",
+      "final": "https://www.legislation.gov.uk/ukpga/2017/32/schedule/8/paragraph/17/5",
+      "host": "https://www.legislation.gov.uk/ukpga/2007/3/section/834/2025-01-01#commentary-key-847252bf8aa83e00f143967bce7f19bd",
+      "mark": "F2",
+      "mode": "missing",
+      "note": "key-847252bf8aa83e00f143967bce7f19bd",
+      "path": "/id/ukpga/2017/32/schedule/8/paragraph/17/5",
+      "printed": "Sch. 8 para. 17(1)",
+      "reached": [],
+      "requested": "https://www.legislation.gov.uk/id/ukpga/2017/32/schedule/8/paragraph/17/5",
+      "response": 404,
+      "result": "missing",
+      "subject": "S. 834(5)",
+      "text": "S. 834(5) inserted (with effect in accordance with Sch. 8 para. 17(2) of the amending Act) by Finance (No. 2) Act 2017 (c. 32), Sch. 8 para. 17(1)",
+      "title": "Income Tax Act 2007"
+    }
+  ]
+}

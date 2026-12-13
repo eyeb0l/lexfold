@@ -1,0 +1,246 @@
+{
+  "studies": [
+    {
+      "draft": "DR-SENT-01",
+      "question": "Can the date of conviction answer both questions?",
+      "finding": "The two readings preserve the same earlier law in the model. A second decision about the surcharge table can depend on the earliest offence in the group, even when the convictions are on the same day.",
+      "limits": "The comparison starts with the right conviction for each offence. It does not establish that the Code applies, that a particular disposal is available or that any sum is payable. The table example uses adults, ordinary conditional discharges and offences from 28 June 2019 to 1 January 2025.",
+      "claims": [
+        {
+          "name": "Lexfold.Entry.restatement",
+          "statement": "The two readings agree for every input, including a later direction to treat a person as just convicted."
+        },
+        {
+          "name": "Lexfold.Entry.original_controls",
+          "statement": "With a valid known conviction and a hearing on or after commencement, the saving applies exactly when the original conviction predates commencement."
+        },
+        {
+          "name": "Lexfold.Entry.unknown_date",
+          "statement": "A missing original date stays unknown even if there is a direction to treat the person as just convicted."
+        },
+        {
+          "name": "Lexfold.Entry.no_single_answer",
+          "statement": "At one hearing, convictions on opposite sides of commencement cannot share a single result."
+        },
+        {
+          "name": "Lexfold.Charge.any_early",
+          "statement": "The single and multiple offence savings cover precisely those groups whose earliest offence comes before the change."
+        },
+        {
+          "name": "Lexfold.Charge.earliest_controls",
+          "statement": "For these three schedules, the nested savings select the version in force at the earliest offence."
+        },
+        {
+          "name": "Lexfold.Charge.monotone",
+          "statement": "Moving the offence later cannot select an older version of the schedule."
+        },
+        {
+          "name": "Lexfold.Charge.add_count",
+          "statement": "Adding another offence selects the earlier of its version and the group’s original version."
+        },
+        {
+          "name": "Lexfold.Charge.interval_exact",
+          "statement": "A closed range of possible earliest dates gives one answer exactly when both endpoints select the same schedule."
+        },
+        {
+          "name": "Lexfold.Charge.same_conviction",
+          "statement": "The 13 and 14 April examples have the same answer under section 2 and different tables alone. In either order together they select the earlier table."
+        }
+      ],
+      "examples": [
+        {
+          "label": "The day before",
+          "facts": "Conviction on 30 November 2020. The court deals with the sentence on 2 December and must treat the person as just convicted.",
+          "result": "The earlier law continues.",
+          "reason": "Both readings preserve the original conviction for this purpose. The date of the later proceeding cannot displace it."
+        },
+        {
+          "label": "On the boundary",
+          "facts": "Conviction on 1 December 2020. The court deals with the offence on 2 December.",
+          "result": "Section 2 does not exclude the Code.",
+          "reason": "The conviction has to be before 1 December for the exclusion to apply. Other safeguards still need checking."
+        },
+        {
+          "label": "A missing record",
+          "facts": "The record of the hearing says to treat the person as just convicted. It does not give the original date.",
+          "result": "Look for the original conviction.",
+          "reason": "The direction cannot establish which side of 1 December the original date falls on. This is a rule for handling incomplete data."
+        },
+        {
+          "label": "Same court, different days",
+          "facts": "Both convictions fall on 1 December 2020. The two offence dates are 13 and 14 April 2020. The court deals with them together on 2 December.",
+          "result": "The 2019 table supplies the £21 entry.",
+          "reason": "The earlier offence preserves the old schedule. Taking the 14 April offence alone would lead to the £22 entry. These are table entries before any further adjustments."
+        },
+        {
+          "label": "A range that crosses a change",
+          "facts": "At the baseline hearing, the earliest offence can be dated only to 15 or 16 June 2022.",
+          "result": "Two possible tables remain.",
+          "reason": "The earlier endpoint selects £22 and the later one £26. A range of 16 to 17 June, by contrast, selects one table."
+        }
+      ]
+    }
+  ],
+  "baseline": "2025-01-01",
+  "lean": "4.36.0",
+  "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda_bin",
+    "con-leche",
+    "con-ron"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sources": {
+    "draft_sha256": "682fe8ae2c0980244d77d69918936c3f4cc09df3d261328d175492da82440dee",
+    "selected_provisions": {
+      "ukpga/2020/17/section/2/2025-01-01": {
+        "section-2-1": "81daf79355c898030d16ec6e8ea1fc9c9155bb4786c95869a4f3ab6e17dbbfac",
+        "section-2-2-a": "18c9ac0bda619b03128a5f76c53654a568224a5d32f55a1d9c40fd40dec5565d",
+        "section-2-2-b": "9823c60523b13ee097c02ac8e603f24530c008219856ab09f5c9a8531d745af7",
+        "section-2-3": "7631d8acb1023db72a523eb3f035ebac74e0b6c0ffd4af6f89468ff79e87ea66"
+      },
+      "ukpga/2020/9/section/1/2025-01-01": {
+        "section-1-2": "ee1c4d662cc109f8256e086af71bf0cf23e0f256951629b46ad9f1289560a5d8",
+        "section-1-3": "d4f7987fe31ae3e60ea051ae9e0b9fb6b38cbdfbd28722a8080b9adcd613fc6e",
+        "section-1-5-b": "5f7a1c2e6f7eb4f625496f1fdee4099f1e1f788d9dae386bc786c591b5c9abdd"
+      },
+      "ukpga/2020/9/schedule/1/2025-01-01": {
+        "schedule-1-paragraph-6": "f857e758145b80aa928628803e42202de897adb6a7118c217b4d00cf47320fba"
+      },
+      "ukpga/2020/17/2025-01-01": {
+        "schedule-24-paragraph-406-b": "ff85f70c627eb05d1628ba89187d1449cd46da5a472440029f7f2c24e6447842",
+        "schedule-24-paragraph-407-3-a": "f2a7a0992d19333863c05d063f42455bfcfef31283a0a25853661096748eced5",
+        "schedule-24-paragraph-447": "7bad2fd39577aa910a7cb57e66e7ea23521efdfcba73dd1219053f313040e74e"
+      },
+      "ukpga/2020/17/section/416/2025-01-01": {
+        "section-416-1": "79a120655bb716798baad41d9b8e51a74415243cc550744f1cc4251832b38459"
+      },
+      "ukpga/2020/17/section/42/2025-01-01": {
+        "section-42-3": "08b69fb2638fb2c16fd2d65545b16300a343b762628698cb13e58e993729bc20"
+      },
+      "ukpga/2020/17/section/43/2025-01-01": {
+        "section-43-1": "9eb9dd986852ca1cce204a9148c748d1c690e346d66768dd73579f8918ebece8"
+      },
+      "ukpga/2020/9/section/5/2025-01-01": {
+        "section-5-3": "be7a04d22966758722765b156bb77620151fe0763616fa10cd36c178ab689af5"
+      },
+      "uksi/2020/1236/made": {
+        "regulation-2": "6949b5c8516b1146849d618f1e1abe6426e87787d9bdd8bf90db06ea13da7e0e",
+        "regulation-4-1": "b6d0a1a3752cace92164b1aa25ce52a8f01fb6c17ba62b45cac460f2c7bd0aba"
+      },
+      "uksi/2020/1081/made": {
+        "regulation-2": "5e74ea87d9c1d66649c7712ac823d1aad511a2cd2d05044c6f67bd1a7c040365"
+      },
+      "uksi/2012/1696/made": {
+        "article-4-1": "54ddafffbfde618bd61079f5d2be56a4664c33d417e80a5510e1cc12af35faa2"
+      },
+      "uksi/2012/1696/2025-01-01": {
+        "article-4-1": "9d7cc87d8585bfc1b8b06efa178e2dd169d620c5562a524fc3fae82eea242f88",
+        "article-4-2-a": "0df222cd29b87ccbcca06c21eb08f259104f8192d8eb802afebc77a760fdc266"
+      },
+      "uksi/2019/985/made": {
+        "article-2-a": "bf5876833ef2b13c4c27d6fea45e075572aa23e725157175681ccc4421f88d20",
+        "article-1": "40388292305dfb4655888f642e672f17300eb191e998b3b1b163a5783f893e56",
+        "article-2": "5f175e50cca5197742a1f8cd9f96a90d677a980189abc6669f6f5d244e944bae",
+        "article-3-a": "1605619f395a4499c0d2bf48f74506489456c964694aa770fcca42c5fd193b46",
+        "article-3-b": "72bad66bd548ae06976bc37957994ba1f01afe1329b2c8354e4ee0c092ee769d"
+      },
+      "uksi/2020/310/made": {
+        "article-1": "717ea19bdaa8e0241e799a14aba1199357ba42437e6a8d04c320cd48edf60932",
+        "article-2": "e428321fede414fcc9be2e7a1f92707726cc3bbd62432255ce22d5e7bde08cdd",
+        "article-3-a": "1605619f395a4499c0d2bf48f74506489456c964694aa770fcca42c5fd193b46",
+        "article-3-b": "72bad66bd548ae06976bc37957994ba1f01afe1329b2c8354e4ee0c092ee769d"
+      },
+      "uksi/2022/584/made": {
+        "regulation-1": "2066f53aa9a9fa20af76af104fd74091941bc12b2921a529d5f30f299cc1dfae",
+        "regulation-2": "94f0043e60c3dcfff249926dc3d46cab0e6c1d56776a93ff78926779d7164857",
+        "regulation-3-a": "8304797bd798bb6103da04641d8c18db2867dfcfe5be1216d17dec3af58e10d2",
+        "regulation-3-b": "dc5350f8260da44f6d3e4ed30d10aa0bdf95cd99deec15c9f67bcec4a45a760c"
+      }
+    },
+    "schedules": [
+      {
+        "key": "uksi/2019/985/made",
+        "start": "2019-06-28",
+        "disposal": "An order under section 12(1)(b) of the Powers of Criminal Courts (Sentencing) Act 2000 (conditional discharge)",
+        "pounds": 21
+      },
+      {
+        "key": "uksi/2020/310/made",
+        "start": "2020-04-14",
+        "disposal": "An order under section 12(1)(b) of the Powers of Criminal Courts (Sentencing) Act 2000 (conditional discharge)",
+        "pounds": 22
+      },
+      {
+        "key": "uksi/2022/584/made",
+        "start": "2022-06-16",
+        "disposal": "An order for conditional discharge as defined in section 80 of the Sentencing Act 2020.",
+        "pounds": 26
+      }
+    ]
+  },
+  "comparisons": {
+    "entries": 128,
+    "groups": 584,
+    "intervals": 36,
+    "stable": 15,
+    "sha256": "560acdf23a08cdca32bb0e5c8b5f97aca6944055949424a1d3f69ca5b57cf84f"
+  },
+  "counterexamples": [
+    {
+      "change": "Save the day the Code began",
+      "correct": "Entry.draft 20201202 (some 20201201) .offence = .notExcluded"
+    },
+    {
+      "change": "Allow a deemed date to displace the original",
+      "correct": "Entry.source 20201202 (some 20201130) .offence true = .preserved .offence"
+    },
+    {
+      "change": "Drop later dealings about a sentence",
+      "correct": "Entry.source 20210101 (some 20201130) .sentence false = .preserved .sentence"
+    },
+    {
+      "change": "Assume a missing conviction is recent",
+      "correct": "Entry.draft 20210101 none .offence = .missing"
+    },
+    {
+      "change": "Require every offence to predate a change",
+      "correct": "Charge.reading 20220616 [20220615] = 1"
+    },
+    {
+      "change": "Read only the first offence in the file",
+      "correct": "Charge.reading 20220616 [20200413] = 0"
+    },
+    {
+      "change": "Treat the first day of a new rate as saved",
+      "correct": "Charge.reading 20200414 [] = 1"
+    },
+    {
+      "change": "Omit the April exception",
+      "correct": "Charge.reading 20200413 [] = 0"
+    },
+    {
+      "change": "Always use the last schedule",
+      "correct": "Charge.reading 20220615 [] = 1"
+    }
+  ],
+  "weakened": "Only known conviction dates",
+  "sha256": {
+    "capture.py": "bf386c1d5a271f67b46f32f095318f961e322ddaab9a3ac1ddbdea106e16a394",
+    "records.py": "e6f3a5b75ee77139ad9574488fdca14fc4d59cfaf35c4876d3768399ec0f5c40",
+    "replay.py": "d44f4a413aa6f12a23a584876cd44cc120e3378f5ab5b16997bfaf66444a12c2",
+    "verify.py": "c638b19e9f241b914c0982438c545149875237c3cc887ee1ff37254bd8fa298a",
+    "Entries.lean": "b7cdc16ad34db6debace96583354a909bf2efc29370e535060e7336b2451b18e",
+    "Statements.lean": "f14d25693794d40b78c27a549deccc5cbd8fa34739f9fdcac39c26fd491765ef",
+    "Compare.lean": "3744084c1b22cd60dffb22ad1ae27bec1f77ac03b259f3b6e9e67d11f209b17f",
+    "study.json": "7a0fa36ab572eb6c5ef49a285a1c0790d5fb352c402e262f6e84a744ab2e64ae",
+    "evidence/manifest.json": "c22e2a5f64c1419ba084d34be8bcbf98a241a24b52af737400a15defa5ccddf3"
+  }
+}

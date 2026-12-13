@@ -1,0 +1,44 @@
+{
+  "at-large.xml": {
+    "file": "at-large.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:10:09+00:00",
+    "sha256": "11032e65c1effa5ceccc642d1235883c62484dfa9ad8fd4494be4c6e1e6ecfb2",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6and1Eliz2/15-16/52/section/49/2022-06-27/data.xml"
+  },
+  "chapter.xml": {
+    "file": "chapter.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:12:12+00:00",
+    "sha256": "b664101485ee172f48489b21c8f89dedf900b1973bd3750e5b49fa787e31bd5c",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/44/part/12/chapter/6/2022-06-27/data.xml"
+  },
+  "custody.xml": {
+    "file": "custody.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:12:00+00:00",
+    "sha256": "51bce6bc22d85b4b5c6f61449cfcddc0fbcff09616dbb67ceec9adbb12368197",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6and1Eliz2/15-16/52/section/13/2022-06-27/data.xml"
+  },
+  "deportation.xml": {
+    "file": "deportation.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:14:20+00:00",
+    "sha256": "824c3437754b28aa20bd192fe7c6b597bfc0709e5e6eef0db828f87a14e00aba",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/3/paragraph/2/2022-06-27/data.xml"
+  },
+  "entry.xml": {
+    "file": "entry.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:12:06+00:00",
+    "sha256": "1c2728109c213f253da62d0350dfa5a39a1e97614f8069eaf06f21f610136783",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/11/2022-06-27/data.xml"
+  },
+  "immigration.xml": {
+    "file": "immigration.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:14:14+00:00",
+    "sha256": "34c68ca9d5b614ecdfa92388ed34f95d2a6d1bea2dea29502f75e8e522e4c6c7",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/schedule/2/paragraph/18/2022-06-27/data.xml"
+  }
+}

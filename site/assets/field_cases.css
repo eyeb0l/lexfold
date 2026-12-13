@@ -1,0 +1,51 @@
+.field-cases {
+  margin:2.25rem 0 2.5rem;
+  border-block:2px solid var(--green);
+  padding:1.35rem 0 .35rem;
+  font:435 1rem/1.5 var(--body);
+  color:var(--text);
+  font-variant-numeric:tabular-nums;
+  container-type:inline-size;
+}
+.field-cases figcaption { color:var(--ink); font:565 clamp(1.6rem,3vw,2rem)/1.2 var(--serif); margin:0 0 .85rem; }
+.field-cases table { border-collapse:separate; border-spacing:.25rem; table-layout:fixed; width:100%; margin:1.15rem 0 .6rem; }
+.field-cases caption { font:550 1.2rem/1.35 var(--serif); text-align:left; padding-bottom:.4rem; }
+.field-cases :is(th,td) { background:transparent; padding:.6rem .25rem; border:0; text-align:center; vertical-align:middle; font-size:1rem; }
+.field-cases th { color:var(--muted); font-weight:535; }
+.field-cases th[scope=colgroup] { border-bottom:1px solid var(--line); padding-block:.22rem; }
+.field-cases tr th:first-child:not(thead tr+tr th) { text-align:left; }
+.field-cases td { font-size:.9rem; background:var(--sage); color:var(--green); border:1px solid transparent; }
+.field-cases strong { display:block; font-weight:560; }
+.field-cases td strong { font-size:1.13rem; }
+.field-cases td.untried { border:1px dashed var(--rule); background:var(--paper); color:var(--ruby); }
+.field-cases td.inferred { border:1px solid var(--rule); background:var(--white); color:var(--muted); }
+.field-cases .field-count { margin:1rem 0 1.35rem; font-weight:550; color:var(--green); }
+.field-cases fieldset { padding:0; margin:0; min-width:0; border:none; }
+.field-cases legend { font:555 1.3rem/1.35 var(--serif); padding:0; }
+.field-cases legend+p { margin:.35rem 0 .85rem; }
+.case-controls,.field-cases fieldset div { display:grid; gap:.5rem; }
+.field-cases fieldset div { grid-template-columns:repeat(2,minmax(0,1fr)); font-size:.9rem; }
+.field-cases fieldset strong { margin-bottom:.12rem; color:var(--ink); font-size:1rem; }
+.field-cases label {
+  display:flex; gap:.7rem; padding:.66rem .8rem; align-items:center;
+  border:1px solid var(--control); border-radius:.2rem; cursor:pointer;
+}
+.field-cases label:has(input:checked),.field-cases label:hover { background:var(--sage); }
+.field-cases input { width:1.2rem; height:1.2rem; min-height:0; flex:none; margin:0; accent-color:var(--green); }
+.field-cases button { min-height:2.8rem; padding:.25rem 0; color:var(--green); text-decoration:underline; text-underline-offset:.22rem; }
+.field-cases button:hover { color:var(--ruby); }
+.field-cases .field-limit { font-size:.94rem; color:var(--muted); margin-top:.65rem; }
+@container (max-width:33rem) {
+  .field-cases fieldset div { grid-template-columns:1fr; }
+  .field-cases table { border-spacing:.13rem; }
+  .field-cases :is(th,td) { font-size:.88rem; padding:.5rem .04rem; }
+  .field-cases td strong { font-size:1rem; }
+}
+@container (max-width:19.8rem) {
+  .field-cases :is(th,td) { font-size:.8rem; }
+}
+@media print {
+  .field-cases button { display:none; }
+  .field-cases table,.field-cases fieldset { break-inside:avoid; }
+  .field-cases td { border-color:var(--rule); }
+}

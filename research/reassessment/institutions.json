@@ -1,0 +1,222 @@
+{
+  "LX-IMM-01": {
+    "action": "retain",
+    "title": "Two changes on the same day need different answers",
+    "evidence": "Someone in the UK applies for settlement on the Private Life route on 28 July 2025. Assume a valid application still awaiting a decision on 29 July. Two sets of changes to that route take effect that morning. Only the list containing APP PL5, which rewrites PL 15.1 on continuous residence, expressly protects earlier applications for permission to stay.\n\nWould that cover this application? We think so. Paragraph 6.2 includes leave to remain in the definition and settlement can mean indefinite leave to remain. APP PL5 itself changes a settlement rule. There is room to question that reading. The definitions yield to a contrary intention, and PL 18 distinguishes settlement from a shorter permission to stay.\n\nOn our reading the old PL 15.1 survives for this case. The same saving does not cover APP PL1 to APP PL4, which include the changes to PL 14. Odelola illustrates why the context of a change matters to someone already waiting. One date beside the appendix cannot capture the distinction.",
+    "consequence": "Test each amending instruction separately. Let the reader see where a choice of text depends on interpretation. Sometimes even the day of the change needs a second source. Both changes in CP 1373 depended on a treaty entering into force. The treaty record supplies 6 August 2025. Selecting a version cannot decide whether the settlement requirements are met.",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-836-24-june-2025/statement-of-changes-to-the-immigration-rules-hc-836-24-june-2025-accessible#implementation",
+        "title": "Statement of changes to the Immigration Rules: HC 836, 24 June 2025 (accessible)",
+        "pin": "Implementation, last two groups and Changes to Appendix Private Life, APP PL1–5",
+        "supports": "The groups take effect on the same date. Only the last group carries this saving. APP PL5 changes the continuous residence provisions."
+      },
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/6a63207ce2d191f0bc8b6e4c/Immigration_Rules_-_Archive_22-07-25.pdf#page=25",
+        "title": "Home Office, Immigration Rules in the week ending 28 July 2025",
+        "pin": "Paragraph 6.2(b) and definitions, pp 8, 25 and 32. Private Life, PL 11.3, PL 14 to 15 and PL 18, pp 1352–55",
+        "supports": "The general definitions admit the wider meaning. PL 18 deals separately with settlement and a possible grant of limited permission."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/immigration-rules-archive-22-july-2025-to-28-july-2025",
+        "title": "Home Office, Immigration Rules archive, 22 to 28 July 2025",
+        "pin": "Archive dates, documents and update history",
+        "supports": "This is the archived edition. The July 2026 correction notice concerns the Graduate route, GR 9.3 and GR 9.4."
+      },
+      {
+        "url": "https://publications.parliament.uk/pa/ld200809/ldjudgmt/jd090520/odelol.pdf#page=4",
+        "title": "Odelola v Secretary of State for the Home Department [2009] UKHL 25",
+        "pin": "Lord Hoffmann, paragraphs 3–8",
+        "supports": "The language and context matter. In that case a change applied to an undecided application."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-cp-1373-5-august-2025/statement-of-changes-to-the-immigration-rules-cp-1373-5-august-2025-accessible#implementation",
+        "title": "Statement of changes to the Immigration Rules: CP 1373, 5 August 2025 (accessible)",
+        "pin": "Implementation, paragraphs 9.1 and APP UEATS1",
+        "supports": "Both depend on the treaty entering into force."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/ukfrance-agreement-on-the-prevention-of-dangerous-journeys-cs-france-no22025",
+        "title": "Foreign, Commonwealth & Development Office, UK–France agreement on the prevention of dangerous journeys",
+        "pin": "Details, entry into force and republication as Treaty Series 39",
+        "supports": "The agreement entered into force on 6 August 2025."
+      }
+    ],
+    "related": [
+      "immigration",
+      "omissions",
+      "implementation",
+      "references"
+    ]
+  },
+  "LX-CRIM-01": {
+    "action": "narrow",
+    "title": "When ‘none’ should have been ‘any’",
+    "evidence": "For an adult aged at least 21 at conviction in England and Wales, the new presumption in section 277A has a conviction threshold of 22 March 2026. It also needs an available suspended sentence order, a term of at most twelve months and no statutory exclusion. Exceptional circumstances can then justify departing from it.\n\nOn 10 July 2026 the Sentencing Council corrected “none” to “any” in guidance on when to consider discretionary suspension. On 6 August it changed the list itself. Following Morgan, it separated exceptional circumstances from the statutory exclusions. The revised wording directs the court towards immediate custody after the qualifying finding of exceptional circumstances, without another pass through the table.\n\nIn Wilson, the offence took place on 29 December 2023. The conviction came after 22 March 2026, so the judge considered the new presumption. On 14 July the judge found no exclusion under subsection (3), found exceptional circumstances under subsection (2), considered discretion and ordered 18 weeks’ immediate custody. Paragraph 39 refers to discretion under section 278. For this cohort a special custodial sentence under that section actually prevents suspension. Query the reference. The discrepancy alone tells us neither what influenced the judge nor whether the sentence would differ.",
+    "consequence": "Keep a row per offence. Add one for the hearing, since another offence dealt with at the same time can affect availability. Record whether the order was available, the presumption applied, any exception was engaged and the court exercised discretion. A sentence length and conviction date alone cannot test these branches.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2026/2/section/1/enacted",
+        "title": "Sentencing Act 2026, suspension of short terms",
+        "pin": "Section 1, insertion of section 277A",
+        "supports": "Conviction date, age, term, availability and the exceptional circumstances test."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2026/2/section/49/enacted",
+        "title": "Sentencing Act 2026, commencement",
+        "pin": "Section 49(4)",
+        "supports": "Sections 1 and 2 commence at the end of the two-month period beginning with passage."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/277A/2026-03-22",
+        "title": "Sentencing Code, presumption of suspension",
+        "pin": "Section 277A(1)–(3), 22 March 2026",
+        "supports": "The date is a threshold for the new presumption. Subsection (3) excludes cases separately from subsection (2)."
+      },
+      {
+        "url": "https://sentencingcouncil.org.uk/updates/correction-to-imposition-of-community-and-custodial-sentences-guideline/",
+        "title": "Sentencing Council, Correction to Imposition of community and custodial sentences guideline",
+        "pin": "10 July 2026, corrected final paragraph under question 3 · © Crown copyright",
+        "supports": "The Council dates the edit to 20 May and identifies the altered quantifier in guidance for convictions on or after 22 March."
+      },
+      {
+        "url": "https://www.judiciary.uk/wp-content/uploads/2026/07/14-July-2026-Faris-WILLSON-Sentencing-Remarks-46XY1078424.pdf#page=6",
+        "title": "R v Faris Wilson, sentencing remarks",
+        "pin": "14 July 2026, paragraphs 1–4, 8, 36–40 and 42",
+        "supports": "The offence preceded the change. The conviction followed it. The judge separates exclusions, exceptional circumstances and discretion. Paragraph 39 names section 278."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/277/2026-07-14",
+        "title": "Sentencing Code, availability of a suspended order",
+        "pin": "Section 277(2)–(3B), especially (2A)(b) and (3A)",
+        "supports": "For the later cohort a section 278 sentence for this offence or a specified sentence for another offence on the occasion can exclude suspension."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/278/2026-07-14",
+        "title": "Sentencing Code, special custodial sentence",
+        "pin": "Section 278, heading and subsection (1)",
+        "supports": "This provision concerns offenders of particular concern. It is not a general discretion to suspend."
+      },
+      {
+        "url": "https://sentencingcouncil.org.uk/updates/amendment-to-imposition-of-community-and-custodial-sentences-guideline-as-a-result-of-case-law/",
+        "title": "Sentencing Council, Amendment to Imposition of community and custodial sentences guideline as a result of case law",
+        "pin": "6 August 2026, explanation and amended wording · © Crown copyright",
+        "supports": "The Council explains the change following Morgan. Its summary uses “must” and its published replacement wording uses “should”."
+      },
+      {
+        "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1181",
+        "title": "Fiona Hodge and others v R [2026] EWCA Crim 1181",
+        "pin": "Paragraphs 28–30",
+        "supports": "The Court of Appeal quotes Morgan on the table and reproduces the subsequent guideline."
+      }
+    ],
+    "related": [
+      "suspension",
+      "convictions",
+      "proofs"
+    ]
+  },
+  "LX-MAINT-01": {
+    "action": "retain",
+    "title": "The farming system a search did not find",
+    "evidence": "The Law Commission told Parliament about a late eighteenth-century statute about inclosure that looked obsolete. Its team found no use for the Act in legal or historical sources. During consultation a solicitor identified its importance to a traditional farming system on the Isle of Axholme and in parts of Nottinghamshire.\n\nThere is a limit to the example. Paragraph 10 of the Commission’s evidence gives the place, century, subject and professional role of the respondent. It gives no chapter number or text of the submission. It supports the need to test a negative search. It cannot by itself identify which provisions still matter today.\n\nThere is also a risk that survives even a complete search for past users. Parliamentary Counsel advises against generally repealing an amending provision while its amendment still has work to do. A future application can turn on the continuing operation of the amendment.",
+    "consequence": "Publish a file for each proposition about a provision, including those dropped from the Bill. Record who was approached, the missing response or reference, any residual use and the reason for leaving the law alone. For a textual amendment include the receiving provision, every territorial version and the cases left under the previous wording. Apply that test first to REP-01.",
+    "sources": [
+      {
+        "url": "https://committees.parliament.uk/writtenevidence/45595/html",
+        "title": "Law Commission, evidence on the draft Deregulation Bill, DDB0205",
+        "pin": "16 September 2013, paragraphs 8–12, especially paragraph 10",
+        "supports": "An example of a use discovered by consultation after legal and historical research drew a blank."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/drafting-bills-for-parliament/2024-03-19-drafting-guidance#repeal-of-amendments",
+        "title": "Office of the Parliamentary Counsel drafting guidance",
+        "pin": "Paragraphs 6.1.6–6.1.10, Repeal of amendments",
+        "supports": "Westminster practice distinguishes complete supersession from an amendment that continues to operate and acknowledges a competing interpretation."
+      }
+    ],
+    "related": [
+      "repeal",
+      "REP-01",
+      "appeal"
+    ]
+  },
+  "LX-MAINT-02": {
+    "action": "narrow",
+    "title": "Does an old plan get fifteen extra years?",
+    "evidence": "Take a Welsh local development plan adopted on 3 January 2016. Does it cease to be the plan at the end of the period stated in it? Section 19(9) of the Planning (Wales) Act 2026 appears to say yes. A second Act switches off that subsection for plans adopted before 4 January 2016. A plan adopted one day later falls outside this saving.\n\nNow take an objection to a blight notice under ground 4. For land identified in the old plan, the usual period in section 326(5)(a) starts on the day the counter-notice is served. The saving replaces its end point. Count 15 years from the date of the counter-notice, which could differ from the day of service. A longer period specified in the notice needs a separate check. None of this extends the plan by 15 years.\n\nAfter the Senedd committee queried expiry, the Counsel General explained the clarification and the move of the blight provision from a later paragraph. Both can be traced in Welsh and English. This tests the enacted scheme ahead of full commencement. The Welsh Government expects the new framework in October 2027.",
+    "consequence": "Use the existing committee and drafting record. For each boundary affected by scrutiny, test a case in both languages. Here we need the adoption date, the date on the counter-notice, the day of service and the question being decided. Check the appointed days under both Acts before applying either rule.",
+    "sources": [
+      {
+        "url": "https://laiddocuments.senedd.wales/cr-ld17593-en.pdf#page=84",
+        "title": "Report on the Planning (Wales) Bill and the Planning (Consequential Provisions) (Wales) Bill",
+        "pin": "Recommendation 4 and preceding discussion of section 19(9) · © Senedd Commission Copyright 2025",
+        "supports": "Stakeholders raised uncertainty about expiry. The committee asked the Counsel General to consider clarification."
+      },
+      {
+        "url": "https://record.senedd.wales/Committee/15719",
+        "title": "Senedd, Legislation, Justice and Constitution Committee",
+        "pin": "19 January 2026, Counsel General on amendments 21 and 22",
+        "supports": "Amendments 21 and 22 address recommendation 4. The blight rule moved from a later paragraph."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/6/section/19/enacted",
+        "title": "Planning (Wales) Act 2026, local development plans",
+        "pin": "Section 19(5)–(6) and (9)",
+        "supports": "The period specified in a plan normally determines the end of its status under the new provision."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/7/schedule/5/paragraph/11/enacted",
+        "title": "Planning (Consequential Provisions) (Wales) Act 2026",
+        "pin": "Schedule 5, paragraph 11(1)–(2)",
+        "supports": "The adoption cut-off and the new end point measured from the date of the counter-notice."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/6/section/326/enacted",
+        "title": "Planning (Wales) Act 2026, objections to blight notices",
+        "pin": "Section 326(4)–(5), especially ground 4 and subsection (5)(b)",
+        "supports": "The period begins on service. Subsection (5)(b) provides for a longer period specified in the counter-notice."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/6/section/19/enacted/welsh",
+        "title": "Deddf Cynllunio (Cymru) 2026",
+        "pin": "Adran 19(5)–(6), (9)",
+        "supports": "The Welsh text ties the end of the plan to the period in subsection (5)."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/7/schedule/5/paragraph/11/enacted/welsh",
+        "title": "Deddf Cynllunio (Darpariaethau Canlyniadol) (Cymru) 2026",
+        "pin": "Atodlen 5, paragraff 11(1)–(2)",
+        "supports": "The Welsh text also gives 4 January 2016 and the 15-year period."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/6/section/326/enacted/welsh",
+        "title": "Deddf Cynllunio (Cymru) 2026, gwrth-hysbysiadau",
+        "pin": "Adran 326(4)–(5)",
+        "supports": "The Welsh text also starts the period with service and allows a longer stated period."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/6/enacted#section-409",
+        "title": "Planning (Wales) Act 2026",
+        "pin": "Section 409(1)–(3)",
+        "supports": "Sections 19 and 326 require an appointed day under the principal Act."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/7/enacted#section-5",
+        "title": "Planning (Consequential Provisions) (Wales) Act 2026, coming into force",
+        "pin": "Section 5(1)–(2)",
+        "supports": "Schedule 5 requires an appointed day."
+      },
+      {
+        "url": "https://www.gov.wales/consolidation-planning-law",
+        "title": "Welsh Government, consolidation of planning law",
+        "pin": "Implementation and commencement of the Acts",
+        "supports": "The published date is an expectation. The start of the new framework still depends on further instruments."
+      }
+    ],
+    "related": [
+      "welsh",
+      "changes"
+    ]
+  }
+}

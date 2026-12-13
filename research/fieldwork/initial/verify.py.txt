@@ -1,0 +1,158 @@
+"""Check the unused print packets against each other and the frozen statutory extracts."""
+
+from hashlib import sha256
+from itertools import pairwise, permutations
+from pathlib import Path
+from xml.etree import ElementTree
+import gzip
+import json
+import re
+
+HERE = Path(__file__).resolve().parent
+FILES = [f"{form}{number}" for form in "AB" for number in range(1, 7)]
+CODES = ["CFI", "ECFI", "F", "CFIR", "C", "CFI"]
+
+
+def require(value, message):
+    if not value:
+        raise ValueError(message)
+
+
+def amounts(text):
+    return [int(v.replace(",", "")) for v in re.findall(r"£([0-9,]*[0-9])", text)]
+
+
+def check_orders(protocol):
+    rows = re.findall(r"^\| (\d) \| ([1-6 ]+) \|$", protocol, re.M)
+    require([i for i, _ in rows] == list("123456"), "missing or reordered schedule row")
+    orders = [s.split() for _, s in rows]
+    for line in orders + list(zip(*orders, strict=True)):
+        require(sorted(line) == list("123456"), "unbalanced case positions")
+    neighbours = sorted(pair for row in orders for pair in pairwise(row))
+    require(neighbours == list(permutations("123456", 2)), "unbalanced neighbours")
+
+
+def check_law(sheet):
+    evidence = HERE.parent / "formal/evidence"
+    manifest = json.loads((evidence / "manifest.json").read_text(encoding="utf-8"))
+    # Check both the original provisions and their separate amending instruments.
+    anchors = {
+        "gate": {
+            "section-59A-1-c": "the amount of the excess (the relevant amount) is not less than",
+            "section-59A-1-d": "is not less than such proportion",
+            "section-59A-2": "50 per cent. of the relevant amount",
+            "section-59A-4": "50 per cent. of the stated amount",
+        },
+        "original": {"regulation-3": "£500", "regulation-4": "one to four"},
+        "money_change": {"regulation-2": "for “£500” substitute “£1,000”"},
+        "fraction_change": {"regulation-2": "for the word “four” there shall be substituted the word “five”"},
+    }
+    for key, excerpts in anchors.items():
+        record = manifest[key]
+        url = record["url"].removesuffix("/data.xml")
+        require(f"]({url})" in sheet, f"sheet no longer cites {url}")
+        if key == "gate":
+            require(url.endswith("/section/59A/2025-01-01"), "wrong legal baseline")
+        raw = gzip.decompress((evidence / record["file"]).read_bytes())
+        require(sha256(raw).hexdigest() == record["sha256"], f"changed evidence for {key}")
+        doc = ElementTree.fromstring(raw)
+        for anchor, phrase in excerpts.items():
+            nodes = doc.findall(f".//*[@id='{anchor}']")
+            require(len(nodes) == 1 and phrase in " ".join(" ".join(nodes[0].itertext()).split()),
+                    f"missing or changed passage {key} {anchor}")
+
+
+def check_materials(sheet, card):
+    require(re.findall(r"^\*\*([ECFIR]) ·", sheet, re.M) == list("ECFIR"), "source letters")
+    for text, passages in [
+        (sheet, ("at least £1,000", "at least one fifth", "half the relevant amount",
+                 "half the stated sum", "31 January 2025", "31 July 2025")),
+        (card, ("Start with 2023–24", "at least £1,000", "at least the assessment divided by five",
+                "Equality counts", "halve the excess", "halve the **2024–25 amount in the claim**",
+                "Do not test that amount", "If the answer changes")),
+    ]:
+        require(all(p in text for p in passages), "check the printed instructions")
+
+
+def check_case(row, question, answers):
+    code = row["id"]
+    n = int(code[1])
+    assessed, deductions, claim = (row[k] for k in ("assessed", "deductions", "claim"))
+    require(amounts(question) == [assessed, *deductions] + ([] if claim is None else [claim]),
+            f"{code} question figures")
+    require(("No claim." in question) == (claim is None) and
+            ("valid, timely reduction claim" in question) == (claim is not None),
+            f"{code} claim status")
+    require((len(deductions) == 2) == ("Two records" in question), f"{code} ambiguity")
+    require(assessed > 0 and assessed % 5 == 0, f"{code} inexact fifth")
+    fifth = assessed // 5
+    excess = [assessed - d for d in deductions]
+    payments = []
+    for balance in excess:
+        # Use multiplication, independently of the card's comparison by division.
+        eligible = balance >= 1000 and 5 * balance >= assessed
+        if claim is not None:
+            require(eligible and 0 < claim < balance, f"{code} inapplicable claim")
+        basis = (claim or balance) if eligible else 0
+        require(basis % 2 == 0, f"{code} inexact instalment")
+        payments.append(basis // 2)
+    decision = "hold" if len(set(payments)) > 1 else "pay" if payments[0] else "none"
+    expected = (excess, fifth, payments, decision, CODES[n - 1])
+    require(tuple(row[k] for k in ("excess", "fifth", "each", "decision", "sources")) == expected,
+            f"{code} arithmetic or authority")
+    # Preserve the intended distinction even if someone changes both key and question.
+    targets = {
+        1: excess == [1000] and fifth < 1000,
+        2: sorted(excess) == [fifth - 10, fifth + 10] and min(excess) > 1000,
+        3: sorted(excess) == [fifth - 4, fifth - 2] and min(excess) > 1000,
+        4: excess == [1000] and fifth == 1000 and claim == 900,
+        5: excess == [900] and fifth < 900,
+        6: excess == [fifth] and fifth > 1000,
+    }
+    require(targets[n] and (n == 4) == (claim is not None), f"{code} lost control")
+    lines = [line for line in answers.splitlines() if line.startswith("- **") and code in line]
+    require(len(lines) == 1, f"{code} printed key")
+    label = {"hold": "Hold", "none": "None", "pay": f"£{payments[0]:,} each"}[decision]
+    require(f" — {label}.**" in lines[0], f"{code} printed decision")
+    values = [payments[0]] if decision == "pay" else []
+    if n == 2:
+        values.append(fifth)
+        for d, e, p in zip(deductions, excess, payments, strict=True):
+            values.extend([d, e] + ([p] if p else []))
+    elif n == 3:
+        values.extend([fifth, *excess])
+    else:
+        values.extend([*excess, fifth] + ([] if claim is None else [claim]))
+    require(amounts(lines[0]) == values, f"{code} printed working")
+
+
+def verify():
+    def read(name):
+        return (HERE / name).read_text(encoding="utf-8")
+
+    check_orders(read("README.md"))
+    check_law(read("sources.md"))
+    check_materials(read("sources.md"), read("card.md"))
+    data = json.loads(read("keys.json"))
+    cases = data.pop("cases")
+    require(data == {"version": 1, "law_at": "2025-01-01", "assessment_year": "2023–24",
+                     "payment_year": "2024–25", "unit": "GBP"}, "wrong problem or version")
+    require([case["id"] for case in cases] == FILES, "unexpected key inventory")
+    answers = read("assessor.md")
+    codes = re.findall(r"^### [1-6] · .* · ([ECFIR ]+)$", answers, re.M)
+    require([s.replace(" ", "") for s in codes] == CODES, "printed source codes")
+    introductions = []
+    for form in "AB":
+        intro, *blocks = read(f"form-{form.lower()}.md").split("\n## ")
+        introductions.append(intro.split("\n", 1)[1])
+        require(all(x in intro for x in ("1 January 2025", "2023–24", "2024–25")), "form date")
+        for row, block in zip([r for r in cases if r["id"][0] == form], blocks, strict=True):
+            heading, question = block.split("\n", 1)
+            require(heading == row["id"], f"wrong case number {heading}")
+            check_case(row, question, answers)
+    require(introductions[0] == introductions[1], "different reader instructions")
+    print("Verified 12 fictional files, 16 branches, six balanced orders and four source captures.")
+
+
+if __name__ == "__main__":
+    verify()

@@ -1,0 +1,333 @@
+[
+  {
+    "code": "fish",
+    "title": "Fish & Fish and Sea Shepherd",
+    "kind": "from_report",
+    "ids": [
+      "2024-17-010",
+      "2024-17-014",
+      "2025-7-003"
+    ],
+    "assessment": "Different courts",
+    "reason": "Two passages in the same set of reasons give the same year, number and report. The court changes from UKSC to UKHL. The Supreme Court record identifies [2015] UKSC 10. Brown v Ridley gives the same pairing. A check on the final digits alone misses the discrepancy.",
+    "sources": [
+      {
+        "label": "Sea Shepherd UK v Fish & Fish, Supreme Court case record",
+        "url": "https://www.supremecourt.uk/cases/uksc-2013-0133"
+      }
+    ]
+  },
+  {
+    "code": "agbaje",
+    "title": "Two decisions in Agbaje",
+    "kind": "from_report",
+    "ids": [
+      "2024-3-001",
+      "2024-3-011",
+      "2024-3-013"
+    ],
+    "assessment": "Successive stages",
+    "reason": "Paragraph 49 names the Court of Appeal. Paragraphs 2 and 55 refer to the Supreme Court. The appeal judgment names both neutral citations on its cover. A majority vote would discard the lower court even though the source confirms its number. The cover alone cannot settle the pagination of the report.",
+    "sources": [
+      {
+        "label": "Agbaje v Akinnoye-Agbaje, cover",
+        "url": "https://supremecourt.uk/uploads/uksc_2009_0034_judgment_e5add63909.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "code": "rukhadze",
+    "title": "The liability trial in Rukhadze",
+    "kind": "from_report",
+    "ids": [
+      "2025-10-001",
+      "2025-10-025",
+      "2025-10-030",
+      "2025-10-037"
+    ],
+    "assessment": "Known control",
+    "reason": "Each passage concerns the liability judgment of Cockerill J. The number at paragraph 13 repeats the year. Three later occurrences, including paragraph 265, give 2918. The High Court’s summary independently identifies [2018] EWHC 2918 (Comm). A check confined to a single set of reasons would find no competing pair.",
+    "sources": [
+      {
+        "label": "High Court summary, first page",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2019/03/Recovery-Partners-Summary.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "code": "squire",
+    "title": "Two numbers on the first page of Squire",
+    "kind": "from_neutral_in_series",
+    "ids": [
+      "2024-20-010",
+      "2024-20-013"
+    ],
+    "assessment": "Report number and page",
+    "reason": "Finch cites the same planning appeal in two sets of reasons. In the report deposited with UNECE, 36 appears in the report citation and *835 marks the opening page. Both numbers occur in the same report. A single undifferentiated number field loses what each represents.",
+    "sources": [
+      {
+        "label": "Squire v Shropshire Council, report heading and opening page",
+        "url": "https://unece.org/fileadmin/DAM/env/pp/compliance/C2018-156/Correspondence_with_the_Party_concerned/frPartyC156_22.10.2019/6_Squire.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "code": "paul",
+    "title": "Chamberlain J’s decision in Paul",
+    "kind": "from_neutral_in_series",
+    "ids": [
+      "2024-1-003",
+      "2024-1-012",
+      "2024-1-018"
+    ],
+    "assessment": "Possible pagination",
+    "reason": "The appeal from the master appears as P19 twice and P398 once. The reference to paragraph 73 follows P398 separately. A report in the same volume prints P16 alongside page P343. That makes two numbering systems plausible here. We have no authenticated copy of the P19 report to settle the point.",
+    "sources": [
+      {
+        "label": "Schembri v Marshall, PDF page 2, for the two numbering systems",
+        "url": "https://www.devereuxchambers.co.uk/assets/docs/general/Marshall_v_Schembri_2020_PIQR_P16.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "code": "bancoult",
+    "title": "Bancoult (No 2)",
+    "kind": "from_neutral_in_series",
+    "ids": [
+      "2024-26-013",
+      "2025-6-004"
+    ],
+    "assessment": "Volume omitted",
+    "reason": "The House of Lords number, year of report and page 453 agree. QX prints a volume 1. N3 and ZA omit the volume. These passages support a check on the completeness of the reference without identifying two different decisions.",
+    "sources": [
+      {
+        "label": "House of Lords judgment, cover",
+        "url": "https://publications.parliament.uk/pa/ld200708/ldjudgmt/jd081022/banc.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "code": "chartbrook",
+    "title": "Chartbrook and Persimmon Homes",
+    "kind": "from_neutral_in_series",
+    "ids": [
+      "2024-28-003",
+      "2024-37-005"
+    ],
+    "assessment": "Volume omitted",
+    "reason": "Tesco gives a volume 1 before AC. The later reference omits that digit. Both citations name the same parties and give 1101 as the page and 38 as the number of the House of Lords decision.",
+    "sources": [
+      {
+        "label": "House of Lords judgment, cover",
+        "url": "https://publications.parliament.uk/pa/ld200809/ldjudgmt/jd090701/chart.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "code": "kent",
+    "title": "Al Nehayan v Kent",
+    "kind": "from_neutral_in_series",
+    "ids": [
+      "2025-10-038",
+      "2025-33-009"
+    ],
+    "assessment": "Possible missing digit",
+    "reason": "Rukhadze gives page 21. Hopcraft gives 216. The judgment in Times Travel also prints 216. Both supporting references help a reader find the report. An independent check against the printed Commercial Law Cases volume remains open.",
+    "sources": [
+      {
+        "label": "Times Travel, paragraph 91, PDF page 38",
+        "url": "https://supremecourt.uk/uploads/uksc_2019_0142_judgment_906bbad04b.pdf#page=38"
+      }
+    ]
+  },
+  {
+    "code": "ccc",
+    "title": "Two stages of CCC",
+    "kind": "extension",
+    "ids": [
+      "2026-5-002",
+      "2026-5-011"
+    ],
+    "assessment": "Division missing",
+    "reason": "Lord Reed cites the assessment by Ritchie J at [2023] EWHC 1770 (KB). Lord Burrows identifies a separate judgment about the direct appeal at [2023] EWHC 1905. Its missing division keeps this second pair out of the main count. Admitting it produces a shared report address, with different stated purposes for the two citations.",
+    "sources": []
+  },
+  {
+    "code": "axa",
+    "title": "A division supplied in an annex",
+    "kind": "extension",
+    "ids": [
+      "2026-24-004",
+      "2026-24-048",
+      "2026-24-069"
+    ],
+    "assessment": "Same number",
+    "reason": "Paragraph 20 identifies [2019] EWHC 338 without a division. In the annex the number is followed by (Ch) twice. The report citation agrees. An absent division alone supplies no evidence of a competing division.",
+    "sources": []
+  },
+  {
+    "code": "scotland",
+    "title": "Christian Institute v Lord Advocate",
+    "kind": "extension",
+    "ids": [
+      "2025-8-003",
+      "2026-15-010",
+      "2026-16-004"
+    ],
+    "assessment": "A year without brackets",
+    "reason": "All three references give [2016] UKSC 51 and cite Session Cases at 29. One puts 2017 in square brackets. Reading unbracketed Scottish references as well adds this single difference in the reverse direction. Keeping the year and ignoring its brackets removes it.",
+    "sources": []
+  },
+  {
+    "code": "db",
+    "title": "The missing number in DB",
+    "kind": "exclusion",
+    "ids": [
+      "2025-30-031"
+    ],
+    "assessment": "Number omitted",
+    "reason": "The reference in Shvidler ends its neutral citation immediately after UKSC. The adjacent report is [2017] NI 301. The judgment in DB gives the missing number 7 and discusses appellate review at paragraph 80. The comparison of complete pairs has nothing to match here.",
+    "sources": [
+      {
+        "label": "DB v Chief Constable of the PSNI, cover",
+        "url": "https://supremecourt.uk/uploads/uksc_2014_0231_judgment_63e5897af4.pdf#page=1"
+      },
+      {
+        "label": "DB, paragraph 80, PDF page 29",
+        "url": "https://supremecourt.uk/uploads/uksc_2014_0231_judgment_63e5897af4.pdf#page=29"
+      }
+    ]
+  },
+  {
+    "code": "taxi",
+    "title": "The London Taxi quotation",
+    "kind": "exclusion",
+    "ids": [
+      "2025-25-006",
+      "2025-25-015"
+    ],
+    "assessment": "Brackets inside a quotation",
+    "reason": "At paragraph 29 the judgment supplies the full pair for London Taxi. Paragraph 72 reproduces a quotation containing [1729] and [201[8]]. The ordinary grammar rejects this form. Brackets inside quoted material may reflect editorial intervention. They do not establish who changed the text.",
+    "sources": []
+  },
+  {
+    "code": "golden",
+    "title": "The Golden Victory",
+    "kind": "exclusion",
+    "ids": [
+      "2024-18-005",
+      "2024-14-003",
+      "2025-43-015",
+      "2026-23-014"
+    ],
+    "assessment": "Extra volume in the first citation",
+    "reason": "RTI prints a 2 before UKHL as well as before AC. The House of Lords cover gives [2007] UKHL 12. Three other decisions in this study pair that form with [2007] 2 AC 353.",
+    "sources": [
+      {
+        "label": "House of Lords judgment, cover",
+        "url": "https://publications.parliament.uk/pa/ld200607/ldjudgmt/jd070328/golden.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "code": "division",
+    "title": "Where the division goes",
+    "kind": "exclusion",
+    "ids": [
+      "2024-7-003",
+      "2026-7-009"
+    ],
+    "assessment": "Two variant forms",
+    "reason": "One citation puts (Admin) before the number. Another prints Admin) after it, with no opening parenthesis. Only the latter has an adjoining report reference. The core test requires the division in parentheses after the number.",
+    "sources": []
+  },
+  {
+    "code": "rewa",
+    "title": "The Rewa",
+    "kind": "exclusion",
+    "ids": [
+      "2026-1-007"
+    ],
+    "assessment": "Report locator absent",
+    "reason": "The text gives [2012] 2 All ER (Comm) followed by a reference to paragraph 30. The latter points within the judgment. Treating 30 as the report number would invent the missing field.",
+    "sources": []
+  },
+  {
+    "code": "simmons",
+    "title": "Two Court of Appeal numbers",
+    "kind": "exclusion",
+    "ids": [
+      "2024-43-005"
+    ],
+    "assessment": "An intervening conjunction",
+    "reason": "The reference to Simmons v Castle gives 1039 and 1288 before [2013] 1 WLR 1239. Parkes also supplies both numbers. Only 1039 has an explicit year and court, and the second number intervenes. The rule creates no pair.",
+    "sources": [
+      {
+        "label": "Parkes v Hall, paragraph 40, PDF page 10",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2023/04/Parkes-v-Hall-and-Earnshaw.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "code": "article",
+    "title": "A judgment inside an article title",
+    "kind": "exclusion",
+    "ids": [
+      "2025-22-005"
+    ],
+    "assessment": "Journal reference",
+    "reason": "The title of a case note ends with [2024] EWCA Civ 302. The words that follow identify the journal Legal Studies, volume 45. Treating any publication after a court number as a law report would pair them.",
+    "sources": []
+  },
+  {
+    "code": "tesco",
+    "title": "Four references to Tesco",
+    "kind": "timing",
+    "ids": [
+      "2024-37-008",
+      "2024-37-011",
+      "2024-41-006",
+      "2024-41-021",
+      "2025-29-020"
+    ],
+    "assessment": "Only a later pair",
+    "reason": "The four 2024 passages give [2024] UKSC 28 without an adjacent report. The first paired occurrence in this collection is Hayes in July 2025. It gives [2025] ICR 107. The date of that occurrence cannot date publication of the report.",
+    "sources": []
+  },
+  {
+    "code": "nexus",
+    "title": "The reference to Nexus",
+    "kind": "timing",
+    "ids": [
+      "2024-41-019",
+      "2025-43-011"
+    ],
+    "assessment": "Only a later pair",
+    "reason": "The judgments in the two appeals were delivered seven days apart. The first paired occurrence of [2024] UKSC 37 in the collection is in Mitchell a year later. It gives [2025] AC 1222.",
+    "sources": []
+  },
+  {
+    "code": "hopcraft",
+    "title": "Two cases in one paragraph",
+    "kind": "timing",
+    "ids": [
+      "2025-33-001",
+      "2025-33-002",
+      "2026-21-007"
+    ],
+    "assessment": "Different coverage",
+    "reason": "Paragraph 69 of Hopcraft supplies a report for Rukhadze and none for Stevens. The Stevens judgment came nine days before Hopcraft. Hopcraft gives [2025] 2 WLR 529 for Rukhadze. Saxon Woods gives [2026] AC 209. A neutral citation can lead to several report references.",
+    "sources": []
+  },
+  {
+    "code": "fourth",
+    "title": "Akbars Restaurant in Avon Freeholds",
+    "kind": "timing",
+    "ids": [
+      "2026-31-004"
+    ],
+    "assessment": "No pair by the cut-off",
+    "reason": "Paragraph 46 cites Akbars Restaurant, decided 31 days earlier, as [2026] UKSC 26. No adjacent pair for that decision occurs anywhere in this collection. A report might exist outside this file.",
+    "sources": []
+  }
+]

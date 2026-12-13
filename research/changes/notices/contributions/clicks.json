@@ -1,0 +1,80 @@
+{
+  "platform": "darwin",
+  "arch": "arm64",
+  "node": "v26.15.0",
+  "playwright": "1.66.0",
+  "results": [
+    {
+      "engine": "chrome",
+      "version": "159.0.8154.59",
+      "enacted": 49,
+      "december": 0,
+      "crossed": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "externalRequests": 0
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0",
+      "enacted": 49,
+      "december": 0,
+      "crossed": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "externalRequests": 0
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "enacted": 49,
+      "december": 0,
+      "crossed": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "externalRequests": 0
+    }
+  ]
+}

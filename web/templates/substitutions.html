@@ -1,0 +1,25 @@
+<figure id="compare-five" class="notice-demo">
+  <figcaption>What if we made every change?</figcaption>
+  <p>Each notice supplies the same clues. It describes a substitution, marks it as prospective and unapplied and gives no start date. Compare the words supplied for 1 December 2026 with each suggested change.</p>
+  <fieldset hidden>
+    <legend>Show the five passages</legend>
+    <label><input type="radio" name="wording" value="original" checked> As supplied</label>
+    <label><input type="radio" name="wording" value="trial"> With all five edits</label>
+    <label><input type="radio" name="wording" value="checked"> After checking the dates</label>
+  </fieldset>
+  <p role="status" class="notice-answer" hidden></p>
+  {% for group in groups %}
+  <div class="notice-trial" data-action="{{ group.action }}">
+    <h3>{{ group.title }}</h3>
+    {% for row in group.rows %}
+    <div class="notice-fragment">
+      <a href="notices-register.html#notice-{{ row.number }}">Notice {{ row.number }} · {{ row.target }}</a>
+      <blockquote>{{ row.left }}<span data-words="old"> <mark>{{ row.old }}</mark></span><span data-words="new" hidden>{% if not row.new.startswith(',') %} {% endif %}<mark>{{ row.new }}</mark></span>{{ row.right }}</blockquote>
+      <p class="instead">Proposed replacement <strong>“{{ row.new }}”</strong></p>
+    </div>
+    {% endfor %}
+    <p class="notice-verdict"><strong>{{ group.label }}</strong> {{ group.reason }}</p>
+  </div>
+  {% endfor %}
+  <p class="notice-limit">These are extracts from the XML with spacing adjusted. Check the commencement and any savings in the <a href="notices-register.html">register</a>. Two passages in one provision can share a single reason for the answer.</p>
+</figure>

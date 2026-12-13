@@ -1,0 +1,137 @@
+{
+  "1.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T13:14:48+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/12/section/15/2025-04-29/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2024/12/section/15/2025-04-29/data.xml",
+    "file": "1.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:14:48+00:00",
+    "sha256": "39741376fa2703188c9b7ca471563ba8d9662277bfe6110e19dc97f572b63914",
+    "url": "https://www.legislation.gov.uk/ukpga/2024/12/section/15/2025-04-29/data.xml"
+  },
+  "2.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T13:14:53+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/2024/1010/made/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/2024/1010/made/data.xml",
+    "file": "2.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:14:53+00:00",
+    "sha256": "fb8815ed76dd0a6da55533c8c652c212cbc6542c81d59dba9612b7cd60d0e8b8",
+    "url": "https://www.legislation.gov.uk/uksi/2024/1010/made/data.xml"
+  },
+  "3.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T13:14:58+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/5/2024-10-30/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1978/30/section/5/2024-10-30/data.xml",
+    "file": "3.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:14:58+00:00",
+    "sha256": "176d76ebfd8f008ad01bf2e6137a4005ceb67e4fcbae59f3ca2b90a2ef9f46ea",
+    "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/5/2024-10-30/data.xml"
+  },
+  "4.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T13:15:04+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1978/30/schedule/1/2024-10-30/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1978/30/schedule/1/2024-10-30/data.xml",
+    "file": "4.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:15:04+00:00",
+    "sha256": "a3904271cd55069e49270d2c03a6eb55e4a74234d776bb81a56639613fb88b1b",
+    "url": "https://www.legislation.gov.uk/ukpga/1978/30/schedule/1/2024-10-30/data.xml"
+  },
+  "5.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T13:15:10+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ/2025-04-29/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ/2025-04-29/data.xml",
+    "file": "5.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:15:10+00:00",
+    "sha256": "b24d8e766c97c08fe62d173774eb92809dbb1af69a9c1a4cb38da294af4ec67a",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJ/2025-04-29/data.xml"
+  },
+  "6.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T13:15:15+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJA/2025-04-29/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJA/2025-04-29/data.xml",
+    "file": "6.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:15:15+00:00",
+    "sha256": "7cb457546a70db1f2d1328dcf5f3b95b700c0bb0e80de8a5edd219f740dda1aa",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1179DJA/2025-04-29/data.xml"
+  },
+  "7.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T13:15:21+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/12/section/15/2026-12-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2024/12/section/15/2026-12-01/data.xml",
+    "file": "7.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:15:21+00:00",
+    "sha256": "08dc03edb780b837842d60f8ebd3b8eaaaae7f41fe05f1c9cdf414bb7ce03d9e",
+    "url": "https://www.legislation.gov.uk/ukpga/2024/12/section/15/2026-12-01/data.xml"
+  },
+  "8.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T13:15:26+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/12/section/15/2025-03-19/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2024/12/section/15/2025-03-19/data.xml",
+    "file": "8.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:15:26+00:00",
+    "sha256": "17decd7815e6bb92fa35baf64d1483d4f4e55548f98e45be4a0af39cb7f3bf7c",
+    "url": "https://www.legislation.gov.uk/ukpga/2024/12/section/15/2025-03-19/data.xml"
+  },
+  "9.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T13:15:31+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/12/section/15/2025-03-20/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2024/12/section/15/2025-03-20/data.xml",
+    "file": "9.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T13:15:31+00:00",
+    "sha256": "9956d97732b61d9bd09f62a43a0ffb05bf2af7905f268a6cae1b7976174d36ef",
+    "url": "https://www.legislation.gov.uk/ukpga/2024/12/section/15/2025-03-20/data.xml"
+  }
+}

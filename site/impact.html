@@ -1,18 +1,120 @@
 <!doctype html>
 <html lang="en-GB">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Who would gain, and how would we know? in Project Lexfold’s historical research edition."><meta name="theme-color" content="#f7f5ee"><title>Who would gain, and how would we know? · Project Lexfold</title><link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
-<body><a class="skip" href="#main">Skip to content</a>
-<div class="folio"><div>Independent legislative research</div><div>Historical edition <b>1 January 2025</b></div></div>
-<header><div class="mast"><a class="brand" href="index.html" aria-label="Project Lexfold home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Lexfold</a><nav aria-label="Publication"><a aria-current="page" href="report.html">Report</a><a  href="areas.html">Areas of law</a><a  href="catalogue.html">Proposals</a><a  href="drafts.html">Drafts</a><a  href="atlas.html">Atlas</a><a  href="sources.html">Sources</a></nav></div></header>
-<main id="main" tabindex="-1"><div class="bodyhead"><div class="eyebrow">Research report</div><h1>Who would gain, and how would we know?</h1></div><div class="layout"><aside class="aside"><a class="" href="report.html">Report contents</a><a class="" href="summary.html">Executive summary</a><a class="" href="history.html">Previous reforms and comparators</a><a class="" href="graph.html">Testing the dependency graph</a><a class="" href="definitions.html">Comparing statutory definitions</a><a class="" href="method.html">Methodology and limitations</a><a class="" href="roadmap.html">Implementation roadmap</a><a class="" href="review.html">Critical review</a><a class="" href="repeal.html">A repeal under scrutiny</a><a class="" href="outcomes.html">Observed outcomes</a><a class="" href="timeliness.html">Information request outcomes</a><a class="" href="updates.html">Changes since the baseline</a></aside><div class="prose"><p>The strongest mechanism across these investigations is avoidable misclassification at a decision point. Examples include selecting the wrong version of an immigration rule, treating two statutory clocks as identical and overlooking an authority named through a transfer of functions. The practical cost might be a second search, an unnecessary filing, lost time before a remedy or deprivation of a right. These effects have different values and cannot be recovered by counting cross-references.</p>
-<h2>Design the trial around a decision</h2>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How to measure serious errors, time, costs and who bears them.">
+  <meta name="theme-color" content="#fafaf6">
+  <title>Who would gain, and how would we know? — Lexfold</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/lookup.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body class="reading">
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="sprite">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.25"/><path d="m16 16 5.1 5.1"/></symbol>
+    <symbol id="i-east" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-west" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+    <symbol id="i-leave" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v14M6 10l6 6 6-6M3 17v4h18v-4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M1.5 4c4-1 7-.25 10.5 2 3.5-2.25 6.5-3 10.5-2v15C18.5 18 15 18.75 12 21 9 18.75 5.5 18 1.5 19zM12 6v15"/></symbol>
+    <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5m-.5 7h.5M3 19h.5"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5zM9 11h6m-6 5h6M14 2v5h5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="7" width="12" height="14" rx="1.5"/><path d="M16 7V3H4v14h4"/></symbol>
+    <symbol id="i-tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-top" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+  </defs>
+</svg>
+<header class="masthead" id="top">
+  <div class="wrap mast">
+    <a class="brand" href="index.html" aria-label="Lexfold home"><img src="assets/mark.svg" width="40" height="40" alt="">Lexfold</a>
+    <nav id="main-nav" aria-label="Main">
+      <a href="report.html" aria-current="location">Research</a>
+      <a href="areas.html">Areas of law</a>
+      <a href="catalogue.html">Proposals</a>
+      <a href="drafts.html">Drafts</a>
+      <a href="atlas.html">Atlas</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <div class="utility">
+      <a class="search-link" href="search.html" aria-label="Search Lexfold" ><svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-search"/></svg> <span>Search</span></a>
+      <button hidden class="menu-toggle" aria-controls="main-nav" aria-expanded="false"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span>Menu</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+<nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="report.html">Research</a><span aria-hidden="true">/</span><a href="report.html#reform-in-practice">Reform in practice</a></nav>
+<article class="article">
+  <header class="page-head">
+    <h1>Who would gain, and how would we know?</h1>
+    <div class="reading-meta"><span><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-time"/></svg> 3 min read</span><span>Law at 1 January 2025</span></div>
+  </header>
+  <div class="reading-grid">
+    <aside class="rail">
+  <nav aria-label="In this study" class="contents">
+    <h2><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-list"/></svg> In this study</h2>
+    <ol>
+<li><a href="#design-the-trial-around-a-decision">Design the trial around a decision</a></li><li><a href="#a-break-even-model-without-invented-savings">A break-even model without invented savings</a></li><li><a href="#the-competing-explanation">The competing explanation</a></li>    </ol>
+  </nav>
+<div class="other-links"><a href="report.html">Report contents <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a></div></aside>
+
+    <div class="article-body">
+      <div class="prose"><p>The strongest mechanism across these investigations is avoidable misclassification at a decision point. Examples include selecting the wrong version of an immigration rule, treating two statutory clocks as identical and overlooking an authority named through a transfer of functions. The practical cost might be a second search, an unnecessary filing, lost time before a remedy or deprivation of a right. These effects have different values and cannot be recovered by counting cross-references.</p>
+<h2 id="design-the-trial-around-a-decision">Design the trial around a decision</h2>
 <p>Randomly allocate readers to the existing presentation or the proposed presentation of the same verified law. Give both groups the same historic materials and fact patterns, counterbalance order across participants, and include uncertain cases with referral as the correct answer. Score the selected version, answer, authority cited, time to a correct answer and confidence in wrong answers. Analyse unrepresented readers, practitioners and officials separately. Supply non-digital and assistive-technology routes. Record training time, translation and correction costs. Follow up after a change of law to test whether the aid has gone stale.</p>
 <p>A live rollout should use parallel checking wherever a wrong answer can displace a right, deadline or liberty. Simulation is preferable for destructive or irreversible outcomes. Include abandoned tasks and the time a reader spends discovering uncertainty. Faster wrong answers count as a failure. A before-and-after fall in appeals could mean fewer errors or less access to appeal. Audit a sample of non-appealed decisions as well.</p>
-<h2>A break-even model without invented savings</h2>
+<h2 id="a-break-even-model-without-invented-savings">A break-even model without invented savings</h2>
 <p>Let <strong>N</strong> be the annual number of eligible uses, <strong>p₀ − p₁</strong> the reduction in the probability of a material error, <strong>L</strong> the expected avoidable loss per error, <strong>t</strong> the time saved per use in hours, <strong>w</strong> the relevant opportunity cost per hour, and <strong>M</strong> the full annual cost of maintenance, correction and amortised transition. Under constant case mix and absent spillovers, the annual monetised balance is <strong>N × [(p₀ − p₁) × L + t × w] − M</strong>. Positive net benefit needs a positive bracket and sufficient usage. If a new presentation increases confident errors, the first term can outweigh time savings. Do not count compensation transfers as net social gains or count staff time twice inside L and t.</p>
 <p>There are no fitted coefficients in this edition. Obtain volumes from administrative logs, error differences and times from the controlled task study, and maintenance from the team responsible for both versions. Publish uncertainty intervals and cases excluded. If benefits accrue to applicants while costs fall on an authority, a departmental budget test can reject a socially valuable change. Conversely, a saving to an authority achieved by shifting record retrieval onto applicants should not count as an efficiency gain.</p>
-<h2>The competing explanation</h2>
+<h2 id="the-competing-explanation">The competing explanation</h2>
 <p>A delay may be caused by understaffing, scarce housing, evidential disputes, policy volatility or an intentional check against error. A clearer statute cannot supply missing records, homes, interpreters or hearing capacity. Compare a drafting intervention with retaining the text and improving staffing, forms, advice or editorial links. Hold substantive eligibility constant when the test concerns presentation. If simplification changes eligibility, publish the affected cohort and ask the competent legislature to decide the policy openly.</p>
-</div></div></main>
-<footer><a class="footbrand" href="index.html">Project Lexfold</a><p>Independent, AI-assisted research on UK legislation. Historical law at 1 January 2025. Draft clauses are proposals.</p><div><a href="method.html">Methodology</a> <a href="review.html">Critical review</a> <a href="downloads.html">Downloads</a></div></footer>
-</body></html>
+</div>
+      <div class="continue"><span>Next in the report</span><a class="row" href="roadmap.html">
+  <div><h2>From evidence to implementation</h2></div>
+  <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg>
+</a></div>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="page-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div>
+        <a href="index.html" class="brand"><img src="assets/mark.svg" width="30" height="30" alt="">Lexfold</a>
+        <p>Independent, AI-assisted research on UK legislation. The studies use the law at <strong>1 January 2025</strong> unless a later date is given. This is research, not legal advice.</p>
+      </div>
+      <nav aria-label="About the research">
+        <a href="method.html">How we work</a>
+        <a href="updates.html">Later developments</a>
+        <a href="review.html">Critical review</a>
+        <a href="downloads.html#credits">Credits and reuse</a>
+      </nav>
+      <nav aria-label="Research materials">
+        <a href="proof-library.html">The proof library</a>
+        <a href="downloads.html">Data and downloads</a>
+        <a href="sources.html">Source library</a>
+        <a href="search.html">Search the publication</a>
+      </nav>
+    </div>
+    <div class="colophon"><span>December 2026 edition</span><a href="#top">Back to top <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-top"/></svg></a></div>
+  </div>
+</footer>
+<dialog id="quick-search" aria-labelledby="quick-title">
+  <div class="modal-head"><h2 id="quick-title">Search Lexfold</h2><button type="button" data-close aria-label="Close search"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button></div>
+  <form action="search.html" method="get" role="search" data-search-form>
+    <label class="search-box"><svg class="icon" width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><input type="search" name="q" aria-label="Search all research" placeholder="Try a case, Act or question" autocomplete="off"></label>
+    <p role="status" class="search-status"></p>
+    <div class="results"></div>
+    <button class="more-results" type="submit">Open full search <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></button>
+  </form>
+</dialog>
+</body>
+</html>

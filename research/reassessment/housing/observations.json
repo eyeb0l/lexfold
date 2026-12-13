@@ -1,0 +1,172 @@
+{
+  "observed_on": "2026-12-13",
+  "law_on": "2026-12-01",
+  "pages": {
+    "HOU-01": {
+      "url": "https://www.mydeposits.co.uk/content-hub/scheme-rules-insured-based-tenancy-deposit-protection/",
+      "observed_utc": "2026-12-13T02:57:39Z",
+      "bytes": 93506,
+      "sha256": "90d863f96733e55bbb9e6d39f517e857a638146c467e07eb2dfacf9cb59033e6",
+      "dateModified": "2026-11-18T12:05:55+00:00",
+      "links": [
+        {
+          "label": "here",
+          "href": "https://www.mydeposits.co.uk/wp-content/uploads/2023/01/mydeposits-scheme-rule-v03-1.pdf",
+          "pdf": "https://www.mydeposits.co.uk/wp-content/uploads/2023/01/mydeposits-scheme-rule-v03-1.pdf",
+          "bytes": 17732238,
+          "sha256": "9c0f6c70f0843c9df064bf0b5e6ff2ba42871fae2137c9cbd89a8c50820a8dab"
+        },
+        {
+          "label": "Download now",
+          "href": "https://www.mydeposits.co.uk/wp-content/uploads/2026/07/mydeposits-insured-backed-scheme-rules-July-2026-1.pdf",
+          "pdf": "https://www.mydeposits.co.uk/wp-content/uploads/2026/07/mydeposits-insured-backed-scheme-rules-July-2026-1.pdf",
+          "bytes": 352733,
+          "sha256": "cd2edf52dd920ad56adf144573fb46ec798c17280c0fc1434aaa5ff894f2205b"
+        }
+      ]
+    },
+    "HOU-03": {
+      "url": "https://www.depositprotection.com/how-to-use-our-service/protecting-deposits/prescribed-information",
+      "observed_utc": "2026-12-13T02:57:40Z",
+      "bytes": 43321,
+      "sha256": "ba29207bd9ce789e42e69c2bd7516debdcaed95ee3e58d521fc195109429eef7",
+      "links": [
+        {
+          "label": "Prescribed Information template",
+          "href": "https://www.depositprotection.com/documents/custodial-prescribed-information-form.pdf",
+          "pdf": "https://content-assets.computershare.com/eh96rkuu9740/5jSzmRyoJG1Irl0dRAkgEM/cddb2788c2985626d7e11d6085e32828/DPS-Prescribed-Information-Custodial-Form.pdf",
+          "bytes": 62613,
+          "sha256": "3ba91e56caccb50ee75ed11eb3e12c19411a31239c0c8fc869a2bd16b8acd4dd"
+        },
+        {
+          "label": "Insured Prescribed information template",
+          "href": "https://content-assets.computershare.com/eh96rkuu9740/7F1OFtvmlqBMfJry6s08SD/ecb9f316ecea2811fef42fa60e498d8f/DPS-Insured-Prescribed-Information-Form.pdf",
+          "pdf": "https://content-assets.computershare.com/eh96rkuu9740/7F1OFtvmlqBMfJry6s08SD/ecb9f316ecea2811fef42fa60e498d8f/DPS-Insured-Prescribed-Information-Form.pdf",
+          "bytes": 566358,
+          "sha256": "6711be34dbe0ef65eb5869892a3ac5dacb3e807e755569c1293acf52899706c8"
+        }
+      ]
+    }
+  },
+  "HOU-02": [
+    {
+      "reference": "FTS/HPC/PR/24/5884",
+      "pin": "Findings 9–13 and reasons 18–19(a)",
+      "start": "2024-08-28",
+      "registered": "2024-10-09",
+      "paid_to_scheme": "2024-10-15",
+      "working_days_to_payment": 34,
+      "excluded_weekdays": []
+    },
+    {
+      "reference": "FTS/HPC/PR/19/2984",
+      "pin": "Sections 11–13, count in the second paragraph of the reasons",
+      "start": "2019-04-23",
+      "received": "2019-07-31",
+      "paid_to_scheme": "2019-09-12",
+      "working_days_to_payment": 30,
+      "excluded_weekdays": [
+        "2019-08-05"
+      ]
+    }
+  ],
+  "ENV-02": {
+    "url": "https://apps.northlincs.gov.uk/application/pa-2024-275",
+    "application": "PA/2024/275",
+    "unit": "tonnes CO₂ equivalent",
+    "forecast": {
+      "document": 2302940,
+      "version": 3,
+      "citations": [
+        {
+          "section": "2",
+          "pages": "5–6",
+          "study_date": "2025-07-16",
+          "A": 880402,
+          "B": 917999
+        },
+        {
+          "section": "5.2",
+          "pages": "21",
+          "study_date": "2025-07-24",
+          "A": 880402,
+          "B": 917999
+        }
+      ],
+      "cover_date": "2025-07-25"
+    },
+    "study": {
+      "document": 2302941,
+      "version": 3,
+      "dates": {
+        "2": "2025-07-16",
+        "3": "2025-07-24"
+      },
+      "forecast": "P10",
+      "table_6": [
+        {
+          "product": "oil",
+          "wells": [
+            2,
+            3
+          ],
+          "years": "2026–2039",
+          "A": 404492,
+          "B": 433420
+        },
+        {
+          "product": "gas",
+          "wells": [
+            1,
+            2,
+            3
+          ],
+          "years": "2026–2039",
+          "A": 354695,
+          "B": 354695
+        }
+      ],
+      "table_7": [
+        {
+          "scope": "Wressle 1 oil",
+          "years": "2025–2034",
+          "A": 121216,
+          "B": 129885
+        },
+        {
+          "scope": "extension",
+          "years": "2026–2039",
+          "A": 759187,
+          "B": 788115
+        },
+        {
+          "scope": "whole field",
+          "A": 880402,
+          "B": 917999
+        }
+      ]
+    }
+  },
+  "TRA-01": {
+    "instrument": "SI 2026/1202",
+    "pin": "Regulation 9(5)(c)(i)–(iii)",
+    "minute_examples": [
+      [
+        "2028-10-03T07:59",
+        "2028-10-03T10:00"
+      ],
+      [
+        "2028-10-03T08:00",
+        "2028-10-03T10:00"
+      ],
+      [
+        "2028-10-03T16:30",
+        "2028-10-03T18:30"
+      ],
+      [
+        "2028-10-03T16:31",
+        "2028-10-04T10:00"
+      ]
+    ]
+  }
+}

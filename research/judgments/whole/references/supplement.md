@@ -1,0 +1,8 @@
+# Additional checks after the first reading
+
+13 December 2026. The planned search has returned 1,364 web phrases. Paragraph 25 of [2026] UKSC 13 belongs to the known group of four differences but falls outside the grammar. The direction comes before the number. This prompted a further check, fixed here before counting the new pattern across the collection.
+
+* Look for a whole word *above* or *below*, immediately followed by an opening parenthesis, a singular or plural paragraph label, an item or list in the original grammar and a closing parenthesis. Allow whitespace and a comma before the opening parenthesis. Compare its directions and printed numbers in the three streams. Count it separately.
+* Read every web instance of a numeric tail left outside the first grammar. These are a control against omitted labels. They cannot provide a general measure of omissions.
+* The apparent errors included references belonging to quoted texts. Check a mechanical screen based on paired curly double quotation marks. Treat a phrase as enclosed when the nearest preceding double mark opens a quotation and the nearest following double mark closes one, within the same main numbered span. Read such cases, including any square-bracketed intervention by the judges. Show errors even if the enclosing sentence is not itself a quotation.
+* The preselected first phrase in [2024] UKSC 24 appears to send readers of three sections of an Act to the wrong paragraphs. Inspect the rest of that judgment for controls pointing to the same statutory provisions. Look for other references in the collection that purport to locate exact wording, reporting any examples found separately from the planned result.

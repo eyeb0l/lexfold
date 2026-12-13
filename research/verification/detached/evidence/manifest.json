@@ -1,0 +1,99 @@
+{
+  "gb.xml": {
+    "file": "gb.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:14:27+00:00",
+    "sha256": "0876588d7f1dba28e53ec9d373385b400e960449ba4efe836af9bcfd939ce246",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/669/1/2025-01-01/data.xml"
+  },
+  "ni.xml": {
+    "file": "ni.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:14:36+00:00",
+    "sha256": "07f61ce00384d813a72d5a6c2b2f4c47b9d881b0155d61c3bfdf30d2060750c9",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/669/2/2025-01-01/data.xml"
+  },
+  "scope-wide.xml": {
+    "file": "scope-wide.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:14:43+00:00",
+    "sha256": "f5133701611f725574b7e8895c7abaf9e89ef1100222352f97e40367dc87ba28",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/669/2025-01-01/data.xml"
+  },
+  "seed.html": {
+    "failure": "HTTP 303",
+    "http": 303,
+    "observed": "2026-12-13T11:09:58+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/261/6/2022-06-27"
+  },
+  "seed.xml": {
+    "file": "seed.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:09:52+00:00",
+    "sha256": "d785cdc3c587c04622b2f84e9151221e40529a7c387f693acb7f6b0de5e879f2",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/261/6/2022-06-27/data.xml"
+  },
+  "shelf-wide.xml": {
+    "file": "shelf-wide.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:12:23+00:00",
+    "sha256": "50d47e1f09a081c22b1db9680995eb3f46c57793058506510439e401fc07fb64",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/41/2025-01-01/data.xml"
+  },
+  "shelf.xml": {
+    "file": "shelf.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:12:18+00:00",
+    "sha256": "4c52d109d18c2473b2729ec8db46e560818a51d34781bf9c3aba2bb8b4e29a5d",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/41/2/2025-01-01/data.xml"
+  },
+  "turnover-wide.xml": {
+    "file": "turnover-wide.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:12:35+00:00",
+    "sha256": "ccc2de72c323b2496f9e0795558ea482f0f12c7c0a2295e4fbe5e3e534fcfc4f",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/60F/2025-01-01/data.xml"
+  },
+  "turnover.xml": {
+    "file": "turnover.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:12:29+00:00",
+    "sha256": "f027fd5e044fb3cb239e9eccfe54fe9e832e6765c9962bb8e4060eeed1f1c7a6",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/60F/2/2025-01-01/data.xml"
+  },
+  "vehicles-wide.xml": {
+    "file": "vehicles-wide.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:12:46+00:00",
+    "sha256": "f3d6b1b8bd842ac204a4666e0fd906dc3e0839d7af6a7436de9aa810dd61ba36",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/115/2025-01-01/data.xml"
+  },
+  "vehicles.xml": {
+    "file": "vehicles.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:12:40+00:00",
+    "sha256": "a34329400a8b569482ea86b7f9f8c6f74baf4e4c0e7f6a4ad8c84ddc654bff59",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/115/2/2025-01-01/data.xml"
+  },
+  "weight-wide.xml": {
+    "file": "weight-wide.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:12:57+00:00",
+    "sha256": "087d4362acc64d778ddc6417c52875b0d7f25377357b7f90c8fe99c67895b91a",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/52/section/185/1/2025-01-01/data.xml"
+  },
+  "weight.xml": {
+    "file": "weight.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:12:51+00:00",
+    "sha256": "01a9a6cf27bf7cb69db3f96b030cf9983aa5329297e92c811a0217cceb70313b",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/52/section/185/1/c/2025-01-01/data.xml"
+  },
+  "wide.html": {
+    "file": "wide.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T11:10:04+00:00",
+    "sha256": "2e35148cd29b9de469a5c5024ee08e6b8877ec5a575e39a424a22a320cbae5a0",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/261/2022-06-27"
+  }
+}

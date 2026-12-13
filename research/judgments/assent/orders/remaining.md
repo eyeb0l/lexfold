@@ -1,0 +1,5 @@
+# Extending the comparison
+
+13 December 2026. The first [nine summaries](summaries.json) matched all the recorded outcomes. The [AXA check](scope.md) showed that a correct description of the outcome need not preserve the scope of a proposition. The answers in [readings.json](readings.json) are unchanged from the [first checklist](checklist.md). The other 13 judgments each have a single case number in the study. Checking these remaining sources gives a complete comparison of outcomes if the summaries are available. It also invites counterexamples to the qualifications we recorded.
+
+Use the Court’s summary of each case. Keep this group separate. Record any unavailable source or silence about numbers. A majority without names or figures does not establish an exact division. If the summary adds instructions about relief or appears to disagree with a recorded point, follow it back to the cited reasons. Treat a statement about agreement on one issue as limited to that issue. Preserve any contrary descriptions, with their scope. No change to the frozen readings.

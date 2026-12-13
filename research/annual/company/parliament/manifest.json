@@ -1,0 +1,21 @@
+{
+  "5901077.xml": {
+    "bytes": 3082080,
+    "extracts": {
+      "sched_9__para_5": {
+        "file": "5901077-sched_9__para_5.xml.gz",
+        "sha256": "405e6a53de7464e75511e38b23d9aec912b3c974ab7a98b148addda070ebad01"
+      },
+      "sec_27": {
+        "file": "5901077-sec_27.xml.gz",
+        "sha256": "22a20efc56f5ea3acd07ee399be7b1997a78579d1bf648ea1eea31fd9aaf351c"
+      }
+    },
+    "http": 200,
+    "id": 59354,
+    "observed": "2026-12-13T07:32:46+00:00",
+    "original": "5901077.xml",
+    "sha256": "2496b684ecb2b57f186a95c6d4f1a80ae32be54f94bba5c1301328344ecd36e7",
+    "url": "https://bills-api.parliament.uk/api/v1/Publications/59354/Documents/6126/Download"
+  }
+}

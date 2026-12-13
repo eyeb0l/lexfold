@@ -1,6 +1,8 @@
 # Project Lexfold
 
-An independent, AI-assisted research publication on UK legislative architecture. The common legal baseline is **1 January 2025**. The November 2026 edition includes a separate currency note. This is a local publication, with no remote services or credentials required to read it.
+An independent, AI-assisted study of how people find, interpret and apply UK law. Open [Lexfold](site/index.html), [read the findings](site/summary.html) or [pick up the work](docs/STATE.md). The publication works offline.
+
+The original legal baseline is **1 January 2025**. The December 2026 follow-up compares dated texts, revisits all 35 proposals and follows specific points through Supreme Court judgments up to **1 December 2026**. Later observations have separate dates. The [method](site/method.html) sets out what each collection can establish.
 
 ## Read or serve the publication
 
@@ -27,7 +29,7 @@ The corpus contains public sector information licensed under the Open Government
 
 ## Reproduce from the frozen inputs
 
-Use Python 3.11 or newer. The analytical core uses the standard library. Only site generation requires Jinja2 and markdown-it-py. The two downloadable archives unpack at the same repository root. First install the pinned build dependencies in a virtual environment. The computations thereafter can run offline.
+Use Python 3.11 or newer. The analytical core uses the standard library. Site generation requires Jinja2 and markdown-it-py. If working from downloads, extract the three archives named in the [replay guide](docs/REPLAY.md) into the same directory. Install the pinned build dependencies in a virtual environment. The computations thereafter can run offline. See [credits and reuse](docs/CREDITS.md) for source acknowledgements.
 
 ```sh
 python3 -m venv .venv
@@ -59,7 +61,7 @@ python3 research/empirical/analyse.py
 2. State which facts the legal test requires, where its effect extends and applies, which prior forms survive, and how the proposal affects people who cannot supply the evidence. Separate an observed discrepancy, its inferred mechanism and a policy choice. Make any contrary authority or later development visible.
 3. Give consequential proposals to a different investigator. Preserve the objection, independently checked evidence, revision, disposition and sources in research/reviews/. Do not silently replace an earlier result.
 4. For a draft, provide its corresponding dossier, clauses, notes, transition, individual test outcomes and remaining limits. Add a provision table in data/crosswalks.json, an original-source extract in tools/compare_sources.py and a controlled finite test where the rule permits it. For a new sector, add it to data/sample.txt only when the sampling question warrants a changed denominator.
-5. Edit narrative chapters in research/chapters/, add their navigation labels in tools/build.py and link related cases in data/pathways.json. Regenerate sources, publication and audits. Preserve a dated branch or copy before changing the legal baseline.
+5. Edit narrative chapters in research/chapters/ or the relevant study directory. Register the chapter in tools/library.py, add its subjects in data/subjects.json and link related cases in data/pathways.json. Regenerate sources, publication and audits. Preserve a dated branch or copy before changing the legal baseline.
 
 Original research and metadata are separated from web/assets, web/templates and the static builder. The publication does not load analytics, remote fonts, third-party scripts or external images. Native links, tables, disclosure elements and raw downloads work without JavaScript. JavaScript adds local filtering.
 
@@ -67,4 +69,4 @@ For the separate table sensitivity experiment run `python3 tools/corpus_sensitiv
 
 The definitions study has its own measurement perimeter. Run `python3 tools/definitions.py` and inspect **data/definitions.json**. Its published term index is **site/terms.html**. External source-access receipts are in **docs/source-access.json**. Use `python3 tools/source_access.py --sync` to check newly registered sources, leaving older observations dated.
 
-Run `python3 tests/rebuild.py` to extract the two generated archives into an empty temporary directory, regenerate the corpus, graph, definitions and empirical results, and compare the rebuilt publication with the release bytes. It uses the same interpreter and installed build dependencies as the caller.
+Run `python3 tests/rebuild.py` to extract the three generated archives into an empty temporary directory, regenerate the corpus, graph, definitions and empirical results, and compare the rebuilt publication with the release bytes. It uses the same interpreter and installed build dependencies as the caller.

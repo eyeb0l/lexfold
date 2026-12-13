@@ -1,0 +1,316 @@
+{
+  "sources": {
+    "../../results.json": "3cb8793d8d4069f094c3cdc67079fd1b13bdf061c5e8338f8518b742aabb74ea",
+    "../../readings.json": "944362053930f5179de49d67ea0646a7cf7ef0004116d3b79e3424467e0ec297",
+    "../../papers.json": "3fad63b93c727c2bc0d78603b25620400e4df416b4fbf4bf416c7241996ebd20",
+    "../../masks.json.xz": "53983e218e496b780da2fe543b2b4b85c5b23154e12cd262f8a226fe99563655",
+    "../seals.json": "8b07d49938773feebaac460e93547143f8ea43d7dd8ef9651e2638416489c934"
+  },
+  "judgments": 130,
+  "occurrences": 320,
+  "periods": {
+    "2025": {
+      "judgments": 49,
+      "opened": {
+        "narrow": 6,
+        "wide": 21
+      },
+      "fixed_in": 18,
+      "fixed_out": 26,
+      "free": [
+        "[2025] UKSC 11",
+        "[2025] UKSC 15",
+        "[2025] UKSC 30",
+        "[2025] UKSC 43",
+        "[2025] UKSC 49"
+      ],
+      "choices": 32,
+      "distinct_triples": 12,
+      "coverage": {
+        "narrow": [
+          [
+            6,
+            23
+          ],
+          [
+            6,
+            18
+          ]
+        ],
+        "wide": [
+          [
+            10,
+            20
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "gain": [
+          [
+            4,
+            20
+          ],
+          [
+            7,
+            21
+          ]
+        ]
+      },
+      "minimum_missed_by_wide": 8,
+      "minimum_yield_advantage": [
+        48,
+        126
+      ],
+      "attaining_inclusions": [
+        "[2025] UKSC 15",
+        "[2025] UKSC 30",
+        "[2025] UKSC 43"
+      ]
+    },
+    "2024": {
+      "judgments": 43,
+      "opened": {
+        "narrow": 8,
+        "wide": 26
+      },
+      "fixed_in": 24,
+      "fixed_out": 16,
+      "free": [
+        "[2024] UKSC 28",
+        "[2024] UKSC 40",
+        "[2024] UKSC 43"
+      ],
+      "choices": 8,
+      "distinct_triples": 6,
+      "coverage": {
+        "narrow": [
+          [
+            6,
+            26
+          ],
+          [
+            7,
+            25
+          ]
+        ],
+        "wide": [
+          [
+            15,
+            24
+          ],
+          [
+            18,
+            27
+          ]
+        ],
+        "gain": [
+          [
+            9,
+            25
+          ],
+          [
+            11,
+            26
+          ]
+        ]
+      },
+      "minimum_missed_by_wide": 9,
+      "minimum_yield_advantage": [
+        20,
+        208
+      ],
+      "attaining_inclusions": [
+        "[2024] UKSC 28",
+        "[2024] UKSC 43"
+      ]
+    },
+    "2026": {
+      "judgments": 38,
+      "opened": {
+        "narrow": 12,
+        "wide": 20
+      },
+      "fixed_in": 15,
+      "fixed_out": 21,
+      "free": [
+        "[2026] UKSC 11",
+        "[2026] UKSC 14"
+      ],
+      "choices": 4,
+      "distinct_triples": 3,
+      "coverage": {
+        "narrow": [
+          [
+            8,
+            17
+          ],
+          [
+            8,
+            15
+          ]
+        ],
+        "wide": [
+          [
+            9,
+            17
+          ],
+          [
+            9,
+            15
+          ]
+        ],
+        "gain": [
+          [
+            1,
+            17
+          ],
+          [
+            1,
+            15
+          ]
+        ]
+      },
+      "minimum_missed_by_wide": 6,
+      "minimum_yield_advantage": [
+        52,
+        240
+      ],
+      "attaining_inclusions": []
+    },
+    "all": {
+      "judgments": 130,
+      "opened": {
+        "narrow": 26,
+        "wide": 67
+      },
+      "fixed_in": 57,
+      "fixed_out": 63,
+      "free": [
+        "[2024] UKSC 28",
+        "[2024] UKSC 40",
+        "[2024] UKSC 43",
+        "[2025] UKSC 11",
+        "[2025] UKSC 15",
+        "[2025] UKSC 30",
+        "[2025] UKSC 43",
+        "[2025] UKSC 49",
+        "[2026] UKSC 11",
+        "[2026] UKSC 14"
+      ],
+      "choices": 1024,
+      "distinct_triples": 60,
+      "coverage": {
+        "narrow": [
+          [
+            20,
+            66
+          ],
+          [
+            21,
+            58
+          ]
+        ],
+        "wide": [
+          [
+            34,
+            61
+          ],
+          [
+            40,
+            63
+          ]
+        ],
+        "gain": [
+          [
+            14,
+            62
+          ],
+          [
+            19,
+            62
+          ]
+        ]
+      },
+      "minimum_missed_by_wide": 23,
+      "minimum_yield_advantage": [
+        326,
+        1742
+      ],
+      "attaining_inclusions": [
+        "[2024] UKSC 28",
+        "[2024] UKSC 43",
+        "[2025] UKSC 15",
+        "[2025] UKSC 30",
+        "[2025] UKSC 43"
+      ]
+    }
+  },
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "name": "Lexfold.Opening.least_margin",
+        "file": "Opening.lean",
+        "line": 92,
+        "meaning": "For nested searches, take the fewest possible positive hits for the narrow search and the most possible positive hits among the extra judgments. Whenever this gives a non-negative yield advantage to the narrow search, that advantage is a minimum and a single choice attains it."
+      },
+      {
+        "name": "Lexfold.Opening.primary",
+        "file": "Opening.lean",
+        "line": 307,
+        "meaning": "In 2025 all six judgments opened by the narrow search are provisionally positive. Widening to 21 opens four to seven more positives and still misses at least eight. Coverage rises by 4/20 to 7/21. The narrow search’s yield advantage is at least 8/21 and can be exactly that."
+      },
+      {
+        "name": "Lexfold.Opening.previous",
+        "file": "Opening.lean",
+        "line": 313,
+        "meaning": "In 2024 widening the reading list from eight to 26 judgments opens nine to eleven more positives and still misses at least nine. Coverage rises by 9/25 to 11/26. The narrow search’s minimum yield advantage is 5/52."
+      },
+      {
+        "name": "Lexfold.Opening.through_december_first",
+        "file": "Opening.lean",
+        "line": 319,
+        "meaning": "Up to 1 December 2026 widening the list from twelve to twenty judgments opens one more positive and still misses at least six. Coverage rises by 1/17 to 1/15. The narrow search’s minimum yield advantage is 13/60."
+      },
+      {
+        "name": "Lexfold.Opening.combined",
+        "file": "Opening.lean",
+        "line": 325,
+        "meaning": "Across all 130 judgments the wider search opens 67 against 26. It finds fourteen to nineteen more positives and still misses at least 23. Coverage rises by 14/62 to 19/62. The narrow search’s minimum yield advantage is 163/871."
+      }
+    ],
+    "controls": {
+      "disagreement": "Making [2025] UKSC 43 a double yes breaks the primary and combined certificates.",
+      "swap": "Exchanging the answers for [2025] UKSC 1 and 2 preserves all totals but fails two citation checks.",
+      "premise": "Requiring unanimity on the 2025 readings compiles but fails the independent statement."
+    },
+    "trace_sha256": "a4d0097628165066527e18b6e313f76e0be77d6efa0b2afc2847b0d8ca5b9003",
+    "inputs": {
+      "../fractions/Fractions.lean": "affe02e1231921fd82762cf1fd1fa67ef335e81a84b2e3e0ed247a544120e801",
+      "Opening.lean": "32005d710283e2bd9aa03f3ca811d45cd5d6953ab8f09feba98aa1ecd8ab25d6",
+      "Statements.lean": "dbeb8cf1885f393150c6f12777a17feefb526744184e5feb14cdf4018fd11bd2",
+      "Trace.lean": "3051403e7c8f776db16ba4bcc8c398df0129bcd99014402945e5ee3887f5ace3",
+      "counts.py": "eafea347e424c60f78f38848c582fb1c6d09c07a3c105e5225cb187998446eae",
+      "descriptions.json": "cdbcbe156c8d939f39ea38125924ce31366fa0222e3a30862e66ea4fae7b8d56",
+      "verify.py": "771501552a1ed963771998d881e35426fd2ad148690911fb6a320b6c20a39eda",
+      "../locations/verify.py": "4c8d57594e687865f07c258d183b5de2bc936f0acd7af09be46202aa20fa54dd",
+      "../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92"
+    }
+  }
+}

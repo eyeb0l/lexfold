@@ -24,7 +24,7 @@
       "https://www.legislation.gov.uk/ukpga/2004/34/section/215B/2025-01-01",
       "https://www.newcastle.gov.uk/sites/default/files/2019-05/Guidance%20for%20Landlords%20and%20Agents.pdf"
     ],
-    "priority": "Reserve for a suitable Bill",
+    "priority": "Resolve a discrepancy",
     "related": [
       "LX-IMM-01",
       "HOU-02",
@@ -34,7 +34,8 @@
       "CJ-01",
       "CO-01",
       "TRA-01"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "HOU-02",
@@ -60,7 +61,7 @@
       "https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2025-01-01",
       "https://www.legislation.gov.uk/nisr/2023/20/made"
     ],
-    "priority": "Reconcile evidence now",
+    "priority": "Try it with readers",
     "related": [
       "LX-IMM-01",
       "HOU-01",
@@ -70,7 +71,8 @@
       "CJ-01",
       "CO-01",
       "TRA-01"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "HOU-03",
@@ -96,7 +98,7 @@
       "https://www.legislation.gov.uk/ukpga/2015/20/notes/division/5/31",
       "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/40"
     ],
-    "priority": "Pilot with users",
+    "priority": "Try it with readers",
     "related": [
       "INF-01",
       "DAT-01",
@@ -108,7 +110,8 @@
       "PLN-03",
       "SS-01",
       "INF-04"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "PLN-01",
@@ -135,7 +138,7 @@
       "https://www.legislation.gov.uk/asc/2023/3/section/97/2025-01-01",
       "https://www.n-kesteven.gov.uk/sites/default/files/2023-01/englished_heritage_stat_e_form.pdf"
     ],
-    "priority": "Reserve for a suitable Bill",
+    "priority": "Try it with readers",
     "related": [
       "INF-01",
       "DAT-01",
@@ -147,7 +150,8 @@
       "HOU-03",
       "SS-01",
       "INF-04"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "PLN-02",
@@ -173,7 +177,7 @@
       "https://cadw.gov.wales/advice-support/historic-environment-wales-act-2023/secondary-legislation",
       "https://www.gov.wales/sites/default/files/publications/2024-08/historic-environment-wales-act-2023-letter-to-heads-of-planning.pdf"
     ],
-    "priority": "Pilot with users",
+    "priority": "Resolve a discrepancy",
     "related": [
       "REP-01",
       "LX-MAINT-01",
@@ -181,7 +185,8 @@
       "LX-CRIM-01",
       "DAT-02",
       "TX-01"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "PLN-03",
@@ -203,7 +208,7 @@
       "https://www.legislation.gov.uk/ukpga/1990/9/section/9/2025-01-01",
       "https://supremecourt.uk/uploads/uksc_2019_0001_judgment_12d990b85b.pdf"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Try it with readers",
     "related": [
       "INF-01",
       "DAT-01",
@@ -215,7 +220,8 @@
       "HOU-03",
       "SS-01",
       "INF-04"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "ENV-01",
@@ -238,7 +244,7 @@
       "https://www.legislation.gov.uk/uksi/2024/47/regulation/3/2025-01-01",
       "https://www.nao.org.uk/reports/implementing-statutory-biodiversity-net-gain/"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Resolve a discrepancy",
     "related": [
       "ENV-02",
       "LOC-01",
@@ -247,7 +253,8 @@
       "CON-02",
       "EM-02",
       "INF-03"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "ENV-02",
@@ -269,7 +276,7 @@
       "https://www.supremecourt.uk/cases/judgments/uksc-2022-0064",
       "https://www.legislation.gov.uk/uksi/2017/571/regulation/18/2025-01-01"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Try it with readers",
     "related": [
       "ENV-01",
       "LOC-01",
@@ -278,7 +285,8 @@
       "CON-02",
       "EM-02",
       "INF-03"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "LOC-01",
@@ -302,7 +310,7 @@
       "https://www.legislation.gov.uk/uksi/2012/2089/regulation/13/2025-01-01",
       "https://www.gov.uk/government/publications/open-and-accountable-local-government-plain-english-guide"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Agree who checks what",
     "related": [
       "ENV-01",
       "ENV-02",
@@ -311,7 +319,8 @@
       "CON-02",
       "EM-02",
       "INF-03"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "TRA-01",
@@ -334,7 +343,7 @@
       "https://www.legislation.gov.uk/ukpga/2024/10/section/99/2025-01-01",
       "https://www.gov.uk/government/publications/traffic-regulation-orders-research-into-creating-a-data-platform"
     ],
-    "priority": "Pilot with users",
+    "priority": "Try it with readers",
     "related": [
       "LX-IMM-01",
       "HOU-01",
@@ -344,7 +353,8 @@
       "PR-01",
       "CJ-01",
       "CO-01"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "REP-01",
@@ -373,7 +383,7 @@
       "https://www.legislation.gov.uk/uksi/1995/3061/made",
       "https://www.scotlawcom.gov.uk/sites/default/files/2026-02/Annual_Report_2023_-_Published_Version.pdf"
     ],
-    "priority": "Reserve for a suitable Bill",
+    "priority": "Leave the provision in place",
     "related": [
       "LX-MAINT-01",
       "LX-MAINT-02",
@@ -381,7 +391,8 @@
       "DAT-02",
       "PLN-02",
       "TX-01"
-    ]
+    ],
+    "decision": "pause"
   },
   {
     "id": "INF-01",
@@ -410,7 +421,7 @@
       "https://ico.org.uk/action-weve-taken/decision-notices/2024/07/ic-277736-j5z7/",
       "https://ico.org.uk/action-weve-taken/decision-notices/2024/01/ic-176096-y7h5/"
     ],
-    "priority": "Pilot with users",
+    "priority": "Try it with readers",
     "related": [
       "DAT-01",
       "FIN-01",
@@ -422,7 +433,8 @@
       "HOU-03",
       "SS-01",
       "INF-04"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "INF-02",
@@ -448,7 +460,7 @@
       "https://ico.org.uk/action-weve-taken/decision-notices/2024/07/ic-277736-j5z7/",
       "https://unece.org/DAM/env/pp/Publications/Aarhus_Implementation_Guide_interactive_eng.pdf"
     ],
-    "priority": "Pilot with users",
+    "priority": "Try it with readers",
     "related": [
       "LX-IMM-01",
       "HOU-01",
@@ -458,7 +470,8 @@
       "CJ-01",
       "CO-01",
       "TRA-01"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "INF-03",
@@ -482,7 +495,7 @@
       "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01",
       "https://assets.publishing.service.gov.uk/media/67570940f96f5424a4b877d2/foi-statistics-q3-2024-published-data.csv"
     ],
-    "priority": "Pilot with users",
+    "priority": "Agree who checks what",
     "related": [
       "ENV-01",
       "ENV-02",
@@ -491,7 +504,8 @@
       "FIN-02",
       "CON-02",
       "EM-02"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "DAT-01",
@@ -513,7 +527,7 @@
       "https://www.legislation.gov.uk/ukpga/2018/12/schedule/2/2025-01-01",
       "https://www.legislation.gov.uk/eur/2016/679/article/15/2025-01-01"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Agree who checks what",
     "related": [
       "INF-01",
       "FIN-01",
@@ -525,7 +539,8 @@
       "HOU-03",
       "SS-01",
       "INF-04"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "DAT-02",
@@ -545,7 +560,7 @@
       "https://www.legislation.gov.uk/eur/2016/679/article/15/2025-01-01",
       "https://www.legislation.gov.uk/ukpga/2025/18/section/78/enacted"
     ],
-    "priority": "Reconcile evidence now",
+    "priority": "Resolve a discrepancy",
     "related": [
       "REP-01",
       "LX-MAINT-01",
@@ -553,7 +568,8 @@
       "LX-CRIM-01",
       "PLN-02",
       "TX-01"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "CON-01",
@@ -580,7 +596,7 @@
       "https://www.legislation.gov.uk/uksi/2015/1630/article/6/2025-01-01",
       "https://www.gov.uk/government/publications/consumer-protection-study-2022"
     ],
-    "priority": "Pilot with users",
+    "priority": "Try it with readers",
     "related": [
       "LX-IMM-01",
       "HOU-01",
@@ -590,7 +606,8 @@
       "CJ-01",
       "CO-01",
       "TRA-01"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "CON-02",
@@ -614,7 +631,7 @@
       "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2025-01-01",
       "https://www.legislation.gov.uk/ukpga/2015/15/section/31/2025-01-01"
     ],
-    "priority": "Pilot with users",
+    "priority": "Try it with readers",
     "related": [
       "ENV-01",
       "ENV-02",
@@ -623,7 +640,8 @@
       "FIN-02",
       "EM-02",
       "INF-03"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "CO-01",
@@ -648,7 +666,7 @@
       "https://www.legislation.gov.uk/ukpga/2006/46/section/479/2025-01-01",
       "https://www.legislation.gov.uk/uksi/2024/1303/made"
     ],
-    "priority": "Pilot with users",
+    "priority": "Resolve a discrepancy",
     "related": [
       "LX-IMM-01",
       "HOU-01",
@@ -658,7 +676,8 @@
       "PR-01",
       "CJ-01",
       "TRA-01"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "FIN-01",
@@ -684,7 +703,7 @@
       "https://www.fca.org.uk/news/warnings/financial-compliance-agency-clone-fca-authorised-firm",
       "https://www.fca.org.uk/news/warnings/wwwfcmlimitedcom-clone-fca-authorised-firm"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Try it with readers",
     "related": [
       "INF-01",
       "DAT-01",
@@ -696,7 +715,8 @@
       "HOU-03",
       "SS-01",
       "INF-04"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "FIN-02",
@@ -718,7 +738,7 @@
       "https://publications.parliament.uk/pa/ld200607/ldjudgmt/jd071031/lloyds-1.htm",
       "https://www.legislation.gov.uk/ukpga/2015/15/section/19/2025-01-01"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Try it with readers",
     "related": [
       "ENV-01",
       "ENV-02",
@@ -727,7 +747,8 @@
       "CON-02",
       "EM-02",
       "INF-03"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "INF-04",
@@ -755,7 +776,7 @@
       "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2025-01-01",
       "https://www.legislation.gov.uk/asp/2002/13/section/21/2025-01-01"
     ],
-    "priority": "Pilot with users",
+    "priority": "Resolve a discrepancy",
     "related": [
       "INF-01",
       "DAT-01",
@@ -767,7 +788,8 @@
       "PLN-03",
       "HOU-03",
       "SS-01"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "LX-IMM-01",
@@ -791,7 +813,7 @@
       "https://supremecourt.uk/uploads/uksc_2011_0182_judgment_9be2bb232f.pdf",
       "https://www.nao.org.uk/reports/handling-of-the-windrush-situation/"
     ],
-    "priority": "Pilot with users",
+    "priority": "Try it with readers",
     "related": [
       "HOU-01",
       "HOU-02",
@@ -801,7 +823,8 @@
       "CJ-01",
       "CO-01",
       "TRA-01"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "LX-CRIM-01",
@@ -823,7 +846,7 @@
       "https://www.legislation.gov.uk/ukpga/2020/9/schedule/1/2025-01-01",
       "https://lawcom.gov.uk/project/sentencing-code/"
     ],
-    "priority": "Pilot with users",
+    "priority": "Try it with readers",
     "related": [
       "REP-01",
       "LX-MAINT-01",
@@ -831,7 +854,8 @@
       "DAT-02",
       "PLN-02",
       "TX-01"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "LX-MAINT-01",
@@ -853,7 +877,7 @@
       "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2025-01-01",
       "https://lawcom.gov.uk/repeals/"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Agree who checks what",
     "related": [
       "REP-01",
       "LX-MAINT-02",
@@ -861,7 +885,8 @@
       "DAT-02",
       "PLN-02",
       "TX-01"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "LX-MAINT-02",
@@ -889,7 +914,7 @@
       "https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/33/section/1",
       "https://researchbriefings.files.parliament.uk/documents/SN07156/SN07156.pdf"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Try it with readers",
     "related": [
       "REP-01",
       "LX-MAINT-01",
@@ -897,7 +922,8 @@
       "DAT-02",
       "PLN-02",
       "TX-01"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "TX-01",
@@ -923,7 +949,7 @@
       "https://www.gov.uk/hmrc-internal-manuals/self-assessment-legal-framework/salf303",
       "https://www.gov.uk/government/calls-for-evidence/call-for-evidence-timely-payment"
     ],
-    "priority": "Reconcile evidence now",
+    "priority": "Resolve a discrepancy",
     "related": [
       "REP-01",
       "LX-MAINT-01",
@@ -931,7 +957,8 @@
       "LX-CRIM-01",
       "DAT-02",
       "PLN-02"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "EM-01",
@@ -956,7 +983,7 @@
       "https://www.gov.uk/government/publications/employment-status-review",
       "https://www.gov.uk/government/consultations/employment-status"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Try it with readers",
     "related": [
       "INF-01",
       "DAT-01",
@@ -968,7 +995,8 @@
       "HOU-03",
       "SS-01",
       "INF-04"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "EM-02",
@@ -990,7 +1018,7 @@
       "https://www.legislation.gov.uk/uksi/1998/1833/regulation/24/2025-01-01",
       "https://assets.publishing.service.gov.uk/media/58b030b6ed915d603800006b/Mr_L_Grange_v_Abellio_London_Ltd_UKEAT_0130_16_DA.pdf"
     ],
-    "priority": "Pilot with users",
+    "priority": "Try it with readers",
     "related": [
       "ENV-01",
       "ENV-02",
@@ -999,7 +1027,8 @@
       "FIN-02",
       "CON-02",
       "INF-03"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "SS-01",
@@ -1024,7 +1053,7 @@
       "https://www.bailii.org/ew/cases/EWCA/Civ/2021/1454.html",
       "https://cpag.org.uk/welfare-rights/test-cases/test-case-updates/universal-credit-benefit-cap-those-paid-4-weekly"
     ],
-    "priority": "Pilot with users",
+    "priority": "Try it with readers",
     "related": [
       "INF-01",
       "DAT-01",
@@ -1036,7 +1065,8 @@
       "PLN-03",
       "HOU-03",
       "INF-04"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "RG-01",
@@ -1057,7 +1087,7 @@
       "https://www.legislation.gov.uk/ukpga/2022/20/section/21/2025-01-01",
       "https://www.gov.uk/government/news/regulated-professions-register-launch"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Resolve a discrepancy",
     "related": [
       "INF-01",
       "DAT-01",
@@ -1069,7 +1099,8 @@
       "HOU-03",
       "SS-01",
       "INF-04"
-    ]
+    ],
+    "decision": "narrow"
   },
   {
     "id": "RG-02",
@@ -1089,7 +1120,7 @@
       "https://www.legislation.gov.uk/ukpga/2022/20/section/9/2025-01-01",
       "https://www.legislation.gov.uk/uksi/2022/936/made"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Try it with readers",
     "related": [
       "INF-01",
       "DAT-01",
@@ -1101,7 +1132,8 @@
       "HOU-03",
       "SS-01",
       "INF-04"
-    ]
+    ],
+    "decision": "replace"
   },
   {
     "id": "PR-01",
@@ -1123,7 +1155,7 @@
       "https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01",
       "https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-01-01"
     ],
-    "priority": "Reconcile evidence now",
+    "priority": "Try it with readers",
     "related": [
       "LX-IMM-01",
       "HOU-01",
@@ -1133,7 +1165,8 @@
       "CJ-01",
       "CO-01",
       "TRA-01"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "PR-02",
@@ -1154,7 +1187,7 @@
       "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01",
       "https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01"
     ],
-    "priority": "Coordinate with affected institutions",
+    "priority": "Try it with readers",
     "related": [
       "ENV-01",
       "ENV-02",
@@ -1163,7 +1196,8 @@
       "CON-02",
       "EM-02",
       "INF-03"
-    ]
+    ],
+    "decision": "retain"
   },
   {
     "id": "CJ-01",
@@ -1194,7 +1228,7 @@
       "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.27/2025-01-01",
       "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.15/2025-01-01"
     ],
-    "priority": "Reconcile evidence now",
+    "priority": "Resolve a discrepancy",
     "related": [
       "LX-IMM-01",
       "HOU-01",
@@ -1204,6 +1238,7 @@
       "PR-01",
       "CO-01",
       "TRA-01"
-    ]
+    ],
+    "decision": "narrow"
   }
 ]

@@ -1,0 +1,132 @@
+{
+  "extractor": "5.7.1",
+  "engine": "149.0.7802.0",
+  "pdf_pages_sha256": {
+    "cheshire": {
+      "1": "9bed6405dfe30848c7cd488689e6767c4afc882c5c12b61dd5d25c238f011712",
+      "20": "e2c1ef651a3a1e8569d92b9f9473e7db7b77963a5b562be66f3a24092b3e8a6e",
+      "21": "5c4344ea416910f0c4ea8217d5f6cbbe1a953cbf1a4e5b6d30f54dd47ad8345f",
+      "22": "bba163c7f0ed50ee3eb6a44208a02a0b9b28d9a526e7da2ad21ca90c3cea2932",
+      "23": "16e029260673ddf398c08c14f9cda2d5f7d0ff09e35ca689261adea4e23e2360",
+      "24": "d09eae4cbc3bfa9e2c843a05aa6d2fc9e8807a5bf27174b0bd32f8b74d32422e",
+      "25": "50ac6e7f0ca565583b119b0833d89a8d13eaa6c47f75eba16affe3d00427dd48",
+      "37": "f1d9d3249fd27c5da632971a4f9f2bfe9dfafd7f46f452bce2a370ef00aac62f",
+      "38": "9346e39beea07af5bc8a2513acd18cba073ca1e1052fd2c08ad712b1fa0b5ccf",
+      "42": "b95e330be76c01c62fe364ee48ef3426fbfe6ed6e637075d0591eed1b3efe7d5"
+    },
+    "lawcentre": {
+      "1": "0c4e5c2ede211d5a5c4ec2499084faf4b45f5ade5ee87c884413a3ebdc5f08a8",
+      "11": "387ef7a7683ce41fc4cb87e2edf50372f7eef86654406f20de6bf4fa2d478251",
+      "12": "da4837cf7e245ed7c956c5eccd81008c012ebbab236caa8d4c66345cec519eaa"
+    },
+    "consultation": {
+      "1": "5d1c13f9ba9f9a77af3472f8732517562a1878c4ddf58e3e07d39aea386455eb",
+      "79": "9dbc6d78990555016c8e6cd8cb1e71a83fe456426840696e8ba0161586d809e4"
+    },
+    "committee": {
+      "1": "80395a16424fb1daa2314e6ae247adcdae2260d296233e8951e76aae75be0289",
+      "108": "7bd922df0f05898999fa706ca242d90536c1c2264c9e39fa662a369eed88832d",
+      "109": "55a0de8145857b2cbc3ce1ce83f4a9629a518494cde918a9e945d8ddcd578d55"
+    },
+    "code": {
+      "1": "95e09a4b7d97c35ac2ea67f719bba3a23bb6b0e989fac9b7ab08411e21155ced",
+      "11": "0ab044bc539f9a308c54ee9555efa3fd40360b080cfa89cd58d83f417acc86aa",
+      "12": "0dd0b9f2534770b582e408600f8e0c3941408b9137b6356e70202523ee5d4a88",
+      "13": "e1e437d4d0f2e978cc4cd9c19722bb9337a396013b9d00476796ff3406dd234f"
+    },
+    "reference": {
+      "1": "7bd7f3087e67ba5623b9d3ca4c63856c2ed40606b2a8f902d0944253a5d45d06",
+      "3": "cf0974dba3e724cd03a9d786b3362a60b7087227076196317bade03b34d8890a",
+      "4": "67115ba961e180fbaf35a37adfebd9f5e6d93a44aa466378a5c8a8d75534e2ed",
+      "7": "b397495885b5e4fac84ad405efd78a2bce33409eced17cae7a2634eceda5ace8",
+      "8": "c150c7160d9029ff8fa25c4b121e6cb38ddb5eb173f52981f187c244e30fcd9b",
+      "9": "aedc53a8f8b3a2510f97de1b51dbe401761f27041fca8aeefdee9de6c94a138a",
+      "10": "cda614848da25eae42411c1dead63c2208cf9586c2b9229702671c293e9751d8",
+      "15": "c899c1890565d638bce529f23675b26d75ab856402cc25e81d9a78d444e2b329",
+      "16": "ebb895cd3e23f5d976e7e7762cdae224940ec796f85508288d8244656fbdae40",
+      "19": "914158aab6f22a88539438d6d4ae7c330bfe7a6b676dd54d5b4a9fee02f3fb8c",
+      "20": "dbc280a20180a629f8b878984ed8b322acf3ecf7cdfe7994de4971bf521e0e77",
+      "21": "50dedd0bcd772aff7f015108f1a5e812add3dd63c2cf276fc39bcb2352610504",
+      "22": "3b37edc8b431d3457bac3f039558e8cb2ca3928e8b4ec3c1481baa8146064f50",
+      "27": "99600f8aa9c8c7bba55d0cbe7859bf766979a392e063be03761e8d31392b7844",
+      "35": "9be9b2c23ccb79f6585b2db37d2a0693a8cbcaea60ebcc822c96d6bec90614f0",
+      "65": "4878e060088c6c5be14bc28c1a354f3cd2620e927e681c75ea6991b00c6b6af8",
+      "66": "315f318031b6515f906dead310dd3c7a196e4dafa18392f99be93b485d450a24",
+      "67": "87a0ddf7dd2b29912b802d5fad76070c7fd7ccc6581011c030f339519ca0d440",
+      "68": "f2f08fc5684a14b4c07cc2a36227adf244881d4cd1fee93a6af29f065298450a",
+      "69": "14cec2895a2f0521f2457e98b7691d458e3e259caa5895ef2ca41a51c879dcd3",
+      "70": "23e9641fd634aee740e13f6130b9d4839d790fb21f195ed328a796344ff5d949",
+      "71": "f9be5631c562fc8ae3b084de953d399a71cd7a26abcf33e411f6584fe24f6ea7",
+      "72": "cd84058985151250ad805783dd0990a8626ba2508eeeefef622d0348ceaee958",
+      "73": "9345ceeaa32959cce9b30c565c7ad41ece21e699734faecb5b4dfbfde33e6ff8",
+      "74": "76c3e99c890646b27dc20fa1c023f41433bc668f111f4348a52bea1afda9d3f2",
+      "75": "92af41d572b6f053f9ec1a37ed827a2de189d6f92c2ef00e299523b669b3da53",
+      "76": "8592157821f168cbf8c9c2419f176234e38ef771d77b9cc64c69d1ac4bb534bc",
+      "79": "1bd64b7da4d351ecd36235922a3e61268ac51b48f04df5ac3c6aed4706f062ad"
+    }
+  },
+  "html": {
+    "evidence": {
+      "proposal_sha256": "7222cca5fe139790534c454742f786175b4ff223bea8d475ed4ea09ef1e60fb9",
+      "response_sha256": "8f88a15d25816a99c8dc8f6d758894ae359e25351a936f9de006cb02468a2d4b"
+    },
+    "answer": {
+      "estimate_and_caution_sha256": "631c8e9c425c3568847472cb0a8b7a436b34aafca51f57e18fb00f928fcb12ec"
+    }
+  },
+  "matches": [
+    {
+      "paragraph": 53,
+      "page": 21,
+      "word": "overruled"
+    },
+    {
+      "paragraph": 74,
+      "page": 27,
+      "word": "overruled"
+    },
+    {
+      "paragraph": 187,
+      "page": 65,
+      "word": "overruled"
+    },
+    {
+      "paragraph": 205,
+      "page": 71,
+      "word": "overrule"
+    },
+    {
+      "paragraph": 207,
+      "page": 71,
+      "word": "overrule"
+    }
+  ],
+  "codes": [
+    {
+      "document": "2019 code",
+      "location": "2.13",
+      "questions_at_2_6": 2,
+      "text_sha256": "8ba6df7c6e929c6188953ff0db96a9805997cc891ba3d4bedde4ecb91af851a8",
+      "casefolded_sha256": "4f57933d58c71e54ad1e6baf6cc5c70bc600493a2a5515839f9a41c09500b86a",
+      "items_casefolded_sha256": [
+        "9d9c90d87f36d0ae49681d652c65d217e6ec71886a9e20dc432407176075873a",
+        "a634118803fd3aa35bcff48b367e18bdb57b12255399ea3c367344a39c9c72d4",
+        "0200bee975c7f2fb2b3e9760a05a4d8a924e7ab364fec058b6cdc200d605fe26",
+        "d8496bddd4613c3caca13e25eb3ce30d67a4da6cc3faeba25fb0b947243781b7"
+      ]
+    },
+    {
+      "document": "2026 annex",
+      "location": "2.16",
+      "questions_at_2_6": 3,
+      "text_sha256": "3007f4dc54a0c4e49171ac143e76503428c547d4515eae581b6823e06c0b67d2",
+      "casefolded_sha256": "4f57933d58c71e54ad1e6baf6cc5c70bc600493a2a5515839f9a41c09500b86a",
+      "items_casefolded_sha256": [
+        "9d9c90d87f36d0ae49681d652c65d217e6ec71886a9e20dc432407176075873a",
+        "a634118803fd3aa35bcff48b367e18bdb57b12255399ea3c367344a39c9c72d4",
+        "0200bee975c7f2fb2b3e9760a05a4d8a924e7ab364fec058b6cdc200d605fe26",
+        "d8496bddd4613c3caca13e25eb3ce30d67a4da6cc3faeba25fb0b947243781b7"
+      ]
+    }
+  ]
+}

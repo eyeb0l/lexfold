@@ -1,0 +1,37 @@
+{
+  "amending.xml": {
+    "file": "amending.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:56:41+00:00",
+    "sha256": "d9069d98b63ee3be16a95987078615b4eca5aa11c1e5190caf5f78b35905abf1",
+    "url": "https://www.legislation.gov.uk/ukpga/2016/25/schedule/10/enacted/data.xml"
+  },
+  "amendments.xml": {
+    "file": "amendments.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:56:47+00:00",
+    "sha256": "78f66e8b11b4891be45054e85157deec4440e28bcdc15a0ca92f0dc4ee532d20",
+    "url": "https://www.legislation.gov.uk/ukpga/2016/25/schedule/10/2026-12-01/data.xml"
+  },
+  "chapter.xml": {
+    "file": "chapter.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:56:53+00:00",
+    "sha256": "f11a62437c7d82cad26699a1b82d477e10f1479b09e6e1ba60cc55441c16f92b",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/part/4/chapter/3/2026-12-01/data.xml"
+  },
+  "current.xml": {
+    "file": "current.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:57:04+00:00",
+    "sha256": "e11aee4530c3ba12bdde82711d9f0f0399263804e2eac9f2858d30ac0399e558",
+    "url": "https://www.legislation.gov.uk/ukpga/2016/25/contents/2026-12-01/data.xml"
+  },
+  "other.xml": {
+    "file": "other.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:56:58+00:00",
+    "sha256": "d1e5d2f5005f9692d6d5aaaabfac209e55faa2d5bbb305fabcd836900c724c50",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/87/2026-12-01/data.xml"
+  }
+}

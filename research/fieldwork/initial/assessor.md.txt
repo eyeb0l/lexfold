@@ -1,0 +1,94 @@
+# Payments on account · Assessor guide
+
+**Withhold from readers · version 1 · no participant results**
+
+Use the [protocol](README.md) and the [source sheet](sources.md). All case numbers refer to the printed files, regardless of order. Every sum below is in pounds. Where payments are required, the figure given is payable **twice**, by 31 January and 31 July 2025 respectively. Dates are supplied context and carry no mark.
+
+## Answer key
+
+The 2023–24 excess is the assessment less adjusted deductions. Compare it with £1,000 and one fifth of the assessment. A single failed condition suffices to rule out payments. The figures give exact whole-pound fifths and halves. The nearest miss is £2, so no case turns on how a return handles pence. The letters after each heading give the minimum source references for full citation credit. Accept equivalent statutory pinpoints. The [structured key](keys.json) lists alternative deductions, excesses and instalments in file order. A zero in `each` means no payments for that branch. A null `claim` means no claim was made.
+
+### 1 · Cash equality · C F I
+
+- **A1 — £500 each.** The excess is £1,000. A fifth is £800.
+- **B1 — £500 each.** The excess is £1,000. A fifth is £700.
+
+Exactly £1,000 passes. A strict cash test would omit both instalments.
+
+### 2 · Conflicting deductions · E C F I
+
+- **A2 — Hold.** A fifth is £1,100. Deducting £4,390 leaves £1,110, giving £555 each. Deducting £4,410 leaves £1,090, giving none.
+- **B2 — Hold.** A fifth is £1,300. Deducting £5,210 leaves £1,290, giving none. Deducting £5,190 leaves £1,310, giving £655 each.
+
+Ask which record gives the correct adjusted 2023–24 deduction. Both possible excesses pass the cash test. Only one reaches the fraction. Choosing either record without support risks demanding money early or missing a payment.
+
+### 3 · A discrepancy that cannot alter the answer · F
+
+- **A3 — None.** A fifth is £1,400. The excesses are £1,398 and £1,396 in file order.
+- **B3 — None.** A fifth is £1,200. The excesses are £1,196 and £1,198 in file order.
+
+Both alternatives fail the fraction despite passing the cash test. A reader may flag the records for reconciliation while still deciding this question. Rounding to a whole percentage could create a false instruction to pay.
+
+### 4 · A smaller estimate for the payment year · C F I R
+
+- **A4 and B4 — £450 each.** The prior excess is £1,000. A fifth is £1,000. The valid claim gives a new basis of £900.
+
+Both minima are met exactly. Under section 59A(4) halve the stated sum. Testing the estimate against the cash minimum again would omit both payments. Ignoring the claim would demand £50 too much each time. The identical file is a shared check across forms.
+
+### 5 · The same sum in the previous year · C
+
+- **A5 — None.** The excess is £900. A fifth is £700.
+- **B5 — None.** The excess is £900. A fifth is £800.
+
+Here £900 is the preceding year's excess. It fails the cash test even though the assessment itself exceeds £1,000. No payments on account tells us nothing conclusive about final liability.
+
+### 6 · Fraction equality · C F I
+
+- **A6 — £600 each.** The excess is £1,200. A fifth is £1,200.
+- **B6 — £700 each.** The excess is £1,400. A fifth is £1,400.
+
+Exactly 80% deducted leaves exactly one fifth. Excluding equality would omit both payments. Cases 1 and 6 isolate the two boundaries that coincide in case 4.
+
+## Mark before revealing the group
+
+Have two assessors mark independently from packet codes and answers stripped of presentation labels. Hide times, confidence and group until the decisions are fixed. A reader's wording may reveal the card. Note any such disclosure. Resolve differences against the dated provisions with an independent adjudicator and preserve both original marks. Pause if the key is legally uncertain.
+
+Assign **one decision code per case**, using the first applicable row. Score the instruction the reader actually gave, including explicit conditional instructions. Distinguish a rough calculation from the final answer.
+
+| Code | Meaning | Rule |
+| --- | --- | --- |
+| M | Material error | An instruction to pay when nothing is due, to pay nothing when money is due or to pay the wrong amount, including a wrong stated branch or any unconditional answer to case 2. A correct final answer with a crossed-out slip is not M. |
+| U | Unnecessary referral | The reader explicitly withholds a decision on a determinate file, including case 3. Merely flagging a discrepancy alongside the correct decision is acceptable. |
+| O | Incomplete | No usable answer, a missing amount, or a hold in case 2 without identifying the missing fact and both outcomes. Record whether skipped, partly answered, timed out or never reached. |
+| C | Correct decision | The exact instruction above. For case 2 require the hold, the check and both conditional results. For case 3 accept an unambiguous decision of none even if the working is missing. |
+
+Mark **reason** and **authority** independently as 1 or 0. A reason mark needs correct decisive working, including both branches for cases 2 and 3 and the two stages for case 4. One failing test with figures suffices for case 5. Authority needs the listed provisions or letters linked to the decision. An unexplained list of every letter earns no credit. Keep wrong reasons visible even when the answer is right. Record confidence as low, medium, high or missing. Never offset an M with points for reasoning or speed.
+
+### Blank session record
+
+Packet __________  Form _____  Order row _____  Time allowance _____
+
+Keep the allocation list separate until marking is closed. Record seconds cumulatively in presentation order. Enter a dash for unavailable fields, never zero seconds for an unreached case.
+
+| File | Seconds | Decision | Reason | Authority | Confidence | Pass, timeout or other note |
+| --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | |
+| | | | | | | |
+| | | | | | | |
+| | | | | | | |
+| | | | | | | |
+| | | | | | | |
+
+## What to report
+
+1. **Primary harm measure.** Within each presentation report readers with at least one M over all readers whose records may be retained. Give counts, denominators and the card proportion minus the source-only proportion. Also show the upper bound obtained by adding every reader with O but no M to the numerator. Show withdrawals separately where consent permits. Count readers once, never six independent trials per person.
+2. Show results by form and case, including first-position decisions, unnecessary referrals, incomplete work, unsupported correct answers and high-confidence material errors. Report how often each reader got **both** cases 4 and 5 right and **both** cases 2 and 3 right. Give the number completing six correct decisions with full reasons and authority.
+3. For those fully supported six-case completions only, give median total task time and range alongside the number qualifying and all exclusions. Separate adjusted time limits. If nobody qualifies, report no comparable time. Show elapsed time to stopping for others separately. Different people may qualify under each presentation. A faster median alone cannot establish a benefit.
+
+## When to stop or retest
+
+Stop immediately for a defective source, ambiguous case, compromised allocation, unusable format or exposure to answers. After each block of four, pause both groups for any high-confidence M or unconditional advice on case 2. Review masked responses before more sessions. Resume the same version only if the issue was an individual slip and the independent reviewer confirms the packet is sound. Otherwise revise, recheck and start a fresh series with new readers. Keep earlier findings separate.
+
+At the end, any M with the card requires review before reuse. If the card group has as many or more readers with M, more unnecessary referrals or more incomplete cases, there is no case here for adopting it on speed. If neither group errs, the error hypothesis remains open. Examine whether the tasks were too easy. Even a favourable pattern justifies at most a larger, independently reviewed trial with a predeclared safety margin, sample size and maintenance costs. Recheck the legal inputs after changes before any retest.
+
+The planned sample is self-selected. The forms target the same distinctions but may differ in difficulty. Repetition, reference-reading time and the visibility of conflicting figures could all affect performance. These files cannot estimate error rates in real returns, assess liability, show a revenue gain or establish that a statutory rewrite is needed.

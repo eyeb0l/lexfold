@@ -1,0 +1,84 @@
+{
+  "headline": "When a charging order must reach a creditor abroad",
+  "summary": "One XML address appears beside both the old location and the working text. Following the amendment into rule 73.7(8) answers a specific question about permission to serve. The duty to serve remains.",
+  "as_of": "2025-01-01",
+  "territory": "England and Wales",
+  "claims": [
+    {
+      "id": "move",
+      "title": "A drafting error followed by an express move",
+      "finding": "From 1 October 2022 an amendment directed insertion after paragraph (7) of rule 73.3, which ended at (5). From 6 April 2023 a second instrument moved that very paragraph to rule 73.7(8). Its references to (1) and (5) now point to the two service duties.",
+      "limit": "The move supplies a clear answer for a fresh 2024 application. Whether the original provision could already have been read that way between the two dates is a separate question of interpretation.",
+      "sources": [
+        {"label": "SI 2016/234, rules 2, 14 and 24 and Schedule 1", "url": "https://www.legislation.gov.uk/uksi/2016/234/made"},
+        {"label": "SI 2022/783, rules 1 and 30", "url": "https://www.legislation.gov.uk/uksi/2022/783/pdfs/uksi_20220783_en.pdf#page=24"},
+        {"label": "SI 2023/105, rules 1 and 36", "url": "https://www.legislation.gov.uk/uksi/2023/105/pdfs/uksi_20230105_en.pdf#page=18"}
+      ]
+    },
+    {
+      "id": "address",
+      "title": "Two locations, one address",
+      "finding": "Both paragraphs numbered (8) carry the XML identifier rule-73.3-8 and the same dated address. Under rule 73.3 the text consists of dots. Under 73.7 the wording matches the 2022 insertion. Both annotations describe the move.",
+      "limit": "Preserving an old identifier could support continuity. The two entries do not imply two operative provisions. Check both parent rules before citing the text.",
+      "sources": [
+        {"label": "CPR 73.3 on 1 January 2025", "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.3/2025-01-01"},
+        {"label": "CPR 73.7 on 1 January 2025", "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.7/2025-01-01"},
+        {"label": "Justice UK, Part 73", "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part73"}
+      ]
+    },
+    {
+      "id": "creditor",
+      "title": "Who must serve whom?",
+      "finding": "Suppose a judgment creditor has an interim charging order over English land. A bank identified in the application as another creditor is in the UAE and is not a party. The judgment creditor must serve it with copies of the application notice, interim order and any filed supporting documents. Rule 73.7(8) removes the need for permission to serve them out of the jurisdiction.",
+      "limit": "The creditor must also serve the other required recipients. A permissible method, effective service and any need for an order authorising an alternative method are separate questions.",
+      "sources": [
+        {"label": "CPR 73.7(1), (5), (7)(d) and (8)", "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/73.7/2025-01-01"},
+        {"label": "Practice Direction 73, paragraphs 1.1–1.2", "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part73/pd_part73"},
+        {"label": "CPR 6.1 and 6.38–6.40", "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06"}
+      ]
+    },
+    {
+      "id": "cesfin",
+      "title": "Why the earlier judgment matters",
+      "finding": "In Cesfin Ventures, Master Kaye treated permission to serve out on a non-party creditor in the UAE and permission for alternative service as separate questions. The judgment explains why that creditor needs notice and a chance to object.",
+      "limit": "This was a High Court hearing in 2021. Paragraph (8) had yet to be inserted. Applying that earlier permission requirement to this later example would overlook the intervening rule change.",
+      "sources": [
+        {"label": "Cesfin Ventures [2021] EWHC 3311 (Ch), [6]–[8], [12], judgment extract", "url": "https://vlex.co.uk/vid/cesfin-ventures-llc-v-879594009"},
+        {"label": "Chancery Guide, paragraph 31.28", "url": "https://www.judiciary.uk/wp-content/uploads/2022/09/Chancery-Guide.pdf#page=212"}
+      ]
+    },
+    {
+      "id": "dates",
+      "title": "When the order stays at the Centre",
+      "finding": "Assume the Civil National Business Centre makes the interim order on 6 November 2024. Without a rule 73.4(6) transfer, service is due by 27 November. The creditor must file a certificate for each person served and a statement of the sum due by 4 December. If the bank is validly served on 18 November, its own deadline to file and serve written grounds of objection is 16 December.",
+      "limit": "These dates assume unchanged time limits. A service or filing extension may be sought at the Centre. Missing a deadline does not by itself determine the fate of the application.",
+      "sources": [
+        {"label": "CPR 73.7(1)–(3) and 73.10(2)–(7)", "url": "https://www.legislation.gov.uk/uksi/1998/3132/part/73/2025-01-01"},
+        {"label": "CPR 2.8, counting days", "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.8/2025-01-01"}
+      ]
+    },
+    {
+      "id": "transfer",
+      "title": "Change one fact and the hearing sets the deadline",
+      "finding": "If the judge instead transfers the matter under rule 73.4(6) for a hearing on 18 December 2024, the last day for service is 26 November. There must be 21 clear days between service and the hearing. The court serves the hearing notice. The judgment creditor still serves the documents.",
+      "limit": "The creditor may produce the certificate at the hearing or file it at least two clear days beforehand. A later transfer after objections under rule 73.10(3) is a different event.",
+      "sources": [
+        {"label": "CPR 73.4(6)–(7), 73.7(5)–(8) and 73.10A", "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part73"},
+        {"label": "CPR 2.8(2)–(5) and examples", "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part02"}
+      ]
+    },
+    {
+      "id": "table",
+      "title": "The same symptom can have a different explanation",
+      "finding": "In the scope table in rule 2.1(2), items 5, 6 and 7 share one XML address. Family proceedings, adoption proceedings and High Court election petitions are distinct entries. Amendments added items 6 and 7 separately.",
+      "limit": "Rule 2.1(2) preserves any application of the CPR by another enactment. The second column for items 5 and 6 differs between the Justice UK page and the revised legislation. The 2011 Order includes a transitional exception.",
+      "sources": [
+        {"label": "CPR 2.1(2) and table", "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/2025-01-01"},
+        {"label": "SI 1999/1008, rule 3", "url": "https://www.legislation.gov.uk/uksi/1999/1008/rule/3/made"},
+        {"label": "SI 2003/1242, rule 3", "url": "https://www.legislation.gov.uk/uksi/2003/1242/article/3/made"},
+        {"label": "SI 2011/1045, articles 18 and 39", "url": "https://www.legislation.gov.uk/uksi/2011/1045/made"},
+        {"label": "Justice UK, Part 2", "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part02"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T07:26:59+00:00",
+        "url": "https://www.legislation.gov.uk/ukcm/2021/2/section/12/subsection/12"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukcm/2021/2/section/12/subsection/12",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T07:26:59+00:00",
+    "url": "https://www.legislation.gov.uk/ukcm/2021/2/section/12/subsection/12"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T07:27:05+00:00",
+        "url": "https://www.legislation.gov.uk/ukcm/2018/3/section/83/subsection/9"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukcm/2018/3/section/83/subsection/9",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T07:27:05+00:00",
+    "url": "https://www.legislation.gov.uk/ukcm/2018/3/section/83/subsection/9"
+  },
+  "3.html": {
+    "chain": [
+      {
+        "http": 404,
+        "observed": "2026-12-13T07:27:10+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/41/section/138/paragraph/j"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/41/section/138/paragraph/j",
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T07:27:10+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/41/section/138/paragraph/j"
+  },
+  "4.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T07:27:15+00:00",
+        "url": "https://www.legislation.gov.uk/ukcm/2021/2/section/12/12"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:27:21+00:00",
+        "url": "https://www.legislation.gov.uk/ukcm/2021/2/section/12#section-12-12"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukcm/2021/2/section/12#section-12-12",
+    "file": "4.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:27:21+00:00",
+    "sha256": "bfd6370e1b7ca84fcbbbe240fdbae8eed040782b0cf63907e4989777a42e5f9a",
+    "url": "https://www.legislation.gov.uk/ukcm/2021/2/section/12/12"
+  },
+  "5.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T07:27:27+00:00",
+        "url": "https://www.legislation.gov.uk/ukcm/2018/3/section/83/9"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:27:32+00:00",
+        "url": "https://www.legislation.gov.uk/ukcm/2018/3/section/83#section-83-9"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukcm/2018/3/section/83#section-83-9",
+    "file": "5.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:27:32+00:00",
+    "sha256": "7a63c161e21d0c318d64118312d4bacf94ad5d2e40c776dd5c8f80a228b57649",
+    "url": "https://www.legislation.gov.uk/ukcm/2018/3/section/83/9"
+  },
+  "6.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T07:27:38+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/41/section/138/2/j"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:27:43+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/41/section/138#section-138-2-j"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/41/section/138#section-138-2-j",
+    "file": "6.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:27:43+00:00",
+    "sha256": "7ba074dedc9c7a43f3cbe81b0e6873831e2104ca00aa9984233d9044b99b2ac6",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/41/section/138/2/j"
+  }
+}

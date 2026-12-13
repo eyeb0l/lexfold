@@ -1,0 +1,220 @@
+{
+  "experiment": {
+    "dated_rows": 30,
+    "answers": 360,
+    "regimes": {
+      "any": {
+        "classes": 30,
+        "informative": 17,
+        "minimum": [
+          "0002",
+          "0022",
+          "0111",
+          "1000"
+        ],
+        "indispensable": [
+          "1000"
+        ]
+      },
+      "later_decision": {
+        "classes": 24,
+        "informative": 13,
+        "minimum": [
+          "0001",
+          "0002",
+          "0022",
+          "0112",
+          "1000"
+        ],
+        "indispensable": [
+          "0001",
+          "0002",
+          "1000"
+        ]
+      },
+      "later_application": {
+        "classes": 24,
+        "informative": 13,
+        "minimum": [
+          "0002",
+          "0011",
+          "0022",
+          "0122",
+          "1000"
+        ],
+        "indispensable": [
+          "0022",
+          "0122",
+          "1000"
+        ]
+      },
+      "distinct": {
+        "classes": 21,
+        "informative": 11,
+        "minimum": [
+          "0001",
+          "0002",
+          "0012",
+          "0022",
+          "0122",
+          "1000"
+        ],
+        "indispensable": [
+          "0001",
+          "0002",
+          "0012",
+          "0022",
+          "0122",
+          "1000"
+        ]
+      }
+    }
+  },
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "id": "preserve_order",
+        "line": 99,
+        "meaning": "Every ordered history has an allowed code, including the restrictions on sharing the middle day."
+      },
+      {
+        "id": "preserve_answer",
+        "line": 108,
+        "meaning": "Encoding the five dates preserves the answer to each of the twelve checks."
+      },
+      {
+        "id": "preserve_lists",
+        "line": 113,
+        "meaning": "A list of histories separates the checks exactly when its list of codes does."
+      },
+      {
+        "id": "ordinary_contrast",
+        "line": 129,
+        "meaning": "Every separating list needs 1000, so an earlier day and room for all required waits must exist."
+      },
+      {
+        "id": "minimum_shape",
+        "line": 273,
+        "meaning": "Every separating list has at least four rows plus one per strict step, with equality fixing the codes up to permutation."
+      },
+      {
+        "id": "sufficient",
+        "line": 297,
+        "meaning": "Any list containing the displayed minimum codes separates every pair of checks."
+      },
+      {
+        "id": "realise_code",
+        "line": 330,
+        "meaning": "Given an earlier day and room for the waits, every allowed code has an explicit ordered history."
+      },
+      {
+        "id": "witness",
+        "line": 369,
+        "meaning": "The constructed histories realise the minimum codes and separate all twelve checks at the stated size."
+      },
+      {
+        "id": "feasible",
+        "line": 383,
+        "meaning": "A fixed list fits a budget exactly when the dates have enough room and the budget covers four rows plus one per strict step."
+      },
+      {
+        "id": "april",
+        "line": 395,
+        "meaning": "For 30 October 2024 and the two April 2025 cut-offs, the four minimum budgets are four, five, five and six."
+      },
+      {
+        "id": "alternative",
+        "line": 403,
+        "meaning": "With same-day steps allowed, a six-row list separates every pair without either 0002 or 0022."
+      },
+      {
+        "id": "indispensable",
+        "line": 427,
+        "meaning": "The specified essential codes are exactly those found in every separating list of any length."
+      },
+      {
+        "id": "catalogue_exact",
+        "line": 451,
+        "meaning": "Whenever separation is possible, the catalogue contains exactly the codes realised by ordered histories."
+      },
+      {
+        "id": "class_totals",
+        "line": 475,
+        "meaning": "The four regimes have 30, 24, 24 and 21 codes, giving 17, 13, 13 and 11 distinct nonconstant answer patterns."
+      }
+    ],
+    "mutations": [
+      [
+        "old < D",
+        "old ≤ D",
+        ".application, .full, .first",
+        [
+          739189,
+          739189,
+          739189,
+          739189,
+          739189
+        ]
+      ],
+      [
+        "later ≤ last",
+        "later < last",
+        ".grant, .decision, .first",
+        [
+          739188,
+          739188,
+          739370,
+          739370,
+          739370
+        ]
+      ],
+      [
+        ".full => x.full",
+        ".full => x.enquiry",
+        ".grant, .full, .first",
+        [
+          739188,
+          739188,
+          739370,
+          739371,
+          739371
+        ]
+      ],
+      [
+        ".second => C + 1",
+        ".second => C + 2",
+        ".grant, .decision, .second",
+        [
+          739188,
+          739188,
+          739370,
+          739370,
+          739372
+        ]
+      ]
+    ],
+    "restriction": "Adding a positive-budget premise excludes zero from the April statement.",
+    "examples_sha256": "ab20f328ed63a2f1a4d9b737e21757e087e3bbc9becfca7ad7aad2b61b039efc",
+    "inputs": {
+      "Windows.lean": "1ee777def5867b4f755e7974a747f1abaa4fc007fe3e9236a156e775f9e6b7a8",
+      "Statements.lean": "df32d00c8746916cbba1699d8737c05974209c150d88149bc56be50ce908f0ae",
+      "verify.py": "ab620da079fcf2088a7b89e9018447efac14ca69c163326de0f4ed62a1a8e05f",
+      "../../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92"
+    }
+  }
+}

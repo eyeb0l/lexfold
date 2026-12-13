@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% block main %}
+{{ intro(title,'A list of definitions follows each numbered passage below. Sometimes it completes the sentence. Sometimes the paragraph has ended and the glossary is picking up where it left off.', [('atlas','Legislative atlas'),('detached','Where does subsection (2) end?')]) }}
+<nav class="subnav" aria-label="Related material">
+  <a href="detached.html">How we counted {{ icon('east',15) }}</a>
+  <a href="terms.html">Compare terms {{ icon('east',15) }}</a>
+  <a href="downloads/locations.tsv" download>{{ icon('download',15) }} Locations</a>
+  <a href="downloads/detached.json" download>{{ icon('download',15) }} Counts and observations</a>
+</nav>
+<div class="measurements">
+  <a href="lists.html#locations"><strong>{{ rows|length }}</strong><span>Neighbouring lists {{ icon('down',14) }}</span></a>
+  <a href="?opening=exact#locations"><strong>45</strong><span>Match the prison example {{ icon('down',14) }}</span></a>
+  <a href="?group=earlier_list#locations"><strong>5</strong><span>Resume a glossary {{ icon('down',14) }}</span></a>
+</div>
+<div class="explainer">
+  <p>Start with <a href="#ukpga-2003-1-section-41-2">the continental shelf</a>. “In this section—” needs the definitions that follow it. Compare <a href="#ukpga-1988-52-section-185-1-c">the weight of a motor car</a>. The next list starts a different definition.</p>
+  <p>The <a href="detached.html#same-act-same-opening-words">old prison rule</a> gave us a particular arrangement to look for. A subsection containing just “In this section—” is followed by a list that closes the section. The 45 matches share those words and that structure.</p>
+  <p>These are extracts from the full documents dated <strong>1 January 2025</strong>. A match identifies the position in the XML. The entry for <a href="#ukpga-2003-1-section-675-1">jobseeker’s allowance</a> shows why the words and their territorial application need a separate check.</p>
+</div>
+<section id="locations" class="decisions list-locations">
+  <h2>Read the passage with its neighbours</h2>
+  <p class="small">Names below are the labels marked in the source. Open a row for every entry in the list, including those without a marked label. The border separates the two parts of the file.</p>
+  {{ filters('marks','Find a definition',options,'Term, Act, number or wording') }}
+  <div id="marks" class="collection" data-page-size="15">
+    {% for row in rows %}
+    <details id="{{ row.id }}" data-item data-group="{{ row.group }}" data-opening="{{ 'exact' if row.exact else 'other' }}" data-act="{{ row.act }}">
+      <summary>
+        <span class="cite">{{ row.place[0]|upper }}{{ row.place[1:] }}<small>{{ row.entries|length }} {{ 'entry' if row.entries|length==1 else 'entries' }}</small></span>
+        <span class="case-name">{{ row.labels[:2]|join(' · ') if row.labels else 'No label marked' }}{% if row.labels|length>2 %} <span class="more-labels">+{{ row.labels|length-2 }}</span>{% endif %}<small>{{ row.title }}</small></span>
+        <span class="outcome">{{ row.kind }}<small>{% if row.exact %}Matches the prison example{% else %}{{ row.extent or 'No extent label' }}{% endif %}</small></span>
+      </summary>
+      <div class="case-detail">
+        <div>
+          {% if row.related %}<div class="reading-note">{{ row.related[1] }} <a href="{{ row.related[0]|url }}">Read the study</a></div>{% endif %}
+          <h3>Numbered text · {{ row.place }}</h3>
+          <p class="list-words">{{ row.opening }}</p>
+          <h3 class="new-list">Following definition list</h3>
+          {% for entry in row.entries %}
+            {% set position=loop.index %}
+            <p class="list-words">{{ entry }}</p>
+            {% for extra in row.additions if extra.entry==position %}
+            <p class="reading-note">Addition marked {{ extra.extent }} only · “{{ extra.text }}”</p>
+            {% endfor %}
+          {% endfor %}
+        </div>
+        <div class="court-files">
+          <h3>How to read this entry</h3>
+          <p>{{ row.note }}</p>
+          <p>Extent marked on or above the numbered text · {{ row.extent or 'None' }}</p>
+          <a href="{{ row.source }}">Open the enclosing text {{ icon('leave',14) }}</a>
+          <a href="{{ row.atlas }}">See {{ row.place.split('(')[0] }} in the atlas</a>
+          <a href="#{{ row.id }}">Link to this entry</a>
+          <p class="small">XML identifier<br><code>{{ row.mark }}</code></p>
+        </div>
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+<section class="note-links">
+  <h2>What survives in an extract?</h2>
+  <p>The transcripts keep the order, words and punctuation of the archived lists, including dots and wording retained after repeal. We have adjusted spacing and the layout of subsidiary numbers. Read the enclosing text for amendment notes, prior definitions and the extent of other provisions. The official links open those provisions. We tested seven narrower requests separately.</p>
+</section>
+{% endblock %}

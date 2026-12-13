@@ -1,0 +1,69 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% block main %}
+{{ intro(title,'Ask for 207(4) and the server sends 207(3A). Open a record to compare what came back with the surrounding words.',[('report','Research'),('narrow','Following the link')]) }}
+<nav class="subnav" aria-label="Check the addresses">
+  <a href="narrow.html">How we tested the links {{ icon('east',15) }}</a>
+  <a href="service.html">A paragraph moves {{ icon('east',15) }}</a>
+  <a href="downloads/repeated.json" download>{{ icon('download',15) }} Occurrences</a>
+  <a href="downloads/retrieval.json" download>{{ icon('download',15) }} Recorded requests</a>
+</nav>
+<div class="measurements">
+  <a href="?group=inner#checks"><strong>18</strong><span>Within a single provision {{ icon('down',14) }}</span></a>
+  <a href="?group=outer#checks"><strong>5</strong><span>Other arrangements {{ icon('down',14) }}</span></a>
+  <a href="?motion=one#checks"><strong>11</strong><span>Next link goes to itself {{ icon('down',14) }}</span></a>
+</div>
+<div class="explainer">
+  <p>The 23 addresses appear in 48 places across nine laws. We requested the edition for <strong>1 January 2025</strong> throughout.</p>
+  <p>Every narrow XML request returned one entry. The first 18 have a containing section, rule or regulation that returned all the entries. The other five include <a href="#rule-2-1-5-2">three rows of a table</a> and passages under different headings.</p>
+  <p>“Next” follows the link in the source XML. Some sequences end. Others leave the surrounding text we checked. In <a href="#rule-65-11-2-b">one rule</a> the sixth link brings you back to the start.</p>
+</div>
+<section id="checks" class="decisions">
+  <h2>Compare the words</h2>
+  <p class="small">The numbered entries follow the order in the complete file. We have spaced the lines and put brackets around subordinate numbers. Open the enclosing text for the rest of the table, any surrounding quotation and the amendment notes.</p>
+  {{ filters('marks','Find a passage',options,'Law, number, address or phrase') }}
+  <div id="marks" class="collection" data-page-size="12">
+    {% for r in rows %}
+    <details id="{{ r.code }}" data-item data-group="{{ r.group }}" data-label="{{ r.label }}" data-act="{{ r.act }}" data-motion="{{ r.motion|replace(' ','-') }}" data-search="{{ r.search }}">
+      <summary>
+        <span class="cite">{{ r.place }}<small>{{ r.items_shown|length }} entries</small></span>
+        <span class="case-name">{{ r.topic }}<small>{{ r.title }}</small></span>
+        <span class="outcome{% if r.motion in ('one','two','six') %} split{% endif %}">{{ r.direction }}<small>Following “next”</small></span>
+      </summary>
+      <div class="case-detail">
+        <div>
+          <p>{{ r.note }}</p>
+          <div class="shared-extracts">
+          {% for item in r.items_shown %}
+          <div>
+            <h3>{{ item.label }} <span>{% if loop.first %}Returned{% if r.ambiguous %} · identified by context{% endif %}{% else %}Also in the full text{% endif %}</span></h3>
+            <blockquote>{% for depth,mark,text in item.lines %}
+              <span class="passage-line depth-{{ depth }}">{% if mark %}<span>{{ mark }}</span> {% endif %}{{ text }}</span>
+            {% endfor %}</blockquote>
+          </div>
+          {% endfor %}
+          </div>
+          <h3>Following “next” from {{ r.address }}</h3>
+          {% if r.walk|length>1 %}<p class="route-steps">{{ r.walk|join(' → ') }}</p>{% endif %}
+          {% if r.motion=='six' %}<p>We reached our limit of four links at (bd). We then requested (be) separately to see where it led.</p>
+          {% elif r.motion=='one' %}<p>The next link repeats the address we asked for.</p>
+          {% elif r.motion=='no link' %}<p>The last response in this sequence had no next link.</p>
+          {% elif r.motion=='outside' %}<p>The next link leaves the text we checked. We stopped there.</p>{% endif %}
+          {% if r.failed %}<p class="small">We also tried {{ r.failed|join(' and ') }}. The server returned HTTP 404.</p>{% endif %}
+          {% if r.related %}<p><a href="{{ r.related[0] }}.html">{{ r.related[1] }} {{ icon('east',14) }}</a></p>{% endif %}
+        </div>
+        <div class="court-files">
+          <h3>Official XML · 1 Jan 2025</h3>
+          {% for role,path,url in r.links %}<a href="{{ url }}">{{ role }} · {{ path }}</a>{% endfor %}
+          <a href="#{{ r.code }}">Link to this comparison</a>
+        </div>
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+<section class="note-links">
+  <h2>What a match means</h2>
+  <p>We matched the numbered entry, wording and position in the enclosing text. A repeal can leave dots or retained words. A substitution can apply in one country. This comparison alone cannot tell you which words applied to a particular person.</p>
+</section>
+{% endblock %}

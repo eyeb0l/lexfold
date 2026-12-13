@@ -1,0 +1,444 @@
+{
+  "TX-D1": {
+    "title": "The two minima come from three instruments",
+    "note": "Start with the 1996 Regulations. Change the fraction under the 1997 instrument and the cash amount under the 2008 instrument. For the years in the comparison the excess must reach both £1,000 and one fifth of the assessed amount. The draft would replace all three instruments for new payment years and preserve them for earlier years.",
+    "later": "The section 59A wording matched on 1 December 2026. Both XML files flag a prospective change to subsection (1)(a). The instruction would replace “section 9” with “section 8 or 8A”. Its paragraph still carries a prospective label in December, but Parliament repealed the entire Schedule on 18 March 2026, before the appointed day of 6 April. The three instruments prescribing the thresholds were checked as made, outside the dated comparison.",
+    "later_sources": [
+      {
+        "label": "Section 59A in December",
+        "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01"
+      },
+      {
+        "label": "Finance (No. 2) Act 2017, Schedule 14 paragraph 23",
+        "url": "https://www.legislation.gov.uk/ukpga/2017/32/schedule/14/paragraph/23/enacted"
+      },
+      {
+        "label": "Appointment, SI 2021/1079 regulation 2",
+        "url": "https://www.legislation.gov.uk/uksi/2021/1079/made"
+      },
+      {
+        "label": "Postponement, SI 2024/422 regulation 2",
+        "url": "https://www.legislation.gov.uk/uksi/2024/422/made"
+      },
+      {
+        "label": "Repeal, Finance Act 2026 section 258(6)–(8)",
+        "url": "https://www.legislation.gov.uk/ukpga/2026/11/section/258/enacted#section-258-6"
+      },
+      {
+        "label": "Replacement appointment and revocations, SI 2026/356",
+        "url": "https://www.legislation.gov.uk/uksi/2026/356/made"
+      },
+      {
+        "label": "Schedule 14 and its paragraph labels in December (XML)",
+        "url": "https://www.legislation.gov.uk/ukpga/2017/32/schedule/14/2026-12-01/data.xml"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "source": "uksi/1996/1654/made",
+        "pin": "SI 1996/1654, regulations 1–4",
+        "anchors": [
+          "regulation-1",
+          "regulation-2",
+          "regulation-3",
+          "regulation-4"
+        ],
+        "note": "All four regulations as made. Regulation 1 starts the amount and the proportion in different assessment years. The original £500 and one quarter are the starting figures for the next two changes."
+      },
+      {
+        "role": "amendment",
+        "source": "uksi/1997/2491/made",
+        "pin": "SI 1997/2491, regulations 1 and 2",
+        "anchors": [
+          "regulation-1",
+          "regulation-2"
+        ],
+        "note": "The complete amendment changes the denominator in regulation 4 from four to five. Read the resulting proportion against section 59A(1)(d)."
+      },
+      {
+        "role": "amendment",
+        "source": "uksi/2008/838/made",
+        "pin": "SI 2008/838, regulations 1 and 2",
+        "anchors": [
+          "regulation-1",
+          "regulation-2"
+        ],
+        "note": "Both regulations are shown. The parenthesis calls this the assessed amount. The instruction changes only the sum in regulation 3, which still points to the excess in section 59A(1)(c)."
+      },
+      {
+        "role": "context",
+        "source": "ukpga/1970/9/section/59A/2025-01-01",
+        "pin": "Section 59A(1), (8) and (9)",
+        "anchors": [
+          "section-59A-1",
+          "section-59A-8",
+          "section-59A-9"
+        ],
+        "note": "These three subsections supply the tests, the adjustment to deductions and the power to disapply the section. Read on past (8)(b) for the subtraction. Its dots are in the source. Other subsections, including the instalment machinery, are outside this extract. The comparison assumes an ordinary section 9 assessment and no direction."
+      }
+    ]
+  },
+  "CJ-D1": {
+    "title": "The six rows and the words that introduce them",
+    "note": "The substitution starts at “on the day shown” and ends with row 6. The retained opening differs between sources. The 2011 instruction gives “claim form, served within the United Kingdom”. The XML below puts those four words before the comma. The table itself agrees. The timing calculation assumes a permitted method and valid service.",
+    "later": "The XML still put the qualification before the comma on 1 December 2026. The Ministry of Justice text follows the amending instruction. Both leave fax completion and the fallback transmission day as separate questions. A transmission crossing midnight needs a factual and legal assessment.",
+    "later_sources": [
+      {
+        "label": "Rule 6.26 in December",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2026-12-01"
+      },
+      {
+        "label": "Ministry of Justice, Part 6",
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06#6.26"
+      },
+      {
+        "label": "Rule 6.26 on 5 April 2011",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2011-04-05"
+      },
+      {
+        "label": "Rule 6.26 on 6 April 2011",
+        "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/6.26/2011-04-06"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "source": "uksi/1998/3132/rule/6.26/2025-01-01",
+        "pin": "Rule 6.26 in full",
+        "anchors": [
+          "rule-6.26"
+        ],
+        "note": "The opening and closing reference to the practice direction are included so that the limits of the substitution are visible. The final parenthesis would stay. Keep the different fallback in row 4."
+      },
+      {
+        "role": "amendment",
+        "source": "uksi/2011/88/made",
+        "pin": "SI 2011/88, rule 1 and rule 4 opening words and (p)",
+        "anchors": [
+          "article-1",
+          "article-4",
+          "article-4-p"
+        ],
+        "note": "Rule 1 dates the change. Rule 4(p) gives the insertion point. Other amendments in rule 4 and the remaining rules are omitted. The XML calls the two rules article-1 and article-4."
+      },
+      {
+        "role": "context",
+        "source": "uksi/1998/3132/rule/6.2/2025-01-01",
+        "pin": "Rule 6.2, opening words and (a)–(b)",
+        "anchors": [
+          "rule-6.2",
+          "rule-6.2-a",
+          "rule-6.2-b"
+        ],
+        "note": "These two definitions determine the calendar by place of service. The remaining definitions are omitted."
+      },
+      {
+        "role": "context",
+        "source": "uksi/1998/3132/rule/6.22/2025-01-01",
+        "pin": "Rule 6.22 in full",
+        "anchors": [
+          "rule-6.22"
+        ],
+        "note": "Check whether personal service is required or available before using row 6. Paragraph (3) points to rule 6.5(3). The dots in paragraph (2)(a) appear in the source."
+      },
+      {
+        "role": "context",
+        "source": "uksi/1998/3132/rule/6.5/2025-01-01",
+        "pin": "Rule 6.5(3)",
+        "anchors": [
+          "rule-6.5-3"
+        ],
+        "note": "Only the paragraph imported by rule 6.22(3) is shown. For a company the recipient’s position matters. The claim form provisions in paragraphs (1) and (2) are outside this extract."
+      },
+      {
+        "role": "context",
+        "source": "uksi/1998/3132/rule/6.14/2025-01-01",
+        "pin": "Rule 6.14 in full",
+        "anchors": [
+          "rule-6.14"
+        ],
+        "note": "A claim form has its own rule. Count two business days after the relevant step. The draft leaves that rule and the separate step in rule 7.5(1) alone."
+      }
+    ]
+  },
+  "DR-INF-01": {
+    "title": "The request, the representations and the reply",
+    "note": "The draft replaces all five paragraphs. Compare the subject of the representations in paragraph (1) with the proposed words “about the failure”. Count the applicant’s 40 working days after the date of belief and the authority’s 40 after receipt of qualifying representations. The authority must also reply as soon as possible.",
+    "later": "The wording of regulation 11 matched on 1 December 2026. The transfer to the Information Commission changed another definition in regulation 2(1) and two references in regulation 18(10). The two definitions below and the UK-wide working day test still matched. An unchanged definition does not freeze the calendar.",
+    "later_sources": [
+      {
+        "label": "Regulation 11 in December",
+        "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2026-12-01"
+      },
+      {
+        "label": "Regulation 2 in December",
+        "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/2/2026-12-01"
+      },
+      {
+        "label": "Regulation 18 in December",
+        "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/18/2026-12-01"
+      },
+      {
+        "label": "Amendments, SI 2026/386 Schedule 3 paragraph 8 (PDF, page 25)",
+        "url": "https://www.legislation.gov.uk/uksi/2026/386/pdfs/uksi_20260386_en.pdf#page=25"
+      },
+      {
+        "label": "Transfer and continuity, SI 2026/1015",
+        "url": "https://www.legislation.gov.uk/uksi/2026/1015/made"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "source": "uksi/2004/3391/regulation/11/2025-01-01",
+        "pin": "Regulation 11 in full",
+        "anchors": [
+          "regulation-11"
+        ],
+        "note": "Paragraphs (1) and (2) govern the applicant. Paragraphs (3) to (5) cover reconsideration, notification and the contents of a notice following a finding of failure. The period stated for corrective action in (5)(c) is separate from the reply deadline."
+      },
+      {
+        "role": "context",
+        "source": "uksi/2004/3391/regulation/2/2025-01-01",
+        "pin": "Regulation 2(1), two definitions, and (3)",
+        "anchors": [
+          "regulation-2-1",
+          "regulation-2-3"
+        ],
+        "note": "Only “the Act” and “working day” are taken from paragraph (1). Paragraph (3) qualifies the scope for Scottish public authorities. Other definitions and paragraphs are omitted."
+      },
+      {
+        "role": "context",
+        "source": "ukpga/2000/36/section/10/2025-01-01",
+        "pin": "Section 10(6), definition of working day",
+        "anchors": [
+          "section-10-6"
+        ],
+        "note": "Regulation 2 imports this definition. The separate definition of the date of receipt and the rest of section 10 are omitted. A bank holiday anywhere in the UK can matter."
+      }
+    ]
+  },
+  "DR-CON-01": {
+    "title": "Where the waiting period begins and ends",
+    "note": "The draft replaces subsections (6) to (8) of section 22. For a qualifying repair or replacement, count both the request or agreement day and the receipt day. If the goods still do not conform, compare the two end dates. The worked example assumes a single completed response and a right to reject.",
+    "later": "The compared text of sections 19, 22 and 24 matched on 1 December 2026. That does not answer whether delivery, agreed collection or some other event amounted to receipt in a particular case.",
+    "later_sources": [
+      {
+        "label": "Section 22 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2026-12-01"
+      },
+      {
+        "label": "Section 24 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24/2026-12-01"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "source": "ukpga/2015/15/section/22/2025-01-01",
+        "pin": "Section 22 in full",
+        "anchors": [
+          "section-22"
+        ],
+        "note": "Subsections (1) to (5) remain in place. They explain the original limit, including the shorter period for some perishable goods. Subsection (8) supplies the two boundaries that the draft moves to (6)."
+      },
+      {
+        "role": "context",
+        "source": "ukpga/2015/15/section/19/2025-01-01",
+        "pin": "Section 19(3)",
+        "anchors": [
+          "section-19-3"
+        ],
+        "note": "This subsection identifies three routes for the specified cases of nonconformity. The rest of section 19 is omitted. The time calculation cannot decide which remedies are available."
+      },
+      {
+        "role": "context",
+        "source": "ukpga/2015/15/section/24/2025-01-01",
+        "pin": "Section 24(5)–(7)",
+        "anchors": [
+          "section-24-5",
+          "section-24-6",
+          "section-24-7"
+        ],
+        "note": "These subsections concern price reduction and final rejection. Making goods available can complete a repair attempt for (5)(a). Section 22(8)(b) separately asks when the consumer receives goods. Other parts of section 24 are omitted."
+      }
+    ]
+  },
+  "HOU-D1": {
+    "title": "A date moves from one Act to another",
+    "note": "Only the amount applied to the tenancy deposit with the payer’s consent takes the agreement date on this route. The draft moves that rule to section 213, after subsection (6), and leaves a signpost in paragraph 7. It preserves the rule for the whole section, including the duty in subsection (1).",
+    "later": "On 1 December 2026 paragraph 7 still matched. Section 213 had changed in four places from “a shorthold” to “an assured”. The two 30-day periods survived. Commencement on 1 May 2026 covered assured tenancies outside the social housing category. Check the separate savings for existing assured tenancies that were not assured shortholds before applying the later text.",
+    "later_sources": [
+      {
+        "label": "Section 213 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/213/2026-12-01"
+      },
+      {
+        "label": "Paragraph 7 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/7/2026-12-01"
+      },
+      {
+        "label": "Section 28 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/2019/4/section/28/2026-12-01"
+      },
+      {
+        "label": "Renters’ Rights Act 2025, section 26(3)",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/26/enacted#section-26-3"
+      },
+      {
+        "label": "Commencement, SI 2026/421 regulation 2",
+        "url": "https://www.legislation.gov.uk/uksi/2026/421/regulation/2/made"
+      },
+      {
+        "label": "Savings, Schedule 6 paragraphs 11 and 12",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/schedule/6/enacted#schedule-6-paragraph-11"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "source": "ukpga/2019/4/2025-01-01",
+        "pin": "Schedule 2 paragraphs 6 and 7",
+        "anchors": [
+          "schedule-2-paragraph-6",
+          "schedule-2-paragraph-7"
+        ],
+        "note": "Paragraph 7 would be replaced. Paragraph 6 stays. It distinguishes rent from a tenancy deposit and qualifies the repayment duty under paragraph 3(a) alone. The rest of the Schedule is outside this extract."
+      },
+      {
+        "role": "base",
+        "source": "ukpga/2004/34/section/213/2025-01-01",
+        "pin": "Section 213 in full",
+        "anchors": [
+          "section-213"
+        ],
+        "note": "Read from subsection (6)(b) to subsection (7) to see the insertion point. Subsections (3) and (6)(b) count the date of receipt as day one. A date alone cannot establish the time of day for subsection (1). The comparison concerns English housing. The XML records a Welsh amendment in (10)."
+      },
+      {
+        "role": "context",
+        "source": "ukpga/2019/4/section/28/2025-01-01",
+        "pin": "Section 28(1), definition of tenancy agreement",
+        "anchors": [
+          "section-28-1"
+        ],
+        "note": "Only the opening and this definition are shown. The agreement granting the tenancy supplies the statutory date. A move-in date alone does not establish it."
+      },
+      {
+        "role": "context",
+        "source": "ukpga/2019/4/2025-01-01",
+        "pin": "Schedule 2 paragraphs 1–4",
+        "anchors": [
+          "schedule-2-paragraph-1",
+          "schedule-2-paragraph-2",
+          "schedule-2-paragraph-3",
+          "schedule-2-paragraph-4"
+        ],
+        "note": "These four paragraphs explain the separate repayment question if the agreement comes late. The notice rule in paragraph 5 and the exceptions in paragraphs 8 to 12 are outside the example. This extract alone cannot settle a duty to repay."
+      }
+    ]
+  },
+  "PLN-D1": {
+    "title": "Three references to the recording body",
+    "note": "For the English demolition works covered by the 2001 Order, read each reference to the Royal Commission in section 8(2) as a reference to the Commission. The old name remains on the page. The draft would put the name in the Act, change subsection (5) and revoke the Order with savings.",
+    "later": "Section 8 and the definition of the Commission matched on 1 December 2026. The changed reference in this draft’s dated sources was section 88 of the separate Welsh Act. The 2001 Order is shown as made and was outside the dated comparison. An earlier notice or statement still needs to have been effective.",
+    "later_sources": [
+      {
+        "label": "Section 8 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/8/2026-12-01"
+      },
+      {
+        "label": "Section 91 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/91/2026-12-01"
+      },
+      {
+        "label": "Welsh comparator, section 88",
+        "url": "https://www.legislation.gov.uk/asc/2023/3/section/88/2026-12-01"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "source": "ukpga/1990/9/section/8/2025-01-01",
+        "pin": "Section 8 in full",
+        "anchors": [
+          "section-8"
+        ],
+        "note": "The draft changes the references in (2)(b), (2)(c)(i) and (2)(c)(ii), replaces (4) and changes the reference in (5). The publisher marks omissions with dots. Paragraphs (4)(b) and (6)(b) contain only omission marks, shortened here to a single ellipsis each."
+      },
+      {
+        "role": "base",
+        "source": "uksi/2001/24/made",
+        "pin": "SI 2001/24, articles 1 and 2",
+        "anchors": [
+          "article-1",
+          "article-2"
+        ],
+        "note": "Both articles are shown. Article 1 fixes the place, works and date. Article 2 changes how subsection (2) has effect. Its substitutions do not extend to the definition in (4) or the power in (5)."
+      },
+      {
+        "role": "context",
+        "source": "ukpga/1990/9/section/91/2025-01-01",
+        "pin": "Section 91(1), definition of the Commission",
+        "anchors": [
+          "section-91-1"
+        ],
+        "note": "Only the opening qualification and the statutory name are shown. This identifies the body to which the Order refers. An authorised written statement under section 8(2)(c)(ii) must follow notice."
+      }
+    ]
+  },
+  "DR-SENT-01": {
+    "title": "The original conviction still matters",
+    "note": "The draft replaces section 2 in full. Subsection (2) preserves corresponding provisions for two kinds of later dealing. Subsection (3) protects that result when a court must treat someone as just convicted. Check the original conviction separately for each offence.",
+    "later": "The compared section 2 wording matched on 1 December 2026. Section 2 does not exclude a conviction on or after 1 December 2020. The provision alone cannot tell a court which sentencing power, saving or surcharge table applies.",
+    "later_sources": [
+      {
+        "label": "Section 2 in December",
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/2/2026-12-01"
+      },
+      {
+        "label": "Pre-consolidation Act, section 1",
+        "url": "https://www.legislation.gov.uk/ukpga/2020/9/section/1/2026-12-01"
+      },
+      {
+        "label": "Pre-consolidation Act, Schedule 1",
+        "url": "https://www.legislation.gov.uk/ukpga/2020/9/schedule/1/2026-12-01"
+      }
+    ],
+    "extracts": [
+      {
+        "role": "base",
+        "source": "ukpga/2020/17/section/2/2025-01-01",
+        "pin": "Section 2 in full",
+        "anchors": [
+          "section-2"
+        ],
+        "note": "The date in subsection (1) is already incorporated. The draft restates subsection (3) positively and keeps the three subsection numbers. A later court order cannot supply a missing original conviction date in the comparison."
+      },
+      {
+        "role": "amendment",
+        "source": "uksi/2020/1236/made",
+        "pin": "SI 2020/1236, regulations 1–3 and 4(1)",
+        "anchors": [
+          "regulation-1",
+          "regulation-2",
+          "regulation-3",
+          "regulation-4-1"
+        ],
+        "note": "Regulation 2 specifies the date. Regulation 4(1) puts it into section 2(1). The other paragraphs of regulation 4 concern different provisions and are omitted."
+      },
+      {
+        "role": "context",
+        "source": "ukpga/2020/17/section/416/2025-01-01",
+        "pin": "Section 416(1)–(4)",
+        "anchors": [
+          "section-416-1",
+          "section-416-2",
+          "section-416-3",
+          "section-416-4"
+        ],
+        "note": "These subsections connect general commencement to section 2 and identify qualifications. The remaining transitional and commencement rules are outside this extract. A conviction date alone does not decide those questions."
+      }
+    ]
+  }
+}

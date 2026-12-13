@@ -1,0 +1,212 @@
+{
+  "HOU-01": {
+    "question": "When does a holding deposit become a tenancy deposit?",
+    "answer": "For the part applied with the payer’s consent towards the tenancy deposit, the agreement date can count as the receipt date. A later top-up has its own clock.",
+    "scope": "England",
+    "links": ["HOU-D1", "place", "changes"]
+  },
+  "HOU-02": {
+    "question": "Does a landlord always have a month to protect a deposit?",
+    "answer": "No. For a covered private tenancy in Northern Ireland, count from and include the day the landlord receives the deposit. The scheme requirements have a 28-day limit and the information duty has a 35-day limit.",
+    "scope": "UK comparison",
+    "links": ["HOU-01", "HOU-03"]
+  },
+  "HOU-03": {
+    "question": "What does a deposit certificate actually prove?",
+    "answer": "Lodging the money and giving the prescribed information are separate duties. A record of the first can leave a dispute about the second entirely open.",
+    "scope": "England",
+    "links": ["HOU-01"]
+  },
+  "PLN-01": {
+    "question": "Who must be told before a listed building is demolished?",
+    "answer": "For the English works studied here, the recording body is the Historic Buildings and Monuments Commission for England, known as Historic England. An order changes how to read the name printed in section 8.",
+    "scope": "England",
+    "links": ["PLN-D1", "place", "PLN-02"]
+  },
+  "PLN-02": {
+    "question": "How do you read an old Welsh consent after consolidation?",
+    "answer": "Preserve the original authority and date alongside the successor section. The new Act provides for continuity, and an older consent can still matter.",
+    "scope": "Wales",
+    "links": ["welsh", "PLN-01"]
+  },
+  "PLN-03": {
+    "question": "Does listing an object settle whether it is a building?",
+    "answer": "In Dill, listing the urns and piers did not prevent the owner disputing their status on an enforcement appeal. The route by which the object qualifies matters.",
+    "scope": "England",
+    "links": ["PLN-01"]
+  },
+  "ENV-01": {
+    "question": "Which permission starts the biodiversity gain enquiry?",
+    "answer": "For a variation, looking only at its date can miss how the original permission entered the chain. Small developments have a separate transitional rule.",
+    "scope": "England",
+    "links": ["ENV-02"]
+  },
+  "ENV-02": {
+    "question": "Can one environmental assessment do the work of another?",
+    "answer": "An existing assessment can supply evidence. The authority still needs to address the effects of the particular project, including relevant indirect emissions.",
+    "scope": "England",
+    "links": ["ENV-01", "history"]
+  },
+  "LOC-01": {
+    "question": "Must a council record the same decision twice?",
+    "answer": "A written record required by another law can satisfy the exception. The separate duties to give access to records and background papers still need checking.",
+    "scope": "England",
+    "links": ["territories", "PR-02"]
+  },
+  "TRA-01": {
+    "question": "When does a temporary road closure expire?",
+    "answer": "A map can show where a restriction operates. To find its end date you also need the legal instrument, the reason for the restriction and any continuation.",
+    "scope": "Great Britain",
+    "links": ["territories"]
+  },
+  "REP-01": {
+    "question": "Has the amendment to compensation law finished its work?",
+    "answer": "In England, entitlement determined before 1 December 2008 can still bring the old rules into play when the amount is decided later. The amendment also has a different history in Scotland. We would keep it.",
+    "scope": "UK comparison",
+    "links": ["repeal", "appeal", "territories"]
+  },
+  "INF-01": {
+    "question": "Whose information is the requester asking for?",
+    "answer": "One letter can ask for the writer’s own records, environmental material and other public information. Each item can engage a different procedure.",
+    "scope": "UK comparison",
+    "links": ["masked", "INF-02", "DAT-01"]
+  },
+  "INF-02": {
+    "question": "Whose 40 working days are running?",
+    "answer": "Under the Environmental Information Regulations 2004, count from the day after the applicant believes the authority failed. A separate period runs after receipt of the challenge. The authority must act as soon as possible.",
+    "scope": "UK comparison",
+    "links": ["DR-INF-01", "clocks", "timeliness", "INF-04"]
+  },
+  "INF-03": {
+    "question": "Does a timely reply mean the authority got it right?",
+    "answer": "A response can meet its deadline and still need correction. The published timing measure cannot tell us how many requests an authority had to reconsider.",
+    "scope": "Monitored UK bodies",
+    "links": ["timeliness", "followup", "INF-04"]
+  },
+  "INF-04": {
+    "question": "Must a requester wait indefinitely for an internal review?",
+    "answer": "No. For the Freedom of Information Act 2000, the Information Commission’s complaints page invites a complaint after 40 working days of silence. Its separate six-week advice can cause confusion.",
+    "scope": "UK comparison",
+    "links": ["INF-02", "timeliness"]
+  },
+  "DAT-01": {
+    "question": "Can one decision restrict every data right?",
+    "answer": "The immigration exemption requires the decision-maker to address the particular right, the person’s circumstances and the reasons for restricting it.",
+    "scope": "United Kingdom",
+    "links": ["INF-01", "DAT-02"]
+  },
+  "DAT-02": {
+    "question": "Can a later Act appear in an earlier version of the law?",
+    "answer": "Yes. Two Bills contained the words before they became law. A 2025 Act gave them effect from 1 January 2024, so today’s reconstruction of the law differs from what Parliament had enacted by then.",
+    "scope": "United Kingdom",
+    "links": ["updates", "changes"]
+  },
+  "CON-01": {
+    "question": "How much time is left after a repair fails?",
+    "answer": "Compare the time preserved during the wait with the seven-day minimum after return. Giving everyone exactly seven days can cut short the time available.",
+    "scope": "United Kingdom",
+    "links": ["DR-CON-01", "rules#repair", "formal"]
+  },
+  "CON-02": {
+    "question": "What if bespoke goods arrive faulty?",
+    "answer": "An exception to a cancellation right need not defeat a claim that goods fail to conform to the contract. The reason for returning them matters.",
+    "scope": "United Kingdom",
+    "links": ["CON-01", "FIN-02"]
+  },
+  "CO-01": {
+    "question": "Which year’s company size thresholds apply?",
+    "answer": "The start of the financial year selects the new thresholds. Previous qualification and the particular exemption claimed can also affect the answer.",
+    "scope": "United Kingdom",
+    "links": ["updates", "changes"]
+  },
+  "FIN-01": {
+    "question": "Does the company number identify the caller?",
+    "answer": "A fraudster can quote a real company’s details. Incorporation, permission for a regulated activity and the identity of a caller require separate checks.",
+    "scope": "United Kingdom",
+    "links": ["RG-01"]
+  },
+  "FIN-02": {
+    "question": "Which price matters for a claim against a card issuer?",
+    "answer": "Section 75 looks to the cash price of the individual item for its price limits. Even a small card payment can warrant checking the credit arrangements.",
+    "scope": "United Kingdom",
+    "links": ["CON-02"]
+  },
+  "LX-IMM-01": {
+    "question": "Whose date selects the immigration rules?",
+    "answer": "For some changes in April 2024, the date of a sponsorship certificate can preserve the earlier rules even for a linked family member applying later.",
+    "scope": "United Kingdom",
+    "links": ["DAT-02", "territories"]
+  },
+  "LX-CRIM-01": {
+    "question": "Can two offences at one hearing fall under different codes?",
+    "answer": "The conviction date for each offence controls entry to the Sentencing Code. Later proceedings and the exceptions to the preparatory reforms need their own checks.",
+    "scope": "England and Wales",
+    "links": ["DR-SENT-01", "convictions", "history"]
+  },
+  "LX-MAINT-01": {
+    "question": "Can a law with no incoming links be safely repealed?",
+    "answer": "A search can miss an old claim, an express saving or the continuing existence of a body. Check what would survive before removing the text.",
+    "scope": "UK comparison",
+    "links": ["graph", "repeal", "REP-01"]
+  },
+  "LX-MAINT-02": {
+    "question": "How can a committee tell whether a rewrite changes the law?",
+    "answer": "A table of old and new section numbers can conceal a change to a trigger or a power. Test the proposed words on cases where the distinction matters.",
+    "scope": "Comparative",
+    "links": ["formal", "history", "authority"]
+  },
+  "TX-01": {
+    "question": "Is exactly £1,000 enough for payments on account?",
+    "answer": "For an ordinary income tax assessment of £5,000 with £4,000 in adjusted deductions, the £1,000 balance meets both statutory minima exactly. Some official descriptions exclude that boundary.",
+    "scope": "United Kingdom",
+    "links": ["rules#tax", "formal", "boundaries", "TX-D1"]
+  },
+  "EM-01": {
+    "question": "Can a tax status check decide a worker’s rights?",
+    "answer": "A tax enquiry and a claim for a workplace protection can use the same facts but ask different legal questions. Preserve the evidence and the purpose of each decision.",
+    "scope": "Great Britain and UK tax",
+    "links": ["outcomes", "authority"]
+  },
+  "EM-02": {
+    "question": "Does a break on the rota count?",
+    "answer": "The length of a shift is only a starting point. The arrangements for taking a break, the worker’s age and any applicable exception matter too.",
+    "scope": "Great Britain",
+    "links": ["histories#holiday-pay", "EM-01"]
+  },
+  "SS-01": {
+    "question": "Why did two wages fall in one assessment period?",
+    "answer": "A late report, a moved payday and a real increase in earnings can produce the same total. Each calls for a different enquiry under the Universal Credit rules.",
+    "scope": "Great Britain",
+    "links": ["histories#parallel-laws"]
+  },
+  "RG-01": {
+    "question": "What does a blank entry on a professional register mean?",
+    "answer": "An empty field can mean no requirement, missing information or a responsibility shared with another regulator. For some matters the law requires an express statement.",
+    "scope": "United Kingdom",
+    "links": ["RG-02", "FIN-01"]
+  },
+  "RG-02": {
+    "question": "How much of a professional record should follow someone?",
+    "answer": "In the Northern Ireland admission route we checked, the first regulator already sends a certificate directly. The applicant needs to know when it arrived and whether it has expired.",
+    "scope": "United Kingdom",
+    "links": ["RG-01", "DAT-01"]
+  },
+  "PR-01": {
+    "question": "Which event keeps a procurement under the old rules?",
+    "answer": "For one route, submitting a notice for publication is enough. Another route depends on publication itself. An award date cannot distinguish them.",
+    "scope": "Public Contracts Regulations 2015",
+    "links": ["updates", "PR-02", "changes"]
+  },
+  "PR-02": {
+    "question": "Can an award notice replace a procurement report?",
+    "answer": "A reference to an award notice can cover information it already contains. The authority must still preserve the material needed to justify its decisions.",
+    "scope": "Public Contracts Regulations 2015",
+    "links": ["PR-01", "LOC-01"]
+  },
+  "CJ-01": {
+    "question": "When does an emailed court document count as served?",
+    "answer": "For a document other than a claim form, assume valid email service under CPR 6.26 and no overriding order. On a business day, sending before 4.30 pm gives same-day service. At 4.30 pm the deemed date moves to the next business day.",
+    "scope": "England and Wales",
+    "links": ["CJ-D1", "clocks", "changes"]
+  }
+}

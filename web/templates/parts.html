@@ -1,0 +1,102 @@
+{% from 'icons.html' import icon %}
+{% macro provision(page,anchor,label='',former=false) -%}
+  {%- set full = page ~ ('#' ~ anchor if anchor else '') -%}
+  {%- set visible = pinpoint_labels.get(full,anchor|pinpoint) -%}
+  <a href="{{ fallbacks.get(full,full) }}"{% if full in fallbacks %} data-pinpoint="{{ full }}"{% endif %}>{{ label or visible }} {{ icon('leave',14) }}</a>
+  {%- if full in fallbacks and not former %}<span class="pinpoint-note">Opens the whole provision{% if label %}. See {{ visible }}{% endif %}.</span>{% endif -%}
+{%- endmacro %}
+
+{% macro crumb(pages) -%}
+<nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a>{% for path, label in pages %}<span aria-hidden="true">/</span><a href="{{ path|url }}">{{ label }}</a>{% endfor %}</nav>
+{%- endmacro %}
+
+{% macro intro(title, text='', parent=[]) %}
+{% if parent %}{{ crumb(parent) }}{% endif %}
+<div class="page-head"><h1>{{ title }}</h1>{% if text %}<p class="standfirst">{{ text }}</p>{% endif %}</div>
+{% endmacro %}
+
+{% macro filters(list, label, options=[], prompt='Enter a word or reference') %}
+<form class="filters" data-filter="{{ list }}" hidden role="search" aria-label="{{ label }}">
+  <label><span>{{ label }}</span><span class="field-search">{{ icon('search',18) }}<input name="q" type="search" placeholder="{{ prompt }}" autocomplete="off"></span></label>
+  {% for name, caption, values in options %}
+  <label><span>{{ caption }}</span>
+    <select name="{{ name }}"><option value="">All</option>{% for value, text in values %}<option value="{{ value }}">{{ text }}</option>{% endfor %}</select>
+  </label>
+  {% endfor %}
+  <button type="reset">Clear<span class="sr"> filters</span></button>
+  <p class="filter-count" role="status" aria-live="polite"></p>
+</form>
+{% endmacro %}
+
+{% macro row(href, title, tag='', description='', side='', heading='h2') -%}
+<a class="row" href="{{ href }}">
+  {% if tag %}<span class="row-tag">{{ tag }}</span>{% endif %}
+  <div><{{ heading }}>{{ title }}</{{ heading }}>{% if description %}<p>{{ description }}</p>{% endif %}</div>
+  {% if side %}<small>{{ side }}</small>{% endif %}
+  {{ icon('east') }}
+</a>
+{%- endmacro %}
+
+{% macro heading(title, href='', link='') %}
+<div class="section-head"><h2>{{ title }}</h2>{% if href %}<a class="more" href="{{ href }}">{{ link }} {{ icon('east', 17) }}</a>{% endif %}</div>
+{% endmacro %}
+
+{% macro sources(urls, registry) %}
+<ol class="refs">
+  {% for link in urls %}
+  {% set ref = registry[link] %}
+  <li><a href="{{ link }}">{{ ref.title }} {{ icon('leave',15) }}</a>
+  <a class="source-record" href="sources.html#s-{{ ref.id }}">Source record<span class="sr"> for {{ ref.title }}</span></a></li>
+  {% endfor %}
+</ol>
+{% endmacro %}
+
+{% macro review(item, registry, expanded=false) %}
+<details class="review"{% if expanded %} open{% endif %}>
+  <summary>Review of {{ item.id }} <span>AI review</span></summary>
+  <dl>
+    {% for key, title in [('objection','Objection'), ('evidence','Evidence checked'), ('disposition','Decision')] %}
+    <dt>{{ title }}</dt><dd>{{ item[key] }}</dd>
+    {% endfor %}
+  </dl>
+  {{ sources(item.sources, registry) }}
+</details>
+{% endmacro %}
+
+{% macro contents(outline, after=[], name='On this page') %}
+<aside class="rail">
+  <nav aria-label="{{ name }}" class="contents">
+    <h2>{{ icon('list',17) }} {{ name }}</h2>
+    <ol>
+      {% for id, heading in outline %}<li><a href="#{{ id }}">{{ heading }}</a></li>{% endfor %}
+    </ol>
+  </nav>
+  {% if after %}<div class="other-links">{% for href,label in after %}<a href="{{ href }}">{{ label }} {{ icon('east',15) }}</a>{% endfor %}</div>{% endif %}
+</aside>
+{% endmacro %}
+
+{% macro figure(rows, caption) %}
+<figure class="bars">
+  {% for label, value in rows %}
+  <div class="bar-row"><div><span>{{ label }}</span> <b>{{ '%.2f'|format(value) }}%</b></div><div class="track"><div style="width:{{ '%.4f'|format(value) }}%"></div></div></div>
+  {% endfor %}
+  <figcaption>{{ caption }}</figcaption>
+</figure>
+{% endmacro %}
+
+{% macro pinpoints(records,registry) %}
+<details class="pinpoints">
+  <summary>Check the evidence <small>{{ records|length }} sources</small></summary>
+  <ol>
+    {% for citation in records %}
+    {% set ref = registry[citation.url.split('#')[0]] %}
+    <li>
+      <a href="{{ citation.url }}">{{ citation.title }} {{ icon('leave',15) }}</a>
+      <p class="pin">{{ citation.pin }}</p>
+      <p>{{ citation.supports }}</p>
+      <a class="source-record" href="sources.html#s-{{ ref.id }}">Source record<span class="sr"> for {{ citation.title }}</span></a>
+    </li>
+    {% endfor %}
+  </ol>
+</details>
+{% endmacro %}

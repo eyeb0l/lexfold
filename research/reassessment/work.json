@@ -1,0 +1,325 @@
+{
+  "TX-01": {
+    "title": "When £900 still means two payments of £450",
+    "action": "narrow",
+    "evidence": "Suppose the income tax left after deductions for 2025–26 is £900. That misses the £1,000 minimum for payments on account for 2026–27. Now change the earlier figures to £5,000 assessed and £4,000 deducted. The £1,000 left is exactly one fifth of the assessment. Both tests are met. Assume ordinary UK income tax only, with all adjustments already made and no direction disapplying the rules.\n\nNow the taxpayer makes a valid, timely claim explaining why only £900 will remain for 2026–27. Section 59A(4) sets each instalment at half that estimate. Testing £900 against the minimum again would erase two £450 payments. HMRC’s instructions expressly say that reduced payments totalling below £1,000 remain payable. The paper calculation also puts the claim after the two tests.",
+    "consequence": "Test the same £900 in both places. Ask HMRC staff and software suppliers to distinguish a change to last year’s assessment from a claim about this year. Keep the equality checks and reconcile the conflicting manual instructions first. Remaking the threshold regulations would leave this distinction untouched. We have no evidence that HMRC bills either case wrongly.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01",
+        "title": "Taxes Management Act 1970",
+        "pin": "Section 59A(1)–(5), (8)–(10), especially (4) and (4A)",
+        "supports": "The initial tests use the preceding year. A reasoned claim about a lower positive excess for the current year resets each payment to half the stated amount. A later assessment or amendment of the preceding year has a separate rule."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1997/2491/made",
+        "title": "Payments on account amendment of 1997",
+        "pin": "Regulation 2, amending regulation 4 of SI 1996/1654",
+        "supports": "The prescribed fraction changed from one quarter to one fifth."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2008/838/made",
+        "title": "Payments on account amendment of 2008",
+        "pin": "Regulations 1 and 2, amending regulation 3 of SI 1996/1654",
+        "supports": "The cash minimum rose to £1,000 from 2009–10."
+      },
+      {
+        "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam1010",
+        "title": "HMRC guidance on calculating payments on account",
+        "pin": "SAM1010, Exceptions, second bullet and final note",
+        "supports": "The exclusion uses more than 80% deducted. The note confirms payments totalling less than £1,000 after a claim remain payable."
+      },
+      {
+        "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam121490",
+        "title": "HMRC instructions on notional tax and payments on account",
+        "pin": "SAM121490, opening explanation and final paragraph",
+        "supports": "The opening includes exactly 80% deducted in the exclusion. The closing instruction concerns removing payments where the test excludes them."
+      },
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/69c4fc274a06660f0854422a/SA110-Notes-2026.pdf#page=26",
+        "title": "HMRC Tax Calculation Summary notes for 2025–26",
+        "pin": "Pages TCSN 26–27, boxes A356–A361",
+        "supports": "Both strict less-than comparisons precede the reduction claim and the choice of instalment."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1996/1654/made",
+        "title": "Income Tax (Payments on Account) Regulations 1996 as made",
+        "pin": "Regulations 1–4",
+        "supports": "The original regulations link the cash amount to section 59A(1)(c) and the fraction to section 59A(1)(d). The two subsequent instruments amend these provisions separately."
+      }
+    ],
+    "related": [
+      "boundaries",
+      "formal"
+    ]
+  },
+  "EM-01": {
+    "title": "A copied answer can carry the hirer’s mistake",
+    "action": "narrow",
+    "evidence": "HMRC already lets someone who completes Check Employment Status for Tax download or print their answers, the result and the reasons. The tool can leave status undecided. Someone who stops halfway has to start again. A second copy would neither settle an uncertain case nor recover an unfinished session.\n\nConsider the question of sending someone else to do the work. HMRC reports actual cases where a contract allowed substitution but also let the client reject a proposed substitute. Clients gave incorrect answers in the tax tool. The October 2026 employment rights guidance for Great Britain asks what happens in practice if the contract promises a choice but the individual has to do the work personally. The same printed answer could mislead a second reader.",
+    "consequence": "Test a short supplement to the existing printout. Give a worker and a hirer separate space to record who could refuse a substitute, an actual example if there is one and any disagreement. Using fictional cases, compare advisers who see the tax result at the start with those who see it only after assessing the facts. Stop reuse if it makes them less likely to spot a restriction. HMRC gives no rate of error or evidence of mistakes spreading between enquiries.",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11170",
+        "title": "HMRC on the output of Check Employment Status for Tax",
+        "pin": "ESM11170, opening paragraph, possible outcomes and final paragraph",
+        "supports": "The completed answers and reasoning can be retained by the participant. The service has no save-and-return facility for unfinished sessions and includes undetermined outcomes."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/help-to-comply-with-the-reformed-off-payroll-working-rules-ir35-gfc4/making-status-determinations-part-8#information-you-need-to-use-the-cest-tool",
+        "title": "HMRC guidance on making off-payroll status determinations",
+        "pin": "Guidelines for Compliance 4, part 8, Information you need to use the CEST tool, paragraphs on personal service",
+        "supports": "HMRC records incorrect answers when substitution was subject to rejection and describes the need to check both terms and practice."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/employment-status-and-employment-rights/employment-status-and-rights-support-for-individuals#assessing-your-employment-status-and-knowing-your-rights",
+        "title": "Employment status and rights for individuals",
+        "pin": "14 October 2026, introduction and Assessing your employment status and knowing your rights",
+        "supports": "The guidance distinguishes the Great Britain rights categories from tax status and illustrates personal performance despite written permission to send someone else."
+      }
+    ],
+    "related": [
+      "employment",
+      "outcomes"
+    ]
+  },
+  "EM-02": {
+    "title": "Who could take the calls?",
+    "action": "retain",
+    "evidence": "In Forkuoh a vehicle recovery control room had to keep its phones staffed overnight. There was no set break rota. The call handler often ate or studied at his desk. The tribunal nevertheless found that a controller could cover his work and there was enough quiet time after midnight to take a break away. It dismissed the complaint in September 2025. A count of breaks spent at the desk would have missed the decisive evidence.\n\nParagraph 40 describes adequate arrangements for shifts of six hours or more. Would an adult working exactly six hours be entitled to the break under regulation 12(1)? Go back to paragraph 24. The ordinary statutory trigger is more than six hours of daily working time. An employer can cover a wider group.\n\nThe original study left Grange at the point where the case went back to the tribunal. After excluding late claims and days off, 14 working days remained. Abellio conceded it could not show that arrangements allowed breaks on those days. The complaint succeeded for all 14 days. The Employment Appeal Tribunal upheld the £750 award, which reflected evidence about Mr Grange’s health.",
+    "consequence": "Keep the Great Britain rota exercise. Take an adult working 12 hours with no special exception or modifying agreement. Try the shift twice, changing only whether the colleague on duty can take calls for 20 uninterrupted minutes. Ask who could leave the desk, and when. Then hold the cover constant and compare six hours of daily working time with six hours and one minute. They cannot tell us how often breaks are missed or set a price per missed break.",
+    "sources": [
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/6992d282ceeaa48d377f6b8f/Mr_A_Forkuoh_v_DRS_Kent_Limites_6009169-2025_reserved_judgment.pdf#page=9",
+        "title": "Forkuoh v DRS Kent Ltd, Employment Tribunal 6009169/2025",
+        "pin": "26 September 2025, paragraphs 12, 15–17, 24 and 37–41",
+        "supports": "The tribunal considered who could cover the desk and how the shift operated, including the quieter period after midnight. This was a first-instance finding. Compare the statutory test in paragraph 24 with the description of the arrangements in paragraph 40."
+      },
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/599d779fe5274a28b579096c/Mr_L_Grange_v_Abellio_London_Ltd_2303118-2014_Remedy.pdf#page=4",
+        "title": "Grange v Abellio London Ltd, Employment Tribunal 2303118/2014",
+        "pin": "Judgment on remedy, paragraphs 14–16 and 20–22",
+        "supports": "The tribunal identified the period still in time, excluded absence, recorded the concession on the remaining days and assessed the effect on health."
+      },
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/5c800fb5ed915d07d5dd1b2a/Mr_L_Grange_v_Abellio_London_Ltd_UKEAT_0304_17_JOJ.pdf#page=8",
+        "title": "Grange v Abellio London Ltd, second appeal, UKEAT/0304/17/JOJ",
+        "pin": "Paragraphs 15–17, 19–22 and 70–73",
+        "supports": "The appeal judgment records the 14 days and explains why the evidence supported £750. Both the appeal and cross-appeal failed."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/12/2026-12-01",
+        "title": "Working Time Regulations 1998",
+        "pin": "Regulation 12(1)–(5)",
+        "supports": "For the ordinary adult example the working day exceeds six hours and the default break is 20 uninterrupted minutes. Agreements and the distinct young-worker rule matter."
+      }
+    ]
+  },
+  "SS-01": {
+    "title": "A payroll mistake reported accurately",
+    "action": "narrow",
+    "evidence": "For 16 February to 15 March 2024, Ms Riley’s gross taxable earnings were £725.34. Her employer wrongly deducted £27.60 in tax and accurately reported the £697.74 she received. That put her below the then £722 earnings threshold for exemption from the benefit cap. The cap reduced that month’s Universal Credit by £1,264.83. The employer refunded the tax later.\n\nIn a decision published on 27 November 2026 the Upper Tribunal upheld the reduction. The report matched the payment, and the mistaken deduction did not take the payment outside the statutory definition of employed earnings. The judge contrasted a previous case where a refund of a uniform deposit had been counted as earnings. There the classification itself was wrong.",
+    "consequence": "In Great Britain, start with a breakdown available on request and prompts where a figure is disputed. Show the amount paid, what counted as earnings, which period was used and any threshold crossed. Let claimants query each point and challenge the award. Moving the payday would not have answered Ms Riley’s complaint. DWP says it usually adjusts shifted monthly paydays automatically. Neither source measures failures or establishes that another routine notice would help.",
+    "sources": [
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/6b0991e044b16eb36a9dc0ab/UA-2025-001710-USTA.pdf#page=2",
+        "title": "Riley v Secretary of State for Work and Pensions [2026] UKUT 415 (AAC)",
+        "pin": "Paragraphs 2, 10 (findings 3–6), 17–23 and 25–28",
+        "supports": "The figures, the reimbursement, the two grounds under regulation 61(3)(b) and the distinction from the uniform deposit in NM are in the reasons. The appeal was dismissed."
+      },
+      {
+        "url": "https://www.gov.uk/administrative-appeals-tribunal-decisions/lisa-riley-v-secretary-of-state-for-work-and-pensions-uc-2026-ukut-415-aac",
+        "title": "Upper Tribunal publication record for Riley",
+        "pin": "Decision date and publication date",
+        "supports": "The tribunal decided the appeal on 26 October and published it on 27 November 2026."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2013/376/regulation/61/2026-12-01",
+        "title": "Universal Credit Regulations 2013",
+        "pin": "Regulation 61(2)–(7)",
+        "supports": "The exceptions to using reported information differ from the powers to move earnings between assessment periods."
+      },
+      {
+        "url": "https://www.gov.uk/guidance/universal-credit-and-earnings#if-youre-paid-monthly-and-your-payday-changes",
+        "title": "DWP guidance on Universal Credit and earnings",
+        "pin": "If you’re paid monthly and your payday changes, and the following section on more frequent pay",
+        "supports": "DWP describes usual automatic adjustment for a shifted monthly payday and invites claimants to raise apparent discrepancies through their account."
+      }
+    ]
+  },
+  "RG-01": {
+    "title": "The register listed £184 less for two exams",
+    "action": "narrow",
+    "evidence": "On 21 April 2026 the Solicitors Regulation Authority announced the fees for the new academic year in England and Wales. Its notice applies the change to candidates booking to take the exams from October 2026 onwards. For someone sitting both parts of the Solicitors Qualifying Examination at the new rates, the fees add up to £5,092.\n\nWhen we checked the Regulated Professions Register on 13 December, both its UK and overseas recognition sections still gave £1,934 and £2,974. That is £4,908, exactly the old total. This later observation cannot establish what the register displayed on 1 December, whether anyone relied on it or how many applicants need both exams. It does show how a fully populated entry can mislead.",
+    "consequence": "Ask regulators to make each applicable statement of absence on their own sites. In the voluntary index, link straight to the fee schedule and show which sittings it covers. Copy a figure only if someone will remove it when the tariff changes. Section 8 addresses information on regulator-maintained sites and specifies fees payable to regulators. A discrepancy in the central index is insufficient to establish a statutory breach.",
+    "sources": [
+      {
+        "url": "https://www.sra.org.uk/news/news/releases/sqe-2026",
+        "title": "Solicitors Regulation Authority announcement of examination fees",
+        "pin": "21 April 2026, SQE fees, final two bullets",
+        "supports": "For 2026–27 the fees are £2,006 and £3,086. The regulator gives the corresponding 2025–26 rates and explains the change for assessments from October 2026."
+      },
+      {
+        "url": "https://www.regulated-professions.service.gov.uk/professions/solicitor-1",
+        "title": "Regulated Professions Register entry for solicitors in England and Wales",
+        "pin": "Routes to recognition within the UK and Recognition for professionals outside the UK, both Fees entries, observed 13 December 2026",
+        "supports": "Both routes displayed the former examination fees. The separate exemption application charge is excluded from the comparison."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2022/20/section/8/2026-12-01",
+        "title": "Professional Qualifications Act 2022",
+        "pin": "Section 8(1), (2)(i), (3), (4) and (6)",
+        "supports": "The section identifies the website, update duty, relevant fees, six kinds of absence and treatment of joint and territorial regulators."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/professional-qualifications-act-2022-guidance-for-regulators/professional-qualifications-act-2022-guidance-duties-on-regulators-to-publish-information-on-requirements-to-practise-section-8#interaction-with-the-regulated-professions-register",
+        "title": "Government guidance on publishing requirements to practise",
+        "pin": "Interaction with the Regulated Professions Register, first paragraph",
+        "supports": "Supplying the central register is voluntary and complements the duties on regulators’ own sites."
+      }
+    ]
+  },
+  "RG-02": {
+    "title": "Waiting for references can mean getting a second certificate",
+    "action": "replace",
+    "evidence": "Take a solicitor who has been entitled to practise in England and Wales and now seeks admission in Northern Ireland. Admission to the roll alone is a different question. The Solicitors Regulation Authority already accepts third-party requests for a certificate of good standing and charges no fee for it. The Law Society of Northern Ireland’s online overview tells the applicant to upload the certificate. Page 6 of its handbook also allows the issuing regulator to send it directly.\n\nThe same page identifies a reason for asking twice. The certificate should be dated within three months of the application. If it grows older than that while the Society waits for evidence such as references, the Society requires a replacement. Even a perfectly addressed request could arrive too early. We have no count of replacements.",
+    "consequence": "On this route, replace the proposed new form with a prompt about direct delivery, a receipt and a warning when evidence is about to expire. Check how many repeat requests follow expiry before treating them as duplication. The three-month limit comes from the Society’s handbook. Section 9 governs requested information held and required for a decision between UK regulators, subject to data protection. It does not set a certificate lifetime or extend this UK duty to the Republic of Ireland.",
+    "sources": [
+      {
+        "url": "https://lawsoc-ni.org/assets/general/files/Admission-Handbook-Qualified-Reciprocal-Solicitor-LSNI.pdf#page=6",
+        "title": "Law Society of Northern Ireland admission handbook for qualified reciprocal solicitors",
+        "pin": "Pages 4–6, especially Certificate of Good Standing on page 6",
+        "supports": "The handbook identifies the jurisdictions, permits direct delivery to the Society and expressly requires a replacement if the certificate ages beyond three months while other material is outstanding."
+      },
+      {
+        "url": "https://lawsoc-ni.org/becoming-a-solicitor/qualified-solicitor/qualified-reciprocal-solicitor",
+        "title": "Law Society of Northern Ireland overview of reciprocal admission",
+        "pin": "Qualified Reciprocal Solicitor, supporting evidence checklist, Certificate/s of Good Standing, observed 13 December 2026",
+        "supports": "The overview asks for an upload and directs applicants to the handbook for fuller instructions. The route requires actual admission in a reciprocal jurisdiction."
+      },
+      {
+        "url": "https://www.sra.org.uk/solicitors/certificates/certificate-good-standing/",
+        "title": "Solicitors Regulation Authority certificate of good standing",
+        "pin": "Opening eligibility list and What you get, updated 10 January 2023",
+        "supports": "The regulator accepts third-party requests, specifies eligibility and charges no application fee. The certificate can include personal and regulatory information."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2022/20/section/9/2026-12-01",
+        "title": "Professional Qualifications Act 2022",
+        "pin": "Section 9(1)–(5)",
+        "supports": "The duty concerns corresponding professions in different parts of the UK, a qualifying request, held information required for the decision and data protection."
+      }
+    ]
+  },
+  "PR-01": {
+    "title": "An option to extend has its own cut-off",
+    "action": "retain",
+    "evidence": "On 6 January 2026 Guy’s and St Thomas’ NHS Foundation Trust published a change to a system through which buyers can procure training technology. Its notice moved the end date from 26 March 2026 to 27 March 2028. It also reserved the possibility of extending, shortening or terminating categories or the whole system ‘at any time’.\n\nThose last words need a date beside them. The notice identifies the 2015 regime. For a dynamic purchasing system preserved under regulation 5, its period of validity cannot change after 23 February 2026. The final expiry date of 23 February 2029 gives no permission to extend up to then. The January notice preceded the cut-off. A review of individual categories need not change the system’s duration. We found no evidence here of an unlawful extension.",
+    "consequence": "Keep the file note and put it in front of the buyer at each review. For this English example, record the original establishment, the dated change and the last day the duration could change. Ask the next officer whether a buyer in March 2027 could extend the system to 27 September 2028. The February 2026 cut-off rules it out even though the new end date would fall before February 2029.",
+    "sources": [
+      {
+        "url": "https://www.find-tender.service.gov.uk/Notice/000595-2026/PDF#page=2",
+        "title": "Guy’s and St Thomas’ NHS Foundation Trust notice 2026/S 000-000595",
+        "pin": "6 January 2026, sections II.1.4, VI.6 and VII.1.2, pages 2–3",
+        "supports": "The notice names the older regime, refers back to notice 2023/S 000-024186, gives the annual review wording and substitutes a March 2028 end date."
+      },
+      {
+        "url": "https://www.noecpc.nhs.uk/contracts/immersive-simulation-and-related-technologies-dps/",
+        "title": "NHS procurement catalogue for immersive, simulation and related technologies",
+        "pin": "NHS LPP/2022/012, validity dates and Framework Overview, observed 13 December 2026",
+        "supports": "The NHS listing displays a validity period from 27 March 2024 to 27 March 2028 and identifies NHS London Procurement Partnership as operator."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01",
+        "title": "Procurement Act 2023 transitional and saving provisions, SI 2024/716",
+        "pin": "Regulation 5(1), (3)(a) and (4)(a)–(b)",
+        "supports": "The saving covers systems established before 24 February 2025. It prohibits changes to their validity period after 23 February 2026 and sets a latest expiry in February 2029."
+      }
+    ],
+    "related": [
+      "changes"
+    ]
+  },
+  "PR-02": {
+    "title": "Two corrections to one award in the same minute",
+    "action": "retain",
+    "evidence": "At 4.19 pm on 14 February 2025, East Suffolk Council published two corrections to the notice for its strategic recruitment partner. Both point to notice 2025/S 000-005205. One changed the total procurement value in section II.1.7. The other changed the contract value in V.2.4. Both give the replacement figure as 5,000,000. Keeping whichever correction sorted last would lose one instruction.\n\nThere is a further trap. In December 2025 Hull City Council used the same type of notice to change a skills training lot from £88,000 to £132,000. It attributed the increase to a contract variation. Replacing the earlier figure everywhere would obscure what changed after award.",
+    "consequence": "For English files still subject to regulation 84, retain the reference to each original field and link every correction to it. Record whether a later value changes the award record or describes a subsequent event. Leave the selection reasons in the file. These examples test how to keep references usable. They establish neither a duty to produce a report on either particular file nor a defect in either council’s internal records. Check the framework exceptions first.",
+    "sources": [
+      {
+        "url": "https://www.find-tender.service.gov.uk/Notice/005237-2025/PDF#page=3",
+        "title": "East Suffolk Council notice 2025/S 000-005237",
+        "pin": "Page 1, publication time, and page 3, VI.6 and VII.1.2",
+        "supports": "The first correction identifies the original notice, changes II.1.7 and prints the replacement as 5000000.00. Its old value contains two decimal points."
+      },
+      {
+        "url": "https://www.find-tender.service.gov.uk/Notice/005238-2025/PDF#page=3",
+        "title": "East Suffolk Council notice 2025/S 000-005238",
+        "pin": "Page 1, publication time, and page 3, VI.6 and VII.1.2",
+        "supports": "A separate correction with the same published minute and original reference targets V.2.4. It replaces 777245.37 with 5000000.00."
+      },
+      {
+        "url": "https://www.find-tender.service.gov.uk/Notice/080117-2025/PDF#page=3",
+        "title": "Hull City Council notice 2025/S 000-080117",
+        "pin": "5 December 2025, sections VI.6, VII.1.2 and VII.2, lot 42",
+        "supports": "The council changes both values in V.2.4 and explains the £44,000 increase as a variation."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01",
+        "title": "Public Contracts Regulations 2015",
+        "pin": "Regulation 84(1)(a)–(d), (2)–(3) and (7)–(9)",
+        "supports": "A report can refer to covered material in a qualifying award notice. Specific framework awards are excepted and documentation must still justify decisions."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01",
+        "title": "Procurement Act 2023 transitional and saving provisions, SI 2024/716",
+        "pin": "Regulation 5(1)–(4)",
+        "supports": "The 2015 regime continues in specified circumstances, subject to modifications."
+      }
+    ],
+    "related": [
+      "changes"
+    ]
+  },
+  "CJ-01": {
+    "title": "The guide puts the certificate before the act it certifies",
+    "action": "narrow",
+    "evidence": "The Money Claim Online guide for England and Wales gives claimants 14 days from issue both to send separate particulars of claim and to file the N215 certificate confirming service. Practice Direction 7C starts the first period when the claim form is served and the second when the particulars are served. The guide refers to 7E.6 and recommends a different email address from the one in paragraph 6.2 of PD 7C.\n\nSuppose a qualifying claim is issued on Monday 2 November 2026. The claimant has said that details will follow and included a summary. The court’s claim form is deemed served on Saturday 7 November, the fifth day after issue. The claimant leaves the particulars at the defendant’s permitted address for service in England at noon on Tuesday 17 November. Assume no transfer or contrary order. The guide puts the certificate on 16 November at the latest, a day before service. Paragraph 6.1(2) gives until 1 December. The four-month limit for domestic service of the claim form does not shorten this example.",
+    "consequence": "An earlier target can leave a sensible margin, but the guide presents it as compulsory. Reconcile the reference and filing addresses with HMCTS. Correct the guide and test the two starting events where claimants choose separate particulars. Ask which court service they used before offering the ordinary date table. Changing rule 6.26 alone would leave both starting events untouched. We have no evidence that either inbox failed or any filing was rejected.",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/money-claim-online-user-guide/money-claim-online-mcol-user-guide#serving-additional-particulars-of-claim",
+        "title": "HM Courts and Tribunals Service Money Claim Online user guide",
+        "pin": "19 August 2025, Serving additional particulars of claim, N215 and further information",
+        "supports": "The guide measures both sending the particulars and filing N215 from issue. It describes both as mandatory. It names a filing address and cites 7E.6."
+      },
+      {
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07/pd_part07e#6.1",
+        "title": "Practice Direction 7C on Money Claim Online",
+        "pin": "Paragraphs 4, 5.2(2), 5.5, 5.7 and 6.1–6.4",
+        "supports": "The court serves the form. Day five counts even on a non-business day. Paragraph 6.1(1) imports rule 7.4(1)(b), and 6.1(2) allows 14 days from service of the particulars to file N215. Filing the particulars themselves is a separate question. Paragraph 6.2 gives the email option."
+      },
+      {
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07#7.4",
+        "title": "Civil Procedure Rules, Part 7",
+        "pin": "Rules 7.4(1)(b)–(4), 7.5(1) and 7.12(1)–(3)",
+        "supports": "Service of the claim form starts the period for serving particulars, subject to the latest permitted time for serving the form. Rule 7.12 allows a practice direction to modify the rules for claims started electronically."
+      },
+      {
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part02#2.8",
+        "title": "Civil Procedure Rules, Part 2",
+        "pin": "Rule 2.8(1)–(5), especially example (iii)",
+        "supports": "Counting excludes the starting day. The special treatment of short periods does not apply to either 14-day interval."
+      },
+      {
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06#6.26",
+        "title": "Civil Procedure Rules, Part 6",
+        "pin": "Rules 6.1(a), 6.20(1)(c), 6.23(1)–(4) and 6.26, table, row 3",
+        "supports": "Part 6 gives way where a practice direction makes different provision. For the separate particulars, leaving them at a permitted address before 4.30 pm on a business day gives same-day service."
+      }
+    ],
+    "related": [
+      "clocks"
+    ]
+  }
+}

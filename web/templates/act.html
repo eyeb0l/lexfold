@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import crumb %}
+{% block main %}
+{{ crumb([('report','Research'),('acts','Acts and Measures of 2025')]) }}
+<div class="act-head">
+  <div><strong>As enacted</strong> <span>Unofficial reading copy</span></div>
+  <div>
+    {% if item.alternate %}<a href="{{ item.alternate[1] }}.html" lang="{{ 'cy' if item.lang == 'en' else 'en' }}">{{ item.alternate[0] }}</a>{% endif %}
+    {% if item.warnings %}<a class="warning-link" href="#outward-notes">{{ item.warnings|length }} outward {{ 'link' if item.warnings|length==1 else 'links' }} to check {{ icon('down',14) }}</a>{% endif %}
+    <a href="{{ item.official }}">Original {{ icon('leave',14) }}</a>
+    <a href="#reading-notes">About this copy {{ icon('down',14) }}</a>
+  </div>
+</div>
+<div class="reading-desk">
+  <aside class="reading-guide" aria-label="Reading tools">
+    <div class="reading-tabs">
+      <details id="outline">
+        <summary>Contents {{ icon('down',16) }}</summary>
+        <nav class="desk-panel" aria-label="Contents of the legislation">
+          <label class="desk-query" hidden>{{ icon('search',16) }}<input type="search" aria-label="Find a heading" placeholder="Find a heading"></label>
+          <span class="desk-message" role="status"></span>
+          <div class="outline-list" lang="{{ item.lang }}">
+            <a href="#statute" class="start" lang="en-GB">Title and opening words</a>
+            {% for line in body.outline %}<a href="#{{ line.id }}" {% if line.major %}class="major"{% endif %}>{{ line.text }}</a>
+            {% endfor %}
+          </div>
+        </nav>
+      </details>
+      {% if item.links or item.outward %}
+      <details id="references" hidden>
+        <summary>Links {{ icon('down',16) }}</summary>
+        <section class="desk-panel" aria-label="References in this text">
+          <label class="desk-query">{{ icon('search',16) }}<input type="search" aria-label="Find a reference" placeholder="Words, address or number"></label>
+          <select aria-label="Which links to show">
+            {% if item.links %}<option value="all">Internal links ({{ item.links|num }})</option>{% endif %}
+            {% if item.outward %}<option value="external">Outward links ({{ item.outward|num }})</option>{% endif %}
+            {% if item.warnings %}<option value="outward">Outward warnings ({{ item.warnings|length }})</option>{% endif %}
+            {% if item.studies %}<option value="studied">With commentary ({{ item.studies|num }})</option>{% endif %}
+            {% if item.restored %}<option value="restored">Restored ({{ item.restored|num }})</option>{% endif %}
+            {% if item.repeated %}<option value="repeated">Repeated ({{ item.repeated|num }})</option>{% endif %}
+            {% if item.links %}<option value="quoted">Inside a quotation</option>{% endif %}
+          </select>
+          <span class="desk-message" role="status"></span>
+          <div class="link-listing"></div>
+          <button type="button" class="desk-more" hidden>Show more links</button>
+        </section>
+      </details>
+      {% endif %}
+    </div>
+    {% if item.links or item.outward %}
+    <div id="journey" role="region" aria-label="Selected reference" hidden>
+      <div class="journey-head"><span role="status"></span><button type="button" aria-label="Close reference">{{ icon('close',15) }}</button></div>
+      <p></p>
+      <div><a class="journey-back"></a><a class="journey-alt" hidden>Compare destination {{ icon('leave',13) }}</a><a class="journey-study" hidden>Read the evidence {{ icon('east',13) }}</a></div>
+    </div>
+    {% endif %}
+  </aside>
+  <div class="act-body">
+    {{ body.text }}
+    {% if item.warnings %}
+    <section id="outward-notes" class="reading-notes">
+      <h2>Outward links to check</h2>
+      <p>A red underline marks an outward link that failed a check or appears to point to a different provision. Each note gives a way to check the reference. We have kept the published address. The alternative may lead to a different edition.</p>
+      {% for r in item.warnings %}
+      <div class="warning-note" id="note-{{ r.anchor }}">
+        <h3><a href="#{{ r.anchor }}">{{ r.place }} · {{ r.label }}</a></h3>
+        <p>{{ r.reason }}</p>
+        <a class="alternative" href="{{ r.suggested }}">Compare destination {{ icon('leave',14) }}</a>
+        <a href="{{ r.study }}">Read the evidence {{ icon('east',14) }}</a>
+      </div>
+      {% endfor %}
+    </section>
+    {% endif %}
+    <section id="reading-notes" class="reading-notes">
+      <h2>About this copy</h2>
+      <p>This is the text as enacted. Check <a href="{{ item.official }}">the original</a> for other editions, amendments and commencement information. A date of enactment alone cannot tell you whether a provision applied.</p>
+      {% if item.links %}
+      <p>We kept all {{ item.links|num }} internal {{ 'link' if item.links==1 else 'links' }} and their published destination addresses. A working link can still lead to the wrong provision. <a href="{{ item.inventory }}">See the checks for this text</a>.</p>
+      {% if item.studies %}<p id="study-note">Shaded internal references have <a href="pointers.html">separate checks</a>, <a href="quotations.html">readings of the quotation</a> or <a href="annotations.html">further reading notes</a>. Some are disputed. Check the surrounding words before following the published link.</p>{% endif %}
+      {% if item.restored %}<p id="restored-note"><strong class="dotted">Dotted underline</strong> · We restored {{ item.positions|num }} missing {{ 'address' if item.positions==1 else 'addresses' }} for {{ item.restored|num }} {{ 'link' if item.restored==1 else 'links' }} by matching the section numbers and words to <a href="{{ item.xml }}">the XML</a>.</p>{% endif %}
+      {% if item.repeated %}<p id="repeated-note"><strong class="doubled">Double underline</strong> · {{ item.repeated|num }} {{ 'link uses' if item.repeated==1 else 'links use' }} an address that occurs several times. We retained the first position, even when the same number appeared elsewhere.</p>{% endif %}
+      {% else %}<p>There are no marked internal links in this edition. The words can still refer to another provision. <a href="{{ item.inventory }}">See the checks for this text</a>.</p>{% endif %}
+      {% if item.outward %}<p>This copy has {{ item.outward|num }} outward {{ 'link' if item.outward==1 else 'links' }}. Outward links lead online and can point back to the same text. An address without a warning can still be wrong.</p>{% endif %}
+      <p>We changed the layout and supplied a table of contents. The words and numbering come from legislation.gov.uk. No official endorsement is implied.</p>
+      <p>Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
+      <div class="subnav"><a href="#top">Back to the title {{ icon('top',15) }}</a><a href="acts.html">All Acts and Measures {{ icon('east',15) }}</a></div>
+    </section>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,145 @@
+{
+  "whole_act_sha256": {
+    "ukpga-1971-77": "2492fe19b20ab271fdcb42c5b4de3276fbc56f1228a7a05cafa42016259a5b6f",
+    "ukpga-1981-61": "1fa2f7e84534a99dd17ca3216410dc1bf8598f5bbf505c3c95025876115c6d26"
+  },
+  "matching_section_dates": [
+    "2020-12-31",
+    "2025-01-01",
+    "2026-12-01"
+  ],
+  "words_and_labels": [
+    [
+      "a",
+      "a British citizen;"
+    ],
+    [
+      "b",
+      "a person who is a British subject by virtue of Part 4 of the British Nationality Act 1981 and who has the right of abode in the United Kingdom; or"
+    ],
+    [
+      "b",
+      "a person who is a British overseas territories citizen by virtue of a connection with Gibraltar."
+    ]
+  ],
+  "controls": [
+    {
+      "regulation": 4,
+      "labels": [
+        "a",
+        "b",
+        "b"
+      ],
+      "encoding": "explicit",
+      "page": 3
+    },
+    {
+      "regulation": 23,
+      "labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "encoding": "explicit",
+      "page": 11
+    },
+    {
+      "regulation": 27,
+      "labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "encoding": "alpha",
+      "page": 12
+    },
+    {
+      "regulation": 29,
+      "labels": [
+        "i",
+        "ii",
+        "iii"
+      ],
+      "encoding": "explicit",
+      "page": 12
+    },
+    {
+      "regulation": 31,
+      "labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "encoding": "alpha",
+      "page": 14
+    },
+    {
+      "regulation": 32,
+      "labels": [
+        "i",
+        "ii",
+        "iii"
+      ],
+      "encoding": "explicit",
+      "page": 14
+    },
+    {
+      "regulation": 35,
+      "labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "encoding": "explicit",
+      "page": 16
+    },
+    {
+      "regulation": 36,
+      "labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "encoding": "explicit",
+      "page": 16
+    }
+  ],
+  "narrow_xml": [
+    {
+      "identifier": "http://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/a/2025-01-01",
+      "next": "http://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/b/2025-01-01",
+      "text": "a British citizen;"
+    },
+    {
+      "identifier": "http://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/b/2025-01-01",
+      "next": "http://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/b/2025-01-01",
+      "text": "a person who is a British subject by virtue of Part 4 of the British Nationality Act 1981 and who has the right of abode in the United Kingdom; or"
+    },
+    {
+      "identifier": "http://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/b/2026-12-01",
+      "next": "http://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/b/2026-12-01",
+      "text": "a person who is a British subject by virtue of Part 4 of the British Nationality Act 1981 and who has the right of abode in the United Kingdom; or"
+    }
+  ],
+  "hypothetical_c_http": 404,
+  "html": {
+    "second_level_b_anchors": 2,
+    "subsection_anchors": 1,
+    "resource_links": [
+      "/uksi/2019/745/pdfs/uksi_20190745_en.pdf",
+      "/uksi/2019/745/pdfs/uksiem_20190745_en.pdf"
+    ]
+  },
+  "lost_combinations": {
+    "first_b_only": [
+      [
+        "territories_and_gibraltar"
+      ]
+    ],
+    "last_b_only": [
+      [
+        "subject_and_abode"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "studies": [
+    {
+      "draft": "CJ-D1",
+      "question": "When do two days after posting and two business days after posting give different answers?",
+      "finding": "Look at the day immediately after posting. If it is closed, the claim form takes one business day longer. This happened for 112 of the 365 possible posting dates in 2025 using the England and Wales calendar.",
+      "limits": "Assumes an authorised method, the right event and calendar, and no overriding order. The comparison does not decide whether a step was in time, which date a fax was transmitted or the legal effect of the disputed opening words.",
+      "claims": [
+        {
+          "name": "Lexfold.Clocks.replayValid",
+          "statement": "The date search used in both studies returns the first qualifying date on or after its input. The replay separately rejects windows that run out of supplied dates.",
+          "line": 7,
+          "lean": "∀ bits : List Bool, Valid (weekday bits) (first bits)"
+        },
+        {
+          "name": "Lexfold.Clocks.Service.restatement",
+          "statement": "For all six methods, the table and proposed replacement give the same date with the same qualifying days, event, time and fax transmission date.",
+          "line": 54,
+          "lean": "∀ {days : Days} {roll : Roll}, Valid days roll → ∀ (m : Method) (d sec sent : Nat), table days roll m d sec sent = draft days roll m d sec sent"
+        },
+        {
+          "name": "Lexfold.Clocks.Service.claimGap",
+          "statement": "For the same posting date, the claim form and ordinary document coincide exactly when the following day is a business day. Otherwise the claim form takes the next business day after the ordinary document.",
+          "line": 69,
+          "lean": "∀ {days : Days} {roll : Roll}, Valid days roll → ∀ d : Nat, (claim roll d = draft days roll .post d 0 d ↔ days (d + 1) = true) ∧ (days (d + 1) = false → draft days roll .post d 0 d < claim roll d ∧ claim roll d = roll (draft days roll .post d 0 d + 1))"
+        },
+        {
+          "name": "Lexfold.Clocks.Service.emailToday",
+          "statement": "An eligible email takes the sending date exactly when it is sent on a business day before 4.30 pm.",
+          "line": 86,
+          "lean": "∀ {days : Days} {roll : Roll}, Valid days roll → ∀ d sec : Nat, draft days roll .electronic d sec d = d ↔ days d = true ∧ sec < 59400"
+        }
+      ],
+      "examples": [
+        {
+          "label": "One second at the cutoff",
+          "facts": "An agreed email method for an ordinary document in London on Friday 14 March 2025.",
+          "result": "16:29:59 gives Friday 14 March. Exactly 16:30 gives Monday 17 March.",
+          "reason": "The cutoff is strict. The Northern Ireland holiday does not close the London service calendar."
+        },
+        {
+          "label": "The same envelope on Friday",
+          "facts": "First-class posting on 14 March 2025, with the relevant claim-form step also completed on that day in the comparison.",
+          "result": "The ordinary document takes Monday 17 March. The claim form takes Tuesday 18 March.",
+          "reason": "Sunday is the second calendar day. Monday is only the first business day after Friday."
+        },
+        {
+          "label": "Three calendar days apart",
+          "facts": "First-class posting for service in London on Wednesday 31 December 2025.",
+          "result": "Friday 2 January 2026 for the ordinary document. Monday 5 January for the claim form.",
+          "reason": "New Year’s Day is closed. The next business day after Friday is Monday."
+        }
+      ],
+      "draft_text_sha256": "82bb309fc2b20215d5b43440ad3317d04081a2a616cd20d4cb15b9e11ec054b5"
+    },
+    {
+      "draft": "DR-INF-01",
+      "question": "Can a notification be late when only 40 working days have elapsed?",
+      "finding": "Yes. After 82 of the 365 possible trigger dates in 2025, the count stays at 40 for at least one late date. Keeping the fortieth date resolves the ambiguity in both earlier checks.",
+      "limits": "Only the numerical ceiling is compared. The applicant’s belief, effective receipt and notification are supplied facts. Promptness, reconsideration, the remedy and any Scottish procedure require separate examination.",
+      "claims": [
+        {
+          "name": "Lexfold.Clocks.Review.ordinalCut",
+          "statement": "For any positive period, an action is no later than its final working date exactly when fewer than that many working dates lie strictly between trigger and action.",
+          "line": 129,
+          "lean": "∀ {days : Days} {roll : Roll}, Valid days roll → ∀ t a n : Nat, a ≤ ordinal roll t (n + 1) ↔ intervening days t a ≤ n"
+        },
+        {
+          "name": "Lexfold.Clocks.Review.restatement",
+          "statement": "Selecting the fortieth working date after the trigger and counting fewer than 40 intervening working dates give identical answers for both outer limits.",
+          "line": 145,
+          "lean": "∀ {days : Days} {roll : Roll}, Valid days roll → ∀ t a : Nat, source roll t a = draft days t a"
+        },
+        {
+          "name": "Lexfold.Clocks.Review.elapsedGap",
+          "statement": "Counting through the action date and allowing a total of 40 disagrees with the date test exactly when 40 working dates already intervene and the action date is closed.",
+          "line": 150,
+          "lean": "∀ {days : Days} {roll : Roll}, Valid days roll → ∀ t a : Nat, elapsedTest days t a ≠ source roll t a ↔ intervening days t a = 40 ∧ days a = false"
+        },
+        {
+          "name": "Lexfold.Clocks.Review.restrictDays",
+          "statement": "For the same trigger and period, excluding additional working dates can never bring the deadline forward.",
+          "line": 159,
+          "lean": "∀ {a b : Days} {ra rb : Roll}, Valid a ra → Valid b rb → (∀ d, a d = true → b d = true) → ∀ t n : Nat, ordinal rb t n ≤ ordinal ra t n"
+        },
+        {
+          "name": "Lexfold.Clocks.Review.singleClosure",
+          "statement": "Removing one qualifying date moves the deadline to the next previously qualifying date exactly when that lost date falls after the trigger and on or before the old deadline.",
+          "line": 206,
+          "lean": "∀ {days : Days} {roll altered : Roll}, Valid days roll → ∀ h : Nat, Valid (close days h) altered → ∀ t n : Nat, ordinal altered t (n + 1) = if t < h ∧ h ≤ ordinal roll t (n + 1) ∧ days h = true then ordinal roll t (n + 2) else ordinal roll t (n + 1)"
+        }
+      ],
+      "examples": [
+        {
+          "label": "Four dates with the same total",
+          "facts": "An English council receives written representations on Friday 17 January 2025.",
+          "result": "The deadline is 14 March. The total stays at 40 on 15, 16 and 17 March.",
+          "reason": "St Patrick’s Day follows the weekend. Each of the three later dates is outside the period despite the unchanged total."
+        },
+        {
+          "label": "The five-day difference at Easter",
+          "facts": "Receipt on Thursday 20 February 2025.",
+          "result": "A calendar for England and Wales alone gives Thursday 17 April. The statutory calendar gives Tuesday 22 April.",
+          "reason": "Excluding 17 March costs a working day. The next available date after Thursday falls beyond Good Friday, the weekend and Easter Monday."
+        },
+        {
+          "label": "A holiday in Scotland",
+          "facts": "An English council receives representations on 4 June 2026. Hold every holiday fixed except 15 June.",
+          "result": "Without that proclamation, Friday 31 July. With it, Tuesday 4 August.",
+          "reason": "Scotland’s first Monday in August is also excluded. One extra holiday can move the deadline by four calendar days."
+        }
+      ],
+      "draft_text_sha256": "2bebefefaa4759287575d8f393e02cc0c23c03781cdaa17bb841a6af155f717f"
+    }
+  ],
+  "baseline": "2025-01-01",
+  "comparison_date": "2026-12-01",
+  "lean": "4.36.0",
+  "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda_bin",
+    "con-leche",
+    "con-ron"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sources": {
+    "legislation": {
+      "ukpga/1971/80/section/1/2025-01-01": "3fbdcffc0ac57777de4a85c1d0f127e99c2ebfc507083764376bd6f254a5c41b",
+      "ukpga/1971/80/schedule/1/2025-01-01": "b686d10a8d71ec0f5b0c2b18dfc69e0d7377756388911d4b9bceea658db7c974",
+      "uksi/2008/2178/made": "7c8726fbb5abf8c8563002d6a5d44698282ba0d5d808c0ab15478902e18e9721",
+      "uksi/2009/3390/made": "51b1810dd68866a47845f53fc81026155fb5e2167b8bd1c05ac2db9734ddecad",
+      "uksi/2011/88/made": "ca72741f2828d4f0e7f0939516c2ebc8b78401b4486c0c345ea94b2fa1ec49e6",
+      "uksi/1998/3132/rule/6.26/2011-04-05": "bfaea2613a645c99ea6ab2550c0956187b2fec85b7c9aad3731063805cd77a74",
+      "uksi/1998/3132/rule/6.26/2011-04-06": "7906bf516af2a6c7e2e11898830695ccf36f4b2ac207e61eabc857d062712a8b",
+      "ukpga/1971/80/section/1/2026-12-01": "044f7564e08861ccc6cd6c739e64e242b631df7cebae8c264c6b7b277bb01ee4",
+      "ukpga/1971/80/schedule/1/2026-12-01": "612c3ce715e63579fcf26700494f0c80847957ce301e7922e729dc8682f51b4b",
+      "uksi/1998/3132/rule/6.2/2025-01-01": "802c8a07c46a84fee8a9daebfe70f9ccff91a1f7e210c22cbbd67527f60d779e",
+      "uksi/1998/3132/rule/6.2/2026-12-01": "3ef158bcbf83f74829edfc020f82fc21ff2bea90429752f38395fbb52ab8065a",
+      "uksi/1998/3132/rule/6.14/2025-01-01": "43a7faf10482742962cb208cf6006c4790edcc4a7221049f79fa3e4063f47edc",
+      "uksi/1998/3132/rule/6.14/2026-12-01": "b5604ce94470f3858d0e0df47419f2878db03014ab475272aed3f744ca2a56e5",
+      "uksi/1998/3132/rule/6.15/2025-01-01": "6ea3b9c313bea60aef11b10069b114e6792ecd549b082b7725263e204af31615",
+      "uksi/1998/3132/rule/6.15/2026-12-01": "5acd78925e8d56821fb1d1bddf051e2a7133f297f6f7969cd24756f22f4f1347",
+      "uksi/1998/3132/rule/6.20/2025-01-01": "b5b392d13c8200c637b6cfbe23d904cff59c2357c67c5aa57bde60dc9bb7be05",
+      "uksi/1998/3132/rule/6.20/2026-12-01": "08608b186dd1c028ca4d3e4747e17c65ed15aacf898f19e5c008a83db287dcec",
+      "uksi/1998/3132/rule/6.26/2025-01-01": "d9f9dfaedaaa9593b3e866e56edc46e8052fbdd6140c1da7b629eeb841367c29",
+      "uksi/1998/3132/rule/6.26/2026-12-01": "c6b3ba04fd4031770c33f0932d7500fa06078ecbf5c46aa2eb7a3bb8b8be956f",
+      "uksi/1998/3132/rule/6.27/2025-01-01": "6ff9e1a2528c68b808b219407d63803521717731ed16c0528bc573efe64605be",
+      "uksi/1998/3132/rule/6.27/2026-12-01": "c53e8dae581b0637aa01040a626f7624621e212701001e4316281cd4bbb3b1f8",
+      "uksi/1998/3132/rule/7.5/2025-01-01": "d074419f5ea84b4fec299963484d116f571c1a2d3d4c33ce4885025273b87c15",
+      "uksi/1998/3132/rule/7.5/2026-12-01": "3b185943b3b1374c92e1bbf290d53fd1b09a250ee1f543e39689558ca4e9a901",
+      "uksi/2004/3391/regulation/2/2025-01-01": "d5903f1710eed472a2d88643b5dd44f4b2f4d36f6d3c237f4fd2aefa5b22d661",
+      "uksi/2004/3391/regulation/2/2026-12-01": "dc254e67a8620c9a1ad74e45ae10b7764d9a88656da84ecf514783661e430b8d",
+      "uksi/2004/3391/regulation/11/2025-01-01": "deb2b6b14d63443ca13e0723c14acf554c6c776e44b8e0d7400a0cb2e15fae6d",
+      "uksi/2004/3391/regulation/11/2026-12-01": "a25cfb3c1ed96b98aa0abb6852b426b007877aa15b659764a6f60f3f23bea8b6",
+      "ukpga/2000/36/section/10/2025-01-01": "880d5efba9f10fb55e0843cdf5e6b3cf220107d5581eaa91285ab642db69693a",
+      "ukpga/2000/36/section/10/2026-12-01": "ad3dfe70b20f18d3d5c8ec4e02a81901d5b7602cbd06b6c2b842b032d381f099",
+      "ssi/2004/520/regulation/16/2025-01-01": "a34769b4c12d6dcec46867ece926d84d5c5cddceadaaab878ab4ed6f97802ac0",
+      "ssi/2004/520/regulation/16/2026-12-01": "8a685eabe80b07f735bb688ec181799a658474c5795f8150e0b3506cb1c7f0dc"
+    },
+    "rule": {
+      "table_sha256": "050a283421101c21b404c9d7252dbd6b887322e8429ecc03dc1c6b8c32cbbdd0",
+      "before": "2011-04-05",
+      "first_discrepancy": "2011-04-06",
+      "instruction": "claim form, served within the United Kingdom",
+      "consolidation": "claim form within the United Kingdom, served"
+    },
+    "publications": 11
+  },
+  "comparisons": {
+    "periods": [
+      {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "starts": 365,
+        "claim_after_post": {
+          "0": 253,
+          "1": 111,
+          "3": 1
+        },
+        "ew_only_early_by": {
+          "0": 141,
+          "1": 121,
+          "2": 39,
+          "3": 34,
+          "4": 23,
+          "5": 7
+        },
+        "without_special_early_by": {
+          "0": 365
+        },
+        "late_with_40_elapsed": {
+          "0": 283,
+          "2": 66,
+          "3": 11,
+          "4": 5
+        }
+      },
+      {
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "starts": 273,
+        "claim_after_post": {
+          "0": 190,
+          "1": 83
+        },
+        "ew_only_early_by": {
+          "0": 107,
+          "1": 88,
+          "2": 28,
+          "3": 18,
+          "4": 18,
+          "5": 14
+        },
+        "without_special_early_by": {
+          "0": 213,
+          "1": 52,
+          "3": 6,
+          "4": 2
+        },
+        "late_with_40_elapsed": {
+          "0": 217,
+          "1": 1,
+          "2": 48,
+          "3": 6,
+          "4": 1
+        }
+      }
+    ],
+    "service": {
+      "rows": 17870,
+      "transcript_sha256": "ab77ccad6ec3e82e022684d66641d8208c7868c3ff309b9085bc3b42839fedda",
+      "practice": [
+        {
+          "paragraph": "10.2",
+          "method": "post",
+          "event": "2025-01-06T12:00",
+          "deemed": "2025-01-08"
+        },
+        {
+          "paragraph": "10.3",
+          "method": "exchange",
+          "event": "2025-01-10T12:00",
+          "deemed": "2025-01-13"
+        },
+        {
+          "paragraph": "10.4",
+          "method": "fax",
+          "event": "2025-01-11T12:00",
+          "deemed": "2025-01-13"
+        },
+        {
+          "paragraph": "10.5",
+          "method": "personal",
+          "event": "2025-01-12T12:00",
+          "deemed": "2025-01-13"
+        },
+        {
+          "paragraph": "10.6",
+          "method": "delivery",
+          "event": "2025-04-17T16:31",
+          "deemed": "2025-04-22"
+        },
+        {
+          "paragraph": "10.7",
+          "method": "post",
+          "event": "2025-05-05T12:00",
+          "deemed": "2025-05-07"
+        }
+      ]
+    },
+    "review": {
+      "windows": 1549,
+      "actions": 8510,
+      "original_count_cases": 6144,
+      "uk_calendar_actions": 38994,
+      "transcript_sha256": "d210cfded9c1b6199f885bebba8aabf6e6a36fb6858c60d811a692cbb145b611",
+      "decisions": {
+        "bromley": {
+          "requested": "2025-04-14",
+          "response": "2025-06-12",
+          "working_days": 39,
+          "ceiling": "2025-06-13",
+          "in_time": true
+        },
+        "yorkshire": {
+          "requested": "2025-04-24",
+          "response": "2025-07-25",
+          "working_days": 63,
+          "ceiling": "2025-06-23",
+          "in_time": false
+        }
+      }
+    },
+    "dates_sha256": "14972209e47ba044d76399fed31c0423c72af749b2828005eb7e5705868c9643"
+  },
+  "verification": {
+    "claims": 9,
+    "replay_rows": 19419,
+    "malformed_rows": 15,
+    "weaker_claims": [
+      "Service.restatement",
+      "Review.elapsedGap"
+    ]
+  },
+  "counterexamples": [
+    {
+      "change": "Allow exactly 4.30 pm as same-day service",
+      "claim": "Service.restatement",
+      "term": "draft every id .electronic 0 59400 0",
+      "before": "1",
+      "after": "0"
+    },
+    {
+      "change": "Count two business days for post and document exchange",
+      "claim": "Service.restatement",
+      "term": "draft (exceptDate 1) (skipDate 1) .post 0 0 0",
+      "before": "2",
+      "after": "3"
+    },
+    {
+      "change": "Discard the separate fax transmission date",
+      "claim": "Service.restatement",
+      "term": "draft every id .fax 3 59400 2",
+      "before": "3",
+      "after": "4"
+    },
+    {
+      "change": "Use the running total through the action date",
+      "claim": "Review.restatement",
+      "term": "draft (exceptDate 41) 0 41",
+      "before": "false",
+      "after": "true"
+    },
+    {
+      "change": "Count the trigger as day one",
+      "claim": "Review.ordinalCut",
+      "term": "intervening every 0 40",
+      "before": "39",
+      "after": "40"
+    },
+    {
+      "change": "Reject an action on the fortieth working date",
+      "claim": "Review.restatement",
+      "term": "source id 0 40",
+      "before": "true",
+      "after": "false"
+    }
+  ],
+  "sha256": {
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "Rules.lean": "c6fad5a04b82eb94519286081c069cfa289fa4bae5fc857fc6ca054373757bc2",
+    "Claims.lean": "e9d3a24251324f5164ce4b0a5bc00a1af38ac10610f46ccfb298632989ee8cc2",
+    "Locks.lean": "19d9021889b727246ac17c021b0d6dd569296b23bf0cf0f811caeeb4736d63a2",
+    "Replay.lean": "65bd2efb3c212f9df0504a7460b3ba02b34f5bf0c789a74354961c0b27bbefe4",
+    "Witnesses.lean": "d856545c24abeaa46bdd82ce63aba322dbb6c6689da929828a5444d2ef85abf4",
+    "studies.json": "bd11ebe3bbe4d206dfbd223e5eac7b0a4c5f2dd531d9af61c62cb164331f1206",
+    "essay.md": "4105952cb85129c778b43f6a71cce7e56192a52a895c6c0ff79c7af115ee1250",
+    "mutations.json": "d796c7434f9218b4364a1c8ecd1bb122db9a0b7a0448f80ab7c495f72bb67ca9",
+    "capture.py": "c0a5f8db714abcd3c4776f823912b8a0d46c50ee3189c6c2178acf6bc700f71d",
+    "sources.py": "2939f253ed14db2352326407fc3231203ccaa5f3dcc9acefe1b791372df0fe67",
+    "calendars.py": "2cab379cd9a2583b7adc008318fc9ceb1e99cf97d458090217a86e086cd961b8",
+    "proofs.py": "d2b93b83cfb3f0496197f8e041a1991d521ac94a83acab8629b1c8bf8eff9a4a",
+    "verify.py": "53e4489edac5bbfee72c73cc6b109d26ef633ea9b3834821e603f7630e3c960f",
+    "evidence/manifest.json": "33545babf5485b59b328611317708f60d99e0bb4e5efedb25e21feaa165cd5eb",
+    "evidence/publications.json": "8ee5ab642d457dbecc68fb1a6d58d29c894e32912a5ff7130a462cda1c9977de",
+    "../../work/verify_rules.py": "2fc34f98532dca3d131508a909230c5e55f28106d376292cf7783830bb452f1e",
+    "../../information/test_refactors.py": "2cb54f00fb9b2d5f32c83215fd936354e298909a9deaae103d6da7c7d81764a6",
+    "../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92"
+  }
+}

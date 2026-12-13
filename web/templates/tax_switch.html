@@ -1,0 +1,47 @@
+{% macro money(n) -%}
+{%- if n is none -%}Unknown{%- else -%}{{ '−' if n<0 }}£{{ '{:,}'.format(n|abs) }}{%- endif -%}
+{%- endmacro %}
+{% set names = ['Worldwide', 'After the location test', 'After the 80% cap', 'Less the old amount', 'Qualifying for the period', 'Gross credit at 34%'] %}
+<figure class="tax" id="worked-amounts" data-tax="switch">
+  <figcaption>What changes at the switch?</figcaption>
+  <label hidden class="tax-control">History
+    <select name="history">
+      {% for item in data %}<option value="{{ item.case.id }}">{{ item.title }}</option>{% endfor %}
+    </select>
+  </label>
+  <span class="sr" role="status"></span>
+  {% for item in data %}
+  <details class="tax-item" data-value="{{ item.case.id }}"{% if loop.first %} open{% endif %}>
+    <summary>{{ item.title }}</summary>
+    <div class="tax-sheet">
+      <p class="tax-note">{{ item.note }}</p>
+      <div class="cost-chart">
+        {% for bar in item.bars %}
+        <div>
+          <div class="chart-label"><b>{{ bar.when }} · {{ bar.label }}</b><span>{{ money(bar.share) }} of {{ money(bar.total) }}</span></div>
+          <div class="tax-track" aria-hidden="true"><span style="width:{{ bar.pct }}%"></span></div>
+        </div>
+        {% endfor %}
+      </div>
+      <div class="tax-axis">The mark shows 80% of each period’s spending. Earlier UK use {{ 'is unknown.' if item.case.old_uk is none else 'was '+money(item.case.old_uk)+'.' }}</div>
+      <table>
+        <caption>Both earlier amounts included. The opt-in period starts on either side of 26 November 2025.</caption>
+        <thead><tr><th scope="col">Start date</th><th scope="col">Before</th><th scope="col">On or after</th></tr></thead>
+        <tbody>
+        {% for a,b in item.steps %}
+        <tr{% if loop.index==5 %} class="tax-answer"{% endif %}>
+          <th scope="row">{{ names[loop.index0] }}</th>
+          <td>{% if a is none and loop.last and item.case.original is not none %}Unresolved{% else %}{{ money(a) }}{% endif %}</td><td>{{ money(b) }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p class="tax-foot">A fresh start gives <strong>{{ money(item.fresh) }}</strong> for the period and a gross credit of {{ money(item.fresh_credit) }}.</p>
+      <details class="tax-extra">
+        <summary>What if only one amount carried over?</summary>
+        <p>Carry the earlier costs alone. Step 4 would be {{ money(item.case.revised.step1_only) }} under the revised rule. Subtract the old amount alone and it would be {{ money(item.case.step4_only) }} under either rule. These comparisons isolate each instruction. They give no advice on filing or payment.</p>
+      </details>
+    </div>
+  </details>
+  {% endfor %}
+</figure>

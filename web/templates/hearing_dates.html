@@ -1,0 +1,93 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% block main %}
+{{ intro(title, 'Choose a Supreme Court appeal and move from the last hearing day to the delivery of reasons. Which of the cases cited in those reasons could you have read on the way?', [('report','Research'),('chronology',chapters.chronology.title)]) }}
+<nav class="subnav" aria-label="Hearing dates">
+  <a href="#citations">All 92 pairs {{ icon('down',15) }}</a>
+  <a href="chronology.html">Read the study {{ icon('east',15) }}</a>
+  <a href="decisions.html">All 130 judgments</a>
+  <a href="downloads/chronology.json" download>{{ icon('download',15) }} Readings and dates</a>
+  <a href="downloads/hearings.json" download>{{ icon('download',15) }} Hearing records</a>
+</nav>
+<section class="hearing" id="calendar" aria-labelledby="case-label">
+  <div>
+    <h2 id="case-label">Close the file on a different day</h2>
+    <div data-time-choice hidden>
+      <label for="case-picker">Judgment to follow</label>
+      <select id="case-picker">
+        {% for r in sources %}
+        <option value="{{ r.key }}" data-end="{{ r.hearing.end }}" data-reasons="{{ r.handed }}"{% if r.key == initial %} selected{% endif %}>{{ r.citation }} · {{ r.short }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <noscript><p>For the dispute about deductions from civil servants’ pay, the file closes here on 2 July 2024. Below you can read the dates and passages for every case. Enable JavaScript to change this date.</p></noscript>
+    <div class="date-scale" data-time-choice hidden>
+      <label for="file-day">Include judgments delivered by</label>
+      <strong id="chosen-day">{{ start.end|date }}</strong>
+      <div class="time-axis">
+        <input type="range" min="0" max="1" value="0" id="file-day" step="1" aria-describedby="date-guidance">
+      </div>
+      <div class="axis-labels"><button type="button" data-day="start">Last hearing day<span>{{ start.end|date }}</span></button><button type="button" data-day="end">Reasons given<span>{{ start.handed|date }}</span></button></div>
+      <p id="date-guidance" class="small">Move one day at a time with the arrow keys or go straight to a date.</p>
+      <div class="time-jumps"><button type="button" data-day="week">A week before reasons</button><button type="button" data-day="next">Next judgment {{ icon('east',15) }}</button></div>
+    </div>
+  </div>
+  <div class="availability">
+    <h3>Other judgments cited in the reasons</h3>
+    <p id="date-result" role="status" aria-live="polite" aria-atomic="true">1 of 3 delivered by {{ start.end|date }}</p>
+    <ol id="cited-list">
+      {% for p in default %}
+      <li><a href="#{{ p.anchor }}">{{ p.b.short }}</a><small>{{ p.cited|date }} · {{ 'Delivered' if p.cited <= start.end else 'Still to come' }}</small></li>
+      {% endfor %}
+    </ol>
+    <p class="small" data-day-note>Only decisions in this collection, from 2024 to 1 December 2026. A date includes the whole day.</p>
+    <a class="small" id="chosen-source" href="decisions.html#uksc-{{ initial }}">Open the citing judgment {{ icon('east',15) }}</a>
+  </div>
+</section>
+<section id="citations" class="decisions">
+  <h2>Read the two judgments together</h2>
+  <p class="small">Try <a href="?timing=after#citations">the 29 pairs with a decision delivered after the hearing</a>, <a href="?timing=unheard#citations">the six cases heard later too</a> or <a href="?feature=split#citations">the passages described differently</a>. A pair counts once, even when two judges use the same case differently.</p>
+  {{ filters('judgment-pairs', 'Find either judgment', options, 'Name, issue, judge or citation') }}
+  <div id="judgment-pairs" class="collection" data-page-size="20">
+    {% for p in pairs %}
+    <details id="{{ p.anchor }}" data-item data-source="{{ p.source }}" data-day="{{ p.cited }}" data-timing="{{ p.category }}" data-use="{{ p.uses }}" data-feature="{{ p.special }}" data-search="{{ p.search }}">
+      <summary>
+        <span>{{ p.a.short }}<small>{{ p.a.citation }}</small></span>
+        <span><span class="cites-word">cites</span> <span data-other>{{ p.b.short }}</span><small>{{ p.b.citation }}</small></span>
+        <span class="when {{ p.timing }}">{{ p.label }}<small>{% if p.days %}{{ p.days }} day{{ 's' if p.days != 1 }} {{ 'later' if p.timing == 'after' else 'earlier' }}{% else %}Order within the day unknown{% endif %} · {{ p.sites|length }} passage{{ 's' if p.sites|length != 1 }}</small></span>
+      </summary>
+      <div class="pair-dates">
+        <p>Hearing in the citing case<strong>{{ p.a.hearing.evidence.hearing }}</strong></p>
+        <p>Cited judgment delivered<strong>{{ p.cited|date }}</strong></p>
+        <p>Reasons in the citing case<strong>{{ p.handed|date }}</strong></p>
+      </div>
+      {% if p.heard > p.end %}<p class="small">The Court first heard the cited case on <strong>{{ p.heard|date }}</strong>, after the last recorded hearing day in this one.</p>{% endif %}
+      {% if p.a.hearing.note %}<p class="small">{{ p.a.hearing.note }}</p>{% endif %}
+      <div class="case-detail">
+        <div>
+          {% for s in p.sites %}
+            <h3>{{ s.opinion }}</h3>
+            <p><a href="{{ p.a.pdf }}#page={{ s.page }}">{{ s.locator }} · PDF page {{ s.page }} {{ icon('leave',14) }}</a></p>
+            <p><strong>{{ s.primary_role }}.</strong> {{ s.reading }}</p>
+            {% if s.different %}<p class="variant">The second reading puts this under “{{ s.alternative }}”. {{ s.second }}</p>{% endif %}
+          {% endfor %}
+        </div>
+        <div class="court-files">
+          <h3>In the judgment index</h3>
+          <a href="decisions.html#uksc-{{ p.source }}">{{ p.a.short }} {{ p.a.citation }}</a>
+          <a href="decisions.html#uksc-{{ p.target }}">{{ p.b.short }} {{ p.b.citation }}</a>
+          <a href="{{ p.b.pdf }}">Cited judgment PDF {{ icon('leave',15) }}</a>
+          <a href="#{{ p.anchor }}">Link to this pair</a>
+        </div>
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+<section class="reading-note">
+  <h2>How to read a pair</h2>
+  <p>We followed printed citations in the form [2024] UKSC 28. We kept the first and last hearing dates on the judgment cover and recorded delivery of the reasons. Courts sometimes announce the result earlier. We have no reliable times of day.</p>
+  <p>Two AI readers described the passages in the Court’s HTML and PDF editions. We mapped their terms to six broad uses. Where the uses differ we show the second note beside the first. A judge may give an illustration to make a legal point, so both descriptions can be helpful.</p>
+  <p>“Concurring” and “dissenting” reflect explicit headings. Absence of either label does not establish majority support. <a href="chronology.html">Read the method and limitations</a>.</p>
+</section>
+{% endblock %}

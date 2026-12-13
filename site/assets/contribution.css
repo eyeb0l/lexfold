@@ -1,0 +1,57 @@
+.contribution {
+  margin: 2rem 0 2.75rem; padding-block: 1.5rem 1rem;
+  border-block: 2px solid var(--green); container-type: inline-size;
+  font: .96rem/1.54 var(--body); color: var(--text);
+}
+.contribution figcaption {
+  font: 520 clamp(1.7rem,2.8vw,2.25rem)/1.1 var(--serif);
+  color: var(--ink); letter-spacing: -.02em; margin-bottom: 1.35rem;
+}
+.contribution-controls { display: grid; gap: .6rem; }
+.contribution fieldset {
+  position: relative; padding: 0; border: 0; min-inline-size: 0; margin: 0;
+}
+.contribution legend { float: left; padding: .62rem 0 0; font-weight: 620; }
+.contribution fieldset div { display: flex; gap: .2rem; margin-left: 12.25rem; }
+.contribution label { flex: 1 1 0; display: grid; position: relative; min-width: 0; }
+.contribution label span {
+  display: grid; align-items: center; padding: .57rem .3rem; min-height: 2.8rem;
+  text-align: center; font: 600 .9rem/1.4 var(--body); cursor: pointer;
+  border: 1px solid var(--control); border-radius: .2rem; background: var(--white);
+}
+.contribution input { position: absolute; margin: 0; opacity: 0; width: 100%; height: 100%; cursor: pointer; }
+.contribution input:hover + span { background: var(--sage); }
+.contribution input:checked + span { color: var(--white); background: var(--green); border-color: var(--green); }
+.contribution input:focus-visible + span { outline: 3px solid var(--ruby); outline-offset: 2px; }
+.contribution p { margin: 1.15rem 0 .9rem; }
+.contribution-dates { margin: 0; }
+.contribution-dates > div { padding: .92rem .95rem; border-top: 1px solid var(--line); }
+.contribution-dates dt { font-size: .88rem; font-weight: 625; }
+.contribution-dates strong { display: block; font: 560 1.55rem/1.18 var(--serif); color: var(--green); }
+.contribution-dates dd { margin: .25rem 0 0; display: grid; align-items: start; grid-template-columns: 8rem 1fr; gap: .35rem; }
+.contribution-dates dd span { font-size: .93rem; }
+.contribution-dates > :last-child { background: var(--sage); border-left: 3px solid var(--green); }
+.contribution-dates .undated { color: var(--muted); }
+.contribution .contribution-note { font: 505 1.2rem/1.4 var(--serif); }
+.contribution button {
+  min-height: 2.75rem; border: 0; padding: 0; background: none;
+  color: var(--green); text-decoration: underline; text-underline-offset: .21em; cursor: pointer;
+}
+.contribution button:hover { color: var(--ruby); }
+@container (max-width: 35rem) {
+  .contribution legend { float: none; padding: 0 0 .38rem; }
+  .contribution fieldset div { margin: 0; }
+}
+@container (max-width: 25rem) {
+  .contribution-dates dd { grid-template-columns: 1fr; }
+  .contribution label span { font-size: .845rem; padding-inline: .125rem; }
+  .contribution fieldset div { flex-wrap: wrap; }
+  .contribution label { flex-basis: 4.65rem; }
+}
+@media (forced-colors: active) {
+  .contribution input:checked + span { outline: 3px solid Highlight; outline-offset: -4px; }
+}
+@media print {
+  .contribution-controls,.contribution button { display: none; }
+  .contribution-dates > div { break-inside: avoid; }
+}

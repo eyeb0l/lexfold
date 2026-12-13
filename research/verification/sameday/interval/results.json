@@ -1,0 +1,282 @@
+{
+  "comparison": {
+    "rows": 9819,
+    "requests_sha256": "d05654bf1a4ba9e590d480232600f6bd47bebcfd0fe9e61f1147f212ffefda6d",
+    "answers_sha256": "776592e0bdd8d1be5f5e21169be29f220b0ea54a36004c601040bf2f71693f2f",
+    "date_tests": {
+      "before": 626,
+      "crossing": 342,
+      "after_or_on": 661
+    },
+    "calendars": {
+      "both_equal": 1326,
+      "release_only": 3861,
+      "neither_equal": 3003
+    }
+  },
+  "examples": [
+    {
+      "id": "earlier-467",
+      "first": "2023-11-24",
+      "last": "2025-03-04",
+      "days": 467,
+      "release": null,
+      "expiry": null
+    },
+    {
+      "id": "earlier-1",
+      "first": "2009-03-14",
+      "last": "2009-10-21",
+      "candidate": "2010-05-04",
+      "capped": false,
+      "days": 222,
+      "release": "2010-05-04",
+      "expiry": "2011-04-21"
+    },
+    {
+      "id": "earlier-2",
+      "first": "2009-12-01",
+      "last": "2010-07-28",
+      "candidate": "2010-10-13",
+      "capped": false,
+      "days": 240,
+      "release": "2010-10-13",
+      "expiry": "2015-01-26"
+    },
+    {
+      "id": "earlier-3",
+      "first": "2009-05-09",
+      "last": "2010-01-14",
+      "candidate": "2011-09-14",
+      "capped": true,
+      "days": 251,
+      "release": "2011-07-15",
+      "expiry": "2011-07-15"
+    },
+    {
+      "id": "earlier-4",
+      "first": "2016-05-17",
+      "last": "2017-01-09",
+      "candidate": "2017-10-21",
+      "capped": false,
+      "days": 238,
+      "release": "2017-10-21",
+      "expiry": "2024-01-08"
+    },
+    {
+      "id": "2026-6",
+      "first": "2022-08-13",
+      "last": "2024-04-14",
+      "days": 611,
+      "release": "2025-03-22",
+      "expiry": "2029-09-21"
+    },
+    {
+      "id": "2026-7",
+      "first": "2021-08-25",
+      "last": "2022-03-14",
+      "candidate": "2022-11-02",
+      "capped": false,
+      "days": 202,
+      "release": "2022-11-02",
+      "expiry": "2023-04-29"
+    },
+    {
+      "id": "2026-8",
+      "first": "2021-07-31",
+      "last": "2022-04-16",
+      "candidate": "2023-11-24",
+      "capped": false,
+      "days": 260,
+      "initial_release": "2023-11-24",
+      "initial_expiry": "2027-04-16",
+      "extra_first": "2023-03-13",
+      "extra_last": "2023-09-14",
+      "extra_days": 186,
+      "release": "2024-05-28",
+      "expiry": "2027-10-19"
+    }
+  ],
+  "figures": {
+    "dates": [
+      {
+        "row": 133,
+        "prison": "2022-06-27",
+        "country": "2022-06-27",
+        "earlier": true,
+        "later": false
+      },
+      {
+        "row": 141,
+        "prison": "2022-06-27",
+        "country": "2022-06-28",
+        "earlier": false,
+        "later": false
+      },
+      {
+        "row": 172,
+        "prison": "2022-06-28",
+        "country": "2022-06-28",
+        "earlier": false,
+        "later": true
+      }
+    ],
+    "offset": 738329,
+    "releases": [
+      {
+        "row": 1668,
+        "back": 2,
+        "balance": 4,
+        "delay": 0,
+        "candidate": 5,
+        "capped": [
+          5,
+          8
+        ],
+        "deferred": [
+          5,
+          8
+        ]
+      },
+      {
+        "row": 1841,
+        "back": 4,
+        "balance": 4,
+        "delay": 2,
+        "candidate": 7,
+        "capped": [
+          7,
+          8
+        ],
+        "deferred": [
+          7,
+          10
+        ]
+      },
+      {
+        "row": 1999,
+        "back": 6,
+        "balance": 4,
+        "delay": 4,
+        "candidate": 9,
+        "capped": [
+          8,
+          8
+        ],
+        "deferred": [
+          9,
+          12
+        ]
+      }
+    ]
+  },
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "id": "neither",
+        "line": 38,
+        "meaning": "Both date comparisons are false exactly on an interval across the cut-off."
+      },
+      {
+        "id": "never_both",
+        "line": 44,
+        "meaning": "They cannot both be true in the stipulated order."
+      },
+      {
+        "id": "comparisons",
+        "line": 51,
+        "meaning": "Only intervals across the cut-off distinguish different assignments of dates."
+      },
+      {
+        "id": "distinguishing",
+        "line": 59,
+        "meaning": "One such row suffices to distinguish all four pairs. Every separating set contains one."
+      },
+      {
+        "id": "later_alone",
+        "line": 70,
+        "meaning": "Observing only the later result can never distinguish all four."
+      },
+      {
+        "id": "exit_unknown",
+        "line": 80,
+        "meaning": "Characterise when the given prison date permits UK departures on both sides."
+      },
+      {
+        "id": "prison_unknown",
+        "line": 90,
+        "meaning": "Characterise the converse, including the first possible day."
+      },
+      {
+        "id": "inclusive",
+        "line": 119,
+        "meaning": "The first day of custody counts as day one of the balance."
+      },
+      {
+        "id": "coincide",
+        "line": 125,
+        "meaning": "The uncapped balance and the delay always give the same first date."
+      },
+      {
+        "id": "difference",
+        "line": 131,
+        "meaning": "The excess over the original expiry is the entire difference in release dates."
+      },
+      {
+        "id": "same_release",
+        "line": 138,
+        "meaning": "The release days agree exactly when the delay fits within the original slack."
+      },
+      {
+        "id": "same_pair",
+        "line": 144,
+        "meaning": "Both dates agree exactly when the next custody starts the following day."
+      },
+      {
+        "id": "hidden",
+        "line": 150,
+        "meaning": "For every departure date some cases agree on release alone."
+      },
+      {
+        "id": "visible",
+        "line": 157,
+        "meaning": "For every departure date any positive difference in release dates has a witness."
+      }
+    ],
+    "controls": [
+      "Omit the return day.",
+      "Require coincident dates.",
+      "Use the prison date for both events."
+    ],
+    "invalid_rows": 25,
+    "inputs": {
+      "protocol.md": "cdfde0c234cea6e2954a690bf6ab9c22c716a3b4e2b4384e12dbb6d1b6f7886b",
+      "interchange.md": "16ae0923d280ae3dc887141f5cc33f782ab109e0eda2e782a559c288754b1e11",
+      "independent/examples.json": "b13bfc6ea8f8e73e90ced54c1145418458546f57976adab626d707462661d763",
+      "independent/calendar_check.py": "bd75cf4366da4750312f1034bd9f2cd820b57de25ac44dd7b0d9db0de0f4d86d",
+      "verify.py": "e6cff82120f69fb1010233f90c0a970d43135e3f5f67b6d00a5560879b3ec519",
+      "guidance/editions.py": "9b8eabfdd1b0916cc290524e24bb8f18a791fd20d1892fca8f3acb0203862287",
+      "guidance/receipts.json": "8be1fd18c28431ab2f2aa01f7a50ad41c58ef3a9035a66572750a4f16119c829",
+      "guidance/readings.json": "8a8bb9fff98db5e6f0a7cd5b92e87f4a6da065d3fd25a20abc2fce8dba44bba4",
+      "../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92",
+      "Dates.lean": "437ea92908cf4684fe898d3d8e771eec4eb40bf5de20a6664dd95d2f74af7e16",
+      "Statements.lean": "a3335073ac201b289a7a29dca210dfad4f85719ca035087f46aa7f59e105a9c4",
+      "Trace.lean": "0fb349f8e306888b6e131f896420ee02dce3e9f891681eb9050edc64917891bf"
+    }
+  }
+}

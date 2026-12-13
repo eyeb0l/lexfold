@@ -1,0 +1,23 @@
+{
+  "changes.xml": {
+    "file": "changes.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:08:35+00:00",
+    "sha256": "6886186c8f360e215c8f0166f28771cf32da941d36cc4b4b1f906aa24cea9dd5",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/143/2026-12-01/data.xml"
+  },
+  "notes.pdf": {
+    "file": "notes.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:08:25+00:00",
+    "sha256": "9174259b7481e080d68f60218c52fc7fff753f73b1b40fab7ab38ee3461183c0",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpgaen_20250026_en.pdf"
+  },
+  "section.xml": {
+    "file": "section.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:08:30+00:00",
+    "sha256": "8aa83c74b1d3368953b20d9e91022a231e76aa5b6121ad2a2b19ad9b93a3ead4",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/28/section/71/2026-12-01/data.xml"
+  }
+}

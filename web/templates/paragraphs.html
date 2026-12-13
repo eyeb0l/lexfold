@@ -1,0 +1,125 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro %}
+{% block main %}
+{{ intro(title, 'Open the Supreme Court’s PDF where a paragraph begins. The index covers 130 judgments from 2024 to 1 December 2026.', [('report','Research'),('editions',chapters.editions.title)]) }}
+<section class="para-find" aria-label="Search by judgment and paragraph" id="lookup" hidden>
+  <form id="page-form" class="para-form" role="search" aria-label="Find a judgment paragraph" autocomplete="off">
+    <label><span>Case name or citation</span>
+      <input name="judgment" type="search" aria-describedby="para-help" placeholder="Name or [2025] UKSC 8" maxlength="180">
+    </label>
+    <label><span>Paragraph</span>
+      <input name="para" type="text" inputmode="numeric" placeholder="23" maxlength="12" aria-describedby="para-help">
+    </label>
+    <button type="submit" class="button">Find page {{ icon('east',16) }}</button>
+  </form>
+  <label class="para-part" hidden>Part of <em>SkyKick</em>
+    <select name="part" form="page-form">
+      <option value="reasons">Main reasons</option>
+      <option value="appendix">Appendix · PDF numbering</option>
+    </select>
+  </label>
+  <p id="para-help">You can paste a full reference such as [2025] UKSC 8 [23] in the first box.</p>
+  <p role="status" class="para-alert"></p>
+  <div class="para-hints" hidden></div>
+  <div class="para-result" hidden>
+    <div class="para-name">
+      <div class="row-tag" data-cite></div>
+      <h2 data-title></h2>
+      <p><a data-web>Court HTML {{ icon('leave',14) }}</a><a data-reading>Compare readings</a></p>
+    </div>
+    <div class="para-open">
+      <a data-pdf><span data-link></span> {{ icon('leave',20) }}</a>
+      <p class="folio"><span data-print></span> · Cover counts as PDF page 1</p>
+    </div>
+    <div class="para-note wording-note" hidden>
+      <p><strong>These copies differ.</strong> <a data-difference></a></p>
+      <a data-later></a>
+    </div>
+    <div class="para-note sky-note" hidden>
+      <p data-numbering></p>
+      <a data-switch></a>
+      <a href="#appendix">Browse the appendix</a>
+    </div>
+    <nav class="para-move" aria-label="Nearby paragraphs">
+      <button type="button" data-prev>Previous paragraph</button>
+      <button type="button" data-next>Next paragraph</button>
+      <a data-share>Link to this result</a>
+    </nav>
+  </div>
+  <div class="para-examples">
+    Try
+    <button type="button" data-example="2025-8-23">JR123 [23]</button>
+    <button type="button" data-example="2024-24-52">Lipton [52]</button>
+    <button type="button" data-example="2026-13-117">X and Y [117]</button>
+    <button type="button" data-clear>Clear</button>
+  </div>
+</section>
+<nav class="subnav para-shortcuts" aria-label="Paragraph index">
+  {% for year in years %}<a href="#pages-{{ year }}">{{ year }} {{ icon('down',15) }}</a>{% endfor %}
+  <a href="#method">How we found the pages</a>
+  <a href="editions.html#variants">Compare editions</a>
+  <a href="downloads/paragraphs.json" download>{{ icon('download',16) }} Page numbers</a>
+</nav>
+<div class="para-guide">
+  <h2>Browse by judgment</h2>
+  <p>Choose a case, then look for the paragraph number in square brackets. The first number beside it is the PDF page. The second is the printed number. A long paragraph can run across several pages.</p>
+</div>
+{% for year in years %}
+<section class="para-year" id="pages-{{ year }}" aria-label="{{ year }} judgments">
+  <h3>{{ year }}{% if year == '2026' %} <small>to 1 December</small>{% endif %}</h3>
+  {% for r in rows if r.year == year %}
+  <details class="para-book" id="book-{{ r.key }}">
+    <summary>
+      <span>{{ r.citation }}</span><strong>{{ r.name }}</strong><span>{{ r.last }} paragraphs</span>
+    </summary>
+    <div class="para-list">
+      <p><a href="{{ r.html }}">Court HTML {{ icon('leave',14) }}</a>
+        <a href="{{ r.pdf }}">Court PDF {{ icon('leave',14) }}</a>
+        <a href="readings.html#case-{{ r.key }}">Two readings</a>
+        <a href="decisions.html#uksc-{{ r.key }}">Search results</a>
+        {% if r.directions %}<a href="{{ r.directions[0] }}">{{ r.directions[1] }} {{ 'reference' if r.directions[1] == 1 else 'references' }} in the reasons</a>{% endif %}
+      </p>
+      {% if r.divisions %}
+      <ul class="divisions">
+        {% for item in r.divisions %}
+        <li><a href="{{ item.pdf }}#page={{ item.page }}">{{ item.title }}</a> · PDF page {{ item.page }}{% if item.printed %}, printed {{ item.printed }}{% else %}, no printed page number{% endif %}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      {% if r.appendix is defined %}
+      <section id="appendix">
+        <h4>The appendix has its own numbering</h4>
+        <p>The first paragraph of the appendix is <a href="{{ r.pdf }}#page=124">1 in the PDF</a> and 476 in the web text. The rest run from 2 to 33. Main paragraph <a href="{{ r.pdf }}#page=135">476</a> starts Lord Reed’s opinion.</p>
+        <p class="para-key">[Appendix paragraph] &nbsp; PDF page / Printed page</p>
+        <div class="para-pages appendix-pages">
+          {% for n,p,q,h in r.appendix %}
+          <a href="{{ r.pdf }}#page={{ p }}"><b><span class="sr">Appendix paragraph </span>[{{ n }}]</b> <span><span class="sr">PDF page </span>{{ p }} / <span class="sr">printed page </span>{{ q }}</span></a>
+          {% endfor %}
+        </div>
+        <h4>Main reasons</h4>
+      </section>
+      {% endif %}
+      {% if r.marked %}
+      <p class="para-variants">Differences in the reasons
+        {% for n, info in r.marked.items() %}<a href="editions.html#variant-{{ info[0] }}">[{{ n }}] {{ info[1] }}</a>{% endfor %}
+      </p>
+      {% endif %}
+      <p class="para-key">[Paragraphs] &nbsp; PDF page / Printed page</p>
+      <div class="para-pages">
+        {% for a,b,p,q in r.groups %}
+        <a href="{{ r.pdf }}#page={{ p }}"><b><span class="sr">Paragraph{% if a != b %}s{% endif %} </span>[{{ a }}{% if a != b %}–{{ b }}{% endif %}]</b> <span><span class="sr">PDF page </span>{{ p }} / <span class="sr">printed page </span>{{ q }}</span></a>
+        {% endfor %}
+      </div>
+    </div>
+  </details>
+  {% endfor %}
+</section>
+{% endfor %}
+<section class="para-method measure" id="method">
+  <h2>How we found the pages</h2>
+  <p>We followed the main paragraph numbers through the Court’s HTML and PDF. A second check used the positions of the digits and the following words on the PDF page. We checked competing numbers against the page images. A number inside a quotation can look like a fresh start. In <a href="#book-2025-33"><em>Hopcraft</em></a>, the contents list alone supplies seven rivals.</p>
+  <p>We read the printed number from each page that begins a paragraph. Simply subtracting one from the PDF page gives the wrong answer for 2,378 of 16,672 starts. If your PDF viewer opens at the cover, use its page box or the number on the sheet.</p>
+  <p>Each of the 14 attachments headed Annex or Appendix has a separate link. The table covers the numbered reasons and the <a href="#appendix">33 paragraphs of the separate appendix in <em>SkyKick</em></a>. It leaves out headnotes, unnumbered text and the separate numbering inside quotations. A different edition can move the text. <a href="editions.html">Read what changes between editions</a>.</p>
+</section>
+<script type="application/json" id="para-data">{{ rows|tojson }}</script>
+{% endblock %}

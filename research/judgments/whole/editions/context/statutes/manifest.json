@@ -1,0 +1,137 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T15:32:06+00:00",
+        "url": "https://www.legislation.gov.uk/nisi/1978/1908/article/5/2025-03-06"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/nisi/1978/1908/article/5/2025-03-06",
+    "file": "1.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T15:32:06+00:00",
+    "sha256": "ef23dcaf9c9d0e51c11eb3cc812cfe15adc839a5ee8a3b244edd6d163aee2e68",
+    "url": "https://www.legislation.gov.uk/nisi/1978/1908/article/5/2025-03-06"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T15:32:13+00:00",
+        "url": "https://www.legislation.gov.uk/nisi/1978/1908/article/5/made"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/nisi/1978/1908/article/5/made",
+    "file": "2.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T15:32:13+00:00",
+    "sha256": "7369c80fd9375a716a73c09e6dc1eab36f0f484b312a3dd873109315b4460256",
+    "url": "https://www.legislation.gov.uk/nisi/1978/1908/article/5/made"
+  },
+  "3.pdf": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T15:32:19+00:00",
+        "url": "https://www.legislation.gov.uk/eur/2009/4/pdfs/eur_20090004_adopted_en.pdf"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/eur/2009/4/pdfs/eur_20090004_adopted_en.pdf",
+    "file": "3.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T15:32:19+00:00",
+    "sha256": "3676946a31120aba396be965ba0338dcbf57bda0908f8d0f75607399bd2c00e9",
+    "url": "https://www.legislation.gov.uk/eur/2009/4/pdfs/eur_20090004_adopted_en.pdf"
+  },
+  "4.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T15:32:25+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1984/42/section/13"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1984/42/section/13",
+    "file": "4.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T15:32:25+00:00",
+    "sha256": "40683586c290917a36c5cf6365daff411117c2f9379a25200030fc40af49f2bf",
+    "url": "https://www.legislation.gov.uk/ukpga/1984/42/section/13"
+  },
+  "5.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T15:32:32+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2002/38/section/55"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2002/38/section/55",
+    "file": "5.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T15:32:32+00:00",
+    "sha256": "56e2789f862cf50ece68d73af341be4dca6cf8e021682181d5d451a2da0062d7",
+    "url": "https://www.legislation.gov.uk/ukpga/2002/38/section/55"
+  },
+  "6.pdf": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T15:32:38+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/Eliz2/7-8/5/pdfs/ukpga_19580005_en.pdf"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/Eliz2/7-8/5/pdfs/ukpga_19580005_en.pdf",
+    "file": "6.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T15:32:38+00:00",
+    "sha256": "1bc1d6e86a88c0244fd5a98f530324b8369e6e3d30c0d785feb4f0e5b6321266",
+    "url": "https://www.legislation.gov.uk/ukpga/Eliz2/7-8/5/pdfs/ukpga_19580005_en.pdf"
+  },
+  "7.pdf": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T15:32:44+00:00",
+        "url": "https://www.legislation.gov.uk/nisi/1978/1908/pdfs/uksi_19781908_en.pdf"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/nisi/1978/1908/pdfs/uksi_19781908_en.pdf",
+    "file": "7.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T15:32:44+00:00",
+    "sha256": "8fec841b23ff2b2c48a9665147db8d6b156682081890b80827086b87a0ba4979",
+    "url": "https://www.legislation.gov.uk/nisi/1978/1908/pdfs/uksi_19781908_en.pdf"
+  },
+  "8.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T15:43:01+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1994/23/section/6"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1994/23/section/6",
+    "file": "8.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T15:43:01+00:00",
+    "sha256": "8bd4f2d7cc2d33c8f682f8087e7b2b936f0c4f75ab14799bf278242026441a95",
+    "url": "https://www.legislation.gov.uk/ukpga/1994/23/section/6"
+  },
+  "9.pdf": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T15:43:07+00:00",
+        "url": "https://www.legislation.gov.uk/uksi/2018/1412/pdfs/uksi_20181412_en.pdf"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/uksi/2018/1412/pdfs/uksi_20181412_en.pdf",
+    "file": "9.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T15:43:07+00:00",
+    "sha256": "de4e92feb4c5a1072ec63616d26f3976bf91dbfa5f23912d0b8061d0c37ae945",
+    "url": "https://www.legislation.gov.uk/uksi/2018/1412/pdfs/uksi_20181412_en.pdf"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "Lexfold.Destinations.inventory_iff": "Every expected pair occurs exactly once and no other pair occurs precisely when both destinations follow the same permutation of the named rows.",
+  "Lexfold.Destinations.endpoint_checks": "With the complete paired inventory, checking the host against its own row certifies both destinations. Checking the instruction also suffices if distinct hosts require distinct instructions.",
+  "Lexfold.Destinations.report_iff": "The recorded observations equal those of the expected table exactly when the paired inventory, property comparisons and named checks all pass.",
+  "Lexfold.Destinations.possible_pair": "A checked row can carry only its own pair. An unchecked row can carry exactly the pairs of unchecked rows with the same property, including itself.",
+  "Lexfold.Destinations.answer_iff": "A question at a named row has the expected answer on every passing table exactly when it gives the same answer on all the remaining candidates there.",
+  "Lexfold.Destinations.identified_iff": "The checks determine the entire expected table exactly when each property value leaves at most one unchecked row.",
+  "Lexfold.Destinations.no_decoder": "If a question distinguishes two unchecked rows with a common property, every predictor using only the recorded observations gives a wrong answer at the first row on some passing table.",
+  "Lexfold.Destinations.recorded_rows": "The four rows encode F2, F3, F6 and F8 with both written citations and both supplied path endings.",
+  "Lexfold.Destinations.written_route": "Each of the four instructions names the identically lettered host and gives the same replacement words. The written citations agree with the row and its instruction.",
+  "Lexfold.Destinations.exchanged": "Each supplied instruction names the host encoded in its companion path. Both paths differ from their written rows exactly at (b) and (c).",
+  "Lexfold.Destinations.missed_iff": "With replacement wording as the property, the supplied and written tables give the same report exactly when neither (b) nor (c) is checked individually.",
+  "Lexfold.Destinations.middle_question": "After checking (a) and (d), a question at (b) has the same answer on every table with the expected report exactly when it gives the same answer on the two middle pairs."
+}

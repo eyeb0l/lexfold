@@ -1,0 +1,37 @@
+{
+  "assent.xml": {
+    "file": "assent.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:47:29+00:00",
+    "sha256": "8f76e0716108dfd03aaba103cd0249be36d424dfdb35603035f9a0adde763c97",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/schedule/4/2025-03-20/data.xml"
+  },
+  "current.xml": {
+    "file": "current.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:47:16+00:00",
+    "sha256": "ee7faba22213cea6bb5dc12b9df85bc3e2d44cbce6855fa2383f61677c063e72",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/section/1327/2026-12-01/data.xml"
+  },
+  "index.xml": {
+    "file": "index.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:47:23+00:00",
+    "sha256": "98bbfc5309573428daf755c80131a187efcb86e1f3823f39511687a7b858c977",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/schedule/4/2026-12-01/data.xml"
+  },
+  "prior.xml": {
+    "file": "prior.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:47:37+00:00",
+    "sha256": "ddb747f416d388187a1b9e79322e97bde5fca13f5d1127ae87316efa079ae76f",
+    "url": "https://www.legislation.gov.uk/ukpga/2009/4/schedule/4/2025-03-19/data.xml"
+  },
+  "resources.html": {
+    "file": "resources.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:47:10+00:00",
+    "sha256": "9c0df1ccf6ef9d8874502361c5b15783e72238dfc879b603c8a428c4a261cd9f",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/8/resources"
+  }
+}

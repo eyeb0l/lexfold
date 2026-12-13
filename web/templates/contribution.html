@@ -1,0 +1,44 @@
+<figure class="contribution" id="try-the-dates">
+  <figcaption>Which day counts?</figcaption>
+  <div class="contribution-controls" hidden>
+    {% for name,label,choices,selected in [
+      ('agreement','Amount agreed',[('3','Monday'),('7','Friday'),('','Never')], '3'),
+      ('payment','Compensation paid',[('3','Monday'),('7','Friday'),('','Not yet')], '7'),
+      ('admission','Liability admitted',[('yes','Yes'),('no','No')], 'yes')
+    ] %}
+    <fieldset>
+      <legend>{{ label }}</legend>
+      <div>
+        {% for value,caption in choices %}
+        <label>
+          <input type="radio" name="{{ name }}" value="{{ value }}" {% if value == selected %}checked{% endif %}>
+          <span>{{ caption }}</span>
+        </label>
+        {% endfor %}
+      </div>
+    </fieldset>
+    {% endfor %}
+  </div>
+  <p data-story>The firm admits liability. It agrees the amount on Monday and pays on Friday.</p>
+  <dl class="contribution-dates">
+    {% for k, label, point, reason in [
+      ('earlier', '1963 · Printed words', '249', 'The firm admits liability and agrees a sum in discharge.'),
+      ('later', '1980 · Printed words', '228', 'The parties agree the amount. Admission makes no difference.'),
+      ('judicial', 'The Court’s reading', '232', 'The parties fix the amount four days before payment.')
+    ] %}
+    <div>
+      <dt>{{ label }} <a href="{{ data.pdf }}#page={{ data.pages[point] }}" aria-label="Read paragraph {{ point }} in the judgment PDF">[{{ point }}]</a></dt>
+      <dd>
+        <strong data-day="{{ k }}">{{ data.days[data.initial[k]] }}</strong>
+        <span data-reason="{{ k }}">{{ reason }}</span>
+      </dd>
+    </div>
+    {% endfor %}
+  </dl>
+  <p class="contribution-note" data-question>Looking only for the payment would start the clock four days late.</p>
+  <button type="button" data-reset hidden>Restore the example</button>
+  <div class="sr" role="status"></div>
+  <noscript>
+    <p>Take away the admission and the first row loses its date. Leave the admission in place but take away Monday’s agreement and the first two rows lose theirs. The Court’s reading still supplies Friday.</p>
+  </noscript>
+</figure>

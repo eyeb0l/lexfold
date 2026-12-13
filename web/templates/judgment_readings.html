@@ -1,0 +1,123 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% macro paragraphs(pins, pdf, focus=none) %}
+  <ul class="pin-list" aria-label="Numbered paragraphs in the Court PDF">
+    {% for p in pins %}
+      <li><a href="{{ pdf }}#page={{ p.page }}"{% if p.number == focus %} class="focal"{% endif %}>
+        <span class="sr">{% if p.number == focus %}Main passage, {% endif %}paragraph </span>[{{ p.number }}]<span class="sr">, PDF page {{ p.page }}{% if p.printed and p.printed != p.page %}, printed page {{ p.printed }}{% endif %}</span>
+      </a></li>
+    {% endfor %}
+  </ul>
+{% endmacro %}
+{% block main %}
+{{ intro(title, 'Did the majority reject an earlier legal proposition? Two AI readers started from different editions. Each chose an example or explained why a candidate fell short.', [('report','Research'),('opening',chapters.opening.title)]) }}
+<nav class="subnav" aria-label="Reading the cases">
+  <a href="#register">Find a case {{ icon('down',15) }}</a>
+  <a href="opening.html">Read the findings {{ icon('east',15) }}</a>
+  <a href="opening.html#compare">Change the assumptions</a>
+  <a href="decisions.html">Look up a search hit</a>
+  <a href="paragraphs.html">Find a paragraph</a>
+  <a href="downloads/whole-readings.json" download>{{ icon('download',16) }} All 260 readings</a>
+</nav>
+<section class="judgment-tally" aria-labelledby="where-they-differ">
+  <div>
+    <h2 id="where-they-differ">Where do they differ?</h2>
+    <p>Of 130 judgments, <a href="readings.html?finding=split#register">five received different answers</a>. Even among the 57 with two yes answers, the readers chose the same legal point only 51 times.</p>
+    <p>Try <a href="#case-2025-33"><em>Hopcraft</em></a> for different points, <a href="#case-2024-43"><em>Hirachand</em></a> for a missing name or <a href="#case-2025-5"><em>Nasir</em></a> for a challenge to a shared negative.</p>
+  </div>
+  <table>
+    <caption>Judgments by answer, 2024 to 1 December 2026</caption>
+    <thead>
+      <tr><td></td><th scope="colgroup" colspan="3">PDF reading</th></tr>
+      <tr><th scope="col">Web reading</th>{% for label in answers.values() %}<th scope="col">{{ label }}</th>{% endfor %}</tr>
+    </thead>
+    <tbody>
+      {% for w, row in answers.items() %}
+      <tr><th scope="row">{{ row }}</th>
+      {% for p, col in answers.items() %}
+        <td{% if p == w %} class="coincide"{% endif %}>
+          {% if pairs[w,p] %}<a href="readings.html?finding={{ w }}-{{ p }}#register">{{ pairs[w,p] }}<span class="sr"> judgments with web answer {{ row }} and PDF answer {{ col }}</span></a>{% else %}0{% endif %}
+        </td>
+      {% endfor %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+<section class="case-register" id="register" aria-labelledby="find-case">
+  <h2 id="find-case">Read the reasons</h2>
+  <p class="measure">Choose a case to see who agreed, what was disputed and the later review. Paragraph numbers open the Court’s PDF at the sheet where the passage begins. The highlighted number is the reader’s main example.</p>
+  {{ filters('assessments','Case, authority or subject',options,'Try Hurstanger, [2025] UKSC 33 or disclosure') }}
+  <div id="assessments" data-page-size="20">
+    {% for r in rows %}
+    <details class="case-pair" id="case-{{ r.key }}" data-item data-year="{{ r.year }}" data-screen="{{ r.screen }}" data-finding="{{ r.finding }}">
+      <summary>
+        <span class="cite">{{ r.citation }}<small>{{ labels[r.search] }}</small></span>
+        <span class="pair-name">{{ r.name }}<small>{{ r.topic }}</small></span>
+        <span class="pair-answer">{{ r.label }}</span>
+      </summary>
+      <div class="pair-body">
+        <div class="case-sources">
+          <a href="{{ r.start }}">Court HTML {{ icon('leave',14) }}</a>
+          <a href="{{ r.pdf }}">Court PDF {{ icon('leave',14) }}</a>
+          <a href="decisions.html#uksc-{{ r.key }}">Search record {{ icon('east',15) }}</a>
+          <a href="paragraphs.html?case={{ r.key }}#lookup">Find another paragraph</a>
+          <a href="#case-{{ r.key }}">Link to this case</a>
+        </div>
+        {% if r.changes %}<p class="small"><a href="paragraphs.html#book-{{ r.key }}">Compare the passages that differ between editions</a></p>{% endif %}
+        <div class="paired-claims">
+          {% for a in r.readings %}
+          <section>
+            <h3>{{ a.title }} <span>{{ answers[a.answer] }}</span></h3>
+            <h4>{{ a.authority }}</h4>
+            <p>{{ a.reason }}</p>
+            <p class="small">{{ a.support }}</p>
+            {{ paragraphs(a.pins, r.pdf, a.focus) }}
+            <p class="small">Main passage [{{ a.focus }}] · PDF page {{ a.page }}</p>
+          </section>
+          {% endfor %}
+        </div>
+        {% if r.comparison %}
+        <div class="pair-compare">
+          <h3>Did they choose the same point?</h3>
+          <p>{{ r.comparison.why }}</p>
+          {% if r.test is defined %}<p><a href="opening.html#the-two-lists-of-49">{{ r.test }}</a></p>{% endif %}
+          {{ paragraphs(r.comparison.pins, r.pdf) }}
+        </div>
+        {% endif %}
+        {% for check in r.assessments %}
+        <details class="later-review" id="{{ check.id }}">
+          <summary>
+            {% if check.group == 'objections' %}Do the examples stand up?
+              <span>{{ 'Both stand' if check.web == check.paper == 'holds' else 'Both open' if check.web == check.paper else 'One stands' }}</span>
+            {% elif check.group == 'challenge' %}Did both overlook a rejection? <span>{{ answers[check.answer] }}</span>
+            {% else %}A further reading <span>{{ answers[check.answer] }}</span>
+            {% endif %}
+          </summary>
+          <div class="case-review">
+          {% if check.group == 'objections' %}
+            <h3>Objections</h3>
+            <p class="check-call">Web example {{ 'accepted' if check.web == 'holds' else 'left open' }} · PDF example {{ 'accepted' if check.paper == 'holds' else 'left open' }}</p>
+          {% elif check.group == 'challenge' %}
+            <h3>Challenge</h3>
+            <p class="check-call">{{ answers[check.answer] }} · {{ check.authority }}</p>
+          {% else %}
+            <h3>The disputed point</h3>
+            <p class="check-call">{{ answers[check.answer] }} · {{ check.authority }}</p>
+          {% endif %}
+          <p>{{ check.reason }}</p>
+          <p class="small">{{ check.support }}</p>
+          {% if check.doubt|default(false) %}<p>{{ check.doubt }}</p>{% endif %}
+          {{ paragraphs(check.cited, r.pdf, check.focus|default(none)) }}
+          {% if check.additional|default(false) %}<p><a href="{{ check.additional }}">Additional authority {{ icon('leave',14) }}</a></p>{% endif %}
+          </div>
+        </details>
+        {% endfor %}
+        <p class="small">The web link opens a heading or citation field. Find the paragraph by its number. The PDF counts the cover as page 1. <a href="opening.html#how-to-check-the-readings">How we checked the references</a>.</p>
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+<p class="small">The further readings are challenges to the recorded answers. They leave the original classification intact. <a href="downloads/court-objections.json">Download the checks</a> or <a href="downloads/same-proposition.json">compare the selected propositions</a>.</p>
+{% endblock %}

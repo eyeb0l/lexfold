@@ -1,0 +1,3624 @@
+{
+  "coverage": {
+    "html": 161,
+    "bodies": 133,
+    "pdf": 130,
+    "pairs_with_duplicates": 1945,
+    "incl_front": 1821,
+    "front": 53,
+    "markers": 1768,
+    "parsed": 1746,
+    "paired": 1490,
+    "primary_reports": 3263,
+    "pdf_reports": 3266,
+    "order": {
+      "NR": 1490
+    },
+    "separators": {
+      "', '": 239,
+      "','": 3,
+      "'; '": 1244,
+      "';'": 1,
+      "': '": 2,
+      "' '": 1
+    },
+    "neutral_variants": [
+      "2024-33-001"
+    ],
+    "joined_words": [
+      "2024-3-026",
+      "2024-16-012",
+      "2024-33-005",
+      "2024-39-017"
+    ],
+    "through": [
+      "2024-1-003",
+      "2024-3-015",
+      "2024-3-022",
+      "2024-27-003",
+      "2025-31-005",
+      "2026-16-017",
+      "2026-23-007"
+    ],
+    "headings": [
+      "2026-5-018",
+      "2026-25-022"
+    ],
+    "matching_year": [
+      "2025-10-001"
+    ],
+    "by_family": {
+      "UKSC": {
+        "markers": 576,
+        "complete_neutral": 567,
+        "pairs": 553,
+        "by_status": {
+          "bare report year": 5,
+          "docket": 2,
+          "no number": 1,
+          "pair": 553,
+          "report series": 6,
+          "unpaired": 9
+        }
+      },
+      "UKHL": {
+        "markers": 190,
+        "complete_neutral": 189,
+        "pairs": 189,
+        "by_status": {
+          "extra volume": 1,
+          "pair": 189
+        }
+      },
+      "UKPC": {
+        "markers": 39,
+        "complete_neutral": 39,
+        "pairs": 28,
+        "by_status": {
+          "bare report year": 3,
+          "pair": 28,
+          "unpaired": 8
+        }
+      },
+      "EWCA": {
+        "markers": 527,
+        "complete_neutral": 526,
+        "pairs": 461,
+        "by_status": {
+          "brackets": 1,
+          "pair": 461,
+          "unpaired": 65
+        }
+      },
+      "EWHC": {
+        "markers": 436,
+        "complete_neutral": 425,
+        "pairs": 259,
+        "by_status": {
+          "broken division": 1,
+          "division first": 1,
+          "division omitted": 4,
+          "division omitted, paired": 5,
+          "pair": 259,
+          "unpaired": 166
+        }
+      }
+    },
+    "by_series": {
+      "AC": {
+        "forms": 1121,
+        "paired": 517
+      },
+      "ACD": {
+        "forms": 3,
+        "paired": 3
+      },
+      "ALL ER": {
+        "forms": 1,
+        "paired": 1
+      },
+      "All ER": {
+        "forms": 77,
+        "paired": 25
+      },
+      "All ER (Comm)": {
+        "forms": 34,
+        "paired": 25
+      },
+      "BCC": {
+        "forms": 19,
+        "paired": 11
+      },
+      "BCLC": {
+        "forms": 34,
+        "paired": 12
+      },
+      "BLR": {
+        "forms": 8,
+        "paired": 2
+      },
+      "BMLR": {
+        "forms": 2,
+        "paired": 1
+      },
+      "BPIR": {
+        "forms": 13,
+        "paired": 6
+      },
+      "Bus LR": {
+        "forms": 113,
+        "paired": 75
+      },
+      "CLC": {
+        "forms": 6,
+        "paired": 5
+      },
+      "CP Rep": {
+        "forms": 2,
+        "paired": 2
+      },
+      "Ch": {
+        "forms": 144,
+        "paired": 24
+      },
+      "Costs LR": {
+        "forms": 3,
+        "paired": 3
+      },
+      "Cr App R": {
+        "forms": 22,
+        "paired": 10
+      },
+      "Cr App R (S)": {
+        "forms": 6,
+        "paired": 6
+      },
+      "EGLR": {
+        "forms": 8,
+        "paired": 2
+      },
+      "EMLR": {
+        "forms": 15,
+        "paired": 6
+      },
+      "ETMR": {
+        "forms": 25,
+        "paired": 5
+      },
+      "Env LR": {
+        "forms": 26,
+        "paired": 12
+      },
+      "FCR": {
+        "forms": 6,
+        "paired": 2
+      },
+      "FLR": {
+        "forms": 32,
+        "paired": 23
+      },
+      "FSR": {
+        "forms": 46,
+        "paired": 29
+      },
+      "Fam": {
+        "forms": 30,
+        "paired": 19
+      },
+      "Fam Law": {
+        "forms": 1,
+        "paired": 1
+      },
+      "HLR": {
+        "forms": 5,
+        "paired": 2
+      },
+      "ICR": {
+        "forms": 93,
+        "paired": 44
+      },
+      "INLR": {
+        "forms": 4,
+        "paired": 3
+      },
+      "IRLR": {
+        "forms": 35,
+        "paired": 9
+      },
+      "Imm AR": {
+        "forms": 7,
+        "paired": 3
+      },
+      "Inquest LR": {
+        "forms": 2,
+        "paired": 1
+      },
+      "JP": {
+        "forms": 1,
+        "paired": 1
+      },
+      "JPL": {
+        "forms": 6,
+        "paired": 2
+      },
+      "KB": {
+        "forms": 81,
+        "paired": 15
+      },
+      "L & TR": {
+        "forms": 3,
+        "paired": 2
+      },
+      "LRC": {
+        "forms": 1,
+        "paired": 1
+      },
+      "Lloyd's Rep": {
+        "forms": 3,
+        "paired": 1
+      },
+      "Lloyd’s Rep": {
+        "forms": 106,
+        "paired": 40
+      },
+      "Lloyd’s Rep FC": {
+        "forms": 1,
+        "paired": 1
+      },
+      "Lloyd’s Rep IR": {
+        "forms": 6,
+        "paired": 4
+      },
+      "Lloyd’s Rep Med": {
+        "forms": 1,
+        "paired": 1
+      },
+      "MHLR": {
+        "forms": 10,
+        "paired": 1
+      },
+      "Med LR": {
+        "forms": 4,
+        "paired": 1
+      },
+      "NI": {
+        "forms": 17,
+        "paired": 1
+      },
+      "NPC": {
+        "forms": 1,
+        "paired": 1
+      },
+      "P & CR": {
+        "forms": 8,
+        "paired": 1
+      },
+      "P&CR": {
+        "forms": 2,
+        "paired": 2
+      },
+      "PIQR": {
+        "forms": 19,
+        "paired": 13
+      },
+      "PNLR": {
+        "forms": 3,
+        "paired": 2
+      },
+      "PTSR": {
+        "forms": 47,
+        "paired": 33
+      },
+      "QB": {
+        "forms": 242,
+        "paired": 59
+      },
+      "RPC": {
+        "forms": 41,
+        "paired": 14
+      },
+      "RTR": {
+        "forms": 5,
+        "paired": 2
+      },
+      "SC (UKSC)": {
+        "forms": 1,
+        "paired": 1
+      },
+      "SLT": {
+        "forms": 4,
+        "paired": 1
+      },
+      "STC": {
+        "forms": 96,
+        "paired": 35
+      },
+      "W.L.R.": {
+        "forms": 4,
+        "paired": 2
+      },
+      "WLR": {
+        "forms": 605,
+        "paired": 362
+      },
+      "WTLR": {
+        "forms": 2,
+        "paired": 2
+      }
+    },
+    "by_year": {
+      "2024": {
+        "decisions": 43,
+        "markers": 567,
+        "complete_neutral": 561,
+        "paired": 456
+      },
+      "2025": {
+        "decisions": 49,
+        "markers": 636,
+        "complete_neutral": 629,
+        "paired": 528
+      },
+      "2026": {
+        "decisions": 38,
+        "markers": 565,
+        "complete_neutral": 556,
+        "paired": 506
+      }
+    },
+    "annex": {
+      "occurrences": 37,
+      "distinct": 20,
+      "also_in_same_judgment": 18,
+      "spread": {
+        "2": 17,
+        "1": 3
+      }
+    }
+  },
+  "comparisons": {
+    "second": {
+      "observations": 1768,
+      "raw_pairs": 1487,
+      "all_divisions": 1492,
+      "missed": {
+        "2024-37-010": "[2021] UKSC 50; [2 022] AC 1217",
+        "2025-39-002": "[2013] EWCA Civ 1567; [2014] 1 Lloyd’ s Rep 471",
+        "2025-49-004": "[2025] UKSC 19; [2025] 2 WL R 1041"
+      },
+      "different_spacing": [
+        "2024-33-001",
+        "2024-36-016",
+        "2024-37-010",
+        "2024-37-014",
+        "2024-40-004",
+        "2024-41-018",
+        "2025-1-003",
+        "2025-15-003",
+        "2025-18-009",
+        "2025-19-010",
+        "2025-23-002",
+        "2025-25-016",
+        "2025-30-017",
+        "2025-39-002",
+        "2025-39-003",
+        "2025-49-004",
+        "2026-1-002",
+        "2026-6-008",
+        "2026-15-006",
+        "2026-16-027",
+        "2026-24-023",
+        "2026-32-005",
+        "2026-37-004"
+      ]
+    },
+    "wider": {
+      "before": [],
+      "after": [
+        "2025-4-004",
+        "2025-4-013",
+        "2025-8-003",
+        "2025-16-003",
+        "2025-22-005",
+        "2025-38-002",
+        "2025-38-003",
+        "2025-38-004",
+        "2026-1-007",
+        "2026-15-010"
+      ]
+    }
+  },
+  "report_only_differences": {
+    "2024-1": [
+      [
+        "insert",
+        54,
+        [],
+        [
+          "[1993] PIQR P262"
+        ]
+      ]
+    ],
+    "2024-2": [
+      [
+        "insert",
+        14,
+        [],
+        [
+          "[1993] 1 Lloyd’s Rep 508"
+        ]
+      ]
+    ],
+    "2024-29": [
+      [
+        "replace",
+        24,
+        [
+          "[2007]ICR 1006"
+        ],
+        [
+          "[2007] ICR 1006"
+        ]
+      ]
+    ],
+    "2024-33": [
+      [
+        "insert",
+        5,
+        [],
+        [
+          "[1993] 4 All ER 355"
+        ]
+      ]
+    ]
+  },
+  "scopes": {
+    "all": {
+      "occurrences": 1490,
+      "judgments": 130,
+      "from_report": {
+        "keys": 1040,
+        "repeated_keys": 232,
+        "with_peer": 682,
+        "in_multiple_decisions": 149,
+        "with_another_decision": 485,
+        "warnings": 3,
+        "sites_in_warnings": 10,
+        "within": 3,
+        "across": 1,
+        "both": 1,
+        "same_opinion": 2,
+        "decision_key_comparisons": 3,
+        "opinion_key_comparisons": 2
+      },
+      "from_neutral_in_series": {
+        "keys": 1038,
+        "repeated_keys": 236,
+        "with_peer": 688,
+        "in_multiple_decisions": 152,
+        "with_another_decision": 490,
+        "warnings": 5,
+        "sites_in_warnings": 11,
+        "within": 2,
+        "across": 3,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 1
+      }
+    },
+    "no_control": {
+      "occurrences": 1486,
+      "judgments": 130,
+      "from_report": {
+        "keys": 1039,
+        "repeated_keys": 231,
+        "with_peer": 678,
+        "in_multiple_decisions": 149,
+        "with_another_decision": 485,
+        "warnings": 2,
+        "sites_in_warnings": 6,
+        "within": 2,
+        "across": 1,
+        "both": 1,
+        "same_opinion": 2,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 2
+      },
+      "from_neutral_in_series": {
+        "keys": 1036,
+        "repeated_keys": 235,
+        "with_peer": 685,
+        "in_multiple_decisions": 152,
+        "with_another_decision": 490,
+        "warnings": 5,
+        "sites_in_warnings": 11,
+        "within": 2,
+        "across": 3,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 1
+      }
+    },
+    "no_rukhadze": {
+      "occurrences": 1462,
+      "judgments": 129,
+      "from_report": {
+        "keys": 1031,
+        "repeated_keys": 224,
+        "with_peer": 655,
+        "in_multiple_decisions": 146,
+        "with_another_decision": 471,
+        "warnings": 2,
+        "sites_in_warnings": 6,
+        "within": 2,
+        "across": 1,
+        "both": 1,
+        "same_opinion": 2,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 2
+      },
+      "from_neutral_in_series": {
+        "keys": 1029,
+        "repeated_keys": 227,
+        "with_peer": 660,
+        "in_multiple_decisions": 148,
+        "with_another_decision": 474,
+        "warnings": 4,
+        "sites_in_warnings": 9,
+        "within": 2,
+        "across": 2,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 1
+      }
+    },
+    "opinions_only": {
+      "occurrences": 1453,
+      "judgments": 130,
+      "from_report": {
+        "keys": 1038,
+        "repeated_keys": 220,
+        "with_peer": 635,
+        "in_multiple_decisions": 149,
+        "with_another_decision": 481,
+        "warnings": 3,
+        "sites_in_warnings": 10,
+        "within": 3,
+        "across": 1,
+        "both": 1,
+        "same_opinion": 2,
+        "decision_key_comparisons": 3,
+        "opinion_key_comparisons": 2
+      },
+      "from_neutral_in_series": {
+        "keys": 1036,
+        "repeated_keys": 224,
+        "with_peer": 641,
+        "in_multiple_decisions": 152,
+        "with_another_decision": 486,
+        "warnings": 5,
+        "sites_in_warnings": 11,
+        "within": 2,
+        "across": 3,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 1
+      }
+    },
+    "regular_print": {
+      "occurrences": 1470,
+      "judgments": 130,
+      "from_report": {
+        "keys": 1024,
+        "repeated_keys": 229,
+        "with_peer": 675,
+        "in_multiple_decisions": 147,
+        "with_another_decision": 480,
+        "warnings": 3,
+        "sites_in_warnings": 10,
+        "within": 3,
+        "across": 1,
+        "both": 1,
+        "same_opinion": 2,
+        "decision_key_comparisons": 3,
+        "opinion_key_comparisons": 2
+      },
+      "from_neutral_in_series": {
+        "keys": 1022,
+        "repeated_keys": 233,
+        "with_peer": 681,
+        "in_multiple_decisions": 150,
+        "with_another_decision": 485,
+        "warnings": 5,
+        "sites_in_warnings": 11,
+        "within": 2,
+        "across": 3,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 1
+      }
+    },
+    "no_joined_words": {
+      "occurrences": 1486,
+      "judgments": 130,
+      "from_report": {
+        "keys": 1037,
+        "repeated_keys": 231,
+        "with_peer": 680,
+        "in_multiple_decisions": 148,
+        "with_another_decision": 483,
+        "warnings": 3,
+        "sites_in_warnings": 10,
+        "within": 3,
+        "across": 1,
+        "both": 1,
+        "same_opinion": 2,
+        "decision_key_comparisons": 3,
+        "opinion_key_comparisons": 2
+      },
+      "from_neutral_in_series": {
+        "keys": 1035,
+        "repeated_keys": 235,
+        "with_peer": 686,
+        "in_multiple_decisions": 151,
+        "with_another_decision": 488,
+        "warnings": 5,
+        "sites_in_warnings": 11,
+        "within": 2,
+        "across": 3,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 1
+      }
+    },
+    "fold_series": {
+      "occurrences": 1490,
+      "judgments": 130,
+      "from_report": {
+        "keys": 1038,
+        "repeated_keys": 233,
+        "with_peer": 685,
+        "in_multiple_decisions": 149,
+        "with_another_decision": 486,
+        "warnings": 3,
+        "sites_in_warnings": 10,
+        "within": 3,
+        "across": 1,
+        "both": 1,
+        "same_opinion": 2,
+        "decision_key_comparisons": 3,
+        "opinion_key_comparisons": 2
+      },
+      "from_neutral_in_series": {
+        "keys": 1036,
+        "repeated_keys": 237,
+        "with_peer": 691,
+        "in_multiple_decisions": 152,
+        "with_another_decision": 491,
+        "warnings": 5,
+        "sites_in_warnings": 11,
+        "within": 2,
+        "across": 3,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 1
+      }
+    },
+    "bare_scottish_year": {
+      "occurrences": 1498,
+      "judgments": 130,
+      "from_report": {
+        "keys": 1046,
+        "repeated_keys": 234,
+        "with_peer": 686,
+        "in_multiple_decisions": 150,
+        "with_another_decision": 487,
+        "warnings": 3,
+        "sites_in_warnings": 10,
+        "within": 3,
+        "across": 1,
+        "both": 1,
+        "same_opinion": 2,
+        "decision_key_comparisons": 3,
+        "opinion_key_comparisons": 2
+      },
+      "from_neutral_in_series": {
+        "keys": 1043,
+        "repeated_keys": 238,
+        "with_peer": 693,
+        "in_multiple_decisions": 153,
+        "with_another_decision": 493,
+        "warnings": 6,
+        "sites_in_warnings": 14,
+        "within": 2,
+        "across": 4,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 1
+      }
+    },
+    "allow_missing_division": {
+      "occurrences": 1495,
+      "judgments": 130,
+      "from_report": {
+        "keys": 1043,
+        "repeated_keys": 233,
+        "with_peer": 685,
+        "in_multiple_decisions": 149,
+        "with_another_decision": 485,
+        "warnings": 4,
+        "sites_in_warnings": 12,
+        "within": 4,
+        "across": 1,
+        "both": 1,
+        "same_opinion": 2,
+        "decision_key_comparisons": 4,
+        "opinion_key_comparisons": 2
+      },
+      "from_neutral_in_series": {
+        "keys": 1042,
+        "repeated_keys": 236,
+        "with_peer": 689,
+        "in_multiple_decisions": 152,
+        "with_another_decision": 490,
+        "warnings": 5,
+        "sites_in_warnings": 11,
+        "within": 2,
+        "across": 3,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 1
+      }
+    },
+    "number_only": {
+      "occurrences": 1490,
+      "judgments": 130,
+      "from_report": {
+        "keys": 1040,
+        "repeated_keys": 232,
+        "with_peer": 682,
+        "in_multiple_decisions": 149,
+        "with_another_decision": 485,
+        "warnings": 2,
+        "sites_in_warnings": 7,
+        "within": 2,
+        "across": 0,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 1
+      },
+      "from_neutral_in_series": {
+        "keys": 1038,
+        "repeated_keys": 236,
+        "with_peer": 688,
+        "in_multiple_decisions": 152,
+        "with_another_decision": 490,
+        "warnings": 5,
+        "sites_in_warnings": 11,
+        "within": 2,
+        "across": 3,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 1
+      }
+    },
+    "court_by_court": {
+      "occurrences": 1490,
+      "judgments": 130,
+      "from_report": {
+        "keys": 1042,
+        "repeated_keys": 232,
+        "with_peer": 680,
+        "in_multiple_decisions": 149,
+        "with_another_decision": 484,
+        "warnings": 1,
+        "sites_in_warnings": 4,
+        "within": 1,
+        "across": 0,
+        "both": 0,
+        "same_opinion": 0,
+        "decision_key_comparisons": 1,
+        "opinion_key_comparisons": 0
+      },
+      "from_neutral_in_series": {
+        "keys": 1038,
+        "repeated_keys": 236,
+        "with_peer": 688,
+        "in_multiple_decisions": 152,
+        "with_another_decision": 490,
+        "warnings": 5,
+        "sites_in_warnings": 11,
+        "within": 2,
+        "across": 3,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 2,
+        "opinion_key_comparisons": 1
+      }
+    },
+    "any_series": {
+      "occurrences": 1490,
+      "judgments": 130,
+      "from_report": {
+        "keys": 1040,
+        "repeated_keys": 232,
+        "with_peer": 682,
+        "in_multiple_decisions": 149,
+        "with_another_decision": 485,
+        "warnings": 3,
+        "sites_in_warnings": 10,
+        "within": 3,
+        "across": 1,
+        "both": 1,
+        "same_opinion": 2,
+        "decision_key_comparisons": 3,
+        "opinion_key_comparisons": 2
+      },
+      "from_neutral_in_series": {
+        "keys": 1015,
+        "repeated_keys": 244,
+        "with_peer": 719,
+        "in_multiple_decisions": 161,
+        "with_another_decision": 523,
+        "warnings": 28,
+        "sites_in_warnings": 82,
+        "within": 4,
+        "across": 24,
+        "both": 0,
+        "same_opinion": 1,
+        "decision_key_comparisons": 4,
+        "opinion_key_comparisons": 1
+      }
+    }
+  },
+  "warnings": {
+    "all": {
+      "from_report": [
+        {
+          "label": "[2010] 1 AC 628",
+          "ids": [
+            "2024-3-001",
+            "2024-3-011",
+            "2024-3-013"
+          ],
+          "within": [
+            "2024-3"
+          ],
+          "across": false,
+          "opinions": [
+            [
+              "2024-3",
+              1
+            ]
+          ],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2015] AC 1229",
+          "ids": [
+            "2024-17-010",
+            "2024-17-014",
+            "2025-7-003"
+          ],
+          "within": [
+            "2024-17"
+          ],
+          "across": true,
+          "opinions": [
+            [
+              "2024-17",
+              1
+            ]
+          ],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2019] Bus LR 1166",
+          "ids": [
+            "2025-10-001",
+            "2025-10-025",
+            "2025-10-030",
+            "2025-10-037"
+          ],
+          "within": [
+            "2025-10"
+          ],
+          "across": false,
+          "opinions": [],
+          "disagreeing_pairs": 3
+        }
+      ],
+      "from_neutral_in_series": [
+        {
+          "label": "[2020] EWHC 1415 (QB)",
+          "ids": [
+            "2024-1-003",
+            "2024-1-012",
+            "2024-1-018"
+          ],
+          "within": [
+            "2024-1"
+          ],
+          "across": false,
+          "opinions": [
+            [
+              "2024-1",
+              1
+            ]
+          ],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2019] EWCA Civ 888",
+          "ids": [
+            "2024-20-010",
+            "2024-20-013"
+          ],
+          "within": [
+            "2024-20"
+          ],
+          "across": false,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2008] UKHL 61",
+          "ids": [
+            "2024-26-013",
+            "2025-6-004"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2009] UKHL 38",
+          "ids": [
+            "2024-28-003",
+            "2024-37-005"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2018] EWHC 333 (Comm)",
+          "ids": [
+            "2025-10-038",
+            "2025-33-009"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        }
+      ]
+    },
+    "fold_series": {
+      "from_report": [
+        {
+          "label": "[2010] 1 AC 628",
+          "ids": [
+            "2024-3-001",
+            "2024-3-011",
+            "2024-3-013"
+          ],
+          "within": [
+            "2024-3"
+          ],
+          "across": false,
+          "opinions": [
+            [
+              "2024-3",
+              1
+            ]
+          ],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2015] AC 1229",
+          "ids": [
+            "2024-17-010",
+            "2024-17-014",
+            "2025-7-003"
+          ],
+          "within": [
+            "2024-17"
+          ],
+          "across": true,
+          "opinions": [
+            [
+              "2024-17",
+              1
+            ]
+          ],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2019] Bus LR 1166",
+          "ids": [
+            "2025-10-001",
+            "2025-10-025",
+            "2025-10-030",
+            "2025-10-037"
+          ],
+          "within": [
+            "2025-10"
+          ],
+          "across": false,
+          "opinions": [],
+          "disagreeing_pairs": 3
+        }
+      ],
+      "from_neutral_in_series": [
+        {
+          "label": "[2020] EWHC 1415 (QB)",
+          "ids": [
+            "2024-1-003",
+            "2024-1-012",
+            "2024-1-018"
+          ],
+          "within": [
+            "2024-1"
+          ],
+          "across": false,
+          "opinions": [
+            [
+              "2024-1",
+              1
+            ]
+          ],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2019] EWCA Civ 888",
+          "ids": [
+            "2024-20-010",
+            "2024-20-013"
+          ],
+          "within": [
+            "2024-20"
+          ],
+          "across": false,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2008] UKHL 61",
+          "ids": [
+            "2024-26-013",
+            "2025-6-004"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2009] UKHL 38",
+          "ids": [
+            "2024-28-003",
+            "2024-37-005"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2018] EWHC 333 (Comm)",
+          "ids": [
+            "2025-10-038",
+            "2025-33-009"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        }
+      ]
+    },
+    "allow_missing_division": {
+      "from_report": [
+        {
+          "label": "[2010] 1 AC 628",
+          "ids": [
+            "2024-3-001",
+            "2024-3-011",
+            "2024-3-013"
+          ],
+          "within": [
+            "2024-3"
+          ],
+          "across": false,
+          "opinions": [
+            [
+              "2024-3",
+              1
+            ]
+          ],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2015] AC 1229",
+          "ids": [
+            "2024-17-010",
+            "2024-17-014",
+            "2025-7-003"
+          ],
+          "within": [
+            "2024-17"
+          ],
+          "across": true,
+          "opinions": [
+            [
+              "2024-17",
+              1
+            ]
+          ],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2019] Bus LR 1166",
+          "ids": [
+            "2025-10-001",
+            "2025-10-025",
+            "2025-10-030",
+            "2025-10-037"
+          ],
+          "within": [
+            "2025-10"
+          ],
+          "across": false,
+          "opinions": [],
+          "disagreeing_pairs": 3
+        },
+        {
+          "label": "[2024] 1 WLR 1307",
+          "ids": [
+            "2026-5-002",
+            "2026-5-011"
+          ],
+          "within": [
+            "2026-5"
+          ],
+          "across": false,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        }
+      ],
+      "from_neutral_in_series": [
+        {
+          "label": "[2020] EWHC 1415 (QB)",
+          "ids": [
+            "2024-1-003",
+            "2024-1-012",
+            "2024-1-018"
+          ],
+          "within": [
+            "2024-1"
+          ],
+          "across": false,
+          "opinions": [
+            [
+              "2024-1",
+              1
+            ]
+          ],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2019] EWCA Civ 888",
+          "ids": [
+            "2024-20-010",
+            "2024-20-013"
+          ],
+          "within": [
+            "2024-20"
+          ],
+          "across": false,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2008] UKHL 61",
+          "ids": [
+            "2024-26-013",
+            "2025-6-004"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2009] UKHL 38",
+          "ids": [
+            "2024-28-003",
+            "2024-37-005"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2018] EWHC 333 (Comm)",
+          "ids": [
+            "2025-10-038",
+            "2025-33-009"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        }
+      ]
+    },
+    "any_series": {
+      "from_report": [
+        {
+          "label": "[2010] 1 AC 628",
+          "ids": [
+            "2024-3-001",
+            "2024-3-011",
+            "2024-3-013"
+          ],
+          "within": [
+            "2024-3"
+          ],
+          "across": false,
+          "opinions": [
+            [
+              "2024-3",
+              1
+            ]
+          ],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2015] AC 1229",
+          "ids": [
+            "2024-17-010",
+            "2024-17-014",
+            "2025-7-003"
+          ],
+          "within": [
+            "2024-17"
+          ],
+          "across": true,
+          "opinions": [
+            [
+              "2024-17",
+              1
+            ]
+          ],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2019] Bus LR 1166",
+          "ids": [
+            "2025-10-001",
+            "2025-10-025",
+            "2025-10-030",
+            "2025-10-037"
+          ],
+          "within": [
+            "2025-10"
+          ],
+          "across": false,
+          "opinions": [],
+          "disagreeing_pairs": 3
+        }
+      ],
+      "from_neutral_in_series": [
+        {
+          "label": "[2020] EWHC 1415 (QB)",
+          "ids": [
+            "2024-1-003",
+            "2024-1-012",
+            "2024-1-018"
+          ],
+          "within": [
+            "2024-1"
+          ],
+          "across": false,
+          "opinions": [
+            [
+              "2024-1",
+              1
+            ]
+          ],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2023] UKSC 14",
+          "ids": [
+            "2024-4-005",
+            "2026-34-014"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2016] EWCA Civ 41",
+          "ids": [
+            "2024-8-005",
+            "2024-17-017"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2013] UKSC 33",
+          "ids": [
+            "2024-8-008",
+            "2025-30-030",
+            "2026-32-003"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2015] UKSC 43",
+          "ids": [
+            "2024-14-002",
+            "2025-21-012",
+            "2026-23-016"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2023] UKSC 19",
+          "ids": [
+            "2024-18-004",
+            "2026-37-008"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2024] UKSC 6",
+          "ids": [
+            "2024-19-010",
+            "2025-21-004"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2019] EWCA Civ 888",
+          "ids": [
+            "2024-20-010",
+            "2024-20-013"
+          ],
+          "within": [
+            "2024-20"
+          ],
+          "across": false,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2024] UKSC 16",
+          "ids": [
+            "2024-24-019",
+            "2026-25-002",
+            "2026-25-030"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2008] UKHL 61",
+          "ids": [
+            "2024-26-013",
+            "2025-6-004"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2009] UKHL 38",
+          "ids": [
+            "2024-28-003",
+            "2024-37-005"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2023] UKSC 20",
+          "ids": [
+            "2024-32-009",
+            "2025-47-003",
+            "2026-16-028"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2024] UKSC 22",
+          "ids": [
+            "2024-34-004",
+            "2025-33-022",
+            "2026-36-020"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2018] UKSC 23",
+          "ids": [
+            "2024-35-003",
+            "2025-32-008"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2019] UKSC 19",
+          "ids": [
+            "2024-40-005",
+            "2026-17-009"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2003] EWHC 2602 (Comm)",
+          "ids": [
+            "2024-41-007",
+            "2026-36-013"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2024] UKSC 31",
+          "ids": [
+            "2025-1-022",
+            "2026-22-008"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2024] UKSC 27",
+          "ids": [
+            "2025-6-017",
+            "2025-7-002",
+            "2025-12-016",
+            "2026-31-002"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 3
+        },
+        {
+          "label": "[2005] EWHC 1638 (Ch)",
+          "ids": [
+            "2025-10-008",
+            "2025-10-018",
+            "2025-28-004",
+            "2025-28-017"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 4
+        },
+        {
+          "label": "[2006] EWHC 836 (Ch)",
+          "ids": [
+            "2025-10-014",
+            "2026-21-006"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2023] UKSC 36",
+          "ids": [
+            "2025-10-034",
+            "2026-15-013",
+            "2026-16-013"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 2
+        },
+        {
+          "label": "[2018] EWHC 333 (Comm)",
+          "ids": [
+            "2025-10-038",
+            "2025-33-009"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2025] UKSC 8",
+          "ids": [
+            "2025-15-036",
+            "2025-30-009",
+            "2026-8-012",
+            "2026-15-012",
+            "2026-16-007",
+            "2026-32-005",
+            "2026-34-008"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 10
+        },
+        {
+          "label": "[2025] UKSC 6",
+          "ids": [
+            "2025-19-005",
+            "2025-20-003",
+            "2025-44-005",
+            "2025-49-003",
+            "2026-4-004",
+            "2026-7-006",
+            "2026-10-007",
+            "2026-22-014"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 16
+        },
+        {
+          "label": "[2025] UKSC 10",
+          "ids": [
+            "2025-28-001",
+            "2025-33-001",
+            "2025-43-005",
+            "2026-21-007"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 3
+        },
+        {
+          "label": "[2003] EWHC 164 (Comm)",
+          "ids": [
+            "2025-28-007",
+            "2025-28-021"
+          ],
+          "within": [
+            "2025-28"
+          ],
+          "across": false,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        },
+        {
+          "label": "[2025] UKSC 30",
+          "ids": [
+            "2025-47-007",
+            "2025-49-010",
+            "2026-8-013",
+            "2026-34-006"
+          ],
+          "within": [],
+          "across": true,
+          "opinions": [],
+          "disagreeing_pairs": 3
+        },
+        {
+          "label": "[2012] UKPC 27",
+          "ids": [
+            "2026-25-011",
+            "2026-25-034"
+          ],
+          "within": [
+            "2026-25"
+          ],
+          "across": false,
+          "opinions": [],
+          "disagreeing_pairs": 1
+        }
+      ]
+    }
+  },
+  "readings": {
+    "from_report": 3,
+    "from_neutral_in_series": 5,
+    "extension": 3,
+    "exclusion": 7,
+    "timing": 4
+  },
+  "timing": {
+    "chronology": {
+      "before": {
+        "sites": 64,
+        "paired": 64,
+        "edges": 62,
+        "edges_paired": 62,
+        "papers": 42,
+        "with_pair": 42,
+        "missing": {}
+      },
+      "hearing interval": {
+        "sites": 1,
+        "paired": 1,
+        "edges": 1,
+        "edges_paired": 1,
+        "papers": 1,
+        "with_pair": 1,
+        "missing": {}
+      },
+      "after": {
+        "sites": 32,
+        "paired": 25,
+        "edges": 29,
+        "edges_paired": 24,
+        "papers": 22,
+        "with_pair": 18,
+        "missing": {
+          "later": 5,
+          "never": 2
+        }
+      }
+    },
+    "peers": {
+      "from_report": {
+        "seen_within": 265,
+        "seen_earlier": 320,
+        "seen_same_day": 16,
+        "seen_later": 316,
+        "seen_earlier_or_within": 542,
+        "seen_later_only": 136,
+        "warning_within": 9,
+        "warning_earlier": 1,
+        "warning_same_day": 0,
+        "warning_later": 1,
+        "warning_earlier_or_within": 10,
+        "warning_later_only": 0
+      },
+      "from_neutral_in_series": {
+        "seen_within": 264,
+        "seen_earlier": 323,
+        "seen_same_day": 16,
+        "seen_later": 318,
+        "seen_earlier_or_within": 544,
+        "seen_later_only": 140,
+        "warning_within": 5,
+        "warning_earlier": 3,
+        "warning_same_day": 0,
+        "warning_later": 3,
+        "warning_earlier_or_within": 8,
+        "warning_later_only": 3
+      }
+    },
+    "years": {
+      "neutral_after": [],
+      "report_after": [],
+      "report_before_neutral": [],
+      "year_difference": {
+        "0": 714,
+        "1": 726,
+        "2": 44,
+        "3": 6
+      }
+    }
+  },
+  "mutations": {
+    "from_report": {
+      "eligible_sites": 1480,
+      "eligible_keys": 1037,
+      "one_site": 672,
+      "one_site_within": 256,
+      "one_site_across": 482,
+      "decision_keys": 1333,
+      "one_decision": 444,
+      "whole_group": 0,
+      "excluded_keys": 3,
+      "excluded_sites": 10,
+      "sizes": [
+        [
+          1,
+          1,
+          808
+        ],
+        [
+          2,
+          1,
+          57
+        ],
+        [
+          2,
+          2,
+          81
+        ],
+        [
+          3,
+          1,
+          20
+        ],
+        [
+          3,
+          2,
+          8
+        ],
+        [
+          3,
+          3,
+          21
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          5,
+          2,
+          2
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          2
+        ],
+        [
+          6,
+          3,
+          1
+        ],
+        [
+          6,
+          5,
+          2
+        ],
+        [
+          6,
+          6,
+          5
+        ],
+        [
+          7,
+          4,
+          1
+        ],
+        [
+          7,
+          6,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ],
+        [
+          10,
+          9,
+          2
+        ],
+        [
+          11,
+          11,
+          1
+        ],
+        [
+          34,
+          34,
+          1
+        ]
+      ]
+    },
+    "from_neutral_in_series": {
+      "eligible_sites": 1479,
+      "eligible_keys": 1033,
+      "one_site": 677,
+      "one_site_within": 259,
+      "one_site_across": 484,
+      "decision_keys": 1330,
+      "one_decision": 446,
+      "whole_group": 0,
+      "excluded_keys": 5,
+      "excluded_sites": 11,
+      "sizes": [
+        [
+          1,
+          1,
+          802
+        ],
+        [
+          2,
+          1,
+          57
+        ],
+        [
+          2,
+          2,
+          82
+        ],
+        [
+          3,
+          1,
+          21
+        ],
+        [
+          3,
+          2,
+          8
+        ],
+        [
+          3,
+          3,
+          21
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          10
+        ],
+        [
+          5,
+          2,
+          2
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          2
+        ],
+        [
+          6,
+          3,
+          1
+        ],
+        [
+          6,
+          5,
+          2
+        ],
+        [
+          6,
+          6,
+          5
+        ],
+        [
+          7,
+          4,
+          1
+        ],
+        [
+          7,
+          6,
+          1
+        ],
+        [
+          7,
+          7,
+          1
+        ],
+        [
+          10,
+          9,
+          2
+        ],
+        [
+          11,
+          11,
+          1
+        ],
+        [
+          34,
+          34,
+          1
+        ]
+      ]
+    }
+  },
+  "dictionary": {
+    "main": {
+      "input": 1490,
+      "edges": [
+        [
+          "2024-1-003",
+          "2024-1-012"
+        ],
+        [
+          "2024-1-012",
+          "2024-1-018"
+        ],
+        [
+          "2024-17-010",
+          "2024-17-014"
+        ],
+        [
+          "2024-17-014",
+          "2025-7-003"
+        ],
+        [
+          "2024-20-010",
+          "2024-20-013"
+        ],
+        [
+          "2024-26-013",
+          "2025-6-004"
+        ],
+        [
+          "2024-28-003",
+          "2024-37-005"
+        ],
+        [
+          "2024-3-001",
+          "2024-3-011"
+        ],
+        [
+          "2024-3-011",
+          "2024-3-013"
+        ],
+        [
+          "2025-10-001",
+          "2025-10-025"
+        ],
+        [
+          "2025-10-001",
+          "2025-10-030"
+        ],
+        [
+          "2025-10-001",
+          "2025-10-037"
+        ],
+        [
+          "2025-10-038",
+          "2025-33-009"
+        ]
+      ],
+      "witness": [
+        [
+          "2024-1-003",
+          "2024-1-012"
+        ],
+        [
+          "2024-17-010",
+          "2024-17-014"
+        ],
+        [
+          "2024-20-010",
+          "2024-20-013"
+        ],
+        [
+          "2024-26-013",
+          "2025-6-004"
+        ],
+        [
+          "2024-28-003",
+          "2024-37-005"
+        ],
+        [
+          "2024-3-001",
+          "2024-3-011"
+        ],
+        [
+          "2025-10-001",
+          "2025-10-025"
+        ],
+        [
+          "2025-10-038",
+          "2025-33-009"
+        ]
+      ],
+      "tested": 256,
+      "remove": 8,
+      "maximum": 1482,
+      "solutions": 16,
+      "always": [
+        "2024-1-012",
+        "2024-17-014",
+        "2024-3-011",
+        "2025-10-001"
+      ],
+      "optional": [
+        "2024-20-010",
+        "2024-20-013",
+        "2024-26-013",
+        "2024-28-003",
+        "2024-37-005",
+        "2025-10-038",
+        "2025-33-009",
+        "2025-6-004"
+      ],
+      "choices": [
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004"
+        ]
+      ]
+    },
+    "spelling": {
+      "input": 1490,
+      "edges": [
+        [
+          "2024-1-003",
+          "2024-1-012"
+        ],
+        [
+          "2024-1-012",
+          "2024-1-018"
+        ],
+        [
+          "2024-17-010",
+          "2024-17-014"
+        ],
+        [
+          "2024-17-014",
+          "2025-7-003"
+        ],
+        [
+          "2024-20-010",
+          "2024-20-013"
+        ],
+        [
+          "2024-26-013",
+          "2025-6-004"
+        ],
+        [
+          "2024-28-003",
+          "2024-37-005"
+        ],
+        [
+          "2024-3-001",
+          "2024-3-011"
+        ],
+        [
+          "2024-3-011",
+          "2024-3-013"
+        ],
+        [
+          "2025-10-001",
+          "2025-10-025"
+        ],
+        [
+          "2025-10-001",
+          "2025-10-030"
+        ],
+        [
+          "2025-10-001",
+          "2025-10-037"
+        ],
+        [
+          "2025-10-038",
+          "2025-33-009"
+        ]
+      ],
+      "witness": [
+        [
+          "2024-1-003",
+          "2024-1-012"
+        ],
+        [
+          "2024-17-010",
+          "2024-17-014"
+        ],
+        [
+          "2024-20-010",
+          "2024-20-013"
+        ],
+        [
+          "2024-26-013",
+          "2025-6-004"
+        ],
+        [
+          "2024-28-003",
+          "2024-37-005"
+        ],
+        [
+          "2024-3-001",
+          "2024-3-011"
+        ],
+        [
+          "2025-10-001",
+          "2025-10-025"
+        ],
+        [
+          "2025-10-038",
+          "2025-33-009"
+        ]
+      ],
+      "tested": 256,
+      "remove": 8,
+      "maximum": 1482,
+      "solutions": 16,
+      "always": [
+        "2024-1-012",
+        "2024-17-014",
+        "2024-3-011",
+        "2025-10-001"
+      ],
+      "optional": [
+        "2024-20-010",
+        "2024-20-013",
+        "2024-26-013",
+        "2024-28-003",
+        "2024-37-005",
+        "2025-10-038",
+        "2025-33-009",
+        "2025-6-004"
+      ],
+      "choices": [
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004"
+        ]
+      ]
+    },
+    "allow_missing": {
+      "input": 1495,
+      "edges": [
+        [
+          "2024-1-003",
+          "2024-1-012"
+        ],
+        [
+          "2024-1-012",
+          "2024-1-018"
+        ],
+        [
+          "2024-17-010",
+          "2024-17-014"
+        ],
+        [
+          "2024-17-014",
+          "2025-7-003"
+        ],
+        [
+          "2024-20-010",
+          "2024-20-013"
+        ],
+        [
+          "2024-26-013",
+          "2025-6-004"
+        ],
+        [
+          "2024-28-003",
+          "2024-37-005"
+        ],
+        [
+          "2024-3-001",
+          "2024-3-011"
+        ],
+        [
+          "2024-3-011",
+          "2024-3-013"
+        ],
+        [
+          "2025-10-001",
+          "2025-10-025"
+        ],
+        [
+          "2025-10-001",
+          "2025-10-030"
+        ],
+        [
+          "2025-10-001",
+          "2025-10-037"
+        ],
+        [
+          "2025-10-038",
+          "2025-33-009"
+        ],
+        [
+          "2026-5-002",
+          "2026-5-011"
+        ]
+      ],
+      "witness": [
+        [
+          "2024-1-003",
+          "2024-1-012"
+        ],
+        [
+          "2024-17-010",
+          "2024-17-014"
+        ],
+        [
+          "2024-20-010",
+          "2024-20-013"
+        ],
+        [
+          "2024-26-013",
+          "2025-6-004"
+        ],
+        [
+          "2024-28-003",
+          "2024-37-005"
+        ],
+        [
+          "2024-3-001",
+          "2024-3-011"
+        ],
+        [
+          "2025-10-001",
+          "2025-10-025"
+        ],
+        [
+          "2025-10-038",
+          "2025-33-009"
+        ],
+        [
+          "2026-5-002",
+          "2026-5-011"
+        ]
+      ],
+      "tested": 512,
+      "remove": 9,
+      "maximum": 1486,
+      "solutions": 32,
+      "always": [
+        "2024-1-012",
+        "2024-17-014",
+        "2024-3-011",
+        "2025-10-001"
+      ],
+      "optional": [
+        "2024-20-010",
+        "2024-20-013",
+        "2024-26-013",
+        "2024-28-003",
+        "2024-37-005",
+        "2025-10-038",
+        "2025-33-009",
+        "2025-6-004",
+        "2026-5-002",
+        "2026-5-011"
+      ],
+      "choices": [
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-010",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-26-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-28-003",
+          "2024-3-011",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-10-038",
+          "2025-6-004",
+          "2026-5-011"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004",
+          "2026-5-002"
+        ],
+        [
+          "2024-1-012",
+          "2024-17-014",
+          "2024-20-013",
+          "2024-3-011",
+          "2024-37-005",
+          "2025-10-001",
+          "2025-33-009",
+          "2025-6-004",
+          "2026-5-011"
+        ]
+      ]
+    },
+    "count_each_url": {
+      "input": 1945,
+      "edges": [
+        [
+          "2024-17x1-010",
+          "2024-17x1-014"
+        ],
+        [
+          "2024-17x1-010",
+          "2024-17x2-014"
+        ],
+        [
+          "2024-17x1-014",
+          "2024-17x2-010"
+        ],
+        [
+          "2024-17x1-014",
+          "2025-7x1-003"
+        ],
+        [
+          "2024-17x2-010",
+          "2024-17x2-014"
+        ],
+        [
+          "2024-17x2-014",
+          "2025-7x1-003"
+        ],
+        [
+          "2024-1x1-003",
+          "2024-1x1-012"
+        ],
+        [
+          "2024-1x1-003",
+          "2024-1x2-012"
+        ],
+        [
+          "2024-1x1-003",
+          "2024-1x3-012"
+        ],
+        [
+          "2024-1x1-012",
+          "2024-1x1-018"
+        ],
+        [
+          "2024-1x1-012",
+          "2024-1x2-003"
+        ],
+        [
+          "2024-1x1-012",
+          "2024-1x2-018"
+        ],
+        [
+          "2024-1x1-012",
+          "2024-1x3-003"
+        ],
+        [
+          "2024-1x1-012",
+          "2024-1x3-018"
+        ],
+        [
+          "2024-1x1-018",
+          "2024-1x2-012"
+        ],
+        [
+          "2024-1x1-018",
+          "2024-1x3-012"
+        ],
+        [
+          "2024-1x2-003",
+          "2024-1x2-012"
+        ],
+        [
+          "2024-1x2-003",
+          "2024-1x3-012"
+        ],
+        [
+          "2024-1x2-012",
+          "2024-1x2-018"
+        ],
+        [
+          "2024-1x2-012",
+          "2024-1x3-003"
+        ],
+        [
+          "2024-1x2-012",
+          "2024-1x3-018"
+        ],
+        [
+          "2024-1x2-018",
+          "2024-1x3-012"
+        ],
+        [
+          "2024-1x3-003",
+          "2024-1x3-012"
+        ],
+        [
+          "2024-1x3-012",
+          "2024-1x3-018"
+        ],
+        [
+          "2024-20x1-010",
+          "2024-20x1-013"
+        ],
+        [
+          "2024-26x1-013",
+          "2025-6x1-004"
+        ],
+        [
+          "2024-26x1-013",
+          "2025-6x2-004"
+        ],
+        [
+          "2024-28x1-003",
+          "2024-37x1-005"
+        ],
+        [
+          "2024-3x1-001",
+          "2024-3x1-011"
+        ],
+        [
+          "2024-3x1-011",
+          "2024-3x1-013"
+        ],
+        [
+          "2025-10x1-001",
+          "2025-10x1-025"
+        ],
+        [
+          "2025-10x1-001",
+          "2025-10x1-030"
+        ],
+        [
+          "2025-10x1-001",
+          "2025-10x1-037"
+        ],
+        [
+          "2025-10x1-038",
+          "2025-33x1-009"
+        ],
+        [
+          "2025-10x1-038",
+          "2025-33x2-009"
+        ],
+        [
+          "2025-10x1-038",
+          "2025-33x3-009"
+        ]
+      ],
+      "witness": [
+        [
+          "2024-17x1-010",
+          "2024-17x1-014"
+        ],
+        [
+          "2024-17x2-010",
+          "2024-17x2-014"
+        ],
+        [
+          "2024-1x1-003",
+          "2024-1x1-012"
+        ],
+        [
+          "2024-1x1-018",
+          "2024-1x2-012"
+        ],
+        [
+          "2024-1x2-003",
+          "2024-1x3-012"
+        ],
+        [
+          "2024-20x1-010",
+          "2024-20x1-013"
+        ],
+        [
+          "2024-26x1-013",
+          "2025-6x1-004"
+        ],
+        [
+          "2024-28x1-003",
+          "2024-37x1-005"
+        ],
+        [
+          "2024-3x1-001",
+          "2024-3x1-011"
+        ],
+        [
+          "2025-10x1-001",
+          "2025-10x1-025"
+        ],
+        [
+          "2025-10x1-038",
+          "2025-33x1-009"
+        ]
+      ],
+      "tested": 2048,
+      "remove": 11,
+      "maximum": 1934,
+      "solutions": 4,
+      "always": [
+        "2024-17x1-014",
+        "2024-17x2-014",
+        "2024-1x1-012",
+        "2024-1x2-012",
+        "2024-1x3-012",
+        "2024-26x1-013",
+        "2024-3x1-011",
+        "2025-10x1-001",
+        "2025-10x1-038"
+      ],
+      "optional": [
+        "2024-20x1-010",
+        "2024-20x1-013",
+        "2024-28x1-003",
+        "2024-37x1-005"
+      ],
+      "choices": [
+        [
+          "2024-17x1-014",
+          "2024-17x2-014",
+          "2024-1x1-012",
+          "2024-1x2-012",
+          "2024-1x3-012",
+          "2024-20x1-010",
+          "2024-26x1-013",
+          "2024-28x1-003",
+          "2024-3x1-011",
+          "2025-10x1-001",
+          "2025-10x1-038"
+        ],
+        [
+          "2024-17x1-014",
+          "2024-17x2-014",
+          "2024-1x1-012",
+          "2024-1x2-012",
+          "2024-1x3-012",
+          "2024-20x1-010",
+          "2024-26x1-013",
+          "2024-37x1-005",
+          "2024-3x1-011",
+          "2025-10x1-001",
+          "2025-10x1-038"
+        ],
+        [
+          "2024-17x1-014",
+          "2024-17x2-014",
+          "2024-1x1-012",
+          "2024-1x2-012",
+          "2024-1x3-012",
+          "2024-20x1-013",
+          "2024-26x1-013",
+          "2024-28x1-003",
+          "2024-3x1-011",
+          "2025-10x1-001",
+          "2025-10x1-038"
+        ],
+        [
+          "2024-17x1-014",
+          "2024-17x2-014",
+          "2024-1x1-012",
+          "2024-1x2-012",
+          "2024-1x3-012",
+          "2024-20x1-013",
+          "2024-26x1-013",
+          "2024-37x1-005",
+          "2024-3x1-011",
+          "2025-10x1-001",
+          "2025-10x1-038"
+        ]
+      ]
+    },
+    "leave_one_url_out": [
+      {
+        "remove": 6,
+        "choices": 8,
+        "pages": 1
+      },
+      {
+        "remove": 7,
+        "choices": 8,
+        "pages": 4
+      },
+      {
+        "remove": 7,
+        "choices": 16,
+        "pages": 1
+      },
+      {
+        "remove": 8,
+        "choices": 16,
+        "pages": 154
+      },
+      {
+        "remove": 8,
+        "choices": 32,
+        "pages": 1
+      }
+    ],
+    "leave_one_judgment_out": [
+      {
+        "remove": 6,
+        "choices": 8,
+        "omitted": [
+          "2025-10"
+        ]
+      },
+      {
+        "remove": 7,
+        "choices": 8,
+        "omitted": [
+          "2024-20",
+          "2024-26",
+          "2024-28",
+          "2024-37",
+          "2025-33",
+          "2025-6"
+        ]
+      },
+      {
+        "remove": 7,
+        "choices": 16,
+        "omitted": [
+          "2024-1",
+          "2024-17",
+          "2024-3"
+        ]
+      },
+      {
+        "remove": 8,
+        "choices": 16,
+        "omitted": [
+          "2024-10",
+          "2024-11",
+          "2024-12",
+          "2024-13",
+          "2024-14",
+          "2024-15",
+          "2024-16",
+          "2024-18",
+          "2024-19",
+          "2024-2",
+          "2024-21",
+          "2024-22",
+          "2024-23",
+          "2024-24",
+          "2024-25",
+          "2024-27",
+          "2024-29",
+          "2024-30",
+          "2024-31",
+          "2024-32",
+          "2024-33",
+          "2024-34",
+          "2024-35",
+          "2024-36",
+          "2024-38",
+          "2024-39",
+          "2024-4",
+          "2024-40",
+          "2024-41",
+          "2024-42",
+          "2024-43",
+          "2024-5",
+          "2024-6",
+          "2024-7",
+          "2024-8",
+          "2024-9",
+          "2025-1",
+          "2025-11",
+          "2025-12",
+          "2025-13",
+          "2025-14",
+          "2025-15",
+          "2025-16",
+          "2025-17",
+          "2025-18",
+          "2025-19",
+          "2025-2",
+          "2025-20",
+          "2025-21",
+          "2025-22",
+          "2025-23",
+          "2025-24",
+          "2025-25",
+          "2025-26",
+          "2025-27",
+          "2025-28",
+          "2025-29",
+          "2025-3",
+          "2025-30",
+          "2025-31",
+          "2025-32",
+          "2025-34",
+          "2025-35",
+          "2025-36",
+          "2025-37",
+          "2025-38",
+          "2025-39",
+          "2025-4",
+          "2025-40",
+          "2025-41",
+          "2025-42",
+          "2025-43",
+          "2025-44",
+          "2025-45",
+          "2025-46",
+          "2025-47",
+          "2025-48",
+          "2025-49",
+          "2025-5",
+          "2025-8",
+          "2025-9",
+          "2026-1",
+          "2026-10",
+          "2026-11",
+          "2026-12",
+          "2026-13",
+          "2026-14",
+          "2026-15",
+          "2026-16",
+          "2026-17",
+          "2026-18",
+          "2026-19",
+          "2026-2",
+          "2026-20",
+          "2026-21",
+          "2026-22",
+          "2026-23",
+          "2026-24",
+          "2026-25",
+          "2026-26",
+          "2026-27",
+          "2026-28",
+          "2026-29",
+          "2026-3",
+          "2026-30",
+          "2026-31",
+          "2026-32",
+          "2026-33",
+          "2026-34",
+          "2026-35",
+          "2026-36",
+          "2026-37",
+          "2026-38",
+          "2026-4",
+          "2026-5",
+          "2026-6",
+          "2026-7",
+          "2026-8",
+          "2026-9"
+        ]
+      },
+      {
+        "remove": 8,
+        "choices": 32,
+        "omitted": [
+          "2025-7"
+        ]
+      }
+    ]
+  },
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "claims": [
+      {
+        "name": "flag_iff",
+        "line": 30,
+        "claim": "A warning is exactly a pair of matching keys and unequal answers."
+      },
+      {
+        "name": "possible",
+        "line": 42,
+        "claim": "A deterministic rule fits every answer exactly when the check is silent."
+      },
+      {
+        "name": "detection",
+        "line": 77,
+        "claim": "For a consistent key, changing to a fresh value flags exactly a non-empty proper subset."
+      },
+      {
+        "name": "one_place",
+        "line": 98,
+        "claim": "Changing one named site or one decision is detected exactly when another label remains."
+      },
+      {
+        "name": "uniform",
+        "line": 108,
+        "claim": "Changing all the answers to one value leaves no warning."
+      },
+      {
+        "name": "one_loss",
+        "line": 121,
+        "claim": "One of two incompatible rows must fail a pair of deterministic lookups."
+      },
+      {
+        "name": "lower",
+        "line": 139,
+        "claim": "Disjoint incompatible pairs give a lower bound on failures, even under reordering."
+      },
+      {
+        "name": "forced",
+        "line": 154,
+        "claim": "At the bound, a row incompatible with an unpaired observation must fail."
+      },
+      {
+        "name": "certificate",
+        "line": 196,
+        "claim": "Eight selected pairs and four supporting comparisons are incompatible as printed."
+      },
+      {
+        "name": "eight",
+        "line": 201,
+        "claim": "Any table containing the witness occurrences loses at least eight matches."
+      },
+      {
+        "name": "necessary",
+        "line": 206,
+        "claim": "With the further supporting occurrences, all four specified losses are unavoidable at eight."
+      }
+    ],
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "comparisons": 10026,
+    "input_sha256": "02742f181443296d006c510f6e6658daf820e0b242c2891dad174ec7cda870fe",
+    "trace_sha256": "931538e68622cc207f2d986df3f0a44246326e783ca97b7e3477ab4a0fff362f",
+    "changes": [
+      "Substitute UKSC for UKHL in Fish & Fish and prove seven surviving witness pairs.",
+      "Add a premise to the forced-loss theorem and challenge its independent type check."
+    ]
+  },
+  "files": {
+    "parent_and_plans": {
+      "reports/dictionary.md": "cdcbf3085c026890e78acaa6f28a7030ea31513740a93d35454a37a376e364eb",
+      "reports/repeated-year.md": "e5b35f7c01baae4659e5846048da04e3008def953ee7994f84066357755cc518",
+      "reports/coverage.md": "23ae4bd20b0f121f41ee6bb6927bfa6f8d33357b613d7153200b7af7f6d219f4",
+      "reports/backfill.md": "68786e676d960394b7f00d2942636c01fd2d9c59ff240a37de8321f842809a99",
+      "chronology/results.json": "fc97a717318fa39fc58ffb14365c8da0e640153b743031490d1ca5bb06d42b26",
+      "reports/protocol.md": "c861380949aad4ccb40aeee834a65279d0914701b93211c05841e976db9a20f1",
+      "reports/choices.md": "4c860bed1851e8406c4597085c3c625b16e10147ee36cde8e35abbbac9ec7269",
+      "readings.json": "944362053930f5179de49d67ea0646a7cf7ef0004116d3b79e3424467e0ec297",
+      "papers.json": "3fad63b93c727c2bc0d78603b25620400e4df416b4fbf4bf416c7241996ebd20",
+      "results.json": "3cb8793d8d4069f094c3cdc67079fd1b13bdf061c5e8338f8518b742aabb74ea",
+      "assent/headings/markers.json.xz": "d0fd20dd444cc7e1801b7fbf28beb720e174b46423e57f848937afb23f202ba4",
+      "assent/headings/register.json": "f161f8a7c11d91f26cca3ce7eaa099352da477d9f0e6639b0abe806f9aa11314"
+    },
+    "evidence": "02a20e678d8eb64d230327fc2ebe7da171361f95f96fbecf19bb0bac5de81ce0",
+    "readings": "39708df29b4961b29ba5e5d6e70af9929fca193c740a564ce4d439fa43172204",
+    "replay": {
+      "grammar.py": "9cc19bec1b41a9d7a14d50f7ef2303c0100961a28b194b1caedb0830a6624fbc",
+      "evidence.py": "0a2707ab1ccdd3ab8ecbbe2e1c087bb75ac45b640a7ada417b6773a175e04c43",
+      "observations.py": "80213971fbc5d129c20a30b20b6fbeb1e8bc657e0b89de167da6795166368f20",
+      "secondary.py": "8dff4fc4314379073b864e7335dc530db177f1f86ff77d5a4fcc27d12842f44a",
+      "breadth.py": "8d03f517684001328356239f6ba294194b4ee18adbeb6f56495cbef387f2f76d",
+      "grouping.py": "0e17a2c325957576d85a7f2b362d0df76c9968200ab70aba7b4c2290ed0b9496",
+      "timing.py": "f715c6c4edff67b8b02657e428d21945ce8939bbef06e2f454aee1f378fc4683",
+      "dictionary.py": "1dbac8a692c2a2076474830fd09a013068528da3b35066fdede1733c425d50c9",
+      "proof.py": "db4a525e794d9075e47bf32eaa77c5409a1a0e3a3b09e99d31db9126adcb0eac",
+      "verify.py": "8081e19d278e73f0f90f94e5d78172c4943a71fbd71cac392bbc0b8c6dd699f1",
+      "test_reports.py": "f0cbbf94cf97b555bc393a42e245351b20243c4a48644449205f1e86c1aa54cc",
+      "Pairs.lean": "4e976e8eeb05a89b9b08c170b218a284f7d5f1fa0805a5ae13656461fcbfb700",
+      "Statements.lean": "42cacb7866f39bb82333fa188afffc55c545fe5c78d83114fbbda3fbc204cbae",
+      "Trace.lean": "e9f9379a27cdf6857652bfa37e3181d2ac8674037b70ac60c7928b07e062f5c9",
+      "../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92"
+    },
+    "tables": {
+      "occurrences.tsv": "a673168eac2256360166b2e4b98220dc5dd090c2bd3b8bea3d0cb800156c28e9",
+      "editions.tsv": "38b1a5301340734c36c1b09f3afe97024846a4ab47252186d89f1c2abf1cf803",
+      "decisions.tsv": "db67d0179ab0a6b0cac500eb366dd0280c5235757c6d78f0f3b2b412a479ca2f",
+      "peers.tsv": "c8d0fde00b2559d338a6cb29301accf886b2129839f9df1f4a0abe6b4c9d4fb9"
+    }
+  }
+}

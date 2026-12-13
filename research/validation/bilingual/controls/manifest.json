@@ -1,0 +1,65 @@
+{
+  "art-14.xml": {
+    "file": "art-14.xml.gz",
+    "first": {
+      "failure": "HTTP 301",
+      "http": 301,
+      "observed": "2026-12-13T04:01:15+00:00",
+      "url": "https://www.legislation.gov.uk/uksi/2022/906/article/14/made/data.xml"
+    },
+    "http": 200,
+    "observed": "2026-12-13T04:01:38+00:00",
+    "resolved": "https://www.legislation.gov.uk/wsi/2022/906/article/14/made/data.xml",
+    "sha256": "c82c43b2a2fd0286ba884267ce4aef722ed55b74bb21e0239fb1607f85ab034c",
+    "url": "https://www.legislation.gov.uk/uksi/2022/906/article/14/made/data.xml"
+  },
+  "english.xml": {
+    "file": "english.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:00:32+00:00",
+    "sha256": "250476d0dc4c2e6a526e584a939762e2415c193f5b7cdb04b4d4e6ef9a85ef84",
+    "url": "https://www.legislation.gov.uk/anaw/2016/3/enacted/data.xml"
+  },
+  "housing-cy.xml": {
+    "file": "housing-cy.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:00:55+00:00",
+    "sha256": "8ce60ff6d2b51c1a4f3f95dae3a1a4a6c8255dd229a0809998ac51f6dc3509f6",
+    "url": "https://www.legislation.gov.uk/anaw/2016/1/enacted/welsh/data.xml"
+  },
+  "housing-en.xml": {
+    "file": "housing-en.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:01:05+00:00",
+    "sha256": "0753bae1dd763b33be7b35163d55bf8d802db959ef35ff1193793b0f1c7a969d",
+    "url": "https://www.legislation.gov.uk/anaw/2016/1/enacted/data.xml"
+  },
+  "printed.pdf": {
+    "file": "printed.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:00:37+00:00",
+    "sha256": "21e90a6d2757ce77b2f2ef73c7a7e6e62979a01fd765f7979fabf0dd42b3571d",
+    "url": "https://www.legislation.gov.uk/anaw/2016/3/pdfs/anaw_20160003_mi.pdf"
+  },
+  "reg-5.xml": {
+    "file": "reg-5.xml.gz",
+    "first": {
+      "failure": "HTTP 301",
+      "http": 301,
+      "observed": "2026-12-13T04:01:10+00:00",
+      "url": "https://www.legislation.gov.uk/uksi/2022/799/regulation/5/made/data.xml"
+    },
+    "http": 200,
+    "observed": "2026-12-13T04:01:33+00:00",
+    "resolved": "https://www.legislation.gov.uk/wsi/2022/799/regulation/5/made/data.xml",
+    "sha256": "6cc9e7f2282361fb3089aaefdb44ed50705d6b74056479f941c8d1120686f5a8",
+    "url": "https://www.legislation.gov.uk/uksi/2022/799/regulation/5/made/data.xml"
+  },
+  "welsh.xml": {
+    "file": "welsh.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T04:00:25+00:00",
+    "sha256": "8348a35029c6b305cd4125c1aee9598917076a41cea5a690bddfe8ac19fcfd99",
+    "url": "https://www.legislation.gov.uk/anaw/2016/3/enacted/welsh/data.xml"
+  }
+}

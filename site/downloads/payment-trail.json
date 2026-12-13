@@ -1,0 +1,268 @@
+{
+  "citation": "[2025] UKSC 21",
+  "sha256": {
+    "plan": "a7800a1294d4fd91c7655721351bcd6f8da76c429605162cbf8e677ff5c5f88c",
+    "sources": "de18faa846414b5f1321e768fb3b690cc409b973a8cf606f0867c5218d7cf5a4",
+    "observations": "4aa5cd6d53026b30da77f57a8f4e066eb5d416cb4db90a8f75e899c0831bd71b",
+    "alternate": "ee56a223d75b884a36492fb1e469a816c583c6b5e575e535fa8c2263730967f1",
+    "manifest": "e8aaaa4a5b76405489b5e11212ef15f08c05dfad1b381988b16f508ab44a2c05",
+    "finder": "d7816726be883ea5ede066210ab1ed3a5752d3865ea5e5e12f56e9967f6766ed",
+    "readings": "d11c98fa4d51bdec07a60dbec5f9ee624e4b3fad1bb697849b5e54e468242f34",
+    "model": "0765f014d5f74fba91a0d1693a14dd2e1a3b51a9b0ebf3b32d340c498ca09a27"
+  },
+  "print_comparison": {
+    "pages": {
+      "old": {
+        "file": "1.pdf",
+        "page": 7,
+        "length": 298,
+        "sha256": "2524dd20056aa801acc33db4bb9121ff133dd2660def55d3d9b0a2f3644224d0",
+        "embedded": "absent",
+        "scales": [
+          3,
+          4,
+          5
+        ]
+      },
+      "northern": {
+        "file": "2.pdf",
+        "page": 8,
+        "length": 367,
+        "sha256": "d4b0170211c6b805a6b5c53098f912674a5e38361056231cf76a99d8fad3eb07",
+        "embedded": "differs",
+        "scales": [
+          3,
+          4
+        ]
+      },
+      "replacement": {
+        "file": "2.pdf",
+        "page": 9,
+        "length": 367,
+        "sha256": "d4b0170211c6b805a6b5c53098f912674a5e38361056231cf76a99d8fad3eb07",
+        "embedded": "matches",
+        "scales": [
+          5
+        ]
+      },
+      "current": {
+        "file": "3.pdf",
+        "page": 7,
+        "length": 355,
+        "sha256": "b2ace5c4b2eace17b4242853eb2e5f7f6060554dc926d980fb69ed8eadab576c",
+        "embedded": "differs",
+        "scales": [
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "shared_suffix": 318,
+    "matches": 9
+  },
+  "court": {
+    "directions": [
+      {
+        "id": "25.21.264.1",
+        "target": 228,
+        "sought": "1980",
+        "full_match": 228,
+        "pdf_page": 66
+      },
+      {
+        "id": "25.21.264.2",
+        "target": 228,
+        "sought": "1963",
+        "full_match": 249,
+        "pdf_page": 73
+      }
+    ],
+    "starts": {
+      "162": {
+        "page": 46,
+        "printed": 45
+      },
+      "209": {
+        "page": 60,
+        "printed": 59
+      },
+      "218": {
+        "page": 63,
+        "printed": 62
+      },
+      "222": {
+        "page": 64,
+        "printed": 63
+      },
+      "225": {
+        "page": 65,
+        "printed": 64
+      },
+      "226": {
+        "page": 65,
+        "printed": 64
+      },
+      "228": {
+        "page": 65,
+        "printed": 64
+      },
+      "231": {
+        "page": 67,
+        "printed": 66
+      },
+      "232": {
+        "page": 67,
+        "printed": 66
+      },
+      "233": {
+        "page": 68,
+        "printed": 67
+      },
+      "236": {
+        "page": 68,
+        "printed": 67
+      },
+      "237": {
+        "page": 68,
+        "printed": 67
+      },
+      "238": {
+        "page": 69,
+        "printed": 68
+      },
+      "249": {
+        "page": 72,
+        "printed": 71
+      },
+      "251": {
+        "page": 73,
+        "printed": 72
+      },
+      "252": {
+        "page": 73,
+        "printed": 72
+      },
+      "254": {
+        "page": 74,
+        "printed": 73
+      },
+      "255": {
+        "page": 74,
+        "printed": 73
+      },
+      "256": {
+        "page": 74,
+        "printed": 73
+      },
+      "258": {
+        "page": 75,
+        "printed": 74
+      },
+      "259": {
+        "page": 75,
+        "printed": 74
+      },
+      "260": {
+        "page": 75,
+        "printed": 74
+      },
+      "261": {
+        "page": 76,
+        "printed": 75
+      },
+      "262": {
+        "page": 76,
+        "printed": 75
+      },
+      "263": {
+        "page": 76,
+        "printed": 75
+      },
+      "264": {
+        "page": 77,
+        "printed": 76
+      },
+      "265": {
+        "page": 77,
+        "printed": 76
+      },
+      "266": {
+        "page": 78,
+        "printed": 77
+      }
+    },
+    "alternatives": {
+      "228": 1,
+      "249": 1
+    }
+  },
+  "columns": [
+    "earlier",
+    "later",
+    "payment_only",
+    "judicial"
+  ],
+  "dates": {
+    "offer-only": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "agreement-only": [
+      3,
+      3,
+      null,
+      3
+    ],
+    "admitted": [
+      3,
+      3,
+      7,
+      3
+    ],
+    "reserved": [
+      null,
+      3,
+      7,
+      3
+    ],
+    "same-day": [
+      null,
+      3,
+      3,
+      3
+    ],
+    "payment-only": [
+      null,
+      null,
+      3,
+      3
+    ],
+    "payment-delayed": [
+      null,
+      null,
+      7,
+      7
+    ],
+    "payment-first": [
+      7,
+      7,
+      3,
+      3
+    ],
+    "later-note": [
+      null,
+      3,
+      7,
+      3
+    ],
+    "repeated-records": [
+      null,
+      3,
+      7,
+      3
+    ]
+  }
+}

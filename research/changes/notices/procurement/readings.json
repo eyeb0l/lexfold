@@ -1,0 +1,47 @@
+[
+  {
+    "ordinals": [18, 19, 20],
+    "title": "The same three instructions, made twice",
+    "conclusion": "The 2019 instructions never took effect. A different instrument made the same changes to regulation 84 at 11 pm on 31 December 2020, subject to savings.",
+    "reason": "The entries say “wholly in force” on 31 December. Each also records that the source was revoked on 20 November and sets RequiresApplied to false. Parliament had deferred commencement tied to exit day. SI 2020/1319 then revoked both 2019 instruments before their deferred starts. Its own regulation 6(55) replaced the Commission request in paragraph (4) with requests by the Cabinet Office and, for the relevant devolved authorities, Welsh Ministers or a Northern Ireland department. It removed the separate reporting routes in (5) and (6) and the heading before (6). The record-keeping duties in (7)–(9) remained.",
+    "test": "Regulation 84 alone cannot distinguish the two sources. Compare their different substitutions in regulation 83(1)(a). On 1 January 2021 it shows £884,720 from the 2020 instrument, against £820,370 in the 2019 instrument. Check launch and finalisation at the 2020 boundary, then the 2025 savings. The December 2026 repeal dots cannot answer either question.",
+    "sources": [
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01/data.xml", "label": "Public Contracts Regulations 2015, reg 84 and the three XML notes"},
+      {"url": "https://www.legislation.gov.uk/uksi/2019/560/pdfs/uksi_20190560_en.pdf#page=13", "label": "SI 2019/560, regs 1(2), 5(54)–(55), pp 1 and 13"},
+      {"url": "https://www.legislation.gov.uk/uksi/2019/623/made", "label": "SI 2019/623, regs 1 and 2(1)–(3)"},
+      {"url": "https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/2026-12-01", "label": "European Union (Withdrawal Agreement) Act 2020, Sch 5 para 1"},
+      {"url": "https://www.legislation.gov.uk/uksi/2020/75/made", "label": "SI 2020/75, reg 3(b)"},
+      {"url": "https://www.legislation.gov.uk/ukpga/2020/1/section/39/enacted", "label": "2020 Act, s 39(1)–(5)"},
+      {"url": "https://www.legislation.gov.uk/uksi/2020/1319/pdfs/uksi_20201319_en.pdf#page=3", "label": "SI 2020/1319, regs 1–2 and notes (a)–(b), p 3"},
+      {"url": "https://www.legislation.gov.uk/uksi/2020/1319/pdfs/uksi_20201319_en.pdf#page=15", "label": "Replacement instructions, reg 6(54)–(55), p 15"},
+      {"url": "https://www.legislation.gov.uk/uksi/2020/1319/schedule/2026-12-01", "label": "SI 2020/1319, Sch paras 1–5"},
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2020-12-30", "label": "Reporting before the change, reg 84(4)–(6)"},
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2021-01-01", "label": "Reporting afterwards, reg 84 and annotations"},
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/83/2021-01-01", "label": "Control for attribution, reg 83(1)"},
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-02-23", "label": "Reg 84 immediately before revocation"},
+      {"url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01", "label": "SI 2024/716, reg 5(1)–(5)"}
+    ]
+  },
+  {
+    "ordinals": [21, 22, 23],
+    "title": "What still goes on Contracts Finder?",
+    "conclusion": "The three changes to the saving provision were due on 1 May 2027. Their absence on 1 December 2026 is consistent with the revised timetable.",
+    "reason": "SI 2026/746 changed the start date on 1 July 2026, three months before the original 1 October date. SI 2026/360, regulation 5(a) would widen the list of modifications, (b) would import the definition of the central digital platform and (c) would change how the saved 2015 Regulations are read. Regulation 106 would fall away. Regulation 108 would lose the trigger for submitting an award notice but keep the trigger for awarding a contract under a framework. That remaining duty and the separate below-threshold duty in regulation 112 would use the platform. The three entries describe one postponement.",
+    "test": "Take a qualifying English council award under a saved single-supplier framework. Regulation 84(2) can excuse the individual report while regulation 108(1)(b) still requires publication, subject to exceptions. At the cut-off the named service was Contracts Finder. Check for a further change before applying the May date. The separate changes already visible in regulation 5 of SI 2024/692 concern a different instrument.",
+    "sources": [
+      {"url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01", "label": "SI 2024/716, reg 5(1) and (4) before the delayed changes"},
+      {"url": "https://www.legislation.gov.uk/uksi/2026/360/pdfs/uksi_20260360_en.pdf#page=4", "label": "SI 2026/360, regs 1–2 and 5–6, pp 1 and 4–5"},
+      {"url": "https://www.legislation.gov.uk/uksi/2026/746/pdfs/uksi_20260746_en.pdf#page=1", "label": "SI 2026/746, regs 1(2)–(3) and 2"},
+      {"url": "https://www.legislation.gov.uk/uksi/2026/360/regulation/1/2026-12-01", "label": "Revised commencement, reg 1(2)–(4)"},
+      {"url": "https://www.legislation.gov.uk/uksi/2024/692/regulation/5/2026-12-01", "label": "Procurement Regulations 2024, reg 5(2), (3)(pa) and (5)"},
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01", "label": "Public Contracts Regulations 2015, reg 1(7)–(9)"},
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/33/2025-02-23", "label": "Framework awards, reg 33(7)–(8)"},
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-02-23", "label": "Individual reports, reg 84(1)–(2)"},
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/105/2025-02-23", "label": "Scope and exceptions, reg 105"},
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/106/2025-02-23", "label": "Contract notices, reg 106"},
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/108/2025-02-23", "label": "Publication after award, reg 108(1)–(9)"},
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/109/2025-02-23", "label": "Below-threshold scope, reg 109"},
+      {"url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/112/2025-02-23", "label": "Below-threshold awards, reg 112"}
+    ]
+  }
+]

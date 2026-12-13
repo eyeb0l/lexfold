@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, contents %}
+{% block main %}
+{{ intro(title, 'Start with a question. Read the answer in English, then check the exact claim in Lean. Each of the ' ~ index_rows|length ~ ' studies has a file you can run on its own.', [('report','Research')]) }}
+<div class="reading-grid">
+  {{ contents(outline, [('downloads/Lean-studies.zip','Download all proofs'),('downloads/proof-index.json','Get the JSON index'),('proofs.html','Try the seven drafts')], 'Questions by topic') }}
+  <div class="guidebook">
+    <form class="proof-lookup" role="search" aria-label="Search the proofs" hidden>
+      <label for="proof-query">Find a result</label>
+      <div><span class="field-search">{{ icon('search',19) }}<input type="search" name="q" id="proof-query" autocomplete="off" placeholder="Try expiry, a case or a theorem"></span><button type="reset">Clear<span class="sr"> proof search</span></button></div>
+      <p role="status"></p>
+    </form>
+    {% for name, entries in topics.items() %}
+    <section class="proof-topic" id="{{ name|slug }}">
+      <h2>{{ name }}</h2>
+      {% for s in index_rows if s.topic==name %}
+      <article class="proof-study" id="{{ s.anchor }}" data-item>
+        <div class="point">
+          <h3><a href="#{{ s.anchor }}">{{ s.question }}</a></h3>
+          <p>{{ s.example }}</p>
+        </div>
+        <div class="proof-links">
+          <a class="more" href="{{ s.article|url }}">Read the study<span class="sr"> for {{ s.file }}</span> {{ icon('east',16) }}</a>
+          <a class="more" href="downloads/{{ s.file }}" download>{{ icon('download',16) }} {{ s.file }} <small>{{ s.bytes|size }}</small></a>
+        </div>
+        <details class="proof-set">
+          <summary><b>{{ s.claims|length }} results</b><span class="sr"> for {{ s.file }}</span></summary>
+          <div class="reading-limit"><p>{{ s.limit }}</p></div>
+          <ol>
+          {% for c in s.claims %}
+            <li id="{{ c.anchor }}">
+              <p>{{ c.statement }}</p>
+              <div class="formal">
+                <a href="#{{ c.anchor }}" class="line-id">Line {{ c.line }}<span class="sr"> in {{ s.file }}</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for {{ c.name }}</span></summary>
+                  <p><strong>{{ c.name }}</strong></p>
+                  <code>{{ c.formal }}</code>
+                </details>
+              </div>
+            </li>
+          {% endfor %}
+          </ol>
+          <div class="check-command">
+            <p>Run <code>lean {{ s.file }}</code> with Lean 4.36.0. The line numbers and definitions refer to <a download href="downloads/{{ s.file }}">this file</a>.</p>
+            <p>Study checks{% if s.checkers %} include six further runs on the exported proofs{% else %} use Lean directly{% endif %}. <a href="#checking">How to check a file</a></p>
+          </div>
+        </details>
+      </article>
+      {% endfor %}
+    </section>
+    {% endfor %}
+    <section class="proof-help" id="checking">
+      <h2>Check a file</h2>
+      <p>For a first check, save <a download href="downloads/Review.lean">Review.lean</a>. Open a terminal in the folder where you saved it. With Lean 4.36.0 installed, run</p>
+      <pre><code>lean Review.lean</code></pre>
+      <p>A successful check exits with code zero. This file normally prints nothing. You can substitute any of the other file names. The <a href="downloads/Lean-studies.zip" download>full set</a> includes an offline guide.</p>
+      <h3>What to look for</h3>
+      <p>Find <a href="#lexfold-review-bothequalities">bothEqualities</a>. The amounts are in pence. The proof shows why an assessment of £5,000 with £4,000 deducted is special. The excess is exactly £1,000 and the deduction is exactly 80%. It is the only pair where making either threshold strict changes a yes to a no.</p>
+      <p>Read the definition of <code>reading</code> at the start of the file. It already assumes which amounts to compare. A mistake in classifying a deduction can survive every check. The <a href="boundaries.html">study of the thresholds</a> explains the choice.</p>
+      <h3>What the {{ count }} results cover</h3>
+      <p>Each entry pairs a reading with the declaration from the file, with spacing simplified. Some declarations use variables introduced earlier. The total counts results with separate statement checks, once each, even when another study uses the same proof. It excludes helper lemmas.</p>
+      <p>The <a href="downloads.html#reproduce-the-publication">research archives</a> contain the evidence, separate checks and replay instructions in <code>docs/REPLAY.md</code>. The annual link counts, case histories and territorial lookup use Lean directly. For the other {{ extras|length }} studies we also check the exported proofs with {% for name in extras[0].checkers %}{{ ' and ' if loop.last else (', ' if not loop.first else '') }}<code>{{ name }}</code>{% endfor %}. Those checks still use the same definitions.</p>
+    </section>
+  </div>
+</div>
+{% endblock %}

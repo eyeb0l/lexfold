@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import crumb, contents, sources, row, review, pinpoints %}
+{% block main %}
+{{ crumb([('catalogue','Proposals'),(area_key,item.area)]) }}
+<article class="article">
+  <header class="page-head">
+    <div class="identity">{{ item.id }}<span>{{ g.scope }}</span><span>Reviewed {{ edition }}</span></div>
+    <h1>{{ g.question }}</h1>
+    <p class="standfirst">{{ g.answer }}</p>
+    <p class="next-action"><a href="#priority">{{ stage.stage }}</a> {{ task.next }}</p>
+  </header>
+  <div class="reading-grid">
+    {{ contents(outline, links) }}
+    <div class="article-body">
+      <section class="reassessment" id="reassessment">
+        <div class="identity">{{ decision }}<span>December decision</span></div>
+        <div class="prose">
+          <h2>{{ note.title }}</h2>
+          {{ note.evidence|paragraphs }}
+          <h3>What we would do now</h3>
+          {{ note.consequence|paragraphs }}
+        </div>
+        {{ pinpoints(note.sources,registry) }}
+      </section>
+      <section class="supplement proposal-action" id="priority">
+        <div class="identity">What to try next <span>{{ stage.stage }}</span></div>
+        <h2>{{ task.next }}</h2>
+        <p>{{ task.why }}</p>
+        <dl>
+          <dt>Who could try it</dt><dd>{{ task.owner }}</dd>
+          <dt>What to check</dt><dd>{{ task.test }}</dd>
+        </dl>
+        <a class="more" href="roadmap.html#task-{{ item.id }}">Compare with the other proposals {{ icon('east',16) }}</a>
+      </section>
+      <p class="baseline-mark">Original proposal <span>Law at {{ baseline }}</span></p>
+      <div class="prose">
+        {% for id, k, label in sections %}
+        <section id="{{ id }}">
+          <h2>{{ label }}</h2>
+          {% if k == 'proposal' %}
+          <p class="historical">{% if note.action == 'replace' %}We have withdrawn the proposed form. <a href="#priority">Try a receipt for certificates sent directly to the regulator</a>.
+          {% elif note.action == 'pause' %}We have paused the repeal proposal. <a href="#reassessment">See why section 28 still matters</a>.
+          {% elif note.action == 'narrow' %}This is the original proposal. <a href="#reassessment">See what we would keep</a>.
+          {% else %}Original proposal · <a href="#reassessment">See the December evidence</a>.{% endif %}</p>
+          <h3>{{ item.title }}</h3>{% endif %}
+          {{ item[k]|paragraphs }}
+          {% if k == 'proposal' and draft %}<a class="more" href="{{ draft.id }}.html">Read the draft clauses {{ icon('east',17) }}</a>{% endif %}
+          {% if k == 'law' %}<p class="source-jump"><a href="#source-list">{{ icon('note',16) }} {{ item.sources|length }} supporting sources</a></p>{% endif %}
+        </section>
+        {% endfor %}
+      </div>
+      <section class="supplement" id="scrutiny">
+        <h2>Critical review</h2><p class="small">Original classification · {{ kinds|join(', ') }}</p>{{ review(critique,registry) }}
+      </section>
+      <section class="supplement" id="source-list">
+        <h2>Supporting sources</h2>{{ sources(item.sources,registry) }}
+      </section>
+      {% if changed %}
+      <section class="supplement" id="later">
+        <h2>Check the later text</h2>
+        <p>{{ changed.message }} This comparison covers dated legislative links only.</p>
+        <a class="more" href="comparison.html?record={{ item.id }}#evidence">See the matched texts {{ icon('east',16) }}</a>
+      </section>
+      {% endif %}
+      <section class="supplement" id="related">
+        <h2>Related reading</h2>
+        {% for href, name in related %}{{ row(href, name, heading='h3') }}{% endfor %}
+        <details><summary>{{ route.title }}</summary><p>{{ route.reason }}</p><ul>
+          {% for id in route.ids if id != item.id %}<li><a href="{{ id }}.html">{{ guide[id].question }}</a></li>{% endfor %}
+        </ul></details>
+      </section>
+    </div>
+  </div>
+</article>
+{% endblock %}

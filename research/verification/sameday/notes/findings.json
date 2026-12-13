@@ -1,0 +1,145 @@
+{
+  "requested": "2025-01-01",
+  "repeat_observed": "2026-12-13",
+  "appointment": {
+    "dc_modified_both": "2026-11-06",
+    "added_per_record": 1,
+    "date": "2027-02-12",
+    "qualification": "wholly in force",
+    "made": "2026-11-25",
+    "print": "https://www.legislation.gov.uk/uksi/2026/1249/pdfs/uksi_20261249_en.pdf",
+    "formula": {
+      "basis": "longer of two periods under s. 260(2), England and Wales",
+      "2025-01-01": [
+        "half the requisite custodial period",
+        "that period less 545 days"
+      ],
+      "2026-12-01": [
+        "30% of the requisite custodial period",
+        "that period less four years"
+      ],
+      "change": "SI 2025/1187, arts 1–2, from 23 September 2025"
+    },
+    "records": [
+      {
+        "effect": "key-2dfb71f2cbb4a47365c2678c794ce2df",
+        "target": "s. 260(1)",
+        "type": "words omitted",
+        "linked": "section-35-1-a",
+        "enacted": "section-35-1-a"
+      },
+      {
+        "effect": "key-81a776e3ebfbd8825ab1756336db363b",
+        "target": "s. 260(2)",
+        "type": "omitted",
+        "linked": "section-35-1-b",
+        "enacted": "section-35-1-b"
+      },
+      {
+        "effect": "key-55f7f193069e500cdabf28eb47862693",
+        "target": "s. 260(6)",
+        "type": "omitted",
+        "linked": "section-35-1-c",
+        "enacted": "section-35-1-c"
+      },
+      {
+        "effect": "key-e2caf0403cc49952739284188f5f0f08",
+        "target": "s. 260(9)",
+        "type": "words omitted",
+        "linked": "section-35-1-d",
+        "enacted": "section-35-1-d"
+      },
+      {
+        "effect": "key-ff95c51849592f006497c2a6d379d3d8",
+        "target": "s. 257(2)(a)",
+        "type": "word inserted",
+        "linked": "section-35-2-a-i",
+        "enacted": "section-35-2-a-i"
+      },
+      {
+        "effect": "key-27e6ede71c426578005c1df3d330f1a1",
+        "target": "s. 257(2)(b)",
+        "type": "omitted",
+        "linked": "section-35-2-a-i",
+        "enacted": "section-35-2-a-ii"
+      },
+      {
+        "effect": "key-95ec35d286d59e766eb57ba0bad64221",
+        "target": "s. 263(2A)",
+        "type": "omitted",
+        "linked": "section-35-2-b",
+        "enacted": "section-35-2-b"
+      },
+      {
+        "effect": "key-a93cbac1ce7276fb849d505371d2fc5b",
+        "target": "s. 330(5)(a)",
+        "type": "words omitted",
+        "linked": "section-35-2-c",
+        "enacted": "section-35-2-c"
+      },
+      {
+        "effect": "key-4e64f92af9d94839cc5d5bc804ba7797",
+        "target": "Sch. 20B para. 37(1)(b)",
+        "type": "words omitted",
+        "linked": "section-35-2-d-i",
+        "enacted": "section-35-2-d-i"
+      },
+      {
+        "effect": "key-70ad90b138079967bdb2f26cf989f9a7",
+        "target": "Sch. 20B para. 37(1)",
+        "type": "words omitted",
+        "linked": "section-35-2-d-ii",
+        "enacted": "section-35-2-d-ii"
+      }
+    ]
+  },
+  "scotland": {
+    "commentary": "c18879831",
+    "order_flag": [
+      "article-2-1",
+      "schedule"
+    ],
+    "schedule_row": [
+      "Section 34",
+      "Waste management",
+      ""
+    ],
+    "appointed": "2003-04-01"
+  },
+  "headings": [
+    {
+      "effect": "key-3bd6b22672175a5a59dbbcebbdc5849b",
+      "label": "s. 246 heading",
+      "refs": [
+        "part-12-chapter-6-crossheading-release-on-licence",
+        "section-246"
+      ],
+      "section_in_both_2025_texts": true
+    },
+    {
+      "effect": "key-9991716617fd5ca4af66db307066b38f",
+      "label": "s. 277A heading",
+      "refs": [
+        "part-10-chapter-4-crossheading-suspended-sentence-of-imprisonment",
+        "section-277A"
+      ],
+      "section_in_both_2025_texts": false
+    }
+  ],
+  "sources": {
+    "s35": "https://www.legislation.gov.uk/ukpga/2026/2/section/35/enacted",
+    "heading": "https://www.legislation.gov.uk/ukpga/2026/2/section/26/enacted",
+    "order": "https://www.legislation.gov.uk/uksi/2026/1249/made",
+    "ssi": "https://www.legislation.gov.uk/ssi/2003/134/made",
+    "ep": "https://www.legislation.gov.uk/ukpga/1990/43/section/44ZA/2025-01-01",
+    "threshold": "https://www.legislation.gov.uk/uksi/2025/1187/made",
+    "s260": "https://www.legislation.gov.uk/ukpga/2003/44/section/260/2026-12-01",
+    "s48": "https://www.legislation.gov.uk/ukpga/2026/2/section/48/enacted",
+    "s34": "https://www.legislation.gov.uk/asp/2003/1/section/34/enacted",
+    "s62": "https://www.legislation.gov.uk/asp/2003/1/section/62/enacted",
+    "sch1p4": "https://www.legislation.gov.uk/ukpga/2026/2/schedule/1/paragraph/4/enacted",
+    "s49": "https://www.legislation.gov.uk/ukpga/2026/2/section/49/enacted",
+    "s1": "https://www.legislation.gov.uk/ukpga/2026/2/section/1/enacted",
+    "s277A": "https://www.legislation.gov.uk/ukpga/2020/17/section/277A/2026-12-01"
+  }
+}

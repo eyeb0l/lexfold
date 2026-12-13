@@ -1,6 +1,8 @@
 # Two tests for obsolete legislation
 
-One targeted repeal survives scrutiny as a low-priority maintenance measure. An active compensation rule for Scotland and a separate class of historic cases elsewhere limit the grounds on which it can be recommended. A second candidate, the uncommenced guard dog licensing scheme, would remove a policy option. Deciding its future calls for a different process.
+Suppose a claimant won the right to compensation in November 2008. The law changed before the assessor fixed the amount. Which instructions would the assessor still need? Following that question to Scotland and back changed our recommendation on repeal.
+
+A second case, the power to introduce licences for guard dog kennels, asks a different question. Is Parliament willing to give up an option it has never used?
 
 ## Compensation for a miscarriage of justice
 
@@ -12,7 +14,17 @@ The official XML makes the risk testable. The main section group for section 133
 
 There is a second filter even in the jurisdictions affected by the 2008 replacement. Paragraph 22(2) applies the new assessment provisions to applications made on or after commencement and to earlier applications where entitlement had yet to be determined before commencement. Consider two applications made in November 2008. If entitlement was determined on 28 November in the first but remained undetermined on 1 December in the second, the selector yields different assessment regimes. A later assessment or dispute does not itself choose the new law. We have no evidence of the number of still-live cases. [2008 Act, Sch 27 para 22](https://www.legislation.gov.uk/ukpga/2008/4/schedule/27/paragraph/22/2025-01-01)
 
-**Recommendation REP-01.** Include the spent instruction, confined to England and Wales and Northern Ireland, in a future suitable revision Bill with an express saving. The original candidate belongs to the Law Commissions. Lexfold’s contribution is the paired territorial and transitional test, the narrower scope and the grounds for keeping the historical text accessible. For discussion, the following clause shows the distinction between an amendment and its result.
+## The case for keeping section 28
+
+The difference is money. For the earlier claimant the assessor must take other convictions into account in valuing suffering and similar harm. For the later claimant the assessor may deduct an amount for those convictions from the whole award. A change in the date on which entitlement was decided can alter both the scope of the calculation and what the assessor must do. [Original amendment, section 28](https://www.legislation.gov.uk/ukpga/1995/35/section/28/2026-12-01) · [Replacement, section 61](https://www.legislation.gov.uk/ukpga/2008/4/section/61/2026-12-01) · [Explanatory notes, paragraphs 439–441](https://www.legislation.gov.uk/ukpga/2008/4/pdfs/ukpgaen_20080004_en.pdf#page=73)
+
+The Office of the Parliamentary Counsel describes two views of what happens after an amendment takes effect. On one view an instruction to insert text has done its job as soon as the text goes in. On the other, the instruction continues to give the amendment effect. Current Westminster drafting practice generally leaves an amendment alone until it has been completely superseded. That is guidance for drafters. It does not settle the legal dispute. [Drafting guidance, paragraphs 6.1.6–6.1.10](https://www.gov.uk/government/publications/drafting-bills-for-parliament/2024-03-19-drafting-guidance#repeal-of-amendments)
+
+**December decision.** Leave section 28 in place. Give readers the Scottish exception and the test for older claims at the point of use. A future review could justify repeal by identifying every remaining use and showing that the provision is wholly superseded where the repeal would apply. [Full decision and supporting sources](REP-01.html#reassessment)
+
+## What the earlier draft protected
+
+Our original [proposal](REP-01.html#the-decision-at-stake) confined the repeal to England and Wales and Northern Ireland. Its express saving shows just how much of the old law a reader might still need.
 
 > (1) Section 28 of the Criminal Appeal Act 1995 is repealed so far as it extends to England and Wales and Northern Ireland.
 >

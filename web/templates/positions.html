@@ -1,0 +1,22 @@
+<section id="lookup" class="try-case position-check" aria-labelledby="lookup-title" hidden
+         data-lists="{{ data|tojson|forceescape }}">
+  <h3 id="lookup-title">Look up a paragraph</h3>
+  <p>Choose the label you want to follow. Compare the number on the page with the result of counting down the list.</p>
+  <div class="belief-inputs">
+    <label>Definition
+      <select name="list">{% for item in data %}<option value="{{ item.id }}">{{ item.title }}</option>{% endfor %}</select>
+    </label>
+    <label>Printed paragraph
+      <select name="label"></select>
+    </label>
+  </div>
+  <div role="status" aria-atomic="true">
+    <p class="position-text" data-lookup-summary></p>
+    <div class="position-results">
+      {% for key, label in [('label','By label'),('position','By position')] %}
+        <div data-by="{{ key }}"><span>{{ label }}</span><strong></strong><p></p></div>
+      {% endfor %}
+    </div>
+  </div>
+  <p class="case-limit">Opening words from the XML. Follow <a data-original href="{{ data[0].url }}">the full provision</a> to check qualifications and amendments.</p>
+</section>

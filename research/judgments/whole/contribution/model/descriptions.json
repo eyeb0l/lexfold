@@ -1,0 +1,19 @@
+{
+  "Lexfold.Contribution.agreement_date": "The later words supply a given day exactly when the amount was agreed that day and no agreement on the amount came earlier.",
+  "Lexfold.Contribution.original_date": "Under the discharge assumption, the earlier limb supplies a given day exactly when there is an admission and that day is the first agreement on the amount.",
+  "Lexfold.Contribution.payment_date": "A search confined to payment supplies a given day exactly when the payment is recorded for that day and no payment record gives an earlier day.",
+  "Lexfold.Contribution.judicial_date": "The judicial reading supplies a given day exactly when an agreement or payment occurred on that day and neither occurred earlier.",
+  "Lexfold.Contribution.no_date": "The judicial reading supplies no date exactly when the assumed facts contain neither an agreement on the amount nor a payment.",
+  "Lexfold.Contribution.admission_change": "Dropping the admission condition changes the result exactly when an agreement on the amount exists and there is no admission.",
+  "Lexfold.Contribution.agreement_shortcut": "Looking only for agreement gives the judicial result exactly when every payment has an agreement on the amount on or before its day. With no payment, this always holds.",
+  "Lexfold.Contribution.payment_shortcut": "Looking only for payment gives the judicial result exactly when every agreement on the amount has a payment on or before its day. With no agreement, this always holds.",
+  "Lexfold.Contribution.original_shortcut": "With an admission, the earlier limb gives the judicial result exactly when every payment has an agreement by that day. Without an admission the two agree only in the absence of both events, when neither supplies a date.",
+  "Lexfold.Contribution.missing_agreement": "The judicial reading supplies a day the later words leave blank exactly when there is no agreement on the amount and payment alone supplies that day.",
+  "Lexfold.Contribution.both_dates": "Where the two searches both return dates, the judicial reading selects the earlier one. Each search gives a different answer from the judicial reading exactly when the other date is strictly earlier.",
+  "Lexfold.Contribution.one_payment": "If every record of payment gives the same day and there is at least one such record, the judicial reading selects that day unless the amount was agreed sooner.",
+  "Lexfold.Contribution.hidden_payment": "Fix the admission and consider two different days of payment, each with no agreement. Any prediction using only the admission and all agreement dates must fail on at least one of the two histories.",
+  "Lexfold.Contribution.same_evidence": "With the admission fixed, two lists containing the same agreement days and the same payment days give the same four answers, even if other details differ.",
+  "Lexfold.Contribution.reorder": "Changing the order of the records leaves all four answers unchanged, including when events share a day.",
+  "Lexfold.Contribution.repeat_record": "Adding another copy of an existing record leaves all four answers unchanged.",
+  "Lexfold.Contribution.offer_or_note": "Adding a mere offer or an evidential note on any day leaves all four answers unchanged when the facts of agreement and payment stay fixed."
+}

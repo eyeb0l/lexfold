@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters, provision %}
+{% block main %}
+{{ intro(title, 'Look up a case or a piece of legislation. For 2025, open a row to see what the Court did with the provision. The other years show the title matches alone.', [('report','Research'),('statutes',chapters.statutes.title)]) }}
+<div class="subnav">
+  <a href="statutes.html">Read the study {{ icon('east',15) }}</a>
+  <a href="decisions.html">All judgments {{ icon('east',15) }}</a>
+  <a href="atlas.html">Legislative atlas {{ icon('east',15) }}</a>
+  <a href="downloads/authorities.json" download>{{ icon('download',15) }} Data and comparisons</a>
+</div>
+<div class="measurements">
+  {% for key, count, label in [('title',data.summary.html.pairs,'Full-title links'), ('short',data.summary.abbreviations.pairs - 2,'Short name only'), ('pdf',data.summary.pdf.pairs - data.summary.html.pairs,'PDF only')] %}
+  <a href="?method={{ key }}#register"><strong>{{ count }}</strong><span>{{ label }} {{ icon('down',14) }}</span></a>
+  {% endfor %}
+</div>
+<div class="explainer">
+  <p>The main search covers 61 titles and 130 judgments from 2024 to 1 December 2026. Each row connects one judgment with one instrument, however many times the title appears.</p>
+  <p class="small">The additional search covers only the Civil Procedure Rules in 2025. The absence of an Act from this page tells you little about its relevance to a case.</p>
+</div>
+<section id="register" class="decisions">
+  <h2>Cases and legislation</h2>
+  <p class="small">Try <a href="?role=direct#register">the seven direct applications</a>, <a href="?q=Spitalfields#register">two different powers in Northern Ireland</a> or <a href="#uksc-2025-6-ukpga-1981-61">a change to the neighbouring section</a>.</p>
+  {{ filters('case-laws','Find a case or instrument',options,'Act, section, judgment or subject') }}
+  <div id="case-laws" class="collection" data-page-size="20">
+  {% for r in rows %}
+    <details id="{{ r.id }}" data-item data-year="{{ r.date[:4] }}" data-role="{{ r.role }}" data-method="{{ r.method }}" data-search="{{ r.search }}">
+      <summary>
+        <span class="cite">{{ r.citation }}<small>{{ r.date|date }}</small></span>
+        <span class="case-name">{{ r.title }}<small>{{ r.name }}</small></span>
+        <span class="outcome{% if r.role == 'direct' %} agreed{% elif r.role == 'borderline' %} split{% endif %}">{{ r.label }}<small>{{ methods[r.method] }}</small></span>
+      </summary>
+      <div class="case-detail">
+        <div>
+          {% if r.reading %}
+          <h3>Why the instrument appears</h3>
+          <p>{{ r.reading }}</p>
+          {% if r.id == "uksc-2025-19-ukpga-1971-77" %}<p>Later legislation added two different years for a Scottish Act. <a href="references.html">Trace the amendment</a>.</p>{% endif %}
+          <p class="small">Read {% for pin in r.pinpoints %}<a href="{{ r.pdf }}#page={{ pin.page }}">{{ 'paragraphs' if '–' in pin.paragraphs else 'paragraph' }} {{ pin.paragraphs }} {{ icon('leave',14) }}</a>{{ ' and ' if loop.revindex == 2 else ', ' if not loop.last }}{% endfor %}.</p>
+          {% elif r.method == 'pdf' %}
+          <p>The HTML joins words in this title. <a href="statutes.html#what-went-missing-on-page-12">See the two formats</a>.</p>
+          {% else %}
+          <p>This search identifies a title in the text. We have not classified its use outside 2025.</p>
+          {% endif %}
+          <h3>Search result</h3>
+          <p class="small">{{ r.title_count }} full-title {{ 'match' if r.title_count == 1 else 'matches' }} in HTML and {{ r.pdf_count }} in the PDF.{% if r.short_count %} The separate search for the name without a year or the initials CPR produced {{ r.short_count }} {{ 'match' if r.short_count == 1 else 'matches' }}. The two searches can overlap.{% endif %}</p>
+          <p class="small">The {{ 'full title' if r.pdf_count else 'short name' }} appears on PDF {{ 'pages' if r.pages|length > 1 or r.id=='uksc-2025-11-nia-2011-25' else 'page' }} {% for page in r.pages %}<a href="{{ r.pdf }}#page={{ page }}">{{ page }}</a>{{ ', ' if not loop.last }}{% endfor %}{% if r.id=='uksc-2025-11-nia-2011-25' %}–<a href="{{ r.pdf }}#page=12">12</a>{% endif %}.</p>
+        </div>
+        <div class="court-files">
+          <h3>Follow the link</h3>
+          <a href="decisions.html#uksc-{{ r.case }}">Judgment index {{ icon('east',14) }}</a>
+          <a href="{{ r.index }}.html#judgments-in-atlas">Instrument in the atlas {{ icon('east',14) }}</a>
+          <a href="{{ r.html }}">Court HTML {{ icon('leave',14) }}</a>
+          <a href="{{ r.pdf }}">Court PDF {{ icon('leave',14) }}</a>
+          <a href="#{{ r.id }}">Link to this reading</a>
+        </div>
+      </div>
+      {% for step in r.provisions %}
+      <section class="judicial-check">
+        <p class="rubric">{{ step.label }}</p>
+        <h3>{{ step.provision }}</h3>
+        <p>Judgment at {{ step.pin }}. {% if step.changes %}The wording changed {{ 'before judgment' if step.edits[0] else 'after judgment' }}.{% else %}The wording matched on all three dates.{% endif %}</p>
+        <div class="subnav">
+          {% for v in step.texts %}<a href="{{ v.url }}">{{ v.day|date }} {{ icon('leave',14) }}</a>{% endfor %}
+        </div>
+        {% for change in step.changes %}
+        <details class="text-delta">
+          <summary>See what changed in {{ step.provision }}</summary>
+          {% for s in change.sections %}
+          <div class="difference">
+            <h4>{{ s.label }}</h4>
+            <div class="parallel">
+              {% for item, text, ids in [(change.first,s.left,s.before_ids),(change.second,s.right,s.after_ids)] %}
+              <div><strong>{{ provision(item.url,ids[0] if ids else '',item.day|date) }}</strong>
+              {% if text %}<p>{{ text }}</p>{% else %}<p class="small">No corresponding text in this passage.</p>{% endif %}</div>
+              {% endfor %}
+            </div>
+          </div>
+          {% endfor %}
+          <p class="small">Check the amending text</p>
+          <ul class="link-list">{% for law in step.instructions %}<li><a href="{{ law.url }}">{{ law.title }} {{ icon('leave',14) }}</a></li>{% endfor %}</ul>
+        </details>
+        {% endfor %}
+      </section>
+      {% endfor %}
+      {% if r.provisions %}<p class="small">These are published texts at three dates. Check the facts, commencement and transitional rules before choosing a version. <a href="statutes.html#the-date-of-a-judgment-is-a-checkpoint">How the dates work</a>.</p>{% endif %}
+    </details>
+  {% endfor %}
+  </div>
+</section>
+{% endblock %}

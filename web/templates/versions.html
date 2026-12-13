@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% block main %}
+{{ intro(title, 'A section number can point to more than one text. These are all the locations linked to territorial alternatives in the 61 instruments we examined on the 1 January 2025 baseline.', [('atlas','Legislative atlas'), ('territories',chapter.title)]) }}
+<div class="explainer">
+  <p>Each country below is matched against the publisher’s labels. One candidate can still be the wrong rule for a person or council. No match leaves open the possibility of other legislation. <a href="territories.html">Read the study</a>.</p>
+  <p class="small">The headings and dates come from the captured XML. Open the official text to see the substitutions, omissions and notes. <a href="downloads/territories.json">Download the full extraction</a>.</p>
+</div>
+<nav class="subnav" aria-label="Examples">{% for anchor,label in examples.items() %}<a href="#{{ anchor }}">{{ label }} {{ icon('down',15) }}</a>{% endfor %}</nav>
+<section id="evidence">
+  <h2>{{ data.summary.locations }} locations in {{ data.summary.affected }} Acts</h2>
+  {{ filters('versions','Find a section', options, 'Try 100B or a place name') }}
+  <div class="collection registers" id="versions" data-page-size="25">
+    {% for row in data.rows %}
+    <details data-item data-instrument="{{ row.instrument }}" data-finding="{{ row.issues|join('|') }}" data-search="{{ row.search }}" id="{{ row.id }}">
+      <summary><span class="summary-title">{{ row.title }}<small>{{ row.label }}</small></span>
+        <span>{{ row.branches|length }} versions{% if 'overlap' in row.issues %} · Overlap{% elif 'inverted' in row.issues %} · Dates out of order{% elif 'identical' in row.issues %} · Matching text{% endif %}</span>
+      </summary>
+      <div class="record-body">
+        {% if row.comment %}<p class="caution">{{ row.comment }}{% if '100B' in row.id %} <a href="https://www.legislation.gov.uk/ukpga/1972/70/section/100BA/2025-01-01">Open section 100BA</a>{% endif %}</p>{% endif %}
+        <dl class="matches">
+          {% for code, country in countries.items() %}
+          <div><dt>{{ country }}</dt><dd{% if row.routes[code]=='several' %} class="flag"{% endif %}>{{ {'none':'No match','one':'One candidate','several':'Two candidates'}[row.routes[code]] }}</dd></div>
+          {% endfor %}
+        </dl>
+        <div class="branches">
+        {% for b in row.branches %}
+          <section>
+            <h3><a href="{{ b.url }}">{{ b.label }} {{ icon('leave',16) }}</a></h3>
+            <p>{{ b.title or row.label }}</p>
+            <p class="small">{{ 'Main text' if b.ref=='main' else 'Alternative ' + b.ref }}{% if b.start %} · From {{ b.start|date }}{% endif %}{% if b.end %} · End date {{ b.end|date }}{% endif %}</p>
+            {% if b.inverted is defined %}<p class="flag">The recorded end precedes the start. The dates cannot establish when this version applied.</p>{% endif %}
+          </section>
+        {% endfor %}
+        </div>
+        <div class="subnav"><a href="{{ row.source }}">Official text {{ icon('leave',15) }}</a><a href="{{ row.instrument_key }}.html">Act in the atlas {{ icon('east',15) }}</a><a href="#{{ row.id }}">Link to this comparison</a></div>
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,51 @@
+{
+  "asc/2025": {
+    "file": "asc-2025.atom.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:28:21+00:00",
+    "sha256": "f4f82b3825ea3d918db00fbbc649f19c59f90f989c785da161d25bfe79b1fc30",
+    "url": "https://www.legislation.gov.uk/asc/2025/data.feed?results-count=100"
+  },
+  "asp/2010": {
+    "file": "asp-2010.atom.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:26:09+00:00",
+    "sha256": "ff2af1391cdede5f06b6c2d5eb398e9f707647a5ae57712583b8e80a15105f12",
+    "url": "https://www.legislation.gov.uk/asp/2010/data.feed?results-count=100"
+  },
+  "asp/2025": {
+    "file": "asp-2025.atom.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:28:10+00:00",
+    "sha256": "92affed08f46ae0a4d2f87d74b5fe8ff18885b50e2ac5037f5b4d5b971b20b96",
+    "url": "https://www.legislation.gov.uk/asp/2025/data.feed?results-count=100"
+  },
+  "nia/2025": {
+    "file": "nia-2025.atom.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:28:16+00:00",
+    "sha256": "8a2fbe01a16ea511f7dd6f5de944c8e226435bbeffbada262df2dd86afb4a770",
+    "url": "https://www.legislation.gov.uk/nia/2025/data.feed?results-count=100"
+  },
+  "ukpga/1995": {
+    "file": "ukpga-1995.atom.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:28:32+00:00",
+    "sha256": "1e4115aba48753aee77203232055dff63194f0158478a388f83eda3fd3190089",
+    "url": "https://www.legislation.gov.uk/ukpga/1995/data.feed?results-count=100"
+  },
+  "ukpga/2010": {
+    "file": "ukpga-2010.atom.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:28:26+00:00",
+    "sha256": "a04da3ee15fe248a11b00c1f78cdcb9039f7ea50369c5d0e02552c9c3a6c5fb1",
+    "url": "https://www.legislation.gov.uk/ukpga/2010/data.feed?results-count=100"
+  },
+  "ukpga/2025": {
+    "file": "ukpga-2025.atom.gz",
+    "http": 200,
+    "observed": "2026-12-13T03:28:05+00:00",
+    "sha256": "b2b47948c181b1182818b8b0f1d4781d088cdd083ab7f6a95b44877a59bd002c",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/data.feed?results-count=100"
+  }
+}

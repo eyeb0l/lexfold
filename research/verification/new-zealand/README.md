@@ -1,0 +1,27 @@
+# What a New Zealand revision certificate covers
+
+The New Zealand comparison in the [history chapter](../../chapters/history.md) and [LX-MAINT-02](../../institutions/data.json) holds at 1 January 2025. The certificate concerns a particular Bill. A UK pilot should identify the text reviewed and update its account of legal effects when Parliament amends that text. The comparison supplies no measure of UK cost or error reduction.
+
+## Establishing the position on 1 July 2024
+
+On 13 December 2026 we read the indexed [30 June 2024 consolidation](https://www.legislation.govt.nz/act/public/2019/58/en/2024-06-30.pdf#page=47) of the Legislation Act 2019. The [official version list](https://www.legislation.govt.nz/act/public/2019/0058/108.0/versions.aspx) records only one new amendment on 1 July and the next version on 5 April 2025. The [1 July edition, note 4](https://www.legislation.govt.nz/act/public/2019/58/en/2024-07-01/) identifies the same amendment. [2024 No 9, ss 2 and 14 and Schedule 3](https://www.legislation.govt.nz/act/public/2024/9/en/latest/) removed the Land Transport Management Act 2003 entry from Schedule 4 Part 1. The delayed commencement for three other Acts did not apply to this item.
+
+That establishes continuity of the relevant provisions. Each of ss 96–99 on pp 47–49 also matched the [13 November 2025 consolidation](https://www.legislation.govt.nz/act/public/2019/58/en/2025-11-13.pdf#page=47). The [earlier access record](../transport/readings.json) stands. This check used indexed official text and extracts and did not retrieve the July PDF.
+
+To reproduce the [four comparisons](comparison.tsv), take each section from its number and heading through its final subsection. Omit page numbers, running headers, comparison and amendment notes, and bold markup. Rejoin words split by line wrapping, collapse whitespace to single spaces and trim. Hash the UTF-8 text without a final newline. The digests identify those extracts only.
+
+## From drafting to enactment
+
+* [Section 70](https://www.legislation.govt.nz/act/public/2019/58/en/2024-06-30.pdf#page=34) required publication of consolidations. Sections 92–96 separately provided for revision by Bill under a three-year programme. Section 96(4) limited changes in legal effect to those authorised by s 96(3). These included certain minor technological updates and transfers of detail between primary and secondary legislation. Section 97(2) required a general account of identified defects and remedies in the explanatory note.
+* Under s 98(1)–(5) the Chief Parliamentary Counsel had to submit the Bill and was one of four certifiers, alongside the Law Commission President, the Solicitor-General and a retired High Court judge nominated by the Attorney-General. They could require changes and could certify if satisfied both that the powers had been exercised appropriately and that any change of effect fell within s 96(3). The Chief Parliamentary Counsel then had to give the Bill and certificate to the Attorney-General.
+* Section 99(1) barred proposals to change legal effect on introduction unless authorised by s 96. Section 99(2) preserved the House’s power to amend the Bill for any purpose and pass it as amended. [Sections 59–62](https://www.legislation.govt.nz/act/public/2019/58/en/2024-06-30.pdf#page=30) separately governed interpretation after enactment. A different effect by necessary implication could override the general intention of continuity.
+
+## A change after certification under the earlier Act
+
+The [Contract and Commercial Law Bill certificate](https://www3.parliament.nz/media/4764/ajhr-vol-8-51st-parliament.pdf#page=514) of 2 May 2016 invoked **s 33 of the Legislation Act 2012** and pointed to clause 4(2) and Schedule 2 for permitted changes. Parliament [recorded its presentation](https://www3.parliament.nz/media/4764/ajhr-vol-8-51st-parliament.pdf#page=7) on 19 May as paper J.14.
+
+The [Justice and Electoral Committee, Bill 134–2, pp 2–3](https://www.legislation.govt.nz/bill/government/2016/134/en/2016-12-14.pdf#page=2) recommended moving s 3 of the Wages Protection and Contractors’ Liens Act Repeal Act 1987 into new clauses 339A–339D. It considered the move legally neutral but declined to recommend online advertising of a sale after advice that this exceeded the Bill’s scope. The [2017 Act, 14 July reprint, ss 341–345](https://www.legislation.govt.nz/act/public/2017/5/en/2017-07-14.pdf#page=136) contains the additions. Section 342(1) retained newspaper advertising alongside notice to the owner where the address was known. The [Chief Parliamentary Counsel’s review, pp 12–13](https://assets.ctfassets.net/49ei4dhxj2cb/66yxa2UnCkFdrazZXIpNo1/8d1fe24f7be1c91e8b95332855aff5b7/cpc-review-subpart-3-part-2-legislation-act-2012.pdf#page=12) distinguishes committee scope from the House’s powers. The example cannot settle whether a particular online alternative would satisfy the later s 96(3)(c).
+
+## Later change
+
+From [2 November 2026](https://www.legislation.govt.nz/act/public/2019/58/en/2026-11-02.pdf#page=60), [2026 No 7, ss 40–42](https://www.legislation.govt.nz/act/public/2026/7/en/2026-03-16B.pdf#page=25) changed the powers and explanatory statements and replaced ss 98–100. The Chief Parliamentary Counsel and the relevant administering agencies’ chief executives must certify if satisfied under the revised test, including that changes under s 96(3) are appropriate for a revision Bill. The House’s power remains protected.

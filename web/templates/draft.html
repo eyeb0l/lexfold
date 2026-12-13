@@ -1,0 +1,103 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import crumb, contents, sources, review, pinpoints %}
+{% macro extract(e, i) %}
+  <details id="extract-{{ i }}" class="statute"{% if e.role != 'context' %} open{% endif %}>
+    <summary><b><small>{{ {'base':'Source', 'amendment':'Amendment', 'context':'Related provision'}[e.role] }} · {{ e.version }}</small>{{ e.pin }}</b></summary>
+    <p class="source-intro"><a href="{{ e.url }}">{{ e.title }} {{ icon('leave',14) }}</a></p>
+    <p class="source-gloss">{{ e.note }}</p>
+    <div class="statute-text">
+    {% for row in e.rows %}
+      {% if row.kind == 'table-head' %}
+      <div class="tablewrap" role="region" aria-label="Methods and deemed dates of service" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">{{ row.label }}</th><th scope="col">{{ row.text }}</th></tr></thead>
+          <tbody>
+          {% for r in e.rows if r.kind == 'table-row' %}
+            <tr><th scope="row">{{ r.number }} {{ r.label }}</th><td>{{ r.text }}</td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% elif row.kind != 'table-row' %}
+      <p class="law-{{ row.kind }} indent-{{ row.depth }}">{% if row.number %}<span>{{ row.number }}</span> {% endif %}{{ row.text }}</p>
+      {% endif %}
+    {% endfor %}
+    </div>
+    <a class="more" href="{{ e.xml_url }}">Source XML for this extract {{ icon('leave',14) }}</a>
+  </details>
+{% endmacro %}
+{% block main %}
+{{ crumb([('drafts','Drafts'),(parent.id,parent.area)]) }}
+<article class="article">
+  <header class="page-head">
+    <div class="identity">{{ item.id }}<span>{{ 'Environmental Information Regulations 2004' if item.id == 'DR-INF-01' else guide[parent.id].scope }}</span><span>Research draft</span></div>
+    <h1>{{ title }}</h1>
+    <p class="standfirst">Compare the draft with the law at {{ baseline }}. The draft has no legal effect.</p>
+    <div class="actions"><a class="more" href="{{ parent.id }}.html">Read the proposal {{ icon('east',17) }}</a>
+    <a class="more" href="proofs.html#{{ item.id }}">Cases and proofs {{ icon('east',17) }}</a>
+    {% if example %}<a class="more" href="{{ example }}">Try a worked case {{ icon('east',17) }}</a>{% endif %}
+    {% if changed %}<a class="more" href="comparison.html?record={{ item.id }}#evidence">Check later changes {{ icon('east',17) }}</a>{% endif %}</div>
+  </header>
+  <aside class="draft-brief"><div>
+    <h2>{{ comparison.title }}</h2><p>{{ comparison.note }}</p>
+    {% if item.id == 'DR-INF-01' %}<p>The separate Scottish environmental information regulations are outside this draft.</p>{% endif %}
+    <nav class="subnav" aria-label="Compare the wording"><a href="#words">Source extracts</a><a href="#draft-wording">Proposed wording</a><a href="#later">Later law</a></nav>
+  </div><div><strong>Second reading · {{ second.finding }}</strong><p><a href="#reassessment">{{ second.title }}</a></p>
+    <p>{{ model_limit }}</p></div></aside>
+  <div class="draft-sheets" id="words">
+    <section>
+      <h2>Source law</h2><span class="label">Selected extracts</span>
+      {% for e in comparison.extracts %}{{ extract(e, loop.index) }}{% endfor %}
+      <p class="source-gloss">Paragraph layout adapted from legislation.gov.uk. <a href="downloads/baselines.json" download>Locations and checksums for all drafts</a> (JSON).</p>
+    </section>
+    <section class="proposal" id="draft-wording">
+      <h2>Proposed wording</h2><span class="label">Original draft {{ item.id }}</span>
+      <div class="clauses">{{ item.text|clauses }}</div>
+      <div class="subnav"><a href="#reassessment">{{ second.finding }} {{ icon('east',15) }}</a><a href="#words">Back to source law</a></div>
+    </section>
+  </div>
+  <div class="reading-grid">
+    {{ contents(outline,[('#words','Source law'),('#draft-wording','Proposed wording'),(parent.id + '.html','Underlying proposal')], 'Draft notes') }}
+    <div class="article-body">
+      <section class="reassessment" id="later">
+        <div class="identity">Later law <span>1 December 2026</span></div>
+        <div class="prose"><h2>What changed after the draft?</h2><p>{{ comparison.later }}</p></div>
+        {% if item.id == 'HOU-D1' %}<p><a href="changes.html#one-insertion-point-different-tenancies">Check when the new rule applies to a tenancy</a></p>{% endif %}
+        <ul class="later-sources">
+          {% for link in comparison.later_sources %}<li><a href="{{ link.url }}">{{ link.label }} {{ icon('leave',14) }}</a></li>{% endfor %}
+        </ul>
+      </section>
+      <section class="reassessment" id="reassessment">
+        <div class="identity">{{ second.finding }}<span>Second reading · {{ edition }}</span></div>
+        <div class="prose">
+          <h2>{{ second.title }}</h2>
+          {{ second.evidence|paragraphs }}
+          {% if second.replacement is defined %}
+          <h3>Suggested amendment</h3>
+          <blockquote><p>{{ second.replacement }}</p></blockquote>
+          {% else %}<h3>Test to add</h3>{% endif %}
+          {{ second.recommendation|paragraphs }}
+        </div>
+        {{ pinpoints(second.sources,registry) }}
+        <p class="reading-meta"><a href="{{ parent.id }}.html#reassessment">{{ note.title }} {{ icon('east',16) }}</a></p>
+      </section>
+      <p class="baseline-mark">Original draft notes <span>Law at {{ baseline }}</span></p>
+      <div class="prose">
+        {% for id,k,label in sections %}
+        <section id="{{ id }}">
+          <h2>{{ label }}</h2>{{ item[k]|paragraphs }}
+          {% if k == "correspondence" %}
+          <div class="tablewrap" role="region" aria-label="Provision correspondence" tabindex="0">
+            <table><thead><tr><th scope="col">Source</th><th scope="col">Destination</th><th scope="col">Function</th></tr></thead>
+            <tbody>{% for row in table %}<tr>{% for cell in row %}<td>{{ cell }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>
+          </div>
+          {% endif %}
+        </section>
+        {% endfor %}
+      </div>
+      <section class="supplement" id="scrutiny"><h2>Critical review</h2>{{ review(critique,registry) }}</section>
+      <section class="supplement" id="source-list"><h2>Supporting sources</h2>{{ sources(item.sources,registry) }}</section>
+    </div>
+  </div>
+</article>
+{% endblock %}

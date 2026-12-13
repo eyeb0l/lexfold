@@ -1,0 +1,65 @@
+{
+  "before.xml": {
+    "file": "before.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:44:58+00:00",
+    "sha256": "90768d6712f9c3e29dfbc8060404e15467b45519ed9f09be1d868a1e3ee9bfdb",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2020-12-30/data.xml"
+  },
+  "current.xml": {
+    "file": "current.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:45:10+00:00",
+    "sha256": "938095cb8736a7496468d758f54bf50b608a24b062041259d174f811066de875",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2026-12-01/data.xml"
+  },
+  "instrument.pdf": {
+    "file": "instrument.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:44:34+00:00",
+    "sha256": "5280a8a9718e5eb1d0207bb14246df26dfaf11e25863d2a7fc45443bac540857",
+    "url": "https://www.legislation.gov.uk/uksi/2019/745/pdfs/uksi_20190745_en.pdf"
+  },
+  "instrument20.xml": {
+    "file": "instrument20.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:45:22+00:00",
+    "sha256": "d8148c337cb75519715771fc09864c048323c3befdd96a944149c912c296abf6",
+    "url": "https://www.legislation.gov.uk/uksi/2020/1309/made/data.xml"
+  },
+  "later.xml": {
+    "file": "later.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:44:53+00:00",
+    "sha256": "7e29f8bb5fc3d60b6da6c2a781853e180172e2c066ebc8f5feebad9480487619",
+    "url": "https://www.legislation.gov.uk/uksi/2020/1309/regulation/5/made/data.xml"
+  },
+  "made.xml": {
+    "file": "made.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:44:47+00:00",
+    "sha256": "bc7f514a03f21703accb592ee20ed6f4954be377476939ec8dc175e12787dfd7",
+    "url": "https://www.legislation.gov.uk/uksi/2019/745/made/data.xml"
+  },
+  "part.xml": {
+    "file": "part.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:45:16+00:00",
+    "sha256": "5c636f3b3424d985bd581d7e0537f53c88b3fae18f3014c21a9e7987f528cc8e",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/b/2025-01-01/data.xml"
+  },
+  "resources.html": {
+    "file": "resources.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:44:41+00:00",
+    "sha256": "5a3087c774a2b1610355fcf30fc60e33141e8204b6602bd8e7685a9e0ff436e0",
+    "url": "https://www.legislation.gov.uk/uksi/2019/745/resources"
+  },
+  "start.xml": {
+    "file": "start.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:45:04+00:00",
+    "sha256": "687a6867ec81e59e1d68e55a01e56a0f2e763c3ba98fb269fb0e3084d85749ff",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2020-12-31/data.xml"
+  }
+}

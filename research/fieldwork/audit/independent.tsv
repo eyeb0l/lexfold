@@ -1,0 +1,17 @@
+file	assessed	deducted	one_fifth	excess	claimed	basis_each_if_payable	outcome_each	file_decision	source	what_to_check
+A1	4000	3000	800	1000	-	1000	500	500	ECFI	-
+A2	5500	4390	1100	1110	-	1110	555	hold	ECFI	establish adjusted deductions
+A2	5500	4410	1100	1090	-	-	none	hold	EF	establish adjusted deductions
+A3	7000	5602	1400	1398	-	-	none	none	EF	neither value changes the decision
+A3	7000	5604	1400	1396	-	-	none	none	EF	neither value changes the decision
+A4	5000	4000	1000	1000	900	900	450	450	ECFIR	-
+A5	3500	2600	700	900	-	-	none	none	EC	-
+A6	6000	4800	1200	1200	-	1200	600	600	ECFI	-
+B1	3500	2500	700	1000	-	1000	500	500	ECFI	-
+B2	6500	5210	1300	1290	-	-	none	hold	EF	establish adjusted deductions
+B2	6500	5190	1300	1310	-	1310	655	hold	ECFI	establish adjusted deductions
+B3	6000	4804	1200	1196	-	-	none	none	EF	neither value changes the decision
+B3	6000	4802	1200	1198	-	-	none	none	EF	neither value changes the decision
+B4	5000	4000	1000	1000	900	900	450	450	ECFIR	-
+B5	4000	3100	800	900	-	-	none	none	EC	-
+B6	7000	5600	1400	1400	-	1400	700	700	ECFI	-

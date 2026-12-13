@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% block main %}
+{{ intro(title, 'We found ' + (terms.sharedTerms|length|string) + ' labels defined in at least two instruments. Compare the words, then follow each definition to the provision that fixes its scope.', [('atlas','Legislative atlas'),('definitions','Definitions study')]) }}
+<div class="explainer">
+  <p>{{ terms.metrics.termsWithCrossInstrumentExactFormula }} labels share an identical formula across instruments. {{ terms.metrics.crossInstrumentTermsWithMultipleFormulas }} have more than one formula. The groups overlap. <a href="definitions.html">Why matching words can mislead</a>.</p>
+  <p class="small">Case, spacing and punctuation have been normalised by the extractor. The formulas are search aids. Check the dated text before quoting it. <a href="downloads/definitions.json">Download the concordance</a>.</p>
+</div>
+{{ filters('terms','Find a term or Act',options,'Try “road”, rent or Scotland') }}
+<div id="terms" data-page-size="25" class="collection registers">
+  {% for item in terms.sharedTerms %}
+  <details id="{{ item.id }}" data-item data-kind="{{ item.kinds|join('|') }}">
+    <summary><span class="summary-title">{{ item.term }}</span><span>{{ item.instruments }} instruments</span></summary>
+    <div class="record-body">
+    {% if item.warning == 'allowance' %}
+      <p class="reading-note"><strong>Check the territory in section 675.</strong> The revised Act places the Northern Ireland wording in the list excluding Northern Ireland. Our index preserves what we read. It is missing the definition inserted for Great Britain in 2013. <a href="allowances.html#two-lists">Compare both lists and the amendments</a>.</p>
+    {% elif item.warning == 'scope' %}
+      <p class="reading-note"><strong>Two definitions can share one link.</strong> In sections 669 and 675 of the 2003 tax Act the words introducing each list tell you which definition applies in Northern Ireland. <a href="detached.html#a-definition-on-each-side-of-the-border">Read the introductions</a>.</p>
+    {% endif %}
+    {% for v in item.variants %}
+      <div class="term-variant">
+        <p>{{ v.formula }}</p>
+        <ul class="link-list">
+          {% for pin in v.occurrences %}<li><a href="{{ pin.link }}">{{ pin.name }}</a> · <a href="{{ pin.pin }}">{{ pin.path or 'Source text' }} {{ icon('leave',14) }}</a>{% if pin.status %} · {{ pin.status }}{% endif %}</li>{% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+    <a class="small" href="#{{ item.id }}">Link to this term</a>
+    </div>
+  </details>
+  {% endfor %}
+</div>
+{% endblock %}

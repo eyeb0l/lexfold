@@ -1,0 +1,44 @@
+{
+  "commence.xml": {
+    "file": "commence.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:53:32+00:00",
+    "sha256": "8c2e5f4491752762f028b3cdcbae619c45a90a4aecb1d2e7f91259d5858253bc",
+    "url": "https://www.legislation.gov.uk/uksi/2023/105/rule/1/made/data.xml"
+  },
+  "companies.xml": {
+    "file": "companies.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:54:11+00:00",
+    "sha256": "5b637f1fa12afc79c84bb444855dff8fc17ffa10232ac79de36787dba70f8eb4",
+    "url": "https://www.legislation.gov.uk/ukpga/2015/15/schedule/4/paragraph/37/enacted/data.xml"
+  },
+  "renumber.xml": {
+    "file": "renumber.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:53:38+00:00",
+    "sha256": "4d5cf02b7d721806139c3d7f1d7b149e0a4b72147a51d98f716f1770b3c7c1a3",
+    "url": "https://www.legislation.gov.uk/uksi/2023/105/rule/12/made/data.xml"
+  },
+  "scenic.xml": {
+    "file": "scenic.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:09:30+00:00",
+    "sha256": "72c99e9ea83a7c1c6917080e7cbb3f83b6b3fcb8011dad8f439408b578cf5528",
+    "url": "https://www.legislation.gov.uk/ssi/2010/460/article/3/made/data.xml"
+  },
+  "scotland.xml": {
+    "file": "scotland.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:53:44+00:00",
+    "sha256": "8ff26c6b534a7d80b72798d8c752e64051c1a27f82a9b20bc5a342c3c4e3c480",
+    "url": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/19/paragraph/311/enacted/data.xml"
+  },
+  "tax.xml": {
+    "file": "tax.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:54:06+00:00",
+    "sha256": "a7091155c118317322c9b8057f0321551ca4bade93c0c7aa0dacbba7400fdf30",
+    "url": "https://www.legislation.gov.uk/uksi/2013/1126/article/2/made/data.xml"
+  }
+}

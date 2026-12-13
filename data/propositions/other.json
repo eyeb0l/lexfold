@@ -1,0 +1,75 @@
+{
+  "annual/blocks/model": {
+    "Lexfold.Quotation.lower": "One mistake or two referrals are unavoidable for each pair that looks identical to the rule but needs opposite answers. The same lower bound holds across the panel.",
+    "Lexfold.Quotation.attain": "If different pairs and single entries have distinct inputs, a lookup rule can trade one mistake for two referrals at every step, right down to zero mistakes.",
+    "Lexfold.Quotation.needed": "With the stated inputs and an inside or outside reading, extra evidence lets a rule classify every mark correctly exactly when it lets the rule tell whether the source and target blocks match.",
+    "Lexfold.Quotation.keep_block": "Giving the rule the source block number as well as the original inputs is enough to recover every classification.",
+    "Lexfold.Quotation.counts": "The selected panel contains 140 marks. The scope reading places 136 inside the quotation. The recorded link agrees with the reading for 81 of the 140.",
+    "Lexfold.Quotation.numbers": "With only the shared fields, a rule deciding all 140 marks must make at least 37 mistakes. The bound is attainable, as is every exchange of one mistake for two referrals.",
+    "Lexfold.Quotation.with_words": "Even with the marked passage and position added, a rule deciding the whole panel must make at least 31 mistakes. It can reach that bound or avoid all mistakes by referring 62 marks."
+  },
+  "annual/certificate": {
+    "Lexfold.Certificate.Forest.nested_iff": "In a properly nested document, one element strictly contains another exactly when it opens earlier and closes later.",
+    "Lexfold.Certificate.Forest.adjacent_iff": "Two elements in a properly nested document are consecutive siblings with nothing counted between them exactly when the second opens one tick after the first closes.",
+    "Lexfold.Annual.annual": "The supplied rows pass the checks across 67 editions. Of these, 44 have links. Of 19,542 links, 6,364 are in schedules and 8,660 in quotations. The targets split in 11 of 4,550 neighbouring pairs and fail to enclose the link in 40 of 659 self-references. The corresponding counts in quotations are 4 of 2,247 and 1 of 1."
+  },
+  "employment": {
+    "Lexfold.Corrections.pairSeparates": "Together, the answers in the two printed examples distinguish low, medium and high involvement.",
+    "Lexfold.Corrections.inRange": "The code always fits the chosen limit of three, seven or eight values, depending on which corrections the editor allows.",
+    "Lexfold.Corrections.allCodes": "Every code in the chosen range can occur. Decoding it and encoding the resulting answers returns the same code.",
+    "Lexfold.Corrections.preserves": "Reconstructing the answers from the code preserves the involvement band after every permitted correction, including no change.",
+    "Lexfold.Corrections.unique": "Two records have the same code whenever they yield the same band after every permitted correction.",
+    "Lexfold.Corrections.sufficient": "Three values with no corrections, seven with at most one and eight with both suffice to replay any table that uses the resulting band.",
+    "Lexfold.Corrections.necessary": "A table that distinguishes the three bands needs at least three, seven or eight stored values respectively to replay every allowed correction.",
+    "Lexfold.Corrections.twoRows": "Even for the two printed rows alone, any record capable of replaying the answers needs those same minima of three, seven and eight values."
+  },
+  "fieldwork": {
+    "Lexfold.Pilot.one": "Each reader contributes either zero or one material error to the count. A recorded error fixes the answer at one. If none is recorded, missing work permits either answer and complete work fixes it at zero.",
+    "Lexfold.Pilot.counts": "Every whole number from the confirmed error count to that count plus the unresolved readers is possible, and no other total is.",
+    "Lexfold.Pilot.sharp": "Putting all uncertain errors on one side at a time gives the two extreme differences in error rates, expressed over a common denominator. Both extremes are attainable.",
+    "Lexfold.Pilot.unavailable": "The comparison returns no interval exactly when at least one group has no readers.",
+    "Lexfold.Pilot.unretained": "Adding readers whose work was entirely unavailable leaves the confirmed count unchanged and adds one unresolved case for each such reader."
+  },
+  "longitudinal": {
+    "Lexfold.Overlap.necessary": "Every table consistent with the two sets of totals puts the number of requests both in time and in the selected outcome group between the stated bounds.",
+    "Lexfold.Overlap.attainable": "If selected and pending requests fit within the total, we can construct a table for every whole number between the bounds.",
+    "Lexfold.Overlap.exact_range": "Provided the selected and pending counts fit, a proposed overlap is possible exactly when it falls within the bounds, including their endpoints.",
+    "Lexfold.Overlap.nonempty": "The range is non-empty if the selected and pending counts fit and, when the stricter rule is used, all pending requests could fit among extensions and late cases.",
+    "Lexfold.Overlap.pending_in_time": "At least the excess of pending requests over late requests must be recorded in time, including extensions.",
+    "Lexfold.Overlap.split": "For either rule, keeping the returns separate before adding the bounds can only narrow the range or leave it unchanged.",
+    "Lexfold.Overlap.stricter": "Requiring all requests marked as meeting the deadline to have finished processing can raise the lower bound but cannot reduce it.",
+    "Lexfold.Overlap.not_identified": "Take four requests, two meeting the deadline, one extended and one late. With two selected and one pending, even the stricter rule permits either one or two selected requests in time."
+  },
+  "territories": {
+    "Lexfold.correspondence": "Reading the territorial labels in one pass gives the same result as collecting every matching entry first and then counting the matches.",
+    "Lexfold.only": "The lookup returns one identifier exactly when the list of matching entries contains just that identifier once.",
+    "Lexfold.missing": "The lookup reports no match exactly when the list of candidates is empty.",
+    "Lexfold.conflict": "The lookup reports a conflict exactly when at least two entries match.",
+    "Lexfold.stillConflict": "Once two entries match, appending further entries cannot restore a unique answer.",
+    "Lexfold.duplicate": "Two entries that both include the country are enough to create a conflict, even if their identifiers are identical."
+  },
+  "validation/rules": {
+    "Lexfold.Review.matchesOriginal": "Applying the inclusive cash and percentage tests to the excess and deductions gives the same answer as the original model for every pair of inputs.",
+    "Lexfold.Review.difference": "Making both tests strict changes the answer exactly when the excess is £1,000 and deductions are at most 80%, or deductions are exactly 80% and the excess is at least £1,000.",
+    "Lexfold.Review.bothEqualities": "Only a £5,000 assessment with £4,000 deducted passes the original tests and fails each of the two stricter tests taken separately.",
+    "Lexfold.Review.answers": "£1,000 assessed with nothing deducted tests whether equality counts for cash. £10,000 with £8,000 deducted tests equality at 80%. £2,000 with £1,500 deducted passes exactly when the cash test uses the gross assessment.",
+    "Lexfold.Review.distinct": "The three answers agree across two readings exactly when both readings make the same three choices. This distinguishes all eight readings.",
+    "Lexfold.Review.cannotUseTwo": "No pair of yes or no answers can distinguish all eight readings, however the two questions are chosen."
+  },
+  "verification/sameday/interval": {
+    "Lexfold.Departure.neither": "Using departure from the country for the earlier test and departure from prison for the later one gives two negative answers exactly when the person leaves prison before the cut-off and leaves the country on or after it.",
+    "Lexfold.Departure.never_both": "Provided departure from prison comes first or on the same day, using the country date for the earlier test and the prison date for the later test can never give two positive answers.",
+    "Lexfold.Departure.comparisons": "With dates in order, two different ways of assigning the dates give identical answers exactly when the two departures fall on the same side of the cut-off.",
+    "Lexfold.Departure.distinguishing": "A set of ordered examples distinguishes all four ways to assign the dates exactly when at least one example straddles the cut-off.",
+    "Lexfold.Departure.later_alone": "For any cut-off there are different ways of assigning the dates that always agree on the later test. Its answer alone cannot identify the pair of rules.",
+    "Lexfold.Departure.exit_unknown": "Given a positive prison departure date and a maximum delay, both sides of the cut-off remain possible for the country date exactly when the prison date is earlier and the latest possible exit is on or after it.",
+    "Lexfold.Departure.prison_unknown": "Given the country departure date and a maximum delay, both sides remain possible for the prison date exactly when the permitted range of positive prison dates straddles the cut-off.",
+    "Lexfold.Departure.inclusive": "Before applying any cap, counting from the first day back through the proposed release day inclusive gives exactly the number of days left at departure.",
+    "Lexfold.Departure.coincide": "The uncapped release day from counting the balance is the same as the day obtained by adding the intervening whole days to scheduled release.",
+    "Lexfold.Departure.difference": "The capped release is never later than the delayed release. The gap is the part of the delay that exceeds the original interval from release to expiry.",
+    "Lexfold.Departure.same_release": "The release dates agree exactly when the whole days away fit between scheduled release and original expiry.",
+    "Lexfold.Departure.same_pair": "Both release and expiry agree under the two rules exactly when the person returns the day after departure.",
+    "Lexfold.Departure.hidden": "For every positive departure date there is a possible calendar in which the two calculations agree on release and disagree on expiry.",
+    "Lexfold.Departure.visible": "For any positive departure date and any positive whole number of days, a calendar exists in which the delayed release is later than the capped release by exactly that many days."
+  }
+}

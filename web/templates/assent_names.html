@@ -1,0 +1,30 @@
+<figure id="uncover" class="assent">
+  <figcaption>What can you tell from one more name?</figcaption>
+  <p>Of the four writers, one prefers enforcement, two prefer a remedy and one leaves it open. A majority needs four judges. Each name you uncover adds one to Lord Briggs’s side.</p>
+  <fieldset hidden>
+    <legend>Reveal who joined Lord Briggs</legend>
+    {% for judge in data.joiners %}
+    <label><input type="checkbox" name="judge" value="{{ judge }}">{{ judge }}</label>
+    {% endfor %}
+  </fieldset>
+  <div class="joins-tally" aria-hidden="true">
+    {% for step in range(4) %}
+    <span class="known{% if step %} absent{% endif %}"{% if step %} data-judge="{{ data.joiners[step-1] }}"{% endif %}>
+      <i></i>{{ (data.joiners[step-1] if step else 'Lord Briggs').split()[-1] }}
+    </span>
+    {% endfor %}
+    <span><i></i>Leggatt</span><span><i></i>Burrows</span><span><i></i>Rose</span>
+  </div>
+  <p class="join-facts" data-known>1 for enforcement · 2 for a remedy · 1 open · 3 unknown</p>
+  <p class="join-summary" role="status" aria-atomic="true">With all three agreements hidden, either side could still win. There are 27 possible assignments.</p>
+  <table class="join-options">
+    <caption>How many ways could the votes fall?</caption>
+    <thead><tr><th scope="col">Revealed</th><th scope="col">Enforcement</th><th scope="col">Remedy</th><th scope="col">Neither wins</th></tr></thead>
+    <tbody>
+    {% for step, counts in data.counts.items() %}
+      <tr data-step="{{ step }}"><th scope="row">{{ step }} of 3</th><td>{{ counts.enforcement }}</td><td>{{ counts.remedy }}</td><td>{{ counts.neither }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p class="join-key">Read across each row to count the possibilities. The last row shows the <a href="{{ data.pdf }}#page={{ data.pages.bylines['Lord Briggs'] }}">actual agreements</a>.</p>
+</figure>

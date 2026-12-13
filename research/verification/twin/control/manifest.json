@@ -1,0 +1,41 @@
+{
+  "absent.xml": {
+    "failure": "HTTP 404",
+    "http": 404,
+    "observed": "2026-12-13T09:46:10+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/c/2025-01-01/data.xml"
+  },
+  "later-part.xml": {
+    "file": "later-part.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:46:26+00:00",
+    "sha256": "d3ef14cef3e87015d1eb438a97a27d1f09dafd5b3895e1ce25a60975fbe0974e",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/b/2026-12-01/data.xml"
+  },
+  "narrow.html": {
+    "failure": "HTTP 303",
+    "http": 303,
+    "observed": "2026-12-13T09:46:04+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/b/2025-01-01"
+  },
+  "other.xml": {
+    "file": "other.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:46:20+00:00",
+    "sha256": "2bf1345cc877b32c88d3f3b5a14b898d8b4fddedb693eb12e7ace85db0b2a740",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/a/2025-01-01/data.xml"
+  },
+  "parent.html": {
+    "failure": "HTTP 303",
+    "http": 303,
+    "observed": "2026-12-13T09:46:15+00:00",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/2025-01-01"
+  },
+  "parent.xml": {
+    "file": "parent.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T09:45:59+00:00",
+    "sha256": "a833ed7c823558b2c1f0ec5ebf8db2acfe4e6c261578a3e6acd88371f39626c6",
+    "url": "https://www.legislation.gov.uk/ukpga/1971/77/section/25/2A/2025-01-01/data.xml"
+  }
+}

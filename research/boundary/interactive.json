@@ -1,0 +1,125 @@
+{
+  "periods": [
+    {
+      "label": "First year",
+      "years": 1
+    },
+    {
+      "label": "Middle nine years",
+      "years": 9
+    },
+    {
+      "label": "Final year",
+      "years": 1
+    }
+  ],
+  "choices": {
+    "Y": "Yes throughout",
+    "N": "No throughout",
+    "?": "Unknown"
+  },
+  "outcomes": {
+    "neither": "Neither reading",
+    "split": "B only",
+    "both": "Both A and B"
+  },
+  "initial": "Y?Y",
+  "rows": {
+    "YYY": [
+      "both"
+    ],
+    "YYN": [
+      "split"
+    ],
+    "YY?": [
+      "split",
+      "both"
+    ],
+    "YNY": [
+      "neither"
+    ],
+    "YNN": [
+      "neither"
+    ],
+    "YN?": [
+      "neither"
+    ],
+    "Y?Y": [
+      "neither",
+      "both"
+    ],
+    "Y?N": [
+      "neither",
+      "split"
+    ],
+    "Y??": [
+      "neither",
+      "split",
+      "both"
+    ],
+    "NYY": [
+      "both"
+    ],
+    "NYN": [
+      "neither"
+    ],
+    "NY?": [
+      "neither",
+      "both"
+    ],
+    "NNY": [
+      "neither"
+    ],
+    "NNN": [
+      "neither"
+    ],
+    "NN?": [
+      "neither"
+    ],
+    "N?Y": [
+      "neither",
+      "both"
+    ],
+    "N?N": [
+      "neither"
+    ],
+    "N??": [
+      "neither",
+      "both"
+    ],
+    "?YY": [
+      "both"
+    ],
+    "?YN": [
+      "neither",
+      "split"
+    ],
+    "?Y?": [
+      "neither",
+      "split",
+      "both"
+    ],
+    "?NY": [
+      "neither"
+    ],
+    "?NN": [
+      "neither"
+    ],
+    "?N?": [
+      "neither"
+    ],
+    "??Y": [
+      "neither",
+      "both"
+    ],
+    "??N": [
+      "neither",
+      "split"
+    ],
+    "???": [
+      "neither",
+      "split",
+      "both"
+    ]
+  }
+}

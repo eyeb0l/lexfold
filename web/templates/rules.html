@@ -1,0 +1,92 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, contents %}
+{% block main %}
+{{ intro(title, 'Try a worked example, then change one figure. These exercises isolate the arithmetic after the legal facts have been settled.', [('report','Research'), ('formal',chapter.title)]) }}
+<div class="reading-grid">
+  {{ contents([('tax','Payments on account'), ('repair','A failed repair'), ('proofs','What was checked')], [('formal.html','Read the study'),('downloads/formal.json','Get the results')], 'Two rules') }}
+  <div class="workbook">
+    {% for study in results.studies %}
+    {% set tax = study.id == 'tax' %}
+    <section id="{{ study.id }}" class="tool-section">
+      <h2>{{ study.title }}</h2>
+      <p>{{ study.limits }}</p>
+      <form class="experiment" data-rule="{{ study.id }}" hidden novalidate>
+        <label>Worked example
+          <select name="example">
+            {% for sample in study.examples %}<option value="{{ loop.index0 }}" data-inputs="{{ sample.inputs|tojson|forceescape }}" data-reason="{{ sample.reason }}">{{ sample.label }}</option>{% endfor %}
+            <option value="custom">Your own figures</option>
+          </select>
+        </label>
+        <div class="inputs">
+          {% if tax %}
+          <label>Tax assessed (£)<input inputmode="decimal" name="assessed" autocomplete="off"></label>
+          <label>Deducted at source (£)<input inputmode="decimal" name="deducted" autocomplete="off"></label>
+          {% else %}
+          <label>Original period (days)<input inputmode="numeric" name="limit" autocomplete="off"></label>
+          <label>Day of request<input inputmode="numeric" name="request" autocomplete="off"></label>
+          <label>Day of receipt<input inputmode="numeric" name="receipt" autocomplete="off" aria-describedby="waiting"></label>
+          {% endif %}
+        </div>
+        {% if not tax %}<p class="small" id="waiting">Leave the day of receipt blank if the goods have yet to arrive.</p>{% endif %}
+        <div role="status" aria-live="polite" aria-atomic="true" class="answer">
+          <h3 data-result></h3><p data-reason></p>
+          <dl class="workings"></dl>
+        </div>
+        {% if tax %}
+        <details class="rivals">
+          <summary>What if the wording is read differently?</summary>
+          <p>We hold both inputs fixed and compare four readings. A tick means only that this reading allows the calculation to continue.</p>
+          <dl></dl>
+          <a href="formal.html#the-instruction-and-the-formula">Inspect the workbook cells</a>
+        </details>
+        {% endif %}
+        <button type="reset" class="reset-link">Restore the first example</button>
+      </form>
+      <details class="example-list">
+        <summary>All {{ study.examples|length }} worked examples</summary>
+        <ol>
+        {% for case in study.examples %}
+          <li><strong>{{ case.label }}</strong>
+            {% if tax %}<p>Assessed £{{ '{:,.2f}'.format(case.inputs.assessed/100) }} · Deducted £{{ '{:,.2f}'.format(case.inputs.deducted/100) }}</p>
+            {% else %}<p>Period of {{ case.inputs.limit }} days · Request on day {{ case.inputs.request }} · {% if case.inputs.receipt == none %}No receipt{% else %}Receipt on day {{ case.inputs.receipt }}{% endif %}</p>{% endif %}
+            <p><b>{{ case.result }}.</b> {{ case.reason }}</p>
+          </li>
+        {% endfor %}
+        </ol>
+      </details>
+      <details>
+        <summary>Words behind the rule</summary>
+        <dl class="proof-list">{% for ref in study.sources %}
+          <dt><a href="{{ ref.url }}{% if 'www.legislation.gov.uk/' in ref.url %}#{{ ref.anchor }}{% endif %}">{{ ref.label }} {{ icon('leave', 15) }}</a></dt>
+          <dd>“{{ ref.excerpt }}”</dd>
+        {% endfor %}</dl>
+      </details>
+      <details>
+        <summary>{{ study.claims|length }} propositions checked in Lean</summary>
+        <p>{{ study.finding }}</p>
+        <ol class="proof-list">
+          {% for claim in study.claims %}
+          <li id="{{ claim.name|slug }}"><p>{{ claim.statement }}</p>
+          <code>{{ claim.lean }}</code><small>{{ claim.name }} · Claims.lean, line {{ claim.line }}</small></li>
+          {% endfor %}
+        </ol>
+      </details>
+      <details>
+        <summary>{{ study.mutations|length }} errors the proofs caught</summary>
+        <p>Each change below breaks a claim. The example shows a concrete difference in the answer. Money in the code is in pence.</p>
+        <dl class="proof-list">{% for m in study.mutations %}
+          <dt>{{ m.change }}</dt><dd><code>{{ m.witness }}</code><br>From <code>{{ m.before }}</code> to <code>{{ m.after }}</code>. Caught by <a href="#{{ m.caught_by|slug }}">{{ m.caught_by }}</a>.</dd>
+        {% endfor %}</dl>
+      </details>
+      <div class="subnav"><a href="{{ study.draft }}.html">Read draft {{ study.draft }} {{ icon('east',16) }}</a><a href="#{{ 'repair' if tax else 'tax' }}">{{ 'Try the repair period' if tax else 'Try the tax thresholds' }} {{ icon('east',16) }}</a></div>
+    </section>
+    {% endfor %}
+    <section id="proofs" class="tool-section">
+      <h2>What was checked</h2>
+      <p>Lean {{ results.lean }} checked {{ results.verification.claims }} claims about the written rules. A separate Python calculation agreed on {{ results.verification.comparisons|num }} examples. For each of {{ results.verification.mutations }} deliberate errors we checked that the altered definition compiled and the original claim failed. The worked examples above also exercise this page’s own calculation.</p>
+      <p>These checks leave important questions open. They cannot decide which deductions count, whether the goods conform or whether the drafting preserves legal effect beyond the cases modelled.</p>
+      <p>Inspect the <a href="downloads/Rules.lean">definitions</a>, <a href="downloads/Claims.lean">proofs</a> and <a href="downloads/Locks.lean">checks on the claims themselves</a>. The <a href="downloads.html">research materials</a> include the original comparisons, sources, tests and instructions.</p>
+    </section>
+  </div>
+</div>
+{% endblock %}

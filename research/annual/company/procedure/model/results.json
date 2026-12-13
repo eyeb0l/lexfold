@@ -1,0 +1,216 @@
+{
+  "calendar": {
+    "separation": {
+      "rows": [
+        "100",
+        "110",
+        "010"
+      ],
+      "signatures": [
+        "110",
+        "000",
+        "010",
+        "111",
+        "011"
+      ],
+      "subsets": 64,
+      "separating": 8,
+      "shortest": [
+        [
+          "100",
+          "110",
+          "010"
+        ]
+      ]
+    },
+    "examples": 6,
+    "truth_rows": 8,
+    "earlier": {
+      "grant-before": {
+        "pattern": "011",
+        "first": true,
+        "regime": "former",
+        "dateTest": false,
+        "survives": false
+      },
+      "grant-after": {
+        "pattern": "011",
+        "first": true,
+        "regime": "ordinary",
+        "dateTest": true,
+        "survives": true
+      },
+      "expiry-before": {
+        "pattern": "110",
+        "first": true,
+        "regime": "former",
+        "dateTest": true,
+        "survives": false
+      },
+      "expiry-transition": {
+        "pattern": "110",
+        "first": true,
+        "regime": "transition",
+        "dateTest": true,
+        "survives": true
+      },
+      "expiry-ordinary": {
+        "pattern": "110",
+        "first": true,
+        "regime": "ordinary",
+        "dateTest": false,
+        "survives": false
+      },
+      "replaced-before": {
+        "pattern": "110",
+        "first": true,
+        "regime": "former",
+        "dateTest": true,
+        "survives": true
+      },
+      "replaced-ordinary": {
+        "pattern": "110",
+        "first": true,
+        "regime": "ordinary",
+        "dateTest": false,
+        "survives": false
+      }
+    },
+    "earlier_upload": "2025-01-15",
+    "earlier_grant_repeats": 3,
+    "grid": {
+      "rows": 4014,
+      "patterns": {
+        "000": 864,
+        "001": 405,
+        "010": 432,
+        "011": 585,
+        "100": 702,
+        "110": 486,
+        "111": 540
+      },
+      "regimes": {
+        "former": 1338,
+        "ordinary": 892,
+        "transition": 1784
+      },
+      "grants_after_upload": 729
+    },
+    "trace_rows": 4038,
+    "trace_sha256": "35912e82bb1ef38f74f54fbb1a5f5d0585d21152cd8241c9bc6153858696cf9e"
+  },
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "id": "interval",
+        "line": 43,
+        "meaning": "On one interval already begun by upload, effect at filing implies effect at upload."
+      },
+      {
+        "id": "no_gap",
+        "line": 49,
+        "meaning": "Even without the grant assumption, effect at both endpoints rules out a gap at upload."
+      },
+      {
+        "id": "placement",
+        "line": 57,
+        "meaning": "Give the precise interval bounds for 100, 110 and 010 on expiry or supersession."
+      },
+      {
+        "id": "timing_date",
+        "line": 66,
+        "meaning": "The first check equals the earlier date limb under the transition without erasure."
+      },
+      {
+        "id": "timing_route",
+        "line": 74,
+        "meaning": "The earlier route also depends on suitability and surviving effect."
+      },
+      {
+        "id": "unchanged_dates",
+        "line": 83,
+        "meaning": "The same dates can leave a route open or fail it on accompaniment or completion."
+      },
+      {
+        "id": "forced_pairs",
+        "line": 93,
+        "meaning": "Three pairs each disagree on just one admissible observation."
+      },
+      {
+        "id": "sufficient",
+        "line": 103,
+        "meaning": "Any list containing all three contrasts separates all five checks."
+      },
+      {
+        "id": "necessary_and_sufficient",
+        "line": 116,
+        "meaning": "Under the interval implication every separating list contains all three."
+      },
+      {
+        "id": "unanimous",
+        "line": 130,
+        "meaning": "Agreement on one row occurs exactly at 000, 111 or 011."
+      },
+      {
+        "id": "ambiguous_pass",
+        "line": 143,
+        "meaning": "A single positive answer never identifies one of the five checks."
+      },
+      {
+        "id": "sixth_rule",
+        "line": 159,
+        "meaning": "Checking period end alone differs from the first rule only on 011 in this domain."
+      },
+      {
+        "id": "late_start",
+        "line": 167,
+        "meaning": "Allow a grant after upload and 001 can replace 110."
+      },
+      {
+        "id": "interrupted",
+        "line": 178,
+        "meaning": "Allow interrupted effect and 101 can replace 100."
+      },
+      {
+        "id": "dated_rows",
+        "line": 188,
+        "meaning": "The six dated examples realise the six admissible triples."
+      }
+    ],
+    "controls": [
+      "Drop the upload condition.",
+      "Add a premise to the minimality statement.",
+      "Allow one extra day of effect at expiry."
+    ],
+    "invalid_rows": 11,
+    "inputs": {
+      "../../timing/Timing.lean": "d73d5a49498d8da7c819beb1e7c73904b4ff7b00204bbbddafc12f603048fe70",
+      "Filing.lean": "2ba42b062f5ec7b2ca19ca50f85a7d3458afa1a7c7881599a2f97239157af3fd",
+      "Statements.lean": "0bf4bbe972f5cd73e4bf270a6677102be1e0c7b92cbeab36ec7cf400eaec8af8",
+      "Trace.lean": "bad7a5078b0f95dde2d152c6e5fd20ecb6669258942e25bb13c9b9be42c9b854",
+      "cases.json": "9f17bcc166fbd9de6b8ef693c07ebf19456d297cef54b8ef0c91b96b75f38c33",
+      "calendars.py": "860f8246540d77afb0dc7ebf2fb591ec4fd755c82c937bf27779311909c6a46a",
+      "verify.py": "fd5416767b3290cfe6ebd04b85b7176d272ff2b2fbdb547ecd870d26f5908e65",
+      "test_filing.py": "379beb4e3ba6892040e887066ad09c28e550681d57730feac88a746c5108ea12",
+      "../protocol.md": "83e9c57ebf4f03b68329257c92367d76c4e57d5b52aabe02f80be70911b69eae",
+      "../../timing/cases.json": "9c08eb81ba46f455ddd3a74401530f09537ba0e17d879b1b7860071636ca8c14",
+      "../../timing/calendar_check.py": "912e0df12e57fea787c4a03496957539d531119115d549aa788dae44d1eb47ef",
+      "../../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92"
+    }
+  }
+}

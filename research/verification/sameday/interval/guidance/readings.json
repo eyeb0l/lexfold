@@ -1,0 +1,491 @@
+{
+  "links": {
+    "launch-20220702155201.html": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1083184/psi-04-2013-early-removal-scheme-release-foreign-national-prisoners.pdf",
+    "launch-20220902033450.html": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1083184/psi-04-2013-early-removal-scheme-release-foreign-national-prisoners.pdf",
+    "launch-20230301232933.html": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1083184/psi-04-2013-early-removal-scheme-release-foreign-national-prisoners.pdf",
+    "launch-20230912171528.html": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1083184/psi-04-2013-early-removal-scheme-release-foreign-national-prisoners.pdf",
+    "launch-20240320180009.html": "https://assets.publishing.service.gov.uk/media/65ddb5deb8da630011c86272/psi-4-2013-early-removal-scheme.pdf",
+    "launch-20241015180446.html": "https://assets.publishing.service.gov.uk/media/65ddb5deb8da630011c86272/psi-4-2013-early-removal-scheme.pdf",
+    "launch-20250408160359.html": "https://assets.publishing.service.gov.uk/media/65ddb5deb8da630011c86272/psi-4-2013-early-removal-scheme.pdf",
+    "launch-20251103162840.html": "https://assets.publishing.service.gov.uk/media/68d1479b275fc9339a248b17/psi-04-2013-Early-Removal-Scheme.pdf",
+    "launch-20260506215844.html": "https://assets.publishing.service.gov.uk/media/69c6b3c543217762153609fa/psi_04-2013_Revised_March_2026_Early_Removal_Scheme_clean_version_-_FINAL.pdf"
+  },
+  "editions": {
+    "2022": {
+      "pages": 43,
+      "matched": {
+        "22": {
+          "printed": 20,
+          "header": "15/06/2022",
+          "characters": 2592,
+          "page_sha256": "4d0aee46125299fdd9ccc61bdfec8dafbc1a523fb1b7c3c5b5331a649f8fe84f",
+          "body_sha256": "eac87a00a5790ed521fb39dba4ece65854d948d300e6cc16681f1dc258399b4b"
+        },
+        "24": {
+          "printed": 22,
+          "header": "15/06/2022",
+          "characters": 2507,
+          "page_sha256": "87ac047ea750cb43f60e79ca57b34e53b82a5a8f4e9bbf23dda142552de1994c",
+          "body_sha256": "a0d421b79c91b5382cc4b381e0d510c6c42f1a79a1382fe1f2047f99fe2eccec"
+        },
+        "25": {
+          "printed": 23,
+          "header": "15/06/2022",
+          "characters": 2541,
+          "page_sha256": "b28d3b26db8ec4e93dba1987ff8d1e2e7cb17f9204c1697c844b46e2d9c27764",
+          "body_sha256": "c2d31cb2995de1681810be3da1f641949b82bfd7b84e72eb77cb66b6ed7f824d"
+        },
+        "26": {
+          "printed": 24,
+          "header": "15/06/2022",
+          "characters": 2379,
+          "page_sha256": "f7948bb478b524180fc60e24b2ebdd8bff6f45cd759afc8b80997d66a26a2f20",
+          "body_sha256": "b860405064fdd4ea568f13000fbbe5cb1256fa528f9d8c1bc177d94c939dc56d"
+        },
+        "42": {
+          "printed": 38,
+          "header": "15/06/2022",
+          "characters": 2736,
+          "page_sha256": "148dee5ed87f41c7aa0352cde5fcc72df49b8d79ea8fd365113f0d04275b52b8",
+          "body_sha256": "63b70dbe8477918a5b8f151ca057500b5bd0fd08eb9281cfa5220a37736d86cf"
+        }
+      },
+      "markers": {
+        "22": [
+          "overnight_before_flight",
+          "removal_centre"
+        ],
+        "24": [
+          "opening_earlier_UK",
+          "opening_later_UK",
+          "later_heading_prison",
+          "later_body_UK",
+          "earlier_heading_prison",
+          "earlier_body_prison"
+        ],
+        "25": [
+          "earlier_prison"
+        ],
+        "42": [
+          "earlier_prison",
+          "later_prison"
+        ]
+      },
+      "examples": {
+        "earlier-467": {
+          "removal_event": "prison",
+          "removal": "2023-11-23",
+          "custody": "2025-03-05",
+          "reception": "2025-03-07",
+          "days": 467,
+          "first": "2023-11-24",
+          "last": "2025-03-04"
+        },
+        "earlier-1": {
+          "removal_event": "UK",
+          "sentence": "2008-04-22",
+          "removal": "2009-03-13",
+          "crd": "2009-10-21",
+          "expiry": "2011-04-21",
+          "custody": "2009-09-25",
+          "days": 222,
+          "release": "2010-05-04"
+        },
+        "earlier-2": {
+          "removal_event": "UK",
+          "sentence": "2006-01-27",
+          "removal": "2009-11-30",
+          "crd": "2010-07-28",
+          "expiry": "2015-01-26",
+          "custody": "2010-02-16",
+          "separate": "2010-03-01",
+          "days": 240,
+          "release": "2010-10-13"
+        },
+        "earlier-3": {
+          "removal_event": "UK",
+          "sentence": "2008-07-16",
+          "removal": "2009-05-08",
+          "crd": "2010-01-14",
+          "expiry": "2011-07-15",
+          "custody": "2011-01-07",
+          "days": 251,
+          "candidate": "2011-09-14",
+          "release": "2011-07-15"
+        },
+        "earlier-4": {
+          "removal_event": "unspecified",
+          "sentence": "2013-01-10",
+          "earliest": "2016-04-15",
+          "crd": "2017-01-09",
+          "removal": "2016-05-16",
+          "custody": "2017-02-26",
+          "expiry": "2024-01-08",
+          "days": 238,
+          "release": "2017-10-21"
+        }
+      }
+    },
+    "2024": {
+      "pages": 45,
+      "matched": {
+        "24": {
+          "printed": 22,
+          "header": "27/02/2024",
+          "characters": 2589,
+          "page_sha256": "a46b28c806a1e70b1e3905a594999750c13320a85461d21b56ff50ba9c1999d9",
+          "body_sha256": "eac87a00a5790ed521fb39dba4ece65854d948d300e6cc16681f1dc258399b4b"
+        },
+        "26": {
+          "printed": 24,
+          "header": "27/02/2024",
+          "characters": 2504,
+          "page_sha256": "e92ccba5aca2c2bd41ef1e9bc85bcf39063a68aa9963d521886900b8f64f567b",
+          "body_sha256": "a0d421b79c91b5382cc4b381e0d510c6c42f1a79a1382fe1f2047f99fe2eccec"
+        },
+        "27": {
+          "printed": 25,
+          "header": "27/02/2024",
+          "characters": 2538,
+          "page_sha256": "b9f549b7ad124ef6bf679d689c256de68479aef8789448ec8a7d1dd73ee489c4",
+          "body_sha256": "c2d31cb2995de1681810be3da1f641949b82bfd7b84e72eb77cb66b6ed7f824d"
+        },
+        "28": {
+          "printed": 26,
+          "header": "27/02/2024",
+          "characters": 2376,
+          "page_sha256": "5459c9aeaa7564c65cac8966dcb0c49cc7dc995f01b0fcb80124ea744423b781",
+          "body_sha256": "b860405064fdd4ea568f13000fbbe5cb1256fa528f9d8c1bc177d94c939dc56d"
+        },
+        "44": {
+          "printed": 38,
+          "header": "tbc",
+          "characters": 2729,
+          "page_sha256": "61b85044ecb868f6cb4b7fc50f2b94614cbe510ab2204a0317d3321d31bf1b05",
+          "body_sha256": "f0d3060ed76f2d303bdca2431f860b105ed5fdbf39281030b3b92cccb05cce03"
+        }
+      },
+      "markers": {
+        "24": [
+          "overnight_before_flight",
+          "removal_centre"
+        ],
+        "26": [
+          "opening_earlier_UK",
+          "opening_later_UK",
+          "later_heading_prison",
+          "later_body_UK",
+          "earlier_heading_prison",
+          "earlier_body_prison"
+        ],
+        "27": [
+          "earlier_prison"
+        ],
+        "44": [
+          "earlier_prison",
+          "later_prison"
+        ]
+      },
+      "examples": {
+        "earlier-467": {
+          "removal_event": "prison",
+          "removal": "2023-11-23",
+          "custody": "2025-03-05",
+          "reception": "2025-03-07",
+          "days": 467,
+          "first": "2023-11-24",
+          "last": "2025-03-04"
+        },
+        "earlier-1": {
+          "removal_event": "UK",
+          "sentence": "2008-04-22",
+          "removal": "2009-03-13",
+          "crd": "2009-10-21",
+          "expiry": "2011-04-21",
+          "custody": "2009-09-25",
+          "days": 222,
+          "release": "2010-05-04"
+        },
+        "earlier-2": {
+          "removal_event": "UK",
+          "sentence": "2006-01-27",
+          "removal": "2009-11-30",
+          "crd": "2010-07-28",
+          "expiry": "2015-01-26",
+          "custody": "2010-02-16",
+          "separate": "2010-03-01",
+          "days": 240,
+          "release": "2010-10-13"
+        },
+        "earlier-3": {
+          "removal_event": "UK",
+          "sentence": "2008-07-16",
+          "removal": "2009-05-08",
+          "crd": "2010-01-14",
+          "expiry": "2011-07-15",
+          "custody": "2011-01-07",
+          "days": 251,
+          "candidate": "2011-09-14",
+          "release": "2011-07-15"
+        },
+        "earlier-4": {
+          "removal_event": "unspecified",
+          "sentence": "2013-01-10",
+          "earliest": "2016-04-15",
+          "crd": "2017-01-09",
+          "removal": "2016-05-16",
+          "custody": "2017-02-26",
+          "expiry": "2024-01-08",
+          "days": 238,
+          "release": "2017-10-21"
+        }
+      }
+    },
+    "2025": {
+      "pages": 42,
+      "matched": {
+        "21": {
+          "printed": 19,
+          "header": "23/09/2025",
+          "characters": 2592,
+          "page_sha256": "2ac151708ef0442eb6ca17bc49e823f90109182540144f0d9af91fbd6271c718",
+          "body_sha256": "dbfbe86ef3104ed98493c08ede0c9121a78c06817569c9e0a07808caf4aac522"
+        },
+        "23": {
+          "printed": 21,
+          "header": "23/09/2025",
+          "characters": 2507,
+          "page_sha256": "145a67744b667c3b3d47d280a5f44b9cdc7666a74fb811cc23b0bf3ca756d87e",
+          "body_sha256": "a0d421b79c91b5382cc4b381e0d510c6c42f1a79a1382fe1f2047f99fe2eccec"
+        },
+        "24": {
+          "printed": 22,
+          "header": "23/09/2025",
+          "characters": 2541,
+          "page_sha256": "e8aabbacbbd82c8f066eab72b98932770e0b13761b43aee0e70351c576c2d643",
+          "body_sha256": "c2d31cb2995de1681810be3da1f641949b82bfd7b84e72eb77cb66b6ed7f824d"
+        },
+        "25": {
+          "printed": 23,
+          "header": "23/09/2025",
+          "characters": 2379,
+          "page_sha256": "cdb17b56a61c5cdc6b05f067b760b3156be0caa0815d24b3701d477dcb0cfa20",
+          "body_sha256": "b860405064fdd4ea568f13000fbbe5cb1256fa528f9d8c1bc177d94c939dc56d"
+        },
+        "41": {
+          "printed": 38,
+          "header": null,
+          "characters": 2807,
+          "page_sha256": "bd55851d296d5281690c3ec99c3a3a6b176a64376414a215616314751df5489b",
+          "body_sha256": "6a1e1423159235a907d4ba8498b8f83951331b8dda310db688c68024b4c913d5"
+        }
+      },
+      "markers": {
+        "21": [
+          "overnight_before_flight",
+          "removal_centre"
+        ],
+        "23": [
+          "opening_earlier_UK",
+          "opening_later_UK",
+          "later_heading_prison",
+          "later_body_UK",
+          "earlier_heading_prison",
+          "earlier_body_prison"
+        ],
+        "24": [
+          "earlier_prison"
+        ],
+        "41": [
+          "earlier_prison",
+          "later_prison"
+        ]
+      },
+      "examples": {
+        "earlier-467": {
+          "removal_event": "prison",
+          "removal": "2023-11-23",
+          "custody": "2025-03-05",
+          "reception": "2025-03-07",
+          "days": 467,
+          "first": "2023-11-24",
+          "last": "2025-03-04"
+        },
+        "earlier-1": {
+          "removal_event": "UK",
+          "sentence": "2008-04-22",
+          "removal": "2009-03-13",
+          "crd": "2009-10-21",
+          "expiry": "2011-04-21",
+          "custody": "2009-09-25",
+          "days": 222,
+          "release": "2010-05-04"
+        },
+        "earlier-2": {
+          "removal_event": "UK",
+          "sentence": "2006-01-27",
+          "removal": "2009-11-30",
+          "crd": "2010-07-28",
+          "expiry": "2015-01-26",
+          "custody": "2010-02-16",
+          "separate": "2010-03-01",
+          "days": 240,
+          "release": "2010-10-13"
+        },
+        "earlier-3": {
+          "removal_event": "UK",
+          "sentence": "2008-07-16",
+          "removal": "2009-05-08",
+          "crd": "2010-01-14",
+          "expiry": "2011-07-15",
+          "custody": "2011-01-07",
+          "days": 251,
+          "candidate": "2011-09-14",
+          "release": "2011-07-15"
+        },
+        "earlier-4": {
+          "removal_event": "unspecified",
+          "sentence": "2013-01-10",
+          "earliest": "2016-04-15",
+          "crd": "2017-01-09",
+          "removal": "2016-05-16",
+          "custody": "2017-02-26",
+          "expiry": "2024-01-08",
+          "days": 238,
+          "release": "2017-10-21"
+        }
+      }
+    },
+    "2026": {
+      "pages": 42,
+      "matched": {
+        "13": {
+          "printed": 13,
+          "header": "27/03/2026",
+          "characters": 2257,
+          "page_sha256": "66f5bc419e58de2bc9d16bec33c16a639f1426dea289231fd0b17b6a60c96887",
+          "body_sha256": "862ae28ae9152d3156a9e1e26942b28a59f51a525e585b8ac13d5dcb09f81082"
+        },
+        "21": {
+          "printed": 21,
+          "header": "27/03/2026",
+          "characters": 2298,
+          "page_sha256": "5dd1720a4b04b5b9a73db93c374c2100ed11689027fa92e3ac14b69b87af2105",
+          "body_sha256": "e964981c3cdd822189a31665f2c51584fdf112d88d34ff453fb111bad7000dd2"
+        },
+        "23": {
+          "printed": 23,
+          "header": "27/03/2026",
+          "characters": 2325,
+          "page_sha256": "94ca5775d45044153dacb96ca1be76daa674937664053662355b2dc19b1931d1",
+          "body_sha256": "c1e5859edec09c0c883668afc76e18d0cf67bdf286f89f0ff74d56d0ff084a5e"
+        },
+        "24": {
+          "printed": 24,
+          "header": "27/03/2026",
+          "characters": 1995,
+          "page_sha256": "f95df3e13c36bd41f5e5fa1b7e1fd7de56e481fe72847d06a84570973dccb92d",
+          "body_sha256": "642843fdce3d54f69c743198adf373c18684699ce283f8b83e37e7612a1860aa"
+        },
+        "25": {
+          "printed": 25,
+          "header": "27/03/2026",
+          "characters": 2003,
+          "page_sha256": "ce4b2977f014d07675ec53ed6e4c7dc6ff33b6a2bcb31b496a530316909f683b",
+          "body_sha256": "7c471c0ce0d70554075b46508ada374d8d9613673d44b2ba813ca3c70fddaeab"
+        },
+        "27": {
+          "printed": 27,
+          "header": "27/03/2026",
+          "characters": 2383,
+          "page_sha256": "380b9551e850d064d8dfb475d224c85d67ad637315cc1f9379180d1c5380a05e",
+          "body_sha256": "def95f7a4ded225a704179af18931f29eb256bf6e0ae0d2e4f744d396e76a8e6"
+        }
+      },
+      "markers": {
+        "13": [
+          "transfer",
+          "qualification",
+          "hours"
+        ],
+        "21": [
+          "morning",
+          "centre"
+        ],
+        "23": [
+          "later_prison",
+          "earlier_prison",
+          "exception"
+        ],
+        "24": [
+          "postponed",
+          "start"
+        ],
+        "25": [
+          "earlier_balance",
+          "day_after",
+          "first_day",
+          "cap"
+        ],
+        "27": [
+          "centre",
+          "failed_removal",
+          "exception"
+        ]
+      },
+      "examples": {
+        "2026-6": {
+          "removal_event": "prison",
+          "sentence": "2019-03-19",
+          "crd": "2023-07-20",
+          "expiry": "2028-01-19",
+          "earliest": "2022-07-20",
+          "removal": "2022-08-12",
+          "custody": "2024-04-15",
+          "first": "2022-08-13",
+          "last": "2024-04-14",
+          "days": 611,
+          "release": "2025-03-22",
+          "new_expiry": "2029-09-21"
+        },
+        "2026-7": {
+          "removal_event": "prison",
+          "sentence": "2021-03-25",
+          "crd": "2022-03-14",
+          "expiry": "2023-04-29",
+          "earliest": "2021-08-22",
+          "removal": "2021-08-24",
+          "custody": "2022-04-15",
+          "first": "2021-08-25",
+          "last": "2022-03-14",
+          "days": 202,
+          "release": "2022-11-02",
+          "new_expiry": "2023-04-29"
+        },
+        "2026-8": {
+          "removal_event": "prison",
+          "sentence": "2017-08-02",
+          "crd": "2022-04-16",
+          "expiry": "2027-04-16",
+          "earliest": "2021-07-21",
+          "removal": "2021-07-30",
+          "custody": "2023-03-10",
+          "released": "2023-03-12",
+          "rearrested": "2023-09-15",
+          "first": "2021-07-31",
+          "malformed": "16/04/20222",
+          "days": 260,
+          "initial_release": "2023-11-24",
+          "initial_expiry": "2027-04-16",
+          "extra_first": "2023-03-13",
+          "extra_last": "2023-09-14",
+          "extra_days": 186,
+          "release": "2024-05-28",
+          "new_expiry": "2027-10-19"
+        }
+      }
+    }
+  },
+  "receipts_sha256": "8be1fd18c28431ab2f2aa01f7a50ad41c58ef3a9035a66572750a4f16119c829",
+  "examples_sha256": "b13bfc6ea8f8e73e90ced54c1145418458546f57976adab626d707462661d763"
+}

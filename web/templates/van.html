@@ -1,0 +1,49 @@
+{% from 'icons.html' import icon %}
+<figure class="van" id="try-the-four-notes" data-cases="{{ data.cases|join(' ') }}" data-observed="{{ data.observed }}">
+  <figcaption>Would your checks catch the exchange?</figcaption>
+  <p>Each line leads to a pair of addresses. The first number gives the provision of the 2003 Act and the second the instruction in the Finance Act 2017.</p>
+  <div class="van-choices" hidden>
+    <button type="button" data-show="{{ data.observed }}" aria-pressed="true">Links on the page</button>
+    <button type="button" data-show="{{ data.written }}" aria-pressed="false">Printed references</button>
+    <button type="button" data-next>Next arrangement {{ icon('east') }}</button>
+  </div>
+  <p class="van-instruction" id="van-prompt" hidden>Tick the notes you want to check against their printed references. Change the arrangement to see what those checks would miss.</p>
+  <div class="van-map" role="group" aria-label="Notes and pairs of destinations" aria-describedby="van-prompt">
+    {% for r in data.rows %}
+    <div class="van-start" style="grid-row:{{ loop.index }}">
+      <label>
+        <input hidden type="checkbox" value="{{ r.letter }}"{% if loop.first or loop.last %} checked{% endif %} aria-describedby="pair-{{ r.mark }}">
+        <span><strong>{{ r.mark }}</strong> ({{ r.letter }})<span>{{ r.title }}</span></span>
+      </label>
+      <span id="pair-{{ r.mark }}"><span class="sr">Both addresses point to ({{ data.observed[loop.index0] }}).</span> <small></small></span>
+    </div>
+    <div class="van-end" style="grid-row:{{ loop.index }}">
+      <span>114(2)({{ r.letter }})</span> <span>and 19({{ r.letter }})</span>
+    </div>
+    {% endfor %}
+    <svg class="van-strings" viewBox="0 0 100 400" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      {% for r in data.rows %}
+      {% set y = 50 + 100 * loop.index0 %}{% set end = 50 + 100 * r.to %}
+      <g{% if y != end %} class="different"{% endif %}>
+        <path d="M0 {{ y }} C45 {{ y }} 55 {{ end }} 100 {{ end }}"/>
+        <path d="M0 {{ y }} C45 {{ y }} 55 {{ end }} 100 {{ end }}"/>
+        <line x1="95" x2="95" y1="{{ end }}" y2="{{ end }}"/>
+      </g>
+      {% endfor %}
+    </svg>
+  </div>
+  <div class="van-report" hidden>
+    <div class="van-total" role="status" aria-atomic="true">
+      <strong></strong><span></span><span></span>
+    </div>
+    <div class="van-survive" aria-hidden="true">
+      {% for case in data.cases %}<i></i>{% endfor %}
+    </div>
+  </div>
+  <details>
+    <summary>Why keep the pairs together?</summary>
+    <p>Try relaxing the rule. Give each of the eight addresses any one of its four possible endings, allowing repeats. That makes {{ "{:,}".format(data.grid.assignments) }} arrangements.</p>
+    <p>In {{ data.grid.separate_inventories }}, each set of addresses uses each letter once. In {{ data.grid.row_agreement }}, the two addresses in every note agree. Only {{ data.grid.paired_inventory }} do both. Those are the arrangements in this exercise.</p>
+    <p>Of those 24, {{ data.grid.aligned_among_complete['0'] }} get every note wrong, {{ data.grid.aligned_among_complete['1'] }} get one right and {{ data.grid.aligned_among_complete['2'] }} get two right. Exactly three is impossible. <a href="downloads/matched-pairs.json">See the counts and the four observations</a>.</p>
+  </details>
+</figure>

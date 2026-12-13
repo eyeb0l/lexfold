@@ -1,0 +1,134 @@
+{
+  "comparison": {
+    "pence": {
+      "histories": 3920,
+      "groups": 17108,
+      "differing_bases": 3567,
+      "old_answer_possible": 6499
+    },
+    "scaled": {
+      "histories": 1331,
+      "groups": 4396,
+      "differing_bases": 776,
+      "old_answer_possible": 1023
+    },
+    "rows": 26381,
+    "requests_sha256": "e91f9a9559221bfb68404882079b0786b0a55bb6801a4d4b8a56762a4f3e6f8d",
+    "trace_sha256": "5b83d2c364be2617f4e62fed091daa5fc821f1e32274e1deb00e428e5094d763"
+  },
+  "proof": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": [
+      {
+        "id": "calculation",
+        "line": 38,
+        "meaning": "Recover both earlier calculations using the selected totals and the revised Step 2 sum."
+      },
+      {
+        "id": "sufficient",
+        "line": 45,
+        "meaning": "The old answer is fixed. Revised answers agree exactly on equal sums or a binding common cap."
+      },
+      {
+        "id": "european",
+        "line": 65,
+        "meaning": "Find all possible old European amounts in whole pennies."
+      },
+      {
+        "id": "allocation",
+        "line": 74,
+        "meaning": "Find all possible UK allocations before the optional restriction."
+      },
+      {
+        "id": "choices",
+        "line": 87,
+        "meaning": "Characterise all histories matching the selected observations."
+      },
+      {
+        "id": "sums",
+        "line": 111,
+        "meaning": "Every whole-penny sum in the calculated interval has a witness, and none outside does."
+      },
+      {
+        "id": "sharp",
+        "line": 144,
+        "meaning": "Both Step 4 endpoints are attained and bound all compatible results."
+      },
+      {
+        "id": "width",
+        "line": 161,
+        "meaning": "Give the exact difference between those endpoints."
+      },
+      {
+        "id": "identified",
+        "line": 169,
+        "meaning": "A result is unique exactly for a single sum or a cap binding at the least sum."
+      },
+      {
+        "id": "possible",
+        "line": 189,
+        "meaning": "Test an arbitrary candidate for both the range and the exact money scale."
+      },
+      {
+        "id": "old_answer",
+        "line": 212,
+        "meaning": "The original UK-only answer can occur under the revision exactly when within the bounds."
+      },
+      {
+        "id": "uncapped",
+        "line": 225,
+        "meaning": "With current UK known, strictly below the earlier cap the old European amount is fixed."
+      },
+      {
+        "id": "at_cap",
+        "line": 239,
+        "meaning": "With current UK known, simplify the width at the old cap when the cap is a whole penny."
+      },
+      {
+        "id": "split_uk",
+        "line": 253,
+        "meaning": "With old European known, compute both limits as current UK varies in each domain."
+      },
+      {
+        "id": "paired",
+        "line": 266,
+        "meaning": "Two pairs give the same selected inputs and different revised bases even in the narrower domain."
+      }
+    ],
+    "controls": [
+      "Treat E at the cap as conclusive.",
+      "Weaken the UK-only answer claim.",
+      "Swap the two extra inputs."
+    ],
+    "invalid_rows": 8,
+    "inputs": {
+      "../protocol.md": "81c3ab971162626d08becb3ac5949e926b3b59bdc5b5781ac4919659b88fca7c",
+      "../description.json.gz": "7127eed795f68a006a3bd0548d4c390d989fe884e53ccca8e91073c355cc1011",
+      "cases.json": "fb23a3c8a01996efee39669e2d8fdf08084b6c2134595de0c86b728d999170ef",
+      "compare.py": "c6abfd87cb1a52dca5207a7cdec2a9bc245d58f13b44b497350a4c888c8887ac",
+      "verify.py": "b6a99936601e930be517dd96bc25a9782934562ecf40c4dd26f2a44292e71583",
+      "test_inputs.py": "3182f5e5d0c3a4fb9043e86cb15a040f61b8e2f05bedfd894437c4250c14497f",
+      "../../model/arithmetic.py": "a46ec177b2b0f22c01b65a87971ef49751731b1c7b7c0264b48558e075fd0fba",
+      "../../model/results.json": "a44795d957d06257795e1406f0b9a560eab6cb344a902917b501d44e5c23118e",
+      "../../../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92",
+      "../../model/Switch.lean": "99bf6edfa422bcd453ce437dd951ade3279ee8fe9f2c5b4384ef1ee1aab15b95",
+      "Inputs.lean": "0a64217537d3133eabbe0d00bb209930e682bf50a894adfaadc9695c73d65dc5",
+      "Statements.lean": "1207c9f91cdad2e42fbcf9759885ca138e7111d847b56e67bcba78bd540a5d7b",
+      "Trace.lean": "4a641efa52599c498d6a1b1bb788140b7a36d1e3a3b87e98db45bd5601a8cbf2"
+    }
+  }
+}

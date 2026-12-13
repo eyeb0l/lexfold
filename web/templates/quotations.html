@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% macro pages(r, numbers) -%}
+  {% for page in numbers %}<a href="{{ r.pdf }}#page={{ page }}"><span class="sr">PDF page </span>{{ page }}</a>{% if not loop.last %}, {% endif %}{% endfor %}
+{%- endmacro %}
+{% block main %}
+{{ intro(title, 'When an Act quotes the words it is inserting, the numbering can start afresh. Does a link stay inside the right set of paragraphs?', [('report','Research'),('blocks',chapters.blocks.title)]) }}
+<div class="subnav">
+  <a href="blocks.html">Read the investigation {{ icon('east',15) }}</a>
+  <a href="pointers.html">Other checks on the Acts {{ icon('east',15) }}</a>
+  <a href="downloads/quotations.json" download>{{ icon('download',15) }} All 140 readings</a>
+  <a href="downloads/Quotation.lean" download>{{ icon('download',15) }} Proof in Lean</a>
+</div>
+<div class="measurements">
+  {% for key, count, label in [('disputed',59,'Disputed crossings'),('across',4,'Supported crossings'),('stays',77,'Stay inside')] %}
+  <a href="?result={{ key }}#checks"><strong>{{ count }}</strong><span>{{ label }} {{ icon('down',14) }}</span></a>
+  {% endfor %}
+</div>
+<div class="explainer">
+  <p>Two AI readers worked separately from the printed Acts without seeing the links. They agreed on which references should leave their quotation. In 59 cases the electronic link crosses a boundary that both readers kept.</p>
+  <p class="small">We chose references with a matching address in another quotation. One citation can contain several marks. The counts describe this selection. They cannot tell us how common a problem is across legislation.</p>
+</div>
+<section id="checks" class="decisions">
+  <h2>140 marked references</h2>
+  <p class="small">Compare <a href="#mark-600eaff7">Great Britain</a> with <a href="#mark-329550f8">Northern Ireland</a>, or look at <a href="?pair=exact#checks">all 31 pairs with identical paragraphs</a>.</p>
+  {{ filters('marks','Find a reference',scope,'Act, page text, regulation or identifier') }}
+  <div id="marks" class="collection" data-page-size="12">
+  {% for r in rows %}
+    <details id="{{ r.anchor }}" data-item data-result="{{ r.classification }}" data-act="{{ r.act_key }}" data-pair="{{ r.pair }}" data-search="{{ r.search }}">
+      <summary>
+        <span class="cite">{{ r.label }}<small>Link {{ r.index|num }}</small></span>
+        <span class="case-name">{{ r.title }}<small>{{ r.place }} · {{ r.from_no }} in the quotation</small></span>
+        <span class="outcome{% if r.classification == 'disputed' %} split{% endif %}">{{ r.choice }}<small>To {{ r.where }} · {{ r.to_no }}</small></span>
+      </summary>
+      <div class="case-detail">
+        <div>
+          <h3>The reference in context</h3>
+          <blockquote>{{ r.left }}<mark>{{ r.label }}</mark>{{ r.right }}</blockquote>
+          <p>{{ r.why }}{% if r.same_words is sameas true %} The provision at the same numbered address here has identical wording.{% elif r.same_words is sameas false %} The same address here gives different words.{% else %} Another quotation contains the same words at the same address.{% endif %}</p>
+          {% if r.read_no %}<p>Changing the quotation alone would leave the reference at {{ r.to_no }}. Both readings give <strong>{{ r.read_no }}</strong>.</p>{% endif %}
+          {% if r.peer %}
+          <p class="pair-note"><a href="#{{ r.peer.anchor }}">Compare {{ r.peer.place }} · link {{ r.peer.index|num }} {{ icon('east',14) }}</a><br>
+          {% if r.pair == 'exact' %}The marked paragraph, destination and words at both addresses are identical.{% else %}These references share a destination. Keeping the whole paragraph distinguishes them.{% endif %} The readers’ verdict on the link changes.</p>
+          {% endif %}
+        </div>
+        <div class="court-files">
+          <h3>Check this occurrence</h3>
+          <span>Printed Act · PDF {% if r.found_on|length>1 %}pages{% else %}page{% endif %} {{ pages(r, r.found_on) }}</span>
+          {% if r.found_on|length>1 %}<span>The words occur on both pages. Use the amending instruction to distinguish them.</span>{% endif %}
+          <a href="{{ r.uri }}/data.xml">Enacted XML {{ icon('leave',13) }}</a>
+          <span>Target · {{ r.target }}</span>
+          <span>Same address here · {{ r.local_id or 'no identifier' }}</span>
+          <a href="{{ r.reader }}.html#ref-{{ r.index }}">Find this reference in the Act {{ icon('east',14) }}</a>
+          <a href="#{{ r.anchor }}">Link to this reference</a>
+        </div>
+      </div>
+      <div class="link-editions reader-pair">
+      {% for a in r.answers %}
+        <div>
+          <h3>{{ 'First' if loop.first else 'Second' }} reading · {{ a.reading }}</h3>
+          <p>{{ a.target }}</p>
+          <p>{{ a.reason }}</p>
+          <p class="small">PDF pages checked · {{ pages(r,a.pages) }}</p>
+        </div>
+      {% endfor %}
+      </div>
+      {% if r.views %}
+      <div class="link-editions">
+      {% for day,label in dates %}
+        <div>
+          <h3>{{ label }}</h3>
+          {% for view,scope in views %}
+            {% set v = r.views[day][view] %}
+            <div class="destination">
+              <a href="{{ v.source }}">{{ scope }} {{ icon('leave',12) }}</a>
+              {% if v.link %}<a href="{{ v.link }}">To {{ r.where }} · {{ r.to_no }} {{ icon('leave',12) }}</a>{% else %}<span>{{ status[v.status] }}</span>{% endif %}
+            </div>
+          {% endfor %}
+        </div>
+      {% endfor %}
+      </div>
+      <p class="small edition-hint">The first link opens the provision. The second, where present, opens its destination. An empty address gives no destination for the reference.</p>
+      {% else %}
+      <p class="small edition-hint">This comparison uses the printed Act and its XML. The separate check of both page views covered the 63 crossings and one matching reference in the Universal Credit Act.</p>
+      {% endif %}
+    </details>
+  {% endfor %}
+  </div>
+</section>
+{% endblock %}

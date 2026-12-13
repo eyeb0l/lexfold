@@ -1,0 +1,477 @@
+{
+  "quarterly": {
+    "Q3 2023": {
+      "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-july-to-september-2023",
+      "published": "2023-12-20",
+      "updated": "2023-12-20",
+      "publication": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-july-to-september-2023",
+        "observed": "2026-12-13T02:05:35+00:00",
+        "raw_bytes": 21432,
+        "raw_sha256": "e72b1567acef6dbae71393889d95af5f12d5b808a7e2cd63cece8e609917cb90",
+        "file": "2023-q3.json.gz",
+        "sha256": "e72b1567acef6dbae71393889d95af5f12d5b808a7e2cd63cece8e609917cb90"
+      },
+      "workbook": {
+        "url": "https://assets.publishing.service.gov.uk/media/6579de74254aaa0010050caf/foi-statistics-q3-2023-statistical-tables.ods",
+        "observed": "2026-12-13T02:05:36+00:00",
+        "raw_bytes": 69792,
+        "raw_sha256": "271a7b0a2e9194593f1023a8c61f3be5ccbeaa3d51ebfc6bdec7866f00a55bbb",
+        "file": "2023-q3.xml.gz",
+        "sha256": "659da9682413a81016370b6fa8d4817a657cc13dcfd796bcb78c83278e293627"
+      },
+      "data": {
+        "url": "https://assets.publishing.service.gov.uk/media/6579de8c0467eb001355f785/foi-statistics-q3-2023-published-data.csv",
+        "observed": "2026-12-13T02:05:38+00:00",
+        "raw_bytes": 910505,
+        "raw_sha256": "bb75f41514984e55306e2fe1cb1dd130ff7f11a870d43d4b9956a763fa3a4ec8",
+        "file": "2023-q3.csv.gz",
+        "sha256": "b1cf7bf6509e1f5cc9d4de74be512e7895e9cbb8f3712ac4ae945b4a96676b95"
+      },
+      "scope": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-july-to-september-2023/freedom-of-information-statistics-july-to-september-2023-bulletin",
+        "observed": "2026-12-13T02:05:39+00:00",
+        "raw_bytes": 51039,
+        "raw_sha256": "1e689d868f8e9848e01c098828d22fd4894f3aae1458d1d0cc6667d702238ae0",
+        "file": "2023-q3-scope.xml.gz",
+        "sha256": "594a51b29ef835a71a03a0d03194d26395847a0275321011e12e2b602e7ea3e6"
+      }
+    },
+    "Q4 2023": {
+      "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-october-to-december-2023",
+      "published": "2024-04-24",
+      "updated": "2024-05-02",
+      "publication": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-october-to-december-2023",
+        "observed": "2026-12-13T02:05:40+00:00",
+        "raw_bytes": 22821,
+        "raw_sha256": "34dc381ebf0644fa17ff5eeadfd39fd5a02efcf3d454e9ed3d02452c2b823695",
+        "file": "2023-q4.json.gz",
+        "sha256": "34dc381ebf0644fa17ff5eeadfd39fd5a02efcf3d454e9ed3d02452c2b823695"
+      },
+      "workbook": {
+        "url": "https://assets.publishing.service.gov.uk/media/66156121eb8a1bd3bd05e2f7/foi-statistics-q4-2023-statistical-tables.ods",
+        "observed": "2026-12-13T02:05:41+00:00",
+        "raw_bytes": 69289,
+        "raw_sha256": "21449fe5f9943ec188f61bd24681fe38c2200dcd936f12844e02b5fc635d475c",
+        "file": "2023-q4.xml.gz",
+        "sha256": "bf821464010318b656d95c7216d921841c8266f0ae46243a6c09b86970a42c82"
+      },
+      "data": {
+        "url": "https://assets.publishing.service.gov.uk/media/66156160eb8a1bd3bd05e2f8/foi-statistics-q4-2023-published-data.csv",
+        "observed": "2026-12-13T02:05:42+00:00",
+        "raw_bytes": 925566,
+        "raw_sha256": "8c881f0e1247fcae0321e331f31209835b376fe376b4a60c11779fd0f3419685",
+        "file": "2023-q4.csv.gz",
+        "sha256": "bcf00ca8b5592a0ba990c2d5c8dbd440aa6dc7c34d7cb8afc02d6d08f5f243b6"
+      },
+      "scope": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-october-to-december-2023/freedom-of-information-statistics-october-to-december-2023-bulletin",
+        "observed": "2026-12-13T02:05:43+00:00",
+        "raw_bytes": 51201,
+        "raw_sha256": "9c983423007a08ab0ff35b52eee5826cb4a5880cec24587bce2f03df7e54a919",
+        "file": "2023-q4-scope.xml.gz",
+        "sha256": "76809ec99a221cbeec7dd704709ff26b7cb11d8558035bc82fd57295ad7c3aa2"
+      }
+    },
+    "Q1 2024": {
+      "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-january-to-march-2024",
+      "published": "2024-06-26",
+      "updated": "2024-06-26",
+      "publication": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-january-to-march-2024",
+        "observed": "2026-12-13T02:05:44+00:00",
+        "raw_bytes": 22602,
+        "raw_sha256": "7927817151a4fbc3379f45dcf60b13074aaf2a7fa851ce46a0a109dcb8867bc2",
+        "file": "2024-q1.json.gz",
+        "sha256": "7927817151a4fbc3379f45dcf60b13074aaf2a7fa851ce46a0a109dcb8867bc2"
+      },
+      "workbook": {
+        "url": "https://assets.publishing.service.gov.uk/media/66715b5c07c308ba2912906b/foi-statistics-q1-2024-statistical-tables.ods",
+        "observed": "2026-12-13T02:05:46+00:00",
+        "raw_bytes": 70079,
+        "raw_sha256": "e4d165f939c7bcae144783607d3935db41122d22f0d8ec5643a6c15b55c48977",
+        "file": "2024-q1.xml.gz",
+        "sha256": "a10cf1535223bc2308f5be48b98821742d45fb467ad361409fb8e32dc9a11353"
+      },
+      "data": {
+        "url": "https://assets.publishing.service.gov.uk/media/66715b8cd2decd226612906e/foi-statistics-q1-2024-published-data.csv",
+        "observed": "2026-12-13T02:05:47+00:00",
+        "raw_bytes": 948559,
+        "raw_sha256": "6d1381cd6a959dfa47a233494f7bf0aabf00526cdea2e9f75b2845291e7cbd84",
+        "file": "2024-q1.csv.gz",
+        "sha256": "6fffe5211e462e104d56e34b026c36f70dddfa9073b1071f1c4cc63a23220bf1"
+      },
+      "scope": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-january-to-march-2024/freedom-of-information-statistics-january-to-march-2024-bulletin--2",
+        "observed": "2026-12-13T02:05:48+00:00",
+        "raw_bytes": 49343,
+        "raw_sha256": "3f7fbee47a47e5bcd32df4b7d6d5b5abd1db2a26fa719c61e6e9b71ec5e76e5e",
+        "file": "2024-q1-scope.xml.gz",
+        "sha256": "6870cb9157df33af7994828e7143630862923d13d96b1e5c1761d2d371c10b5f"
+      }
+    },
+    "Q2 2024": {
+      "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-april-to-june-2024",
+      "published": "2024-09-18",
+      "updated": "2024-09-18",
+      "publication": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-april-to-june-2024",
+        "observed": "2026-12-13T02:05:49+00:00",
+        "raw_bytes": 19520,
+        "raw_sha256": "b43bbebb040a42531e2a86c5efaf0c33a3992254f8958f3eb13ce58c774ff4df",
+        "file": "2024-q2.json.gz",
+        "sha256": "b43bbebb040a42531e2a86c5efaf0c33a3992254f8958f3eb13ce58c774ff4df"
+      },
+      "workbook": {
+        "url": "https://assets.publishing.service.gov.uk/media/66e1ab113b0c9e88544a0032/foi-statistics-q2-2024-statistical-tables.ods",
+        "observed": "2026-12-13T02:05:50+00:00",
+        "raw_bytes": 69555,
+        "raw_sha256": "293ce3d1d3658755b2ba70740fbb6fbb15fd65ec9173f8972e1398c4e133b4aa",
+        "file": "2024-q2.xml.gz",
+        "sha256": "3965dbfa0e75766a69905d4a9691af893dc1d246e2ecc90fff8ef27f597fef11"
+      },
+      "data": {
+        "url": "https://assets.publishing.service.gov.uk/media/66e1aaef18e01a81482c8dac/foi-statistics-q2-2024-published-data.csv",
+        "observed": "2026-12-13T02:05:51+00:00",
+        "raw_bytes": 952354,
+        "raw_sha256": "8370d79e87d76cc05b7d05a66a5694d427bb9717da2cf54e6a6a515fac78c9ce",
+        "file": "2024-q2.csv.gz",
+        "sha256": "07cc7230ad9660ad45eaf55bd1a8d515d24542c0db073c38d6f1d99deeec8458"
+      },
+      "scope": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-april-to-june-2024/freedom-of-information-statistics-april-to-june-2024-bulletin",
+        "observed": "2026-12-13T02:05:52+00:00",
+        "raw_bytes": 49524,
+        "raw_sha256": "8396feae5ed2b7108a2b93a09c57d639d3c1301845d9b7b3f84c5beaf7003c14",
+        "file": "2024-q2-scope.xml.gz",
+        "sha256": "6870cb9157df33af7994828e7143630862923d13d96b1e5c1761d2d371c10b5f"
+      }
+    },
+    "Q3 2024": {
+      "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-july-to-september-2024",
+      "published": "2024-12-18",
+      "updated": "2024-12-18",
+      "publication": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-july-to-september-2024",
+        "observed": "2026-12-13T02:05:53+00:00",
+        "raw_bytes": 22578,
+        "raw_sha256": "5502a971836faa15f707900723758591d63bd81e5b5e4bd020b1e04a9c738283",
+        "file": "2024-q3.json.gz",
+        "sha256": "5502a971836faa15f707900723758591d63bd81e5b5e4bd020b1e04a9c738283"
+      },
+      "workbook": {
+        "url": "https://assets.publishing.service.gov.uk/media/67570967a63e1781efb877d0/foi-statistics-q3-2024-statistical-tables.ods",
+        "observed": "2026-12-13T02:05:54+00:00",
+        "raw_bytes": 70020,
+        "raw_sha256": "c330c7ebe4d7bdc6d59e1bd78b5fb9bdeecb7db6d8eb112ca89953e66877ec13",
+        "file": "2024-q3.xml.gz",
+        "sha256": "a663739746cc214a45866ca8ca3a9888f3233c75d3ed7d0c97a76f904c380bf2"
+      },
+      "data": {
+        "url": "https://assets.publishing.service.gov.uk/media/67570940f96f5424a4b877d2/foi-statistics-q3-2024-published-data.csv",
+        "observed": "2026-12-13T02:05:56+00:00",
+        "raw_bytes": 986584,
+        "raw_sha256": "4e5bca14b399d2e8b612bf4b198036dea427434422b552e6660602c34ba62e96",
+        "file": "2024-q3.csv.gz",
+        "sha256": "b55467228de3bd064cc6c9fd636932ad94bc1129af1e39afbc35906514cac6f1"
+      },
+      "scope": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-july-to-september-2024/freedom-of-information-statistics-july-to-september-2024-bulletin",
+        "observed": "2026-12-13T02:05:57+00:00",
+        "raw_bytes": 49853,
+        "raw_sha256": "63437e39c802b798a2bcd1d185657deb406b60744e916e1144b7bbc9393b5b9b",
+        "file": "2024-q3-scope.xml.gz",
+        "sha256": "64ef347645dd7ad263e0f6bbd63f5e4511fbb1d8ec2d4aa99a6a0ce1e67fdde9"
+      }
+    },
+    "Q4 2024": {
+      "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-october-to-december-2024",
+      "published": "2025-04-30",
+      "updated": "2025-04-30",
+      "publication": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-october-to-december-2024",
+        "observed": "2026-12-13T02:05:58+00:00",
+        "raw_bytes": 22629,
+        "raw_sha256": "f60ed62d9615e59c79767b4c6f342915cf8a61f4eae02745f1c88e39ecdd0861",
+        "file": "2024-q4.json.gz",
+        "sha256": "f60ed62d9615e59c79767b4c6f342915cf8a61f4eae02745f1c88e39ecdd0861"
+      },
+      "workbook": {
+        "url": "https://assets.publishing.service.gov.uk/media/67fe6c23ed87b8160854670b/foi-statistics-q4-2024-statistical-tables.ods",
+        "observed": "2026-12-13T02:05:59+00:00",
+        "raw_bytes": 70316,
+        "raw_sha256": "54890e9e82cb2cabfe104fd9f5429579da154ff21b2d207b7f6f34382af63369",
+        "file": "2024-q4.xml.gz",
+        "sha256": "f8381e4468ffa7ec090f4fddf98d7e786cefc748635e2b8b8cb41997b9ff5abe"
+      },
+      "data": {
+        "url": "https://assets.publishing.service.gov.uk/media/67fe6c50b73354468d1354a6/foi-statistics-q4-2024-published-data.csv",
+        "observed": "2026-12-13T02:06:00+00:00",
+        "raw_bytes": 979077,
+        "raw_sha256": "cb42627815e02cbe6f40959fe4c932e4fa6dd7bfa96984bd120c7c028b9dfdcd",
+        "file": "2024-q4.csv.gz",
+        "sha256": "595f160f2e2673833f69a2e59038cbc75cc0da42cc45641566b842863a6eded1"
+      },
+      "scope": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-october-to-december-2024/freedom-of-information-statistics-october-to-december-2024-bulletin",
+        "observed": "2026-12-13T02:06:01+00:00",
+        "raw_bytes": 49620,
+        "raw_sha256": "e093173a0bbb808b7917b1d6672c3615ea8104ebd000d755f4a9a34e5ea95920",
+        "file": "2024-q4-scope.xml.gz",
+        "sha256": "4bfefde1f40b1706b377181df960b3655826213d3cafb601a274a8773d3692b0"
+      }
+    },
+    "Q1 2025": {
+      "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-january-to-march-2025",
+      "published": "2025-06-18",
+      "updated": "2025-06-18",
+      "publication": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-january-to-march-2025",
+        "observed": "2026-12-13T02:06:02+00:00",
+        "raw_bytes": 22528,
+        "raw_sha256": "2777f41b228ec0289b23064fba515381d27bd6eed24e0c03768af391e925e90a",
+        "file": "2025-q1.json.gz",
+        "sha256": "2777f41b228ec0289b23064fba515381d27bd6eed24e0c03768af391e925e90a"
+      },
+      "workbook": {
+        "url": "https://assets.publishing.service.gov.uk/media/684995023a2aa5ba84d1df56/foi-statistics-q1-2025-statistical-tables.ods",
+        "observed": "2026-12-13T02:06:03+00:00",
+        "raw_bytes": 70982,
+        "raw_sha256": "af60061b7312237608f58f8c5883420b0a0909a17cb96932f0229c0ff8eafcf8",
+        "file": "2025-q1.xml.gz",
+        "sha256": "eeb9e44b90cc08d16da454a420c0b6a812cbec93d120a4ce3a69a7cf581d5df5"
+      },
+      "data": {
+        "url": "https://assets.publishing.service.gov.uk/media/684994d63a2aa5ba84d1df54/foi-statistics-q1-2025-published-data.csv",
+        "observed": "2026-12-13T02:06:05+00:00",
+        "raw_bytes": 992551,
+        "raw_sha256": "33c8f0e0949211c3df32c1c1b39e41b5aab836fcdfbbc8bb663a4c4dd9f17934",
+        "file": "2025-q1.csv.gz",
+        "sha256": "99cf4930a6c965752f037452f94d1f93dc99c8f5157ebb7bc28764982b96f63e"
+      },
+      "scope": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-january-to-march-2025/freedom-of-information-statistics-january-to-march-2025-bulletin",
+        "observed": "2026-12-13T02:06:06+00:00",
+        "raw_bytes": 49414,
+        "raw_sha256": "e65eeaa546a8bf88f0053fb30cb4673721d355c0f0878d46cac7c49c49cf178c",
+        "file": "2025-q1-scope.xml.gz",
+        "sha256": "f4c9e97992bd3d2c2d061562b7eef6357cf7df42078d7de364384a3b68965627"
+      }
+    },
+    "Q2 2025": {
+      "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-april-to-june-2025",
+      "published": "2025-09-17",
+      "updated": "2025-09-17",
+      "publication": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-april-to-june-2025",
+        "observed": "2026-12-13T02:06:07+00:00",
+        "raw_bytes": 22339,
+        "raw_sha256": "e982719c27456a2514f68e843af89fab691db8a8683b7abef13952a06ecdd982",
+        "file": "2025-q2.json.gz",
+        "sha256": "e982719c27456a2514f68e843af89fab691db8a8683b7abef13952a06ecdd982"
+      },
+      "workbook": {
+        "url": "https://assets.publishing.service.gov.uk/media/68c0483dd65a1a2a5172a8dc/foi-statistics-q2-2025-statistical-tables.ods",
+        "observed": "2026-12-13T02:06:08+00:00",
+        "raw_bytes": 71122,
+        "raw_sha256": "5777e28b78027e9c4161851c725158196cf14b7262273fa540d93b59febb2072",
+        "file": "2025-q2.xml.gz",
+        "sha256": "5115922613630053a4a8400a260fae68b8fb3f9649a730840762de0916792e44"
+      },
+      "data": {
+        "url": "https://assets.publishing.service.gov.uk/media/68c03d198c6d992f23edd7c2/foi-statistics-q2-2025-published-data.csv",
+        "observed": "2026-12-13T02:06:09+00:00",
+        "raw_bytes": 1005959,
+        "raw_sha256": "0157be589fc93682a43c5bd2f364cb7f3d3aa64980bac5afc47a8e7c2046c060",
+        "file": "2025-q2.csv.gz",
+        "sha256": "204b3e89626e910d50dc9c052bb2e87ea761fc9c68e4331876d29349ce292ea9"
+      },
+      "scope": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-april-to-june-2025/freedom-of-information-statistics-april-to-june-2025-bulletin",
+        "observed": "2026-12-13T02:06:10+00:00",
+        "raw_bytes": 49982,
+        "raw_sha256": "afcfb394d5ccbdac0beaa889f778ed38ee9e3b926c29e6b0874c1243929696f0",
+        "file": "2025-q2-scope.xml.gz",
+        "sha256": "48c76f6f1bb8405756397d4797d13de2edb9cea3254520afc99c4ae78e3ec3fe"
+      }
+    },
+    "Q3 2025": {
+      "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-july-to-september-2025",
+      "published": "2025-12-17",
+      "updated": "2025-12-17",
+      "publication": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-july-to-september-2025",
+        "observed": "2026-12-13T02:06:11+00:00",
+        "raw_bytes": 21522,
+        "raw_sha256": "c5f2229c85a4a7127efce30985de75cff9992a16295b0505e70ac571c5c79083",
+        "file": "2025-q3.json.gz",
+        "sha256": "c5f2229c85a4a7127efce30985de75cff9992a16295b0505e70ac571c5c79083"
+      },
+      "workbook": {
+        "url": "https://assets.publishing.service.gov.uk/media/6938424533c7ace9c4a41e80/foi-statistics-q3-2025-statistical-tables.ods",
+        "observed": "2026-12-13T02:06:12+00:00",
+        "raw_bytes": 71227,
+        "raw_sha256": "1c4d2f2e6a267412350035a2c7f980ffa7cfffca72cd2668c6a42c1831a31c14",
+        "file": "2025-q3.xml.gz",
+        "sha256": "27cb5a164f5a3efe14966fa58c500cdb3069c4990787983331a21a1e88505a8c"
+      },
+      "data": {
+        "url": "https://assets.publishing.service.gov.uk/media/693842247a605b2d61cd8fa6/foi-statistics-q3-2025-published-data.csv",
+        "observed": "2026-12-13T02:06:13+00:00",
+        "raw_bytes": 1019484,
+        "raw_sha256": "8be4804a78106aeaceeb86729c6030073998aa01386c15123a3f69349f4f847b",
+        "file": "2025-q3.csv.gz",
+        "sha256": "de22365dcc4d16f1e23e4e8ca08a73c2c511035dc1d7e11e7dc5861b6b981f8b"
+      },
+      "scope": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-july-to-september-2025/freedom-of-information-statistics-july-to-september-2025-bulletin",
+        "observed": "2026-12-13T02:06:14+00:00",
+        "raw_bytes": 49128,
+        "raw_sha256": "6494d7cb90a56b165881b10403cdd071d037c1726c2c22f32d62af7a2ddd90d2",
+        "file": "2025-q3-scope.xml.gz",
+        "sha256": "8d188fe8f92aa0b5370b89b2dc893ccf3134ed57ec44cedd07aac487540e61ea"
+      }
+    },
+    "Q4 2025": {
+      "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-october-to-december-2025",
+      "published": "2026-04-29",
+      "updated": "2026-04-30",
+      "publication": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-october-to-december-2025",
+        "observed": "2026-12-13T02:06:16+00:00",
+        "raw_bytes": 14773,
+        "raw_sha256": "6464d815462ef4c45162c2fa2d99aad86bbf711320a87e9214034ffc8afd2593",
+        "file": "2025-q4.json.gz",
+        "sha256": "6464d815462ef4c45162c2fa2d99aad86bbf711320a87e9214034ffc8afd2593"
+      },
+      "workbook": {
+        "url": "https://assets.publishing.service.gov.uk/media/69e755ac122e77a73271ffcc/foi-statistics-q4-2025-statistical-tables.ods",
+        "observed": "2026-12-13T02:06:17+00:00",
+        "raw_bytes": 70947,
+        "raw_sha256": "c690b5db2aa0293e7c2a38fba4711f4e0205d19d8a1f2484d7de55f583dc5c1f",
+        "file": "2025-q4.xml.gz",
+        "sha256": "901c4b4100c8ced6faaa73d0600c9ea1880ebcb2568b7f31703e5acaad001712"
+      },
+      "data": {
+        "url": "https://assets.publishing.service.gov.uk/media/6aa2c56292e72b8ac437f124/foi-statistics-q4-2025-published-data.csv",
+        "observed": "2026-12-13T02:06:18+00:00",
+        "raw_bytes": 1063752,
+        "raw_sha256": "4a5fe06429a693815ea30c4bb01b13924f1c57b4593864edfa469c1c52bafe91",
+        "file": "2025-q4.csv.gz",
+        "sha256": "ed152cfc6f8edb7d18ec53efadd244e10bc4736eb655c808da0976c55b88a657"
+      },
+      "scope": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-october-to-december-2025/freedom-of-information-statistics-october-to-december-2025-bulletin",
+        "observed": "2026-12-13T02:06:19+00:00",
+        "raw_bytes": 48775,
+        "raw_sha256": "3ebdc1ff18a96f089710369a62d08aa6f930d8cb01315e5b0198898eff1b144a",
+        "file": "2025-q4-scope.xml.gz",
+        "sha256": "dd11ca3318d7ace2a254ae2f542bcd1e1e0f3eeaadfb8e5291b35ed16fe6343f"
+      }
+    },
+    "Q1 2026": {
+      "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-january-to-march-2026",
+      "published": "2026-06-17",
+      "updated": "2026-06-17",
+      "publication": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-january-to-march-2026",
+        "observed": "2026-12-13T02:06:20+00:00",
+        "raw_bytes": 14498,
+        "raw_sha256": "415ab2681ea910030243228c50b5b6b5d189ee210885bbdde787c8db9c55b02b",
+        "file": "2026-q1.json.gz",
+        "sha256": "415ab2681ea910030243228c50b5b6b5d189ee210885bbdde787c8db9c55b02b"
+      },
+      "workbook": {
+        "url": "https://assets.publishing.service.gov.uk/media/6a2945e63b15d05a7ce3204d/foi-statistics-q1-2026-statistical-tables.ods",
+        "observed": "2026-12-13T02:06:21+00:00",
+        "raw_bytes": 71055,
+        "raw_sha256": "961ab3d97036d03883d3dd140fa41b20426c71152c3af552ff1b97c4779ebb37",
+        "file": "2026-q1.xml.gz",
+        "sha256": "95cea1f38ce59848759b9fc929d8f95465ccf74d38901ccc9cdbdada5a4d5498"
+      },
+      "data": {
+        "url": "https://assets.publishing.service.gov.uk/media/6aa2c667c5796a7a179c6696/foi-statistics-q1-2026-published-data.csv",
+        "observed": "2026-12-13T02:06:22+00:00",
+        "raw_bytes": 1076902,
+        "raw_sha256": "c54f2aac67f44e4f9439917932873801bd68cb6fde576a92db76da03f1a3c55e",
+        "file": "2026-q1.csv.gz",
+        "sha256": "77743c31433a29cb9b22dcc4acbbbc6d5ee8957d32c2d1474d34713d47999b1c"
+      },
+      "scope": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-january-to-march-2026/freedom-of-information-statistics-january-to-march-2026-bulletin",
+        "observed": "2026-12-13T02:06:24+00:00",
+        "raw_bytes": 48548,
+        "raw_sha256": "7029c8d971409aa7fd4edfa6d23c7e07855a6aa0c715251b85fd587d977edb5c",
+        "file": "2026-q1-scope.xml.gz",
+        "sha256": "1dd455455576ef7566492bb4d86d2c39c1e5b0d8e0a0a7eef56c786ed707fdc1"
+      }
+    },
+    "Q2 2026": {
+      "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-april-to-june-2026",
+      "published": "2026-09-16",
+      "updated": "2026-09-16",
+      "publication": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-april-to-june-2026",
+        "observed": "2026-12-13T02:06:25+00:00",
+        "raw_bytes": 14394,
+        "raw_sha256": "5a88ba00c88578494473939fc658bc446cd3b77740952e90897cb344ded2bd32",
+        "file": "2026-q2.json.gz",
+        "sha256": "5a88ba00c88578494473939fc658bc446cd3b77740952e90897cb344ded2bd32"
+      },
+      "workbook": {
+        "url": "https://assets.publishing.service.gov.uk/media/6aa2be434e17456e2cdf535a/foi-statistics-q2-2026-statistical-tables.ods",
+        "observed": "2026-12-13T02:06:26+00:00",
+        "raw_bytes": 71081,
+        "raw_sha256": "63bdedb72867fdc69d4bd3a830a09084ee8e895b19a845efc766c4494639cba6",
+        "file": "2026-q2.xml.gz",
+        "sha256": "633068117e263c41d0bd772d9ecf317e0024bea1a2b005b32066a94b3bf69ab0"
+      },
+      "data": {
+        "url": "https://assets.publishing.service.gov.uk/media/6aa2be9b9f95f408139c6637/foi-statistics-q2-2026-published-data.csv",
+        "observed": "2026-12-13T02:06:27+00:00",
+        "raw_bytes": 1090421,
+        "raw_sha256": "66c48f0c31e4e5a39cc58a8a403d9bebcc44e9ab953f993e005ed68c3b016a6f",
+        "file": "2026-q2.csv.gz",
+        "sha256": "66c48f0c31e4e5a39cc58a8a403d9bebcc44e9ab953f993e005ed68c3b016a6f"
+      },
+      "scope": {
+        "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-april-to-june-2026/freedom-of-information-statistics-april-to-june-2026-bulletin",
+        "observed": "2026-12-13T02:06:28+00:00",
+        "raw_bytes": 48436,
+        "raw_sha256": "897ddab60bc42c0d421c33000d5c0eed3c153ebc1b56baf7bfcd0a7bc882fd9f",
+        "file": "2026-q2-scope.xml.gz",
+        "sha256": "b5a9766004997fd54a3a698cccddb24910bff4cc072b886add194dbbd172f387"
+      }
+    }
+  },
+  "annual": {
+    "page": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-annual-2025",
+    "published": "2026-04-29",
+    "updated": "2026-09-16",
+    "publication": {
+      "url": "https://www.gov.uk/api/content/government/statistics/freedom-of-information-statistics-annual-2025",
+      "observed": "2026-12-13T02:06:29+00:00",
+      "raw_bytes": 14594,
+      "raw_sha256": "727415ce5f76273ce468235786ca4072a420212bc2aa6c8eb70c91965e06059c",
+      "file": "2025-annual.json.gz",
+      "sha256": "727415ce5f76273ce468235786ca4072a420212bc2aa6c8eb70c91965e06059c"
+    },
+    "workbook": {
+      "url": "https://assets.publishing.service.gov.uk/media/6aa2c12462ec7fe7bedf5389/foi_statistics_2025_statistical_tables_V2.ods",
+      "observed": "2026-12-13T02:06:31+00:00",
+      "raw_bytes": 103699,
+      "raw_sha256": "3fee709bf5a68796e43778b92f8e9e8ba9148a89235d92aec263f7e3984d081a",
+      "file": "2025-annual.xml.gz",
+      "sha256": "4f8aba297ba70cf17fa8a4b9141d6e1daede52e020f630e48942a5e4181502e9"
+    }
+  },
+  "types": {
+    "url": "https://www.nationalarchives.gov.uk/freedom-of-information/performance-and-steps-for-improvement/",
+    "observed": "2026-12-13T02:06:32+00:00",
+    "raw_bytes": 79153,
+    "raw_sha256": "8878068519c2baefdc224e435dc619f9fe1e5881555309395647cd6b50d12c5b",
+    "file": "tna-2025.xml.gz",
+    "sha256": "3970e45c83d7c3f257aea2c939e33d620eb875d998bbe0fc9a46a4986f3af2ab"
+  }
+}

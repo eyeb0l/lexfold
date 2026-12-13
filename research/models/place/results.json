@@ -1,0 +1,677 @@
+{
+  "baseline": "2025-01-01",
+  "comparison": "2026-12-01",
+  "observed": "2026-12-13",
+  "studies": [
+    {
+      "draft": "HOU-D1",
+      "question": "Can one receipt date stand for a deposit paid in parts?",
+      "finding": "The draft preserves the date for each classified amount. One date for a total can give the wrong answer as soon as two positive amounts have different effective dates. Daily totals are enough to recover every amount that has reached day 30.",
+      "limits": "The comparison uses the English rules at 1 January 2025. It assumes that the tenancy, payment, payer, agreement and any ordinary receipt have been identified. A missing consent finding stays unresolved. The arithmetic cannot establish a breach, the number of deposits, the information due on a top-up or a remedy.",
+      "claims": [
+        {
+          "name": "Deposit.receipt",
+          "statement": "The two routes agree for each portion, including a disputed conversion and a payment outside section 213."
+        },
+        {
+          "name": "Deposit.relocation",
+          "statement": "For any commencement and any finite list of portions, the established amounts and dates are unchanged."
+        },
+        {
+          "name": "Deposit.changeOfText",
+          "statement": "Moving commencement from the agreement date to the next day changes the applicable text while leaving the result unchanged."
+        },
+        {
+          "name": "Deposit.recover",
+          "statement": "The increase in the cumulative amount between days 29 and 30 for a particular receipt date recovers exactly the amount attributed to that date."
+        },
+        {
+          "name": "Deposit.sufficientAndNecessary",
+          "statement": "Two ledgers agree at every day-30 cut-off exactly when they have the same total on every effective receipt date."
+        },
+        {
+          "name": "Deposit.cannotMerge",
+          "statement": "At the earlier thirtieth day, no single date for the sum of two positive amounts on different dates gives the correct cumulative amount."
+        },
+        {
+          "name": "Deposit.inclusiveCount",
+          "statement": "On the separate holding-deposit clock, day 15 is receipt plus 14. In the simple paragraph 4(c) case the repayment period ends six days later. A valid written replacement date moves that starting point."
+        }
+      ],
+      "examples": [
+        {
+          "label": "The payer is someone else",
+          "facts": "A parent paid the holding deposit on the tenant’s behalf. The tenant alone agreed to convert it and lacked authority to speak for the parent.",
+          "result": "No deemed receipt is established on this route.",
+          "reason": "Paragraph 6(b) requires the payer’s consent. An ordinary receipt or a repayment obligation would need separate consideration."
+        },
+        {
+          "label": "The evidence is incomplete",
+          "facts": "A landlord records £120 as security. The payer disputes agreeing to the transfer and no finding has been made.",
+          "result": "Leave the conversion unresolved.",
+          "reason": "A bookkeeping label cannot supply a missing fact. The numerical comparison includes only established dates."
+        },
+        {
+          "label": "The agreement crosses commencement",
+          "facts": "The holding deposit arrived on 1 March. The draft hypothetically starts on 10 March, the day of the agreement. The payer authorises £120 towards security.",
+          "result": "Clause 4 points to the new provision. Both texts give 10 March.",
+          "reason": "The agreement selects the text. An agreement on 9 March would remain under the former paragraph 7."
+        },
+        {
+          "label": "A licence outside the housing rule",
+          "facts": "An English licence falls within the Tenant Fees Act definition but is outside the 2025 shorthold tenancy test.",
+          "result": "Outside this section 213 comparison.",
+          "reason": "A cross-reference to the Fees Act leaves the Housing Act’s conditions for coverage in place."
+        }
+      ]
+    },
+    {
+      "draft": "PLN-D1",
+      "question": "Does naming the English recorder once preserve all three of its functions?",
+      "finding": "The draft and the 2001 Order resolve all three references to the same body. Two files can confirm that result against the seven possible copying errors. Identifying any one of the eight patterns takes five fixed files, or four if the answers guide the next test.",
+      "limits": "This is the ordinary English section 8(2) route with other facts supplied. The study flags certain early notices for review. It does not decide listing, demolition, reasonable access, calendar-month sufficiency, later retention consent, statutory exceptions or criminal liability. The test counts depend on using one notice label per file.",
+      "claims": [
+        {
+          "name": "Record.recording",
+          "statement": "Applying the Order to each occurrence gives the same result as the draft for every combination of the modelled facts and event positions."
+        },
+        {
+          "name": "Record.continuity",
+          "statement": "Selecting the former or proposed text by when works begin preserves the result for any commencement."
+        },
+        {
+          "name": "Record.changeOfText",
+          "statement": "Works starting exactly at commencement use the new text. Delaying commencement by one event changes the text but preserves the result."
+        },
+        {
+          "name": "Record.scopeOfCaution",
+          "statement": "Both routes flag precisely those otherwise successful files in which the notice has not been placed strictly after the grant."
+        },
+        {
+          "name": "Record.earlierNotice",
+          "statement": "A file that passes with a notice before commencement and works from commencement still passes. Discarding the only notice makes that file fail."
+        },
+        {
+          "name": "Record.probe",
+          "statement": "With the remaining conditions satisfied, each diagnostic file gives the same answer as the full section 8(2) test with the selected names."
+        },
+        {
+          "name": "Record.grouped",
+          "statement": "Grouping the files by the name used for notice preserves every answer in each group."
+        },
+        {
+          "name": "Record.twoToConfirm",
+          "statement": "One access file and one reply file can distinguish the required reading from every incomplete substitution. One file always leaves at least one copying error undetected."
+        },
+        {
+          "name": "Record.fiveToDiagnose",
+          "statement": "Five fixed files can distinguish all eight patterns. Every shorter fixed list leaves some pair indistinguishable."
+        },
+        {
+          "name": "Record.fourAdaptive",
+          "statement": "Four files suffice if earlier results can guide the next choice. No strategy using at most three can distinguish all eight patterns."
+        }
+      ],
+      "examples": [
+        {
+          "label": "The old reference survives in one place",
+          "facts": "Consent and conditions are in order. The Commission gets notice and its authorised officer replies in writing after notice that it declines to record. There is no month of access.",
+          "result": "The written route suffices on those facts.",
+          "reason": "A rewrite that corrects the recipient but leaves the old name in the response limb will reject this file."
+        },
+        {
+          "label": "The second route hides the error",
+          "facts": "The Commission gets notice, receives a full qualifying opportunity and also supplies a qualifying written response.",
+          "result": "The file passes even if a copyist has used the wrong name on either one of the two alternatives.",
+          "reason": "Test the two routes separately. A successful response can conceal a broken access test, and conversely."
+        },
+        {
+          "label": "The grant came second",
+          "facts": "There was one notice, then consent, then a full month of reasonable access before works. All the other requirements are met.",
+          "result": "The express timing checks pass. Refer the notice for legal review.",
+          "reason": "Lord Hope’s reasoning in Shimizu assumes that grant precedes notification. The validity of this early notice was not the issue decided."
+        },
+        {
+          "label": "The new text starts tomorrow",
+          "facts": "After grant, an effective notice goes to the Commission. The draft starts the next day. A qualifying written response follows, before works begin.",
+          "result": "The notice survives the switch.",
+          "reason": "Clause 3(2) carries forward the notice’s existing effect. It supplies no missing authority and repairs no earlier defect."
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "permitted_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "claims": 17,
+    "comparisons": 59631,
+    "mutations": 18,
+    "weaker_claims": [
+      "Deposit.cannotMerge",
+      "Record.earlierNotice"
+    ],
+    "malformed_rows": 14,
+    "files_sha256": {
+      "Place.lean": "8fe7afc66afffabf0453372ce74d20861aefad12763c7629ebc0ea43a337e45d",
+      "Claims.lean": "9bb93ac47332e7482bb4f5f9ad98f7ab3ed9bb6fd68d8398726ef93e80e033d6",
+      "Locks.lean": "646ed50f8c199b51f5e36f93dec861295178f59453393b452ca5a1c2147c7b89",
+      "Replay.lean": "18a8989d7c2ae68a18137ad1e77c79ab517c7bcf1024a6112d209be90be7bef9",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "collect.py": "e29faffae00d5cf5ee53299100838e5e477cd5d403a4b0e250ec068fbfef85ea",
+      "experiments.py": "c78b42edf0c297ac7f7308fa0aab566d35575bb6e241a9c4dc0e29fc5aecace8",
+      "external.py": "bd7fc46df135de684034d007de2d8d1272d832e99ddf9826a23c1bbb0b745a52",
+      "proofs.py": "eac115236df8d83cc576fc2ed19ecae725f8e0b92cc19d0ff2661d574045879a",
+      "sources.py": "63a8010e30984918fe544e47d0faf0c41666525d59c3871bb78e506b60d2d381",
+      "verify.py": "d79f012a75477d67de8e048f8fe44e1e6eaf111b408944fe35747acfe1d7511c",
+      "test_place.py": "494a8f83746d41db7c24a149ad76f6055b0be79529638880c40fab9cf7a4e1bb",
+      "studies.json": "9abcbed633fb01eff1aafdcc2864370aa714f3434ffa73b29be9e2160e0ca251",
+      "mutations.json": "46de5603be8d3e09c08765b7da53c594dade8989af66f5d80ac4110c0bfec227",
+      "evidence/manifest.json": "125bd895b477a28e92e15878a2a24eb927c7113be543aeea0089086ed12b8e4f",
+      "evidence/external.json": "6040ae8c09345c53080f95d9a71743856514eab218cc8548a84d1241defa286c",
+      "evidence/guidance.json.gz": "eb53a2b1782f9551318fed42075642f0b6ecbda8256d1ca66b77020162c080ac",
+      "essay.md": "01b959145586aebb54fdfd0a534f2db313e5d48022cd90821d62f0c3b79c003c",
+      "README.md": "15eb433f44dd981aa83912d77e71c5a18aa305084d222c8593c86a55edf1847c"
+    }
+  },
+  "sources": {
+    "draft_sha256": {
+      "HOU-D1": "452db5695fa95b431a4d16b0afe4d8f9cdb5aa032991880810947ff1f422b0d1",
+      "PLN-D1": "cf8b1539650965d63e3d0975ea14062eb6bec7cc131401bc58efce4bb39e6ae4"
+    },
+    "xml_sha256": {
+      "changes/evidence/ukpga-1990-9-section-8-2026-12-01.xml.gz": "2a2d847afc3368ccc42ba4729deb1bc2d8a39da7c94d99fd7f42fa10d46fb5f8",
+      "changes/evidence/ukpga-2004-34-section-213-2026-12-01.xml.gz": "ddbd01e355fef081d638e6d6e39342ae41264502469601805a7936c9a91eaac1",
+      "changes/evidence/ukpga-2019-4-schedule-2-paragraph-6-2025-01-01.xml.gz": "d3b6a239adf5aa47e07d0bb238afee0434050676a8a660ad10a48aa7618dcedc",
+      "changes/evidence/ukpga-2019-4-schedule-2-paragraph-6-2026-12-01.xml.gz": "dd356b74be626bd9bd87be7e9a507d2b9410682abfca90ca5ae653027ac9b8a1",
+      "changes/evidence/ukpga-2019-4-schedule-2-paragraph-7-2025-01-01.xml.gz": "feb85b690e7aa089334ebdcc9858c62a0410ffce66a8002cbb1a9095bce7d2d3",
+      "changes/evidence/ukpga-2019-4-schedule-2-paragraph-7-2026-12-01.xml.gz": "ae8c869cecee8790c8630ae45153655ab5dae9682cf6045b30d01aa6533a80e1",
+      "changes/evidence/ukpga-2019-4-section-28-2025-01-01.xml.gz": "1454a8140bd8b53b2ffcfaf0b720b6c1f54a622aa6b83d130efe57801ec22d07",
+      "changes/evidence/ukpga-2019-4-section-28-2026-12-01.xml.gz": "f5dfb3c4db349bfd6c7eab505c16de8b4bfe382baf40c213fdaae8e80318c7cb",
+      "housing/evidence/asc-2023-3-section-97-2025-01-01.xml.gz": "e67d3c6d63a13fab7a81463507d9a7ee0e0b9c151d229caa4e6deadee55ac87e",
+      "housing/evidence/ukpga-1990-9-section-8-2025-01-01.xml.gz": "6857d2ba0443a8d05892cd874b0cbd3c333a67d8bf2babd6fe18827989049d7a",
+      "housing/evidence/ukpga-1990-9-section-91-2025-01-01.xml.gz": "1f1f0e6e67502acc8005f8e9785657a559a4c9ce644a5282ddd5b45f3e2a219c",
+      "housing/evidence/ukpga-2004-34-section-212-2025-01-01.xml.gz": "5bbbef2fb798f50c9df79e9459381b71be2ea285009ebc2c8b5886fc723af456",
+      "housing/evidence/ukpga-2004-34-section-213-2025-01-01.xml.gz": "756b3cc950bb1689a3fd44bd13347e568da8f54cd113edb07d0a939bc914f6f8",
+      "housing/evidence/ukpga-2019-4-schedule-2-paragraph-6-2025-01-01.xml.gz": "d3b6a239adf5aa47e07d0bb238afee0434050676a8a660ad10a48aa7618dcedc",
+      "housing/evidence/ukpga-2019-4-schedule-2-paragraph-7-2025-01-01.xml.gz": "feb85b690e7aa089334ebdcc9858c62a0410ffce66a8002cbb1a9095bce7d2d3",
+      "housing/evidence/ukpga-2019-4-section-28-2025-01-01.xml.gz": "e4622241521a3c9e4fc1efbeed4a71a14b7f665c9f5f4ff3bf969ba6eedabbea",
+      "housing/evidence/uksi-2001-24-made.xml.gz": "5ac42eef3ef69458ea94e79024dfe6c70a7c51faef87b881276d35c3f2ea286f",
+      "models/place/evidence/ukpga-1990-9-section-8-enacted.xml.gz": "33071854603ded4e18330e070b186e7359e22d6a2928a5a7118e7229279818f3",
+      "models/place/evidence/ukpga-2019-4-2025-01-01.xml.gz": "c04e0c22b1e746d1a322fef2073891c4b4739b13ddc19ba4801a057be8a6d4b9",
+      "models/place/evidence/ukpga-2019-4-2026-12-01.xml.gz": "46349621ab112ca50855125830db664b2e7c728f1b1b73c22a23fbd758b03691",
+      "models/place/evidence/uksi-2019-857-regulation-3-made.xml.gz": "5be1422b2d05b5b954438aff248744208591b9af4d594905c10c93a90a4aecdb"
+    },
+    "deposit": {
+      "whole_act_fragment_matches": 9,
+      "matching_schedule_2_paragraphs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "later_section_213_tenancy_substitutions": 4
+    },
+    "recording": {
+      "resolved_person": "the Historic Buildings and Monuments Commission for England",
+      "resolved_site_sha256": {
+        "section-8-2-b": "d6ab0e2f6e06655141a41c716ed939c9baaa72f1643682f598d403a7f3778365",
+        "section-8-2-c-i": "a92a33b377429b32a3f2a0a828befca167b830bb303992c7f68261c998f2fc5e",
+        "section-8-2-c-ii": "a56a32e7babf6ccdc39b2dd965a66b68602b7479b1a80ca7abe44b04078b1f52"
+      },
+      "matching_printed_s8_2": [
+        "enacted",
+        "2025-01-01",
+        "2026-12-01"
+      ]
+    },
+    "external": {
+      "hashed_documents": 4,
+      "editorial_reading": {
+        "title": "Shimizu (UK) Ltd v Westminster City Council [1997] 1 WLR 168 (HL)",
+        "url": "https://publications.parliament.uk/pa/ld199697/ldjudgmt/jd970206/shimiz03.htm",
+        "context_url": "https://publications.parliament.uk/pa/ld199697/ldjudgmt/jd970206/shimiz01.htm",
+        "pin": "Lord Hope of Craighead, paragraph beginning ‘It is important to notice also’. For the compensation issue and distinct reasoning see Lord Cooke on the first page.",
+        "passage": "assumes that listed building consent for the execution of the works has already been granted",
+        "read": "2026-12-13",
+        "method": "Editorial reading of Parliament’s published text. No document hash or automated transcript verification is claimed for this item."
+      }
+    }
+  },
+  "experiments": {
+    "calendar": {
+      "2019-06-01": [
+        "2019-06-15",
+        "2019-06-21",
+        "2019-06-30"
+      ],
+      "2020-12-23": [
+        "2021-01-06",
+        "2021-01-12",
+        "2021-01-21"
+      ],
+      "2021-03-01": [
+        "2021-03-15",
+        "2021-03-21",
+        "2021-03-30"
+      ],
+      "2021-03-02": [
+        "2021-03-16",
+        "2021-03-22",
+        "2021-03-31"
+      ],
+      "2024-02-16": [
+        "2024-03-01",
+        "2024-03-07",
+        "2024-03-16"
+      ],
+      "2024-02-29": [
+        "2024-03-14",
+        "2024-03-20",
+        "2024-03-29"
+      ],
+      "2024-03-01": [
+        "2024-03-15",
+        "2024-03-21",
+        "2024-03-30"
+      ],
+      "2024-03-10": [
+        "2024-03-24",
+        "2024-03-30",
+        "2024-04-08"
+      ],
+      "2024-03-12": [
+        "2024-03-26",
+        "2024-04-01",
+        "2024-04-10"
+      ],
+      "2024-03-24": [
+        "2024-04-07",
+        "2024-04-13",
+        "2024-04-22"
+      ],
+      "2024-10-18": [
+        "2024-11-01",
+        "2024-11-07",
+        "2024-11-16"
+      ],
+      "2025-01-01": [
+        "2025-01-15",
+        "2025-01-21",
+        "2025-01-30"
+      ]
+    },
+    "ledger": {
+      "ordered_ledgers": 1885,
+      "distinct_daily_profiles": 220,
+      "pence_at_day_30_or_later": {
+        "2024-04-07": 0,
+        "2024-04-08": 12000,
+        "2024-04-09": 12000,
+        "2024-04-10": 42000,
+        "2024-04-11": 42000
+      }
+    },
+    "works": {
+      "non_temporal_assignments": 7776,
+      "weak_orders_of_six_events": 4683,
+      "chronology_trials": 38901,
+      "chronology_results": {
+        "0": 36444,
+        "1": 597,
+        "?": 1860
+      }
+    },
+    "identities": {
+      "allowed_files": 18,
+      "variants": 8,
+      "fixed_search": [
+        {
+          "files": 0,
+          "suites": 1,
+          "confirms": 0,
+          "diagnoses": 0
+        },
+        {
+          "files": 1,
+          "suites": 18,
+          "confirms": 0,
+          "diagnoses": 0
+        },
+        {
+          "files": 2,
+          "suites": 153,
+          "confirms": 12,
+          "diagnoses": 0
+        },
+        {
+          "files": 3,
+          "suites": 816,
+          "confirms": 183,
+          "diagnoses": 0
+        },
+        {
+          "files": 4,
+          "suites": 3060,
+          "confirms": 1210,
+          "diagnoses": 0
+        },
+        {
+          "files": 5,
+          "suites": 8568,
+          "confirms": 4749,
+          "diagnoses": 288
+        }
+      ],
+      "adaptive_worst_case": 4,
+      "signatures": {
+        "000": {
+          "fixed": "00000",
+          "adaptive": "0000"
+        },
+        "001": {
+          "fixed": "00001",
+          "adaptive": "0001"
+        },
+        "010": {
+          "fixed": "00010",
+          "adaptive": "0010"
+        },
+        "011": {
+          "fixed": "00011",
+          "adaptive": "0011"
+        },
+        "100": {
+          "fixed": "00100",
+          "adaptive": "0100"
+        },
+        "101": {
+          "fixed": "01100",
+          "adaptive": "0101"
+        },
+        "110": {
+          "fixed": "10000",
+          "adaptive": "1010"
+        },
+        "111": {
+          "fixed": "11000",
+          "adaptive": "1011"
+        }
+      }
+    },
+    "rows": 59631,
+    "by_protocol": {
+      "A": 8,
+      "D": 3312,
+      "H": 60,
+      "L": 9430,
+      "P": 46677,
+      "Q": 144
+    },
+    "transcript_sha256": "af14ed647c475c8915d3aefc4afa9c399c89e72ba2407b8688867f306aa89528"
+  },
+  "examples": {
+    "The payer is someone else": {
+      "query": "D,2,1,1,0,1,10,12000,10,39",
+      "response": "-,-,-,1,0,0"
+    },
+    "The evidence is incomplete": {
+      "query": "D,2,1,1,2,1,10,12000,10,39",
+      "response": "?,?,?,1,0,0"
+    },
+    "The agreement crosses commencement": {
+      "query": "D,2,1,1,1,1,10,12000,10,39",
+      "response": "10,10,10,1,12000,12000"
+    },
+    "A licence outside the housing rule": {
+      "query": "D,2,0,1,1,1,10,12000,10,39",
+      "response": "x,x,x,1,0,0"
+    },
+    "The old reference survives in one place": {
+      "query": "P,1,6,1,1,1,2,1,2,3,4,1,1,1,5,1,1,4",
+      "response": "1,1,1,1,1,1,0"
+    },
+    "The second route hides the error": {
+      "query": "P,1,6,1,1,1,2,1,1,3,4,1,1,0,5,1,0,4",
+      "response": "1,1,1,1,1,1,0"
+    },
+    "The grant came second": {
+      "query": "P,1,5,1,1,1,0,1,1,2,3,1,2,0,4,1,0,5",
+      "response": "1,1,1,?,?,1,0"
+    },
+    "The new text starts tomorrow": {
+      "query": "P,1,6,1,1,1,2,1,2,3,4,1,1,0,5,1,0,4",
+      "response": "1,1,1,1,1,1,0"
+    }
+  },
+  "propositions": {
+    "Deposit.receipt": {
+      "type": "∀ e, before e = proposed e",
+      "line": 6,
+      "end": 10
+    },
+    "Deposit.relocation": {
+      "type": "∀ start es, ledger before es = ledger (after start) es",
+      "line": 12,
+      "end": 20
+    },
+    "Deposit.changeOfText": {
+      "type": "∀ e : Entry, useInsertion e.agreement e = true ∧ useInsertion (e.agreement + 1) e = false ∧ after e.agreement e = after (e.agreement + 1) e",
+      "line": 22,
+      "end": 25
+    },
+    "Deposit.recover": {
+      "type": "∀ xs d, reached xs (d+29) = reached xs (d+28) + onDay xs d",
+      "line": 27,
+      "end": 34
+    },
+    "Deposit.sufficientAndNecessary": {
+      "type": "∀ xs ys, (∀ k, reached xs k = reached ys k) ↔ (∀ d, onDay xs d = onDay ys d)",
+      "line": 45,
+      "end": 60
+    },
+    "Deposit.cannotMerge": {
+      "type": "∀ d e a b t, d < e → 0 < a → 0 < b → reached [(d,a), (e,b)] (d+29) ≠ reached [(t,a+b)] (d+29)",
+      "line": 62,
+      "end": 65
+    },
+    "Deposit.inclusiveCount": {
+      "type": "∀ d other, agreementDay d none + 1 = d + 15 ∧ repaymentEnd d none = d + 20 ∧ agreementDay d (some other) = other ∧ repaymentEnd d (some other) = other + 6",
+      "line": 67,
+      "end": 70
+    },
+    "Record.recording": {
+      "type": "∀ f, section8 order f = proposed f",
+      "line": 76,
+      "end": 79
+    },
+    "Record.continuity": {
+      "type": "∀ start f, section8 order f = after start f",
+      "line": 81,
+      "end": 86
+    },
+    "Record.changeOfText": {
+      "type": "∀ f : File, useSubstitution f.begun f = true ∧ useSubstitution (f.begun + 1) f = false ∧ after f.begun f = after (f.begun + 1) f",
+      "line": 88,
+      "end": 91
+    },
+    "Record.scopeOfCaution": {
+      "type": "∀ start f, cautious (section8 order) f = cautious (after start) f ∧ (cautious (after start) f = .review ↔ section8 order f = some true ∧ f.notified ≤ f.granted)",
+      "line": 93,
+      "end": 100
+    },
+    "Record.earlierNotice": {
+      "type": "∀ start (f : File), f.notified < start → start ≤ f.begun → cautious (section8 order) f = .meets → useSubstitution start f = true ∧ cautious (after start) f = .meets ∧ cautious (after start) (discard start f) = .fails",
+      "line": 102,
+      "end": 113
+    },
+    "Record.probe": {
+      "type": "∀ p notice n a r, section8 (labels n a r) (file notice p) = some (answer (n,a,r) (notice,p))",
+      "line": 121,
+      "end": 125
+    },
+    "Record.grouped": {
+      "type": "∀ (new old : List Probe) n a r, ((new.map fun p => section8 (labels n a r) (file true p)), (old.map fun p => section8 (labels n a r) (file false p))) = ((report new old n a r).1.map some, (report new old n a r).2.map some)",
+      "line": 127,
+      "end": 131
+    },
+    "Record.twoToConfirm": {
+      "type": "confirms pair [] ∧ ∀ new old, confirms new old → 2 ≤ new.length + old.length",
+      "line": 147,
+      "end": 167
+    },
+    "Record.fiveToDiagnose": {
+      "type": "diagnoses triple pair ∧ ∀ new old, diagnoses new old → 5 ≤ new.length + old.length",
+      "line": 226,
+      "end": 245
+    },
+    "Record.fourAdaptive": {
+      "type": "(∀ n a r m b s : Bool, adaptive (n,a,r) = adaptive (m,b,s) → n = m ∧ a = b ∧ r = s) ∧ (∀ first second third, ¬ ∀ x y, three first second third x = three first second third y → x = y)",
+      "line": 257,
+      "end": 292
+    }
+  },
+  "negative_controls": [
+    {
+      "claim": "Deposit.receipt",
+      "change": "Backdate a conversion to payment of the holding deposit.",
+      "term": "proposed ⟨.toSecurity, true, true, some true, 1, 10, 12000⟩",
+      "before": ".credited 10",
+      "after": ".credited 1"
+    },
+    {
+      "claim": "Deposit.receipt",
+      "change": "Apply the receipt fiction to first rent.",
+      "term": "proposed ⟨.firstRent, true, true, some true, 1, 10, 8000⟩",
+      "before": ".noDate",
+      "after": ".credited 10"
+    },
+    {
+      "claim": "Deposit.receipt",
+      "change": "Treat disputed payer consent as proved.",
+      "term": "proposed ⟨.toSecurity, true, true, none, 1, 10, 12000⟩",
+      "before": ".unresolved",
+      "after": ".credited 10"
+    },
+    {
+      "claim": "Deposit.changeOfText",
+      "change": "Choose the statutory provision by payment date.",
+      "term": "useInsertion 10 ⟨.toSecurity, true, true, some true, 1, 10, 12000⟩",
+      "before": "true",
+      "after": "false"
+    },
+    {
+      "claim": "Deposit.recover",
+      "change": "Count the section 213 receipt day as day zero.",
+      "term": "reached [(1, 12000)] 30",
+      "before": "12000",
+      "after": "0"
+    },
+    {
+      "claim": "Deposit.inclusiveCount",
+      "change": "Implement the default deadline as receipt plus fifteen.",
+      "term": "agreementDay 1 none",
+      "before": "15",
+      "after": "16"
+    },
+    {
+      "claim": "Record.recording",
+      "change": "Omit the notice occurrence from the 2001 substitution.",
+      "term": "section8 order (file true accessOnly)",
+      "before": "some true",
+      "after": "some false"
+    },
+    {
+      "claim": "Record.recording",
+      "change": "Omit the access occurrence from the 2001 substitution.",
+      "term": "section8 order (file true accessOnly)",
+      "before": "some true",
+      "after": "some false"
+    },
+    {
+      "claim": "Record.recording",
+      "change": "Omit the written response occurrence from the 2001 substitution.",
+      "term": "section8 order (file true replyOnly)",
+      "before": "some true",
+      "after": "some false"
+    },
+    {
+      "claim": "Record.recording",
+      "change": "Count an access interval that began before grant.",
+      "term": "proposed { file true accessOnly with granted := 3 }",
+      "before": "some false",
+      "after": "some true"
+    },
+    {
+      "claim": "Record.recording",
+      "change": "Accept an oral response with no alternative access.",
+      "term": "proposed { file true replyOnly with written := false }",
+      "before": "some false",
+      "after": "some true"
+    },
+    {
+      "claim": "Record.recording",
+      "change": "Admit a response from a person without the required authority.",
+      "term": "proposed { file true replyOnly with officer := .other }",
+      "before": "some false",
+      "after": "some true"
+    },
+    {
+      "claim": "Record.continuity",
+      "change": "Discard a valid notice predating the commencement of the draft.",
+      "term": "after 2 (file true accessOnly)",
+      "before": "some true",
+      "after": "some false"
+    },
+    {
+      "claim": "Record.changeOfText",
+      "change": "Leave works starting exactly at commencement on the former text.",
+      "term": "useSubstitution 6 (file true accessOnly)",
+      "before": "true",
+      "after": "false"
+    },
+    {
+      "claim": "Record.scopeOfCaution",
+      "change": "Resolve a tied event order without the review flag.",
+      "term": "cautious (section8 order) { file true accessOnly with granted := 1 }",
+      "before": ".review",
+      "after": ".meets"
+    },
+    {
+      "claim": "Record.probe",
+      "change": "Require success on both alternatives in the diagnostic experiment.",
+      "term": "passes accessOnly true true",
+      "before": "true",
+      "after": "false"
+    },
+    {
+      "claim": "Record.fiveToDiagnose",
+      "change": "Replace the distinguishing fifth test with a duplicate.",
+      "term": "report triple pair true false false",
+      "before": "([false,false,true],[false,false])",
+      "after": "([false,false,false],[false,false])"
+    },
+    {
+      "claim": "Record.fourAdaptive",
+      "change": "Always use the old notice label for the adaptive follow-up.",
+      "term": "adaptive (true,true,true)",
+      "before": "(true,false,true,true)",
+      "after": "(true,false,false,false)"
+    }
+  ]
+}

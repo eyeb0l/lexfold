@@ -1,0 +1,60 @@
+[
+  {
+    "id": "tax",
+    "draft": "TX-D1",
+    "title": "Which figure has to reach £1,000?",
+    "finding": "Two plausible misreadings require different tests. The gross-amount shortcut can fail up to £4,999.95 assessed. Excluding exact 80% deductions can first fail at £5,000.",
+    "limits": "The two inputs are settled, non-negative whole-penny amounts under section 59A. This checks the ordinary income tax thresholds only. It does not calculate the inputs, a bill, a reduction claim or an amount collectible.",
+    "claims": [
+      {"name": "Tax.restatement", "statement": "On whole-penny inputs, the statutory comparison agrees with taking the larger of £1,000 and one fifth of the assessment rounded up to a penny."},
+      {"name": "Tax.deductionTest", "statement": "The threshold is met exactly when the excess reaches £1,000 and deductions do not exceed four fifths of the assessment."},
+      {"name": "Tax.equalityGap", "statement": "Excluding exact 80% deductions changes the answer precisely at that equality when the assessment is at least £5,000."},
+      {"name": "Tax.equalityGrid", "statement": "A whole-penny deduction can expose that exclusion precisely for assessments of £5,000 or more divisible by five pence."},
+      {"name": "Tax.grossGap", "statement": "Testing the gross assessment instead changes the answer exactly when it reaches £1,000, the excess does not, and the proportion still qualifies."},
+      {"name": "Tax.grossBand", "statement": "Some deduction exposes the gross-amount shortcut exactly for assessments from £1,000 to £4,999.95 inclusive."},
+      {"name": "Tax.separateTests", "statement": "Even varying the deduction cannot expose both of those errors at a single assessment."},
+      {"name": "Tax.stageComparison", "statement": "With the two Stage 13 inputs set to the excess and assessment, its exact-arithmetic branch agrees with the statutory comparison."},
+      {"name": "Tax.labelGap", "statement": "After the cash minimum is met, the workbook label read literally differs from its formula exactly when the balance is at most one fifth of the total."},
+      {"name": "Tax.removeCharge", "statement": "If a separate charge enters both amounts additively and is removed from both before comparison, the original result is restored."}
+    ],
+    "examples": [
+      {"label": "Exactly on both boundaries", "inputs": {"assessed": 500000, "deducted": 400000}, "expected": true, "reason": "The £1,000 excess is exactly one fifth of £5,000. Both minima include equality."},
+      {"label": "A penny on both figures", "inputs": {"assessed": 500001, "deducted": 400001}, "expected": false, "reason": "The excess stays at £1,000. Five times that amount falls a penny short of the assessment."},
+      {"label": "The wrong amount", "inputs": {"assessed": 200000, "deducted": 150000}, "expected": false, "reason": "A quarter remains, but the £500 excess fails the cash test. Using the £2,000 assessment for that test reverses the answer."},
+      {"label": "Last possible gross-amount error", "inputs": {"assessed": 499995, "deducted": 399996}, "expected": false, "reason": "The £999.99 excess meets one fifth exactly and still misses the cash threshold."},
+      {"label": "A penny beyond that limit", "inputs": {"assessed": 499996, "deducted": 399997}, "expected": false, "reason": "Even £999.99 now fails the fraction. Every whole-penny excess that meets one fifth also meets the cash test."},
+      {"label": "The label fails in reverse", "inputs": {"assessed": 600000, "deducted": 500000}, "expected": false, "reason": "£1,000 falls below £1,200. The workbook formula stops here. Its label, read literally, asks only whether the two numbers are equal."},
+      {"label": "Cash minimum with no deduction", "inputs": {"assessed": 100000, "deducted": 0}, "expected": true, "reason": "The whole assessment remains outstanding. The cash threshold is met exactly."},
+      {"label": "No positive excess", "inputs": {"assessed": 0, "deducted": 0}, "expected": false, "reason": "There is no positive excess. No division by a zero assessment is needed."}
+    ]
+  },
+  {
+    "id": "repair",
+    "draft": "DR-CON-01",
+    "title": "How much time remains after a failed repair?",
+    "finding": "On an ordinary 30-day clock, a day-24 request makes the two dates coincide. An earlier request leaves more than seven days. Giving everyone just seven can cut the period by 23 days.",
+    "limits": "Day 1 is the first running day. Assume one qualifying request or agreement in a period of 1 to 30 days. If goods arrive in response, they still do not conform. The model cannot decide whether a right exists, has been exercised or may be exercised now.",
+    "claims": [
+      {"name": "Repair.inclusive", "statement": "Counting both endpoints adds one more day than subtracting the two dates."},
+      {"name": "Repair.restatement", "statement": "For a receipt on or after the request, adding each stopped day and comparing the two dates gives the same limit as the draft calculation."},
+      {"name": "Repair.remainingTime", "statement": "The days after receipt equal the larger of seven and the days left when the request was made, including the request day."},
+      {"name": "Repair.sevenDayLoss", "statement": "Always allowing seven days loses the excess, if any, of the original limit over the request day plus six."},
+      {"name": "Repair.largestLoss", "statement": "On the modelled clocks the largest loss is 23 days. It occurs exactly for a day-one request in a 30-day period."},
+      {"name": "Repair.candidatesTie", "statement": "The extended limit and seven-day minimum coincide exactly when the request day plus six equals the original last day."},
+      {"name": "Repair.oneDayLoss", "statement": "Omitting one endpoint shortens the answer by one day exactly when more than seven days would otherwise remain."},
+      {"name": "Repair.pendingOnly", "statement": "Only a request inside the modelled period with no receipt date returns a pending result."},
+      {"name": "Repair.completeOnly", "statement": "A date is returned exactly for an in-scope request and a receipt on or after that request, and equals the source calculation."}
+    ],
+    "examples": [
+      {"label": "Request on the first day", "inputs": {"limit": 30, "request": 1, "receipt": 3}, "expected": 33, "reason": "No day has yet run. All 30 remain after receipt. Giving just seven would lose 23 days."},
+      {"label": "A short wait early on", "inputs": {"limit": 30, "request": 3, "receipt": 5}, "expected": 33, "reason": "Days 3, 4 and 5 all count towards the pause. The original limit moves to day 33, well beyond day 12."},
+      {"label": "The watch in the business guide", "inputs": {"limit": 30, "request": 25, "receipt": 39}, "expected": 46, "reason": "A watch comes back two weeks after the request. Six unused days remain, so the seven-day minimum decides the result."},
+      {"label": "Two days earlier", "inputs": {"limit": 30, "request": 23, "receipt": 39}, "expected": 47, "reason": "Keep receipt on day 39 but move the request to day 23. Eight days remain. A fixed seven-day answer now loses a day."},
+      {"label": "Same-day tie", "inputs": {"limit": 30, "request": 24, "receipt": 24}, "expected": 31, "reason": "Even a same-day response pauses the clock for one day. Both routes end on day 31."},
+      {"label": "A late request", "inputs": {"limit": 30, "request": 29, "receipt": 32}, "expected": 39, "reason": "The four-day pause extends the original limit to day 34. The seven days after receipt run to day 39."},
+      {"label": "A shorter original period", "inputs": {"limit": 5, "request": 4, "receipt": 5}, "expected": 12, "reason": "Assume a five-day perishable-goods period. The minimum runs to day 12, beyond the extended end on day 7."},
+      {"label": "Nothing received yet", "inputs": {"limit": 30, "request": 5, "receipt": null}, "expected": "pending", "reason": "The end of the wait is unknown. Section 23 may matter before the goods come back."},
+      {"label": "An impossible sequence", "inputs": {"limit": 30, "request": 5, "receipt": 4}, "expected": "outside", "reason": "A response cannot precede its request. The dates need checking before any result can be given."}
+    ]
+  }
+]

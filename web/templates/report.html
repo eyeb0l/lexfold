@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, row, heading %}
+{% block main %}
+{{ intro('Research', 'Read the findings in order, or start with a question. The evidence behind each study is available to inspect and reuse.') }}
+<div class="reading-grid">
+  <nav class="rail" aria-label="Research sections">
+    <div class="contents">
+      {% for name in groups %}
+      <a href="#{{ name|slug }}">{{ name }}</a>
+      {% endfor %}
+      <a href="#fieldwork">Fieldwork and drafts</a>
+      <div class="other-links"><a download href="downloads/report.md">{{ icon('download',17) }} Full report in Markdown</a></div>
+    </div>
+  </nav>
+  <div>
+    {% for name, chapters in groups.items() %}
+    <section class="reading-group" id="{{ name|slug }}">
+      <h2>{{ name }}</h2>
+      {% for chapter in chapters %}
+      {{ row(chapter.key + '.html',chapter.title,description=chapter.description, side=chapter.minutes|string + ' min', heading='h3') }}
+      {% endfor %}
+    </section>
+    {% endfor %}
+    <section class="reading-group" id="fieldwork">
+      <h2>Fieldwork and drafts</h2>
+      {{ row('decisions.html','Search the Supreme Court judgments', heading='h3') }}
+      {{ row('acts.html','Read the Acts and Measures of 2025', heading='h3') }}
+      {{ row('pointers.html','Check links inside the Acts of 2025', heading='h3') }}
+      {{ row('areas.html','Studies by area of law', heading='h3') }}
+      {{ row('catalogue.html', 'The reform catalogue', heading='h3') }}
+      {{ row('reassessment.html', 'December decisions on all 35 proposals', heading='h3') }}
+      {{ row('proof-library.html','The proof library', description='Read the conclusions, inspect the Lean or check one study independently.', heading='h3') }}
+      {{ row('proofs.html','Seven drafts put to the test', heading='h3') }}
+      {{ row('drafts.html','Read the proposed clauses', heading='h3') }}
+    </section>
+  </div>
+</div>
+{% endblock %}

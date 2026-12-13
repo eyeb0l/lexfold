@@ -1,0 +1,5 @@
+{% from 'icons.html' import icon %}
+<details class="citations">
+  <summary>{{ icon('note',16) }} {{ citations|length }} sources for this passage {{ icon('down',14) }}</summary>
+  <ul>{% for href, title in citations %}<li><a href="{{ href }}">{{ title }} {{ icon('leave',14) }}</a></li>{% endfor %}</ul>
+</details>

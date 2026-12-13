@@ -1,0 +1,50 @@
+{
+  "enacted": "asp/2025/12/enacted",
+  "paragraph": "schedule-3-paragraph-2",
+  "as_at": "2026-12-01",
+  "insertions": [
+    {
+      "amendment": "2-f", "section": "16ZA", "supporter": "3B", "person": "3C", "ref": "p10257",
+      "notice": {"path": ["3E", "a"], "index": 446, "panel": "8ea223fa"},
+      "continuation": {"path": ["3F", "b", "i"], "index": 448, "panel": "8fe4a70e"},
+      "act_pages": [114, 114, 114], "bill_pages": [112, 112, 112]
+    },
+    {
+      "amendment": "4-h", "section": "16D", "supporter": "6B", "person": "6C", "ref": "p10489",
+      "notice": {"path": ["6E", "a"], "index": 452},
+      "continuation": {"path": ["6F", "b", "i"], "index": 454},
+      "act_pages": [116, 116, 117], "bill_pages": [114, 114, 115]
+    },
+    {
+      "amendment": "7-f", "section": "17ZA", "supporter": "3B", "person": "3C", "ref": "p10708",
+      "notice": {"path": ["3E", "a"], "index": 458, "panel": "ab0b6937"},
+      "continuation": {"path": ["3F", "b", "i"], "index": 460, "panel": "8a28c0e2"},
+      "act_pages": [118, 118, 119], "bill_pages": [116, 116, 117]
+    },
+    {
+      "amendment": "11", "section": "17BA", "supporter": "6", "person": "7", "ref": "p10919",
+      "notice": {"path": ["9", "a"], "index": 481},
+      "continuation": {"path": ["10", "b", "i"], "index": 490},
+      "act_pages": [120, 121, 121], "bill_pages": [118, 119, 119]
+    },
+    {
+      "amendment": "12-h", "section": "17DA", "supporter": "5B", "person": "5C", "ref": "p11138",
+      "notice": {"path": ["5E", "a"], "index": 494},
+      "continuation": {"path": ["5F", "b", "i"], "index": 496},
+      "act_pages": [122, 122, 123], "bill_pages": [120, 120, 121]
+    }
+  ],
+  "separate_question": {
+    "amendment": "7-f", "section": "17ZA", "path": ["3E", "b"],
+    "act_pages": [118, 119], "bill_pages": [116, 117],
+    "unlinked_words": "under subsection (3) of that fact",
+    "ministers": ["section-17ZA-2", "section-17-9", "section-17-10"],
+    "board": ["section-17ZA-3", "section-17-6", "section-17-8"],
+    "comparison": "schedule-3-paragraph-2-9-d",
+    "illustration": {
+      "notification": "section-16-1-a",
+      "licence": "ukpga/1993/9/part/I/2026-12-01",
+      "provisions": ["section-27-1", "section-3AA-1", "section-12-3", "section-12-4A", "section-12AA-1"]
+    }
+  }
+}

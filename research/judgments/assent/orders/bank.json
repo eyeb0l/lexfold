@@ -1,0 +1,48 @@
+{
+  "citation": "[2025] UKSC 2",
+  "press": "https://supremecourt.uk/cases/press-summary/uksc-2023-0101",
+  "as_printed": {
+    "lead": "Lady Rose",
+    "agree": [
+      "Lord Lloyd-Jones",
+      "Lord Briggs",
+      "Lord Hamblen",
+      "Lord Leggatt"
+    ],
+    "dissent": [
+      "Lord Briggs"
+    ],
+    "direction": "dismiss"
+  },
+  "pins": [
+    122,
+    123,
+    124,
+    145
+  ],
+  "receipt": {
+    "bytes": 167046,
+    "file": "rbc-summary.pdf",
+    "http": 200,
+    "observed": "2026-12-13T11:08:38+00:00",
+    "sha256": "7820b5fde6344f6c72e312ba32ee14541af058709e674c20b0508045122fffe9",
+    "url": "https://supremecourt.uk/uploads/uksc_2023_0101_press_summary_updated_8c88335044.pdf"
+  },
+  "pdf": {
+    "pages": 4,
+    "checks": {
+      "1": {
+        "sha256": "029e43ec5d0819bfe5de72ae1c634bfcd339d93bff5cdf5045f068080eaafbbe"
+      },
+      "2": {
+        "sha256": "459a350dd5a8b55d746859863701059b9b1a8a74ebf4c602765600027f86a969"
+      },
+      "3": {
+        "sha256": "84765cf071e5b266973a0b32bde59cfd1c2a8c0382173cfddba77f59acb75f96"
+      },
+      "4": {
+        "sha256": "fecc6eac3aa86ae3f700f6ac1bdcce1d662b2046d564ead863cbef1098661d95"
+      }
+    }
+  }
+}

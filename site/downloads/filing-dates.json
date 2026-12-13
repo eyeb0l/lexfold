@@ -1,0 +1,122 @@
+[
+  {
+    "id": "after-expiry",
+    "scheme": "game",
+    "start": "2024-10-30",
+    "last": "2024-12-31",
+    "effective": "2022-02-01",
+    "upload": "2025-02-03",
+    "filed": "2025-03-20",
+    "event": "expiry",
+    "through": "2025-01-31",
+    "completed": null,
+    "pattern": "100",
+    "passes": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ]
+  },
+  {
+    "id": "before-expiry",
+    "scheme": "game",
+    "start": "2024-10-30",
+    "last": "2024-12-31",
+    "effective": "2022-02-01",
+    "upload": "2025-01-15",
+    "filed": "2025-03-20",
+    "event": "expiry",
+    "through": "2025-01-31",
+    "completed": null,
+    "pattern": "110",
+    "passes": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "intervening-final",
+    "scheme": "film",
+    "start": "2024-10-30",
+    "last": "2024-12-31",
+    "effective": "2025-01-02",
+    "upload": "2025-01-15",
+    "filed": "2025-03-20",
+    "event": "supersession",
+    "through": "2025-03-02",
+    "completed": "2025-01-31",
+    "pattern": "010",
+    "passes": [
+      false,
+      false,
+      false,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "still-live",
+    "scheme": "game",
+    "start": "2024-10-30",
+    "last": "2024-12-31",
+    "effective": "2022-04-01",
+    "upload": "2025-01-15",
+    "filed": "2025-03-20",
+    "event": "expiry",
+    "through": "2025-03-31",
+    "completed": null,
+    "pattern": "111",
+    "passes": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "already-lapsed",
+    "scheme": "game",
+    "start": "2024-10-30",
+    "last": "2024-12-31",
+    "effective": "2021-12-01",
+    "upload": "2025-01-15",
+    "filed": "2025-03-20",
+    "event": "expiry",
+    "through": "2024-11-30",
+    "completed": null,
+    "pattern": "000",
+    "passes": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "id": "later-final",
+    "scheme": "film",
+    "start": "2024-10-30",
+    "last": "2024-12-31",
+    "effective": "2025-01-02",
+    "upload": "2025-01-15",
+    "filed": "2025-03-20",
+    "event": "supersession",
+    "through": "2025-04-02",
+    "completed": "2025-01-31",
+    "pattern": "011",
+    "passes": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+]

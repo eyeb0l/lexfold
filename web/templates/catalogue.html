@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, row, filters %}
+{% block main %}
+{{ intro('Reform proposals', 'Each proposal starts with a practical question. Read our December decision alongside the original proposal, the case against it and the sources for both.') }}
+<div class="subnav"><a aria-current="page" href="catalogue.html">All proposals</a><a href="reassessment.html">December decisions</a><a href="areas.html">By area of law</a><a href="roadmap.html#programme">By priority</a><a href="reviews.html">Original reviews</a></div>
+{{ filters('catalogue', 'Find a proposal', options, 'Try “deposit” or “TX-01”') }}
+<div class="collection catalogue" id="catalogue">
+  {% for item in items %}
+  {% set g = guide[item.id] %}
+  <article data-item data-area="{{ item.area }}" data-scope="{{ g.scope }}" data-kind="{{ item.kinds|join('|') }}" data-decision="{{ item.note.action }}" data-search="{{ item.search }}">
+    <a href="{{ item.id }}.html" class="row">
+      <div class="sidelabel"><span class="row-tag">{{ item.id }}</span><span>{{ item.area }}</span><span>{{ g.scope }}</span><span class="decision">{{ item.decision }}</span></div>
+      <div><h2>{{ g.question }}</h2><p>{{ g.answer }}</p></div>
+      {{ icon('east') }}
+    </a>
+  </article>
+  {% endfor %}
+</div>
+{% endblock %}

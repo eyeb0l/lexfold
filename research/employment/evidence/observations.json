@@ -1,0 +1,222 @@
+{
+  "observed_utc": "2026-12-13",
+  "sources": {
+    "publication": {
+      "url": "https://www.gov.uk/government/publications/check-employment-status-for-tax-cest-2019-enhancement",
+      "bytes": 94601,
+      "sha256": "538383c908a697d9c1aeda77565eb44de398333fb3273dd49e686fd6bd08b476",
+      "normalised": {
+        "characters": 6080,
+        "sha256": "81a2296a81e8bebfe09b4bb25172e23c3c0cf6e40c7809c6614bbeb701cf9c64"
+      },
+      "marker_counts": [
+        3,
+        2
+      ],
+      "links": [
+        "https://assets.publishing.service.gov.uk/media/68120076eb665b24fe008558/Check_Employment_Status_For_Tax_tool_logic.ods"
+      ]
+    },
+    "service": {
+      "url": "https://www.gov.uk/guidance/check-employment-status-for-tax",
+      "bytes": 87195,
+      "sha256": "4ac72bb9449d16bb67df1c41c45dd63ad7ab33f1355919b08903e8cc15688d5a",
+      "normalised": {
+        "characters": 6805,
+        "sha256": "3e507ad5b2056b0cd03d5b48ab6e5415775cbc5ac33882d61d7ca2b88a8f2fa9"
+      },
+      "marker_counts": [
+        3,
+        1
+      ],
+      "links": []
+    },
+    "tribunal": {
+      "url": "https://www.gov.uk/employment-tribunal-decisions/mr-m-cope-v-ramsay-health-care-uk-operations-ltd-2407426-slash-2024",
+      "bytes": 67684,
+      "sha256": "8bd15c7635653f40ebce061346b3adb906a4aec6380e0e6794f0a7ea870de9c2",
+      "normalised": {
+        "characters": 3993,
+        "sha256": "9580d617f65be8d618c6abb8db9b042476ff1441c628f1fda11550ed03e75495"
+      },
+      "marker_counts": [
+        1,
+        1,
+        3,
+        2
+      ],
+      "links": [
+        "https://assets.publishing.service.gov.uk/media/69f488444b0f7395324fbbe3/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426_2024_-_Reasons.pdf",
+        "https://assets.publishing.service.gov.uk/media/6ab123b93f8e4e96a6a66ac1/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426-2024.pdf",
+        "https://assets.publishing.service.gov.uk/media/6ab123e6ce3f006bd4346d77/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426.2024_Corr.pdf"
+      ]
+    },
+    "esm11006": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11006",
+      "bytes": 66207,
+      "sha256": "bb4b4510a0bcf74d174253db5df2a7be56a576ef4e010f8d9217a6a8779dcec6",
+      "normalised": {
+        "characters": 4639,
+        "sha256": "5ef0c35ab2c2ba72809cd213e743a963ab25458a4ca18484d53729ae0f7c1101"
+      },
+      "marker_counts": [
+        1,
+        1
+      ],
+      "links": []
+    },
+    "esm11045": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11045",
+      "bytes": 63211,
+      "sha256": "cf7ee601f9a5bfa020394353e1fc1a546ff30737944bff89f1c3d8da5107822f",
+      "normalised": {
+        "characters": 2449,
+        "sha256": "225aeee8101c509981939cf5d49b2a6e7626252342bf83a50b808bdff573ed31"
+      },
+      "marker_counts": [
+        1,
+        3
+      ],
+      "links": []
+    },
+    "esm11055": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11055",
+      "bytes": 63267,
+      "sha256": "93ca0ddca6043f14cca863e4d6f4bd16c524a81ffa0a78f45b0b26ce63d11763",
+      "normalised": {
+        "characters": 2384,
+        "sha256": "503cfe4085e4b855ae12585ace84a68e0e4c4e5a6d1662aa33a69253fca73fb9"
+      },
+      "marker_counts": [
+        1,
+        1,
+        1
+      ],
+      "links": []
+    },
+    "esm11105": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11105",
+      "bytes": 63316,
+      "sha256": "8fa97e7a4acd0d86240bf0179610ae7511ad045cee38cc646f1ca8d4f1d02b9f",
+      "normalised": {
+        "characters": 2601,
+        "sha256": "757921127b67539f90f1448c009cdc7c46918c318beeb40f7bb5b2ae343c9a7d"
+      },
+      "marker_counts": [
+        2,
+        1
+      ],
+      "links": []
+    },
+    "esm11125": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11125",
+      "bytes": 61189,
+      "sha256": "6acc27a2db9e8ee11838084863be07f3b6aa18ec06cdf5059b0a9be7b9154bff",
+      "normalised": {
+        "characters": 666,
+        "sha256": "3fb900a361e36e210ced30e7abede408f5237f996ea41db94b1054aca9356dc5"
+      },
+      "marker_counts": [
+        1,
+        1
+      ],
+      "links": []
+    },
+    "esm11130": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11130",
+      "bytes": 61960,
+      "sha256": "568b6ba3c985e0d2630531b8202d3fa6c62d04dfcd9bc227804c9772eeb66171",
+      "normalised": {
+        "characters": 1338,
+        "sha256": "0dff29bf81370c625c2d546c8157bd3b66d682a7acbbb31b4de0cb9c03e2d16d"
+      },
+      "marker_counts": [
+        1,
+        1
+      ],
+      "links": []
+    },
+    "esm11135": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11135",
+      "bytes": 63389,
+      "sha256": "d470450da713ff06974096df9250d00f70c88b652cb18fc3c5ea8ece77b796ae",
+      "normalised": {
+        "characters": 2692,
+        "sha256": "1e0d15058fbd364600e843a847849cd2cac5b9382382b1ad5570cfe8ce943712"
+      },
+      "marker_counts": [
+        2,
+        2,
+        2
+      ],
+      "links": []
+    },
+    "esm11170": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11170",
+      "bytes": 61814,
+      "sha256": "8ed7877d174aecd2a0df25a6bb2df18b02a751fae67acdffc9ccc4d43bb4355b",
+      "normalised": {
+        "characters": 2032,
+        "sha256": "2970f3fe60ba85daa76cbb0a0a7834be6b025e73d28034669cd8ee2cd183d6d8"
+      },
+      "marker_counts": [
+        1,
+        1
+      ],
+      "links": []
+    },
+    "reasons": {
+      "url": "https://assets.publishing.service.gov.uk/media/69f488444b0f7395324fbbe3/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426_2024_-_Reasons.pdf",
+      "bytes": 408396,
+      "sha256": "22a6b96e4c933ea5d9b132856536a947e29f86206a42a99954bc8716c3a00eba",
+      "pages": 33,
+      "paragraph_110_page": 26,
+      "sections": {
+        "1–109 and headings": {
+          "characters": 61432,
+          "sha256": "48a63742ff18c8d515caaf591c0c51f8ce05c5896ce95124e3490d1065d6df09"
+        },
+        "110": {
+          "characters": 706,
+          "sha256": "b35b0bb72cc1b6c63b9d0fc4c5dc69ab8ca8ea8ee16adf0bef32b3c63f3d86f3"
+        },
+        "111–120": {
+          "characters": 7336,
+          "sha256": "a2c580acaf65aebf9fae6d5a83797e5c716503f7bd2b931eab2ffc6d4a1082ae"
+        }
+      }
+    },
+    "certificate": {
+      "url": "https://assets.publishing.service.gov.uk/media/6ab123b93f8e4e96a6a66ac1/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426-2024.pdf",
+      "bytes": 20117,
+      "sha256": "d5e292c7fbb1626c321333a7fedf4a6f3c29d77140950b020b8d5f7ff48e46dd",
+      "pages": 1
+    },
+    "corrected": {
+      "url": "https://assets.publishing.service.gov.uk/media/6ab123e6ce3f006bd4346d77/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426.2024_Corr.pdf",
+      "bytes": 128773,
+      "sha256": "f5563c38f11d4957a909aacad3c4944a91f204bc67ce26cb422d5a8d7172fbf7",
+      "pages": 34,
+      "paragraph_110_page": 27,
+      "sections": {
+        "1–109 and headings": {
+          "characters": 61432,
+          "sha256": "48a63742ff18c8d515caaf591c0c51f8ce05c5896ce95124e3490d1065d6df09"
+        },
+        "110": {
+          "characters": 882,
+          "sha256": "04213c9cc023463dfc8a5e5c68143d305945658cfefdc23cbcf52c06bf3b4e10"
+        },
+        "111–120": {
+          "characters": 7336,
+          "sha256": "a2c580acaf65aebf9fae6d5a83797e5c716503f7bd2b931eab2ffc6d4a1082ae"
+        }
+      }
+    },
+    "spreadsheet": {
+      "url": "https://assets.publishing.service.gov.uk/media/68120076eb665b24fe008558/Check_Employment_Status_For_Tax_tool_logic.ods",
+      "bytes": 28251,
+      "sha256": "effb7466fe8ac4b62ee42b8a4388f0f85bb3186cffc0953a9b38befc8c5196ae"
+    }
+  }
+}

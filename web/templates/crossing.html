@@ -1,0 +1,43 @@
+{% from "icons.html" import icon %}
+
+<figure id="two-schedules" class="two-schedules">
+  <figcaption>Universal Credit Act 2025 <span>Paragraph (6) in two amendments</span></figcaption>
+  <blockquote>{{ data.opening }}<mark>{{ data.mark }}</mark> “relevant evidence”…</blockquote>
+  <div class="schedule-switch">
+    <fieldset>
+      <legend>Edition</legend>
+      <label><input type="radio" name="edition" value="enacted" checked> As enacted</label>
+      <label><input type="radio" name="edition" value="2026-12-01"> 1 December 2026</label>
+    </fieldset>
+    <fieldset>
+      <legend>View on legislation.gov.uk</legend>
+      <label><input type="radio" name="scope" value="whole" checked> Whole Act</label>
+      <label><input type="radio" name="scope" value="part"> Individual provision</label>
+    </fieldset>
+  </div>
+  <div aria-live="polite" aria-atomic="true">
+    {% for pair in data.comparisons %}
+    <div class="journey" data-day="{{ pair.day }}" data-view="{{ pair.view }}">
+      <p>{{ pair.edition }} · {{ pair.scope }}</p>
+      <div class="journey-head"><span>Start at (6)</span><span>Follow (5)</span></div>
+      {% for row in pair.rows %}
+      <div>
+        <div class="journey-start">
+          <a href="{{ row.source }}">{{ row.country }} <span class="sr">source · {{ pair.edition }} · {{ pair.scope }}</span>{{ icon('leave',13) }}</a>
+          <span>{{ row.schedule }} · {{ row.regulation }}</span>
+        </div>
+        {{ icon('east',19) }}
+        <div class="journey-end{% if loop.last and row.arrival %} switched{% endif %}">
+          {% if row.arrival %}<a href="{{ row.arrival }}">Great Britain <span class="sr">destination from {{ row.schedule }}</span>{{ icon('leave',13) }}</a><span>Schedule 1 · regulation 41</span>
+          {% else %}<strong>Plain text</strong><span>No link on (5)</span>{% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+  <div class="journey-print">
+    <span>Check the printed definition</span>
+    {% for row in data.comparisons[0].rows %}<a href="{{ row.pdf }}">{{ row.schedule }} (PDF) {{ icon('leave',12) }}</a>{% endfor %}
+  </div>
+</figure>

@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro %}
+{% block main %}
+{{ intro(title, 'Take one Friday in January. Post a document to London, send an email and ask an English council to reconsider a refusal. Three clocks have started.', [('report','Research'),('clocks',chapter.title)]) }}
+<section id="dates" class="date-study">
+  <form class="day-picker" hidden>
+    <div>
+      <label for="start-day">Day of posting, sending or receipt</label>
+      <div class="choose-day">
+        <button type="button" data-step="-1" aria-label="Previous day">{{ icon('east',19) }}</button>
+        <input type="date" name="day" id="start-day" min="{{ rows[0][0] }}" max="{{ rows[-1][0] }}" value="{{ fallback[0][0] }}" aria-describedby="date-limits" required autocomplete="off">
+        <button type="button" data-step="1" aria-label="Next day">{{ icon('east',19) }}</button>
+      </div>
+      <p id="date-limits" class="small">{{ rows[0][0]|date }} to {{ rows[-1][0]|date }}</p>
+    </div>
+    <div class="date-examples">
+      <span>Try a worked example</span>
+      <div>{% for day,label in presets.items() %}<button type="button" data-preset="{{ day }}">{{ label }}</button>{% endfor %}</div>
+    </div>
+  </form>
+  <p class="date-answer" role="status" aria-atomic="true"></p>
+  <div class="date-results" hidden>
+    <div>
+      <p class="section-label">Civil Procedure Rules</p>
+      <h2>Service in London</h2>
+      <p>Assume first-class post or an agreed email address and no special court order.</p>
+      <dl class="day-table">
+        <dt>Ordinary document by post</dt><dd data-day="1"></dd>
+        <dt>Claim form by post</dt><dd data-day="2"></dd>
+        <dt>Ordinary email at 16:29:59</dt><dd data-day="3"></dd>
+        <dt>Ordinary email at 16:30:00</dt><dd data-day="4"></dd>
+      </dl>
+      <p data-post></p>
+      <p class="small">The ordinary document rolls forward from the second calendar day after posting. The claim form uses the second business day. Sending an email at exactly 4.30 pm misses the same-day cut-off.</p>
+      <a class="more" href="proofs.html#CJ-D1">Check the service rule {{ icon('east',16) }}</a>
+    </div>
+    <div>
+      <p class="section-label">Environmental Information Regulations</p>
+      <h2>Review by a council</h2>
+      <p>Start from receipt of written representations. The 40 working days begin on the next day that qualifies.</p>
+      <dl class="day-table">
+        <dt>Fortieth working day</dt><dd data-day="5"></dd>
+        <dt>Next working day</dt><dd data-day="6"></dd>
+        <dt>Using England and Wales alone</dt><dd data-day="7"></dd>
+      </dl>
+      <p data-review></p>
+      <p data-special class="small"></p>
+      <p class="small">The UK-wide test excludes a bank holiday in any part of the UK. Notification is due as soon as possible, even when day 40 is some way off.</p>
+      <a class="more" href="proofs.html#DR-INF-01">Check the review rule {{ icon('east',16) }}</a>
+    </div>
+    <div class="late-band">
+      <h2>What the running total hides</h2>
+      <p data-gap></p>
+      <ol class="day-run"></ol>
+    </div>
+  </div>
+  <div class="day-fallback">
+    <h2>Five dates to compare</h2>
+    <div class="tablewrap" role="region" aria-label="Selected worked dates" tabindex="0">
+      <table>
+        <thead><tr>{% for label in ['Start','Ordinary post','Claim by post','Email at 16:29:59','Email at 16:30','Review day 40','Review day 41'] %}<th scope="col">{{ label }}</th>{% endfor %}</tr></thead>
+        <tbody>
+          {% for row in fallback %}<tr><th scope="row">{{ row[0]|date }}</th>{% for field in row[1:7] %}<td>{{ field|date }}</td>{% endfor %}</tr>{% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="note-links">
+    <p>These historical examples use the rules studied at {{ baseline }} with the published holiday calendars for 2025 and 2026. The facts that make service valid and the separate duty of prompt review need their own checks.</p>
+    <div class="actions">
+      <a href="clocks.html" class="more">Read the evidence {{ icon('east',16) }}</a>
+      <a download href="downloads/clock-dates.csv" class="more">All {{ rows|length }} dates in CSV {{ icon('download',16) }}</a>
+    </div>
+  </div>
+  <script type="application/json" id="days">{{ rows|tojson }}</script>
+</section>
+{% endblock %}

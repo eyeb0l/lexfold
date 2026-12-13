@@ -1,0 +1,599 @@
+{
+  "title": "Which ten years count?",
+  "jurisdiction": "England and Wales",
+  "source": "Land Registration Act 2002, Schedule 6, paragraph 5(4)(c)",
+  "question": "When can the belief requirement pass under B and fail under A?",
+  "disposition": "Appeal allowed. First-tier Tribunal decision restored.",
+  "treatment": {
+    "earlier": "Zarb v Parry [2011] EWCA Civ 1306",
+    "rejected": "The assumption that the period of reasonable belief must end on the relevant date.",
+    "open": "Whether the earlier assumption bound the tribunals.",
+    "pinpoints": [
+      6,
+      38,
+      39,
+      40,
+      41,
+      45
+    ]
+  },
+  "limits": [
+    "A fixed period of qualifying possession, attribution and eligible spans are inputs.",
+    "A asks for the final span. B accepts any qualifying span, including the final one.",
+    "Missing facts are independent except for repeated uses of the same label.",
+    "The separate single-loss analysis instead links all facts through one uncertain cut.",
+    "The model determines neither how evidence is weighed nor entitlement to registration."
+  ],
+  "lean": "4.36.0",
+  "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda_bin",
+    "con-leche",
+    "con-ron"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "claims": [
+    {
+      "name": "Lexfold.Boundary.a_implies_b",
+      "line": 118,
+      "meaning": "Every history satisfying A satisfies B."
+    },
+    {
+      "name": "Lexfold.Boundary.extreme_files",
+      "line": 121,
+      "meaning": "The least and greatest completions both respect the record."
+    },
+    {
+      "name": "Lexfold.Boundary.neither_possible",
+      "line": 125,
+      "meaning": "Both tests can fail exactly when no complete span is supported."
+    },
+    {
+      "name": "Lexfold.Boundary.both_possible",
+      "line": 133,
+      "meaning": "Both can succeed exactly when the final span has no known failure."
+    },
+    {
+      "name": "Lexfold.Boundary.split_possible",
+      "line": 141,
+      "meaning": "A possible span and a free final fact outside it suffice for B alone."
+    },
+    {
+      "name": "Lexfold.Boundary.split_forced",
+      "line": 162,
+      "meaning": "A supported span and a known final failure are necessary and sufficient."
+    },
+    {
+      "name": "Lexfold.Boundary.minimal_evidence",
+      "line": 173,
+      "meaning": "Exactly one final failure and an inclusion-minimal positive span remain."
+    },
+    {
+      "name": "Lexfold.Boundary.refine_record",
+      "line": 200,
+      "meaning": "Adding consistent information cannot make a previously impossible split possible."
+    },
+    {
+      "name": "Lexfold.Boundary.finite_spans",
+      "line": 205,
+      "meaning": "Lists of labels present exactly the specified finite family of spans."
+    },
+    {
+      "name": "Lexfold.Boundary.outside_exact",
+      "line": 214,
+      "meaning": "A fact lies outside a finite span exactly when it differs from every label in it."
+    },
+    {
+      "name": "Lexfold.Boundary.finite_exact",
+      "line": 222,
+      "meaning": "The executable returns exactly all possible pairs for every finite presentation."
+    },
+    {
+      "name": "Lexfold.Boundary.three_blocks",
+      "line": 239,
+      "meaning": "Under the stated overlap assumptions the two end spans suffice."
+    },
+    {
+      "name": "Lexfold.Boundary.shared_unknown",
+      "line": 265,
+      "meaning": "A shared unknown can allow both and neither while excluding B alone."
+    },
+    {
+      "name": "Lexfold.Boundary.single_loss",
+      "line": 277,
+      "meaning": "With a single loss, B alone holds between the two landmarks."
+    },
+    {
+      "name": "Lexfold.Boundary.uncertain_loss",
+      "line": 292,
+      "meaning": "For a range of possible cuts the endpoints determine possibility and certainty."
+    },
+    {
+      "name": "Lexfold.Boundary.compression_exact",
+      "line": 319,
+      "meaning": "Exactly which candidate spans can be omitted while preserving B on every completion."
+    },
+    {
+      "name": "Lexfold.Boundary.truncation",
+      "line": 342,
+      "meaning": "Keeping only the final decade computes A and preserves B exactly where no split is possible."
+    }
+  ],
+  "comparisons": {
+    "frames": 480,
+    "records": 33528,
+    "completed_histories": 174564,
+    "by_family": {
+      "segments": 21324,
+      "families": 12096,
+      "blocks": 27,
+      "duplicate": 27,
+      "empty": 27,
+      "contained": 27
+    },
+    "answers": {
+      "both": 4040,
+      "neither": 12806,
+      "neither+both": 2441,
+      "neither+split": 4501,
+      "neither+split+both": 2780,
+      "split": 3836,
+      "split+both": 3124
+    },
+    "forced_split": 3836,
+    "minimal_split": 948,
+    "transcript_sha256": "06506dadbafbbb0925d152c558c14735b94fd6f37c39dce11f3af2bd6120cb20"
+  },
+  "single_loss": {
+    "ranges": 3056,
+    "possible": 2150,
+    "certain": 680
+  },
+  "compression": {
+    "catalogue_pairs": 5103,
+    "comparisons": 137781,
+    "safe": 96299,
+    "unsafe": 41482
+  },
+  "counterexamples": [
+    {
+      "change": "Treat a possible span as established",
+      "record": "?YN",
+      "correct": [
+        "neither",
+        "split"
+      ],
+      "altered": [
+        "split"
+      ]
+    },
+    {
+      "change": "Leave the final span out of B",
+      "record": "NYY",
+      "correct": [
+        "both"
+      ],
+      "altered": [
+        "neither",
+        "both"
+      ]
+    },
+    {
+      "change": "Discard the earlier history",
+      "record": "YYN",
+      "correct": [
+        "split"
+      ],
+      "altered": []
+    },
+    {
+      "change": "One good fact suffices for a span",
+      "record": "YNN",
+      "correct": [
+        "neither"
+      ],
+      "altered": [
+        "neither",
+        "split"
+      ]
+    },
+    {
+      "change": "Require proof before allowing a possible span",
+      "record": "?YN",
+      "correct": [
+        "neither",
+        "split"
+      ],
+      "altered": [
+        "neither"
+      ]
+    },
+    {
+      "change": "Resolve the same missing fact differently for A and B",
+      "record": "Y?Y",
+      "correct": [
+        "neither",
+        "both"
+      ],
+      "altered": [
+        "neither",
+        "split",
+        "both"
+      ]
+    },
+    {
+      "change": "Require the entire final span to fail",
+      "record": "YYN",
+      "correct": [
+        "split"
+      ],
+      "altered": []
+    },
+    {
+      "change": "Require proof before allowing a possible failure",
+      "record": "YY?",
+      "correct": [
+        "split",
+        "both"
+      ],
+      "altered": [
+        "both"
+      ]
+    },
+    {
+      "change": "Discard a known positive fact",
+      "record": "YYY",
+      "correct": [
+        "both"
+      ],
+      "altered": [
+        "split",
+        "both"
+      ]
+    },
+    {
+      "change": "Look for failure anywhere in the record",
+      "record": "NYY",
+      "correct": [
+        "both"
+      ],
+      "altered": [
+        "split",
+        "both"
+      ]
+    },
+    {
+      "change": "One final fact suffices for A",
+      "record": "YYN",
+      "correct": [
+        "split"
+      ],
+      "altered": [
+        "split",
+        "both"
+      ]
+    },
+    {
+      "change": "Exclude unknowns from possible success of A",
+      "record": "YY?",
+      "correct": [
+        "split",
+        "both"
+      ],
+      "altered": [
+        "split"
+      ]
+    }
+  ],
+  "weakened": [
+    "Assume no facts are missing",
+    "Omit single-point ranges"
+  ],
+  "sources": {
+    "legislation": {
+      "captures": {
+        "ukpga/2002/9/schedule/6/2019-12-20": {
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/6/2019-12-20/data.xml",
+          "observed": "2026-12-13T02:19:25+00:00",
+          "http": 200,
+          "file": "ukpga-2002-9-schedule-6-2019-12-20.xml.gz",
+          "sha256": "91c6d6621c13beb626310a680ebdc808073a3cca2c58c3878ec362a52c947a5d"
+        },
+        "ukpga/2002/9/schedule/6/2025-01-01": {
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/6/2025-01-01/data.xml",
+          "observed": "2026-12-13T02:19:31+00:00",
+          "http": 200,
+          "file": "ukpga-2002-9-schedule-6-2025-01-01.xml.gz",
+          "sha256": "db43337a4a19c87d17667fec014c6a8e169f05ac2840ed4986cf1847dcd9ea97"
+        },
+        "ukpga/2002/9/schedule/6/2025-02-26": {
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/6/2025-02-26/data.xml",
+          "observed": "2026-12-13T02:19:36+00:00",
+          "http": 200,
+          "file": "ukpga-2002-9-schedule-6-2025-02-26.xml.gz",
+          "sha256": "10445b501f937fce5e1422e0bd9ace3a7dce6466a43b34052129d912987f55a7"
+        },
+        "ukpga/2002/9/schedule/6/2026-12-01": {
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/6/2026-12-01/data.xml",
+          "observed": "2026-12-13T02:19:41+00:00",
+          "http": 200,
+          "file": "ukpga-2002-9-schedule-6-2026-12-01.xml.gz",
+          "sha256": "3f5874bbd3af30cd64afcf4100d94f26cf8494a177057bd194a033906c98b237"
+        },
+        "ukpga/2002/9/section/60/2025-02-26": {
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/60/2025-02-26/data.xml",
+          "observed": "2026-12-13T02:19:47+00:00",
+          "http": 200,
+          "file": "ukpga-2002-9-section-60-2025-02-26.xml.gz",
+          "sha256": "8aae091501c1cd51355362dbc7436e4e01265fc89dc7370cb6cedc23fb10cc42"
+        },
+        "ukpga/2002/9/section/96/2025-02-26": {
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/96/2025-02-26/data.xml",
+          "observed": "2026-12-13T02:19:52+00:00",
+          "http": 200,
+          "file": "ukpga-2002-9-section-96-2025-02-26.xml.gz",
+          "sha256": "0c7a724751cc7a14a19855e7f45966d08208b4c61c06c51a9f25e8a9677766f2"
+        },
+        "ukpga/2002/9/section/98/2025-02-26": {
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/98/2025-02-26/data.xml",
+          "observed": "2026-12-13T02:19:57+00:00",
+          "http": 200,
+          "file": "ukpga-2002-9-section-98-2025-02-26.xml.gz",
+          "sha256": "d64768994442cd051190859389be737e421bbaf2b4570c4f07730ed886294a9e"
+        }
+      },
+      "comparison_dates": [
+        "2019-12-20",
+        "2025-01-01",
+        "2025-02-26",
+        "2026-12-01"
+      ],
+      "changed_among_checked_paragraphs": [
+        "schedule-6-paragraph-1-1"
+      ],
+      "clause_sha256": "43dd8b4869fa85f2de4df4d9c1db575e18cdf1798de724b842471f65ffcec578",
+      "provisions_at_judgment": {
+        "schedule-6-paragraph-1-1": "8051321d7fdd5f10c4adac3d665eca6fc043e943288c650d5ceb01e00ef79941",
+        "schedule-6-paragraph-1-2-a": "0581c2da869eee25b6385285c6098710ea656ff186c95e5c69e7c22f6733a10a",
+        "schedule-6-paragraph-1-2-b": "71ed6eaf406b21bc0f3e561a9dafc13294896bbb944afcd6039d38bac89c4313",
+        "schedule-6-paragraph-1-2-c": "78b1f1f3742f26db902089192574c1c60f2abea12a393a42dbc19e305691fb99",
+        "schedule-6-paragraph-1-3": "e034db10d205ab39713469de593e764bf9e85b132cb8448fc617bb48ec6248e1",
+        "schedule-6-paragraph-1-4": "1025cf0e51401de0987609da846116188f459ac4e00748406da07574f75f91ed",
+        "schedule-6-paragraph-2-1-a": "9d59bb81509d837c423de3ffda9fe3dcfa0862afd50290e94ac8e396f0620bdd",
+        "schedule-6-paragraph-3-1": "e869eee176c811e453ba2d0a39b04f6b5403fe722da71b91c2d928960df6d9dd",
+        "schedule-6-paragraph-4": "c1a8fae7dafe369b8ba96136ffc07729557dd4a95a33ea65890a83c09e3e3956",
+        "schedule-6-paragraph-5-1": "1cb8c055584915193a19f20ea1172d5b3723e27ec2b1372eaa801c83bdfe9436",
+        "schedule-6-paragraph-5-2-a": "a4687a49bbb397dd1ce1fceae838729dc6cb87f83e0a6959fcb25700f51b1941",
+        "schedule-6-paragraph-5-3": "2622d2e308025b3c9ec55cd88c1f833ac6f7aa7d22bd15dae6c0b0ef8aa03dd4",
+        "schedule-6-paragraph-5-4-a": "df557231ca6956e880327d46c17288f5827b999410cd119dc5209c8503fac631",
+        "schedule-6-paragraph-5-4-b": "229cb9b9cac4ccdce8b5ee23846e0b513d55daa2a1306f12038f8eb3218364b6",
+        "schedule-6-paragraph-5-4-c": "43dd8b4869fa85f2de4df4d9c1db575e18cdf1798de724b842471f65ffcec578",
+        "schedule-6-paragraph-5-4-d": "316bf8ebb8e877391523b9ceb68915db762d5d7e8f4ce875745362b67ab2da93",
+        "schedule-6-paragraph-5-5": "dc367d392bc6e2343a83ed07383e3efbba35ee12187394e3b3f99ff1eb64daa7",
+        "schedule-6-paragraph-6-1": "6a399b8e0b2d981be48a61dc41b194b08c0f8d1a94ebf801c74345d340275b14",
+        "schedule-6-paragraph-11-1": "ed63c610accdc31f4024762b874578cd8d861306ea9f9788324d9790cfe62ea7",
+        "schedule-6-paragraph-11-2-a": "1a2ae3763bca1e460372a5ac2c3e86bda2c24b2b66c1e41e9b0a7c760c45626d",
+        "schedule-6-paragraph-11-2-b": "63a7b69eecc76e6ec9b90e8c199fe01e9c7a8f1fd5c5dc168f97ee51069e99ed",
+        "schedule-6-paragraph-12": "9a0c15dfe56f4c0f5763509784ec0d2fa56aa93243ef4cdce1a5c35ce5f0264d",
+        "schedule-6-paragraph-13-1": "5852518bad71ffbae0d1653213bb9630a5327ac74ef157d5de61664bf4e253f9",
+        "section-60-1": "d6c3cd4bfa522ad60ec5c8b0b9968e02864985c059099a6b4ad2254ddf96e2bf",
+        "section-60-2": "d734cfe94cc378371255aeb3fb346ae341809bc55cda01d1133aab32693aa8b7",
+        "section-96-1": "999fc70110d63a33eb4714c5bad0f38b2369b5ed6c2d6d11ba9f40e654cd2ca3",
+        "section-98-1-a": "06f7a218041d47319cef3fa5d13d812eb03912afe252fe22f17e5134a26ce846",
+        "section-98-1-b": "91f67e2a6e0c29a82e0d9f94e213d1c66376f14963ca2040a7245b7db3061b66"
+      }
+    },
+    "judgment": {
+      "citation": "[2025] UKSC 7",
+      "case": "UKSC/2024/0044",
+      "judgment": "2025-02-26",
+      "html": {
+        "observed": "2026-12-13T02:03:01+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0044",
+        "http": 200,
+        "sha256": "e4d95254a4fe8053226be28a92de21f53a1957b07d8fdc7b316f48872878c50f",
+        "file": "uksc-2024-0044.html"
+      },
+      "pdf": {
+        "url": "https://supremecourt.uk/uploads/uksc_2024_0044_judgment_updated_6_march_2025_237329f8bf.pdf",
+        "http": 200,
+        "observed": "2026-12-13T02:14:56+00:00",
+        "file": "uksc-2024-0044.pdf",
+        "sha256": "7c75c73907365ca2a4d3d58e8b2b7fdd691fb3df80b8228ee8b74aa6e279c5a5"
+      },
+      "html_projection_sha256": "ea7705c6f0fdd378a776d9851b0040d9a7e987eefc8c924c56eadf6af933f680",
+      "pdf_projection_sha256": "229330ebb1253b242e35c514dc1805fcfea80f1472d0b31b93a713798e6800df",
+      "common_reasons_sha256": "0242016d571bfb109647109dfa76e1407db9cb2b3226d0adbeb9e087db12381a",
+      "common_reasons_characters": 40296,
+      "paragraphs_sha256": {
+        "2–3": "c026367fbebe045d505b302c6a635e1c7ac6eb917a43551c8ab5c63c159cfbec",
+        "6": "73f6c1f725e41604577d1f969e6966d0401b51b1d328cb35bb46b84c3820d612",
+        "7–8": "248c8cf2699c6a3c27439a3bf5abb324f750b5a3184a34e12b2dd739274916c1",
+        "13–15": "53173de2089714338b58025b5b31bf3783bd4a9d0ab24d902a06287c5219caec",
+        "18–20": "66604d387923549829d347b1758f5b48057d5f53d89445f2c62acd4fecc0bb5b",
+        "24–29": "bc2d243df1286804d29427ded32ca28d3df6b187e9184f4497ec6293329a3e60",
+        "30–36": "c6353d1dae8107c296c76ee7b645bace3e4b4fe6b1295fff19ca6a31fb16819a",
+        "37–38": "0943a11a65bfaf7c98b3281f155510919065462b3a8b53ba2d288772778ea89c",
+        "39–41": "c1bab34d532294b077ad82c915c59aaad4206b47bb439e0ecca4665c8a081f09",
+        "45": "bae980b99c441a79c3fe5f81170527e8959998ae565fb3414d982c1f27cac909"
+      },
+      "statutory_quotation_sha256": "43dd8b4869fa85f2de4df4d9c1db575e18cdf1798de724b842471f65ffcec578",
+      "matches": {
+        "html": [],
+        "pdf": []
+      }
+    },
+    "lands_chamber": {
+      "citation": "[2024] UKUT 57 (LC)",
+      "case": "LC-2023-716",
+      "judgment": "2024-03-04",
+      "url": "https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j1976/LC-2023-716%20WRs.pdf",
+      "observed": "2026-12-13T02:34:40+00:00",
+      "http": 200,
+      "sha256": "85b7d29221add99c4203d409784a178ef224fae88b8f31090f357f792a221c7d",
+      "paragraphs_sha256": {
+        "14–18": "54d6dfb0a625a0e92e5449674df54b6a06727ecc06d9f5055319e5bbc9fc3a8b",
+        "35–38": "1032303f9a0f1c57c3ef57577ed73544088dfb04bdaf58e846fe932404c5eb81",
+        "39–41": "a174490c2803f16958e2b1ab53f3f4ac5b99bc75740232df8973a55c02f39452"
+      }
+    },
+    "practice_guide": {
+      "title": "HM Land Registry, Practice guide 4, sections 6 and 7",
+      "updated": "2026-08-10",
+      "url": "https://www.gov.uk/government/publications/adverse-possession-of-registered-land/practice-guide-4-adverse-possession-of-registered-land",
+      "observed": "2026-12-13T02:35:44+00:00",
+      "http": 200,
+      "sha256": "293d23c0b1c03631e736acb9b41495fd25af94b69cfe629dd807b9d67e1f9b29",
+      "sections_sha256": {
+        "6": "22ae1d93205645084ad5d6b271669ade7484cb7965fc86805073f1d3a58d680a",
+        "7": "bfc3f1338d29ecba046b5847b5d7a5ad9c0e3238c17200c3b1684e0fad47cee9"
+      }
+    }
+  },
+  "interactive": {
+    "periods": [
+      {
+        "label": "First year",
+        "years": 1
+      },
+      {
+        "label": "Middle nine years",
+        "years": 9
+      },
+      {
+        "label": "Final year",
+        "years": 1
+      }
+    ],
+    "choices": {
+      "Y": "Yes throughout",
+      "N": "No throughout",
+      "?": "Unknown"
+    },
+    "outcomes": {
+      "neither": "Neither reading",
+      "split": "B only",
+      "both": "Both A and B"
+    },
+    "initial": "Y?Y",
+    "rows": {
+      "YYY": [
+        "both"
+      ],
+      "YYN": [
+        "split"
+      ],
+      "YY?": [
+        "split",
+        "both"
+      ],
+      "YNY": [
+        "neither"
+      ],
+      "YNN": [
+        "neither"
+      ],
+      "YN?": [
+        "neither"
+      ],
+      "Y?Y": [
+        "neither",
+        "both"
+      ],
+      "Y?N": [
+        "neither",
+        "split"
+      ],
+      "Y??": [
+        "neither",
+        "split",
+        "both"
+      ],
+      "NYY": [
+        "both"
+      ],
+      "NYN": [
+        "neither"
+      ],
+      "NY?": [
+        "neither",
+        "both"
+      ],
+      "NNY": [
+        "neither"
+      ],
+      "NNN": [
+        "neither"
+      ],
+      "NN?": [
+        "neither"
+      ],
+      "N?Y": [
+        "neither",
+        "both"
+      ],
+      "N?N": [
+        "neither"
+      ],
+      "N??": [
+        "neither",
+        "both"
+      ],
+      "?YY": [
+        "both"
+      ],
+      "?YN": [
+        "neither",
+        "split"
+      ],
+      "?Y?": [
+        "neither",
+        "split",
+        "both"
+      ],
+      "?NY": [
+        "neither"
+      ],
+      "?NN": [
+        "neither"
+      ],
+      "?N?": [
+        "neither"
+      ],
+      "??Y": [
+        "neither",
+        "both"
+      ],
+      "??N": [
+        "neither",
+        "split"
+      ],
+      "???": [
+        "neither",
+        "split",
+        "both"
+      ]
+    }
+  },
+  "sha256": {
+    "Boundary.lean": "bc43c786a24b8948e2a183b7650c111ba54dcfe34521004415307d58cd18f7f9",
+    "Statements.lean": "4f93dcbfc10b169741ae8d20a3dcdb1deef13435db16f860a9b11d3ee919df96",
+    "Compare.lean": "5741d2e71bb84ba8538e405e375876ff19d6c625ba17a77c3a8b793b53cbc6a4",
+    "capture_clml.py": "92eeabcc22fe5b68dcae6c64dc242001a01ee55344cb6ff298bef48073f047aa",
+    "case_sources.py": "0fc8d9bec8887a96ccd87cea276c5a9847c39103db1bdedc6ab6a5faf04f562a",
+    "enumeration.py": "01b133c47d7085da6d45923bf61f57cce4c0ef8defb2c93c25efee09ec5dac58",
+    "mutants.py": "52fa136f2eaa61d1cc972b0260c115d1b45769a34afa6f4368b4a432d3dcac74",
+    "verify.py": "bf90f50b60609e762a0b8aae63181d2d40d96c6c5661b0637debc9af25ec0f25",
+    "evidence/manifest.json": "a9e60552e8da5a76415b07e4f698855f5a7c3e15a42df8c76f35bbf88a9444f6",
+    "court.json": "634ae49b0515b7c793fd1674f12a8d46a1f0c6d9826ab449261766298c75cd98",
+    "references.json": "e1d2c59b79c436575c0c802a599eee173b587e640ce6ca423145dfd9e8fb7fbe",
+    "interactive.json": "e615e5095e7898edffef9b72c904b23eeba935f65d013249a86ce43e4245e804"
+  }
+}

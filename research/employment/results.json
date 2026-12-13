@@ -1,0 +1,1499 @@
+{
+  "title": "Who paid the helper?",
+  "cutoff": "2026-12-01",
+  "observed": "2026-12-13",
+  "limits": "HMRC's April 2025 published CEST logic. No deployment, individual case, frequency or legal status is inferred. The storage result concerns a hypothetical complete record and only the stated corrections.",
+  "study": {
+    "keys": {
+      "outcomes": {
+        "E": "IR35/employed",
+        "U": "Unable to Determine",
+        "S": "Self-employed"
+      },
+      "rating_order": [
+        "personal service",
+        "control",
+        "financial risk",
+        "involvement",
+        "contract"
+      ],
+      "context_order": [
+        "personal service",
+        "control",
+        "financial risk",
+        "contract"
+      ],
+      "bands": {
+        "H": "High",
+        "M": "Medium",
+        "L": "Low"
+      },
+      "profiles": "Benefits and management use 0 for No and 1 for Yes. The last digit is the index in introductions, starting at zero.",
+      "introductions": [
+        "You work for your client",
+        "you are an independent worker acting on your clients behalf",
+        "you work for your own business",
+        "this would not happen"
+      ]
+    },
+    "questions": {
+      "Personal_Service": 13,
+      "Control_": 192,
+      "Financial_Risk": 88,
+      "Worker_Involvement": 6,
+      "WC-_Restrictions": 3,
+      "WC-_Rights": 4,
+      "WC-_Series_of_Contracts": 7,
+      "WC-_Working_Time": 2,
+      "WC-Similar_Work": 2
+    },
+    "contract_summary_columns": 144,
+    "reconciled_final_columns": 72,
+    "outcome_counts": {
+      "E": 33,
+      "S": 5,
+      "U": 34
+    },
+    "helper_routes": [
+      {
+        "no": 4,
+        "yes": 3,
+        "bands": [
+          "M",
+          "M"
+        ]
+      },
+      {
+        "no": 6,
+        "yes": 5,
+        "bands": [
+          "M",
+          "M"
+        ]
+      },
+      {
+        "no": 8,
+        "yes": 7,
+        "bands": [
+          "H",
+          "M"
+        ]
+      },
+      {
+        "no": 10,
+        "yes": 9,
+        "bands": [
+          "H",
+          "M"
+        ]
+      }
+    ],
+    "worked_pair": [
+      {
+        "question_routes": {
+          "Personal_Service": 8,
+          "Control_": 98,
+          "Financial_Risk": 75,
+          "Worker_Involvement": 3,
+          "WC-_Restrictions": 3,
+          "WC-_Rights": 4,
+          "WC-_Series_of_Contracts": 6,
+          "WC-_Working_Time": 1,
+          "WC-Similar_Work": 1
+        },
+        "contract_inputs": [
+          "3",
+          "4",
+          "2",
+          "1",
+          "1"
+        ],
+        "contract_output": 137,
+        "ratings": "HHMMM",
+        "final_route": 41,
+        "outcome": "U"
+      },
+      {
+        "question_routes": {
+          "Personal_Service": 7,
+          "Control_": 98,
+          "Financial_Risk": 75,
+          "Worker_Involvement": 3,
+          "WC-_Restrictions": 3,
+          "WC-_Rights": 4,
+          "WC-_Series_of_Contracts": 6,
+          "WC-_Working_Time": 1,
+          "WC-Similar_Work": 1
+        },
+        "contract_inputs": [
+          "3",
+          "4",
+          "2",
+          "1",
+          "1"
+        ],
+        "contract_output": 137,
+        "ratings": "MHMMM",
+        "final_route": 56,
+        "outcome": "E"
+      }
+    ],
+    "ratings": {
+      "directions": {
+        "personal service": "MH",
+        "control": "MH",
+        "financial risk": "ML",
+        "involvement": "LMH",
+        "contract": "HML"
+      },
+      "adjacent_pairs": 204,
+      "counts": {
+        "personal service": {
+          "EE": 15,
+          "EU": 1,
+          "SS": 2,
+          "SU": 1,
+          "UE": 2,
+          "UU": 15
+        },
+        "control": {
+          "EE": 12,
+          "SU": 5,
+          "UE": 9,
+          "UU": 10
+        },
+        "financial risk": {
+          "EE": 12,
+          "SU": 5,
+          "UE": 9,
+          "UU": 10
+        },
+        "involvement": {
+          "EE": 19,
+          "SS": 3,
+          "SU": 1,
+          "UE": 6,
+          "UU": 19
+        },
+        "contract": {
+          "EE": 12,
+          "SU": 5,
+          "UE": 21,
+          "UU": 10
+        }
+      },
+      "changes": [
+        {
+          "axis": "personal service",
+          "from": 5,
+          "to": 23,
+          "results": "UE"
+        },
+        {
+          "axis": "personal service",
+          "from": 46,
+          "to": 64,
+          "results": "UE"
+        },
+        {
+          "axis": "personal service",
+          "from": 51,
+          "to": 69,
+          "results": "SU"
+        },
+        {
+          "axis": "personal service",
+          "from": 56,
+          "to": 41,
+          "results": "EU"
+        },
+        {
+          "axis": "control",
+          "from": 5,
+          "to": 14,
+          "results": "UE"
+        },
+        {
+          "axis": "control",
+          "from": 8,
+          "to": 11,
+          "results": "UE"
+        },
+        {
+          "axis": "control",
+          "from": 20,
+          "to": 29,
+          "results": "UE"
+        },
+        {
+          "axis": "control",
+          "from": 43,
+          "to": 52,
+          "results": "UE"
+        },
+        {
+          "axis": "control",
+          "from": 45,
+          "to": 54,
+          "results": "SU"
+        },
+        {
+          "axis": "control",
+          "from": 46,
+          "to": 55,
+          "results": "UE"
+        },
+        {
+          "axis": "control",
+          "from": 47,
+          "to": 56,
+          "results": "UE"
+        },
+        {
+          "axis": "control",
+          "from": 48,
+          "to": 57,
+          "results": "SU"
+        },
+        {
+          "axis": "control",
+          "from": 50,
+          "to": 59,
+          "results": "UE"
+        },
+        {
+          "axis": "control",
+          "from": 51,
+          "to": 60,
+          "results": "SU"
+        },
+        {
+          "axis": "control",
+          "from": 61,
+          "to": 37,
+          "results": "UE"
+        },
+        {
+          "axis": "control",
+          "from": 63,
+          "to": 39,
+          "results": "SU"
+        },
+        {
+          "axis": "control",
+          "from": 66,
+          "to": 42,
+          "results": "SU"
+        },
+        {
+          "axis": "control",
+          "from": 68,
+          "to": 71,
+          "results": "UE"
+        },
+        {
+          "axis": "financial risk",
+          "from": 38,
+          "to": 29,
+          "results": "UE"
+        },
+        {
+          "axis": "financial risk",
+          "from": 41,
+          "to": 32,
+          "results": "UE"
+        },
+        {
+          "axis": "financial risk",
+          "from": 43,
+          "to": 7,
+          "results": "UE"
+        },
+        {
+          "axis": "financial risk",
+          "from": 45,
+          "to": 9,
+          "results": "SU"
+        },
+        {
+          "axis": "financial risk",
+          "from": 46,
+          "to": 4,
+          "results": "UE"
+        },
+        {
+          "axis": "financial risk",
+          "from": 48,
+          "to": 6,
+          "results": "SU"
+        },
+        {
+          "axis": "financial risk",
+          "from": 50,
+          "to": 2,
+          "results": "UE"
+        },
+        {
+          "axis": "financial risk",
+          "from": 51,
+          "to": 3,
+          "results": "SU"
+        },
+        {
+          "axis": "financial risk",
+          "from": 53,
+          "to": 11,
+          "results": "UE"
+        },
+        {
+          "axis": "financial risk",
+          "from": 61,
+          "to": 19,
+          "results": "UE"
+        },
+        {
+          "axis": "financial risk",
+          "from": 63,
+          "to": 21,
+          "results": "SU"
+        },
+        {
+          "axis": "financial risk",
+          "from": 65,
+          "to": 23,
+          "results": "UE"
+        },
+        {
+          "axis": "financial risk",
+          "from": 66,
+          "to": 24,
+          "results": "SU"
+        },
+        {
+          "axis": "financial risk",
+          "from": 68,
+          "to": 26,
+          "results": "UE"
+        },
+        {
+          "axis": "involvement",
+          "from": 5,
+          "to": 2,
+          "results": "UE"
+        },
+        {
+          "axis": "involvement",
+          "from": 20,
+          "to": 23,
+          "results": "UE"
+        },
+        {
+          "axis": "involvement",
+          "from": 41,
+          "to": 71,
+          "results": "UE"
+        },
+        {
+          "axis": "involvement",
+          "from": 46,
+          "to": 49,
+          "results": "UE"
+        },
+        {
+          "axis": "involvement",
+          "from": 53,
+          "to": 56,
+          "results": "UE"
+        },
+        {
+          "axis": "involvement",
+          "from": 61,
+          "to": 64,
+          "results": "UE"
+        },
+        {
+          "axis": "involvement",
+          "from": 66,
+          "to": 69,
+          "results": "SU"
+        },
+        {
+          "axis": "contract",
+          "from": 3,
+          "to": 2,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 5,
+          "to": 4,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 8,
+          "to": 7,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 12,
+          "to": 11,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 15,
+          "to": 14,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 18,
+          "to": 17,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 20,
+          "to": 19,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 24,
+          "to": 23,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 27,
+          "to": 26,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 30,
+          "to": 29,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 33,
+          "to": 32,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 36,
+          "to": 35,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 38,
+          "to": 37,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 41,
+          "to": 40,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 45,
+          "to": 44,
+          "results": "SU"
+        },
+        {
+          "axis": "contract",
+          "from": 48,
+          "to": 47,
+          "results": "SU"
+        },
+        {
+          "axis": "contract",
+          "from": 50,
+          "to": 49,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 51,
+          "to": 50,
+          "results": "SU"
+        },
+        {
+          "axis": "contract",
+          "from": 53,
+          "to": 52,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 57,
+          "to": 56,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 60,
+          "to": 59,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 63,
+          "to": 62,
+          "results": "SU"
+        },
+        {
+          "axis": "contract",
+          "from": 65,
+          "to": 64,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 66,
+          "to": 65,
+          "results": "SU"
+        },
+        {
+          "axis": "contract",
+          "from": 68,
+          "to": 67,
+          "results": "UE"
+        },
+        {
+          "axis": "contract",
+          "from": 72,
+          "to": 71,
+          "results": "UE"
+        }
+      ]
+    },
+    "involvement": {
+      "profiles": {
+        "000": [
+          3,
+          "M"
+        ],
+        "001": [
+          4,
+          "L"
+        ],
+        "002": [
+          5,
+          "M"
+        ],
+        "003": [
+          6,
+          "L"
+        ],
+        "010": [
+          2,
+          "H"
+        ],
+        "011": [
+          2,
+          "H"
+        ],
+        "012": [
+          2,
+          "H"
+        ],
+        "013": [
+          2,
+          "H"
+        ],
+        "100": [
+          1,
+          "H"
+        ],
+        "101": [
+          1,
+          "H"
+        ],
+        "102": [
+          1,
+          "H"
+        ],
+        "103": [
+          1,
+          "H"
+        ],
+        "110": [
+          1,
+          "H"
+        ],
+        "111": [
+          1,
+          "H"
+        ],
+        "112": [
+          1,
+          "H"
+        ],
+        "113": [
+          1,
+          "H"
+        ]
+      },
+      "contexts": {
+        "MMLL": {
+          "H": [
+            1,
+            "E"
+          ],
+          "M": [
+            4,
+            "E"
+          ],
+          "L": [
+            7,
+            "E"
+          ]
+        },
+        "MMLM": {
+          "H": [
+            2,
+            "E"
+          ],
+          "M": [
+            5,
+            "U"
+          ],
+          "L": [
+            8,
+            "U"
+          ]
+        },
+        "MMLH": {
+          "H": [
+            3,
+            "U"
+          ],
+          "M": [
+            6,
+            "U"
+          ],
+          "L": [
+            9,
+            "U"
+          ]
+        },
+        "MMML": {
+          "H": [
+            49,
+            "E"
+          ],
+          "M": [
+            46,
+            "U"
+          ],
+          "L": [
+            43,
+            "U"
+          ]
+        },
+        "MMMM": {
+          "H": [
+            50,
+            "U"
+          ],
+          "M": [
+            47,
+            "U"
+          ],
+          "L": [
+            44,
+            "U"
+          ]
+        },
+        "MMMH": {
+          "H": [
+            51,
+            "S"
+          ],
+          "M": [
+            48,
+            "S"
+          ],
+          "L": [
+            45,
+            "S"
+          ]
+        },
+        "MHLL": {
+          "H": [
+            16,
+            "E"
+          ],
+          "M": [
+            13,
+            "E"
+          ],
+          "L": [
+            10,
+            "E"
+          ]
+        },
+        "MHLM": {
+          "H": [
+            17,
+            "E"
+          ],
+          "M": [
+            14,
+            "E"
+          ],
+          "L": [
+            11,
+            "E"
+          ]
+        },
+        "MHLH": {
+          "H": [
+            18,
+            "U"
+          ],
+          "M": [
+            15,
+            "U"
+          ],
+          "L": [
+            12,
+            "U"
+          ]
+        },
+        "MHML": {
+          "H": [
+            58,
+            "E"
+          ],
+          "M": [
+            55,
+            "E"
+          ],
+          "L": [
+            52,
+            "E"
+          ]
+        },
+        "MHMM": {
+          "H": [
+            59,
+            "E"
+          ],
+          "M": [
+            56,
+            "E"
+          ],
+          "L": [
+            53,
+            "U"
+          ]
+        },
+        "MHMH": {
+          "H": [
+            60,
+            "U"
+          ],
+          "M": [
+            57,
+            "U"
+          ],
+          "L": [
+            54,
+            "U"
+          ]
+        },
+        "HMLL": {
+          "H": [
+            25,
+            "E"
+          ],
+          "M": [
+            22,
+            "E"
+          ],
+          "L": [
+            19,
+            "E"
+          ]
+        },
+        "HMLM": {
+          "H": [
+            26,
+            "E"
+          ],
+          "M": [
+            23,
+            "E"
+          ],
+          "L": [
+            20,
+            "U"
+          ]
+        },
+        "HMLH": {
+          "H": [
+            27,
+            "U"
+          ],
+          "M": [
+            24,
+            "U"
+          ],
+          "L": [
+            21,
+            "U"
+          ]
+        },
+        "HMML": {
+          "H": [
+            67,
+            "E"
+          ],
+          "M": [
+            64,
+            "E"
+          ],
+          "L": [
+            61,
+            "U"
+          ]
+        },
+        "HMMM": {
+          "H": [
+            68,
+            "U"
+          ],
+          "M": [
+            65,
+            "U"
+          ],
+          "L": [
+            62,
+            "U"
+          ]
+        },
+        "HMMH": {
+          "H": [
+            69,
+            "U"
+          ],
+          "M": [
+            66,
+            "S"
+          ],
+          "L": [
+            63,
+            "S"
+          ]
+        },
+        "HHLL": {
+          "H": [
+            34,
+            "E"
+          ],
+          "M": [
+            31,
+            "E"
+          ],
+          "L": [
+            28,
+            "E"
+          ]
+        },
+        "HHLM": {
+          "H": [
+            35,
+            "E"
+          ],
+          "M": [
+            32,
+            "E"
+          ],
+          "L": [
+            29,
+            "E"
+          ]
+        },
+        "HHLH": {
+          "H": [
+            36,
+            "U"
+          ],
+          "M": [
+            33,
+            "U"
+          ],
+          "L": [
+            30,
+            "U"
+          ]
+        },
+        "HHML": {
+          "H": [
+            70,
+            "E"
+          ],
+          "M": [
+            40,
+            "E"
+          ],
+          "L": [
+            37,
+            "E"
+          ]
+        },
+        "HHMM": {
+          "H": [
+            71,
+            "E"
+          ],
+          "M": [
+            41,
+            "U"
+          ],
+          "L": [
+            38,
+            "U"
+          ]
+        },
+        "HHMH": {
+          "H": [
+            72,
+            "U"
+          ],
+          "M": [
+            42,
+            "U"
+          ],
+          "L": [
+            39,
+            "U"
+          ]
+        }
+      },
+      "pattern_counts_HML": {
+        "EEE": 8,
+        "EEU": 3,
+        "EUU": 3,
+        "SSS": 1,
+        "USS": 1,
+        "UUU": 8
+      },
+      "worked_contexts": [
+        "HHMM",
+        "MHMM"
+      ],
+      "tested_pairs": 276,
+      "separating": [
+        [
+          "MMLM",
+          "MHMM"
+        ],
+        [
+          "MMLM",
+          "HMLM"
+        ],
+        [
+          "MMLM",
+          "HMML"
+        ],
+        [
+          "MMML",
+          "MHMM"
+        ],
+        [
+          "MMML",
+          "HMLM"
+        ],
+        [
+          "MMML",
+          "HMML"
+        ],
+        [
+          "MHMM",
+          "HMMH"
+        ],
+        [
+          "MHMM",
+          "HHMM"
+        ],
+        [
+          "HMLM",
+          "HMMH"
+        ],
+        [
+          "HMLM",
+          "HHMM"
+        ],
+        [
+          "HMML",
+          "HMMH"
+        ],
+        [
+          "HMML",
+          "HHMM"
+        ]
+      ],
+      "without_example_rows": [
+        [
+          "MMLM",
+          "HMLM"
+        ],
+        [
+          "MMLM",
+          "HMML"
+        ],
+        [
+          "MMML",
+          "HMLM"
+        ],
+        [
+          "MMML",
+          "HMML"
+        ],
+        [
+          "HMLM",
+          "HMMH"
+        ],
+        [
+          "HMML",
+          "HMMH"
+        ]
+      ]
+    },
+    "corrections": {
+      "complete_records": 16,
+      "context_replies": 1536,
+      "classes": [
+        3,
+        7,
+        8
+      ],
+      "partitions": [
+        [
+          [
+            "000",
+            "002"
+          ],
+          [
+            "001",
+            "003"
+          ],
+          [
+            "010",
+            "011",
+            "012",
+            "013",
+            "100",
+            "101",
+            "102",
+            "103",
+            "110",
+            "111",
+            "112",
+            "113"
+          ]
+        ],
+        [
+          [
+            "000",
+            "002"
+          ],
+          [
+            "001",
+            "003"
+          ],
+          [
+            "010",
+            "012"
+          ],
+          [
+            "011",
+            "013"
+          ],
+          [
+            "100",
+            "102"
+          ],
+          [
+            "101",
+            "103"
+          ],
+          [
+            "110",
+            "111",
+            "112",
+            "113"
+          ]
+        ],
+        [
+          [
+            "000",
+            "002"
+          ],
+          [
+            "001",
+            "003"
+          ],
+          [
+            "010",
+            "012"
+          ],
+          [
+            "011",
+            "013"
+          ],
+          [
+            "100",
+            "102"
+          ],
+          [
+            "101",
+            "103"
+          ],
+          [
+            "110",
+            "112"
+          ],
+          [
+            "111",
+            "113"
+          ]
+        ]
+      ],
+      "lean_rows": 32,
+      "transcript_sha256": "beca4a6b4df1232a7dc8633e1c8b3a98a0818bf298b855b099f7df39e467f321"
+    }
+  },
+  "tribunal_comparison_characters": {
+    "1–109 and headings": [
+      61432,
+      61432
+    ],
+    "110": [
+      706,
+      882
+    ],
+    "111–120": [
+      7336,
+      7336
+    ]
+  },
+  "sources": {
+    "publication": {
+      "url": "https://www.gov.uk/government/publications/check-employment-status-for-tax-cest-2019-enhancement",
+      "bytes": 94601,
+      "sha256": "538383c908a697d9c1aeda77565eb44de398333fb3273dd49e686fd6bd08b476",
+      "normalised": {
+        "characters": 6080,
+        "sha256": "81a2296a81e8bebfe09b4bb25172e23c3c0cf6e40c7809c6614bbeb701cf9c64"
+      },
+      "marker_counts": [
+        3,
+        2
+      ],
+      "links": [
+        "https://assets.publishing.service.gov.uk/media/68120076eb665b24fe008558/Check_Employment_Status_For_Tax_tool_logic.ods"
+      ]
+    },
+    "service": {
+      "url": "https://www.gov.uk/guidance/check-employment-status-for-tax",
+      "bytes": 87195,
+      "sha256": "4ac72bb9449d16bb67df1c41c45dd63ad7ab33f1355919b08903e8cc15688d5a",
+      "normalised": {
+        "characters": 6805,
+        "sha256": "3e507ad5b2056b0cd03d5b48ab6e5415775cbc5ac33882d61d7ca2b88a8f2fa9"
+      },
+      "marker_counts": [
+        3,
+        1
+      ],
+      "links": []
+    },
+    "tribunal": {
+      "url": "https://www.gov.uk/employment-tribunal-decisions/mr-m-cope-v-ramsay-health-care-uk-operations-ltd-2407426-slash-2024",
+      "bytes": 67684,
+      "sha256": "8bd15c7635653f40ebce061346b3adb906a4aec6380e0e6794f0a7ea870de9c2",
+      "normalised": {
+        "characters": 3993,
+        "sha256": "9580d617f65be8d618c6abb8db9b042476ff1441c628f1fda11550ed03e75495"
+      },
+      "marker_counts": [
+        1,
+        1,
+        3,
+        2
+      ],
+      "links": [
+        "https://assets.publishing.service.gov.uk/media/69f488444b0f7395324fbbe3/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426_2024_-_Reasons.pdf",
+        "https://assets.publishing.service.gov.uk/media/6ab123b93f8e4e96a6a66ac1/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426-2024.pdf",
+        "https://assets.publishing.service.gov.uk/media/6ab123e6ce3f006bd4346d77/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426.2024_Corr.pdf"
+      ]
+    },
+    "esm11006": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11006",
+      "bytes": 66207,
+      "sha256": "bb4b4510a0bcf74d174253db5df2a7be56a576ef4e010f8d9217a6a8779dcec6",
+      "normalised": {
+        "characters": 4639,
+        "sha256": "5ef0c35ab2c2ba72809cd213e743a963ab25458a4ca18484d53729ae0f7c1101"
+      },
+      "marker_counts": [
+        1,
+        1
+      ],
+      "links": []
+    },
+    "esm11045": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11045",
+      "bytes": 63211,
+      "sha256": "cf7ee601f9a5bfa020394353e1fc1a546ff30737944bff89f1c3d8da5107822f",
+      "normalised": {
+        "characters": 2449,
+        "sha256": "225aeee8101c509981939cf5d49b2a6e7626252342bf83a50b808bdff573ed31"
+      },
+      "marker_counts": [
+        1,
+        3
+      ],
+      "links": []
+    },
+    "esm11055": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11055",
+      "bytes": 63267,
+      "sha256": "93ca0ddca6043f14cca863e4d6f4bd16c524a81ffa0a78f45b0b26ce63d11763",
+      "normalised": {
+        "characters": 2384,
+        "sha256": "503cfe4085e4b855ae12585ace84a68e0e4c4e5a6d1662aa33a69253fca73fb9"
+      },
+      "marker_counts": [
+        1,
+        1,
+        1
+      ],
+      "links": []
+    },
+    "esm11105": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11105",
+      "bytes": 63316,
+      "sha256": "8fa97e7a4acd0d86240bf0179610ae7511ad045cee38cc646f1ca8d4f1d02b9f",
+      "normalised": {
+        "characters": 2601,
+        "sha256": "757921127b67539f90f1448c009cdc7c46918c318beeb40f7bb5b2ae343c9a7d"
+      },
+      "marker_counts": [
+        2,
+        1
+      ],
+      "links": []
+    },
+    "esm11125": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11125",
+      "bytes": 61189,
+      "sha256": "6acc27a2db9e8ee11838084863be07f3b6aa18ec06cdf5059b0a9be7b9154bff",
+      "normalised": {
+        "characters": 666,
+        "sha256": "3fb900a361e36e210ced30e7abede408f5237f996ea41db94b1054aca9356dc5"
+      },
+      "marker_counts": [
+        1,
+        1
+      ],
+      "links": []
+    },
+    "esm11130": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11130",
+      "bytes": 61960,
+      "sha256": "568b6ba3c985e0d2630531b8202d3fa6c62d04dfcd9bc227804c9772eeb66171",
+      "normalised": {
+        "characters": 1338,
+        "sha256": "0dff29bf81370c625c2d546c8157bd3b66d682a7acbbb31b4de0cb9c03e2d16d"
+      },
+      "marker_counts": [
+        1,
+        1
+      ],
+      "links": []
+    },
+    "esm11135": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11135",
+      "bytes": 63389,
+      "sha256": "d470450da713ff06974096df9250d00f70c88b652cb18fc3c5ea8ece77b796ae",
+      "normalised": {
+        "characters": 2692,
+        "sha256": "1e0d15058fbd364600e843a847849cd2cac5b9382382b1ad5570cfe8ce943712"
+      },
+      "marker_counts": [
+        2,
+        2,
+        2
+      ],
+      "links": []
+    },
+    "esm11170": {
+      "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11170",
+      "bytes": 61814,
+      "sha256": "8ed7877d174aecd2a0df25a6bb2df18b02a751fae67acdffc9ccc4d43bb4355b",
+      "normalised": {
+        "characters": 2032,
+        "sha256": "2970f3fe60ba85daa76cbb0a0a7834be6b025e73d28034669cd8ee2cd183d6d8"
+      },
+      "marker_counts": [
+        1,
+        1
+      ],
+      "links": []
+    },
+    "reasons": {
+      "url": "https://assets.publishing.service.gov.uk/media/69f488444b0f7395324fbbe3/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426_2024_-_Reasons.pdf",
+      "bytes": 408396,
+      "sha256": "22a6b96e4c933ea5d9b132856536a947e29f86206a42a99954bc8716c3a00eba",
+      "pages": 33,
+      "paragraph_110_page": 26,
+      "sections": {
+        "1–109 and headings": {
+          "characters": 61432,
+          "sha256": "48a63742ff18c8d515caaf591c0c51f8ce05c5896ce95124e3490d1065d6df09"
+        },
+        "110": {
+          "characters": 706,
+          "sha256": "b35b0bb72cc1b6c63b9d0fc4c5dc69ab8ca8ea8ee16adf0bef32b3c63f3d86f3"
+        },
+        "111–120": {
+          "characters": 7336,
+          "sha256": "a2c580acaf65aebf9fae6d5a83797e5c716503f7bd2b931eab2ffc6d4a1082ae"
+        }
+      }
+    },
+    "certificate": {
+      "url": "https://assets.publishing.service.gov.uk/media/6ab123b93f8e4e96a6a66ac1/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426-2024.pdf",
+      "bytes": 20117,
+      "sha256": "d5e292c7fbb1626c321333a7fedf4a6f3c29d77140950b020b8d5f7ff48e46dd",
+      "pages": 1
+    },
+    "corrected": {
+      "url": "https://assets.publishing.service.gov.uk/media/6ab123e6ce3f006bd4346d77/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426.2024_Corr.pdf",
+      "bytes": 128773,
+      "sha256": "f5563c38f11d4957a909aacad3c4944a91f204bc67ce26cb422d5a8d7172fbf7",
+      "pages": 34,
+      "paragraph_110_page": 27,
+      "sections": {
+        "1–109 and headings": {
+          "characters": 61432,
+          "sha256": "48a63742ff18c8d515caaf591c0c51f8ce05c5896ce95124e3490d1065d6df09"
+        },
+        "110": {
+          "characters": 882,
+          "sha256": "04213c9cc023463dfc8a5e5c68143d305945658cfefdc23cbcf52c06bf3b4e10"
+        },
+        "111–120": {
+          "characters": 7336,
+          "sha256": "a2c580acaf65aebf9fae6d5a83797e5c716503f7bd2b931eab2ffc6d4a1082ae"
+        }
+      }
+    },
+    "spreadsheet": {
+      "url": "https://assets.publishing.service.gov.uk/media/68120076eb665b24fe008558/Check_Employment_Status_For_Tax_tool_logic.ods",
+      "bytes": 28251,
+      "sha256": "effb7466fe8ac4b62ee42b8a4388f0f85bb3186cffc0953a9b38befc8c5196ae"
+    }
+  },
+  "claims": [
+    {
+      "name": "Lexfold.Corrections.pairSeparates",
+      "line": 41,
+      "statement": "The two printed contexts together distinguish all three involvement ratings.",
+      "lean": "theorem pairSeparates : Separates pair"
+    },
+    {
+      "name": "Lexfold.Corrections.inRange",
+      "line": 60,
+      "statement": "Every summary value falls within its stated limit.",
+      "lean": "theorem inRange (s : Scope) (r : Facts) : code s r < size s"
+    },
+    {
+      "name": "Lexfold.Corrections.allCodes",
+      "line": 64,
+      "statement": "For each scope, every allocated value has a representative record.",
+      "lean": "theorem allCodes (s : Scope) : ∀ i : Fin (size s), code s (readCode i.val) = i.val"
+    },
+    {
+      "name": "Lexfold.Corrections.preserves",
+      "line": 68,
+      "statement": "The representative reproduces every permitted corrected band.",
+      "lean": "theorem preserves (s : Scope) (r : Facts) : ∀ b m, permitted s b m → band (readCode (code s r)) b m = band r b m"
+    },
+    {
+      "name": "Lexfold.Corrections.unique",
+      "line": 73,
+      "statement": "Records producing the same permitted bands must have the same code.",
+      "lean": "theorem unique (s : Scope) (r t : Facts) : (∀ b m, permitted s b m → band r b m = band t b m) → code s r = code s t"
+    },
+    {
+      "name": "Lexfold.Corrections.sufficient",
+      "line": 86,
+      "statement": "These codes reproduce the requested results for any table using the bands.",
+      "lean": "theorem sufficient (s : Scope) (table : C → Band → Y) : ∃ store : Facts → Fin (size s), Replays s table store"
+    },
+    {
+      "name": "Lexfold.Corrections.necessary",
+      "line": 93,
+      "statement": "Any successful summary for a table distinguishing all bands needs at least this many values.",
+      "lean": "theorem necessary (s : Scope) (table : C → Band → Y) (dist : Separates table) (store : Facts → S) (works : Replays s table store) : ∃ inject : Fin (size s) → S, ∀ i j, inject i = inject j → i = j"
+    },
+    {
+      "name": "Lexfold.Corrections.twoRows",
+      "line": 109,
+      "statement": "The lower bound already holds when the only required contexts are the two printed rows.",
+      "lean": "theorem twoRows (s : Scope) (store : Facts → S) (works : Replays s pair store) : ∃ inject : Fin (size s) → S, ∀ i j, inject i = inject j → i = j"
+    }
+  ],
+  "verification": {
+    "lean": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ],
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "weaker_claims": [
+      "sufficient",
+      "twoRows"
+    ],
+    "rejected_changes": [
+      "Require benefits and management together",
+      "Treat a single correction as no correction"
+    ],
+    "reversal_passes_proofs_but_changes_rows": 9,
+    "files_sha256": {
+      "evidence/observations.json": "ec9c9cca7a013a7bc8be5ab3fd58fe34050fe0561d9818e2f84d618c9dc960a8",
+      "evidence/tool-logic.ods": "effb7466fe8ac4b62ee42b8a4388f0f85bb3186cffc0953a9b38befc8c5196ae",
+      "example.json": "302247641e052d095655214cc96423df5c743400d66c5f42de9806edb2bd7cc7",
+      "workbook.py": "bde2226c1754eaf97859c32d73d88476937763d6311acca765ae00b28dc47dec",
+      "compare_tables.py": "e18d3355170e4a515885945c5a4a13c2909b265461e5c98668c7dd1d39f86af6",
+      "evidence.py": "177408a4717542b9553dca287276632ecd71a49c7fa45540a1b8ac21b09e74b1",
+      "Corrections.lean": "8d5ff668c5c34f52bca87fd3a8a1d123fcc96af576d52e135a791937518655bf",
+      "Compare.lean": "808961bb70de88b609c06c06930d2dfeefd560cb25560fc2f4e4114e1afb1926",
+      "Locks.lean": "9148da4529033fa73ea7c7c67c49720966f40a9e469f35c1b6b71a86a39dd612",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "verify.py": "fe20e6c506f2cc846c15ce58d487a4cb0bd0998f17117c28f8ced49988e0d211",
+      "test_employment.py": "e638f20d5ec2da0a69913ffccdaf9cb3633bd8cb5d0ae872c1a972ed0af6a169"
+    }
+  }
+}

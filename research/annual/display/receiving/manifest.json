@@ -1,0 +1,77 @@
+{
+  "1.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T07:48:20+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1973/26/section/33D/1/2025-01-01"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:48:26+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1973/26/section/33D/2025-01-01#section-33D-1"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1973/26/section/33D/2025-01-01#section-33D-1",
+    "file": "1.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:48:26+00:00",
+    "sha256": "eb3bf6689cd0e69be1606bdb5594ebb0d02366ab7f84cdde10b04c7278ce86b7",
+    "url": "https://www.legislation.gov.uk/ukpga/1973/26/section/33D/1/2025-01-01"
+  },
+  "2.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T07:48:31+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1973/26/section/33D/1/c/2025-01-01"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:48:36+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1973/26/section/33D/2025-01-01#section-33D-1-c"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1973/26/section/33D/2025-01-01#section-33D-1-c",
+    "file": "2.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:48:36+00:00",
+    "sha256": "eb3bf6689cd0e69be1606bdb5594ebb0d02366ab7f84cdde10b04c7278ce86b7",
+    "url": "https://www.legislation.gov.uk/ukpga/1973/26/section/33D/1/c/2025-01-01"
+  },
+  "3.html": {
+    "chain": [
+      {
+        "http": 303,
+        "observed": "2026-12-13T07:48:41+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/1/paragraph/8/2/2025-01-01"
+      },
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:48:47+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/1/paragraph/8/2025-01-01#schedule-1-paragraph-8-2"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/1/paragraph/8/2025-01-01#schedule-1-paragraph-8-2",
+    "file": "3.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:48:47+00:00",
+    "sha256": "857a07ce87fb490d14d9ae749ae7498323e234f9cf12a7bb6c817eaffa723d0f",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/50/schedule/1/paragraph/8/2/2025-01-01"
+  },
+  "4.html": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T07:48:53+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/34/section/20/enacted"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2025/34/section/20/enacted",
+    "file": "4.html.gz",
+    "http": 200,
+    "observed": "2026-12-13T07:48:53+00:00",
+    "sha256": "76c13ade5e2a1872754f26f77bcc13fcc86e56a898723e44479335f983996ec5",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/34/section/20/enacted"
+  }
+}

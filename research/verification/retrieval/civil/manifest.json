@@ -1,0 +1,37 @@
+{
+  "early.xml": {
+    "file": "early.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:20:54+00:00",
+    "sha256": "b3491b1e5b8233cbb184fe82e18d96786a481282707df20f5cb5ffffefe4860b",
+    "url": "https://www.legislation.gov.uk/uksi/2022/783/rule/30/made/data.xml"
+  },
+  "insertion.pdf": {
+    "file": "insertion.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:20:43+00:00",
+    "sha256": "04533e5d0b50638cb597f6c4d6d0df800ba70377df0d78dbe602df426e11dee6",
+    "url": "https://www.legislation.gov.uk/uksi/2022/783/pdfs/uksi_20220783_en.pdf"
+  },
+  "moved.xml": {
+    "file": "moved.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:20:49+00:00",
+    "sha256": "38e0171f7aafe632f2fe38a28e59d67a2b65d6c276b48ed024b275a70812fcaf",
+    "url": "https://www.legislation.gov.uk/uksi/2023/105/rule/36/made/data.xml"
+  },
+  "part.xml": {
+    "file": "part.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:20:32+00:00",
+    "sha256": "68015dab1b6e052c4f90e09c956631c267a94a7442b3ba36ca3ee7b34d8206b1",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/part/73/2025-01-01/data.xml"
+  },
+  "time.xml": {
+    "file": "time.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T10:20:38+00:00",
+    "sha256": "eebc53623fcd817762ea7d47005dede9a0fb559ebfc16f35a062e29f3d7ea5d2",
+    "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/2.8/2025-01-01/data.xml"
+  }
+}

@@ -1,0 +1,23 @@
+<figure class="scope-links" id="short-references">
+  <figcaption>The 87 short references</figcaption>
+  <p>Open an instruction to see which section the words tell you to change. Each link below it takes you to the marked words in our copy of the 2025 Act.</p>
+  {% for title, rows in groups.items() %}
+  <h3>{{ title }}</h3>
+  {% for row in rows %}
+  <details{% if row.reached != row.section %} class="disagrees"{% endif %}>
+    <summary>
+      <span>{{ row.source|capitalize }}<small>{{ row.links|length }} links · {{ 'Same section' if row.reached == row.section else 'Different section' }}</small></span>
+      <span>{{ row.title }}<small>Section {{ row.section }}</small></span>
+    </summary>
+    <blockquote><a href="{{ row.url }}">{{ row.text }}</a></blockquote>
+    <p>The addresses all point to <strong>section {{ row.reached }}</strong> of the {{ row.title }}.</p>
+    <ol>
+    {% for l in row.links %}
+      <li><a href="{{ l.reader }}"><span>{{ l.source|capitalize }}</span> <strong>{{ l.text }}</strong> <span>Outward {{ l.number }}</span></a></li>
+    {% endfor %}
+    </ol>
+  </details>
+  {% endfor %}
+  {% endfor %}
+  <p>To check a reference, read the instruction and its opening sentence together. Agreement on the section alone leaves the subsection and paragraph to check. <a href="downloads/amending-words.json.gz">Download the full register</a>.</p>
+</figure>

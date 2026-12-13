@@ -1,0 +1,2356 @@
+{
+  "scope": "Body and Schedules, 2025 primary legislation, both Senedd languages",
+  "totals": {
+    "texts": 73,
+    "with_marks": 31,
+    "blocks": 3109,
+    "partial_marks": 208
+  },
+  "examples": {
+    "asp-s8": {
+      "url": "https://www.legislation.gov.uk/asp/2025/15/section/8/enacted",
+      "checks": [
+        {
+          "source": "section-8-2-a",
+          "html": "inside instruction",
+          "opening": ",",
+          "pdf_page": 43,
+          "print": "same line"
+        }
+      ]
+    },
+    "asp-s9": {
+      "url": "https://www.legislation.gov.uk/asp/2025/15/section/9/enacted",
+      "checks": [
+        {
+          "source": "section-9-2",
+          "html": "inside instruction",
+          "opening": ",",
+          "pdf_page": 43,
+          "print": "same line"
+        }
+      ]
+    },
+    "asp-s26": {
+      "url": "https://www.legislation.gov.uk/asp/2025/15/section/26/enacted",
+      "checks": [
+        {
+          "source": "section-26-2-e",
+          "html": "separate paragraph",
+          "opening": ", and",
+          "pdf_page": 78,
+          "print": "same line"
+        }
+      ]
+    },
+    "ukpga-s50": {
+      "url": "https://www.legislation.gov.uk/ukpga/2025/33/section/50/enacted",
+      "checks": [
+        {
+          "source": "p06226",
+          "html": "inside instruction",
+          "opening": "warranted—",
+          "pdf_page": 69,
+          "print": "later line"
+        },
+        {
+          "source": "p06337",
+          "html": "inside instruction",
+          "opening": "warranted—",
+          "pdf_page": 70,
+          "print": "later line"
+        }
+      ]
+    },
+    "asp2-s8": {
+      "url": "https://www.legislation.gov.uk/asp/2025/2/section/8/enacted",
+      "checks": [
+        {
+          "source": "section-8-2-b",
+          "html": "inside instruction",
+          "opening": "or"
+        }
+      ]
+    },
+    "ukpga8-s27": {
+      "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/27/enacted",
+      "checks": [
+        {
+          "source": "section-27-1-c",
+          "html": "inside instruction",
+          "opening": ";"
+        }
+      ]
+    }
+  },
+  "documents": [
+    {
+      "key": "ukpga/2025/1/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/2/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/3/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/4/enacted",
+      "blocks": 23,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/5/enacted",
+      "blocks": 19,
+      "rows": [
+        {
+          "block": 8,
+          "source": "section-6-2-b",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 13,
+          "source": "section-12-3-b-ii",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/6/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/7/enacted",
+      "blocks": 8,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/8/enacted",
+      "blocks": 312,
+      "rows": [
+        {
+          "block": 14,
+          "source": "section-27-1-c",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 39,
+          "source": "section-37-2-e-ii",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 46,
+          "source": "section-39-5-b",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 65,
+          "source": "section-60-2-a",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 67,
+          "source": "section-60-3-a",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        },
+        {
+          "block": 120,
+          "source": "schedule-4-paragraph-22-2",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        },
+        {
+          "block": 127,
+          "source": "schedule-4-paragraph-29-a-ii",
+          "partial": "p10007",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10007",
+          "first_child_text": true
+        },
+        {
+          "block": 165,
+          "source": "schedule-4-paragraph-55",
+          "partial": "p10008",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10008",
+          "first_child_text": true
+        },
+        {
+          "block": 184,
+          "source": "schedule-6-paragraph-7-1-a-iii",
+          "partial": "p10009",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10009",
+          "first_child_text": true
+        },
+        {
+          "block": 212,
+          "source": "schedule-9-paragraph-5-3-b",
+          "partial": "p10010",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10010",
+          "first_child_text": true
+        },
+        {
+          "block": 213,
+          "source": "schedule-9-paragraph-5-4-a",
+          "partial": "p10011",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10011",
+          "first_child_text": true
+        },
+        {
+          "block": 215,
+          "source": "schedule-9-paragraph-5-5-a",
+          "partial": "p10012",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10012",
+          "first_child_text": true
+        },
+        {
+          "block": 226,
+          "source": "schedule-10-paragraph-15-3-b",
+          "partial": "p10013",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10013",
+          "first_child_text": true
+        },
+        {
+          "block": 230,
+          "source": "schedule-10-paragraph-16-6-b",
+          "partial": "p10014",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10014",
+          "first_child_text": true
+        },
+        {
+          "block": 234,
+          "source": "schedule-10-paragraph-19-2",
+          "partial": "p10015",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10015",
+          "first_child_text": true
+        },
+        {
+          "block": 241,
+          "source": "schedule-10-paragraph-19-6",
+          "partial": "p10016",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10016",
+          "first_child_text": true
+        },
+        {
+          "block": 257,
+          "source": "schedule-12-paragraph-24-3-b",
+          "partial": "p10017",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10017",
+          "first_child_text": true
+        },
+        {
+          "block": 282,
+          "source": "schedule-12-paragraph-60-4-b",
+          "partial": "p10018",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10018",
+          "first_child_text": true
+        },
+        {
+          "block": 286,
+          "source": "schedule-12-paragraph-69-5-b",
+          "partial": "p10019",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10019",
+          "first_child_text": true
+        },
+        {
+          "block": 298,
+          "source": "schedule-13-paragraph-21-3",
+          "partial": "p10020",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10020",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/9/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/10/enacted",
+      "blocks": 13,
+      "rows": [
+        {
+          "block": 2,
+          "source": "section-12-5-d-ii",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 3,
+          "source": "section-12-10-a-iii",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/11/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/12/enacted",
+      "blocks": 13,
+      "rows": [
+        {
+          "block": 1,
+          "source": "section-1-2-a-ii",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/13/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/14/enacted",
+      "blocks": 9,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/15/enacted",
+      "blocks": 12,
+      "rows": [
+        {
+          "block": 8,
+          "source": "section-7-2-b",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/16/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/17/enacted",
+      "blocks": 2,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/18/enacted",
+      "blocks": 290,
+      "rows": [
+        {
+          "block": 54,
+          "source": "section-76-2-c-i",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 55,
+          "source": "section-76-2-c-ii",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 115,
+          "source": "section-98-4-b",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 155,
+          "source": "section-116-3-b",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 160,
+          "source": "section-123-3-b",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        },
+        {
+          "block": 178,
+          "source": "section-126-7-a",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        },
+        {
+          "block": 179,
+          "source": "section-126-7-b",
+          "partial": "p10007",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10007",
+          "first_child_text": true
+        },
+        {
+          "block": 210,
+          "source": "schedule-3-paragraph-26-2",
+          "partial": "p10008",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10008",
+          "first_child_text": true
+        },
+        {
+          "block": 212,
+          "source": "schedule-3-paragraph-28-a",
+          "partial": "p10009",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10009",
+          "first_child_text": true
+        },
+        {
+          "block": 213,
+          "source": "schedule-3-paragraph-28-b",
+          "partial": "p10010",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10010",
+          "first_child_text": true
+        },
+        {
+          "block": 227,
+          "source": "schedule-8-paragraph-3-3-c",
+          "partial": "p10011",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10011",
+          "first_child_text": true
+        },
+        {
+          "block": 236,
+          "source": "schedule-8-paragraph-10-3-b",
+          "partial": "p10012",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10012",
+          "first_child_text": true
+        },
+        {
+          "block": 237,
+          "source": "schedule-8-paragraph-10-3-d",
+          "partial": "p10013",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10013",
+          "first_child_text": true
+        },
+        {
+          "block": 275,
+          "source": "schedule-13",
+          "partial": "p10014",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10014",
+          "first_child_text": true
+        },
+        {
+          "block": 290,
+          "source": "schedule-16-paragraph-4-b",
+          "partial": "p10015",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10015",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/19/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/20/enacted",
+      "blocks": 1,
+      "rows": [
+        {
+          "block": 1,
+          "source": "section-10-6-b",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/21/enacted",
+      "blocks": 15,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/22/enacted",
+      "blocks": 18,
+      "rows": [
+        {
+          "block": 4,
+          "source": "schedule-1-paragraph-3-a",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 5,
+          "source": "schedule-1-paragraph-3-c-ii",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 8,
+          "source": "schedule-1-paragraph-7-b-ii",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 12,
+          "source": "schedule-2-paragraph-2-3-a",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 13,
+          "source": "schedule-2-paragraph-2-3-c-ii",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        },
+        {
+          "block": 17,
+          "source": "schedule-2-paragraph-2-7-b-ii",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/23/enacted",
+      "blocks": 12,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/24/enacted",
+      "blocks": 76,
+      "rows": [
+        {
+          "block": 12,
+          "source": "section-8-2-b",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 51,
+          "source": "section-24-2-a-ii",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 55,
+          "source": "section-25-2-b",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 57,
+          "source": "section-25-4-b",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 68,
+          "source": "section-35-4-a",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/25/enacted",
+      "blocks": 1,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/26/enacted",
+      "blocks": 226,
+      "rows": [
+        {
+          "block": 90,
+          "source": "section-74",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 99,
+          "source": "section-98-5-c-iii",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 101,
+          "source": "section-98-6-c-iii",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 130,
+          "source": "schedule-1-paragraph-9-d",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 161,
+          "source": "schedule-2-paragraph-71-3-c",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        },
+        {
+          "block": 179,
+          "source": "schedule-4-paragraph-7-2",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        },
+        {
+          "block": 182,
+          "source": "schedule-4-paragraph-11-6",
+          "partial": "p10007",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10007",
+          "first_child_text": true
+        },
+        {
+          "block": 183,
+          "source": "schedule-4-paragraph-11-7",
+          "partial": "p10008",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10008",
+          "first_child_text": true
+        },
+        {
+          "block": 185,
+          "source": "schedule-4-paragraph-12-4",
+          "partial": "p10009",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10009",
+          "first_child_text": true
+        },
+        {
+          "block": 190,
+          "source": "schedule-4-paragraph-16-5",
+          "partial": "p10010",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10010",
+          "first_child_text": true
+        },
+        {
+          "block": 193,
+          "source": "schedule-4-paragraph-19-2",
+          "partial": "p10011",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10011",
+          "first_child_text": true
+        },
+        {
+          "block": 195,
+          "source": "schedule-4-paragraph-21-5",
+          "partial": "p10012",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10012",
+          "first_child_text": true
+        },
+        {
+          "block": 198,
+          "source": "schedule-4-paragraph-22-4",
+          "partial": "p10013",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10013",
+          "first_child_text": true
+        },
+        {
+          "block": 202,
+          "source": "schedule-4-paragraph-26-4",
+          "partial": "p10014",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10014",
+          "first_child_text": true
+        },
+        {
+          "block": 217,
+          "source": "schedule-4-paragraph-36-6-b",
+          "partial": "p10015",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10015",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/27/enacted",
+      "blocks": 4,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/28/enacted",
+      "blocks": 72,
+      "rows": [
+        {
+          "block": 2,
+          "source": "section-9-2-a",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 20,
+          "source": "section-86-2-a",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 26,
+          "source": "section-87-4",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 53,
+          "source": "section-105-7-c",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/29/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/30/enacted",
+      "blocks": 10,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/31/enacted",
+      "blocks": 98,
+      "rows": [
+        {
+          "block": 10,
+          "source": "section-39-1",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 12,
+          "source": "section-44-7-a",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 13,
+          "source": "section-44-8",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 16,
+          "source": "section-44-12",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 86,
+          "source": "schedule-1-paragraph-15-1",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/32/enacted",
+      "blocks": 6,
+      "rows": [
+        {
+          "block": 5,
+          "source": "schedule-paragraph-1-6-d",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/33/enacted",
+      "blocks": 166,
+      "rows": [
+        {
+          "block": 54,
+          "source": "section-22-6-a",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 62,
+          "source": "section-25-3-a-ii",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 72,
+          "source": "section-29-5-c-i",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 77,
+          "source": "section-30-2-b-ii",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 83,
+          "source": "section-32-2-a",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        },
+        {
+          "block": 91,
+          "source": "section-35-3-a-ii",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        },
+        {
+          "block": 120,
+          "source": "p06226",
+          "partial": "p10007",
+          "document_matches": 0,
+          "local_matches": 0,
+          "first_text_id": "p10007n1",
+          "first_child_text": true
+        },
+        {
+          "block": 122,
+          "source": "p06337",
+          "partial": "p10007",
+          "document_matches": 0,
+          "local_matches": 0,
+          "first_text_id": "p10007n2",
+          "first_child_text": true
+        },
+        {
+          "block": 155,
+          "source": "schedule-2-paragraph-30-c-ii",
+          "partial": "p10008",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10008",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/34/enacted",
+      "blocks": 220,
+      "rows": [
+        {
+          "block": 33,
+          "source": "section-15-8-b",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 49,
+          "source": "section-23-4",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 67,
+          "source": "section-35",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 69,
+          "source": "section-38-2",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 74,
+          "source": "section-41-2-a",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        },
+        {
+          "block": 84,
+          "source": "section-49-4-a",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        },
+        {
+          "block": 86,
+          "source": "section-49-5-a",
+          "partial": "p10007",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10007",
+          "first_child_text": true
+        },
+        {
+          "block": 87,
+          "source": "section-49-6",
+          "partial": "p10008",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10008",
+          "first_child_text": true
+        },
+        {
+          "block": 119,
+          "source": "section-102-1",
+          "partial": "p10009",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10009",
+          "first_child_text": true
+        },
+        {
+          "block": 139,
+          "source": "section-107-2",
+          "partial": "p10010",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10010",
+          "first_child_text": true
+        },
+        {
+          "block": 141,
+          "source": "section-107-4-b",
+          "partial": "p10011",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10011",
+          "first_child_text": true
+        },
+        {
+          "block": 168,
+          "source": "schedule-1-paragraph-13",
+          "partial": "p10012",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10012",
+          "first_child_text": true
+        },
+        {
+          "block": 188,
+          "source": "schedule-5-paragraph-4-a-i",
+          "partial": "p10013",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10013",
+          "first_child_text": true
+        },
+        {
+          "block": 189,
+          "source": "schedule-5-paragraph-4-a-ii",
+          "partial": "p10014",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10014",
+          "first_child_text": true
+        },
+        {
+          "block": 201,
+          "source": "schedule-5-paragraph-42-a",
+          "partial": "p10015",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10015",
+          "first_child_text": true
+        },
+        {
+          "block": 202,
+          "source": "schedule-5-paragraph-42-b",
+          "partial": "p10016",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10016",
+          "first_child_text": true
+        },
+        {
+          "block": 203,
+          "source": "schedule-5-paragraph-43",
+          "partial": "p10017",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10017",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukpga/2025/35/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukpga/2025/36/enacted",
+      "blocks": 228,
+      "rows": [
+        {
+          "block": 13,
+          "source": "section-8-6-a",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 48,
+          "source": "section-29-7-a",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 77,
+          "source": "section-62-4",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 78,
+          "source": "section-62-5-a",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 84,
+          "source": "section-65-4-c-i",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        },
+        {
+          "block": 86,
+          "source": "section-65-4-d-iii",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        },
+        {
+          "block": 94,
+          "source": "section-78-2-a",
+          "partial": "p10007",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10007",
+          "first_child_text": true
+        },
+        {
+          "block": 101,
+          "source": "schedule-2-paragraph-3-3",
+          "partial": "p10008",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10008",
+          "first_child_text": true
+        },
+        {
+          "block": 134,
+          "source": "schedule-3-paragraph-1-7",
+          "partial": "p10009",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10009",
+          "first_child_text": true
+        },
+        {
+          "block": 148,
+          "source": "schedule-5-paragraph-13-7",
+          "partial": "p10010",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10010",
+          "first_child_text": true
+        },
+        {
+          "block": 149,
+          "source": "schedule-5-paragraph-14-c",
+          "partial": "p10011",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10011",
+          "first_child_text": true
+        },
+        {
+          "block": 156,
+          "source": "schedule-5-paragraph-23-6",
+          "partial": "p10012",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10012",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/1/enacted",
+      "blocks": 8,
+      "rows": [
+        {
+          "block": 8,
+          "source": "schedule-paragraph-5",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/2/enacted",
+      "blocks": 47,
+      "rows": [
+        {
+          "block": 23,
+          "source": "section-8-2-b",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/3/enacted",
+      "blocks": 3,
+      "rows": [
+        {
+          "block": 2,
+          "source": "schedule-2-paragraph-10-3-b",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/4/enacted",
+      "blocks": 59,
+      "rows": [
+        {
+          "block": 10,
+          "source": "section-16-2",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/5/enacted",
+      "blocks": 35,
+      "rows": [
+        {
+          "block": 5,
+          "source": "section-3-3-b",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 25,
+          "source": "section-15-2-b-ii",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 32,
+          "source": "section-18-3",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/6/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "asp/2025/7/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "asp/2025/8/enacted",
+      "blocks": 273,
+      "rows": [
+        {
+          "block": 41,
+          "source": "section-63-4-b",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 57,
+          "source": "section-69-3-d",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 114,
+          "source": "schedule-1-paragraph-38-4",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 131,
+          "source": "schedule-3-paragraph-9-3-h-iii",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 136,
+          "source": "schedule-3-paragraph-9-3-m",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        },
+        {
+          "block": 155,
+          "source": "schedule-3-paragraph-10-4-a",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        },
+        {
+          "block": 171,
+          "source": "schedule-3-paragraph-15-5-g-ii",
+          "partial": "p10007",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10007",
+          "first_child_text": true
+        },
+        {
+          "block": 172,
+          "source": "schedule-3-paragraph-15-5-g-iii",
+          "partial": "p10008",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10008",
+          "first_child_text": true
+        },
+        {
+          "block": 176,
+          "source": "schedule-3-paragraph-15-5-l-i",
+          "partial": "p10009",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10009",
+          "first_child_text": true
+        },
+        {
+          "block": 177,
+          "source": "schedule-3-paragraph-15-5-l-iii",
+          "partial": "p10010",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10010",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/9/enacted",
+      "blocks": 29,
+      "rows": []
+    },
+    {
+      "key": "asp/2025/10/enacted",
+      "blocks": 69,
+      "rows": [
+        {
+          "block": 8,
+          "source": "section-4-3-b",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 51,
+          "source": "section-26-3-b",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/11/enacted",
+      "blocks": 5,
+      "rows": []
+    },
+    {
+      "key": "asp/2025/12/enacted",
+      "blocks": 135,
+      "rows": [
+        {
+          "block": 44,
+          "source": "section-45-2-a-ii",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 50,
+          "source": "section-47-2-b-ii",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 55,
+          "source": "section-50-2-a-ii",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 62,
+          "source": "section-52-2-a-iii",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 119,
+          "source": "schedule-3-paragraph-2-7-a-ii",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/13/enacted",
+      "blocks": 97,
+      "rows": [
+        {
+          "block": 5,
+          "source": "section-24-2-a",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 6,
+          "source": "section-25-2-c",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 7,
+          "source": "section-25-3-c",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 8,
+          "source": "section-25-4-c",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 28,
+          "source": "section-38-2-a-ii",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        },
+        {
+          "block": 31,
+          "source": "section-40-2-a-ii",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        },
+        {
+          "block": 45,
+          "source": "section-52-6-a-ii",
+          "partial": "p10007",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10007",
+          "first_child_text": true
+        },
+        {
+          "block": 75,
+          "source": "section-64-2-a-ii",
+          "partial": "p10008",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10008",
+          "first_child_text": true
+        },
+        {
+          "block": 77,
+          "source": "section-64-2-c",
+          "partial": "p10009",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10009",
+          "first_child_text": true
+        },
+        {
+          "block": 82,
+          "source": "section-66-3-a-ii",
+          "partial": "p10010",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10010",
+          "first_child_text": true
+        },
+        {
+          "block": 97,
+          "source": "schedule-paragraph-7-8",
+          "partial": "p10011",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10011",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/14/enacted",
+      "blocks": 22,
+      "rows": [
+        {
+          "block": 11,
+          "source": "section-6-4",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 21,
+          "source": "section-11-8-a-ii",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asp/2025/15/enacted",
+      "blocks": 110,
+      "rows": [
+        {
+          "block": 13,
+          "source": "section-7-2-a-ii",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 26,
+          "source": "section-8-2-a",
+          "partial": "p10002",
+          "document_matches": 2,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 28,
+          "source": "section-9-2",
+          "partial": "p10002",
+          "document_matches": 2,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 29,
+          "source": "section-14-3-b",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 30,
+          "source": "section-14-5-b",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 32,
+          "source": "section-14-6-a",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        },
+        {
+          "block": 34,
+          "source": "section-14-6-c-ii",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        },
+        {
+          "block": 35,
+          "source": "section-14-7-a",
+          "partial": "p10007",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10007",
+          "first_child_text": true
+        },
+        {
+          "block": 36,
+          "source": "section-14-7-b",
+          "partial": "p10008",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10008",
+          "first_child_text": true
+        },
+        {
+          "block": 37,
+          "source": "section-14-8-b",
+          "partial": "p10009",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10009",
+          "first_child_text": true
+        },
+        {
+          "block": 44,
+          "source": "section-15-9-b",
+          "partial": "p10010",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10010",
+          "first_child_text": true
+        },
+        {
+          "block": 63,
+          "source": "section-22-2-c-ii-C",
+          "partial": "p10011",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10011",
+          "first_child_text": true
+        },
+        {
+          "block": 73,
+          "source": "section-26-2-e",
+          "partial": "p10012",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10012",
+          "first_child_text": false
+        },
+        {
+          "block": 78,
+          "source": "section-31-2-b",
+          "partial": "p10013",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10013",
+          "first_child_text": true
+        },
+        {
+          "block": 93,
+          "source": "section-41-2-d",
+          "partial": "p10014",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10014",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "nia/2025/1/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "nia/2025/2/enacted",
+      "blocks": 3,
+      "rows": []
+    },
+    {
+      "key": "nia/2025/3/enacted",
+      "blocks": 3,
+      "rows": []
+    },
+    {
+      "key": "nia/2025/4/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "nia/2025/5/enacted",
+      "blocks": 5,
+      "rows": []
+    },
+    {
+      "key": "nia/2025/6/enacted",
+      "blocks": 2,
+      "rows": []
+    },
+    {
+      "key": "asc/2025/1/enacted",
+      "blocks": 95,
+      "rows": [
+        {
+          "block": 20,
+          "source": "section-8-6-a",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 30,
+          "source": "section-14-2-a",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 33,
+          "source": "section-14-3-b",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 37,
+          "source": "section-16-2-d",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 40,
+          "source": "section-16-3-c",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        },
+        {
+          "block": 43,
+          "source": "section-17-2-c",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        },
+        {
+          "block": 48,
+          "source": "section-17-6-c",
+          "partial": "p10007",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10007",
+          "first_child_text": true
+        },
+        {
+          "block": 50,
+          "source": "section-18-2-a-i",
+          "partial": "p10008",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10008",
+          "first_child_text": true
+        },
+        {
+          "block": 51,
+          "source": "section-18-2-a-ii",
+          "partial": "p10009",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10009",
+          "first_child_text": true
+        },
+        {
+          "block": 53,
+          "source": "section-19-2-a",
+          "partial": "p10010",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10010",
+          "first_child_text": true
+        },
+        {
+          "block": 63,
+          "source": "section-26-2-b",
+          "partial": "p10011",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10011",
+          "first_child_text": true
+        },
+        {
+          "block": 64,
+          "source": "section-26-3-b",
+          "partial": "p10012",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10012",
+          "first_child_text": true
+        },
+        {
+          "block": 73,
+          "source": "schedule-1-paragraph-2-6-b",
+          "partial": "p10013",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10013",
+          "first_child_text": true
+        },
+        {
+          "block": 76,
+          "source": "schedule-1-paragraph-5-4",
+          "partial": "p10014",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10014",
+          "first_child_text": true
+        },
+        {
+          "block": 90,
+          "source": "schedule-2-paragraph-6-5-b",
+          "partial": "p10015",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10015",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asc/2025/1/enacted/welsh",
+      "blocks": 95,
+      "rows": [
+        {
+          "block": 20,
+          "source": "section-8-6-a",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 30,
+          "source": "section-14-2-a",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 33,
+          "source": "section-14-3-b",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 37,
+          "source": "section-16-2-d",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 40,
+          "source": "section-16-3-c",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        },
+        {
+          "block": 43,
+          "source": "section-17-2-c",
+          "partial": "p10006",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10006",
+          "first_child_text": true
+        },
+        {
+          "block": 48,
+          "source": "section-17-6-c",
+          "partial": "p10007",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10007",
+          "first_child_text": true
+        },
+        {
+          "block": 50,
+          "source": "section-18-2-a-i",
+          "partial": "p10008",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10008",
+          "first_child_text": true
+        },
+        {
+          "block": 51,
+          "source": "section-18-2-a-ii",
+          "partial": "p10009",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10009",
+          "first_child_text": true
+        },
+        {
+          "block": 53,
+          "source": "section-19-2-a",
+          "partial": "p10010",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10010",
+          "first_child_text": true
+        },
+        {
+          "block": 63,
+          "source": "section-26-2-b",
+          "partial": "p10011",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10011",
+          "first_child_text": true
+        },
+        {
+          "block": 64,
+          "source": "section-26-3-b",
+          "partial": "p10012",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10012",
+          "first_child_text": true
+        },
+        {
+          "block": 73,
+          "source": "schedule-1-paragraph-2-6-b",
+          "partial": "p10013",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10013",
+          "first_child_text": true
+        },
+        {
+          "block": 76,
+          "source": "schedule-1-paragraph-5-4",
+          "partial": "p10014",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10014",
+          "first_child_text": true
+        },
+        {
+          "block": 90,
+          "source": "schedule-2-paragraph-6-5-b",
+          "partial": "p10015",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10015",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asc/2025/2/enacted",
+      "blocks": 6,
+      "rows": []
+    },
+    {
+      "key": "asc/2025/2/enacted/welsh",
+      "blocks": 6,
+      "rows": []
+    },
+    {
+      "key": "asc/2025/3/enacted",
+      "blocks": 22,
+      "rows": []
+    },
+    {
+      "key": "asc/2025/3/enacted/welsh",
+      "blocks": 22,
+      "rows": []
+    },
+    {
+      "key": "asc/2025/4/enacted",
+      "blocks": 5,
+      "rows": []
+    },
+    {
+      "key": "asc/2025/4/enacted/welsh",
+      "blocks": 5,
+      "rows": []
+    },
+    {
+      "key": "asc/2025/5/enacted",
+      "blocks": 44,
+      "rows": [
+        {
+          "block": 7,
+          "source": "schedule-2-paragraph-14-b",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 28,
+          "source": "schedule-2-paragraph-52-3-a-i",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 29,
+          "source": "schedule-2-paragraph-52-3-a-ii",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 30,
+          "source": "schedule-2-paragraph-52-3-b-i",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 31,
+          "source": "schedule-2-paragraph-52-3-b-ii",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "asc/2025/5/enacted/welsh",
+      "blocks": 44,
+      "rows": [
+        {
+          "block": 7,
+          "source": "schedule-2-paragraph-14-b",
+          "partial": "p10001",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10001",
+          "first_child_text": true
+        },
+        {
+          "block": 28,
+          "source": "schedule-2-paragraph-52-3-a-i",
+          "partial": "p10002",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10002",
+          "first_child_text": true
+        },
+        {
+          "block": 29,
+          "source": "schedule-2-paragraph-52-3-a-ii",
+          "partial": "p10003",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10003",
+          "first_child_text": true
+        },
+        {
+          "block": 30,
+          "source": "schedule-2-paragraph-52-3-b-i",
+          "partial": "p10004",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10004",
+          "first_child_text": true
+        },
+        {
+          "block": 31,
+          "source": "schedule-2-paragraph-52-3-b-ii",
+          "partial": "p10005",
+          "document_matches": 1,
+          "local_matches": 1,
+          "first_text_id": "p10005",
+          "first_child_text": true
+        }
+      ]
+    },
+    {
+      "key": "ukla/2025/1/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukla/2025/2/enacted",
+      "blocks": 5,
+      "rows": []
+    },
+    {
+      "key": "ukcm/2025/1/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukcm/2025/2/enacted",
+      "blocks": 0,
+      "rows": []
+    },
+    {
+      "key": "ukcm/2025/3/enacted",
+      "blocks": 1,
+      "rows": []
+    },
+    {
+      "key": "ukcm/2025/4/enacted",
+      "blocks": 0,
+      "rows": []
+    }
+  ]
+}

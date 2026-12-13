@@ -1,0 +1,77 @@
+{
+  "1.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:16:19+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2007/27/section/17/2025-12-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2007/27/section/17/2025-12-01/data.xml",
+    "file": "1.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:16:19+00:00",
+    "sha256": "6a7c04c20f250d633a95b18d34fae9887548b7118d02d37971a6e4b45b702a95",
+    "url": "https://www.legislation.gov.uk/ukpga/2007/27/section/17/2025-12-01/data.xml"
+  },
+  "2.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:16:25+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2007/27/section/21/2025-12-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2007/27/section/21/2025-12-01/data.xml",
+    "file": "2.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:16:25+00:00",
+    "sha256": "d9180c25650266ed865c6ae3b8c7d729cba97076965735d30345bfb1d56527d1",
+    "url": "https://www.legislation.gov.uk/ukpga/2007/27/section/21/2025-12-01/data.xml"
+  },
+  "3.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:16:30+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2007/27/section/22C/2025-12-01/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2007/27/section/22C/2025-12-01/data.xml",
+    "file": "3.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:16:30+00:00",
+    "sha256": "6514752322f9a30a39eb040b58bbebff1586aa1a3b59fa131de6f5eebbb8e88e",
+    "url": "https://www.legislation.gov.uk/ukpga/2007/27/section/22C/2025-12-01/data.xml"
+  },
+  "4.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:16:36+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/809N/2025-03-19/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2007/3/section/809N/2025-03-19/data.xml",
+    "file": "4.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:16:36+00:00",
+    "sha256": "3e8fa96c912ce7ad914a208e280e63631dd16c9264ea9793258138ac42a2a08d",
+    "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/809N/2025-03-19/data.xml"
+  },
+  "5.xml": {
+    "chain": [
+      {
+        "http": 200,
+        "observed": "2026-12-13T08:16:41+00:00",
+        "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/809O/2025-03-19/data.xml"
+      }
+    ],
+    "effective": "https://www.legislation.gov.uk/ukpga/2007/3/section/809O/2025-03-19/data.xml",
+    "file": "5.xml.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:16:41+00:00",
+    "sha256": "ac9570df7ccf7cc1d34fab3126489b00bb494ebbfb47e155bdf86bdec9544e2b",
+    "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/809O/2025-03-19/data.xml"
+  }
+}

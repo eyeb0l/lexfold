@@ -1,0 +1,16 @@
+{
+  "first.pdf": {
+    "file": "first.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:47:59+00:00",
+    "sha256": "bdf14892799bfa4c6bcf0f6425e7eeb13934512245673d8a586e905e54f6588f",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/8/pdfs/ukpgacs_20250008_en_001.pdf"
+  },
+  "second.pdf": {
+    "file": "second.pdf.gz",
+    "http": 200,
+    "observed": "2026-12-13T08:48:04+00:00",
+    "sha256": "32c9cccec7b181125b8151f5f86ff21cdc0cfc7d2d8705a9f3a1c59af4531868",
+    "url": "https://www.legislation.gov.uk/ukpga/2025/8/pdfs/ukpgacs_20250008_en_002.pdf"
+  }
+}

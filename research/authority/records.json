@@ -1,0 +1,695 @@
+{
+  "title": "What survives a later ruling?",
+  "intro": "Follow a particular point through judgments and legislation. Dates mark the event described. Where a later court supplies the words, the record identifies that court separately.",
+  "baseline": "2025-01-01",
+  "observed": "2026-12-13",
+  "credits": {
+    "legislation": "Contains public sector information licensed under the Open Government Licence v3.0. https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "odonnell": "Michael O’Donnell v Department for Communities [2020] NICA 36. © Crown copyright, Judiciary NI. https://www.judiciaryni.uk/crown-copyright",
+    "demello": "British Airways plc v De Mello [2024] EAT 53. © EAT 2024.",
+    "deksne": "Deksne v Ambitions Ltd [2024] EAT 171. © EAT 2024.",
+    "bear": "Bear Scotland Ltd v Fulton and joined appeals [2015] ICR 221. © Copyright 2014."
+  },
+  "histories": [
+    {
+      "id": "holiday-pay",
+      "title": "A gap in holiday pay",
+      "question": "Does a gap of more than three months always break a series of deductions?",
+      "answer": "No. The court kept the enquiry into what links the payments, but rejected an automatic cut-off between them. A deadline for making a complaint is a different question.",
+      "limit": "These decisions concern particular statutory routes and dates. Time limits, early conciliation, the period recoverable and the test for normal pay each need a separate check.",
+      "related": [
+        "EM-02",
+        "LX-MAINT-02"
+      ],
+      "test": {
+        "question": "A worker takes leave in May and September. The same mistaken formula was used both times. Does the gap alone decide the point?",
+        "answer": "No. The common method can connect the payments. The tribunal must still assess the whole pattern. A correct payment in between might even reflect the same formula if it happened to give the right answer that time. See Agnew [127]–[130]."
+      },
+      "events": [
+        {
+          "id": "bear-link",
+          "date": "2014-11-04",
+          "label": "Bear Scotland asks what connects the payments",
+          "actor": "Employment Appeal Tribunal · Langstaff J",
+          "scope": "Great Britain · Employment Rights Act 1996, s 23(3)",
+          "claim": "Langstaff J treated a series as a question of fact. He asked about similarity of subject matter and repetition over time.",
+          "relation": "states",
+          "evidence": [
+            {
+              "source": "bear",
+              "pinpoint": "[79]",
+              "quote": "a sufficient factual, and a sufficient temporal, link.",
+              "href": "https://assets.publishing.service.gov.uk/media/592ee0b4ed915d20fb00012c/Bear_Scotland_Ltd_and_Others_v_Mr_David_Fulton_and_Others_UKEATS_0047_13_BI.pdf#page=40"
+            }
+          ]
+        },
+        {
+          "id": "bear-gap",
+          "date": "2014-11-04",
+          "label": "The tribunal adds a cut-off",
+          "actor": "Employment Appeal Tribunal · Langstaff J",
+          "scope": "Great Britain · a second step in the same judgment",
+          "claim": "At paragraph 81 the judge went further. He treated a gap exceeding three months as fatal to the earlier part of the series, even if the deductions were otherwise linked.",
+          "relation": "states",
+          "evidence": [
+            {
+              "source": "bear",
+              "pinpoint": "[81]",
+              "quote": "a gap of more than three months",
+              "href": "https://assets.publishing.service.gov.uk/media/592ee0b4ed915d20fb00012c/Bear_Scotland_Ltd_and_Others_v_Mr_David_Fulton_and_Others_UKEATS_0047_13_BI.pdf#page=41"
+            },
+            {
+              "source": "gbwages",
+              "pinpoint": "s 23(3)(a)",
+              "quote": "a series of deductions or payments",
+              "xml": "section-23-3-a",
+              "href": "https://www.legislation.gov.uk/ukpga/1996/18/section/23/2025-01-01#section-23-3-a"
+            }
+          ]
+        },
+        {
+          "id": "wages-limit",
+          "date": "2015-07-01",
+          "label": "A separate limit on how far back a claim reaches",
+          "actor": "Secretary of State · SI 2014/3322",
+          "scope": "Great Britain · date of presentation",
+          "claim": "The instrument came into force on 8 January 2015. Its change to section 23 applies to complaints presented from 1 July. The text imposes a two-year look-back for specified deductions, subject to exclusions in subsection (4B). Its territorial extent stops at Great Britain.",
+          "relation": "legislates",
+          "evidence": [
+            {
+              "source": "deduction",
+              "pinpoint": "reg 1(2)",
+              "quote": "extend to England and Wales and Scotland only",
+              "xml": "regulation-1-2",
+              "href": "https://www.legislation.gov.uk/uksi/2014/3322/made#regulation-1"
+            },
+            {
+              "source": "deduction",
+              "pinpoint": "reg 4",
+              "quote": "on or after 1st July 2015",
+              "xml": "regulation-4",
+              "href": "https://www.legislation.gov.uk/uksi/2014/3322/made#regulation-4"
+            },
+            {
+              "source": "gbwages",
+              "pinpoint": "s 23(4A)",
+              "quote": "the period of two years ending with the date of presentation",
+              "xml": "section-23-4A",
+              "href": "https://www.legislation.gov.uk/ukpga/1996/18/section/23/2025-01-01#section-23-4A"
+            }
+          ]
+        },
+        {
+          "id": "agnew-route",
+          "date": "2023-10-04",
+          "label": "Two routes to the same protection",
+          "actor": "Supreme Court · Lord Kitchin and Lady Rose for a unanimous court",
+          "scope": "Northern Ireland · the working time claims",
+          "claim": "Civilian staff could use article 55 directly. For the officers, the court applied the EU principle of equivalence. It read a rule for a series of payments into two working time provisions. It left open whether the officers could claim directly under the Order. Compare [71]–[78] with the two published texts.",
+          "relation": "states",
+          "evidence": [
+            {
+              "source": "agnew",
+              "pinpoint": "[78]",
+              "quote": "the EU principle of equivalence",
+              "href": "https://supremecourt.uk/uploads/uksc_2019_0204_judgment_e6595484e2.pdf#page=27"
+            },
+            {
+              "source": "niworking98",
+              "pinpoint": "reg 30(2)(a)",
+              "quote": "the payment should have been made",
+              "xml": "regulation-30-2-a",
+              "href": "https://www.legislation.gov.uk/nisr/1998/386/regulation/30/2015-12-09#regulation-30-2-a"
+            },
+            {
+              "source": "niworking16",
+              "pinpoint": "reg 43(2)(a)",
+              "quote": "the payment should have been made",
+              "xml": "regulation-43-2-a",
+              "href": "https://www.legislation.gov.uk/nisr/2016/49/regulation/43/2025-01-01#regulation-43-2-a"
+            }
+          ]
+        },
+        {
+          "id": "agnew-link",
+          "date": "2023-10-04",
+          "label": "Agnew keeps the factual enquiry",
+          "actor": "Supreme Court · Lord Kitchin and Lady Rose for a unanimous court",
+          "scope": "Appeal from Northern Ireland · article 55(3)",
+          "claim": "The Supreme Court endorsed the first part of the analysis in Bear Scotland. The statutory language about a series also appears in the Northern Ireland Order.",
+          "relation": "approves",
+          "target": "bear-link",
+          "evidence": [
+            {
+              "source": "agnew",
+              "pinpoint": "[121]",
+              "quote": "Thus far, Langstaff J’s approach is unimpeachable.",
+              "href": "https://supremecourt.uk/uploads/uksc_2019_0204_judgment_e6595484e2.pdf#page=37"
+            },
+            {
+              "source": "niwages",
+              "pinpoint": "art 55(3)(a)",
+              "quote": "a series of deductions or payments",
+              "xml": "article-55-3-a",
+              "href": "https://www.legislation.gov.uk/nisi/1996/1919/article/55/2025-01-01#article-55-3-a"
+            }
+          ]
+        },
+        {
+          "id": "agnew-gap",
+          "date": "2023-10-04",
+          "label": "Agnew rejects the automatic break",
+          "actor": "Supreme Court · Lord Kitchin and Lady Rose for a unanimous court",
+          "scope": "Northern Ireland · the court also examined section 23",
+          "claim": "Paragraph 122 reports Langstaff J’s next step. Paragraph 123 rejects it. On these facts a shared method of calculating pay linked the deductions, even across longer gaps. The ordinary time limit for presenting a complaint was a separate issue.",
+          "relation": "rejects",
+          "target": "bear-gap",
+          "evidence": [
+            {
+              "source": "agnew",
+              "pinpoint": "[123]",
+              "quote": "fell into error in this second part",
+              "href": "https://supremecourt.uk/uploads/uksc_2019_0204_judgment_e6595484e2.pdf#page=37"
+            },
+            {
+              "source": "agnew",
+              "pinpoint": "[130]",
+              "quote": "linked all payments of holiday pay",
+              "href": "https://supremecourt.uk/uploads/uksc_2019_0204_judgment_e6595484e2.pdf#page=39"
+            }
+          ]
+        },
+        {
+          "id": "demello-transfer",
+          "date": "2024-04-19",
+          "label": "A Great Britain tribunal follows the reasoning",
+          "actor": "Employment Appeal Tribunal · HHJ Auerbach",
+          "scope": "Great Britain · British Airways v De Mello",
+          "claim": "HHJ Auerbach recorded counsel’s concession that Agnew should guide the interpretation of section 23 at [70]. He accepted sufficient similarity on these facts, leaving the connection in time for the tribunal to determine at [83]–[85].",
+          "relation": "applies",
+          "target": "agnew-gap",
+          "evidence": [
+            {
+              "source": "demello",
+              "pinpoint": "[70]",
+              "quote": "treat Agnew as an authoritative statement of the correct position",
+              "href": "https://assets.publishing.service.gov.uk/media/662247d849d7b8813ba7e4fb/British_Airways_PLC_v_Ms_T_De_Mello_and_Others__2024__EAT_53.pdf#page=26"
+            },
+            {
+              "source": "demello",
+              "pinpoint": "[79]",
+              "quote": "The EAT’s reasoning on that point survives Agnew",
+              "href": "https://assets.publishing.service.gov.uk/media/662247d849d7b8813ba7e4fb/British_Airways_PLC_v_Ms_T_De_Mello_and_Others__2024__EAT_53.pdf#page=28"
+            },
+            {
+              "source": "demello",
+              "pinpoint": "[84]",
+              "quote": "there is no “three-month rule”",
+              "href": "https://assets.publishing.service.gov.uk/media/662247d849d7b8813ba7e4fb/British_Airways_PLC_v_Ms_T_De_Mello_and_Others__2024__EAT_53.pdf#page=31"
+            },
+            {
+              "source": "constitution",
+              "pinpoint": "s 41(2)",
+              "quote": "a court of that part of the United Kingdom",
+              "xml": "section-41-2",
+              "href": "https://www.legislation.gov.uk/ukpga/2005/4/section/41/2025-01-01#section-41-2"
+            }
+          ]
+        },
+        {
+          "id": "deksne-report",
+          "date": "2024-10-15",
+          "label": "Deksne names the part that fell",
+          "actor": "Employment Appeal Tribunal · Andrew Burns KC",
+          "scope": "Great Britain · Deksne v Ambitions",
+          "claim": "The later judge used the language of overruling for the relevant part of Bear Scotland. On this record only one finding was open. He substituted an award of £496.75, after applying the separate statutory limit at [15]–[18].",
+          "relation": "reports",
+          "target": "agnew-gap",
+          "evidence": [
+            {
+              "source": "deksne",
+              "pinpoint": "[5]",
+              "quote": "overruled the relevant part of Bear Scotland v Fulton",
+              "href": "https://assets.publishing.service.gov.uk/media/673b0a98fc572967fe66a919/Ms_A_Deksne_v_Ambitions_Ltd__2024__EAT_171.pdf#page=5"
+            },
+            {
+              "source": "deksne",
+              "pinpoint": "[15]",
+              "quote": "there is only one answer here.",
+              "href": "https://assets.publishing.service.gov.uk/media/673b0a98fc572967fe66a919/Ms_A_Deksne_v_Ambitions_Ltd__2024__EAT_171.pdf#page=8"
+            },
+            {
+              "source": "deksne",
+              "pinpoint": "[17]",
+              "quote": "the amount of the unlawful deduction is £496.75.",
+              "href": "https://assets.publishing.service.gov.uk/media/673b0a98fc572967fe66a919/Ms_A_Deksne_v_Ambitions_Ltd__2024__EAT_171.pdf#page=9"
+            }
+          ]
+        },
+        {
+          "id": "afshar-appeal",
+          "date": "2026-04-15",
+          "label": "A challenge to the separate limit",
+          "actor": "Employment Tribunal · Employment Judge Hyams",
+          "scope": "Later development · corrected reasons sent to the parties",
+          "claim": "In Afshar the judge recorded his earlier view that the power used to insert section 23(4A) did not authorise that change. He also recorded the employer’s appeal on that point. This is a first-instance account of a dispute. It supplies no appellate outcome.",
+          "relation": "questions",
+          "target": "wages-limit",
+          "evidence": [
+            {
+              "source": "afshar",
+              "pinpoint": "[2]",
+              "quote": "SI 2014/3322, was ultra vires. Both parties have appealed aspects of my 2025 judgment, including on the part of the respondent, that view.",
+              "href": "https://assets.publishing.service.gov.uk/media/6a0f1774e0994f7c13d7b4b3/Mr_H_Afshar___Others_v_Addison_Lee_Ltd__-__3306435-2020___Others__-__Judgment.pdf#page=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pleural-plaques",
+      "title": "Two dates for the same injury",
+      "question": "Did a House of Lords ruling on asbestos claims change everywhere at once?",
+      "answer": "Scotland and Northern Ireland separately made asbestos-related pleural plaques actionable. Each change reaches back in time, yet preserves earlier settlements and determinations. The two cut-off dates differ by more than two years.",
+      "limit": "This comparison isolates the damage requirement for pleural plaques. The governing law is stipulated. Exposure, fault, causation, other conditions, limitation and the effect of a settlement still need separate analysis.",
+      "related": [
+        "DAT-02",
+        "LX-MAINT-01"
+      ],
+      "test": {
+        "question": "Two otherwise matching claims were settled on 1 July 2010. Which settlement falls within the statutory exception for claims already settled?",
+        "answer": "The Northern Ireland exception catches that settlement. The Scottish cut-off had already passed. This tests section 4(3)(a) alone. It gives no reason to reopen either settlement."
+      },
+      "events": [
+        {
+          "id": "rothwell-damage",
+          "date": "2007-10-17",
+          "label": "Rothwell requires actionable damage",
+          "actor": "House of Lords · Lord Hoffmann, [2007] UKHL 39",
+          "scope": "England and Wales · later account by Lord Hope in AXA",
+          "claim": "On the facts, symptomless pleural plaques did not supply the damage needed in negligence. The joined appeals are also reported under Johnston. The extract below comes from the later Scottish appeal, which records the original result.",
+          "relation": "states",
+          "evidence": [
+            {
+              "source": "axa",
+              "pinpoint": "[10]",
+              "quote": "the mere presence of pleural plaques in the lungs was not actionable.",
+              "href": "https://supremecourt.uk/uploads/uksc_2011_0108_judgment_46e9d642b2.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "id": "scots-change",
+          "date": "2009-06-17",
+          "label": "The Scottish provision takes effect",
+          "actor": "Scottish Parliament and Scottish Ministers",
+          "scope": "Scotland · 2009 asp 4, ss 1 and 4",
+          "claim": "Royal Assent was on 17 April. The order brought the substantive provisions into force two months later. Section 4 treats sections 1 and 2 as always effective, with exceptions for claims settled or proceedings determined before commencement.",
+          "relation": "displaces",
+          "target": "rothwell-damage",
+          "evidence": [
+            {
+              "source": "scotland",
+              "pinpoint": "s 1(2)",
+              "quote": "they constitute actionable harm",
+              "xml": "section-1-2",
+              "href": "https://www.legislation.gov.uk/asp/2009/4/enacted#section-1-2"
+            },
+            {
+              "source": "scotland",
+              "pinpoint": "s 4(2)",
+              "quote": "for all purposes as having always had effect",
+              "xml": "section-4-2",
+              "href": "https://www.legislation.gov.uk/asp/2009/4/enacted#section-4-2"
+            },
+            {
+              "source": "scotland",
+              "pinpoint": "s 4(3)(b)",
+              "quote": "legal proceedings which are determined before that date",
+              "xml": "section-4-3-b",
+              "href": "https://www.legislation.gov.uk/asp/2009/4/enacted#section-4-3-b"
+            },
+            {
+              "source": "scotorder",
+              "pinpoint": "art 2",
+              "quote": "coming into force is 17th June 2009.",
+              "xml": "article-2",
+              "href": "https://www.legislation.gov.uk/ssi/2009/172/made#article-2"
+            }
+          ]
+        },
+        {
+          "id": "axa-scope",
+          "date": "2011-10-12",
+          "label": "AXA identifies the limit of the original ruling",
+          "actor": "Supreme Court · Lord Hope",
+          "scope": "Scotland · challenge to the Scottish Act",
+          "claim": "Lord Hope explained that Scottish courts had been expected to follow Rothwell despite its English origin. The insurers’ challenge failed. The separate cross-appeal concerned who could take part in the proceedings.",
+          "relation": "explains",
+          "target": "rothwell-damage",
+          "evidence": [
+            {
+              "source": "axa",
+              "pinpoint": "[2]",
+              "quote": "that decision was not binding on the Scottish courts",
+              "href": "https://supremecourt.uk/uploads/uksc_2011_0108_judgment_46e9d642b2.pdf#page=3"
+            },
+            {
+              "source": "axa",
+              "pinpoint": "[65]",
+              "quote": "dismiss the appeal",
+              "href": "https://supremecourt.uk/uploads/uksc_2011_0108_judgment_46e9d642b2.pdf#page=30"
+            }
+          ]
+        },
+        {
+          "id": "ni-change",
+          "date": "2011-12-14",
+          "label": "Northern Ireland reaches the same point later",
+          "actor": "Northern Ireland Assembly and Department of Finance and Personnel",
+          "scope": "Northern Ireland · 2011 c 28, ss 1 and 4",
+          "claim": "The Act received Royal Assent on 25 July. The December order set the operative date for the change. The exception again protects earlier settlements and determinations. Other rules governing liability remain in place under section 1(3).",
+          "relation": "displaces",
+          "target": "rothwell-damage",
+          "evidence": [
+            {
+              "source": "ni",
+              "pinpoint": "s 1(1)",
+              "quote": "a personal injury which constitutes actionable damage",
+              "xml": "section-1-1",
+              "href": "https://www.legislation.gov.uk/nia/2011/28/enacted#section-1"
+            },
+            {
+              "source": "ni",
+              "pinpoint": "s 4(3)(a)",
+              "quote": "a claim which is settled before the date",
+              "xml": "section-4-3-a",
+              "href": "https://www.legislation.gov.uk/nia/2011/28/enacted#section-4-3-a"
+            },
+            {
+              "source": "niorder",
+              "pinpoint": "art 2",
+              "quote": "is 14th December 2011.",
+              "xml": "article-2",
+              "href": "https://www.legislation.gov.uk/nisr/2011/409/made#article-2"
+            },
+            {
+              "source": "niinfo",
+              "pinpoint": "para 11",
+              "quote": "the central reasoning of the judgment in Johnston",
+              "xml": "paragraph-11",
+              "href": "https://www.legislation.gov.uk/nia/2011/28/notes/division/5#paragraph-11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parallel-laws",
+      "title": "When two laws use the same words",
+      "question": "Must one appellate court follow another across a UK border?",
+      "answer": "In Jwanczuk the Supreme Court separated respect for a decision from an obligation to follow it. The source of each provision, the reasons for it and the practical cost of disagreement can all matter.",
+      "limit": "This history concerns appellate courts in different UK jurisdictions. It gives no general licence to disregard a binding decision within a jurisdiction. The 2025 and 2026 judgments postdate the common baseline.",
+      "related": [
+        "SS-01",
+        "EM-01"
+      ],
+      "test": {
+        "question": "The Supreme Court allowed an appeal. Does that mean every point in the court below was wrong?",
+        "answer": "No. In Jwanczuk the Supreme Court agreed that the claimed status could qualify under Article 14. The claimant lost on justification. In Augustine the Supreme Court allowed the appeal for substantially the reasons that the Court of Appeal majority would have preferred."
+      },
+      "events": [
+        {
+          "id": "odonnell-reading",
+          "date": "2020-08-10",
+          "label": "O’Donnell reads in a narrow exception",
+          "actor": "Northern Ireland Court of Appeal · Stephens LJ for the court",
+          "scope": "Northern Ireland · bereavement support payment",
+          "claim": "The court treated the contribution condition as met where disability prevented compliance throughout the deceased’s working life. It declined the wider route of counting national insurance credits generally. See [101]–[103].",
+          "relation": "states",
+          "evidence": [
+            {
+              "source": "odonnell",
+              "pinpoint": "[103]",
+              "quote": "should be read and given effect so that the contribution condition is to be treated as met",
+              "href": "https://www.judiciaryni.uk/files/judiciaryni/decisions/Michael%20O%27Donnell%20v%20Department%20for%20Communities.pdf#page=35"
+            },
+            {
+              "source": "nipension",
+              "pinpoint": "s 30(1)(a)",
+              "quote": "actually paid Class 1 or Class 2 national insurance contributions",
+              "xml": "section-30-1-a",
+              "href": "https://www.legislation.gov.uk/nia/2015/5/section/30/2025-01-01#section-30-1-a"
+            }
+          ]
+        },
+        {
+          "id": "jwanczuk-follow",
+          "date": "2023-10-11",
+          "label": "The Court of Appeal follows O’Donnell",
+          "actor": "Court of Appeal of England and Wales · Underhill LJ",
+          "scope": "Pensions Act 2014 · later account by the Supreme Court",
+          "claim": "The court applied a practice drawn from tax cases when considering the parallel Great Britain benefit. Its doubts about justification did not persuade it to depart from the Northern Ireland decision. The extract is the Supreme Court’s later account of this step.",
+          "relation": "follows",
+          "target": "odonnell-reading",
+          "evidence": [
+            {
+              "source": "jwanczuk",
+              "pinpoint": "[47]",
+              "quote": "the Court of Appeal followed the decision in O’Donnell.",
+              "href": "https://supremecourt.uk/uploads/uksc_2023_0152_judgment_6ae4ed1945.pdf#page=16"
+            },
+            {
+              "source": "gbpension",
+              "pinpoint": "s 31(1)(a)",
+              "quote": "actually paid Class 1 or Class 2 national insurance contributions",
+              "xml": "section-31-1-a",
+              "href": "https://www.legislation.gov.uk/ukpga/2014/19/section/31/2025-01-01#section-31-1-a"
+            }
+          ]
+        },
+        {
+          "id": "jwanczuk-practice",
+          "date": "2025-11-20",
+          "label": "The Supreme Court rejects automatic transfer",
+          "actor": "Supreme Court · Lord Reed and Lady Simler for a unanimous court",
+          "scope": "Later development · practice between appellate courts",
+          "claim": "The Court of Appeal had applied too strict a test. Outside the established tax practice, the court stressed the quality of the reasons and practical consequences. Identically worded devolved laws can reflect different choices. See [92]–[105].",
+          "relation": "rejects",
+          "target": "jwanczuk-follow",
+          "evidence": [
+            {
+              "source": "jwanczuk",
+              "pinpoint": "[102]",
+              "quote": "the Court of Appeal erred",
+              "href": "https://supremecourt.uk/uploads/uksc_2023_0152_judgment_6ae4ed1945.pdf#page=34"
+            }
+          ]
+        },
+        {
+          "id": "jwanczuk-merits",
+          "date": "2025-11-20",
+          "label": "The appeal succeeds on justification",
+          "actor": "Supreme Court · Lord Reed and Lady Simler for a unanimous court",
+          "scope": "Later development · the Great Britain benefit",
+          "claim": "The court agreed on Article 14 status at [111], found the policy justified at [153] and allowed the Secretary of State’s appeal. The discussion of a possible remedy at [154]–[159] was expressly academic. O’Donnell itself was never appealed to this court.",
+          "relation": "reverses",
+          "target": "jwanczuk-follow",
+          "evidence": [
+            {
+              "source": "jwanczuk",
+              "pinpoint": "[111]",
+              "quote": "status is right in principle",
+              "href": "https://supremecourt.uk/uploads/uksc_2023_0152_judgment_6ae4ed1945.pdf#page=37"
+            },
+            {
+              "source": "jwanczuk",
+              "pinpoint": "[153]",
+              "quote": "is reasonably and objectively justified.",
+              "href": "https://supremecourt.uk/uploads/uksc_2023_0152_judgment_6ae4ed1945.pdf#page=50"
+            }
+          ]
+        },
+        {
+          "id": "augustine-facts",
+          "date": "2026-08-12",
+          "label": "Augustine separates a result from its reasons",
+          "actor": "Supreme Court · Lady Simler for a unanimous court",
+          "scope": "Later development · the Scottish decision in McMenemy",
+          "claim": "Lady Simler disagreed with the Inner House about the employer’s intention but accepted the result. The worker in McMenemy missed the relevant holidays because of the days he worked. The comparison included full-time workers with the same problem.",
+          "relation": "explains",
+          "evidence": [
+            {
+              "source": "augustine",
+              "pinpoint": "[56]",
+              "quote": "McMenemy is in any event correct on the facts.",
+              "href": "https://supremecourt.uk/uploads/uksc_2025_0122_judgment_f8eb0f1fbd.pdf#page=20"
+            }
+          ]
+        },
+        {
+          "id": "augustine-test",
+          "date": "2026-08-12",
+          "label": "An effective cause suffices",
+          "actor": "Supreme Court · Lady Simler for a unanimous court",
+          "scope": "Later development · Great Britain part-time workers’ regulations",
+          "claim": "For regulation 5, part-time status can be one effective cause among several. The court left the meaning of the European framework wording open. Compare the separate Northern Ireland text below. A matching phrase alone cannot show that the court decided a claim under both instruments.",
+          "relation": "states",
+          "evidence": [
+            {
+              "source": "augustine",
+              "pinpoint": "[87]",
+              "quote": "an effective cause of the impugned treatment. It need not be the sole cause.",
+              "href": "https://supremecourt.uk/uploads/uksc_2025_0122_judgment_f8eb0f1fbd.pdf#page=30"
+            },
+            {
+              "source": "parttime",
+              "pinpoint": "reg 5(2)(a)",
+              "quote": "the treatment is on the ground that the worker is a part-time worker",
+              "xml": "regulation-5-2-a",
+              "href": "https://www.legislation.gov.uk/uksi/2000/1551/regulation/5/2025-01-01#regulation-5-2-a"
+            },
+            {
+              "source": "niparttime",
+              "pinpoint": "reg 5(2)(a)",
+              "quote": "the treatment is on the ground that the worker is a part-time worker",
+              "xml": "regulation-5-2-a",
+              "href": "https://www.legislation.gov.uk/nisr/2000/219/regulation/5/2025-01-01#regulation-5-2-a"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "bear": {
+      "title": "Bear Scotland Ltd v Fulton and joined appeals [2015] ICR 221",
+      "url": "https://assets.publishing.service.gov.uk/media/592ee0b4ed915d20fb00012c/Bear_Scotland_Ltd_and_Others_v_Mr_David_Fulton_and_Others_UKEATS_0047_13_BI.pdf",
+      "kind": "judgment",
+      "date": "2014-11-04"
+    },
+    "agnew": {
+      "title": "Chief Constable of the Police Service of Northern Ireland v Agnew [2023] UKSC 33",
+      "url": "https://supremecourt.uk/uploads/uksc_2019_0204_judgment_e6595484e2.pdf",
+      "kind": "judgment",
+      "date": "2023-10-04"
+    },
+    "demello": {
+      "title": "British Airways plc v De Mello [2024] EAT 53",
+      "url": "https://assets.publishing.service.gov.uk/media/662247d849d7b8813ba7e4fb/British_Airways_PLC_v_Ms_T_De_Mello_and_Others__2024__EAT_53.pdf",
+      "kind": "judgment",
+      "date": "2024-04-19"
+    },
+    "deksne": {
+      "title": "Deksne v Ambitions Ltd [2024] EAT 171",
+      "url": "https://assets.publishing.service.gov.uk/media/673b0a98fc572967fe66a919/Ms_A_Deksne_v_Ambitions_Ltd__2024__EAT_171.pdf",
+      "kind": "judgment",
+      "date": "2024-10-15"
+    },
+    "afshar": {
+      "title": "Afshar v Addison Lee Ltd, 3306435/2020 and others, corrected second reserved judgment",
+      "url": "https://assets.publishing.service.gov.uk/media/6a0f1774e0994f7c13d7b4b3/Mr_H_Afshar___Others_v_Addison_Lee_Ltd__-__3306435-2020___Others__-__Judgment.pdf",
+      "kind": "judgment",
+      "date": "2026-04-15"
+    },
+    "axa": {
+      "title": "AXA General Insurance Ltd v Lord Advocate [2011] UKSC 46",
+      "url": "https://supremecourt.uk/uploads/uksc_2011_0108_judgment_46e9d642b2.pdf",
+      "kind": "judgment",
+      "date": "2011-10-12"
+    },
+    "odonnell": {
+      "title": "Michael O’Donnell v Department for Communities [2020] NICA 36",
+      "url": "https://www.judiciaryni.uk/files/judiciaryni/decisions/Michael%20O%27Donnell%20v%20Department%20for%20Communities.pdf",
+      "kind": "judgment",
+      "date": "2020-08-10"
+    },
+    "jwanczuk": {
+      "title": "R (Jwanczuk) v Secretary of State for Work and Pensions [2025] UKSC 42",
+      "url": "https://supremecourt.uk/uploads/uksc_2023_0152_judgment_6ae4ed1945.pdf",
+      "kind": "judgment",
+      "date": "2025-11-20"
+    },
+    "augustine": {
+      "title": "Augustine v Data Cars Ltd [2026] UKSC 30",
+      "url": "https://supremecourt.uk/uploads/uksc_2025_0122_judgment_f8eb0f1fbd.pdf",
+      "kind": "judgment",
+      "date": "2026-08-12"
+    },
+    "constitution": {
+      "title": "Constitutional Reform Act 2005, s 41",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/41/2025-01-01",
+      "kind": "legislation"
+    },
+    "niwages": {
+      "title": "Employment Rights (Northern Ireland) Order 1996, art 55",
+      "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/55/2025-01-01",
+      "kind": "legislation"
+    },
+    "gbwages": {
+      "title": "Employment Rights Act 1996, s 23",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/23/2025-01-01",
+      "kind": "legislation"
+    },
+    "deduction": {
+      "title": "Deduction from Wages (Limitation) Regulations 2014, SI 2014/3322",
+      "url": "https://www.legislation.gov.uk/uksi/2014/3322/made",
+      "kind": "legislation"
+    },
+    "scotland": {
+      "title": "Damages (Asbestos-related Conditions) (Scotland) Act 2009",
+      "url": "https://www.legislation.gov.uk/asp/2009/4/enacted",
+      "kind": "legislation"
+    },
+    "scotorder": {
+      "title": "Scottish commencement order, SSI 2009/172",
+      "url": "https://www.legislation.gov.uk/ssi/2009/172/made",
+      "kind": "legislation"
+    },
+    "ni": {
+      "title": "Damages (Asbestos-related Conditions) Act (Northern Ireland) 2011",
+      "url": "https://www.legislation.gov.uk/nia/2011/28/enacted",
+      "kind": "legislation"
+    },
+    "niorder": {
+      "title": "Northern Ireland commencement order, SR 2011/409",
+      "url": "https://www.legislation.gov.uk/nisr/2011/409/made",
+      "kind": "legislation"
+    },
+    "niinfo": {
+      "title": "Explanatory notes to the Northern Ireland Act 2011, c 28",
+      "url": "https://www.legislation.gov.uk/nia/2011/28/notes/division/5",
+      "kind": "explanatory notes"
+    },
+    "nipension": {
+      "title": "Pensions Act (Northern Ireland) 2015, s 30",
+      "url": "https://www.legislation.gov.uk/nia/2015/5/section/30/2025-01-01",
+      "kind": "legislation"
+    },
+    "gbpension": {
+      "title": "Pensions Act 2014, s 31",
+      "url": "https://www.legislation.gov.uk/ukpga/2014/19/section/31/2025-01-01",
+      "kind": "legislation"
+    },
+    "parttime": {
+      "title": "Part-time Workers (Prevention of Less Favourable Treatment) Regulations 2000, reg 5",
+      "url": "https://www.legislation.gov.uk/uksi/2000/1551/regulation/5/2025-01-01",
+      "kind": "legislation"
+    },
+    "niparttime": {
+      "title": "Part-time Workers (Prevention of Less Favourable Treatment) Regulations (Northern Ireland) 2000, reg 5",
+      "url": "https://www.legislation.gov.uk/nisr/2000/219/regulation/5/2025-01-01",
+      "kind": "legislation"
+    },
+    "niworking98": {
+      "title": "Working Time Regulations (Northern Ireland) 1998, reg 30 · 9 December 2015",
+      "url": "https://www.legislation.gov.uk/nisr/1998/386/regulation/30/2015-12-09",
+      "kind": "legislation"
+    },
+    "niworking16": {
+      "title": "Working Time Regulations (Northern Ireland) 2016, reg 43 · 1 January 2025",
+      "url": "https://www.legislation.gov.uk/nisr/2016/49/regulation/43/2025-01-01",
+      "kind": "legislation"
+    }
+  }
+}

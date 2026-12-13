@@ -1,0 +1,22 @@
+[
+  {
+    "ordinals": [3, 4],
+    "title": "The same subsection number, a different rule",
+    "conclusion": "Neither notice calls for a change to the words of section 59A. Both point to a former Class 2 rule. Section 11A in each of the two 1992 Acts now deals with tax returns.",
+    "reason": "The notices give 12 February 2015, the date of Royal Assent. Paragraph 35 makes the changes effective from the tax year 2015–16. In both Great Britain and Northern Ireland, section 11A applied income tax rules to Class 2 contributions due under section 11(2). Subsection (2) excluded payments on account. Subsection (3) gave priority to any contrary provision in regulations under Schedule 1. On 6 April 2024 Parliament removed the underlying liability and omitted section 11A from both Acts. Regulations immediately reused that number. From 2024–25 the new provisions apply the returns rules to establish whether profits reach the small profits threshold.",
+    "test": "Follow HMRC’s reference to section 11A(2) for 2015–16 in NIM70450. The former subsection gives the exclusion. The replacement defines relevant profits. Check the destination as well as the date. In paragraph 12 of the 2015 Schedule as enacted, the link on “(2)” at the end of the Northern Ireland exclusion leads to paragraph 3, the Great Britain version.",
+    "sources": [
+      {"url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01", "label": "Taxes Management Act 1970, s 59A"},
+      {"url": "https://www.legislation.gov.uk/ukpga/2015/5/schedule/1/enacted#schedule-1-paragraph-12", "label": "National Insurance Contributions Act 2015, Sch 1 paras 1, 3, 10, 12 and 35–37"},
+      {"url": "https://www.legislation.gov.uk/ukpga/2015/5/pdfs/ukpga_20150005_en.pdf#page=19", "label": "Printed Schedule, PDF pages 15–20"},
+      {"url": "https://www.legislation.gov.uk/ukpga/1992/4/section/11A/2024-04-05", "label": "Great Britain, former s 11A on 5 April 2024"},
+      {"url": "https://www.legislation.gov.uk/ukpga/1992/7/section/11A/2024-04-05", "label": "Northern Ireland, former s 11A on 5 April 2024"},
+      {"url": "https://www.legislation.gov.uk/ukpga/2023/57/section/3/enacted", "label": "National Insurance Contributions (Reduction in Rates) Act 2023, s 3"},
+      {"url": "https://www.legislation.gov.uk/ukpga/2023/57/schedule/enacted", "label": "2023 Act, Sch para 4(1), (2) and (7)"},
+      {"url": "https://www.legislation.gov.uk/uksi/2024/377/made", "label": "SI 2024/377, regs 1(2), (4), 9 and 10"},
+      {"url": "https://www.legislation.gov.uk/ukpga/1992/4/section/11An1/2026-12-01", "label": "Social Security Contributions and Benefits Act 1992, replacement s 11A"},
+      {"url": "https://www.legislation.gov.uk/ukpga/1992/7/section/11A/2026-12-01", "label": "Social Security Contributions and Benefits (Northern Ireland) Act 1992, s 11A"},
+      {"url": "https://www.gov.uk/hmrc-internal-manuals/national-insurance-manual/nim70450", "label": "HMRC, National Insurance Manual, NIM70450, including the Autumn Statement 2023 note"}
+    ]
+  }
+]

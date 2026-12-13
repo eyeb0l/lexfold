@@ -1,0 +1,100 @@
+[
+  {
+    "draft": "CJ-D1",
+    "question": "When do two days after posting and two business days after posting give different answers?",
+    "finding": "Look at the day immediately after posting. If it is closed, the claim form takes one business day longer. This happened for 112 of the 365 possible posting dates in 2025 using the England and Wales calendar.",
+    "limits": "Assumes an authorised method, the right event and calendar, and no overriding order. The comparison does not decide whether a step was in time, which date a fax was transmitted or the legal effect of the disputed opening words.",
+    "claims": [
+      {
+        "name": "Lexfold.Clocks.replayValid",
+        "statement": "The date search used in both studies returns the first qualifying date on or after its input. The replay separately rejects windows that run out of supplied dates."
+      },
+      {
+        "name": "Lexfold.Clocks.Service.restatement",
+        "statement": "For all six methods, the table and proposed replacement give the same date with the same qualifying days, event, time and fax transmission date."
+      },
+      {
+        "name": "Lexfold.Clocks.Service.claimGap",
+        "statement": "For the same posting date, the claim form and ordinary document coincide exactly when the following day is a business day. Otherwise the claim form takes the next business day after the ordinary document."
+      },
+      {
+        "name": "Lexfold.Clocks.Service.emailToday",
+        "statement": "An eligible email takes the sending date exactly when it is sent on a business day before 4.30 pm."
+      }
+    ],
+    "examples": [
+      {
+        "label": "One second at the cutoff",
+        "facts": "An agreed email method for an ordinary document in London on Friday 14 March 2025.",
+        "result": "16:29:59 gives Friday 14 March. Exactly 16:30 gives Monday 17 March.",
+        "reason": "The cutoff is strict. The Northern Ireland holiday does not close the London service calendar.",
+        "check": ["2025-03-14", {"email_162959": "2025-03-14", "email_163000": "2025-03-17"}]
+      },
+      {
+        "label": "The same envelope on Friday",
+        "facts": "First-class posting on 14 March 2025, with the relevant claim-form step also completed on that day in the comparison.",
+        "result": "The ordinary document takes Monday 17 March. The claim form takes Tuesday 18 March.",
+        "reason": "Sunday is the second calendar day. Monday is only the first business day after Friday.",
+        "check": ["2025-03-14", {"post_non_claim": "2025-03-17", "post_claim": "2025-03-18"}]
+      },
+      {
+        "label": "Three calendar days apart",
+        "facts": "First-class posting for service in London on Wednesday 31 December 2025.",
+        "result": "Friday 2 January 2026 for the ordinary document. Monday 5 January for the claim form.",
+        "reason": "New Year’s Day is closed. The next business day after Friday is Monday.",
+        "check": ["2025-12-31", {"post_non_claim": "2026-01-02", "post_claim": "2026-01-05"}]
+      }
+    ]
+  },
+  {
+    "draft": "DR-INF-01",
+    "question": "Can a notification be late when only 40 working days have elapsed?",
+    "finding": "Yes. After 82 of the 365 possible trigger dates in 2025, the count stays at 40 for at least one late date. Keeping the fortieth date resolves the ambiguity in both earlier checks.",
+    "limits": "Only the numerical ceiling is compared. The applicant’s belief, effective receipt and notification are supplied facts. Promptness, reconsideration, the remedy and any Scottish procedure require separate examination.",
+    "claims": [
+      {
+        "name": "Lexfold.Clocks.Review.ordinalCut",
+        "statement": "For any positive period, an action is no later than its final working date exactly when fewer than that many working dates lie strictly between trigger and action."
+      },
+      {
+        "name": "Lexfold.Clocks.Review.restatement",
+        "statement": "Selecting the fortieth working date after the trigger and counting fewer than 40 intervening working dates give identical answers for both outer limits."
+      },
+      {
+        "name": "Lexfold.Clocks.Review.elapsedGap",
+        "statement": "Counting through the action date and allowing a total of 40 disagrees with the date test exactly when 40 working dates already intervene and the action date is closed."
+      },
+      {
+        "name": "Lexfold.Clocks.Review.restrictDays",
+        "statement": "For the same trigger and period, excluding additional working dates can never bring the deadline forward."
+      },
+      {
+        "name": "Lexfold.Clocks.Review.singleClosure",
+        "statement": "Removing one qualifying date moves the deadline to the next previously qualifying date exactly when that lost date falls after the trigger and on or before the old deadline."
+      }
+    ],
+    "examples": [
+      {
+        "label": "Four dates with the same total",
+        "facts": "An English council receives written representations on Friday 17 January 2025.",
+        "result": "The deadline is 14 March. The total stays at 40 on 15, 16 and 17 March.",
+        "reason": "St Patrick’s Day follows the weekend. Each of the three later dates is outside the period despite the unchanged total.",
+        "check": ["2025-01-17", {"eir_uk_day_40": "2025-03-14", "eir_uk_day_41": "2025-03-18", "late_calendar_dates_with_40_elapsed": "3"}]
+      },
+      {
+        "label": "The five-day difference at Easter",
+        "facts": "Receipt on Thursday 20 February 2025.",
+        "result": "A calendar for England and Wales alone gives Thursday 17 April. The statutory calendar gives Tuesday 22 April.",
+        "reason": "Excluding 17 March costs a working day. The next available date after Thursday falls beyond Good Friday, the weekend and Easter Monday.",
+        "check": ["2025-02-20", {"eir_ew_only_day_40": "2025-04-17", "eir_uk_day_40": "2025-04-22"}]
+      },
+      {
+        "label": "A holiday in Scotland",
+        "facts": "An English council receives representations on 4 June 2026. Hold every holiday fixed except 15 June.",
+        "result": "Without that proclamation, Friday 31 July. With it, Tuesday 4 August.",
+        "reason": "Scotland’s first Monday in August is also excluded. One extra holiday can move the deadline by four calendar days.",
+        "check": ["2026-06-04", {"eir_no_scottish_special_day_40": "2026-07-31", "eir_uk_day_40": "2026-08-04"}]
+      }
+    ]
+  }
+]

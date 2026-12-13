@@ -1,0 +1,9 @@
+# Reading method
+
+I used only the 38 judgment HTML files named in the supplied 2026 manifest. I matched each file’s SHA-256 digest to the manifest and checked the neutral citation in the judgment heading. All 38 were present and passed both checks.
+
+I extracted the judicial text locally, retaining headings, paragraph numbers, continuations, quotations, lists and table text. For each judgment I used the structure, issues, references to earlier decisions and searches for both explicit and less direct criticism to locate relevant passages. I read those passages in context, tracing arguments and quotations to the court’s own analysis and conclusion. I checked the judges’ statements of agreement, separate reasons and any limits on assent. I revisited possible omissions using a wider search, including language of qualification and reservations.
+
+I looked for a legal proposition that the present majority rejected, including an identified dictum or a test the court replaced on incompatible grounds. I treated correction of the courts below in the same proceedings, standing alone, as outside the question. I distinguished current rejection from reports of earlier overruling, and disagreement with a suggested reading from disagreement with the earlier court itself. I included foreign reasoning where the court directly rejected an interpretation of a shared legal provision. I left a candidate open where the extent of a disagreement across different schemes was uncertain.
+
+Each entry gives one example or close comparison. The references are to paragraphs of the 2026 judgment, with one focal paragraph. I checked the references, their order and the focus against the numbered source paragraphs. Reading depth varied by section. This was a targeted review of all 38 judgments, without a line-by-line audit or independent examination of the authorities as originally reported. A negative finding means I found no qualifying rejection in that review.

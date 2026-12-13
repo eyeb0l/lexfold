@@ -1,0 +1,2847 @@
+{
+  "alternatives": {
+    "body": {
+      "dots": 2,
+      "letters": 67
+    },
+    "same_IdURI_as_ended": [
+      "http://www.legislation.gov.uk/id/ukpga/1990/43/section/36",
+      "http://www.legislation.gov.uk/id/ukpga/1990/43/section/78X"
+    ],
+    "shape": {
+      "start_only": 69
+    }
+  },
+  "cases": [
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/2000/36/section/11A/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/2000/36/section/11A",
+      "Pnumber": "11A",
+      "body": "letters",
+      "body_sha256": "107172b0d9e98dd83db857b92b63805f561e184ca37cfa30667e9c7682734af8",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "section-11A",
+      "instrument": "ukpga/2000/36",
+      "intersection_shape": "increasing",
+      "markup": [],
+      "match": null,
+      "modal": true,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 12,
+      "path": [
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2013-09-01",
+          "Status": "Prospective",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "RestrictEndDate": "2026-07-16",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2018-05-25",
+          "element": "Pblock",
+          "id": "part-I-crossheading-right-to-information",
+          "up": 2
+        },
+        {
+          "RestrictEndDate": "2026-07-16",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2018-05-25",
+          "element": "Part",
+          "id": "part-I",
+          "up": 3
+        },
+        {
+          "RestrictEndDate": "2025-09-05",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-10-14",
+          "element": "Body",
+          "id": null,
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-04-01",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-10-14",
+          "element": "Legislation",
+          "id": null,
+          "up": 6
+        }
+      ],
+      "runs": 691,
+      "scope": "sample",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/ukpga/2000/36/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2013-09-01",
+      "status": "Prospective",
+      "status_up": 1,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/2000/36/schedule/4/paragraph/1/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/2000/36/schedule/4/paragraph/1",
+      "Pnumber": "1",
+      "body": "letters",
+      "body_sha256": "80ab7ba894e399cdb845e5a6298544472ccc8d5d75eda771b5b9f92012c34678",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": "2010-01-18",
+      "ended": true,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "schedule-4-paragraph-1",
+      "instrument": "ukpga/2000/36",
+      "intersection_shape": "inverted",
+      "markup": [
+        "InlineAmendment"
+      ],
+      "match": "false",
+      "modal": false,
+      "outer_end_by_day": true,
+      "outer_future_start": false,
+      "p1": 232,
+      "path": [
+        {
+          "Match": "false",
+          "RestrictEndDate": "2010-01-18",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2001-05-14",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "Match": "false",
+          "RestrictEndDate": "2010-01-18",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2001-05-14",
+          "element": "Pblock",
+          "id": "schedule-4-crossheading-constitution-of-tribunal-in-national-security-cases",
+          "up": 2
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2010-01-18",
+          "element": "Schedule",
+          "id": "schedule-4",
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-04-01",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-10-01",
+          "element": "Schedules",
+          "id": null,
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-04-01",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-10-14",
+          "element": "Legislation",
+          "id": null,
+          "up": 7
+        }
+      ],
+      "runs": 22,
+      "scope": "sample",
+      "shape": "increasing",
+      "source": "https://www.legislation.gov.uk/ukpga/2000/36/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2001-05-14",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/asp/2002/13/schedule/1/paragraph/32B/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/asp/2002/13/schedule/1/paragraph/32B",
+      "Pnumber": "32B",
+      "body": "dots",
+      "body_sha256": "4104160301d5ce1896907f4922bf36c39c58e1470d0815fb69d617cf87f0fdde",
+      "conflicting_status": false,
+      "date_element": "P1",
+      "date_up": 0,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "S",
+      "future": false,
+      "id": "schedule-1-paragraph-32B",
+      "instrument": "asp/2002/13",
+      "intersection_shape": "increasing",
+      "markup": [],
+      "match": null,
+      "modal": false,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 125,
+      "path": [
+        {
+          "RestrictExtent": "S",
+          "RestrictStartDate": "2020-04-01",
+          "element": "P1",
+          "id": "schedule-1-paragraph-32B",
+          "up": 0
+        },
+        {
+          "RestrictEndDate": "2026-04-01",
+          "RestrictExtent": "S",
+          "RestrictStartDate": "2020-04-01",
+          "element": "Part",
+          "id": "schedule-1-part-4",
+          "up": 1
+        },
+        {
+          "RestrictEndDate": "2025-04-01",
+          "RestrictExtent": "S",
+          "RestrictStartDate": "2024-10-07",
+          "element": "Schedule",
+          "id": "schedule-1",
+          "up": 3
+        },
+        {
+          "RestrictEndDate": "2025-04-01",
+          "RestrictExtent": "S",
+          "RestrictStartDate": "2024-10-07",
+          "element": "Schedules",
+          "id": null,
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-04-01",
+          "RestrictExtent": "S",
+          "RestrictStartDate": "2024-10-07",
+          "element": "Legislation",
+          "id": null,
+          "up": 6
+        }
+      ],
+      "runs": 0,
+      "scope": "sample",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/asp/2002/13/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2020-04-01",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "dots"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/2023/50/section/71/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/2023/50/section/71",
+      "Pnumber": "71",
+      "body": "letters",
+      "body_sha256": "4656627a190c0b5a0e0993a072c7d0419b371b27d50625402ec7d8d0c0cebf79",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "E+W+S+N.I.",
+      "future": true,
+      "id": "section-71",
+      "instrument": "ukpga/2023/50",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": null,
+      "modal": true,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 71,
+      "path": [
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2026-06-29",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "RestrictEndDate": "2025-04-06",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-01-10",
+          "element": "Chapter",
+          "id": "part-4-chapter-3",
+          "up": 2
+        },
+        {
+          "RestrictEndDate": "2025-04-06",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-01-10",
+          "element": "Part",
+          "id": "part-4",
+          "up": 3
+        },
+        {
+          "RestrictEndDate": "2025-04-06",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-08-23",
+          "element": "Body",
+          "id": null,
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-01-17",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-12-10",
+          "element": "Legislation",
+          "id": null,
+          "up": 6
+        }
+      ],
+      "runs": 378,
+      "scope": "sample",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/ukpga/2023/50/2025-01-01/data.xml",
+      "split_shape": "inverted",
+      "start": "2026-06-29",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/2000/8/schedule/19/paragraph/18/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/2000/8/schedule/19/paragraph/18",
+      "Pnumber": "18",
+      "body": "letters",
+      "body_sha256": "d7b5652a7f3c4476d86d7bf66f48ae0819a2c8c513da4c4087ffbc7776c08d1f",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": "2003-06-20",
+      "ended": true,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "schedule-19-paragraph-18",
+      "instrument": "ukpga/2000/8",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": "false",
+      "modal": false,
+      "outer_end_by_day": true,
+      "outer_future_start": false,
+      "p1": 1840,
+      "path": [
+        {
+          "Match": "false",
+          "RestrictEndDate": "2003-06-20",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2001-06-18",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "Match": "false",
+          "RestrictEndDate": "2003-06-20",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2001-06-18",
+          "element": "Part",
+          "id": "schedule-19-part-II",
+          "up": 2
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2003-06-20",
+          "element": "Schedule",
+          "id": "schedule-19",
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-01-14",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-12-31",
+          "element": "Schedules",
+          "id": null,
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-01-14",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2025-01-01",
+          "element": "Legislation",
+          "id": null,
+          "up": 7
+        }
+      ],
+      "runs": 2,
+      "scope": "sample",
+      "shape": "increasing",
+      "source": "https://www.legislation.gov.uk/ukpga/2000/8/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2001-06-18",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/2006/46/schedule/9/paragraph/9/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/2006/46/schedule/9/paragraph/9",
+      "Pnumber": "9",
+      "body": "dots",
+      "body_sha256": "4104160301d5ce1896907f4922bf36c39c58e1470d0815fb69d617cf87f0fdde",
+      "conflicting_status": true,
+      "date_element": "Schedule",
+      "date_up": 3,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "schedule-9-paragraph-9",
+      "instrument": "ukpga/2006/46",
+      "intersection_shape": "increasing",
+      "markup": [],
+      "match": "false",
+      "modal": false,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 1937,
+      "path": [
+        {
+          "Match": "false",
+          "Status": "Prospective",
+          "element": "P1",
+          "id": "schedule-9-paragraph-9",
+          "up": 0
+        },
+        {
+          "Match": "false",
+          "Status": "Prospective",
+          "element": "Part",
+          "id": "schedule-9-part-2",
+          "up": 1
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2015-05-26",
+          "Status": "Repealed",
+          "element": "Schedule",
+          "id": "schedule-9",
+          "up": 3
+        },
+        {
+          "RestrictEndDate": "2025-02-04",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2025-01-01",
+          "element": "Schedules",
+          "id": null,
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-01-27",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2025-01-01",
+          "element": "Legislation",
+          "id": null,
+          "up": 6
+        }
+      ],
+      "runs": 0,
+      "scope": "sample",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/ukpga/2006/46/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2015-05-26",
+      "status": "Prospective",
+      "status_up": 0,
+      "unfiltered": "other",
+      "without_repeal": "dots"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/2010/15/schedule/11/paragraph/5/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/2010/15/schedule/11/paragraph/5",
+      "Pnumber": "5",
+      "body": "letters",
+      "body_sha256": "43eab5dec073bd3a2a848f6ee327e40896665fba1473c367f23113aa950d4262",
+      "conflicting_status": false,
+      "date_element": "P1",
+      "date_up": 0,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "E+W+S",
+      "future": false,
+      "id": "schedule-11-paragraph-5",
+      "instrument": "ukpga/2010/15",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": null,
+      "modal": false,
+      "outer_end_by_day": true,
+      "outer_future_start": false,
+      "p1": 376,
+      "path": [
+        {
+          "RestrictExtent": "E+W+S",
+          "RestrictStartDate": "2021-04-30",
+          "element": "P1",
+          "id": "schedule-11-paragraph-5",
+          "up": 0
+        },
+        {
+          "RestrictStartDate": "2021-04-30",
+          "element": "Pblock",
+          "id": "schedule-11-part-2-crossheading-school-with-religious-character-etc",
+          "up": 1
+        },
+        {
+          "RestrictExtent": "E+W+S",
+          "RestrictStartDate": "2021-04-30",
+          "element": "Part",
+          "id": "schedule-11-part-2",
+          "up": 2
+        },
+        {
+          "RestrictEndDate": "2021-04-30",
+          "RestrictExtent": "E+W+S",
+          "RestrictStartDate": "2013-10-01",
+          "element": "Schedule",
+          "id": "schedule-11",
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-07-21",
+          "RestrictExtent": "E+W+S",
+          "RestrictStartDate": "2024-11-28",
+          "element": "Schedules",
+          "id": null,
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-02-24",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-11-28",
+          "element": "Legislation",
+          "id": null,
+          "up": 7
+        }
+      ],
+      "runs": 194,
+      "scope": "sample",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/ukpga/2010/15/2025-01-01/data.xml",
+      "split_shape": "equal",
+      "start": "2021-04-30",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/2003/1/section/590/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/2003/1/section/590",
+      "Pnumber": "590",
+      "body": "dots",
+      "body_sha256": "4104160301d5ce1896907f4922bf36c39c58e1470d0815fb69d617cf87f0fdde",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "section-590",
+      "instrument": "ukpga/2003/1",
+      "intersection_shape": "increasing",
+      "markup": [],
+      "match": "false",
+      "modal": false,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 892,
+      "path": [
+        {
+          "Match": "false",
+          "RestrictStartDate": "2006-04-06",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "Match": "false",
+          "RestrictStartDate": "2006-04-06",
+          "element": "Pblock",
+          "id": "part-9-chapter-7-crossheading-annuities",
+          "up": 2
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2006-04-06",
+          "element": "Chapter",
+          "id": "part-9-chapter-7",
+          "up": 3
+        },
+        {
+          "RestrictEndDate": "2025-02-13",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-11-18",
+          "element": "Part",
+          "id": "part-9",
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-02-13",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-12-13",
+          "element": "Body",
+          "id": null,
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-01-17",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-12-13",
+          "element": "Legislation",
+          "id": null,
+          "up": 7
+        }
+      ],
+      "runs": 0,
+      "scope": "sample",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/ukpga/2003/1/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2006-04-06",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "other",
+      "without_repeal": "dots"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/2003/1/schedule/2/paragraph/14/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/2003/1/schedule/2/paragraph/14",
+      "Pnumber": "14",
+      "body": "letters",
+      "body_sha256": "85878dc85fbe333a825b80b80e2f57c08f593c75d25e6b4801332916c2d38271",
+      "conflicting_status": false,
+      "date_element": "P1",
+      "date_up": 0,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "schedule-2-paragraph-14",
+      "instrument": "ukpga/2003/1",
+      "intersection_shape": "increasing",
+      "markup": [],
+      "match": null,
+      "modal": true,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 1092,
+      "path": [
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2013-07-17",
+          "Status": "Repealed",
+          "element": "P1",
+          "id": "schedule-2-paragraph-14",
+          "up": 0
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2013-07-17",
+          "element": "Pblock",
+          "id": "schedule-2-part-3-crossheading-time-of-eligibility-to-participate",
+          "up": 1
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2014-04-06",
+          "element": "Part",
+          "id": "schedule-2-part-3",
+          "up": 2
+        },
+        {
+          "RestrictEndDate": "2025-03-20",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2016-09-15",
+          "element": "Schedule",
+          "id": "schedule-2",
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-01-17",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-02-22",
+          "element": "Schedules",
+          "id": null,
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-01-17",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-12-13",
+          "element": "Legislation",
+          "id": null,
+          "up": 7
+        }
+      ],
+      "runs": 319,
+      "scope": "sample",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/ukpga/2003/1/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2013-07-17",
+      "status": "Repealed",
+      "status_up": 0,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1971/77/section/12/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1971/77/section/12",
+      "Pnumber": "12",
+      "body": "dots",
+      "body_sha256": "4104160301d5ce1896907f4922bf36c39c58e1470d0815fb69d617cf87f0fdde",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": "2000-10-02",
+      "ended": true,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "section-12",
+      "instrument": "ukpga/1971/77",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": "false",
+      "modal": false,
+      "outer_end_by_day": true,
+      "outer_future_start": false,
+      "p1": 25,
+      "path": [
+        {
+          "Match": "false",
+          "RestrictEndDate": "2000-10-02",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2000-02-14",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "RestrictEndDate": "2000-10-02",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2000-10-02",
+          "element": "Pblock",
+          "id": "part-II-crossheading-the-appellate-authorities",
+          "up": 2
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2000-10-02",
+          "element": "Part",
+          "id": "part-II",
+          "up": 3
+        },
+        {
+          "RestrictEndDate": "2025-10-15",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-07-23",
+          "element": "Body",
+          "id": null,
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-10-15",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-07-23",
+          "element": "Legislation",
+          "id": null,
+          "up": 6
+        }
+      ],
+      "runs": 0,
+      "scope": "sample",
+      "shape": "increasing",
+      "source": "https://www.legislation.gov.uk/ukpga/1971/77/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2000-02-14",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "other",
+      "without_repeal": "dots"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1971/77/section/13/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1971/77/section/13",
+      "Pnumber": "13",
+      "body": "letters",
+      "body_sha256": "cc9e7660908370702596a2bba1f6eac1da83cd2646f60dfede229b5331714226",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": "2000-10-02",
+      "ended": true,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "section-13",
+      "instrument": "ukpga/1971/77",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": "false",
+      "modal": true,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 26,
+      "path": [
+        {
+          "Match": "false",
+          "RestrictEndDate": "2000-10-02",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "1993-07-26",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2000-10-02",
+          "element": "Pblock",
+          "id": "part-II-crossheading-appeals-to-adjudicator-or-tribunal-in-first-instance",
+          "up": 2
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2000-10-02",
+          "element": "Part",
+          "id": "part-II",
+          "up": 3
+        },
+        {
+          "RestrictEndDate": "2025-10-15",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-07-23",
+          "element": "Body",
+          "id": null,
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-10-15",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-07-23",
+          "element": "Legislation",
+          "id": null,
+          "up": 6
+        }
+      ],
+      "runs": 687,
+      "scope": "sample",
+      "shape": "increasing",
+      "source": "https://www.legislation.gov.uk/ukpga/1971/77/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "1993-07-26",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1971/77/section/15/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1971/77/section/15",
+      "Pnumber": "15",
+      "body": "letters",
+      "body_sha256": "24ac88337a97a5bd213d764fb3cf59c541edc24534a2c49e2aef8183488490df",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": "2000-10-02",
+      "ended": true,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "section-15",
+      "instrument": "ukpga/1971/77",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": null,
+      "modal": true,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 28,
+      "path": [
+        {
+          "RestrictEndDate": "2000-10-02",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2000-10-02",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2000-10-02",
+          "element": "Pblock",
+          "id": "part-II-crossheading-appeals-to-adjudicator-or-tribunal-in-first-instance",
+          "up": 2
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2000-10-02",
+          "element": "Part",
+          "id": "part-II",
+          "up": 3
+        },
+        {
+          "RestrictEndDate": "2025-10-15",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-07-23",
+          "element": "Body",
+          "id": null,
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-10-15",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-07-23",
+          "element": "Legislation",
+          "id": null,
+          "up": 6
+        }
+      ],
+      "runs": 684,
+      "scope": "sample",
+      "shape": "equal",
+      "source": "https://www.legislation.gov.uk/ukpga/1971/77/2025-01-01/data.xml",
+      "split_shape": "equal",
+      "start": "2000-10-02",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/1/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1971/77/schedule/4A/paragraph/1",
+      "Pnumber": "1",
+      "body": "letters",
+      "body_sha256": "542736db25bda09e14c7e7d344405ab6b74062242409f67459a307c1ee5f7044",
+      "conflicting_status": false,
+      "date_element": "P1",
+      "date_up": 0,
+      "empty_date_attribute": false,
+      "end": "2016-05-31",
+      "ended": true,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "schedule-4A-paragraph-1",
+      "instrument": "ukpga/1971/77",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": null,
+      "modal": false,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 170,
+      "path": [
+        {
+          "RestrictEndDate": "2016-05-31",
+          "RestrictStartDate": "2023-04-12",
+          "element": "P1",
+          "id": "schedule-4A-paragraph-1",
+          "up": 0
+        },
+        {
+          "RestrictStartDate": "2023-04-12",
+          "element": "Pblock",
+          "id": "schedule-4A-part-1-crossheading-introductory",
+          "up": 1
+        },
+        {
+          "RestrictStartDate": "2023-04-12",
+          "element": "Part",
+          "id": "schedule-4A-part-1",
+          "up": 2
+        },
+        {
+          "RestrictStartDate": "2023-04-12",
+          "element": "Schedule",
+          "id": "schedule-4A",
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-12-02",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2023-09-28",
+          "element": "Schedules",
+          "id": null,
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-10-15",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-07-23",
+          "element": "Legislation",
+          "id": null,
+          "up": 7
+        }
+      ],
+      "runs": 89,
+      "scope": "sample",
+      "shape": "inverted",
+      "source": "https://www.legislation.gov.uk/ukpga/1971/77/2025-01-01/data.xml",
+      "split_shape": "inverted",
+      "start": "2023-04-12",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1971/77/schedule/4A/paragraph/5/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1971/77/schedule/4A/paragraph/5",
+      "Pnumber": "5",
+      "body": "letters",
+      "body_sha256": "f621405898ca86085a25206494bf786b92fa247259edc4c019bd181a1b86a514",
+      "conflicting_status": false,
+      "date_element": "P1",
+      "date_up": 0,
+      "empty_date_attribute": false,
+      "end": "2016-05-31",
+      "ended": true,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "schedule-4A-paragraph-5",
+      "instrument": "ukpga/1971/77",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": null,
+      "modal": true,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 174,
+      "path": [
+        {
+          "RestrictEndDate": "2016-05-31",
+          "RestrictStartDate": "2015-04-06",
+          "element": "P1",
+          "id": "schedule-4A-paragraph-5",
+          "up": 0
+        },
+        {
+          "RestrictStartDate": "2015-04-06",
+          "element": "Pblock",
+          "id": "schedule-4A-part-1-crossheading-protective-searches-of-persons",
+          "up": 1
+        },
+        {
+          "RestrictStartDate": "2023-04-12",
+          "element": "Part",
+          "id": "schedule-4A-part-1",
+          "up": 2
+        },
+        {
+          "RestrictStartDate": "2023-04-12",
+          "element": "Schedule",
+          "id": "schedule-4A",
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-12-02",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2023-09-28",
+          "element": "Schedules",
+          "id": null,
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-10-15",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-07-23",
+          "element": "Legislation",
+          "id": null,
+          "up": 7
+        }
+      ],
+      "runs": 201,
+      "scope": "sample",
+      "shape": "increasing",
+      "source": "https://www.legislation.gov.uk/ukpga/1971/77/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2015-04-06",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1971/77/schedule/5/paragraph/4/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1971/77/schedule/5/paragraph/4",
+      "Pnumber": "4",
+      "body": "blank",
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": "2000-02-14",
+      "ended": true,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "schedule-5-paragraph-4",
+      "instrument": "ukpga/1971/77",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": "false",
+      "modal": false,
+      "outer_end_by_day": true,
+      "outer_future_start": false,
+      "p1": 206,
+      "path": [
+        {
+          "Match": "false",
+          "RestrictEndDate": "2000-02-14",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2000-02-14",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "Match": "false",
+          "RestrictEndDate": "2000-02-14",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2000-02-14",
+          "element": "Part",
+          "id": "schedule-5-part-I",
+          "up": 2
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2000-02-14",
+          "element": "Schedule",
+          "id": "schedule-5",
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-12-02",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2023-09-28",
+          "element": "Schedules",
+          "id": null,
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-10-15",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-07-23",
+          "element": "Legislation",
+          "id": null,
+          "up": 7
+        }
+      ],
+      "runs": 0,
+      "scope": "sample",
+      "shape": "equal",
+      "source": "https://www.legislation.gov.uk/ukpga/1971/77/2025-01-01/data.xml",
+      "split_shape": "equal",
+      "start": "2000-02-14",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "other",
+      "without_repeal": "blank"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/8/section/12/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/8/section/12",
+      "Pnumber": "12",
+      "body": "letters",
+      "body_sha256": "0985826ffda7b41dda17621bcb625112dc6a03bbe32d86f2561fba4b55113f4a",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": "2005-10-15",
+      "ended": true,
+      "extent": "E+W",
+      "future": false,
+      "id": "section-12",
+      "instrument": "ukpga/1990/8",
+      "intersection_shape": "inverted",
+      "markup": [
+        "Repeal"
+      ],
+      "match": "false",
+      "modal": true,
+      "outer_end_by_day": true,
+      "outer_future_start": false,
+      "p1": 22,
+      "path": [
+        {
+          "Match": "false",
+          "RestrictEndDate": "2005-10-15",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2005-04-30",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "Match": "false",
+          "RestrictEndDate": "2004-09-28",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "1992-02-10",
+          "element": "Pblock",
+          "id": "part-II-chapter-I-crossheading-preparation-and-adoption-of-unitary-development-plans",
+          "up": 2
+        },
+        {
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2014-08-06",
+          "element": "Chapter",
+          "id": "part-II-chapter-I",
+          "up": 3
+        },
+        {
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2014-08-06",
+          "element": "Part",
+          "id": "part-II",
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-02-05",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Body",
+          "id": null,
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-02-05",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Legislation",
+          "id": null,
+          "up": 7
+        }
+      ],
+      "runs": 639,
+      "scope": "sample",
+      "shape": "increasing",
+      "source": "https://www.legislation.gov.uk/ukpga/1990/8/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2005-04-30",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "blank"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/8/section/21/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/8/section/21",
+      "Pnumber": "21",
+      "body": "letters",
+      "body_sha256": "160f1cde7b3bae9a931fc6cadc0ec9090f94f8e225603495c365f7f9e3091455",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "E+W",
+      "future": false,
+      "id": "section-21",
+      "instrument": "ukpga/1990/8",
+      "intersection_shape": "inverted",
+      "markup": [
+        "Repeal"
+      ],
+      "match": "false",
+      "modal": true,
+      "outer_end_by_day": true,
+      "outer_future_start": false,
+      "p1": 32,
+      "path": [
+        {
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2005-04-30",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "Match": "false",
+          "RestrictEndDate": "2004-09-28",
+          "RestrictExtent": "E+W",
+          "element": "Pblock",
+          "id": "part-II-chapter-I-crossheading-alteration-of-plans",
+          "up": 2
+        },
+        {
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2014-08-06",
+          "element": "Chapter",
+          "id": "part-II-chapter-I",
+          "up": 3
+        },
+        {
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2014-08-06",
+          "element": "Part",
+          "id": "part-II",
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-02-05",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Body",
+          "id": null,
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-02-05",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Legislation",
+          "id": null,
+          "up": 7
+        }
+      ],
+      "runs": 246,
+      "scope": "sample",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/ukpga/1990/8/2025-01-01/data.xml",
+      "split_shape": "inverted",
+      "start": "2005-04-30",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "blank"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/8/section/23B/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/8/section/23B",
+      "Pnumber": "23B",
+      "body": "letters",
+      "body_sha256": "d5128a59fe154495750bad0dfb70035e3640ebe9f7fde8e7f4a3481d0a81141c",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": "2005-10-15",
+      "ended": true,
+      "extent": "E+W",
+      "future": false,
+      "id": "section-23B",
+      "instrument": "ukpga/1990/8",
+      "intersection_shape": "inverted",
+      "markup": [
+        "Repeal"
+      ],
+      "match": "false",
+      "modal": true,
+      "outer_end_by_day": true,
+      "outer_future_start": false,
+      "p1": 37,
+      "path": [
+        {
+          "Match": "false",
+          "RestrictEndDate": "2005-10-15",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2005-04-30",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "Match": "false",
+          "RestrictEndDate": "2004-09-28",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "1996-04-01",
+          "element": "Pblock",
+          "id": "part-II-chapter-I-crossheading-joint-plans",
+          "up": 2
+        },
+        {
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2014-08-06",
+          "element": "Chapter",
+          "id": "part-II-chapter-I",
+          "up": 3
+        },
+        {
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2014-08-06",
+          "element": "Part",
+          "id": "part-II",
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-02-05",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Body",
+          "id": null,
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-02-05",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Legislation",
+          "id": null,
+          "up": 7
+        }
+      ],
+      "runs": 341,
+      "scope": "sample",
+      "shape": "increasing",
+      "source": "https://www.legislation.gov.uk/ukpga/1990/8/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2005-04-30",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "blank"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1988/50/section/104/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1988/50/section/104",
+      "Pnumber": "104",
+      "body": "letters",
+      "body_sha256": "b375a736b9a4082ec3fce12488dd1e0446705614fcf657f9be8ccb96bc27c61c",
+      "conflicting_status": false,
+      "date_element": "Pblock",
+      "date_up": 2,
+      "empty_date_attribute": false,
+      "end": "1996-10-01",
+      "ended": true,
+      "extent": "E+W",
+      "future": false,
+      "id": "section-104",
+      "instrument": "ukpga/1988/50",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": "false",
+      "modal": true,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 125,
+      "path": [
+        {
+          "RestrictExtent": "E+W",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "Match": "false",
+          "RestrictEndDate": "1996-10-01",
+          "RestrictExtent": "E+W",
+          "element": "Pblock",
+          "id": "part-IV-crossheading-final-procedures",
+          "up": 2
+        },
+        {
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "1996-10-01",
+          "element": "Part",
+          "id": "part-IV",
+          "up": 3
+        },
+        {
+          "RestrictEndDate": "2025-09-10",
+          "RestrictExtent": "E+W+S",
+          "RestrictStartDate": "2023-12-26",
+          "element": "Body",
+          "id": null,
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-09-10",
+          "RestrictExtent": "E+W+S",
+          "RestrictStartDate": "2023-12-26",
+          "element": "Legislation",
+          "id": null,
+          "up": 6
+        }
+      ],
+      "runs": 339,
+      "scope": "sample",
+      "shape": "end_only",
+      "source": "https://www.legislation.gov.uk/ukpga/1988/50/2025-01-01/data.xml",
+      "split_shape": "equal",
+      "start": null,
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/36/england+wales/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/36",
+      "Pnumber": "36",
+      "body": "dots",
+      "body_sha256": "4104160301d5ce1896907f4922bf36c39c58e1470d0815fb69d617cf87f0fdde",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": "2013-04-01",
+      "ended": true,
+      "extent": "E+W",
+      "future": false,
+      "id": "section-36",
+      "instrument": "ukpga/1990/43",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": null,
+      "modal": false,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 50,
+      "path": [
+        {
+          "AltVersionRefs": "v00103",
+          "Concurrent": "true",
+          "RestrictEndDate": "2013-04-01",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2015-04-01",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "RestrictEndDate": "2025-11-01",
+          "RestrictExtent": "E+W+S",
+          "RestrictStartDate": "2015-04-01",
+          "element": "Pblock",
+          "id": "part-II-crossheading-waste-management-licences",
+          "up": 2
+        },
+        {
+          "RestrictEndDate": "2025-03-31",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-10-14",
+          "element": "Part",
+          "id": "part-II",
+          "up": 3
+        },
+        {
+          "RestrictEndDate": "2025-02-04",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Body",
+          "id": null,
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-02-04",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Legislation",
+          "id": null,
+          "up": 6
+        }
+      ],
+      "runs": 0,
+      "scope": "sample",
+      "shape": "inverted",
+      "source": "https://www.legislation.gov.uk/ukpga/1990/43/2025-01-01/data.xml",
+      "split_shape": "inverted",
+      "start": "2015-04-01",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "other",
+      "without_repeal": "dots"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/78X/england+wales/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/78X",
+      "Pnumber": "78X",
+      "body": "letters",
+      "body_sha256": "5d15445bddd879ef0c76f58a17dd5237e61a5db417a7cfeaa7fe0758412959ed",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": "2014-06-30",
+      "ended": true,
+      "extent": "E+W",
+      "future": false,
+      "id": "section-78X",
+      "instrument": "ukpga/1990/43",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": null,
+      "modal": true,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 160,
+      "path": [
+        {
+          "AltVersionRefs": "v00225",
+          "Concurrent": "true",
+          "RestrictEndDate": "2014-06-30",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2016-11-30",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "RestrictEndDate": "2025-11-01",
+          "RestrictExtent": "E+W+S",
+          "RestrictStartDate": "2020-12-31",
+          "element": "Part",
+          "id": "part-IIA",
+          "up": 2
+        },
+        {
+          "RestrictEndDate": "2025-02-04",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Body",
+          "id": null,
+          "up": 3
+        },
+        {
+          "RestrictEndDate": "2025-02-04",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Legislation",
+          "id": null,
+          "up": 5
+        }
+      ],
+      "runs": 568,
+      "scope": "sample",
+      "shape": "inverted",
+      "source": "https://www.legislation.gov.uk/ukpga/1990/43/2025-01-01/data.xml",
+      "split_shape": "inverted",
+      "start": "2016-11-30",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/schedule/5/paragraph/8/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/schedule/5/paragraph/8",
+      "Pnumber": "8",
+      "body": "letters",
+      "body_sha256": "d32424b9c264f3e271c04a0c1f512ac877c388e836ba3d3ec90f046fcd395056",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": "1993-08-27",
+      "ended": true,
+      "extent": "E+W+S+N.I.",
+      "future": false,
+      "id": "schedule-5-paragraph-8",
+      "instrument": "ukpga/1990/43",
+      "intersection_shape": "inverted",
+      "markup": [
+        "BlockAmendment"
+      ],
+      "match": "false",
+      "modal": true,
+      "outer_end_by_day": true,
+      "outer_future_start": false,
+      "p1": 361,
+      "path": [
+        {
+          "Match": "false",
+          "RestrictEndDate": "1993-08-27",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "1993-08-27",
+          "Status": "Dead",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "Match": "false",
+          "RestrictEndDate": "1993-08-27",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "1993-08-27",
+          "Status": "Dead",
+          "element": "Pblock",
+          "id": "schedule-5-part-I-crossheading-site-and-disposal-records",
+          "up": 2
+        },
+        {
+          "Match": "false",
+          "RestrictEndDate": "1993-08-27",
+          "RestrictExtent": "E+W+S+N.I.",
+          "element": "Part",
+          "id": "schedule-5-part-I",
+          "up": 3
+        },
+        {
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "1993-08-27",
+          "element": "Schedule",
+          "id": "schedule-5",
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-11-01",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2018-04-01",
+          "element": "Schedules",
+          "id": null,
+          "up": 6
+        },
+        {
+          "RestrictEndDate": "2025-02-04",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Legislation",
+          "id": null,
+          "up": 8
+        }
+      ],
+      "runs": 12,
+      "scope": "sample",
+      "shape": "equal",
+      "source": "https://www.legislation.gov.uk/ukpga/1990/43/2025-01-01/data.xml",
+      "split_shape": "equal",
+      "start": "1993-08-27",
+      "status": "Dead",
+      "status_up": 1,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/36/scotland/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/36",
+      "Pnumber": "36",
+      "body": "letters",
+      "body_sha256": "237709d6355e5fb7f61e4fddea51c9ee7e73fd58afdba3008aa7c3b31230fdfb",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "S",
+      "future": false,
+      "id": "section-36",
+      "instrument": "ukpga/1990/43",
+      "intersection_shape": "increasing",
+      "markup": [],
+      "match": null,
+      "modal": true,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 538,
+      "path": [
+        {
+          "Concurrent": "true",
+          "RestrictExtent": "S",
+          "RestrictStartDate": "2015-04-01",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "Description": "S",
+          "RestrictOutput": "false",
+          "element": "Version",
+          "id": "v00103",
+          "up": 2
+        },
+        {
+          "RestrictEndDate": "2025-02-04",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Legislation",
+          "id": null,
+          "up": 4
+        }
+      ],
+      "runs": 1036,
+      "scope": "Versions",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/ukpga/1990/43/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2015-04-01",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/1990/43/section/78X/scotland/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/1990/43/section/78X",
+      "Pnumber": "78X",
+      "body": "letters",
+      "body_sha256": "13af576e5883d0cf0b194545173d474e5406fcb4d91dc99d947db5dd7d076de4",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "S",
+      "future": false,
+      "id": "section-78X",
+      "instrument": "ukpga/1990/43",
+      "intersection_shape": "increasing",
+      "markup": [],
+      "match": null,
+      "modal": true,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 554,
+      "path": [
+        {
+          "Concurrent": "true",
+          "RestrictExtent": "S",
+          "RestrictStartDate": "2016-11-30",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "Description": "S",
+          "RestrictOutput": "false",
+          "element": "Version",
+          "id": "v00225",
+          "up": 2
+        },
+        {
+          "RestrictEndDate": "2025-02-04",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-12-18",
+          "element": "Legislation",
+          "id": null,
+          "up": 4
+        }
+      ],
+      "runs": 627,
+      "scope": "Versions",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/ukpga/1990/43/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2016-11-30",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/2023/54/section/1/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/2023/54/section/1",
+      "Pnumber": "1",
+      "body": "letters",
+      "body_sha256": "f352b764ff88c0f81f23ffe313c31c00af2ea2d25cf85e56adf72d93e83df72f",
+      "conflicting_status": false,
+      "date_element": "P1group",
+      "date_up": 1,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "E+W+S+N.I.",
+      "future": true,
+      "id": "section-1",
+      "instrument": "ukpga/2023/54",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": "false",
+      "modal": false,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 1,
+      "path": [
+        {
+          "Match": "false",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2025-02-24",
+          "element": "P1group",
+          "id": null,
+          "up": 1
+        },
+        {
+          "RestrictEndDate": "2025-02-24",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-03-12",
+          "element": "Part",
+          "id": "part-1",
+          "up": 2
+        },
+        {
+          "RestrictEndDate": "2025-02-24",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-05-23",
+          "element": "Body",
+          "id": null,
+          "up": 3
+        },
+        {
+          "RestrictEndDate": "2025-02-23",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-07-04",
+          "element": "Legislation",
+          "id": null,
+          "up": 5
+        }
+      ],
+      "runs": 191,
+      "scope": "sample",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/ukpga/2023/54/2025-01-01/data.xml",
+      "split_shape": "equal",
+      "start": "2025-02-24",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/schedule/22/paragraph/101/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/schedule/22/paragraph/101",
+      "Pnumber": "101",
+      "body": "letters",
+      "body_sha256": "c26781a6ac237db92883275ec5871f5b0e4d82ecdc531d61a14495618adcb325",
+      "conflicting_status": false,
+      "date_element": "Part",
+      "date_up": 2,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "E+W",
+      "future": true,
+      "id": "schedule-22-paragraph-101",
+      "instrument": "ukpga/2020/17",
+      "intersection_shape": "inverted",
+      "markup": [],
+      "match": "false",
+      "modal": false,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 1086,
+      "path": [
+        {
+          "Match": "false",
+          "Status": "Prospective",
+          "element": "P1",
+          "id": "schedule-22-paragraph-101",
+          "up": 0
+        },
+        {
+          "Match": "false",
+          "Status": "Prospective",
+          "element": "Pblock",
+          "id": "schedule-22-part-8-crossheading-mental-health-act-1983-c-20",
+          "up": 1
+        },
+        {
+          "Match": "false",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2026-06-29",
+          "element": "Part",
+          "id": "schedule-22-part-8",
+          "up": 2
+        },
+        {
+          "RestrictEndDate": "2026-03-22",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2022-07-14",
+          "element": "Schedule",
+          "id": "schedule-22",
+          "up": 4
+        },
+        {
+          "RestrictEndDate": "2025-10-23",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-02-29",
+          "element": "Schedules",
+          "id": null,
+          "up": 5
+        },
+        {
+          "RestrictEndDate": "2025-03-05",
+          "RestrictExtent": "E+W+S+N.I.",
+          "RestrictStartDate": "2024-11-27",
+          "element": "Legislation",
+          "id": null,
+          "up": 7
+        }
+      ],
+      "runs": 33,
+      "scope": "sample",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/ukpga/2020/17/2025-01-01/data.xml",
+      "split_shape": "inverted",
+      "start": "2026-06-29",
+      "status": "Prospective",
+      "status_up": 0,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/5/2/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/2.1/5/2",
+      "Pnumber": "5",
+      "body": "letters",
+      "body_sha256": "da5229f0b69a335186d17d3ea4bf714f7c3217cb81544ac4d92de968bf39fb0a",
+      "conflicting_status": false,
+      "date_element": "P1",
+      "date_up": 0,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "E+W",
+      "future": false,
+      "id": "rule-2.1-5-2",
+      "instrument": "uksi/1998/3132",
+      "intersection_shape": "increasing",
+      "markup": [],
+      "match": null,
+      "modal": false,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 12,
+      "path": [
+        {
+          "RestrictStartDate": "1999-04-26",
+          "element": "P1",
+          "id": "rule-2.1-5-2",
+          "up": 0
+        },
+        {
+          "RestrictEndDate": "2026-09-07",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2023-04-06",
+          "element": "P1group",
+          "id": null,
+          "up": 10
+        },
+        {
+          "RestrictEndDate": "2025-10-01",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-10-01",
+          "element": "Part",
+          "id": "part-2",
+          "up": 11
+        },
+        {
+          "RestrictEndDate": "2025-04-06",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-10-01",
+          "element": "Body",
+          "id": null,
+          "up": 12
+        },
+        {
+          "RestrictEndDate": "2025-04-06",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-10-01",
+          "element": "Legislation",
+          "id": null,
+          "up": 14
+        }
+      ],
+      "runs": 2,
+      "scope": "foreign_wrapper",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/uksi/1998/3132/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "1999-04-26",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/5/2/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/2.1/5/2",
+      "Pnumber": "6",
+      "body": "letters",
+      "body_sha256": "556d4b14efa756c6e006801d9f5ec60a9675a6570db6b240c203afdd74d77290",
+      "conflicting_status": false,
+      "date_element": "P1",
+      "date_up": 0,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "E+W",
+      "future": false,
+      "id": "rule-2.1-5-2",
+      "instrument": "uksi/1998/3132",
+      "intersection_shape": "increasing",
+      "markup": [],
+      "match": null,
+      "modal": false,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 13,
+      "path": [
+        {
+          "RestrictStartDate": "1999-04-26",
+          "element": "P1",
+          "id": "rule-2.1-5-2",
+          "up": 0
+        },
+        {
+          "RestrictEndDate": "2026-09-07",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2023-04-06",
+          "element": "P1group",
+          "id": null,
+          "up": 10
+        },
+        {
+          "RestrictEndDate": "2025-10-01",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-10-01",
+          "element": "Part",
+          "id": "part-2",
+          "up": 11
+        },
+        {
+          "RestrictEndDate": "2025-04-06",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-10-01",
+          "element": "Body",
+          "id": null,
+          "up": 12
+        },
+        {
+          "RestrictEndDate": "2025-04-06",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-10-01",
+          "element": "Legislation",
+          "id": null,
+          "up": 14
+        }
+      ],
+      "runs": 2,
+      "scope": "foreign_wrapper",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/uksi/1998/3132/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "1999-04-26",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    },
+    {
+      "DocumentURI": "http://www.legislation.gov.uk/uksi/1998/3132/rule/2.1/5/2/2025-01-01",
+      "IdURI": "http://www.legislation.gov.uk/id/uksi/1998/3132/rule/2.1/5/2",
+      "Pnumber": "7",
+      "body": "letters",
+      "body_sha256": "7e47c9bd59769bb3f9b6c5151fd00f64ab443181809260253fb361d2508a91e7",
+      "conflicting_status": false,
+      "date_element": "P1",
+      "date_up": 0,
+      "empty_date_attribute": false,
+      "end": null,
+      "ended": false,
+      "extent": "E+W",
+      "future": false,
+      "id": "rule-2.1-5-2",
+      "instrument": "uksi/1998/3132",
+      "intersection_shape": "increasing",
+      "markup": [],
+      "match": null,
+      "modal": false,
+      "outer_end_by_day": false,
+      "outer_future_start": false,
+      "p1": 14,
+      "path": [
+        {
+          "RestrictStartDate": "2003-06-02",
+          "element": "P1",
+          "id": "rule-2.1-5-2",
+          "up": 0
+        },
+        {
+          "RestrictEndDate": "2026-09-07",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2023-04-06",
+          "element": "P1group",
+          "id": null,
+          "up": 10
+        },
+        {
+          "RestrictEndDate": "2025-10-01",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-10-01",
+          "element": "Part",
+          "id": "part-2",
+          "up": 11
+        },
+        {
+          "RestrictEndDate": "2025-04-06",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-10-01",
+          "element": "Body",
+          "id": null,
+          "up": 12
+        },
+        {
+          "RestrictEndDate": "2025-04-06",
+          "RestrictExtent": "E+W",
+          "RestrictStartDate": "2024-10-01",
+          "element": "Legislation",
+          "id": null,
+          "up": 14
+        }
+      ],
+      "runs": 6,
+      "scope": "foreign_wrapper",
+      "shape": "start_only",
+      "source": "https://www.legislation.gov.uk/uksi/1998/3132/2025-01-01/data.xml",
+      "split_shape": "increasing",
+      "start": "2003-06-02",
+      "status": null,
+      "status_up": null,
+      "unfiltered": "letters",
+      "without_repeal": "letters"
+    }
+  ],
+  "cutoff": "2025-01-01",
+  "diagnostics": {
+    "additional_outer_ends": {
+      "ukpga/1990/8": 1,
+      "ukpga/2010/15": 8
+    },
+    "additional_outer_starts": {},
+    "blank_or_dots_with_unfiltered_letters": 1219,
+    "conflicting_status": {
+      "Prospective": 11
+    },
+    "empty_date_attribute": 0,
+    "empty_marks": 28,
+    "ended_and_future": 0,
+    "ends_on_day": 0,
+    "no_date_on_path": 0,
+    "no_signal": {
+      "blank": 133,
+      "dots": 2964,
+      "letters": 27773
+    },
+    "repealed_with_letters": [
+      "http://www.legislation.gov.uk/id/ukpga/2003/1/schedule/2/paragraph/14",
+      "http://www.legislation.gov.uk/id/ukpga/2003/1/schedule/2/paragraph/15",
+      "http://www.legislation.gov.uk/id/ukpga/2003/1/schedule/2/paragraph/16",
+      "http://www.legislation.gov.uk/id/ukpga/2003/1/schedule/2/paragraph/17",
+      "http://www.legislation.gov.uk/id/ukpga/2003/1/schedule/2/paragraph/18",
+      "http://www.legislation.gov.uk/id/ukpga/2003/1/schedule/2/paragraph/18A"
+    ],
+    "starts_on_day": 134,
+    "status_and_pair_different_level": {
+      "Prospective": 709,
+      "Repealed": 7
+    },
+    "status_inherited": {
+      "Dead": 4,
+      "Prospective": 176,
+      "Repealed": 451
+    }
+  },
+  "ended": {
+    "body": {
+      "blank": 19,
+      "dots": 4,
+      "letters": 538
+    },
+    "count": 561,
+    "date_element": {
+      "P1": 27,
+      "P1group": 530,
+      "Pblock": 4
+    },
+    "extent": {
+      "E+W": 311,
+      "E+W+S": 64,
+      "E+W+S+N.I.": 180,
+      "N.I.": 6
+    },
+    "instrument": {
+      "ukpga/1971/77": 53,
+      "ukpga/1972/70": 66,
+      "ukpga/1984/27": 23,
+      "ukpga/1988/50": 39,
+      "ukpga/1990/43": 49,
+      "ukpga/1990/8": 82,
+      "ukpga/2000/36": 4,
+      "ukpga/2000/8": 66,
+      "ukpga/2003/1": 1,
+      "ukpga/2003/44": 142,
+      "ukpga/2006/46": 33,
+      "ukpga/2007/3": 2,
+      "ukpga/2009/4": 1
+    },
+    "intersection_shape": {
+      "inverted": 561
+    },
+    "long_modal_increasing_without_markers": 91,
+    "markup": {
+      "BlockAmendment": 27,
+      "InlineAmendment": 8,
+      "Repeal": 2
+    },
+    "match_by_body": {
+      "absent": {
+        "dots": 3,
+        "letters": 38
+      },
+      "false": {
+        "blank": 19,
+        "dots": 1,
+        "letters": 500
+      }
+    },
+    "minimum_runs": {
+      "1": 538,
+      "100": 192,
+      "20": 391,
+      "50": 284
+    },
+    "modal": 317,
+    "outer_end_by_day": 455,
+    "outer_future_start": 0,
+    "range": [
+      "1991-11-01",
+      "2019-02-12"
+    ],
+    "shape_by_body": {
+      "end_only": {
+        "blank": 1,
+        "letters": 135
+      },
+      "equal": {
+        "blank": 2,
+        "letters": 55
+      },
+      "increasing": {
+        "blank": 16,
+        "dots": 3,
+        "letters": 340
+      },
+      "inverted": {
+        "dots": 1,
+        "letters": 8
+      }
+    },
+    "shape_by_match": {
+      "end_only": {
+        "false": 136
+      },
+      "equal": {
+        "absent": 10,
+        "false": 47
+      },
+      "increasing": {
+        "absent": 22,
+        "false": 337
+      },
+      "inverted": {
+        "absent": 9
+      }
+    },
+    "split_shape": {
+      "equal": 175,
+      "increasing": 371,
+      "inverted": 15
+    },
+    "status_by_body": {
+      "Dead": {
+        "letters": 4
+      },
+      "absent": {
+        "blank": 19,
+        "dots": 4,
+        "letters": 534
+      }
+    },
+    "status_by_match": {
+      "Dead": {
+        "false": 4
+      },
+      "absent": {
+        "absent": 41,
+        "false": 516
+      }
+    },
+    "unfiltered": {
+      "letters": 538,
+      "other": 23
+    },
+    "with_embedded_material": 33,
+    "without_repeal": {
+      "blank": 21,
+      "dots": 4,
+      "letters": 536
+    }
+  },
+  "future": {
+    "body": {
+      "letters": 281
+    },
+    "count": 281,
+    "date_element": {
+      "P1": 30,
+      "P1group": 249,
+      "Part": 2
+    },
+    "extent": {
+      "E+W": 16,
+      "E+W+S+N.I.": 265
+    },
+    "instrument": {
+      "ukpga/2020/17": 3,
+      "ukpga/2021/30": 13,
+      "ukpga/2023/29": 3,
+      "ukpga/2023/50": 8,
+      "ukpga/2023/54": 254
+    },
+    "intersection_shape": {
+      "inverted": 281
+    },
+    "long_modal_increasing_without_markers": 1,
+    "markup": {
+      "BlockAmendment": 11,
+      "InlineAmendment": 3
+    },
+    "match_by_body": {
+      "absent": {
+        "letters": 1
+      },
+      "false": {
+        "letters": 280
+      }
+    },
+    "minimum_runs": {
+      "1": 281,
+      "100": 113,
+      "20": 224,
+      "50": 162
+    },
+    "modal": 103,
+    "outer_end_by_day": 0,
+    "outer_future_start": 234,
+    "shape_by_body": {
+      "equal": {
+        "letters": 135
+      },
+      "increasing": {
+        "letters": 6
+      },
+      "start_only": {
+        "letters": 140
+      }
+    },
+    "shape_by_match": {
+      "equal": {
+        "false": 135
+      },
+      "increasing": {
+        "false": 6
+      },
+      "start_only": {
+        "absent": 1,
+        "false": 139
+      }
+    },
+    "split_shape": {
+      "equal": 254,
+      "increasing": 6,
+      "inverted": 21
+    },
+    "status_by_body": {
+      "Prospective": {
+        "letters": 2
+      },
+      "absent": {
+        "letters": 279
+      }
+    },
+    "status_by_match": {
+      "Prospective": {
+        "false": 2
+      },
+      "absent": {
+        "absent": 1,
+        "false": 278
+      }
+    },
+    "unfiltered": {
+      "letters": 281
+    },
+    "with_embedded_material": 12,
+    "without_repeal": {
+      "letters": 281
+    }
+  },
+  "identifiers": {
+    "physical": {
+      "DocumentURI": {
+        "groups_by_size": {
+          "3": 1
+        },
+        "present": 33758
+      },
+      "IdURI": {
+        "groups_by_size": {
+          "2": 67,
+          "3": 2
+        },
+        "present": 33758
+      },
+      "id": {
+        "groups_by_size": {
+          "2": 67,
+          "3": 2
+        },
+        "present": 33835
+      }
+    },
+    "sample": {
+      "DocumentURI": {
+        "groups_by_size": {},
+        "present": 33682
+      },
+      "IdURI": {
+        "groups_by_size": {},
+        "present": 33682
+      },
+      "id": {
+        "groups_by_size": {},
+        "present": 33682
+      }
+    }
+  },
+  "physical_p1": 36086,
+  "sample": {
+    "body": {
+      "blank": 152,
+      "dots": 4290,
+      "letters": 29240
+    },
+    "count": 33682,
+    "date_element": {
+      "Body": 24,
+      "Chapter": 21,
+      "P1": 12018,
+      "P1group": 20505,
+      "Part": 244,
+      "Pblock": 203,
+      "Schedule": 343,
+      "Schedules": 324
+    },
+    "extent": {
+      "E": 33,
+      "E+S+N.I.": 1,
+      "E+W": 9005,
+      "E+W+N.I.": 172,
+      "E+W+NI": 1,
+      "E+W+S": 3319,
+      "E+W+S+N.I.": 18462,
+      "E+W+S+NI": 21,
+      "E+W.": 13,
+      "E.W.": 1,
+      "N.I.": 1219,
+      "S": 1422,
+      "W": 12,
+      "W.": 1
+    },
+    "intersection_shape": {
+      "increasing": 31435,
+      "inverted": 851,
+      "start_only": 1396
+    },
+    "long_modal_increasing_without_markers": 1291,
+    "markup": {
+      "BlockAmendment": 2862,
+      "InlineAmendment": 3384,
+      "Repeal": 561
+    },
+    "match_by_body": {
+      "absent": {
+        "blank": 133,
+        "dots": 3279,
+        "letters": 27813
+      },
+      "false": {
+        "blank": 19,
+        "dots": 1011,
+        "letters": 1418
+      },
+      "true": {
+        "letters": 9
+      }
+    },
+    "minimum_runs": {
+      "1": 29240,
+      "100": 14599,
+      "20": 24661,
+      "50": 19272
+    },
+    "modal": 14815,
+    "outer_end_by_day": 464,
+    "outer_future_start": 234,
+    "shape_by_body": {
+      "end_only": {
+        "blank": 1,
+        "letters": 195
+      },
+      "equal": {
+        "blank": 2,
+        "letters": 190
+      },
+      "increasing": {
+        "blank": 18,
+        "dots": 85,
+        "letters": 3046
+      },
+      "inverted": {
+        "dots": 1,
+        "letters": 8
+      },
+      "start_only": {
+        "blank": 131,
+        "dots": 4204,
+        "letters": 25801
+      }
+    },
+    "shape_by_match": {
+      "end_only": {
+        "absent": 60,
+        "false": 136
+      },
+      "equal": {
+        "absent": 10,
+        "false": 182
+      },
+      "increasing": {
+        "absent": 2599,
+        "false": 549,
+        "true": 1
+      },
+      "inverted": {
+        "absent": 9
+      },
+      "start_only": {
+        "absent": 28547,
+        "false": 1581,
+        "true": 8
+      }
+    },
+    "split_shape": {
+      "equal": 430,
+      "increasing": 31819,
+      "inverted": 37,
+      "start_only": 1396
+    },
+    "status_by_body": {
+      "Dead": {
+        "letters": 4
+      },
+      "Prospective": {
+        "dots": 67,
+        "letters": 643
+      },
+      "Repealed": {
+        "dots": 1229,
+        "letters": 6
+      },
+      "absent": {
+        "blank": 152,
+        "dots": 2994,
+        "letters": 28587
+      }
+    },
+    "status_by_match": {
+      "Dead": {
+        "false": 4
+      },
+      "Prospective": {
+        "absent": 4,
+        "false": 706
+      },
+      "Repealed": {
+        "absent": 318,
+        "false": 917
+      },
+      "absent": {
+        "absent": 30903,
+        "false": 821,
+        "true": 9
+      }
+    },
+    "unfiltered": {
+      "dots": 30,
+      "letters": 30459,
+      "other": 3193
+    },
+    "with_embedded_material": 5183,
+    "without_repeal": {
+      "blank": 424,
+      "dots": 4283,
+      "letters": 28975
+    }
+  },
+  "scope": {
+    "BlockAmendment": 2328,
+    "Versions": 69,
+    "foreign_wrapper": 7,
+    "sample": 33682
+  },
+  "screens": {
+    "P1_end": {
+      "body": {
+        "dots": 2,
+        "letters": 25
+      },
+      "ended": 27,
+      "future": 0,
+      "hits": 27
+    },
+    "Prospective_status": {
+      "body": {
+        "dots": 67,
+        "letters": 643
+      },
+      "ended": 0,
+      "future": 2,
+      "hits": 710
+    },
+    "Repeal_element": {
+      "body": {
+        "dots": 9,
+        "letters": 552
+      },
+      "ended": 2,
+      "future": 0,
+      "hits": 561
+    },
+    "Repealed_status": {
+      "body": {
+        "dots": 1229,
+        "letters": 6
+      },
+      "ended": 0,
+      "future": 0,
+      "hits": 1235
+    },
+    "any_end": {
+      "body": {
+        "blank": 19,
+        "dots": 4,
+        "letters": 547
+      },
+      "ended": 561,
+      "future": 0,
+      "hits": 570
+    },
+    "false_match": {
+      "body": {
+        "blank": 19,
+        "dots": 1011,
+        "letters": 1418
+      },
+      "ended": 520,
+      "future": 280,
+      "hits": 2448
+    },
+    "nearest_end": {
+      "body": {
+        "blank": 19,
+        "dots": 4,
+        "letters": 538
+      },
+      "ended": 561,
+      "future": 0,
+      "hits": 561
+    }
+  },
+  "sha256_xml": {
+    "anaw/2016/1": "54840a36bb6e7271a1151014926e40d97a533ae0ab77ab42d1d0a76cde2bfc68",
+    "anaw/2016/3": "4540ad02dbe4fc7238abebf390a07fd0ef91507853a0d8d92ecee950a6ef5c46",
+    "anaw/2019/4": "0c3290ebb36adb9fc468425b9062b9b204594739805a017f5680ad1de12c20e0",
+    "asp/2002/13": "8ed4b7193061f956d831e83ab2c1aea015067ba88f5d63b1ddc93cd2a32a03f1",
+    "asp/2003/1": "41efbcc4aa8d7dea3bf0ddb3ecc222f681a2d4bc33d30c9adad6442c71cce26c",
+    "asp/2016/1": "b34649d9c690db838ef5829cdca7d51760f697696322bc411fe81901b2ee63ea",
+    "asp/2016/19": "06c3017d46c951468f08cc9c46253dd3caa2817817835185dac49439b8d8220a",
+    "nia/2011/25": "fbb20e16b89206572847d680169d28310365618825a32811785190b681077fdc",
+    "nia/2014/8": "e46073ffcae019cfa70aabc1ce6e5f31c0192b9406ba5eea97ecbc47196eccc0",
+    "nia/2022/20": "1472396a5f6dad688937504751876979368f0a0fc970d030183b07e60d0fcd9a",
+    "nisi/1995/2994": "4f9f3fd53d80ce5c4fa4b86df263dfd1f89f311f6326178261bdc52fc7b5a48f",
+    "nisi/1996/1919": "31cffe6d96df18fc86817f23815e1254dc590ddf7e3045079e470fa4e49912c0",
+    "ssi/2004/520": "43e1cf2b1383b8f4b92a186dfadcf86c7188c42de64a8aaf51b0630cdbf92a5f",
+    "ssi/2015/446": "5aa1b02a8bca093d82e24e25945195713550fef1bb3dddeaaf6eeeefbf4c199a",
+    "ukpga/1965/22": "b258056bbeb00d04a6355c7e7ead408722a6a54da5eeb9d7f20b85c05bf08b32",
+    "ukpga/1971/77": "2492fe19b20ab271fdcb42c5b4de3276fbc56f1228a7a05cafa42016259a5b6f",
+    "ukpga/1972/70": "3051269b12bb293d8bbe7e80f9d28176d0bc4ce384410b4275a436186457d83b",
+    "ukpga/1978/30": "4facfbb24722b348cca8c0cd94c5e4c283763dc4a589ed404e10a9181d8008ac",
+    "ukpga/1981/61": "1fa2f7e84534a99dd17ca3216410dc1bf8598f5bbf505c3c95025876115c6d26",
+    "ukpga/1983/54": "9fd7a213b4abf8b814c085246f36c968383c98db8fceb1feafd3112169903fee",
+    "ukpga/1984/27": "11df7b074b79402819802a03b2251ab9933104a669e93d978a7f0086e41e1ad7",
+    "ukpga/1985/70": "ad7802d381fe7c5e983d25b5fd2aa09c15e6ce8b25864657bdc87d13a7e563cf",
+    "ukpga/1988/50": "883ac08650222509fa24510f708d5e015bf13b1510468f8de12701eb42489a7b",
+    "ukpga/1988/52": "683147a219e1fac9e6f0c7b9e23725077105125e4f6db38e73bec1010d85f658",
+    "ukpga/1990/43": "eff85915b8d87458e6ccb5fac39990ecc31aab6076be3f7bc35884b830f09e0a",
+    "ukpga/1990/8": "7e97659c25d1f5227827a9890b089cda3cc980cac0abbb9debfc071f1cba4a35",
+    "ukpga/1992/4": "14019f44631cd3ff49ff776ef333394db3d3dc2e06e456e4e2d987cc43576538",
+    "ukpga/1996/18": "d28274fd42e6f2955cdaac59f8b6f3eb31f7de39f37e101135c114e690be0689",
+    "ukpga/1997/12": "18cedb0e74c0daef19cae3a1cc4ee3551e312ddc014e200af2960012c2edd413",
+    "ukpga/1997/8": "685858be6d0c3764ccb9f5d762b9690e6a21d8d06b263ba1d751ae12d913b8b5",
+    "ukpga/2000/36": "3e8ae58dec7200fe8ac5669863dc22a49d1293e68eecad5365696e6a8fa7543e",
+    "ukpga/2000/8": "83f8b33384540a95fe93597b16613bcc84a21c1f62897cac356ff7555e52cca1",
+    "ukpga/2002/40": "4756b46df4ec681f344c5cadb2db53fb96cbf32475cd3c3fd1b6fd7afab447d0",
+    "ukpga/2002/41": "380b384b65813e08b3045394c8e2f9baac4152395c8b7fb52026e8b91c5115f1",
+    "ukpga/2003/1": "284225d7496f974c177e62b7235512d7a6a6a435d67be6a8f56d9bfa3512e0cd",
+    "ukpga/2003/44": "48a43ec53362baf0a57e11adcc76b60582180f9db127cca0e977ed2da208f388",
+    "ukpga/2006/46": "49362336809b0d2eee38667aebafc30416643cc5b0895ec15c7e15d9677c2cd7",
+    "ukpga/2007/15": "5093aeff9c1d58c78b9f736dfa0a6cdfcaefb8045c67dc5c39af8564d4014072",
+    "ukpga/2007/3": "295d32b35b8e62964b80e1fa41be0259de49f3dad8ba57d5f255cf0b9306ee82",
+    "ukpga/2009/4": "9c2597a042b3bdda81fb70f377082f5c359098ccad0baeb0390e326baf279268",
+    "ukpga/2010/15": "ffed037d62dd558926c06dc6b67ac2c2df5f385be5109717aa92732aa1291252",
+    "ukpga/2012/21": "41dd4658afacdd6951eb3830bb4fac9e14c9d6e4e02366a27130b9cb47e96e66",
+    "ukpga/2012/5": "e5ee75a35170050c1f1df9a775112b77bb60d3295e560799e72299d7de3efa7a",
+    "ukpga/2013/2": "41c9afbdedd3c946546d1230111772b34479514e4ee94faa7c5e87f4beebe9c7",
+    "ukpga/2015/15": "2dab730ef916050339e6487da39b3a54454289b73ce7b0c206944da84e2b2453",
+    "ukpga/2018/12": "2723389a101487ffff7e3c7a28eafaf844d947bb728f9f31619dfadcffcd72e9",
+    "ukpga/2020/17": "ff6e79cca7e5b5d21c71656b8d95a5ff9953c5cb6655111c3619ada346d459ad",
+    "ukpga/2020/9": "2259fc87195dd678566f15811884e00e4f4233f4578bbbe4cd5c4a194ce75964",
+    "ukpga/2021/30": "3e268d40c80ae5dcd39b06f8add1fe6da7f97b2a260d593ecf2516a0465252dd",
+    "ukpga/2022/20": "1115d4b35f8519cfc2ab8d1fbf160bfd96c2f2e0c66f8288f955422e3a17db8c",
+    "ukpga/2023/29": "26fe92fe10622ece30f509fb6618f5c0d9e4041602016fe40dadd8160451f616",
+    "ukpga/2023/50": "d097344a2463bcbba40fe325807d08b1e8ad9c31b9dd34e9ff29fb05de9de075",
+    "ukpga/2023/54": "46958c65a8eba76323b7fd43eef45fb07359f7f709e9dcc567483a9e8501bbeb",
+    "ukpga/2023/56": "f4304ff1c258efcf747ae98b6d782651cbb5b6559a69e69e87f07dba7051f901",
+    "uksi/1998/1833": "70f6bc6a7a500cc10e81498f16a604e69888c6fb135cf198bbb9f59e3dd2870a",
+    "uksi/1998/3132": "8b15a6db38dbde13f71b7b9c8b565037138ee2bd1add18dec8532914a2c09bef",
+    "uksi/2002/253": "8aa29f28a84f693fb5a76f7c0a490845d2ee5890316cef77d95ff263c0bb07cc",
+    "uksi/2004/3391": "85995d3c41139266b0c8e7d04dc90e428d37eb64a8d4f7426d66469168035e26",
+    "uksi/2013/3134": "04352d047f6396f189395f1177376e72da0cda0b5dc62d9dbf956e50bd97dd7a",
+    "uksi/2013/376": "e70e37f75e8bf370a3b1ba53d41294b47c359237b5ac1b7183487080fcec9ba5",
+    "uksi/2015/102": "2e9b44935c5126ad9cd7099c33aea5282de7d00f567ee94a57a97ea08c4397e3"
+  }
+}

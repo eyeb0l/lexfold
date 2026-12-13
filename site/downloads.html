@@ -1,9 +1,1203 @@
 <!doctype html>
 <html lang="en-GB">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Data and downloads in Project Lexfold’s historical research edition."><meta name="theme-color" content="#f7f5ee"><title>Data and downloads · Project Lexfold</title><link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
-<body><a class="skip" href="#main">Skip to content</a>
-<div class="folio"><div>Independent legislative research</div><div>Historical edition <b>1 January 2025</b></div></div>
-<header><div class="mast"><a class="brand" href="index.html" aria-label="Project Lexfold home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Lexfold</a><nav aria-label="Publication"><a  href="report.html">Report</a><a  href="areas.html">Areas of law</a><a  href="catalogue.html">Proposals</a><a  href="drafts.html">Drafts</a><a  href="atlas.html">Atlas</a><a  href="sources.html">Sources</a></nav></div></header>
-<main id="main" tabindex="-1"><div class="bodyhead"><div class="eyebrow">Research archive</div><h1>Downloads</h1><p class="lede">Open formats for independent inspection. Download both archives and extract them into the same directory to reproduce the publication offline with the build dependencies installed.</p></div><div class="list"><article class="entry"><span class="meta">json · 910 KB</span><div><h2><a class="rowtitle" download href="downloads/definitions.json">Shared definitions ↓</a></h2><small>Normalised wording, scope of extraction and links to each observed provision.</small></div></article><article class="entry"><span class="meta">json · 92 KB</span><div><h2><a class="rowtitle" download href="downloads/source-access.json">External source checks ↓</a></h2><small>Retrieval status, identifiers and limitations recorded for registered links.</small></div></article><article class="entry"><span class="meta">md · 7 KB</span><div><h2><a class="rowtitle" download href="downloads/roadmap.md">Implementation roadmap ↓</a></h2><small>Priorities, decision conditions and proposals by stage.</small></div></article><article class="entry"><span class="meta">md · 52 KB</span><div><h2><a class="rowtitle" download href="downloads/adversarial-review.md">Adversarial review report ↓</a></h2><small>Separate objections, primary-source checks and outcomes.</small></div></article><article class="entry"><span class="meta">md · 343 KB</span><div><h2><a class="rowtitle" download href="downloads/report.md">Complete research report ↓</a></h2><small>Chapters, field studies, full dossiers, draft legislation and objections.</small></div></article><article class="entry"><span class="meta">md · 6 KB</span><div><h2><a class="rowtitle" download href="downloads/executive-summary.md">Executive summary ↓</a></h2><small>The main findings and decisions in a standalone text.</small></div></article><article class="entry"><span class="meta">json · 126 KB</span><div><h2><a class="rowtitle" download href="downloads/catalogue.json">Structured reform catalogue ↓</a></h2><small>Stable identifiers, legal effects, confidence and source links.</small></div></article><article class="entry"><span class="meta">md · 45 KB</span><div><h2><a class="rowtitle" download href="downloads/draft-legislation.md">Draft legislation and explanatory material ↓</a></h2><small>Clauses, provision correspondence, savings and test cases.</small></div></article><article class="entry"><span class="meta">json · 41 KB</span><div><h2><a class="rowtitle" download href="downloads/drafts.json">Machine-readable drafts ↓</a></h2><small>Structured legislative exercises and references.</small></div></article><article class="entry"><span class="meta">json · 42 KB</span><div><h2><a class="rowtitle" download href="downloads/reviews.json">Adversarial review records ↓</a></h2><small>Objections, evidence checks and recommendations from separate AI reviewers.</small></div></article><article class="entry"><span class="meta">json · 96 KB</span><div><h2><a class="rowtitle" download href="downloads/sources.json">Source and citation registry ↓</a></h2><small>Source links, titles, publisher domains and uses.</small></div></article><article class="entry"><span class="meta">csv · 13 KB</span><div><h2><a class="rowtitle" download href="downloads/instruments.csv">Instrument inventory ↓</a></h2><small>Per-instrument metrics and SHA-256 digests of the official XML.</small></div></article><article class="entry"><span class="meta">json · 27 KB</span><div><h2><a class="rowtitle" download href="downloads/sensitivity.json">Table sensitivity analysis ↓</a></h2><small>Additional matches inside and outside addressable provisions, kept separate from the baseline.</small></div></article><article class="entry"><span class="meta">json · 146 KB</span><div><h2><a class="rowtitle" download href="downloads/analysis.json">Dependency graph ↓</a></h2><small>Source and target pairs, detection channels and provision addresses.</small></div></article><article class="entry"><span class="meta">gz · 821 KB</span><div><h2><a class="rowtitle" download href="downloads/corpus.json.gz">Provision and reference dataset ↓</a></h2><small>Gzipped JSON including unresolved targets, extent metadata and editorial effects.</small></div></article><article class="entry"><span class="meta">zip · 23,534 KB</span><div><h2><a class="rowtitle" download href="downloads/official-captures.zip">Official source captures ↓</a></h2><small>The frozen, compressed CLML inputs for offline reconstruction.</small></div></article><article class="entry"><span class="meta">zip · 1,537 KB</span><div><h2><a class="rowtitle" download href="downloads/research-materials.zip">Research materials and tools ↓</a></h2><small>Field evidence, analysis scripts, tests, methodology, publication templates and build instructions.</small></div></article></div><p>Contains public sector information licensed under the <a class="" href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Source documents retain their own notices.</p></main>
-<footer><a class="footbrand" href="index.html">Project Lexfold</a><p>Independent, AI-assisted research on UK legislation. Historical law at 1 January 2025. Draft clauses are proposals.</p><div><a href="method.html">Methodology</a> <a href="review.html">Critical review</a> <a href="downloads.html">Downloads</a></div></footer>
-</body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Data and downloads. Independent research on UK law from Lexfold.">
+  <meta name="theme-color" content="#fafaf6">
+  <title>Data and downloads — Lexfold</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/evidence.css">  <script defer src="assets/lookup.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="sprite">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.25"/><path d="m16 16 5.1 5.1"/></symbol>
+    <symbol id="i-east" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-west" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+    <symbol id="i-leave" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v14M6 10l6 6 6-6M3 17v4h18v-4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M1.5 4c4-1 7-.25 10.5 2 3.5-2.25 6.5-3 10.5-2v15C18.5 18 15 18.75 12 21 9 18.75 5.5 18 1.5 19zM12 6v15"/></symbol>
+    <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5m-.5 7h.5M3 19h.5"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5zM9 11h6m-6 5h6M14 2v5h5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="7" width="12" height="14" rx="1.5"/><path d="M16 7V3H4v14h4"/></symbol>
+    <symbol id="i-tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-top" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+  </defs>
+</svg>
+<header class="masthead" id="top">
+  <div class="wrap mast">
+    <a class="brand" href="index.html" aria-label="Lexfold home"><img src="assets/mark.svg" width="40" height="40" alt="">Lexfold</a>
+    <nav id="main-nav" aria-label="Main">
+      <a href="report.html">Research</a>
+      <a href="areas.html">Areas of law</a>
+      <a href="catalogue.html">Proposals</a>
+      <a href="drafts.html">Drafts</a>
+      <a href="atlas.html">Atlas</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <div class="utility">
+      <a class="search-link" href="search.html" aria-label="Search Lexfold" ><svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-search"/></svg> <span>Search</span></a>
+      <button hidden class="menu-toggle" aria-controls="main-nav" aria-expanded="false"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span>Menu</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+<div class="page-head"><h1>Data and downloads</h1><p class="standfirst">Take the research with you, inspect an individual proof or rebuild the publication from its source files.</p></div>
+
+<div class="reading-grid">
+  <nav class="rail" aria-label="Download groups">
+    <div class="contents"><a href="#read-offline">Read offline</a><a href="#plan-a-reader-study">Plan a reader study</a><a href="#a-claim-for-tax-relief">A claim for tax relief</a><a href="#prison-and-departure">Prison and departure</a><a href="#following-a-provision">Following a provision</a><a href="#reading-a-judgment">Reading a judgment</a><a href="#examine-the-studies">Examine the studies</a><a href="#inspect-the-proofs">Inspect the proofs</a><a href="#original-proof-modules">Original proof modules</a><a href="#reuse-the-catalogue">Reuse the catalogue</a><a href="#explore-the-legislation">Explore the legislation</a><a href="#reproduce-the-publication">Reproduce the publication</a><a href="#credits">Credits and reuse</a></div>
+  </nav>
+  <div>
+    <section id="read-offline" class="reading-group downloads">
+      <h2>Read offline</h2>
+      <a class="row" href="downloads/executive-summary.md" download>
+        <div><h3>Executive summary</h3><p>The findings and the decisions they affect.</p></div>
+        <small>executive-summary.md<br>6 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/report.epub" download>
+        <div><h3>Research report for e-readers</h3><p>A reflowable book with a contents list, an index by proposal and the source passages behind the draft clauses.</p></div>
+        <small>report.epub<br>595 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/report.md" download>
+        <div><h3>Research report in Markdown</h3><p>All studies, area investigations, proposals, draft clauses and reviews in one searchable text file.</p></div>
+        <small>report.md<br>1.1 MB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/draft-legislation.md" download>
+        <div><h3>Draft legislation</h3><p>Illustrative clauses with correspondence tables, savings and test cases.</p></div>
+        <small>draft-legislation.md<br>67 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/roadmap.md" download>
+        <div><h3>Implementation programme</h3><p>The evidence needed before each proposal could proceed.</p></div>
+        <small>roadmap.md<br>23 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/adversarial-review.md" download>
+        <div><h3>Objections and decisions</h3><p>A separate AI critique of each proposal and draft.</p></div>
+        <small>adversarial-review.md<br>52 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+    </section>
+    <section id="plan-a-reader-study" class="reading-group downloads">
+      <h2>Plan a reader study</h2>
+      <a class="row" href="downloads/TX-01-masters.zip" download>
+        <div><h3>Payments on account · organiser’s print masters</h3><p>Includes staff answers. Read the protocol and issue the assigned reader sheets separately. No participants have been tested.</p></div>
+        <small>TX-01-masters.zip<br>68 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+    </section>
+    <section id="a-claim-for-tax-relief" class="reading-group downloads">
+      <h2>A claim for tax relief</h2>
+      <a class="row" href="downloads/film-documents.json" download>
+        <div><h3>The film certificate window</h3><p>Dated provisions, correction and commencement checks, the Treasury letter and the two instruments.</p></div>
+        <small>film-documents.json<br>24 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/film-cases.json" download>
+        <div><h3>A choice of five dates</h3><p>Thirty classes of example, twelve rival checks, four patterns of delay and a decision tree.</p></div>
+        <small>film-cases.json<br>61 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/certificate-terms.json" download>
+        <div><h3>The 15 parts of section 27</h3><p>Compare the original wording, the Bill, the Act and four editions of Part 14A.</p></div>
+        <small>certificate-terms.json<br>97 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/fifty-targets.json" download>
+        <div><h3>Fifty reconstructed links</h3><p>Provision numbers, wording, extent and the dates surrounding each candidate.</p></div>
+        <small>fifty-targets.json<br>67 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/fifty-readings.json" download>
+        <div><h3>Fifty readings</h3><p>Which words each reference takes in, how to tell and where the original quotation falls short.</p></div>
+        <small>fifty-readings.json<br>31 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/certificate-dates.json" download>
+        <div><h3>Certificate histories</h3><p>Eighteen tests of issue, expiry, revocation, replacement and completion.</p></div>
+        <small>certificate-dates.json<br>14 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/certificate-results.json" download>
+        <div><h3>When a claim counts</h3><p>Three date rules and the effect of two readings for a later claim.</p></div>
+        <small>certificate-results.json<br>14 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/filing-dates.json" download>
+        <div><h3>The upload and the return</h3><p>Six dated examples and the predictions of five different checks.</p></div>
+        <small>filing-dates.json<br>2 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/filing-table.json" download>
+        <div><h3>The certificate fields</h3><p>Table 1 across three versions of the duty to give information.</p></div>
+        <small>filing-table.json<br>21 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/electronic-filing.json" download>
+        <div><h3>Who has to file electronically?</h3><p>Follow 56 changes to the 2003 rules and the provisions about creative credits.</p></div>
+        <small>electronic-filing.json<br>25 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/switch.json" download>
+        <div><h3>Where the games credit starts</h3><p>The three named reliefs, dated texts, published costs and our continuation of the calculation.</p></div>
+        <small>switch.json<br>3 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/switch-history.json" download>
+        <div><h3>From the draft to the Act</h3><p>Prints, pages, paragraph numbers, the territorial tests and the date of the switch.</p></div>
+        <small>switch-history.json<br>6 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/switch-cases.json" download>
+        <div><h3>Six histories</h3><p>Current expenditure alone, the two instructions in isolation and the combined result.</p></div>
+        <small>switch-cases.json<br>2 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/switch-later.json" download>
+        <div><h3>The third period</h3><p>Alternative ways to count earlier costs after a claim or a missed claim.</p></div>
+        <small>switch-later.json<br>3 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/inputs.json" download>
+        <div><h3>The additional information form</h3><p>The five named boxes, release history and 15 readings from the UK Government Web Archive.</p></div>
+        <small>inputs.json<br>5 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/input-cases.json" download>
+        <div><h3>Matching totals</h3><p>Use these eight histories to check which spending figures distinguish the results.</p></div>
+        <small>input-cases.json<br>1 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/return-rules.tsv" download>
+        <div><h3>Published return checks</h3><p>The checks we identified for the relevant CT600P entries in versions 1.994 and 1.995.</p></div>
+        <small>return-rules.tsv<br>2 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+    </section>
+    <section id="prison-and-departure" class="reading-group downloads">
+      <h2>Prison and departure</h2>
+      <a class="row" href="downloads/substitutions.json" download>
+        <div><h3>The extra verb</h3><p>Reconstruct the six amendments to section 260 and compare the earlier editions.</p></div>
+        <small>substitutions.json<br>15 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/departure.json" download>
+        <div><h3>A night between events</h3><p>The assumptions, competing readings and underlying legislative and judicial authorities.</p></div>
+        <small>departure.json<br>14 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/guidance-editions.json" download>
+        <div><h3>Archived guidance</h3><p>Nine release pages, six archived PDFs and a direct copy of the March 2026 instruction.</p></div>
+        <small>guidance-editions.json<br>12 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/guidance-readings.json" download>
+        <div><h3>What the pages say</h3><p>Where the guidance uses each date, with the numbers extracted from 21 pages.</p></div>
+        <small>guidance-readings.json<br>16 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/guidance-examples.json" download>
+        <div><h3>Eight illustrations</h3><p>The separate transcription used to test the calendar arithmetic.</p></div>
+        <small>guidance-examples.json<br>6 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/calendars.json" download>
+        <div><h3>Release and expiry</h3><p>The 14 statements, the six examples displayed in the articles and the test results.</p></div>
+        <small>calendars.json<br>7 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+    </section>
+    <section id="following-a-provision" class="reading-group downloads">
+      <h2>Following a provision</h2>
+      <a class="row" href="downloads/notices.json" download>
+        <div><h3>The 23 notices</h3><p>The requested provisions, flags, dates, legal readings, counterexamples, sources and the five trial substitutions.</p></div>
+        <small>notices.json<br>107 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/amending-directions.tsv" download>
+        <div><h3>What the 172 openings name</h3><p>The words giving the instruction, the numbers named and the subsections or paragraphs covered.</p></div>
+        <small>amending-directions.tsv<br>48 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/amending-words.json.gz" download>
+        <div><h3>Which changes belong together?</h3><p>The place of each instruction, the reading of each marked reference, the printed pages and the control examples.</p></div>
+        <small>amending-words.json.gz<br>115 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/amending-links.json" download>
+        <div><h3>Where a short link leads</h3><p>Counts for links in the amending words and in the new provisions. Includes checks on the proof.</p></div>
+        <small>amending-links.json<br>10 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/matched-pairs.json" download>
+        <div><h3>How four pairs can change places</h3><p>The four notes, all assignments of the two sets of addresses and which checks are sufficient.</p></div>
+        <small>matched-pairs.json<br>9 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/display-dates.json" download>
+        <div><h3>Dates and the pages they return</h3><p>How well two tests predict 842 official pages and where a reader can see warnings about the version.</p></div>
+        <small>display-dates.json<br>1.0 MB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/note-labels.json" download>
+        <div><h3>When two labels share a link</h3><p>The check across 61 instruments, including addresses that lead two neighbours to exchange places.</p></div>
+        <small>note-labels.json<br>175 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/note-destinations.json" download>
+        <div><h3>Two wrong links that agree</h3><p>The 35 selected amendment references and a closer look at both sets of links in four tax notes.</p></div>
+        <small>note-destinations.json<br>55 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/note-responses.json" download>
+        <div><h3>The requests and replies</h3><p>Every request for a further page, redirect and final address in the follow-up on amendment notes.</p></div>
+        <small>note-responses.json<br>25 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/detours.json" download>
+        <div><h3>Two routes to the Employment Rights Act</h3><p>Every pair whose shortest path changes, two alternative routes and the seven statements checked in Lean.</p></div>
+        <small>detours.json<br>11 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/dated-excerpts.json" download>
+        <div><h3>When the words disappear</h3><p>Each title and its context, the paragraph marker, start warnings and alternative routes.</p></div>
+        <small>dated-excerpts.json<br>705 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/title-dates.json" download>
+        <div><h3>The day the page changed</h3><p>Check each provision on the date recorded in the XML and the previous day.</p></div>
+        <small>title-dates.json<br>26 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/xml-dates.json" download>
+        <div><h3>What the XML retains</h3><p>Start and end dates across 33,682 provisions, including 561 with an earlier or simultaneous end.</p></div>
+        <small>xml-dates.json<br>80 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/canonical-check.json" download>
+        <div><h3>Northern Ireland addresses</h3><p>The suggested permanent address and the link to the dated text in the separate controls.</p></div>
+        <small>canonical-check.json<br>9 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/identifiers.json" download>
+        <div><h3>When codes travel</h3><p>Original and revised links for 31 tax index entries, two lists of panels and a rule on service.</p></div>
+        <small>identifiers.json<br>127 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/identifier-links.tsv.gz" download>
+        <div><h3>Internal references in 61 instruments</h3><p>Locations, labels, address fields, local matches and candidate documents for all 8,435 occurrences.</p></div>
+        <small>identifier-links.tsv.gz<br>338 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/copies.json" download>
+        <div><h3>The same date twice</h3><p>61 comparisons of statutory words, notes, territorial labels and editorial records.</p></div>
+        <small>copies.json<br>283 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/second-copy.json" download>
+        <div><h3>Rebuilding the atlas</h3><p>Replaying the five extraction programs with the second copies. All 16 new end dates.</p></div>
+        <small>second-copy.json<br>8 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/appointment.json" download>
+        <div><h3>A future date</h3><p>Ten commencement records checked against the instructions, and a separate Scottish commencement note.</p></div>
+        <small>appointment.json<br>5 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/twin.json" download>
+        <div><h3>Which paragraph (b)?</h3><p>The definition, amendment, test case and recorded XML responses.</p></div>
+        <small>twin.json<br>3 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/repeated.json" download>
+        <div><h3>Shared addresses</h3><p>All 48 entries with their paths, positions, wording and editorial markers.</p></div>
+        <small>repeated.json<br>118 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/retrieval.json" download>
+        <div><h3>What the server returned</h3><p>The narrow requests, comparisons and next links for 23 addresses.</p></div>
+        <small>retrieval.json<br>214 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/detached.json" download>
+        <div><h3>A subsection without its definitions</h3><p>The count across 61 instruments and seven requests compared with their enclosing texts.</p></div>
+        <small>detached.json<br>10 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/locations.tsv" download>
+        <div><h3>Words next to a list</h3><p>All 158 numbered entries with the end of each passage and a sample of labels from the following list.</p></div>
+        <small>locations.tsv<br>27 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/section-675.json" download>
+        <div><h3>The Northern Ireland definitions</h3><p>Two lists, the legal instructions, 37 placements and the effect on our index.</p></div>
+        <small>section-675.json<br>24 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/placements.json" download>
+        <div><h3>Checking amendment notes</h3><p>The test of 799 notes, a second comparison of 3,979 and the readings behind five decisions.</p></div>
+        <small>placements.json<br>12 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/narrow.tsv" download>
+        <div><h3>Reading the entries</h3><p>The short reading notes from the register in tab-separated form.</p></div>
+        <small>narrow.tsv<br>4 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/service.json" download>
+        <div><h3>Service abroad</h3><p>The move from one rule to another and the dates in a charging order example.</p></div>
+        <small>service.json<br>1 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+    </section>
+    <section id="reading-a-judgment" class="reading-group downloads">
+      <h2>Reading a judgment</h2>
+      <a class="row" href="downloads/earlier-reasons.json" download>
+        <div><h3>What the earlier court decided</h3><p>47 questions, first readings and the later Court’s account. Sixteen earlier texts remain unverified.</p></div>
+        <small>earlier-reasons.json<br>109 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/report-index.json" download>
+        <div><h3>Which report identifies the judgment?</h3><p>The paired citations in 130 judgments, rival readings of each reference and the sixteen largest consistent indexes.</p></div>
+        <small>report-index.json<br>76 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/report-entries.tsv" download>
+        <div><h3>Neutral citations and law reports</h3><p>Each recognised court reference with its paragraph, first page in the PDF and the report if the two appear together.</p></div>
+        <small>report-entries.tsv<br>608 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/report-readings.json" download>
+        <div><h3>Two courts or two ways to cite the same case?</h3><p>Individual assessments of the eight conflicts, further readings and sources for checking them.</p></div>
+        <small>report-readings.json<br>13 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/matching-cases.json" download>
+        <div><h3>Two ways to get 49</h3><p>Which readings share a legal point, cite the same earlier decision and still stand after objections? All 57 pairs with two positive answers.</p></div>
+        <small>matching-cases.json<br>17 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/orders.json" download>
+        <div><h3>One order per appeal</h3><p>The proposed results in 52 opinions, grouped by the 28 case numbers in 22 judgments.</p></div>
+        <small>orders.json<br>133 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/bank-summary.json" download>
+        <div><h3>The dissenting judge</h3><p>Who appears on each side in the Court’s summary of the Royal Bank of Canada appeal, with page references.</p></div>
+        <small>bank-summary.json<br>1 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/assent.json" download>
+        <div><h3>One order, four opinions</h3><p>The bylines, paragraph locations, counts and proof checks for Rukhadze.</p></div>
+        <small>assent.json<br>13 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/assent-first.json" download>
+        <div><h3>First reading of Rukhadze</h3><p>Each opinion on each of thirteen statements, with the reasons for each answer.</p></div>
+        <small>assent-first.json<br>12 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/assent-second.json" download>
+        <div><h3>Second reading of Rukhadze</h3><p>The same questions put to a second reader without the first set of answers.</p></div>
+        <small>assent-second.json<br>16 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/assent-changes.json" download>
+        <div><h3>Where the readings differ</h3><p>Four differences in Lady Rose’s reasons. Compare the relevant paragraphs and explanations.</p></div>
+        <small>assent-changes.json<br>2 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/follow-notes.json" download>
+        <div><h3>Further up the chain</h3><p>Eight checks against related paragraphs, other decisions, guidance or parliamentary evidence.</p></div>
+        <small>follow-notes.json<br>7 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/follow-pages.json" download>
+        <div><h3>Pages to try instead</h3><p>Twenty-five proposed passages in eleven judgments, including two more directions questioned on the second reading.</p></div>
+        <small>follow-pages.json<br>6 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/follow-others.json" download>
+        <div><h3>Whose paragraph?</h3><p>The earlier speaker, the source and destination and an account of each of 25 directions set aside.</p></div>
+        <small>follow-others.json<br>25 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/follow-sources.json" download>
+        <div><h3>Nine supporting documents</h3><p>The addresses, dates and file fingerprints of the additional documents checked directly.</p></div>
+        <small>follow-sources.json<br>3 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/follow.tsv" download>
+        <div><h3>Where a direction leads</h3><p>All 1,378 phrases, with both readings where available and links to the Court editions.</p></div>
+        <small>follow.tsv<br>497 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/follow.json" download>
+        <div><h3>Paragraphs and pages</h3><p>Every direction, its web location and the page carrying it in the PDF. Keep the two word orders separate.</p></div>
+        <small>follow.json<br>422 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/follow-review.json" download>
+        <div><h3>Eleven difficult references</h3><p>A further assessment of the disagreements. The first and second counts remain as recorded.</p></div>
+        <small>follow-review.json<br>5 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/follow-test.json" download>
+        <div><h3>Would a number check work?</h3><p>Compare the eight warnings with the readings of the web text. Check the pairs that share an address.</p></div>
+        <small>follow-test.json<br>5 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/payment-cases.json" download>
+        <div><h3>Agreement and payment</h3><p>Ten worked examples, the independent replay and 17 statements checked in Lean.</p></div>
+        <small>payment-cases.json<br>11 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/payment-readings.json" download>
+        <div><h3>Two references to paragraph 228</h3><p>Where each limb appears in the judgment, the differences between two PDFs and all twelve readings of the scans.</p></div>
+        <small>payment-readings.json<br>7 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/payment-trail.json" download>
+        <div><h3>Four pages of legislation</h3><p>The paragraph and page comparisons alongside the dates supplied by each reading.</p></div>
+        <small>payment-trail.json<br>5 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/annexes.json" download>
+        <div><h3>Annexes and appendices</h3><p>Where to find the 14 headed attachments, including a site plan with no printed page number.</p></div>
+        <small>annexes.json<br>3 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/skykick.json" download>
+        <div><h3>Two paragraphs numbered 476</h3><p>The 33 appendix paragraphs of SkyKick with both labels and the PDF and printed pages.</p></div>
+        <small>skykick.json<br>2 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/paragraphs.json" download>
+        <div><h3>Where each paragraph starts</h3><p>The PDF page to open and the number printed on the sheet, for all 16,672 paragraph starts.</p></div>
+        <small>paragraphs.json<br>503 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/editions.json" download>
+        <div><h3>Two editions of each judgment</h3><p>The comparison of 16,672 passages, with numbered locations and checks on the selected readings.</p></div>
+        <small>editions.json<br>64 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/edition-checks.json" download>
+        <div><h3>How we checked the differences</h3><p>Eighteen assessments covering all 23 passages with differences in the words or references in the body of the reasons.</p></div>
+        <small>edition-checks.json<br>8 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/edition-sources.json" download>
+        <div><h3>Evidence for each comparison</h3><p>The keys used in the assessments, with URLs, locations and a record of which materials are archived.</p></div>
+        <small>edition-sources.json<br>6 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/directions.json" download>
+        <div><h3>Look above or below</h3><p>The directional references, the numbers on the page and the judgments where the two editions give different directions.</p></div>
+        <small>directions.json<br>126 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/judgments.json" download>
+        <div><h3>Supreme Court judgments</h3><p>Dated citations, the individual matches, paragraph numbers, page references and readings.</p></div>
+        <small>judgments.json<br>196 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/limits.json" download>
+        <div><h3>Searching by example</h3><p>How the result changes when an editor knows only the patterns in two other years.</p></div>
+        <small>limits.json<br>85 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/whole-readings.json" download>
+        <div><h3>Two readings of each judgment</h3><p>The 260 initial answers, the original search decisions, counts and attainable bounds under three sets of assumptions.</p></div>
+        <small>whole-readings.json<br>282 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/judgment-locations.json" download>
+        <div><h3>Where the readings point</h3><p>1,085 numbered paragraphs with the physical and printed PDF pages, HTML locations and competing numbers.</p></div>
+        <small>judgment-locations.json<br>404 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/same-proposition.json" download>
+        <div><h3>Did they choose the same point?</h3><p>Compare the authorities and the propositions in all 57 judgments with two positive assessments.</p></div>
+        <small>same-proposition.json<br>22 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/court-objections.json" download>
+        <div><h3>Arguing the other side</h3><p>132 challenges, objections and further readings of 130 judgments, with the sources of possible error.</p></div>
+        <small>court-objections.json<br>369 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/chronology.json" download>
+        <div><h3>Citations between judgments</h3><p>92 pairs of decisions, the dates, both readings of 97 passages and the recorded proof checks.</p></div>
+        <small>chronology.json<br>87 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/hearings.json" download>
+        <div><h3>Court calendar</h3><p>Cover dates, conflicting listings, linked cases and earlier announcements of results.</p></div>
+        <small>hearings.json<br>62 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/authorities.json" download>
+        <div><h3>Legislation in judgments</h3><p>Title matches, legal readings and the provisions compared on three dates.</p></div>
+        <small>authorities.json<br>132 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/pdf-readers.json" download>
+        <div><h3>Two PDF readers</h3><p>Compare the title matches and paragraph numbers on the same pages.</p></div>
+        <small>pdf-readers.json<br>66 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/forum.json" download>
+        <div><h3>Directions to other courts</h3><p>The Privy Council judgments, matched appeals and the passages behind the distinctions.</p></div>
+        <small>forum.json<br>140 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/authority.json" download>
+        <div><h3>Case histories</h3><p>Dated events, speakers, short quotations and judgment pages.</p></div>
+        <small>authority.json<br>34 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/boundary.json" download>
+        <div><h3>A boundary dispute</h3><p>Which periods of reasonable belief could separate two readings of the statute?</p></div>
+        <small>boundary.json<br>19 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/liberty.json" download>
+        <div><h3>A test for deprivation of liberty</h3><p>The record of the reference, alternative extracts and the limits of the conclusion.</p></div>
+        <small>liberty.json<br>27 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+    </section>
+    <section id="examine-the-studies" class="reading-group downloads">
+      <h2>Examine the studies</h2>
+      <a class="row" href="downloads/possible-returns.json" download>
+        <div><h3>Which bodies improved?</h3><p>Compare what could have happened at each of 39 bodies with what had to happen overall.</p></div>
+        <small>possible-returns.json<br>40 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/foi-example.csv" download>
+        <div><h3>One way to allocate the replies</h3><p>Two years, 39 bodies and the counts behind one possible result.</p></div>
+        <small>foi-example.csv<br>82 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/foi-choices.csv" download>
+        <div><h3>When more bodies lose ground</h3><p>How much of the maximum combined gain each body costs if its own rate has to fall. Ranked with and without the Archives.</p></div>
+        <small>foi-choices.csv<br>6 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/recipients.json" download>
+        <div><h3>Who can receive an envelope?</h3><p>Six controlled handovers and the difference between service by place and service on a senior person.</p></div>
+        <small>recipients.json<br>2 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/representations.json" download>
+        <div><h3>Four dates for a review</h3><p>Check the council’s dates, the statutory maximum and the two alternative starts.</p></div>
+        <small>representations.json<br>2 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/employment.json" download>
+        <div><h3>Who paid the helper?</h3><p>The 72 routes in HMRC’s tables and the effect of withdrawing two answers.</p></div>
+        <small>employment.json<br>32 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/references.json" download>
+        <div><h3>Which paragraph?</h3><p>Bill versions and 130 Roman lists, including the 13 inside quotations.</p></div>
+        <small>references.json<br>108 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/implementation.json" download>
+        <div><h3>Changes to the Immigration Rules</h3><p>Fourteen statements, each instruction, the dates on the lists and the observed archive changes.</p></div>
+        <small>implementation.json<br>688 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/annual.json" download>
+        <div><h3>Links in the four original series</h3><p>All 67 texts, the 54 flagged passages, Scottish Bill versions and the HTML comparisons.</p></div>
+        <small>annual.json<br>184 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/addresses.json.gz" download>
+        <div><h3>Every link in the 73 texts</h3><p>19,976 occurrences matched to the published words and the XML address.</p></div>
+        <small>addresses.json.gz<br>787 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/restorations.json" download>
+        <div><h3>Missing addresses</h3><p>The 515 places restored in the reading copies, plus the number without an incoming link.</p></div>
+        <small>restorations.json<br>305 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/browsers.json" download>
+        <div><h3>The browser checks</h3><p>Compare the published pages with the results after restoring the missing addresses.</p></div>
+        <small>browsers.json<br>6 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/quotations.json" download>
+        <div><h3>Which paragraph (5)?</h3><p>140 marked references, both readings, the printed pages and the comparisons of the two HTML views.</p></div>
+        <small>quotations.json<br>361 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/outward.json" download>
+        <div><h3>Outward links to check</h3><p>Thirty warnings. Each identifies the words, published address, reason and alternative.</p></div>
+        <small>outward.json<br>26 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/outward-survey.json.gz" download>
+        <div><h3>Outward references</h3><p>All 6,040 marked references, including those that lead back to the same Act.</p></div>
+        <small>outward-survey.json.gz<br>200 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/ranges.json" download>
+        <div><h3>Internal ranges</h3><p>Four endpoints and the provisions that the words appear to indicate.</p></div>
+        <small>ranges.json<br>3 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/instructions.json" download>
+        <div><h3>Reading an amendment</h3><p>Nine references checked against the instruction and the legislation it changes.</p></div>
+        <small>instructions.json<br>9 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/safeguards.json" download>
+        <div><h3>Which Chapter 9?</h3><p>Seven Bill prints, thirteen passages in five Acts, the earlier model and both chapters of Part 9.</p></div>
+        <small>safeguards.json<br>19 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/clauses.json.gz" download>
+        <div><h3>The Renters Bills</h3><p>The new clause, 1,233 amendment listings, 39 motion summaries and the checked prints. Contains Parliamentary information under the Open Parliament Licence v3.0.</p></div>
+        <small>clauses.json.gz<br>54 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/further-readings.json" download>
+        <div><h3>Further readings</h3><p>69 references, their context, printed pages and corresponding links in two editions.</p></div>
+        <small>further-readings.json<br>86 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/further-reasons.tsv" download>
+        <div><h3>Further readings · reasons</h3><p>One or more numbered links per explanation. Join on Act and link number.</p></div>
+        <small>further-reasons.tsv<br>9 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/quotation-pairs.json" download>
+        <div><h3>When two links look identical</h3><p>The 37 pairs, the precise information supplied to the checker and its limits.</p></div>
+        <small>quotation-pairs.json<br>250 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/blocks.json.gz" download>
+        <div><h3>Quotations within Acts</h3><p>Counts, crossings and possible alternatives in 73 texts from 2025 and a separate comparison from 2015.</p></div>
+        <small>blocks.json.gz<br>117 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/primary.json" download>
+        <div><h3>Local Acts and Church Measures</h3><p>The other six entries in the 2025 primary register and all 434 of their marked internal links.</p></div>
+        <small>primary.json<br>462 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/readings.json" download>
+        <div><h3>Reading the flagged passages</h3><p>Short commentaries indexed by Act and link number.</p></div>
+        <small>readings.json<br>7 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/certificate.json" download>
+        <div><h3>A second check of the links</h3><p>Counts for each file from an independent reading of the XML.</p></div>
+        <small>certificate.json<br>56 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/links.json.gz" download>
+        <div><h3>19,542 observations</h3><p>A compressed record of each internal link, including context, comparisons and XML addresses.</p></div>
+        <small>links.json.gz<br>814 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/printing.json" download>
+        <div><h3>Changes before Royal Assent</h3><p>The record of the 15 Scottish Acts and the printed and digital readings of selected references.</p></div>
+        <small>printing.json<br>31 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/football.json" download>
+        <div><h3>Links across four editions</h3><p>Check 51 references through three versions of the Football Governance Bill and the Act.</p></div>
+        <small>football.json<br>31 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/paired.json" download>
+        <div><h3>Which subsection?</h3><p>Welsh and English references compared at matching addresses and a Northern Ireland check.</p></div>
+        <small>paired.json<br>136 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/titles.json" download>
+        <div><h3>Titles and years</h3><p>Short titles in the 62 Acts, the competing years and the bilingual checks.</p></div>
+        <small>titles.json<br>26 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/bilingual.json" download>
+        <div><h3>Welsh definitions</h3><p>Parallel wording, omitted definitions and results after changing the search.</p></div>
+        <small>bilingual.json<br>79 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/edges.json" download>
+        <div><h3>Counting legislative connections</h3><p>The original 705 pairs and alternative ways of identifying EU instruments.</p></div>
+        <small>edges.json<br>90 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/place.json" download>
+        <div><h3>Receipts and notices</h3><p>How several payments, a conversion and the order of notices affect the two comparisons.</p></div>
+        <small>place.json<br>28 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/formal.json" download>
+        <div><h3>Tax and repair rules</h3><p>Statements, example inputs, results and changes that break the proofs.</p></div>
+        <small>formal.json<br>31 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/boundaries.json" download>
+        <div><h3>Independent boundary checks</h3><p>Competing readings of the tax rules and calendar examples.</p></div>
+        <small>boundaries.json<br>7 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/changes.json" download>
+        <div><h3>Two dates, one provision</h3><p>Every location, result and changed passage including inconclusive comparisons.</p></div>
+        <small>changes.json<br>177 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/clocks.json" download>
+        <div><h3>Working days</h3><p>The calendar tests, comparisons at the service cut-off and the evidence checked.</p></div>
+        <small>clocks.json<br>18 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/clock-dates.csv" download>
+        <div><h3>638 trigger dates</h3><p>Compare days of posting, sending and receiving under the two rules.</p></div>
+        <small>clock-dates.csv<br>63 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/foi-panel.csv" download>
+        <div><h3>Requests by body and quarter</h3><p>The counts and bounds behind the twelve-quarter study, ready for a spreadsheet.</p></div>
+        <small>foi-panel.csv<br>49 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/followup.json" download>
+        <div><h3>Twelve quarters of requests</h3><p>Compare timing and disclosure across the 39 monitored bodies.</p></div>
+        <small>followup.json<br>84 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/change-audit.json" download>
+        <div><h3>Checks on the comparison</h3><p>Targeted notices, controls and a record of the differences found during review.</p></div>
+        <small>change-audit.json<br>34 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/convictions.json" download>
+        <div><h3>Conviction and offence dates</h3><p>Entry to the Code, later proceedings and three schedules of charges.</p></div>
+        <small>convictions.json<br>12 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/territories.json" download>
+        <div><h3>Territorial versions</h3><p>Country labels, alternative records and raw text projections.</p></div>
+        <small>territories.json<br>654 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+    </section>
+    <section id="inspect-the-proofs" class="reading-group downloads">
+      <h2>Inspect the proofs</h2>
+<p>The <a href="proof-library.html">proof library</a> explains each result and how to check it. These files run individually with Lean 4.36.0.</p>      <a class="row" href="downloads/Lean-studies.zip" download>
+        <div><h3>All 32 runnable studies</h3><p>Includes the English guide, a machine-readable index and every study below.</p></div>
+        <small>Lean-studies.zip<br>519 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/proof-index.json" download>
+        <div><h3>Statements by study</h3><p>Names, readings, Lean declarations, line numbers and digests for each reading copy.</p></div>
+        <small>proof-index.json<br>202 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Membership.lean" download>
+        <div><h3>Half the flats or half the qualifying tenants?</h3><p>Five flats. Four qualifying tenants. Two have joined the company. Keeping the special rule for two tenants, this is the smallest building in the model where changing the denominator changes the answer.</p></div>
+        <small>Membership.lean<br>5 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Review.lean" download>
+        <div><h3>Can three examples distinguish eight readings?</h3><p>An assessment of £5,000 with £4,000 deducted sits on both thresholds. An answer of no leaves open which equality was excluded. A set of three examples separates every reading.</p></div>
+        <small>Review.lean<br>7 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Thresholds.lean" download>
+        <div><h3>When do two deadlines coincide?</h3><p>If a customer asks for a repair on day 24 of a 30-day period, two ways of counting agree. Asking earlier exposes the days lost by always allowing just seven days on return.</p></div>
+        <small>Thresholds.lean<br>7 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Clocks.lean" download>
+        <div><h3>Does a working-day count tell you whether you are late?</h3><p>A council receives representations on 17 January 2025. The fortieth working day is 14 March. A count can still say 40 on the Monday after the deadline.</p></div>
+        <small>Clocks.lean<br>13 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Place.lean" download>
+        <div><h3>What disappears when payments are added together?</h3><p>Two instalments of a deposit can have different dates of receipt. One total cannot always recover how much has reached day 30. Totals for each day can.</p></div>
+        <small>Place.lean<br>22 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Entries.lean" download>
+        <div><h3>Which conviction starts the clock?</h3><p>An order on 2 December 2020 treats someone as just convicted. In the example the actual conviction on 30 November still controls the route into sentencing law.</p></div>
+        <small>Entries.lean<br>7 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Dates.lean" download>
+        <div><h3>Can the release dates agree but the expiry dates differ?</h3><p>Two calculations can give 2 November as the release day. Only one pushes the original sentence expiry forward. The file also tests what happens if departure from prison precedes departure from the country.</p></div>
+        <small>Dates.lean<br>6 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Destinations.lean" download>
+        <div><h3>Can two links confirm each other and both be wrong?</h3><p>Four changes to the tax rules for cars and vans produce four pairs of links. Both addresses move together. Checking either middle row exposes the exchange.</p></div>
+        <small>Destinations.lean<br>12 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Quotation.lean" download>
+        <div><h3>Can a longer quotation fix a wrong link?</h3><p>Two references to (5) point to the same destination. One stays within the amendment, the other crosses out. Even the full marked paragraphs are identical.</p></div>
+        <small>Quotation.lean<br>20 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Certificate.lean" download>
+        <div><h3>How can a machine tell whether one paragraph contains another?</h3><p>Give each opening and closing tag a number. The endpoints test nesting and adjacency. A separate calculation checks the totals for 19,542 links in 67 editions.</p></div>
+        <small>Certificate.lean<br>2.2 MB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Scope.lean" download>
+        <div><h3>Does a change reach subsection (3)?</h3><p>Two instructions in the Renters’ Rights Act 2025 begin at (2) and end at (4). One says “and”. The other says “to”. Only the second includes (3).</p></div>
+        <small>Scope.lean<br>20 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Detours.lean" download>
+        <div><h3>Can two lost links cost two extra steps?</h3><p>Both lost references end at the Employment Rights Act 1996. Each has a two-step alternative. A shortest route never has to make both detours.</p></div>
+        <small>Detours.lean<br>16 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Routes.lean" download>
+        <div><h3>Which territorial version should open?</h3><p>Two matching entries produce a conflict even if both have the same identifier. Adding more entries cannot resolve it.</p></div>
+        <small>Routes.lean<br>3 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Timing.lean" download>
+        <div><h3>Can an expired certificate still count?</h3><p>An interim certificate expires in January. The special rule can preserve it for a March claim if it covered the end of the period. Moving the start of that period forward by a day can remove the exception.</p></div>
+        <small>Timing.lean<br>11 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Filing.lean" download>
+        <div><h3>What can an accepted filing tell us?</h3><p>One certificate in force at period end and upload, but expired by filing, can pass four different checks. Three carefully chosen cases distinguish all five candidates.</p></div>
+        <small>Filing.lean<br>20 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Windows.lean" download>
+        <div><h3>How many films would test the deadline?</h3><p>If enquiry, application and decision may all occur on 30 April, four carefully chosen files distinguish twelve possible date checks. On separate days, six are needed.</p></div>
+        <small>Windows.lean<br>21 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Switch.lean" download>
+        <div><h3>Could a change in what counts reverse the result?</h3><p>For each £1 of old worldwide costs in the example, the old calculation yields 26p, current costs alone give 36p and the revised calculation gives 48p.</p></div>
+        <small>Switch.lean<br>7 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Inputs.lean" download>
+        <div><h3>What if both studios report the same figures?</h3><p>A cap hides £100,000 of European spending. Two histories that fit the same selected totals give revised bases of £600,000 and £700,000.</p></div>
+        <small>Inputs.lean<br>19 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Carry.lean" download>
+        <div><h3>Where does a missed claim go?</h3><p>Keep the opening deduction until the first actual claim. Later claims can skip periods without changing the total. Let that deduction lapse and the sum can rise by exactly the amount lost.</p></div>
+        <small>Carry.lean<br>14 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Assent.lean" download>
+        <div><h3>What did seven judges agree on?</h3><p>In Rukhadze all seven dismiss the appeal. Four prefer enforcement of an existing duty. Counting an alternative argument as a vote for it reverses that majority.</p></div>
+        <small>Assent.lean<br>7 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Liberty.lean" download>
+        <div><h3>What survives an overruling?</h3><p>The Supreme Court changes the test for deprivation of liberty. All the selected passages together still allow either answer for the person in the earlier case.</p></div>
+        <small>Liberty.lean<br>5 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Boundary.lean" download>
+        <div><h3>May ten years of reasonable belief end before the application?</h3><p>Belief lasts ten years and possession continues for another year. Keeping only the last ten years of the history loses the difference between the two readings.</p></div>
+        <small>Boundary.lean<br>15 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Authority.lean" download>
+        <div><h3>Can a court follow a case and reject it?</h3><p>Agnew approves a factual enquiry into links between deductions and rejects an automatic three-month cut-off. One label for the whole case loses one of those answers.</p></div>
+        <small>Authority.lean<br>10 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Timeline.lean" download>
+        <div><h3>Had the Court delivered the cited judgment by the last sitting?</h3><p>In 62 of 92 pairs the cited judgment was delivered before the last hearing day in the later case. In one more it was delivered that day. Dates alone leave the order open.</p></div>
+        <small>Timeline.lean<br>14 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Language.lean" download>
+        <div><h3>Which rejections can a word count miss?</h3><p>Match five separate expression counts against examples from the other two years. That opens two judgments. Matching the total alone opens 32. Both methods miss all eleven judgments where both readers found a rejection in the matched words.</p></div>
+        <small>Language.lean<br>14 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Fractions.lean" download>
+        <div><h3>How much does the wider search add?</h3><p>Suppose both searches miss a disputed judgment. Counting it against one search and leaving it out for the other can exaggerate how much the wider search helps.</p></div>
+        <small>Fractions.lean<br>11 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Opening.lean" download>
+        <div><h3>How much can the wider search add?</h3><p>Of the 15 extra judgments in 2025, both readings find a rejection in four. Three are unresolved. The wider search still misses eight others where both readings find one.</p></div>
+        <small>Opening.lean<br>25 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Contribution.lean" download>
+        <div><h3>Which comes first, agreement or payment?</h3><p>A firm pays the compensation on day seven. With the amount agreed on day three, the Court’s reading gives day three. Without an agreement, the same payment supplies day seven.</p></div>
+        <small>Contribution.lean<br>10 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Pairs.lean" download>
+        <div><h3>Can one report number name two decisions?</h3><p>In Potanina, [2010] 1 AC 628 appears next to two different case numbers. Requiring unique lookups in both directions across the register loses at least eight observations.</p></div>
+        <small>Pairs.lean<br>10 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Overlap.lean" download>
+        <div><h3>How much can two totals tell us?</h3><p>If 3,402 requests had a selected outcome and only 240 were late, at least 3,162 had that outcome and were recorded in time. The bounds can be reached.</p></div>
+        <small>Overlap.lean<br>4 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Corrections.lean" download>
+        <div><h3>How much information must an editor keep?</h3><p>Three values suffice to store a fixed involvement band. If either of two answers may be cleared later, seven values are necessary even for the two printed rows.</p></div>
+        <small>Corrections.lean<br>4 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Envelope.lean" download>
+        <div><h3>How much could missing answers change a trial?</h3><p>Count readers with a material error once. If a reader has unfinished work and no recorded error, both outcomes remain possible. Assigning all such errors to one side gives an extreme comparison.</p></div>
+        <small>Envelope.lean<br>4 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+    </section>
+    <section id="original-proof-modules" class="reading-group downloads">
+      <h2>Original proof modules</h2>
+<p>These are parts of the original projects. For dependencies, tests and commands, extract the <a href="#reproduce-the-publication">two research archives</a>.</p>      <a class="row" href="downloads/Rules.lean" download>
+        <div><h3>Statutory comparisons</h3><p>Definitions of the two thresholds and the waiting period.</p></div>
+        <small>Rules.lean<br>3 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Claims.lean" download>
+        <div><h3>Claims about the rules</h3><p>Proofs of the boundaries and comparisons.</p></div>
+        <small>Claims.lean<br>4 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Locks.lean" download>
+        <div><h3>Checks on the claims</h3><p>Fixed types against which the proof statements are tested.</p></div>
+        <small>Locks.lean<br>3 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Boundaries.lean" download>
+        <div><h3>Three diagnostic examples</h3><p>Distinguishing eight readings with three questions.</p></div>
+        <small>Boundaries.lean<br>3 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/Savings.lean" download>
+        <div><h3>Retroactive changes</h3><p>Settled claims, determined proceedings and incomplete files.</p></div>
+        <small>Savings.lean<br>4 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/History.lean" download>
+        <div><h3>Judicial treatment</h3><p>Which court took a step, which judgment tells us about it and when each decision was given.</p></div>
+        <small>History.lean<br>6 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+    </section>
+    <section id="reuse-the-catalogue" class="reading-group downloads">
+      <h2>Reuse the catalogue</h2>
+      <a class="row" href="downloads/reassessment.json" download>
+        <div><h3>December decisions</h3><p>The evidence, pinpoints and new recommendation for every proposal.</p></div>
+        <small>reassessment.json<br>117 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/actions.json" download>
+        <div><h3>What to try next</h3><p>The task, evidence, suggested owner and test for each of the 35 proposals.</p></div>
+        <small>actions.json<br>17 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/catalogue.json" download>
+        <div><h3>Proposals</h3><p>Stable identifiers, proposed effects, uncertainties and priorities.</p></div>
+        <small>catalogue.json<br>127 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/guide.json" download>
+        <div><h3>Reader’s guide</h3><p>Questions, short answers, scope and selected connections.</p></div>
+        <small>guide.json<br>12 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/drafts.json" download>
+        <div><h3>Drafts</h3><p>Clauses and the corresponding legislative provisions.</p></div>
+        <small>drafts.json<br>41 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/second-reading.json" download>
+        <div><h3>A second reading</h3><p>The new cases, source pinpoints and two suggested changes to the draft wording.</p></div>
+        <small>second-reading.json<br>19 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/baselines.json" download>
+        <div><h3>The law beside each draft</h3><p>26 extracts with numbered paragraphs, amendment instructions, dates, XML locations and digests.</p></div>
+        <small>baselines.json<br>78 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/comparisons.json" download>
+        <div><h3>Earlier extracts</h3><p>The short quotations and XML digests used in the first edition.</p></div>
+        <small>comparisons.json<br>4 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/areas.json" download>
+        <div><h3>Areas of law</h3><p>The original subject studies and their references.</p></div>
+        <small>areas.json<br>26 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/reviews.json" download>
+        <div><h3>Review records</h3><p>Objections, evidence and decisions.</p></div>
+        <small>reviews.json<br>42 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+    </section>
+    <section id="explore-the-legislation" class="reading-group downloads">
+      <h2>Explore the legislation</h2>
+      <a class="row" href="downloads/instruments.csv" download>
+        <div><h3>Instrument inventory</h3><p>The instruments, measures and hashes of the archived files.</p></div>
+        <small>instruments.csv<br>13 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/corpus.json.gz" download>
+        <div><h3>Extracted corpus</h3><p>Compressed provision, status, amendment and reference records.</p></div>
+        <small>corpus.json.gz<br>821 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/analysis.json" download>
+        <div><h3>Citation graph</h3><p>Directed pairs, methods and source addresses.</p></div>
+        <small>analysis.json<br>146 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/passages.json" download>
+        <div><h3>Match contexts</h3><p>Words around every full-title match and prospective status checks.</p></div>
+        <small>passages.json<br>584 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/sensitivity.json" download>
+        <div><h3>Table cells</h3><p>References recovered by including tables in the search.</p></div>
+        <small>sensitivity.json<br>27 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/definitions.json" download>
+        <div><h3>Shared definitions</h3><p>Normalised wording and dated pinpoints.</p></div>
+        <small>definitions.json<br>910 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/sources.json" download>
+        <div><h3>Citation register</h3><p>Titles, publishers, web addresses and the pages that use them.</p></div>
+        <small>sources.json<br>812 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/source-access.json" download>
+        <div><h3>Source checks</h3><p>Retrieval dates, identities, digests where recorded and access limits.</p></div>
+        <small>source-access.json<br>948 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/source-readings.json" download>
+        <div><h3>Follow-up readings</h3><p>What we could establish after a failed request or a mismatch, with the supporting passages and earlier readings.</p></div>
+        <small>source-readings.json<br>103 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+    </section>
+    <section id="reproduce-the-publication" class="reading-group downloads">
+      <h2>Reproduce the publication</h2>
+      <a class="row" href="downloads/research-materials.zip" download>
+        <div><h3>1. Code and research</h3><p>Studies, reviews, evidence, templates, tests and instructions. To rebuild the whole publication, extract all three numbered archives into the same directory.</p></div>
+        <small>research-materials.zip<br>78.8 MB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/official-captures.zip" download>
+        <div><h3>2. Legislation and Bills</h3><p>The 61 original XML files, dated atlas pages, the annual collection, Bill editions, print copies and the extract from the Scottish minutes.</p></div>
+        <small>official-captures.zip<br>73.6 MB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/companion-captures.zip" download>
+        <div><h3>3. Further statutory materials</h3><p>Supporting XML, HTML and PDFs for lists, displayed links, safeguards, football and company tax.</p></div>
+        <small>companion-captures.zip<br>56.7 MB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/credits.md" download>
+        <div><h3>Credits and reuse</h3><p>Source acknowledgements, licences and conditions of reuse.</p></div>
+        <small>credits.md<br>4 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+      <a class="row" href="downloads/SHA256SUMS" download>
+        <div><h3>SHA-256 checksums</h3><p>Check the integrity of every other file listed here.</p></div>
+        <small>SHA256SUMS<br>17 KB</small>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+      </a>
+    </section>
+  <section id="credits" class="reading-group">
+    <h2>Credits and reuse</h2>
+    <div class="prose"><p>The source entries and evidence registers identify the publisher, edition and date of the materials used. Lexfold is an independent, AI-assisted research project. No official endorsement is implied. The licences below cover the relevant source material. Other rights remain with their holders.</p>
+<h3>Legislation, parliamentary papers and public data</h3>
+<p>Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. The National Archives and the contributing legislatures supply the legislation and explanatory material on legislation.gov.uk. The contribution study uses the Law Commission’s <a href="https://assets.publishing.service.gov.uk/media/5a7cddefed915d71e1e4e1db/0181.pdf">Law of Contract, Report on Contribution</a>, Law Com No 79, HC 181 (1977), as supplied by GOV.UK. The study records identify the departments and other bodies responsible for the statistical returns.</p>
+<p>Contains Parliamentary information licensed under the <a href="https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/">Open Parliament Licence v3.0</a>.</p>
+<p>Contains information licensed under the <a href="https://www.parliament.scot/about/copyright">Scottish Parliament Copyright Licence</a>. The election study includes page 2 of the Scottish Parliament’s <em>Minutes of Proceedings</em>, 17 December 2024. The register gives separate digests for that extract and the complete source.</p>
+<h3>Information rights</h3>
+<p>The following credits follow the <a href="https://ico.org.uk/global/copyright-and-re-use-of-materials/">ICO’s terms of reuse</a>.</p>
+<ul>
+<li>Information Commission’s Office, <a href="https://ico.org.uk/for-organisations/foi/freedom-of-information-and-environmental-information-regulations/time-limits-for-compliance-under-the-eir/"><em>Time limits for compliance under the Environmental Information Regulations 2004 (EIR)</em></a>, updated 1 August 2023, licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence</a>.</li>
+<li>Information Commission’s Office, <a href="https://ico.org.uk/media2/migrated/decision-notices/2013760/fer0655721.pdf"><em>Decision notice, Medway Council, FER0655721</em></a>, 20 March 2017, licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence</a>.</li>
+<li>Information Commission’s Office, <a href="https://ico.org.uk/media2/e1ppnevm/ic-398998-f5b2.pdf"><em>Decision notice, East Riding of Yorkshire Council, IC-398998-F5B2</em></a>, 27 January 2026, licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence</a>.</li>
+<li>Information Commission’s Office, <a href="https://ico.org.uk/media2/d5whc2qc/ic-429026-b0v0.pdf"><em>Decision notice, London Borough of Bromley, IC-429026-B0V0</em></a>, 28 August 2026, licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence</a>.</li>
+</ul>
+<h3>Decisions of the courts</h3>
+<p>Short extracts identify the point under discussion. For the full reasons and the publisher’s terms, follow the judgment links. The Supreme Court studies give paragraph and page references. The research archives omit the Court’s full judgments.</p>
+<ul>
+<li><a href="https://www.judiciaryni.uk/files/judiciaryni/decisions/Michael%20O%27Donnell%20v%20Department%20for%20Communities.pdf"><em>Michael O’Donnell v Department for Communities</em> [2020] NICA 36</a>, © Crown copyright, <a href="https://www.judiciaryni.uk/crown-copyright">Judiciary NI</a>.</li>
+<li><a href="https://assets.publishing.service.gov.uk/media/662247d849d7b8813ba7e4fb/British_Airways_PLC_v_Ms_T_De_Mello_and_Others__2024__EAT_53.pdf"><em>British Airways plc v De Mello</em> [2024] EAT 53</a> and <a href="https://assets.publishing.service.gov.uk/media/673b0a98fc572967fe66a919/Ms_A_Deksne_v_Ambitions_Ltd__2024__EAT_171.pdf"><em>Deksne v Ambitions Ltd</em> [2024] EAT 171</a>, © EAT 2024.</li>
+<li><a href="https://assets.publishing.service.gov.uk/media/592ee0b4ed915d20fb00012c/Bear_Scotland_Ltd_and_Others_v_Mr_David_Fulton_and_Others_UKEATS_0047_13_BI.pdf"><em>Bear Scotland Ltd v Fulton</em> [2015] ICR 221</a> carries the notice “© Copyright 2014”.</li>
+</ul>
+<h3>Typefaces</h3>
+<p>The website uses Newsreader, © 2020 The Newsreader Project Authors, and Public Sans, © 2015 The Public Sans Project Authors. Both are distributed under the SIL Open Font License 1.1. The website and code archive include both licence files alongside the fonts.</p>
+</div>
+  </section>
+  </div>
+</div>
+</main>
+<footer class="page-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div>
+        <a href="index.html" class="brand"><img src="assets/mark.svg" width="30" height="30" alt="">Lexfold</a>
+        <p>Independent, AI-assisted research on UK legislation. The studies use the law at <strong>1 January 2025</strong> unless a later date is given. This is research, not legal advice.</p>
+      </div>
+      <nav aria-label="About the research">
+        <a href="method.html">How we work</a>
+        <a href="updates.html">Later developments</a>
+        <a href="review.html">Critical review</a>
+        <a href="downloads.html#credits">Credits and reuse</a>
+      </nav>
+      <nav aria-label="Research materials">
+        <a href="proof-library.html">The proof library</a>
+        <a href="downloads.html">Data and downloads</a>
+        <a href="sources.html">Source library</a>
+        <a href="search.html">Search the publication</a>
+      </nav>
+    </div>
+    <div class="colophon"><span>December 2026 edition</span><a href="#top">Back to top <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-top"/></svg></a></div>
+  </div>
+</footer>
+<dialog id="quick-search" aria-labelledby="quick-title">
+  <div class="modal-head"><h2 id="quick-title">Search Lexfold</h2><button type="button" data-close aria-label="Close search"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button></div>
+  <form action="search.html" method="get" role="search" data-search-form>
+    <label class="search-box"><svg class="icon" width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><input type="search" name="q" aria-label="Search all research" placeholder="Try a case, Act or question" autocomplete="off"></label>
+    <p role="status" class="search-status"></p>
+    <div class="results"></div>
+    <button class="more-results" type="submit">Open full search <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></button>
+  </form>
+</dialog>
+</body>
+</html>

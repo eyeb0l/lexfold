@@ -1,0 +1,264 @@
+{
+  "linked_to": "[2026] UKSC 24",
+  "previous_listing": "https://supremecourt.uk/cases/uksc-2016-0228",
+  "scope": [
+    {
+      "topic": "What was the claim?",
+      "press_page": 3,
+      "axa": [
+        32,
+        34,
+        99,
+        138,
+        150,
+        151
+      ],
+      "earlier": "fii-2021.pdf",
+      "references": [
+        {
+          "pin": "[105]",
+          "pages": [
+            35
+          ]
+        }
+      ],
+      "finding": "The earlier holding concerns interest for the period before set-off or repayment. It cannot support a blanket denial of restitution for the mistaken payment itself."
+    },
+    {
+      "topic": "Who adopted the test?",
+      "press_page": 4,
+      "axa": [
+        96,
+        97,
+        98,
+        151,
+        170,
+        171,
+        172
+      ],
+      "earlier": "fii-2020.pdf",
+      "references": [
+        {
+          "pin": "[193]",
+          "pages": [
+            74
+          ]
+        },
+        {
+          "pin": "[209](1)",
+          "pages": [
+            81
+          ]
+        },
+        {
+          "pin": "[213](13)",
+          "pages": [
+            82,
+            83,
+            84
+          ]
+        },
+        {
+          "pin": "[243]",
+          "pages": [
+            97
+          ]
+        },
+        {
+          "pin": "[253]–[257]",
+          "pages": [
+            100,
+            101
+          ]
+        },
+        {
+          "pin": "[258]–[259]",
+          "pages": [
+            101,
+            102
+          ]
+        },
+        {
+          "pin": "[297]–[298]",
+          "pages": [
+            118,
+            119
+          ]
+        },
+        {
+          "pin": "[304]",
+          "pages": [
+            121,
+            122
+          ]
+        }
+      ],
+      "finding": "All seven allow HMRC’s appeal on limitation. Four favour the worthwhile claim test. The other three accept the departure from the old rule on the footing that the majority construction must prevail."
+    }
+  ],
+  "earlier_case": {
+    "citation": "[2020] UKSC 47",
+    "issue": "28",
+    "substance": "Does section 32(1)(c) apply to claims for repayment of money paid under a mistake of law?",
+    "test": "When could the claimant with reasonable diligence have recognised a worthwhile claim?",
+    "panel": [
+      "Lord Reed",
+      "Lord Hodge",
+      "Lord Carnwath",
+      "Lord Lloyd-Jones",
+      "Lord Briggs",
+      "Lord Sales",
+      "Lord Hamblen"
+    ],
+    "views": [
+      {
+        "authors": [
+          "Lord Reed",
+          "Lord Hodge"
+        ],
+        "agree": [
+          "Lord Lloyd-Jones",
+          "Lord Hamblen"
+        ],
+        "heading_page": 3,
+        "proposal": "allow",
+        "applies": "yes",
+        "adoption": "preferred",
+        "authority": "[243], [253]–[257]"
+      },
+      {
+        "authors": [
+          "Lord Briggs",
+          "Lord Sales"
+        ],
+        "agree": [
+          "Lord Carnwath"
+        ],
+        "heading_page": 101,
+        "proposal": "allow",
+        "applies": "no",
+        "adoption": "conditional",
+        "authority": "[258]–[259], [297]–[298], [304]"
+      }
+    ],
+    "check": {
+      "source": "fii-2020-summary.pdf",
+      "pages": [
+        2,
+        3
+      ],
+      "allow": 7,
+      "yes": 4,
+      "no": 3,
+      "preferred": 4,
+      "conditional": 3
+    }
+  },
+  "pdfs": {
+    "axa-summary.pdf": {
+      "citation": "[2026] UKSC 24",
+      "pages": 4,
+      "checks": {
+        "1": {
+          "sha256": "2b368d2a4458658c234ef3e3f642c209a308bb874a1042373fad58dff0691a2a"
+        },
+        "2": {
+          "sha256": "157fcc24d31797dd85e9adce56c80c0e92fe705411073c18c6e7b0dee2b57c69"
+        },
+        "3": {
+          "sha256": "d8b9f52d4be104dc33ae6f99d285daac718d8a5691ebca702dc3542b68853820"
+        },
+        "4": {
+          "sha256": "0728f622e741308ff12d6626876d18af7b871ee6b6ce8fee65d29c447b04439f"
+        }
+      }
+    },
+    "fii-2020.pdf": {
+      "citation": "[2020] UKSC 47",
+      "pages": 122,
+      "checks": {
+        "1": {
+          "sha256": "eb294e470771128967c3b58f7b6d698133772f860563e9747ffda538228f23ad"
+        },
+        "3": {
+          "sha256": "38156d0aaf9f9336dade0a51e7ab19ef2e99de48f6edd556cd8afd181d34c3ae"
+        },
+        "74": {
+          "sha256": "f16ffdf7a1bbb0a7606c707f81ea270ca23ad229d29b7e8df01d31911a49e3aa"
+        },
+        "81": {
+          "sha256": "11f9ed1fb3a7e77a408b9a0c962a38b1a96a06b6143c8c3e4535f79b44d3d9a3"
+        },
+        "82": {
+          "sha256": "7d2ffc81e895ab0036a18f3c47b0f2c298f771ce25d706c426f847ab06fd1a01"
+        },
+        "83": {
+          "sha256": "fced297937515ec7c6d45d173e7d81637d228fe07706770918dcfe11a9695d79",
+          "hyphens": [
+            1100
+          ]
+        },
+        "84": {
+          "sha256": "79a306bce5cff086297a30e7df1a1cc12386c9f0156deb6b2135de7139ce9ea8",
+          "hyphens": [
+            1591
+          ]
+        },
+        "97": {
+          "sha256": "ac0dbfabd70297e2bfff677228bb1400a26d8c47e6e5426a58d97d8edf8e3ea2"
+        },
+        "100": {
+          "sha256": "6a346086598d1feaccefa75df33b1bc660da2acf2182965291cdaddf62b6ad95"
+        },
+        "101": {
+          "sha256": "d7dcb54238fc987b8de68cb99d7ed35e0875b0c372965a92a04bb6cdfd46f550"
+        },
+        "102": {
+          "sha256": "3a19bd21506bd557f0974d9e9c421378fcd3ffc69a226b01d2f9e7be1bdad553"
+        },
+        "118": {
+          "sha256": "78d0430b95218f9d8420b918b91ae4ca23b035aeb45777a5f55df36e2b04b41e"
+        },
+        "119": {
+          "sha256": "2bf8a71dcfcc0e9bc0f5e8635b723b28947b0aebf13d1bdfe0acdbff35039050"
+        },
+        "121": {
+          "sha256": "f8e0aa9c695a5c0c6e878f9a06204871aaa3fddddca5eac3b9db0294fe2257da"
+        },
+        "122": {
+          "sha256": "df5c11219e9b7ced43ee9e2a5b5c1d820c8d39270d3a3a5ddcfade380eb99510"
+        }
+      }
+    },
+    "fii-2020-summary.pdf": {
+      "citation": "[2020] UKSC 47",
+      "pages": 3,
+      "checks": {
+        "1": {
+          "sha256": "f4d4533ad428df2ce37139cf6eaa258373705e7564f205f1574f83da7390eaf3"
+        },
+        "2": {
+          "sha256": "8e63c9bc68cd21d74d2bc43d3b8194696b7d4a976a22c1387a446f08ada8b2e5"
+        },
+        "3": {
+          "sha256": "3357aab30090d61fec28e57f6832925329e70af5138f236297f69dac239ce7fa"
+        }
+      }
+    },
+    "fii-2021.pdf": {
+      "citation": "[2021] UKSC 31",
+      "pages": 77,
+      "checks": {
+        "1": {
+          "sha256": "ba94a372932a13742c4fead882097712e10de4988412465acbe517e52fcc4085"
+        },
+        "35": {
+          "sha256": "828c4c4934f357d1074a23a8c8d09db7646eaaaa75fafe231301a067ef0f4b20",
+          "hyphens": [
+            641
+          ]
+        }
+      }
+    }
+  }
+}

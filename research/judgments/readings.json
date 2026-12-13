@@ -1,0 +1,5492 @@
+{
+  "sitemap": {
+    "observed": "2026-12-13T02:01:28+00:00",
+    "url": "https://supremecourt.uk/sitemap.xml",
+    "http": 200,
+    "sha256": "9c09d765574d081de3260bdaed9b133bb31b497a85abb81e7115e62754218106",
+    "file": "sitemap.xml"
+  },
+  "excluded": [
+    "https://supremecourt.uk/cases/judgments/mock-case-id2"
+  ],
+  "pages": [
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:29+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0124",
+        "http": 200,
+        "sha256": "c418bd2783f57804e13b81d7eee2694955b4d5434c0ee44663e06adf2031cafe",
+        "file": "uksc-2022-0124.html"
+      },
+      "citation": "[2024] UKSC 23",
+      "case": "UKSC/2022/0124",
+      "handed": "2024-07-09",
+      "characters": 51969,
+      "blocks": 180,
+      "sha256": "7046bc0bbd61e15e7f46e2b9be960b00d54351fe5352d5785a25749bf694303c",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 172,
+          "start": 49934,
+          "sha256": "54d9b8f8012176946c2e513dab7004fa6230bc0168beb3086efe2e6072af5280"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 175,
+          "start": 51016,
+          "sha256": "d817630d1ea1d44be800458204d064d1feb4b2e8d8471f12d6f9d95e78640e0b"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:31+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0038",
+        "http": 200,
+        "sha256": "e37c8201a3c7426664360f9a98e1e0f0d8224b0d0df8b012ac6f486e99f70d92",
+        "file": "uksc-2022-0038.html"
+      },
+      "citation": "[2024] UKSC 1",
+      "case": "UKSC/2022/0038",
+      "handed": "2024-01-11",
+      "characters": 210114,
+      "blocks": 393,
+      "sha256": "22f01045f6ed758c8453174a01bb96ee1c39858ecf3e2eb0b587bb654d289c7f",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 74,
+          "start": 36352,
+          "sha256": "8b2bec7d1c68942d8a6d3a35e69067760c4c12613c4c873bfe2c4eb1f6cea50a"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 74,
+          "start": 36545,
+          "sha256": "8b2bec7d1c68942d8a6d3a35e69067760c4c12613c4c873bfe2c4eb1f6cea50a"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 125,
+          "start": 67037,
+          "sha256": "a6eac8b558c36b3a9d825644f4f06bd554d9d63d37c602983ad7ce49f24b9573"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 135,
+          "start": 72471,
+          "sha256": "46650290517e84fd781bb6cc267f45b4aeb75e6f704a7d627e4f587b1633a602"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 174,
+          "start": 97484,
+          "sha256": "f0eeb75fecf490dfdb2f3c97c81f7d1d18982f164ccb511236c502514ef73b4d"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 174,
+          "start": 97539,
+          "sha256": "f0eeb75fecf490dfdb2f3c97c81f7d1d18982f164ccb511236c502514ef73b4d"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 176,
+          "start": 98921,
+          "sha256": "6308ef8ae7acb16bacf89135707e4f5d97fe531eb035562da9df37cb0b2b89f3"
+        },
+        {
+          "family": "follow",
+          "expression": "should not be followed",
+          "block": 176,
+          "start": 98954,
+          "sha256": "6308ef8ae7acb16bacf89135707e4f5d97fe531eb035562da9df37cb0b2b89f3"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 258,
+          "start": 138445,
+          "sha256": "1d4a156cdbf0553237771046aa871be12ee3aebdee8aefa9a82741848f776ddb"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 270,
+          "start": 143352,
+          "sha256": "0c13fea3a4e40029afbc97db29b94b72864f2ad1672f0f2b4bd5b5666bd89b55"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 275,
+          "start": 144702,
+          "sha256": "918382f4ba6c26692542faebbfe321cfe34f45ba7e54021e9ff8f358aa92da6a"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 328,
+          "start": 173185,
+          "sha256": "130b56431082e0b577bdadbaa32948dcd95875a852eba4479081c6b609e00e56"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 362,
+          "start": 194347,
+          "sha256": "a7c2b25b72a01ea391e8695068458c175bdff50cd3d6989ea3c29fa5e3d40dcb"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 366,
+          "start": 196617,
+          "sha256": "8696394bfa3eb6a0f10f120c606f0ed2e78353d2ecee0c2454cf14ea7802df4f"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 370,
+          "start": 199070,
+          "sha256": "da376f079a0f532620ea10102f27ebfb11c0aad4840c762fc35c3ae600d194bb"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 384,
+          "start": 204052,
+          "sha256": "84834154f5b566d578b44d4df8f947a095c3f54b0dbf3a9a0ef80d402a09a2ab"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:33+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0009",
+        "http": 200,
+        "sha256": "5bd84fde583712f1c595d6c7aeb82e65355a8e6906e11f0dbd314c7e95c151a3",
+        "file": "uksc-2022-0009.html"
+      },
+      "citation": "[2024] UKSC 2",
+      "case": "UKSC/2022/0009",
+      "handed": "2024-01-17",
+      "characters": 91243,
+      "blocks": 200,
+      "sha256": "d46b0b78aaa337eadd2a1c9531404f5d2f79c7930d7fcba1cab6eacebea4df6e",
+      "matches": [
+        {
+          "family": "follow",
+          "expression": "should not be followed",
+          "block": 114,
+          "start": 50562,
+          "sha256": "6ad711b0c30f3d8904fac439fb57a8f81c07034b2e99a2ce44038c62549098ed"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:34+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0130",
+        "http": 200,
+        "sha256": "019aa329195dab1ec3007670d541bd39ab62d1e444cbb66cbfa06b2db53d7f85",
+        "file": "uksc-2021-0130.html"
+      },
+      "citation": "[2024] UKSC 3",
+      "case": "UKSC/2021/0130",
+      "handed": "2024-01-31",
+      "characters": 121650,
+      "blocks": 233,
+      "sha256": "5b5e4727f5d309b916b850423deb1de852f36aee9f4fe1122daa233934c9412e",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:36+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0044",
+        "http": 200,
+        "sha256": "6a34c1a05dd5947e2ea6ccdb756bd3645c543cb5640d19c8b5d35291ad7a66dd",
+        "file": "uksc-2022-0044.html"
+      },
+      "citation": "[2024] UKSC 1",
+      "case": "UKSC/2022/0044",
+      "handed": "2024-01-11",
+      "characters": 210114,
+      "blocks": 393,
+      "sha256": "22f01045f6ed758c8453174a01bb96ee1c39858ecf3e2eb0b587bb654d289c7f",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 74,
+          "start": 36352,
+          "sha256": "8b2bec7d1c68942d8a6d3a35e69067760c4c12613c4c873bfe2c4eb1f6cea50a"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 74,
+          "start": 36545,
+          "sha256": "8b2bec7d1c68942d8a6d3a35e69067760c4c12613c4c873bfe2c4eb1f6cea50a"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 125,
+          "start": 67037,
+          "sha256": "a6eac8b558c36b3a9d825644f4f06bd554d9d63d37c602983ad7ce49f24b9573"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 135,
+          "start": 72471,
+          "sha256": "46650290517e84fd781bb6cc267f45b4aeb75e6f704a7d627e4f587b1633a602"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 174,
+          "start": 97484,
+          "sha256": "f0eeb75fecf490dfdb2f3c97c81f7d1d18982f164ccb511236c502514ef73b4d"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 174,
+          "start": 97539,
+          "sha256": "f0eeb75fecf490dfdb2f3c97c81f7d1d18982f164ccb511236c502514ef73b4d"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 176,
+          "start": 98921,
+          "sha256": "6308ef8ae7acb16bacf89135707e4f5d97fe531eb035562da9df37cb0b2b89f3"
+        },
+        {
+          "family": "follow",
+          "expression": "should not be followed",
+          "block": 176,
+          "start": 98954,
+          "sha256": "6308ef8ae7acb16bacf89135707e4f5d97fe531eb035562da9df37cb0b2b89f3"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 258,
+          "start": 138445,
+          "sha256": "1d4a156cdbf0553237771046aa871be12ee3aebdee8aefa9a82741848f776ddb"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 270,
+          "start": 143352,
+          "sha256": "0c13fea3a4e40029afbc97db29b94b72864f2ad1672f0f2b4bd5b5666bd89b55"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 275,
+          "start": 144702,
+          "sha256": "918382f4ba6c26692542faebbfe321cfe34f45ba7e54021e9ff8f358aa92da6a"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 328,
+          "start": 173185,
+          "sha256": "130b56431082e0b577bdadbaa32948dcd95875a852eba4479081c6b609e00e56"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 362,
+          "start": 194347,
+          "sha256": "a7c2b25b72a01ea391e8695068458c175bdff50cd3d6989ea3c29fa5e3d40dcb"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 366,
+          "start": 196617,
+          "sha256": "8696394bfa3eb6a0f10f120c606f0ed2e78353d2ecee0c2454cf14ea7802df4f"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 370,
+          "start": 199070,
+          "sha256": "da376f079a0f532620ea10102f27ebfb11c0aad4840c762fc35c3ae600d194bb"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 384,
+          "start": 204052,
+          "sha256": "84834154f5b566d578b44d4df8f947a095c3f54b0dbf3a9a0ef80d402a09a2ab"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:37+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0049",
+        "http": 200,
+        "sha256": "52aa553480000db9ae7df36c589db32a9b6ea826ee3d8bb3a68f00a22700c184",
+        "file": "uksc-2022-0049.html"
+      },
+      "citation": "[2024] UKSC 1",
+      "case": "UKSC/2022/0049",
+      "handed": "2024-01-11",
+      "characters": 210114,
+      "blocks": 393,
+      "sha256": "22f01045f6ed758c8453174a01bb96ee1c39858ecf3e2eb0b587bb654d289c7f",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 74,
+          "start": 36352,
+          "sha256": "8b2bec7d1c68942d8a6d3a35e69067760c4c12613c4c873bfe2c4eb1f6cea50a"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 74,
+          "start": 36545,
+          "sha256": "8b2bec7d1c68942d8a6d3a35e69067760c4c12613c4c873bfe2c4eb1f6cea50a"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 125,
+          "start": 67037,
+          "sha256": "a6eac8b558c36b3a9d825644f4f06bd554d9d63d37c602983ad7ce49f24b9573"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 135,
+          "start": 72471,
+          "sha256": "46650290517e84fd781bb6cc267f45b4aeb75e6f704a7d627e4f587b1633a602"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 174,
+          "start": 97484,
+          "sha256": "f0eeb75fecf490dfdb2f3c97c81f7d1d18982f164ccb511236c502514ef73b4d"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 174,
+          "start": 97539,
+          "sha256": "f0eeb75fecf490dfdb2f3c97c81f7d1d18982f164ccb511236c502514ef73b4d"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 176,
+          "start": 98921,
+          "sha256": "6308ef8ae7acb16bacf89135707e4f5d97fe531eb035562da9df37cb0b2b89f3"
+        },
+        {
+          "family": "follow",
+          "expression": "should not be followed",
+          "block": 176,
+          "start": 98954,
+          "sha256": "6308ef8ae7acb16bacf89135707e4f5d97fe531eb035562da9df37cb0b2b89f3"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 258,
+          "start": 138445,
+          "sha256": "1d4a156cdbf0553237771046aa871be12ee3aebdee8aefa9a82741848f776ddb"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 270,
+          "start": 143352,
+          "sha256": "0c13fea3a4e40029afbc97db29b94b72864f2ad1672f0f2b4bd5b5666bd89b55"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 275,
+          "start": 144702,
+          "sha256": "918382f4ba6c26692542faebbfe321cfe34f45ba7e54021e9ff8f358aa92da6a"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 328,
+          "start": 173185,
+          "sha256": "130b56431082e0b577bdadbaa32948dcd95875a852eba4479081c6b609e00e56"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 362,
+          "start": 194347,
+          "sha256": "a7c2b25b72a01ea391e8695068458c175bdff50cd3d6989ea3c29fa5e3d40dcb"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 366,
+          "start": 196617,
+          "sha256": "8696394bfa3eb6a0f10f120c606f0ed2e78353d2ecee0c2454cf14ea7802df4f"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 370,
+          "start": 199070,
+          "sha256": "da376f079a0f532620ea10102f27ebfb11c0aad4840c762fc35c3ae600d194bb"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 384,
+          "start": 204052,
+          "sha256": "84834154f5b566d578b44d4df8f947a095c3f54b0dbf3a9a0ef80d402a09a2ab"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:39+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0078",
+        "http": 200,
+        "sha256": "6bb28bd95fb2293d8bbe8f0b3a18c53d1c0b6c5701f211c61034cce274168c5e",
+        "file": "uksc-2022-0078.html"
+      },
+      "citation": "[2024] UKSC 4",
+      "case": "UKSC/2022/0078",
+      "handed": "2024-02-07",
+      "characters": 118935,
+      "blocks": 270,
+      "sha256": "6eaa69c67df41940a664e8f6f2d048157188d425c4c9001bb0db61c8d1d9cff0",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:41+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0019",
+        "http": 200,
+        "sha256": "04c2e04b26e265fc0d69bd018ce099fc47b285237b0167b805ffe3e61a0a7cb6",
+        "file": "uksc-2022-0019.html"
+      },
+      "citation": "[2024] UKSC 5",
+      "case": "UKSC/2022/0019",
+      "handed": "2024-02-14",
+      "characters": 102954,
+      "blocks": 222,
+      "sha256": "319e0852f915649bbb7ff96738ed86126ede1a0664d56307741e38979b5160f6",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 50,
+          "start": 23327,
+          "sha256": "3ed0b1775d42bc30af68b0e496aad5d13f5b5b803c1c5e382225974f2cdeeb97"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:42+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0100",
+        "http": 200,
+        "sha256": "ae152c6430905d2f277e6125851dd2b4b6b92a552b4de5ee87089fd19886823f",
+        "file": "uksc-2022-0100.html"
+      },
+      "citation": "[2024] UKSC 6",
+      "case": "UKSC/2022/0100",
+      "handed": "2024-02-14",
+      "characters": 61880,
+      "blocks": 118,
+      "sha256": "ba8207e8f42e1d196b87dfa11c9de499f0642b08317786f3bce786982dbc0dcd",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:44+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0145",
+        "http": 200,
+        "sha256": "d7636aae35daf0d9da3571d7316ab29ef46aa7e29a7b9158c03c860125c22115",
+        "file": "uksc-2022-0145.html"
+      },
+      "citation": "[2024] UKSC 7",
+      "case": "UKSC/2022/0145",
+      "handed": "2024-02-21",
+      "characters": 83182,
+      "blocks": 207,
+      "sha256": "5a77d310024c0850519f167e165ba970ebd28ac3e983c45b10df48785b6cc31f",
+      "matches": [
+        {
+          "family": "disapprove",
+          "expression": "disapproved",
+          "block": 122,
+          "start": 45604,
+          "sha256": "64b54bac219069eb08ff5b28c1c6ba0752c94e229d4d6b3c71dd6a962ac87e0c"
+        },
+        {
+          "family": "follow",
+          "expression": "should no longer be followed",
+          "block": 179,
+          "start": 81870,
+          "sha256": "8ec63950b0ebe145211e132d18da3e23b57da8c3c53c6c4ac276aed80218ff31"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:46+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0144",
+        "http": 200,
+        "sha256": "9224394df6bbad69600579bc30ace2918df58172c9830daa2a7ef09a52ef3211",
+        "file": "uksc-2022-0144.html"
+      },
+      "citation": "[2024] UKSC 7",
+      "case": "UKSC/2022/0144",
+      "handed": "2024-02-21",
+      "characters": 83182,
+      "blocks": 207,
+      "sha256": "5a77d310024c0850519f167e165ba970ebd28ac3e983c45b10df48785b6cc31f",
+      "matches": [
+        {
+          "family": "disapprove",
+          "expression": "disapproved",
+          "block": 122,
+          "start": 45604,
+          "sha256": "64b54bac219069eb08ff5b28c1c6ba0752c94e229d4d6b3c71dd6a962ac87e0c"
+        },
+        {
+          "family": "follow",
+          "expression": "should no longer be followed",
+          "block": 179,
+          "start": 81870,
+          "sha256": "8ec63950b0ebe145211e132d18da3e23b57da8c3c53c6c4ac276aed80218ff31"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:47+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0108",
+        "http": 200,
+        "sha256": "870d5e96d53c2fe62934b9ff76ea362447570a62f3509e0ef57e502843ac4e97",
+        "file": "uksc-2022-0108.html"
+      },
+      "citation": "[2024] UKSC 8",
+      "case": "UKSC/2022/0108",
+      "handed": "2024-03-06",
+      "characters": 74929,
+      "blocks": 152,
+      "sha256": "ecc8514192629794957cac05fa0ed8955d343345ebae2b84c389f0fb732a4e3c",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:49+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0103",
+        "http": 200,
+        "sha256": "8f1e0c9d0760c48130388a47759e993c65cea276c29ef1084ba1153ef0930ccf",
+        "file": "uksc-2022-0103.html"
+      },
+      "citation": "[2024] UKSC 9",
+      "case": "UKSC/2022/0103",
+      "handed": "2024-03-06",
+      "characters": 66190,
+      "blocks": 168,
+      "sha256": "9bdc1ae605600e928ab4472447649c4a8b7f35af6ba01540b7f4696acedeeb2d",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:50+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0127",
+        "http": 200,
+        "sha256": "39ad7739502ceb1e70ef8cac1117dcb409149c598e697e11b27a513726451854",
+        "file": "uksc-2022-0127.html"
+      },
+      "citation": "[2024] UKSC 10",
+      "case": "UKSC/2022/0127",
+      "handed": "2024-03-06",
+      "characters": 68971,
+      "blocks": 194,
+      "sha256": "c86b3db94a04cf89acc92802b8625fff16d1fa50011612ae7067cc0b4743e788",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:52+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0025",
+        "http": 200,
+        "sha256": "d783ba0b158cf7be1cfad69b6ed9ea2c1eba705202c3f7e1d26c256d4bff2a27",
+        "file": "uksc-2023-0025.html"
+      },
+      "citation": "[2024] UKSC 11",
+      "case": "UKSC/2023/0025",
+      "handed": "2024-03-26",
+      "characters": 44721,
+      "blocks": 139,
+      "sha256": "7e0672bc534cf11e0ba4d246df9d9509a59c0acd0f4c0045762b5b6b27565e62",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 84,
+          "start": 21799,
+          "sha256": "414d67122bf18a93fcbc399a339c8e8024f9a83d7ebc3d557b882c6cb98bfd27"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 113,
+          "start": 31989,
+          "sha256": "87fd69b15c21762dc915141595b93d895dbbfaac7192efe7f4ff1d6a92dd73b5"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 114,
+          "start": 32911,
+          "sha256": "cbfae2cf91c1fd1f7f4911a5c7cf1be51fe90a258b688de868e8b2f28ebf47c5"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:54+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0080",
+        "http": 200,
+        "sha256": "d6334ae59985f6e489fbfd882507a9ce19649e6e72129dd9fc7574ea63a612c1",
+        "file": "uksc-2022-0080.html"
+      },
+      "citation": "[2024] UKSC 12",
+      "case": "UKSC/2022/0080",
+      "handed": "2024-04-17",
+      "characters": 116227,
+      "blocks": 201,
+      "sha256": "a3575907f269b503f4dc341f719f4e8177515f1a573e1ff24784c9907dc965c7",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 159,
+          "start": 87691,
+          "sha256": "f8995fe70fa1025e803515132f4269b796dff592ad42dbf0bff8f913a66462ca"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 159,
+          "start": 87965,
+          "sha256": "f8995fe70fa1025e803515132f4269b796dff592ad42dbf0bff8f913a66462ca"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 159,
+          "start": 88014,
+          "sha256": "f8995fe70fa1025e803515132f4269b796dff592ad42dbf0bff8f913a66462ca"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:55+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0113",
+        "http": 200,
+        "sha256": "c0e11904a883ace3260b07a4f61392d15e3c88d7991bf9e64e3e10a71c195ec8",
+        "file": "uksc-2022-0113.html"
+      },
+      "citation": "[2024] UKSC 13",
+      "case": "UKSC/2022/0113",
+      "handed": "2024-04-24",
+      "characters": 117008,
+      "blocks": 201,
+      "sha256": "ab0a63ecd199a93f2fe3765e49bbfde8ff7e8b16b94c5ce1f2f49b255a08eb76",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:57+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0029",
+        "http": 200,
+        "sha256": "750c30cc9335e1c64a52a84e5f126ca39b2f2837834373455c45c51ec3c09565",
+        "file": "uksc-2023-0029.html"
+      },
+      "citation": "[2024] UKSC 14",
+      "case": "UKSC/2023/0029",
+      "handed": "2024-05-08",
+      "characters": 70434,
+      "blocks": 221,
+      "sha256": "6ee970b8712cdadc66ed76a44748090ad325cdb08b96c1c83fe618777544ad26",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:01:58+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0028",
+        "http": 200,
+        "sha256": "be23d766a884169ee0bbe5e9d79bbd9bef828540dfc69185bd2e68ae5ea3ea5b",
+        "file": "uksc-2023-0028.html"
+      },
+      "citation": "[2024] UKSC 15",
+      "case": "UKSC/2023/0028",
+      "handed": "2024-05-08",
+      "characters": 64601,
+      "blocks": 135,
+      "sha256": "ae8ea477ab7ef2db38a81b9b75fff164bb02460c3ebdcacb45a2f71f9214b397",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:00+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0162",
+        "http": 200,
+        "sha256": "c838c3df6cd466365622fa721b87094448dbea82433896596fa78b0510dc40e8",
+        "file": "uksc-2022-0162.html"
+      },
+      "citation": "[2024] UKSC 16",
+      "case": "UKSC/2022/0162",
+      "handed": "2024-05-08",
+      "characters": 110390,
+      "blocks": 242,
+      "sha256": "446c89d236860bb07f0625edbd5fb6062da88a424e3404cd994c87dea28fd786",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 65,
+          "start": 26168,
+          "sha256": "05dd83a57bdf07100811ebb326fe7aa88c19050b06ec33009272a8bb90a9a149"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 143,
+          "start": 51508,
+          "sha256": "dc4138bb6c4943898924e8e2aa877ec5370ade9fe1ab803efba8a4bd66a27608"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:01+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0147",
+        "http": 200,
+        "sha256": "50d89063a601e7ec083d5334fe5aaa8a34135c7e16930fb7ba5652e8be43d88a",
+        "file": "uksc-2021-0147.html"
+      },
+      "citation": "[2024] UKSC 17",
+      "case": "UKSC/2021/0147",
+      "handed": "2024-05-15",
+      "characters": 159239,
+      "blocks": 296,
+      "sha256": "af500306efe9e1b4df2a296e507888666d9c9232b35fd79318bc561f2284d267",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 90,
+          "start": 45763,
+          "sha256": "9eab12fb8dabc3b95b24507719ef2ef7696789822c38ab7b0100ed5b9643969c"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:03+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0150",
+        "http": 200,
+        "sha256": "5b426ce6268bae8eaa766195337ae80123593928e78d1833dd0a87bbd1e600ea",
+        "file": "uksc-2021-0150.html"
+      },
+      "citation": "[2024] UKSC 17",
+      "case": "UKSC/2021/0150",
+      "handed": "2024-05-15",
+      "characters": 159239,
+      "blocks": 296,
+      "sha256": "af500306efe9e1b4df2a296e507888666d9c9232b35fd79318bc561f2284d267",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 90,
+          "start": 45763,
+          "sha256": "9eab12fb8dabc3b95b24507719ef2ef7696789822c38ab7b0100ed5b9643969c"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:04+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0172",
+        "http": 200,
+        "sha256": "bb3767bc854f82a7078a1987ee53d88daa1d867e32a7028142960dd3eb26be9c",
+        "file": "uksc-2022-0172.html"
+      },
+      "citation": "[2024] UKSC 18",
+      "case": "UKSC/2022/0172",
+      "handed": "2024-05-15",
+      "characters": 75007,
+      "blocks": 175,
+      "sha256": "f1ce152b6b4a1563a98edd879d5e2ab963f842dc9abdb47f92c6a9081f2c8bd7",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 48,
+          "start": 17773,
+          "sha256": "c2dff4332dfcbce5de2843854d3d237f01638b3da9b643f7a2dbb9ecab764ceb"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 107,
+          "start": 40287,
+          "sha256": "34c2d344e1eddc5f5c64764be1140d60b0c3832c7b70f8126a8fc4c4fc9f8c83"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 154,
+          "start": 61631,
+          "sha256": "66d7871c38ba81ebe9dae36cf8682689a5c74ff457cb05933b420ea927ba0fc9"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 157,
+          "start": 63930,
+          "sha256": "3926c5c8b5e7b92aa7e6ae4a9d58efabde340f1beed52b098bede4ac94ed7224"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 174,
+          "start": 74744,
+          "sha256": "f769ba8edfe9065ce44947a2cd528a8e40da04295e9c64f6d795dfc203e83a2a"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:06+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0147",
+        "http": 200,
+        "sha256": "4e40c5a4cf93a0b6624f6bdc2320efb1d924ae388ef0200731566468e53a4aaf",
+        "file": "uksc-2022-0147.html"
+      },
+      "citation": "[2024] UKSC 19",
+      "case": "UKSC/2022/0147",
+      "handed": "2024-06-12",
+      "characters": 190208,
+      "blocks": 413,
+      "sha256": "57b7f51035e580c85d55d6ec9ef56558e9d64792fb5449afc616d72564b62b19",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 246,
+          "start": 111466,
+          "sha256": "89f19986cffb49e5f4689338cea410187ff1992e5e737deddfbfd7b746c7da83"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:08+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0064",
+        "http": 200,
+        "sha256": "1a8181376452d968dc61f335f7d37ad0eee0d83c7934a11977ae66641d11c59e",
+        "file": "uksc-2022-0064.html"
+      },
+      "citation": "[2024] UKSC 20",
+      "case": "UKSC/2022/0064",
+      "handed": "2024-06-20",
+      "characters": 287084,
+      "blocks": 514,
+      "sha256": "e7ebda270a41a6679ab8bccbf54bb70ddb9043f5284b4950fc8ed3fa63912fcb",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 324,
+          "start": 157253,
+          "sha256": "2fa906d977161c569b7f6a3deddd9b263f8adfe8119d1fd65dbaf1d95dded43a"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:09+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0135",
+        "http": 200,
+        "sha256": "91cf5c46020aa4ecdfb61f003ef6ea085a9f786f8282f7c22db5605cfd57b325",
+        "file": "uksc-2022-0135.html"
+      },
+      "citation": "[2024] UKSC 21",
+      "case": "UKSC/2022/0135",
+      "handed": "2024-06-20",
+      "characters": 108185,
+      "blocks": 197,
+      "sha256": "bac547c5af3f28d034652c31bde3c6e4219ed2ecd6299fe69f218ee45ea1e9d7",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 61,
+          "start": 30415,
+          "sha256": "5896cb649d4dfcce8daf240d0e9b34391a153baa6f812c480c3d1397f93d7198"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:11+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0121",
+        "http": 200,
+        "sha256": "5d87239fbc6dcb73e4d856eb4c151b432cfc37530295c7af6a83f33f50d7ad7b",
+        "file": "uksc-2022-0121.html"
+      },
+      "citation": "[2024] UKSC 22",
+      "case": "UKSC/2022/0121",
+      "handed": "2024-07-02",
+      "characters": 146277,
+      "blocks": 244,
+      "sha256": "8864daf6f1dd155ca5b77f059f5ce4262a25da65ff1099419e198b3a1faeb6e8",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 175,
+          "start": 94056,
+          "sha256": "ef540130781774db1877fc4017d60b823af9735db78db267db2bfd8f25207319"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 206,
+          "start": 117346,
+          "sha256": "d53ea5664246f184b59488645d1bb9e29e5b2ad95cf8c1041f843906b3b1b58f"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 236,
+          "start": 139404,
+          "sha256": "e60b74d8550c88a864fcc081e2b0451ee05297421bbfb46fe6a1f364a96d7f86"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 241,
+          "start": 143241,
+          "sha256": "7e90c2a2f7c4d2fac506b592e0b62469f68fb90e262159c20dd5758558aa2b5a"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:13+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0098",
+        "http": 200,
+        "sha256": "263eb224c63d1fdb7aa0e229dca0a019758feecaec8c71b5be7dd9f00a913061",
+        "file": "uksc-2021-0098.html"
+      },
+      "citation": "[2024] UKSC 24",
+      "case": "UKSC/2021/0098",
+      "handed": "2024-07-10",
+      "characters": 230199,
+      "blocks": 556,
+      "sha256": "8c3dc402284d0ccecac2e2a02854ca3df2980afda26ec480c93d1408e6511f3f",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 8,
+          "start": 300,
+          "sha256": "68d677fb8da8de5b82197b11cbb724a7eccb9d42ec50fef908d24e4ae5a155df"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 14,
+          "start": 2378,
+          "sha256": "d1e4fde4652f2a014a8b2cc751b961805b6f3bf78b299f8d78e725aac81e0f0f"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 49,
+          "start": 15763,
+          "sha256": "4774e0d7f57efa7bd8c81a6220fe24cf9df04348958ca1590139e18b540d8352"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 49,
+          "start": 15840,
+          "sha256": "4774e0d7f57efa7bd8c81a6220fe24cf9df04348958ca1590139e18b540d8352"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 57,
+          "start": 17502,
+          "sha256": "156c2846ea5bf1006f3212a30e6175b5fe22c78725ff552a86011dd779a96472"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 64,
+          "start": 19766,
+          "sha256": "7d1e706039e7d585ee67e32c9153b56ca77b8db342c82beaebc6605931b8b70a"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 89,
+          "start": 26786,
+          "sha256": "eab2e36b6471ef5cb66fdc284d5942c9dee8071b25453d625c5e3a8e448dd549"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 160,
+          "start": 39354,
+          "sha256": "ad2f04e3b51749b3cbfe29620d470f2164cb635795c95722d9ba6359c1b1e405"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 160,
+          "start": 39546,
+          "sha256": "ad2f04e3b51749b3cbfe29620d470f2164cb635795c95722d9ba6359c1b1e405"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 161,
+          "start": 39773,
+          "sha256": "687c861206688505be0f918c61bc3c72ab433789097620441a7cfaa1d7a803b6"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 161,
+          "start": 40161,
+          "sha256": "687c861206688505be0f918c61bc3c72ab433789097620441a7cfaa1d7a803b6"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 199,
+          "start": 45789,
+          "sha256": "3daa75d109add2dc9177015e65729f023d3f803fc6e17da7bc7374525b11abc6"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 259,
+          "start": 89747,
+          "sha256": "09391ca543a0d18e0956ae7c6afc0b18f790472f460533e72be05701174b0a7e"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 262,
+          "start": 91083,
+          "sha256": "267c36aac56695c3e6f273648c64b30c1b127203f6be23003c86ee6b375ef290"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 262,
+          "start": 91479,
+          "sha256": "267c36aac56695c3e6f273648c64b30c1b127203f6be23003c86ee6b375ef290"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 262,
+          "start": 91975,
+          "sha256": "267c36aac56695c3e6f273648c64b30c1b127203f6be23003c86ee6b375ef290"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 264,
+          "start": 93200,
+          "sha256": "45a04b39597349278c36dce602f54c168dbde818238c73fe4e43189d6ea88077"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 265,
+          "start": 94264,
+          "sha256": "f884c05d2c28391af4f131a31a3c3b399242e987914273b256aa27b1a5050b20"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 266,
+          "start": 95431,
+          "sha256": "3d6734fa775f031118dd025dadf36e1751850377907d505a57b6139defb85c72"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 267,
+          "start": 97441,
+          "sha256": "4434268fa0c30531a1a90ac0c6fccc77298f90bf6e60db4802cee9c508342ce2"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 267,
+          "start": 97713,
+          "sha256": "4434268fa0c30531a1a90ac0c6fccc77298f90bf6e60db4802cee9c508342ce2"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 267,
+          "start": 97963,
+          "sha256": "4434268fa0c30531a1a90ac0c6fccc77298f90bf6e60db4802cee9c508342ce2"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 284,
+          "start": 107118,
+          "sha256": "200d0aa3152a6f905b4a34d68c7974f5407ad24bd6621bdc1eeadd28288cae1f"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 284,
+          "start": 107475,
+          "sha256": "200d0aa3152a6f905b4a34d68c7974f5407ad24bd6621bdc1eeadd28288cae1f"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 284,
+          "start": 107810,
+          "sha256": "200d0aa3152a6f905b4a34d68c7974f5407ad24bd6621bdc1eeadd28288cae1f"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 286,
+          "start": 109902,
+          "sha256": "e2236f9c1b42f133c4d2a101714a3a0ac16f52df26ea50702ed1504c283ccd29"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 292,
+          "start": 114420,
+          "sha256": "71af2c820644b5aeddd0118bc9cdeeafb0341ac0868e732f4afe2958502c7d13"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 297,
+          "start": 115388,
+          "sha256": "f1fe954e863149ee155f5f69903c24099f5c75115f3246ebaef6c88c21672573"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 297,
+          "start": 115465,
+          "sha256": "f1fe954e863149ee155f5f69903c24099f5c75115f3246ebaef6c88c21672573"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 336,
+          "start": 132833,
+          "sha256": "74074d5895e938ab7ce1862d553875bfbd304d107ddcfd2a419171cf8052abbb"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapproved",
+          "block": 336,
+          "start": 132987,
+          "sha256": "74074d5895e938ab7ce1862d553875bfbd304d107ddcfd2a419171cf8052abbb"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 392,
+          "start": 162151,
+          "sha256": "833aac3ace5cf915a19fe776ac152f6685db8fdc7cee40604d2f7b604c27d795"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 397,
+          "start": 165887,
+          "sha256": "235c416d14b3021696a18958290fa21fc3325ed74ff1fe32b8a90de1a6ff7816"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 397,
+          "start": 166048,
+          "sha256": "235c416d14b3021696a18958290fa21fc3325ed74ff1fe32b8a90de1a6ff7816"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 397,
+          "start": 166401,
+          "sha256": "235c416d14b3021696a18958290fa21fc3325ed74ff1fe32b8a90de1a6ff7816"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 405,
+          "start": 171899,
+          "sha256": "329dd73003a9106c03c25f6bbbc33a838abefde0f2c1893f2ea99a10218b4a87"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 515,
+          "start": 214126,
+          "sha256": "939c6a7a875686de45c64a09e2c4957bb85f1bf2a662ad08918ec5024a7a006f"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 530,
+          "start": 219687,
+          "sha256": "ab9b9f98c2b069dc3f1abc735531d8e689f0c1eb7ca6f037458f3476ad8941cf"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 545,
+          "start": 221864,
+          "sha256": "f7fe4fc7698a837035e7adee84acd37b3465b2d2d499030ad0656be869662ea4"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 545,
+          "start": 222411,
+          "sha256": "f7fe4fc7698a837035e7adee84acd37b3465b2d2d499030ad0656be869662ea4"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 545,
+          "start": 222600,
+          "sha256": "f7fe4fc7698a837035e7adee84acd37b3465b2d2d499030ad0656be869662ea4"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 547,
+          "start": 223971,
+          "sha256": "292dc63ff994544414a3343bf6ed52b57fceac73d0ad6943b98bd30e30d927e7"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 547,
+          "start": 224312,
+          "sha256": "292dc63ff994544414a3343bf6ed52b57fceac73d0ad6943b98bd30e30d927e7"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 548,
+          "start": 225771,
+          "sha256": "256807714ef2633d5a8bcac8f6acabc8f4e9f1ebadebe7e8dc060709a0ab6aef"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 549,
+          "start": 227433,
+          "sha256": "3492bcf20b354106b7226636e953f559cb52f9212677e3305127e1d6ec3f04c0"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 550,
+          "start": 228319,
+          "sha256": "00c4a04852dec9dc9c70b5e81bc4bc387eb1c29d197be80d42255eeb58559874"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 551,
+          "start": 228445,
+          "sha256": "dc1672dab8a7c8aad465192514408906d67bc751b33791db46242bd93494cf6b"
+        },
+        {
+          "family": "depart",
+          "expression": "departs from",
+          "block": 551,
+          "start": 228744,
+          "sha256": "dc1672dab8a7c8aad465192514408906d67bc751b33791db46242bd93494cf6b"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:14+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0183",
+        "http": 200,
+        "sha256": "29ca0da7db8241efa7cbb580eba7ebaa6bd7a85ae38585e09f2f958d90f5a942",
+        "file": "uksc-2022-0183.html"
+      },
+      "citation": "[2024] UKSC 25",
+      "case": "UKSC/2022/0183",
+      "handed": "2024-07-16",
+      "characters": 79294,
+      "blocks": 154,
+      "sha256": "e8f90778883bf351263a81bf468c13bee62fced2b476400498728a3aea88d581",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:16+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0181",
+        "http": 200,
+        "sha256": "001055827895e47f2e20b52994a3112515fbb7dcdf73e4db760c0fa65864606b",
+        "file": "uksc-2022-0181.html"
+      },
+      "citation": "[2024] UKSC 26",
+      "case": "UKSC/2022/0181",
+      "handed": "2024-08-05",
+      "characters": 109599,
+      "blocks": 234,
+      "sha256": "ab8c71e295c028bbc2ed30dfa2e10a254deb303d033ca4d25fc3c26a577bbd6b",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 114,
+          "start": 39119,
+          "sha256": "f15a5a72fb5ead5eaea0484405d7c35abe98ca5101aa5f4f6eb06026e6cb8d0f"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:18+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0047",
+        "http": 200,
+        "sha256": "82ad3627da5fc23272537b9a15ab6450e0b98f2b394815f91d49ad4b1efba1dc",
+        "file": "uksc-2023-0047.html"
+      },
+      "citation": "[2024] UKSC 27",
+      "case": "UKSC/2023/0047",
+      "handed": "2024-08-16",
+      "characters": 91937,
+      "blocks": 224,
+      "sha256": "8b9d6471c1fb9fc0cd35305ffbf838c5f8ffadee38f8f40d81e6ab60bbfb499e",
+      "matches": [
+        {
+          "family": "disapprove",
+          "expression": "disapprove",
+          "block": 14,
+          "start": 2618,
+          "sha256": "cb3acbe0fa44ca3019b286d9fed71ae030f5701aae580458ff09a8786029b24e"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 186,
+          "start": 63102,
+          "sha256": "71a17e661cc7173fb086d2a9eaea488e230c7d16b1f365b9845463bb526b7dbf"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapproved",
+          "block": 204,
+          "start": 77950,
+          "sha256": "874e8fde84f56dd8013e2af3a599c8fbb4fa53714d7b3501064eb140826983dd"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:19+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0133",
+        "http": 200,
+        "sha256": "d3117f173b9c1058ffc976b7dea75f3f489c7da35e16c55b34ce9edb1a582196",
+        "file": "uksc-2022-0133.html"
+      },
+      "citation": "[2024] UKSC 28",
+      "case": "UKSC/2022/0133",
+      "handed": "2024-09-12",
+      "characters": 131404,
+      "blocks": 268,
+      "sha256": "f9a0d2fc4446b66117db017f4d708fcc3f7f9c44601e205fbcec4e7c7c0dbd5e",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 91,
+          "start": 27751,
+          "sha256": "cc6923a5d3f487e5f1d9905b2164d1173dae175f3d94bc284c22e2385ebdac3f"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 109,
+          "start": 43145,
+          "sha256": "37eb5a3910bbf7f86ea2b172be29345bbdff2d445979f835eefd54ed6bf67906"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:21+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0220",
+        "http": 200,
+        "sha256": "8968a2abd733c56f8e789ee400a70fffc540f897390cf35937c2b434eeac3678",
+        "file": "uksc-2021-0220.html"
+      },
+      "citation": "[2024] UKSC 29",
+      "case": "UKSC/2021/0220",
+      "handed": "2024-09-16",
+      "characters": 66936,
+      "blocks": 124,
+      "sha256": "5a8cf1b9f6249d39939b1b105af567549638def1d1f2be2a844a5c6ab699fac8",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:22+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0015",
+        "http": 200,
+        "sha256": "db74120acf5ce05beb6cc8d13145f08e86efb3429954c11c3d96c431158b33ee",
+        "file": "uksc-2024-0015.html"
+      },
+      "citation": "[2024] UKSC 30",
+      "case": "UKSC/2024/0015",
+      "handed": "2024-09-18",
+      "characters": 97432,
+      "blocks": 174,
+      "sha256": "b7fff9b612eba72c09fb3654ce65f6a844d217156b367482933f2f5589c47c15",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:24+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0092",
+        "http": 200,
+        "sha256": "fc5fb7ccb515d45da40eab4862399c66478a81bac963fac1b1f494a0f8df0b1e",
+        "file": "uksc-2023-0092.html"
+      },
+      "citation": "[2024] UKSC 31",
+      "case": "UKSC/2023/0092",
+      "handed": "2024-10-16",
+      "characters": 52383,
+      "blocks": 87,
+      "sha256": "fa2c697e60430c01eca42a47171155dba01998af032f2dd9876173772dfe8954",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:26+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0056",
+        "http": 200,
+        "sha256": "15538cd50b7ae805905ab94251e5ac2aaab6cdad2a36c1ac67903300c22ff442",
+        "file": "uksc-2023-0056.html"
+      },
+      "citation": "[2024] UKSC 32",
+      "case": "UKSC/2023/0056",
+      "handed": "2024-10-23",
+      "characters": 99263,
+      "blocks": 167,
+      "sha256": "7a19cd5b2b0168b1034c55252baa607ce79f97ec35f7131d11ba0b8f57f19deb",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 25,
+          "start": 6093,
+          "sha256": "eec0a8ad042de320c1ed64881f75d9ab26fa82671376254b4698df6cbf04f41e"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:27+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0059",
+        "http": 200,
+        "sha256": "38f9ab8e4b9732c7dc8d214037141211685ab64fadc4af2dcd61fd2e12ae3e85",
+        "file": "uksc-2023-0059.html"
+      },
+      "citation": "[2024] UKSC 33",
+      "case": "UKSC/2023/0059",
+      "handed": "2024-10-23",
+      "characters": 74744,
+      "blocks": 157,
+      "sha256": "e6af48c758806be916b3efa591fdab1cd31275c59223246956b2ba3823a19e5e",
+      "matches": [
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 113,
+          "start": 49351,
+          "sha256": "0a6082a56df459a521c2e17ca49c33d0af554adfa69c2e5476ad241e44a4d166"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 152,
+          "start": 72042,
+          "sha256": "7dc21451a6fefafe2eaa781acaa28abdda029074ec8596213b46a636044cbd7c"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:29+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0115",
+        "http": 200,
+        "sha256": "05d8312127a080725c40aea2ca909b12e6ea367e1b12929b4d826a5b68661953",
+        "file": "uksc-2023-0115.html"
+      },
+      "citation": "[2024] UKSC 34",
+      "case": "UKSC/2023/0115",
+      "handed": "2024-10-23",
+      "characters": 41275,
+      "blocks": 132,
+      "sha256": "ec055e6ace2af1033ddafe55c88283a93b840fcf7c5ffa69d553bffacaf31b91",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:31+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0006",
+        "http": 200,
+        "sha256": "252514e37906059bcb0f98ead06861f0489ac8d22a1c20f0d8047597ba946484",
+        "file": "uksc-2023-0006.html"
+      },
+      "citation": "[2024] UKSC 35",
+      "case": "UKSC/2023/0006",
+      "handed": "2024-10-30",
+      "characters": 68799,
+      "blocks": 238,
+      "sha256": "bbd0194ffe3e3ccb60a6fb5f861e037fdf05ca00f173ab6b49265e869c8fd395",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:32+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0181",
+        "http": 200,
+        "sha256": "c700cb434caa81afe17ef21f8f342d451fcd16371f3d909e22ca7fe2736e19c1",
+        "file": "uksc-2021-0181.html"
+      },
+      "citation": "[2024] UKSC 36",
+      "case": "UKSC/2021/0181",
+      "handed": "2024-11-13",
+      "characters": 357873,
+      "blocks": 1065,
+      "sha256": "4f4b27cd2304b427adaac9a40b4afbbd986b0dfdf26694cf4166cb025947cebb",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 377,
+          "start": 101200,
+          "sha256": "8cd05f3db916a24fce4849308039d715fbdfda0ea6ca6b5aa8fe543a3c15265a"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 383,
+          "start": 103896,
+          "sha256": "15d2e90c785e7537c46dd2966adced66d79e61e26c416f7e839058fff21d8eaa"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 383,
+          "start": 104141,
+          "sha256": "15d2e90c785e7537c46dd2966adced66d79e61e26c416f7e839058fff21d8eaa"
+        },
+        {
+          "family": "depart",
+          "expression": "departs from",
+          "block": 467,
+          "start": 138778,
+          "sha256": "38af23da6249386f5fd66e1002ae13c38ef9e9265c30329b685aeef208da5af8"
+        },
+        {
+          "family": "depart",
+          "expression": "departs from",
+          "block": 479,
+          "start": 143314,
+          "sha256": "338fc5bb980ff99a147acf4814315892a3ca1dd496103e558842b25355e794cc"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:34+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0180",
+        "http": 200,
+        "sha256": "52030c2d54a377f44af488652239f5b473f10139af0c2c884aaa3d542d3ac3b8",
+        "file": "uksc-2022-0180.html"
+      },
+      "citation": "[2024] UKSC 37",
+      "case": "UKSC/2022/0180",
+      "handed": "2024-11-13",
+      "characters": 78172,
+      "blocks": 131,
+      "sha256": "6d1df6e3aa5fc89e5cbd7e9971778499bf72da2a1c5a32fb88fa5807ce5d1eea",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 80,
+          "start": 46376,
+          "sha256": "d1fa4632e0b8ed1cb64c3fba201c51a37f40a870a758a8be9583959e0cb90bf7"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:35+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0085",
+        "http": 200,
+        "sha256": "3a6f58d3e3ac9fb5f16f23d93955fb914ad3778240ab3b9ec6bcd8c1834c3c92",
+        "file": "uksc-2023-0085.html"
+      },
+      "citation": "[2024] UKSC 38",
+      "case": "UKSC/2023/0085",
+      "handed": "2024-11-13",
+      "characters": 94112,
+      "blocks": 304,
+      "sha256": "b8e4b0c798ec8f16751bca7b512706e85941e3ed23e74506fa119899fd124f63",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:37+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0037",
+        "http": 200,
+        "sha256": "6e2260b6a60d896b32f3503d3d5e89888bd1057c6cbd1bc1faf3c6b110ae2040",
+        "file": "uksc-2022-0037.html"
+      },
+      "citation": "[2024] UKSC 39",
+      "case": "UKSC/2022/0037",
+      "handed": "2024-11-20",
+      "characters": 75805,
+      "blocks": 149,
+      "sha256": "44021477b03d12da2bd1f3f3a20fb04e4821189d851fe1eab1b3e6e57ca05ebf",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 47,
+          "start": 22366,
+          "sha256": "8bc1a0638c7a822ff030d655d59f84b71475a98ea9fb571a7041a758e7642f24"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 98,
+          "start": 46966,
+          "sha256": "ce83f382ffa21e8102da2d4ab5cb6f9151d43d944167ada321e937f674febbbc"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 132,
+          "start": 64631,
+          "sha256": "12e8cc95e949fcce7dee3a04e2f1ef3e9e7b2c8969cedc038b0d5297c3f78b77"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 138,
+          "start": 67254,
+          "sha256": "b346d16ee262536d97729ddb97a5e7bb8387c21f4f3f596a047ee76daf38b4a6"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:39+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0174",
+        "http": 200,
+        "sha256": "939ac1592da2ba9af6ad04bc7c363f724987c65081648d9bea04e9309ea42f5e",
+        "file": "uksc-2022-0174.html"
+      },
+      "citation": "[2024] UKSC 40",
+      "case": "UKSC/2022/0174",
+      "handed": "2024-11-20",
+      "characters": 150865,
+      "blocks": 238,
+      "sha256": "6ae664216d9e9b3520038503a439ad39e00b57c3f0e610b8c8cfb85cbcb84d52",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 99,
+          "start": 55350,
+          "sha256": "962b40b0602266ae1e082525d43e28379bd929d6d84e0ca61bd2c2b31564e6ab"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 147,
+          "start": 79295,
+          "sha256": "030c43e1afda3eabe1dc8d96aa7c537ea9b79c242fbe065bfe8e60bd7f41466e"
+        },
+        {
+          "family": "depart",
+          "expression": "departs fundamentally from",
+          "block": 192,
+          "start": 107337,
+          "sha256": "99e09d14bb0de1eb6d21c82f38b3619bec46ea7512918f1b6f17e169328bbd82"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 233,
+          "start": 148924,
+          "sha256": "ecd91511bb7be8a464e7ba871c9a894ff2e09b7a7d6fa23c7e003056c035c573"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:40+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0075",
+        "http": 200,
+        "sha256": "0271a04a0db302aafca006dd9c9d8b10363fa582265c13354643a1ff1b2ddc16",
+        "file": "uksc-2023-0075.html"
+      },
+      "citation": "[2024] UKSC 41",
+      "case": "UKSC/2023/0075",
+      "handed": "2024-11-20",
+      "characters": 125133,
+      "blocks": 232,
+      "sha256": "a10fc4dcadae38c11133529135f8c2681868aa19d23d295e942895151f064be0",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departs from",
+          "block": 149,
+          "start": 79827,
+          "sha256": "af8c8d22a376bb3a85a20d010aa28f8c65f13a8856a8790c9532848d2f1a9a50"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:42+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0076",
+        "http": 200,
+        "sha256": "3bb2f987864ade93ed23d3c7bc8155a9a5b7de915d4fa975083d88108ee71382",
+        "file": "uksc-2023-0076.html"
+      },
+      "citation": "[2024] UKSC 41",
+      "case": "UKSC/2023/0076",
+      "handed": "2024-11-20",
+      "characters": 125133,
+      "blocks": 232,
+      "sha256": "a10fc4dcadae38c11133529135f8c2681868aa19d23d295e942895151f064be0",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departs from",
+          "block": 149,
+          "start": 79827,
+          "sha256": "af8c8d22a376bb3a85a20d010aa28f8c65f13a8856a8790c9532848d2f1a9a50"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:44+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0077",
+        "http": 200,
+        "sha256": "16744d04f1041afe2e48fe281173a49a974a943183879f5a1d52d3d29023da53",
+        "file": "uksc-2023-0077.html"
+      },
+      "citation": "[2024] UKSC 41",
+      "case": "UKSC/2023/0077",
+      "handed": "2024-11-20",
+      "characters": 125133,
+      "blocks": 232,
+      "sha256": "a10fc4dcadae38c11133529135f8c2681868aa19d23d295e942895151f064be0",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departs from",
+          "block": 149,
+          "start": 79827,
+          "sha256": "af8c8d22a376bb3a85a20d010aa28f8c65f13a8856a8790c9532848d2f1a9a50"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:45+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0043",
+        "http": 200,
+        "sha256": "f872cb624712d96729fcd0cd01dd53d290fa1413bc03b48720e6318ebdf881c3",
+        "file": "uksc-2023-0043.html"
+      },
+      "citation": "[2024] UKSC 42",
+      "case": "UKSC/2023/0043",
+      "handed": "2024-12-11",
+      "characters": 43627,
+      "blocks": 81,
+      "sha256": "57463d8062d575e4840e5bea78a4ce8563c90271277ae7edc5304bddc8069a7b",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:47+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0044",
+        "http": 200,
+        "sha256": "d84deafc384a9eb24932f07d98a6a80d7e37495f55e7aa4419643b4a839627ff",
+        "file": "uksc-2023-0044.html"
+      },
+      "citation": "[2024] UKSC 42",
+      "case": "UKSC/2023/0044",
+      "handed": "2024-12-11",
+      "characters": 43627,
+      "blocks": 81,
+      "sha256": "57463d8062d575e4840e5bea78a4ce8563c90271277ae7edc5304bddc8069a7b",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:48+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0015",
+        "http": 200,
+        "sha256": "45b475991f2c681d3c4013e9c9ac73c798b2176fbf5499ce9317a1c33438c79c",
+        "file": "uksc-2022-0015.html"
+      },
+      "citation": "[2024] UKSC 43",
+      "case": "UKSC/2022/0015",
+      "handed": "2024-12-18",
+      "characters": 65679,
+      "blocks": 131,
+      "sha256": "e29173b8f5c5357bf2a5ef8a7f3c9bd119fb1e208c109a0555eb95770b2c24b0",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 34,
+          "start": 13429,
+          "sha256": "78490e1312e034db456019f4871e0dfaadcf7247234f7c43125c9ac8cc86803c"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 99,
+          "start": 47086,
+          "sha256": "2d9b9f7045748c982ee3228560011e02317e4b0145a691d0c1141a7a171b0734"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:50+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0111",
+        "http": 200,
+        "sha256": "88969a9e77e2fe6c876019178fef9b992afd9fcef7677c8acbe75440335e3911",
+        "file": "uksc-2024-0111.html"
+      },
+      "citation": "[2025] UKSC 1",
+      "case": "UKSC/2024/0111",
+      "handed": "2025-01-29",
+      "characters": 77959,
+      "blocks": 125,
+      "sha256": "d4dd271891d6585242e9262711542a0f35f8243fc316dd8b3cc42904908e7e7b",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:51+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0101",
+        "http": 200,
+        "sha256": "17bc2dd3f1d2f51e7aed2727b5755ab8db3fc3cce1921a26ce5442da2c8ff295",
+        "file": "uksc-2023-0101.html"
+      },
+      "citation": "[2025] UKSC 2",
+      "case": "UKSC/2023/0101",
+      "handed": "2025-02-12",
+      "characters": 106586,
+      "blocks": 238,
+      "sha256": "ea3598753335b1a1aeba9cefc481d6d0593a04aecf1b8e4df80e3ba798d950a8",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:53+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0127",
+        "http": 200,
+        "sha256": "f9995b6a8cc0db03cdf68883e50f140f8bd827b4402d54e5abdd94fc1ea8f75c",
+        "file": "uksc-2023-0127.html"
+      },
+      "citation": "[2025] UKSC 3",
+      "case": "UKSC/2023/0127",
+      "handed": "2025-02-12",
+      "characters": 64589,
+      "blocks": 148,
+      "sha256": "525131ca001b9500928cc23db3c91b812b04e2b9f6a99170b4c182a73dfde283",
+      "matches": [
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 139,
+          "start": 62170,
+          "sha256": "c9f71842e0898d195a4fe688ae02ea946d2a8d626d04c57032349c00c9951644"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:55+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0080",
+        "http": 200,
+        "sha256": "b4c5ca00ab3862faee28acba8d0f25a60dd74ebf7246d7186b149772d5b3aea4",
+        "file": "uksc-2023-0080.html"
+      },
+      "citation": "[2025] UKSC 4",
+      "case": "UKSC/2023/0080",
+      "handed": "2025-02-19",
+      "characters": 56412,
+      "blocks": 118,
+      "sha256": "e1478d10c086dcfc4feb5c5b48f6b8eaa6999f4326562c94d6d991157f8d6022",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:56+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2021-0184",
+        "http": 200,
+        "sha256": "f17ce4da24ded449aeabb69b23dc7cc58f3ee2516b4d24e30dab51ac973e6ad3",
+        "file": "uksc-2021-0184.html"
+      },
+      "citation": "[2025] UKSC 5",
+      "case": "UKSC/2021/0184",
+      "handed": "2025-02-19",
+      "characters": 42655,
+      "blocks": 96,
+      "sha256": "7e8c40fea6e94383dafd6b0586f649fa20107ce3c20cc2df8018f066f7519664",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:02:58+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0133",
+        "http": 200,
+        "sha256": "26d343b55873fb8fd64ce3c5d239903266e1e2763ba409c7acf6f2b735ea5be7",
+        "file": "uksc-2023-0133.html"
+      },
+      "citation": "[2025] UKSC 6",
+      "case": "UKSC/2023/0133",
+      "handed": "2025-02-26",
+      "characters": 75990,
+      "blocks": 172,
+      "sha256": "eddefbbb09c5d8be0732c4648283ce790068134fae6e532d98b40827f5d7f506",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:00+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0165",
+        "http": 200,
+        "sha256": "fe66a6cdf37f9b09c449cf376d485654faba412affdc0d96bfac2312ae81459e",
+        "file": "uksc-2023-0165.html"
+      },
+      "citation": "[2025] UKSC 6",
+      "case": "UKSC/2023/0165",
+      "handed": "2025-02-26",
+      "characters": 75990,
+      "blocks": 172,
+      "sha256": "eddefbbb09c5d8be0732c4648283ce790068134fae6e532d98b40827f5d7f506",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:01+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0044",
+        "http": 200,
+        "sha256": "e4d95254a4fe8053226be28a92de21f53a1957b07d8fdc7b316f48872878c50f",
+        "file": "uksc-2024-0044.html"
+      },
+      "citation": "[2025] UKSC 7",
+      "case": "UKSC/2024/0044",
+      "handed": "2025-02-26",
+      "characters": 40313,
+      "blocks": 78,
+      "sha256": "ea7705c6f0fdd378a776d9851b0040d9a7e987eefc8c924c56eadf6af933f680",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:03+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0088",
+        "http": 200,
+        "sha256": "fcf1b96d87a0952ac1781bf5ffd14a95aac1e22a29b2e10d5207e567c002da15",
+        "file": "uksc-2023-0088.html"
+      },
+      "citation": "[2025] UKSC 8",
+      "case": "UKSC/2023/0088",
+      "handed": "2025-03-06",
+      "characters": 95203,
+      "blocks": 149,
+      "sha256": "2332076e92acf25cc9629629d332527ec802ba469a0429580b684317b9ed3a8a",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:05+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0061",
+        "http": 200,
+        "sha256": "34bf53344018e19d6040411c86e4184822496804a9ba72c6be1e360c5ff08800",
+        "file": "uksc-2024-0061.html"
+      },
+      "citation": "[2025] UKSC 9",
+      "case": "UKSC/2024/0061",
+      "handed": "2025-03-06",
+      "characters": 64430,
+      "blocks": 171,
+      "sha256": "ea5ef6f4280bc3b959c51349bf54ef05e08e232c0c664da4f09ae3bb2c0ae7f1",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 113,
+          "start": 32632,
+          "sha256": "3914becca6d99dabeb341b0e721639a6692ceb31782c8b3aa42dabc9a46151be"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapproved",
+          "block": 141,
+          "start": 46509,
+          "sha256": "8c4b08176817901922ada1c35dad2c9a7f0dc64108df78849f3b22bdf2ec2436"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:06+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0062",
+        "http": 200,
+        "sha256": "261fa3c607533171cf2a12e2a0dbd0cb71f4d3b184e691b5a5bab2d62b6fa81c",
+        "file": "uksc-2023-0062.html"
+      },
+      "citation": "[2025] UKSC 10",
+      "case": "UKSC/2023/0062",
+      "handed": "2025-03-19",
+      "characters": 293758,
+      "blocks": 529,
+      "sha256": "a7e06219ebaa3db46afc94bcd398a16f3c9154dff79c10afa9b463ee806cc6fc",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 3,
+          "start": 333,
+          "sha256": "a7df032bcc3456773052b0cfdbc1cc88e413fc748c31cfd91bba2380799db9b6"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 93,
+          "start": 44877,
+          "sha256": "d17e2c74939fc1c1602173766c146105fc8ccfcce72d1f0fb88dffbd9983bbde"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 95,
+          "start": 45701,
+          "sha256": "4935f9773cbef0b38c8e6f624f48efa286593a627fb95d66bc12bcb312f6591b"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 164,
+          "start": 80111,
+          "sha256": "0059f3d05029c8a00be37f0609c487e3303e11ea837d4600531f2054f6cdfd1e"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 164,
+          "start": 80491,
+          "sha256": "0059f3d05029c8a00be37f0609c487e3303e11ea837d4600531f2054f6cdfd1e"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 227,
+          "start": 115332,
+          "sha256": "e49e246d90a612ddda2dd1f8984b06b5b92fa1c47a4d56d1b9e21b1ab059fc7a"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 254,
+          "start": 130884,
+          "sha256": "a680d9994723b8770bb3e639a34157ef18eeb41ae34ab58a7421a7f278dfcee1"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 258,
+          "start": 132209,
+          "sha256": "72248d4eca4285f8a1cc764e8d3a24746bbe2ce6f8c14677c8ff77430527a3b0"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 260,
+          "start": 133525,
+          "sha256": "6d892e53514c2d6e8cf95cf036e6c1478ffeb1ad976d5c9d6e72306c43977a19"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 320,
+          "start": 168735,
+          "sha256": "990a52627b33dd1e4ef80c5b6c2c1636076d8df72f1111d1fa4ef4423b29b64f"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 394,
+          "start": 217272,
+          "sha256": "24882f1f9a5a86e6fae3326f8f5d864a9ecca8e6511245f3df40b02c16ff329b"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 401,
+          "start": 219692,
+          "sha256": "ff1352b0b809719ad1c1973548335917741ed5566478434adf56b2e2e7038099"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 401,
+          "start": 219941,
+          "sha256": "ff1352b0b809719ad1c1973548335917741ed5566478434adf56b2e2e7038099"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 403,
+          "start": 220956,
+          "sha256": "0b762918e2ad859e4a0945dcb647c41f2bf69f1128cf34e57b6ddc95a8460551"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 428,
+          "start": 234616,
+          "sha256": "49fae16de4d8d5f38d8b086f9cb6786e310910258c7de7083617c2bba76b3bf1"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 472,
+          "start": 259495,
+          "sha256": "f3b7b9a95a6ba0f867b3a6a99c415fabd7ba65c15c1d27149b2049b2a739e63c"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 473,
+          "start": 259566,
+          "sha256": "00054631d8ce7071afeb822cd1d4f15c4b88dc60839ed3255225bb2c12b1dfc4"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 473,
+          "start": 260228,
+          "sha256": "00054631d8ce7071afeb822cd1d4f15c4b88dc60839ed3255225bb2c12b1dfc4"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 473,
+          "start": 260300,
+          "sha256": "00054631d8ce7071afeb822cd1d4f15c4b88dc60839ed3255225bb2c12b1dfc4"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 474,
+          "start": 260651,
+          "sha256": "308216a818a03e83a0bb857919b3daa9c935d229c92d12907acfaadc18b09b8c"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 475,
+          "start": 262386,
+          "sha256": "c732a30993586e49c8110de4ac6ebc77505c516669509e9ba8c0cf08bd0efa0d"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 476,
+          "start": 263233,
+          "sha256": "ebe89c7e7be3a99304a9bb1beb81020b1c501d881dfbb25fe3d5f896d3e26063"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 489,
+          "start": 268814,
+          "sha256": "a2b80496175ab8fe6c238cc1d69e5d51cbff4759bbe6c3b838a944d0138831f7"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 490,
+          "start": 269717,
+          "sha256": "ec7c1a41fb06c4ac7b3c3f5439b21506b127a4b3ee261c8fefbcfe45faecf1ad"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 494,
+          "start": 271255,
+          "sha256": "8c0454304adaba5d58f83f28bbdd7c135a141d077d882121c25cd079974fdd3a"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:08+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0121",
+        "http": 200,
+        "sha256": "9391f23abdd0b32079e20a4437f65790b71b1af265d7c6b04d849cff3903e050",
+        "file": "uksc-2023-0121.html"
+      },
+      "citation": "[2025] UKSC 11",
+      "case": "UKSC/2023/0121",
+      "handed": "2025-03-26",
+      "characters": 72256,
+      "blocks": 113,
+      "sha256": "df4f8cd81b53ed19df1d77dcafe844b54aac8aebab8e9259d74813d24ec52cfe",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:09+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0154",
+        "http": 200,
+        "sha256": "b4c66a0f6978a3caa1f2088a37f9a4687e81ed630e8185e07ec434d6d0a262f6",
+        "file": "uksc-2023-0154.html"
+      },
+      "citation": "[2025] UKSC 12",
+      "case": "UKSC/2023/0154",
+      "handed": "2025-04-02",
+      "characters": 60357,
+      "blocks": 176,
+      "sha256": "73e3d02e3d8a27040b1ee5a1f2258040da49bfcb74f0c488399cfbf6cee8728c",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 175,
+          "start": 60056,
+          "sha256": "f0d313bb7fecade420ddb520932bda1171526b9db34e7d6d652e75dbf0558f7d"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:11+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0068",
+        "http": 200,
+        "sha256": "bc70792431c84849657658d625758cff2638daf8398ab533c4ace7a214dcbc60",
+        "file": "uksc-2023-0068.html"
+      },
+      "citation": "[2025] UKSC 13",
+      "case": "UKSC/2023/0068",
+      "handed": "2025-04-09",
+      "characters": 47708,
+      "blocks": 123,
+      "sha256": "5a0a4c36a55b4d814dd3e97d5a8de802a6768ec5243ecee964823242520b8951",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:13+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0131",
+        "http": 200,
+        "sha256": "de07fe4e0f5674da52b59bd68a78ba3f6e509d0bff36708c681aaa89ca0c839f",
+        "file": "uksc-2023-0131.html"
+      },
+      "citation": "[2025] UKSC 14",
+      "case": "UKSC/2023/0131",
+      "handed": "2025-04-09",
+      "characters": 97886,
+      "blocks": 286,
+      "sha256": "5686199e4cf8918b5a6772863ba0844e57582b19b296d3986ca868998aecb2ec",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:15+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0052",
+        "http": 200,
+        "sha256": "a192cc406fd4556952c4fdba6b27e88e54b92a76cb8377d3fc4787bd54967154",
+        "file": "uksc-2023-0052.html"
+      },
+      "citation": "[2025] UKSC 15",
+      "case": "UKSC/2023/0052",
+      "handed": "2025-04-16",
+      "characters": 197551,
+      "blocks": 293,
+      "sha256": "42e54f37eb45ca1f6b16cb535cfb82c54d28d5b6f835907ed7f39b6383feadbe",
+      "matches": [
+        {
+          "family": "disapprove",
+          "expression": "disapprove",
+          "block": 277,
+          "start": 185547,
+          "sha256": "30f3e0d613b335b38a5dfff334710b3b7cc5059b120f1b6dc40728024a420452"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 292,
+          "start": 197033,
+          "sha256": "81c7799ced016e2162e7575c106709d00ba9cb02cc941814b23967d6e4942c38"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:16+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0053",
+        "http": 200,
+        "sha256": "6211c2c16e95a2b49b8e9e49c9aa8f6ae8962bbaada78deec2520b366423114f",
+        "file": "uksc-2023-0053.html"
+      },
+      "citation": "[2025] UKSC 15",
+      "case": "UKSC/2023/0053",
+      "handed": "2025-04-16",
+      "characters": 197551,
+      "blocks": 293,
+      "sha256": "42e54f37eb45ca1f6b16cb535cfb82c54d28d5b6f835907ed7f39b6383feadbe",
+      "matches": [
+        {
+          "family": "disapprove",
+          "expression": "disapprove",
+          "block": 277,
+          "start": 185547,
+          "sha256": "30f3e0d613b335b38a5dfff334710b3b7cc5059b120f1b6dc40728024a420452"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 292,
+          "start": 197033,
+          "sha256": "81c7799ced016e2162e7575c106709d00ba9cb02cc941814b23967d6e4942c38"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:18+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0042",
+        "http": 200,
+        "sha256": "3ea222080bb2577a66857276d488590fb07d2b21544629949080db6d60738741",
+        "file": "uksc-2024-0042.html"
+      },
+      "citation": "[2025] UKSC 16",
+      "case": "UKSC/2024/0042",
+      "handed": "2025-04-16",
+      "characters": 229240,
+      "blocks": 513,
+      "sha256": "ce31d18bedbb0becb230f13b181790181a39cffa4a9c5633fc6351c5fe64a9c3",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:19+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0057",
+        "http": 200,
+        "sha256": "d29b72006084e2fcf019dfc4880477db46c14d10553af809a2667c269df4478b",
+        "file": "uksc-2024-0057.html"
+      },
+      "citation": "[2025] UKSC 17",
+      "case": "UKSC/2024/0057",
+      "handed": "2025-04-30",
+      "characters": 28317,
+      "blocks": 98,
+      "sha256": "c0c97d70b8d0f1e587c98df49d7245f71ef8f8cdfc799483f8b071ca003e8683",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 59,
+          "start": 13421,
+          "sha256": "82f28bb1287e062815a2cf61cd5db681f302da5d1b100b761a167c08d878b47e"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:21+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0058",
+        "http": 200,
+        "sha256": "b0df6a621c3dd3154e9d71780a1710ab2f0a74f23d9362accfcc9f4af3c33e9b",
+        "file": "uksc-2024-0058.html"
+      },
+      "citation": "[2025] UKSC 17",
+      "case": "UKSC/2024/0058",
+      "handed": "2025-04-30",
+      "characters": 28318,
+      "blocks": 98,
+      "sha256": "339899f1d7551f581b725cbcf147c0569a5ec79d4b64a5b93513e995175e9014",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 59,
+          "start": 13422,
+          "sha256": "82f28bb1287e062815a2cf61cd5db681f302da5d1b100b761a167c08d878b47e"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:22+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0033",
+        "http": 200,
+        "sha256": "4e457b837a9f0fb7446920e508da2b25a02aaa5290a8ebb0862bf73c415bd936",
+        "file": "uksc-2023-0033.html"
+      },
+      "citation": "[2025] UKSC 18",
+      "case": "UKSC/2023/0033",
+      "handed": "2025-05-07",
+      "characters": 75554,
+      "blocks": 148,
+      "sha256": "be8e3b85d65aed09c02ee06d148711528dfbc6cf8855aed58f20fe363e320c4f",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:24+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0034",
+        "http": 200,
+        "sha256": "149baad3ed68cbf7eff0d905d6cb1150ba1aa03c3ae3315b0372d022a70544b2",
+        "file": "uksc-2023-0034.html"
+      },
+      "citation": "[2025] UKSC 18",
+      "case": "UKSC/2023/0034",
+      "handed": "2025-05-07",
+      "characters": 75554,
+      "blocks": 148,
+      "sha256": "be8e3b85d65aed09c02ee06d148711528dfbc6cf8855aed58f20fe363e320c4f",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:25+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0145",
+        "http": 200,
+        "sha256": "448fa632fd4c1fdeebb9f2fe7c4dc7937884ade081edd7369f3eff78c73a2c09",
+        "file": "uksc-2023-0145.html"
+      },
+      "citation": "[2025] UKSC 19",
+      "case": "UKSC/2023/0145",
+      "handed": "2025-05-12",
+      "characters": 98213,
+      "blocks": 165,
+      "sha256": "7be60928ce960f6f10588057dd1dabd89e3d3b409c236534e973cf728a8ec8f5",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:27+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0110",
+        "http": 200,
+        "sha256": "ba8b60cf9e160b12f71e229811f0d560b512edb10eaa3bdc99b810bac136a75e",
+        "file": "uksc-2023-0110.html"
+      },
+      "citation": "[2025] UKSC 21",
+      "case": "UKSC/2023/0110",
+      "handed": "2025-05-21",
+      "characters": 229239,
+      "blocks": 525,
+      "sha256": "e144b4aa88bf1622d2675b49a5488ec14b19f29b7e7fa8841e37d6670391bf5b",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 37,
+          "start": 14706,
+          "sha256": "11112609430f33f04cd25aab04e5e4a90dddeb9b67e440a2eb6673c71963598f"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 59,
+          "start": 25953,
+          "sha256": "e91e3d4188eb9a35ecd7153ce0731058d4c79ad1b8896b923780347481a8b064"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 74,
+          "start": 34348,
+          "sha256": "cd11a0882eca73d7485dbf6ef01c44bc9eee0cb57eb532fb729b3b28dc132791"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 99,
+          "start": 48755,
+          "sha256": "6a331535315844d5f0b32ba5a89892019153ee36986b7b319eea4d7e09d5de8b"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 100,
+          "start": 49038,
+          "sha256": "2045d0b6d7d48ce5dd63c8f3047bb1ef78db2e9d067ea5b548a782d3a0393d8a"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 100,
+          "start": 49218,
+          "sha256": "2045d0b6d7d48ce5dd63c8f3047bb1ef78db2e9d067ea5b548a782d3a0393d8a"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 102,
+          "start": 49897,
+          "sha256": "5ea7287a735bc1b39ee05c19784b525d49d4193b59de62c29a710b4501a92e8a"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:29+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0126",
+        "http": 200,
+        "sha256": "6bbb23bf34b3b1832143b333423aa55b9a3c99c59909647c591f3775adcd869d",
+        "file": "uksc-2023-0126.html"
+      },
+      "citation": "[2025] UKSC 20",
+      "case": "UKSC/2023/0126",
+      "handed": "2025-05-21",
+      "characters": 53758,
+      "blocks": 139,
+      "sha256": "c92ed5e7c2c62aac6a850b7c33d50dbd8f73297e3f0915dc37825c15c1658297",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:30+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0066",
+        "http": 200,
+        "sha256": "63cf9fb8e424e6e1f955a1aabb1456d252a8c14d7531d8b5498b1efae6f6ea90",
+        "file": "uksc-2024-0066.html"
+      },
+      "citation": "[2025] UKSC 22",
+      "case": "UKSC/2024/0066",
+      "handed": "2025-06-04",
+      "characters": 64057,
+      "blocks": 101,
+      "sha256": "ac1152c246f7ad95b9fc63a3c364d7efa8868f1bb26ee301097d7d688ccac6f2",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 41,
+          "start": 20899,
+          "sha256": "2549c46ac2cc9e0bc0e32c3e4867151e9136ff3b3109426c855b7170889c807b"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:32+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0109",
+        "http": 200,
+        "sha256": "5a30573170fa35540dea2ba7affc575e2d489a1eb4ad0eeaf0be3923c51c6339",
+        "file": "uksc-2024-0109.html"
+      },
+      "citation": "[2025] UKSC 23",
+      "case": "UKSC/2024/0109",
+      "handed": "2025-06-11",
+      "characters": 71909,
+      "blocks": 165,
+      "sha256": "1df1fb2585dc46a865f54465257153c7d4d4e7aadab18682c77dc5f7eb386db0",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:33+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0016",
+        "http": 200,
+        "sha256": "cda143ad8a95ed02b6a7bd7fed8e8f05ca297ca58d7194080d5077968f55abdf",
+        "file": "uksc-2024-0016.html"
+      },
+      "citation": "[2025] UKSC 24",
+      "case": "UKSC/2024/0016",
+      "handed": "2025-06-24",
+      "characters": 33072,
+      "blocks": 82,
+      "sha256": "66176c0ad9efc90d1e3bd21663828239b6d12a7f378c686f4291b1b729361bdb",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:35+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0032",
+        "http": 200,
+        "sha256": "4c12730693b336343c7967bb3a40ac028d04936e67f687db3f5691e92d8b9f52",
+        "file": "uksc-2024-0032.html"
+      },
+      "citation": "[2025] UKSC 25",
+      "case": "UKSC/2024/0032",
+      "handed": "2025-06-24",
+      "characters": 100326,
+      "blocks": 249,
+      "sha256": "d24614546190f8785c4f505d6c02a62c9ef626f044a18c86ea2e41cb500d0ac5",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:36+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0089",
+        "http": 200,
+        "sha256": "f5fb0623672841346b8e4871d84700f27045dee0e99578ce3aa08ea4c4a207c1",
+        "file": "uksc-2024-0089.html"
+      },
+      "citation": "[2025] UKSC 26",
+      "case": "UKSC/2024/0089",
+      "handed": "2025-07-02",
+      "characters": 45422,
+      "blocks": 109,
+      "sha256": "858edeaa0c13c9a6433de65e9194f501204153a7efcfa436f81cc31d11d43b71",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 63,
+          "start": 22792,
+          "sha256": "ab28d03ace9e9620efd5b6882423ee06e0461ddc3a6a658cb7e358435e67a055"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:38+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0178",
+        "http": 200,
+        "sha256": "8071fb6025b8725d6dfce9a2f0075fcb237464e0b7126880c9216f71e013c756",
+        "file": "uksc-2023-0178.html"
+      },
+      "citation": "[2025] UKSC 27",
+      "case": "UKSC/2023/0178",
+      "handed": "2025-07-23",
+      "characters": 81701,
+      "blocks": 234,
+      "sha256": "0f2acf21b6a1304c1f445318692daa100395503de6030ea0bb4fed6197491444",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:40+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0142",
+        "http": 200,
+        "sha256": "4e0524f8c2245a0772a90cfd559b973e10135f392186888606df58e6ae9f3947",
+        "file": "uksc-2023-0142.html"
+      },
+      "citation": "[2025] UKSC 28",
+      "case": "UKSC/2023/0142",
+      "handed": "2025-07-23",
+      "characters": 116490,
+      "blocks": 207,
+      "sha256": "14d59cd939e8552f613855066542b8bf39bc80ce166d7fcbabbeb1e4eb3f2518",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:41+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0087",
+        "http": 200,
+        "sha256": "ff9e138867811dffbb5992cfbdeb8a7902614ee109f9d5317dfb7659968ec9bf",
+        "file": "uksc-2024-0087.html"
+      },
+      "citation": "[2025] UKSC 29",
+      "case": "UKSC/2024/0087",
+      "handed": "2025-07-23",
+      "characters": 205094,
+      "blocks": 475,
+      "sha256": "2f8bda1dde4b1a667a1f2f1f4a2332feb17b6cd0892c0e2d6510d0ef528f1355",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 271,
+          "start": 124457,
+          "sha256": "89c9d2a2678444d5af5b273e951531caab5cc2f996cbfc395da0684e0c913946"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:43+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0088",
+        "http": 200,
+        "sha256": "e26d5fbf42e8410cc2acaba33a67a1e389cafe8b16cf6be5bb22c8708c274726",
+        "file": "uksc-2024-0088.html"
+      },
+      "citation": "[2025] UKSC 29",
+      "case": "UKSC/2024/0088",
+      "handed": "2025-07-23",
+      "characters": 205056,
+      "blocks": 474,
+      "sha256": "399bc83a5a7f01eea2809ebdb7fa120847d9e84b5139eab31f1e2a637db6fec3",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 271,
+          "start": 124457,
+          "sha256": "89c9d2a2678444d5af5b273e951531caab5cc2f996cbfc395da0684e0c913946"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:45+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0045",
+        "http": 200,
+        "sha256": "6a299c482bc0431c8d2e5420d40671b12ececefdda911a9f842343b9758df7db",
+        "file": "uksc-2024-0045.html"
+      },
+      "citation": "[2025] UKSC 30",
+      "case": "UKSC/2024/0045",
+      "handed": "2025-07-29",
+      "characters": 240142,
+      "blocks": 481,
+      "sha256": "6fe60749e42e824af21fe7165ec2f4b04eb42d8c0612b9760d4b433af6ecd1f3",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 119,
+          "start": 42269,
+          "sha256": "f28014d0635a263793f05b8143e0f06084dd76c3b5942618f7b09d43729e25dc"
+        },
+        {
+          "family": "depart",
+          "expression": "departs from",
+          "block": 218,
+          "start": 87456,
+          "sha256": "45163dcde34ea2448a6bc9280ebe45e964454f53270e341405d7fc565321ecd2"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:46+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0055",
+        "http": 200,
+        "sha256": "8af899e9b5ac47aadaede822c2ef1d73067f2e8e16cd1b465282fc446178e235",
+        "file": "uksc-2024-0055.html"
+      },
+      "citation": "[2025] UKSC 30",
+      "case": "UKSC/2024/0055",
+      "handed": "2025-07-29",
+      "characters": 240142,
+      "blocks": 481,
+      "sha256": "6fe60749e42e824af21fe7165ec2f4b04eb42d8c0612b9760d4b433af6ecd1f3",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 119,
+          "start": 42269,
+          "sha256": "f28014d0635a263793f05b8143e0f06084dd76c3b5942618f7b09d43729e25dc"
+        },
+        {
+          "family": "depart",
+          "expression": "departs from",
+          "block": 218,
+          "start": 87456,
+          "sha256": "45163dcde34ea2448a6bc9280ebe45e964454f53270e341405d7fc565321ecd2"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:48+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0119",
+        "http": 200,
+        "sha256": "7ca8702d687782cb6905e56451673369c8a6e67b6ce3a8f022204d68b45fba2a",
+        "file": "uksc-2024-0119.html"
+      },
+      "citation": "[2025] UKSC 31",
+      "case": "UKSC/2024/0119",
+      "handed": "2025-07-29",
+      "characters": 27184,
+      "blocks": 58,
+      "sha256": "1f3eef81d1a255cfa35c1c8db937ae2f39c9241ac74307271ae467ddce39ba3c",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:49+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0081",
+        "http": 200,
+        "sha256": "cda6e8574e68629639037f74893a862777e1e7655abc2307071e5d45426c3757",
+        "file": "uksc-2024-0081.html"
+      },
+      "citation": "[2025] UKSC 32",
+      "case": "UKSC/2024/0081",
+      "handed": "2025-07-30",
+      "characters": 55220,
+      "blocks": 165,
+      "sha256": "6b2f9a91c510e0731c372b600a56f66f9e487f057a5095df0fb3e56abc84ed3d",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 86,
+          "start": 21696,
+          "sha256": "9bf5a29e6aea8018dc604493e4640d0e70fb2f87cc022d187c7dcbd686e83b76"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:51+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0157",
+        "http": 200,
+        "sha256": "221dca2318e7f37c8d2a6f9dff67059b67840b959027600bd83a103c8d66c92b",
+        "file": "uksc-2024-0157.html"
+      },
+      "citation": "[2025] UKSC 33",
+      "case": "UKSC/2024/0157",
+      "handed": "2025-08-01",
+      "characters": 277673,
+      "blocks": 678,
+      "sha256": "d6e344233be8a27aaee81b9484b971edfc47c044f7b7f9de719c557edbc8b342",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 166,
+          "start": 37390,
+          "sha256": "93544b156aff23d93a3d87dd2ae699a9fa9501fa3ca7b8205d0a93c787547bbd"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapproved",
+          "block": 286,
+          "start": 100964,
+          "sha256": "6a690e413e29df1ac578eab3a2ec373e7869cf4164ba6c8c5e8d0f90419ee0de"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 317,
+          "start": 114610,
+          "sha256": "d777cb87ff8a6e79bb2b07b39711c29f0dc65da8b762838c446872d2ac7b376c"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 317,
+          "start": 114681,
+          "sha256": "d777cb87ff8a6e79bb2b07b39711c29f0dc65da8b762838c446872d2ac7b376c"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 435,
+          "start": 183011,
+          "sha256": "fe0172e1550bdee17851fc8df8451be56781a478e74162b7dcb17236cfd5cf55"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 435,
+          "start": 183041,
+          "sha256": "fe0172e1550bdee17851fc8df8451be56781a478e74162b7dcb17236cfd5cf55"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:53+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0158",
+        "http": 200,
+        "sha256": "bff29602a95bc89cfea91eba7e89b76b2cf7bdcdb69aa53a1986e0cc10eec7af",
+        "file": "uksc-2024-0158.html"
+      },
+      "citation": "[2025] UKSC 33",
+      "case": "UKSC/2024/0158",
+      "handed": "2025-08-01",
+      "characters": 277673,
+      "blocks": 678,
+      "sha256": "d6e344233be8a27aaee81b9484b971edfc47c044f7b7f9de719c557edbc8b342",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 166,
+          "start": 37390,
+          "sha256": "93544b156aff23d93a3d87dd2ae699a9fa9501fa3ca7b8205d0a93c787547bbd"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapproved",
+          "block": 286,
+          "start": 100964,
+          "sha256": "6a690e413e29df1ac578eab3a2ec373e7869cf4164ba6c8c5e8d0f90419ee0de"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 317,
+          "start": 114610,
+          "sha256": "d777cb87ff8a6e79bb2b07b39711c29f0dc65da8b762838c446872d2ac7b376c"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 317,
+          "start": 114681,
+          "sha256": "d777cb87ff8a6e79bb2b07b39711c29f0dc65da8b762838c446872d2ac7b376c"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 435,
+          "start": 183011,
+          "sha256": "fe0172e1550bdee17851fc8df8451be56781a478e74162b7dcb17236cfd5cf55"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 435,
+          "start": 183041,
+          "sha256": "fe0172e1550bdee17851fc8df8451be56781a478e74162b7dcb17236cfd5cf55"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:54+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0159",
+        "http": 200,
+        "sha256": "7e068bfe64ffbff39734c9f7873c55ae3c1d53093ff5c071c205393e23a50216",
+        "file": "uksc-2024-0159.html"
+      },
+      "citation": "[2025] UKSC 33",
+      "case": "UKSC/2024/0159",
+      "handed": "2025-08-01",
+      "characters": 277673,
+      "blocks": 678,
+      "sha256": "d6e344233be8a27aaee81b9484b971edfc47c044f7b7f9de719c557edbc8b342",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 166,
+          "start": 37390,
+          "sha256": "93544b156aff23d93a3d87dd2ae699a9fa9501fa3ca7b8205d0a93c787547bbd"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapproved",
+          "block": 286,
+          "start": 100964,
+          "sha256": "6a690e413e29df1ac578eab3a2ec373e7869cf4164ba6c8c5e8d0f90419ee0de"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 317,
+          "start": 114610,
+          "sha256": "d777cb87ff8a6e79bb2b07b39711c29f0dc65da8b762838c446872d2ac7b376c"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 317,
+          "start": 114681,
+          "sha256": "d777cb87ff8a6e79bb2b07b39711c29f0dc65da8b762838c446872d2ac7b376c"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 435,
+          "start": 183011,
+          "sha256": "fe0172e1550bdee17851fc8df8451be56781a478e74162b7dcb17236cfd5cf55"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 435,
+          "start": 183041,
+          "sha256": "fe0172e1550bdee17851fc8df8451be56781a478e74162b7dcb17236cfd5cf55"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:56+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0065",
+        "http": 200,
+        "sha256": "6e1e4eae599ad929dd0c157311154f3c9850836fc3a57da9e4cea92f2215a869",
+        "file": "uksc-2024-0065.html"
+      },
+      "citation": "[2025] UKSC 34",
+      "case": "UKSC/2024/0065",
+      "handed": "2025-09-11",
+      "characters": 126130,
+      "blocks": 330,
+      "sha256": "4e31615e9a7030a3fa0c9f443900cea45dcb91139681489dfe62b312ab1591d0",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 7,
+          "start": 3265,
+          "sha256": "7e42932bf212fd4236c9bc13bc8938ef24cf10f27960d915c6563c7654af67e9"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 7,
+          "start": 3569,
+          "sha256": "7e42932bf212fd4236c9bc13bc8938ef24cf10f27960d915c6563c7654af67e9"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 136,
+          "start": 41740,
+          "sha256": "b5722e49cef4efc578e698fc4a06a5e2a3984517645dd247d649c976406b76c9"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 136,
+          "start": 41844,
+          "sha256": "b5722e49cef4efc578e698fc4a06a5e2a3984517645dd247d649c976406b76c9"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 155,
+          "start": 52186,
+          "sha256": "b068f4c05a3e44ce778742fa09427abc69d6b1f697867143e2d52af58c68a747"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 175,
+          "start": 63160,
+          "sha256": "a875d702cdaa886cdc4d64e948c4e62fec827f8642fdf3a4ae3b360bca2d7b54"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 175,
+          "start": 63466,
+          "sha256": "a875d702cdaa886cdc4d64e948c4e62fec827f8642fdf3a4ae3b360bca2d7b54"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:58+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0108",
+        "http": 200,
+        "sha256": "d03288312652a5eb74cf3c6f79b15bcc58b202f18a16b4f6783947a3acc63fce",
+        "file": "uksc-2024-0108.html"
+      },
+      "citation": "[2025] UKSC 35",
+      "case": "UKSC/2024/0108",
+      "handed": "2025-10-22",
+      "characters": 69615,
+      "blocks": 136,
+      "sha256": "20fbc1679841651e0cfff1f1859e0199bd34ae5079a3d95bd0ab6279735f8b38",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:03:59+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0117",
+        "http": 200,
+        "sha256": "b9766496fa3736d351ab14ea138fe4fa41047fa6161220f9839d397279d8e62f",
+        "file": "uksc-2024-0117.html"
+      },
+      "citation": "[2025] UKSC 36",
+      "case": "UKSC/2024/0117",
+      "handed": "2025-10-22",
+      "characters": 18288,
+      "blocks": 42,
+      "sha256": "8f9f27754d9d4edd6bdbdebffb587b6590c8b62a4425ff19141065fef32cc81f",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:01+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0048",
+        "http": 200,
+        "sha256": "d31247a599fa1939e8dab8799e2fd51e9a5de74bfd4c0bf762f3126c09144f7a",
+        "file": "uksc-2024-0048.html"
+      },
+      "citation": "[2025] UKSC 37",
+      "case": "UKSC/2024/0048",
+      "handed": "2025-10-29",
+      "characters": 113464,
+      "blocks": 257,
+      "sha256": "383ff20d54ca485641cc31e70f76cf440650348ef5f647f75d127a5a38a92061",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 9,
+          "start": 2972,
+          "sha256": "857bbc4e076cb93c9d8309497172815074b4c35d586fc9409ea34b3f24a4f40c"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 157,
+          "start": 59380,
+          "sha256": "209d519ab09575ea42ab5bfb8924a671e0656805bd863af8b6c1d62d81bd48bc"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 171,
+          "start": 65547,
+          "sha256": "318be6d6093529bb63950842ff011f1131ab2d2378ffcdad6dc77dc2b13c476c"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 173,
+          "start": 68134,
+          "sha256": "5af3903900be8ee60766c94a483dd56096d824306c97805804a278738e8c7b93"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 179,
+          "start": 72333,
+          "sha256": "901634e602cdc86186da4631510f02067d0f37e23450daf25a156f9dd3c552ac"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:03+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0107",
+        "http": 200,
+        "sha256": "ce6d5e847f69941e2b2a7408b8e8137de08da237692f9aad717eee15798b3b15",
+        "file": "uksc-2023-0107.html"
+      },
+      "citation": "[2025] UKSC 38",
+      "case": "UKSC/2023/0107",
+      "handed": "2025-11-12",
+      "characters": 179389,
+      "blocks": 294,
+      "sha256": "1ae3e169fbfc3ff83bbfc0def077fab2524aeef9371e70b0531977aeb40df019",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:04+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0123",
+        "http": 200,
+        "sha256": "b9b40b51e0b0650ca28ca8a7f14174862a2aedc68bbdca5c089ce8b531d3e82d",
+        "file": "uksc-2023-0123.html"
+      },
+      "citation": "[2025] UKSC 38",
+      "case": "UKSC/2023/0123",
+      "handed": "2025-11-12",
+      "characters": 179389,
+      "blocks": 294,
+      "sha256": "1ae3e169fbfc3ff83bbfc0def077fab2524aeef9371e70b0531977aeb40df019",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:06+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0106",
+        "http": 200,
+        "sha256": "162b8347d6779bde1c7cc676e2b15f4bd6eb03531505d2c344b57e7cc2eb95fb",
+        "file": "uksc-2024-0106.html"
+      },
+      "citation": "[2025] UKSC 39",
+      "case": "UKSC/2024/0106",
+      "handed": "2025-11-12",
+      "characters": 94647,
+      "blocks": 220,
+      "sha256": "ea118bb372ef9c92ae03e2f1625305df06a6e31bf89ac113ae89003d1ad672b9",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:07+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0095",
+        "http": 200,
+        "sha256": "6c0ea39a0eef024c669cb9c0853e0a317c7de14827999ef3f9d2bbc44dd75374",
+        "file": "uksc-2024-0095.html"
+      },
+      "citation": "[2025] UKSC 40",
+      "case": "UKSC/2024/0095",
+      "handed": "2025-11-19",
+      "characters": 98015,
+      "blocks": 224,
+      "sha256": "947b455af6c2a907a0b2afcc7e15afbc51480dc06f62e37d37b1b6e1688b03b3",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 207,
+          "start": 91684,
+          "sha256": "8c4934dd35f6a51bb7824d218e9b62ad145b4b84b6a8e0f7af0d536db1392334"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 207,
+          "start": 92019,
+          "sha256": "8c4934dd35f6a51bb7824d218e9b62ad145b4b84b6a8e0f7af0d536db1392334"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:09+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0093",
+        "http": 200,
+        "sha256": "977c3a66aa2c7eb4017c773d99357a852aa13ebed862e9409c33e26446d18cbd",
+        "file": "uksc-2024-0093.html"
+      },
+      "citation": "[2025] UKSC 41",
+      "case": "UKSC/2024/0093",
+      "handed": "2025-11-19",
+      "characters": 65233,
+      "blocks": 204,
+      "sha256": "76b629f5afd15328d7fd776fa8a72e507ea5b7cb31184e1176c7779ed766a151",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:11+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0152",
+        "http": 200,
+        "sha256": "77eaeacb02bbe0970adb53f1e2e8d163e7e3870c1f078444b0c8fdb302896efd",
+        "file": "uksc-2023-0152.html"
+      },
+      "citation": "[2025] UKSC 42",
+      "case": "UKSC/2023/0152",
+      "handed": "2025-11-20",
+      "characters": 141254,
+      "blocks": 244,
+      "sha256": "63b019e6aa9d3a0736936cf81f4d4e4e9a75d994b2b41b3aaefdc18915102d29",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 6,
+          "start": 1679,
+          "sha256": "7e9ec3a4b414f6149fcfda58fac20ee138c819943cff4281a2511f666e4593e2"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 6,
+          "start": 2221,
+          "sha256": "7e9ec3a4b414f6149fcfda58fac20ee138c819943cff4281a2511f666e4593e2"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 12,
+          "start": 6455,
+          "sha256": "12130f6a9454cc721e64582d408d9187ef87b662784dffc269bb0b174f1fdb76"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 12,
+          "start": 6833,
+          "sha256": "12130f6a9454cc721e64582d408d9187ef87b662784dffc269bb0b174f1fdb76"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 15,
+          "start": 7142,
+          "sha256": "241a1b244bb0cb390bce527bbbc370e05745e73f28fc89ccd836def4efd37453"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 79,
+          "start": 30641,
+          "sha256": "ec3a64a35924db0bb95083465db1dd50cd3456af67f79e9065a6e5e09dcf7e84"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 91,
+          "start": 35621,
+          "sha256": "d3a57fdc515690c3381808cb7b8f73abc05d6dce09942a62bfa401dcca5ccd67"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 107,
+          "start": 40631,
+          "sha256": "b6d4016d6db42bd7cbbeacc32379b9cefd777361648181264e255505bbeaae4d"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 110,
+          "start": 42201,
+          "sha256": "5e3bb0c06eed0291082061fe1afa405448bfc52313a797f24eddbf601cf235c2"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 117,
+          "start": 49929,
+          "sha256": "d0743260030c68ceb8e1434038f066ebe3d5a0b7d910161ce51981b028f11c45"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 127,
+          "start": 57688,
+          "sha256": "6b53dd9b503bade4b47554864c1d9d2c1433f53178be4410bd1f2e84eb9c1f56"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 139,
+          "start": 66068,
+          "sha256": "e2ec50fbeade5b3ebe9fddcee212736b4154f263c2c1e1578cb62eb332b134f5"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 146,
+          "start": 70920,
+          "sha256": "57296ed6979b562b30c7c2d621e73e926e5072e0068b71426b7d33e9f9831ec5"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 153,
+          "start": 78020,
+          "sha256": "4bb1103039d5dc506b2360621cdf5a569833dcaa0d7716912ee55495b9d5b97f"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 158,
+          "start": 81297,
+          "sha256": "d1dcd710d98e2c1939e1957cc2088b86dd26f096cb53bb77fb1a71723c0aa9b1"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 158,
+          "start": 81640,
+          "sha256": "d1dcd710d98e2c1939e1957cc2088b86dd26f096cb53bb77fb1a71723c0aa9b1"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 168,
+          "start": 88806,
+          "sha256": "6d4161899273a0cadceb4d2cb54c1c89a96b5580f3a63573374216f95716965d"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 169,
+          "start": 89353,
+          "sha256": "44729bc910688e6199cd43e78685b872c707e0d4468ed21917f71a1e44122cad"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 172,
+          "start": 90887,
+          "sha256": "48acb47facc35aa08eec985fbade25aee40c681226099ac8b3330ad477e30ac2"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:12+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0075",
+        "http": 200,
+        "sha256": "dfc0c1b965721836b4fbd3614e2d137a2f8b7b46e058205ef18fd2b17da614f0",
+        "file": "uksc-2024-0075.html"
+      },
+      "citation": "[2025] UKSC 43",
+      "case": "UKSC/2024/0075",
+      "handed": "2025-11-24",
+      "characters": 114294,
+      "blocks": 180,
+      "sha256": "4cb76f30733bf64ecceced55365030e295d589918faab7ec940e47c963657417",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departs from",
+          "block": 140,
+          "start": 83053,
+          "sha256": "0293208c2b0199cb728dfe7f03eed41059949d83e5799b9583ee2ca5291566ad"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 140,
+          "start": 83418,
+          "sha256": "0293208c2b0199cb728dfe7f03eed41059949d83e5799b9583ee2ca5291566ad"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:14+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0076",
+        "http": 200,
+        "sha256": "697d075758861c10a3860f932fc3371851c557909b1e7271fb415dcf00407bb8",
+        "file": "uksc-2024-0076.html"
+      },
+      "citation": "[2025] UKSC 43",
+      "case": "UKSC/2024/0076",
+      "handed": "2025-11-24",
+      "characters": 114294,
+      "blocks": 180,
+      "sha256": "4cb76f30733bf64ecceced55365030e295d589918faab7ec940e47c963657417",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departs from",
+          "block": 140,
+          "start": 83053,
+          "sha256": "0293208c2b0199cb728dfe7f03eed41059949d83e5799b9583ee2ca5291566ad"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 140,
+          "start": 83418,
+          "sha256": "0293208c2b0199cb728dfe7f03eed41059949d83e5799b9583ee2ca5291566ad"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:15+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0116",
+        "http": 200,
+        "sha256": "db268c69bddda36a6b6b5ffe806283c43c3d6df353c7043372d4af682ee34efc",
+        "file": "uksc-2024-0116.html"
+      },
+      "citation": "[2025] UKSC 44",
+      "case": "UKSC/2024/0116",
+      "handed": "2025-12-10",
+      "characters": 60141,
+      "blocks": 136,
+      "sha256": "f2ea8946f8ee5a63a0a0ac2432ee084511a0144d585782ef398e3ef17f8e2c6f",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 92,
+          "start": 30930,
+          "sha256": "ea160f617046b779398ce768dee10fa518ccdc7be2530e9de2fc18910406f640"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:17+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0002",
+        "http": 200,
+        "sha256": "d998bf874bb6a04b4ea2930416dd8a903225732bb882127418cf050cbf6437a7",
+        "file": "uksc-2025-0002.html"
+      },
+      "citation": "[2025] UKSC 45",
+      "case": "UKSC/2025/0002",
+      "handed": "2025-12-10",
+      "characters": 19167,
+      "blocks": 67,
+      "sha256": "4595a158f8ebbb5fbc2e53070e3cb57b2f4b27a24e05f43e26926dc83a690301",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:19+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0086",
+        "http": 200,
+        "sha256": "98f3dba947d501f1618b66ce030010aa3faa0b7a0052f468c6d7b9fe17441f5d",
+        "file": "uksc-2024-0086.html"
+      },
+      "citation": "[2025] UKSC 46",
+      "case": "UKSC/2024/0086",
+      "handed": "2025-12-17",
+      "characters": 113933,
+      "blocks": 228,
+      "sha256": "5cb4d41222b9dff06396a32bf6543cbb8641034da4ec62a8dcbac0f797019877",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 151,
+          "start": 69667,
+          "sha256": "ff6daf5d299d1b6eb1ba6cdb039f13d9210a2495b2736af8518e93ec9b7b54fc"
+        },
+        {
+          "family": "depart",
+          "expression": "departed in skf from",
+          "block": 176,
+          "start": 84478,
+          "sha256": "a080aaf79f8b3b4e373be263a072333276ec9cf30f8c4b00ac7226c5b345718c"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 183,
+          "start": 89563,
+          "sha256": "df89e28c6c6bae8591d7f627f4585b9b360307440f46750f3ffcf745a3ecbc40"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:20+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0083",
+        "http": 200,
+        "sha256": "11e4272ca3a5520c37e5179be66612b43ea7dff691e48c412adcea2f14674862",
+        "file": "uksc-2024-0083.html"
+      },
+      "citation": "[2025] UKSC 47",
+      "case": "UKSC/2024/0083",
+      "handed": "2025-12-17",
+      "characters": 121029,
+      "blocks": 254,
+      "sha256": "0cd085bbbc150746066f94bcce95bacae25b6fdfdbade67a14cbf8507b23a51a",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 134,
+          "start": 62282,
+          "sha256": "8d3dc4de3ca18634c73c6b5c8ee5d7d6e1a88f688e12cccb6eeb9f83e7f68b9b"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 137,
+          "start": 64485,
+          "sha256": "54a8f1866681081858cc573457cadd37ae18fdaa7fcaa9386147b9187f2d716c"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 146,
+          "start": 68271,
+          "sha256": "f1877b512a2db9e41f3f7eac52dc33637f3cbb0d17f6b494fb17c6e1f1e6ee75"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 149,
+          "start": 69441,
+          "sha256": "c07ea3764588ac72ff3cae0612e7d5170be70a4dd51404a03c1fe908245ae7d0"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 166,
+          "start": 76485,
+          "sha256": "93d3f10532bc9d7572482ffd4145965d80482205e179d65a594e7d633af260e9"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 176,
+          "start": 80311,
+          "sha256": "c3c4fe4ddf66d890514b578d2ece9e26a963ccb5f9ff0f2ccf9ed54bce567afe"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 177,
+          "start": 80652,
+          "sha256": "1909eb5abfea20386cc9490f731b527c2778e58e9fe0c3cd4bbdf912a7f5398a"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 200,
+          "start": 97873,
+          "sha256": "6a16c9d9a754c0aadec96f2cfc2eee76bcbb8c225d68e368301d48a54287009a"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:22+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0043",
+        "http": 200,
+        "sha256": "0de55e9dbd7bf6f6159662f7364ac0e6507c7f46c0dda40784df02a6c2645a7c",
+        "file": "uksc-2025-0043.html"
+      },
+      "citation": "[2025] UKSC 49",
+      "case": "UKSC/2025/0043",
+      "handed": "2025-12-18",
+      "characters": 79987,
+      "blocks": 155,
+      "sha256": "2d105d087b7abcc618a82102b4ff1c005f091f1500fc6892caff5ef00585dbc5",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:23+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0172",
+        "http": 200,
+        "sha256": "094fe3c7c40c22fc933a75e7fbb64cc03a3757b768e4fccc28e925c285dee639",
+        "file": "uksc-2023-0172.html"
+      },
+      "citation": "[2025] UKSC 48",
+      "case": "UKSC/2023/0172",
+      "handed": "2025-12-18",
+      "characters": 135598,
+      "blocks": 289,
+      "sha256": "e0219d3e1e07af9cb590fec385d266ea6011e88a1ef961214dc7863b56acc59b",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:25+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0173",
+        "http": 200,
+        "sha256": "7065677e87ac682b6e7911b4a791ac70f357f6b02ab035d00e257846d60beea3",
+        "file": "uksc-2023-0173.html"
+      },
+      "citation": "[2025] UKSC 48",
+      "case": "UKSC/2023/0173",
+      "handed": "2025-12-18",
+      "characters": 135598,
+      "blocks": 289,
+      "sha256": "e0219d3e1e07af9cb590fec385d266ea6011e88a1ef961214dc7863b56acc59b",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:27+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0174",
+        "http": 200,
+        "sha256": "b48061c0ddfc8b09575933b66e52bdc6136b60aaf6ecd79806cd924426ecd030",
+        "file": "uksc-2023-0174.html"
+      },
+      "citation": "[2025] UKSC 48",
+      "case": "UKSC/2023/0174",
+      "handed": "2025-12-18",
+      "characters": 135598,
+      "blocks": 289,
+      "sha256": "e0219d3e1e07af9cb590fec385d266ea6011e88a1ef961214dc7863b56acc59b",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:28+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0175",
+        "http": 200,
+        "sha256": "1e505a3fb8493fbb1f5e6faff87b3529e8191dd39f465e9c7823a52931fafda9",
+        "file": "uksc-2023-0175.html"
+      },
+      "citation": "[2025] UKSC 48",
+      "case": "UKSC/2023/0175",
+      "handed": "2025-12-18",
+      "characters": 135598,
+      "blocks": 289,
+      "sha256": "e0219d3e1e07af9cb590fec385d266ea6011e88a1ef961214dc7863b56acc59b",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:30+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0176",
+        "http": 200,
+        "sha256": "85a280092d0bc795480428dc14c71c804e992edb1ec499513eeaa68f448feb91",
+        "file": "uksc-2023-0176.html"
+      },
+      "citation": "[2025] UKSC 48",
+      "case": "UKSC/2023/0176",
+      "handed": "2025-12-18",
+      "characters": 135598,
+      "blocks": 289,
+      "sha256": "e0219d3e1e07af9cb590fec385d266ea6011e88a1ef961214dc7863b56acc59b",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:32+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0177",
+        "http": 200,
+        "sha256": "8a8ed50275a0f1a1ca9a9490d3ae736f31fad4fbc33bff44a97e1adb47cbe62e",
+        "file": "uksc-2023-0177.html"
+      },
+      "citation": "[2025] UKSC 48",
+      "case": "UKSC/2023/0177",
+      "handed": "2025-12-18",
+      "characters": 135598,
+      "blocks": 289,
+      "sha256": "e0219d3e1e07af9cb590fec385d266ea6011e88a1ef961214dc7863b56acc59b",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:33+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0130",
+        "http": 200,
+        "sha256": "36beb1b4c6faad85e0b9c3a1fbbf78ffdd499ccf072ad43ed62a46d121f38a71",
+        "file": "uksc-2024-0130.html"
+      },
+      "citation": "[2026] UKSC 1",
+      "case": "UKSC/2024/0130",
+      "handed": "2026-01-15",
+      "characters": 37030,
+      "blocks": 92,
+      "sha256": "4bff2a3b2090331e56108e44075ea19f3fd31f3d81880d16a8b9ed7c42536722",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 73,
+          "start": 22366,
+          "sha256": "cc994f41e9edb6aec0f503db3e32f96c03e2e4aee340195554f841c549eefa98"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:35+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0039",
+        "http": 200,
+        "sha256": "83da453f8c42a46eb182ea958e04d1a0963f9fe9da9f3d1db0b728d8ce8c5aab",
+        "file": "uksc-2024-0039.html"
+      },
+      "citation": "[2026] UKSC 2",
+      "case": "UKSC/2024/0039",
+      "handed": "2026-01-21",
+      "characters": 148403,
+      "blocks": 317,
+      "sha256": "74bb0e472e16ec4191633212fb1d36f6a73c05f1f30d8c916f3d9ded70e57d6f",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 175,
+          "start": 74150,
+          "sha256": "bdc87590e19e0d42e254f6c1e8f6d6184c3f0c8a42fdf7ab206bc6d16235ec0e"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 178,
+          "start": 76048,
+          "sha256": "37f7211b8754e124aba0d37d77ffb484489ffe369399a5eaf0ccbecb3d4dc4cf"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 178,
+          "start": 76210,
+          "sha256": "37f7211b8754e124aba0d37d77ffb484489ffe369399a5eaf0ccbecb3d4dc4cf"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapprove",
+          "block": 184,
+          "start": 81830,
+          "sha256": "2a34b5ef2dceabd5a610d3f8b561bad44601722513e957320d32e8923fc6e7dd"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 187,
+          "start": 85026,
+          "sha256": "4a9fdc28f8194c70c137e037e6e8765cc9de5ed3f36d814c2f425515c1ac8cc3"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:36+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0040",
+        "http": 200,
+        "sha256": "52ebd6dac1dee2f3c1f743b1f3277a1a788e0705ff01a912a4918f1187c0ff09",
+        "file": "uksc-2024-0040.html"
+      },
+      "citation": "[2026] UKSC 2",
+      "case": "UKSC/2024/0040",
+      "handed": "2026-01-21",
+      "characters": 148403,
+      "blocks": 317,
+      "sha256": "74bb0e472e16ec4191633212fb1d36f6a73c05f1f30d8c916f3d9ded70e57d6f",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 175,
+          "start": 74150,
+          "sha256": "bdc87590e19e0d42e254f6c1e8f6d6184c3f0c8a42fdf7ab206bc6d16235ec0e"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 178,
+          "start": 76048,
+          "sha256": "37f7211b8754e124aba0d37d77ffb484489ffe369399a5eaf0ccbecb3d4dc4cf"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 178,
+          "start": 76210,
+          "sha256": "37f7211b8754e124aba0d37d77ffb484489ffe369399a5eaf0ccbecb3d4dc4cf"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapprove",
+          "block": 184,
+          "start": 81830,
+          "sha256": "2a34b5ef2dceabd5a610d3f8b561bad44601722513e957320d32e8923fc6e7dd"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 187,
+          "start": 85026,
+          "sha256": "4a9fdc28f8194c70c137e037e6e8765cc9de5ed3f36d814c2f425515c1ac8cc3"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:38+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0043",
+        "http": 200,
+        "sha256": "a992c1dd69e3fb2849ec8b29ebf5cf02bcb4e7e4809818383d5f771b3b73652c",
+        "file": "uksc-2024-0043.html"
+      },
+      "citation": "[2026] UKSC 2",
+      "case": "UKSC/2024/0043",
+      "handed": "2026-01-21",
+      "characters": 148403,
+      "blocks": 317,
+      "sha256": "74bb0e472e16ec4191633212fb1d36f6a73c05f1f30d8c916f3d9ded70e57d6f",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 175,
+          "start": 74150,
+          "sha256": "bdc87590e19e0d42e254f6c1e8f6d6184c3f0c8a42fdf7ab206bc6d16235ec0e"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 178,
+          "start": 76048,
+          "sha256": "37f7211b8754e124aba0d37d77ffb484489ffe369399a5eaf0ccbecb3d4dc4cf"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 178,
+          "start": 76210,
+          "sha256": "37f7211b8754e124aba0d37d77ffb484489ffe369399a5eaf0ccbecb3d4dc4cf"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapprove",
+          "block": 184,
+          "start": 81830,
+          "sha256": "2a34b5ef2dceabd5a610d3f8b561bad44601722513e957320d32e8923fc6e7dd"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 187,
+          "start": 85026,
+          "sha256": "4a9fdc28f8194c70c137e037e6e8765cc9de5ed3f36d814c2f425515c1ac8cc3"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:40+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0131",
+        "http": 200,
+        "sha256": "eccd834f99f59c028bf3943f729807dd38baafe5d9cb47e4cec4186262e0f49e",
+        "file": "uksc-2024-0131.html"
+      },
+      "citation": "[2026] UKSC 3",
+      "case": "UKSC/2024/0131",
+      "handed": "2026-02-11",
+      "characters": 106314,
+      "blocks": 215,
+      "sha256": "ee7cd673a74e52c0d40e6553c993653698d71199573a4382b75377919007e7a9",
+      "matches": [
+        {
+          "family": "follow",
+          "expression": "should not be followed",
+          "block": 31,
+          "start": 11769,
+          "sha256": "4045b560bde35dad83fe2054126481398686530cba08f3ed19b155de032c0019"
+        },
+        {
+          "family": "follow",
+          "expression": "should not be followed",
+          "block": 34,
+          "start": 14066,
+          "sha256": "ef84eb58a04411c210dbb1b54636c3e0927ef5a06d48d1171efc36c186e11225"
+        },
+        {
+          "family": "follow",
+          "expression": "should not be followed",
+          "block": 35,
+          "start": 15123,
+          "sha256": "2415523ceb6b9e8063e640dd43f8b53007aa1b2337287c6a68a4039391e23d1b"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 110,
+          "start": 40789,
+          "sha256": "818805937926847096827091a819e0e3f00c2ca9667f3b91e9efd1166828d66a"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 110,
+          "start": 40937,
+          "sha256": "818805937926847096827091a819e0e3f00c2ca9667f3b91e9efd1166828d66a"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 118,
+          "start": 46527,
+          "sha256": "c2dd16787aef9491991d58577f3216f19b0a21e03519a245de67147988355c39"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 197,
+          "start": 98055,
+          "sha256": "e239d0e075872eb5149b38e1b222f8d4ff65dcc027ac3c8f82283dabc9bec00a"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:41+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0004",
+        "http": 200,
+        "sha256": "f5ec5a142b7a2844a47c52d254ed4933dfc893cc1abcfbe513a414e3ce13142e",
+        "file": "uksc-2025-0004.html"
+      },
+      "citation": "[2026] UKSC 4",
+      "case": "UKSC/2025/0004",
+      "handed": "2026-02-11",
+      "characters": 32417,
+      "blocks": 115,
+      "sha256": "8aa856f13fbf241f7629d59560b076d2830c9d981a515c9b4b5209ceae48ad2f",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:43+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0111",
+        "http": 200,
+        "sha256": "044a47593f7f4ea0adb385def0d46aefa040f29da6e1125213e5bc2b25f0d116",
+        "file": "uksc-2023-0111.html"
+      },
+      "citation": "[2026] UKSC 5",
+      "case": "UKSC/2023/0111",
+      "handed": "2026-02-18",
+      "characters": 151556,
+      "blocks": 304,
+      "sha256": "4dc8cda6f7dc159f7a3e9799aad236faddbe4c2503a0e657af1efaaf2dc92867",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 34,
+          "start": 11257,
+          "sha256": "8c2582806607e92101752859da6ac71e106e3c4e75050aef98f23d66e1821c8f"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 103,
+          "start": 47807,
+          "sha256": "5bd8e1d66c8e64f583636611c84fc92de1483e2f3fb5fa217e7c28280bec5dd6"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 106,
+          "start": 48090,
+          "sha256": "58d8caed53c31a731a294962cdae7ee56782e388ded477a6e87e54332f12898e"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 107,
+          "start": 49133,
+          "sha256": "6a25cb78fd195380ca0223810424e482158c71afaede42881e8fb81e2f7885b5"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 109,
+          "start": 50456,
+          "sha256": "68276a8e81b0923b9a3f4cc73c27dc5c36ddf9a5f26460fafc1921af98344f99"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 110,
+          "start": 50606,
+          "sha256": "ddd79afb8fe69810324d363101fc46021224e1f23f7e026bf677e741187fe9ad"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 130,
+          "start": 58676,
+          "sha256": "ecbe61f6c4649f9ae8c366ba918f95d51c6e7de84ca07a646963cb7d81db195e"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 172,
+          "start": 75131,
+          "sha256": "79cebc926bcb6aab6e5e601136f2f086f3e1a9fdceb5777d38764a121a79ece6"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 186,
+          "start": 81877,
+          "sha256": "0531fb8abf627b7a85bd89c0f78bb50c7d6a16a39d997a29510609102ba32dbe"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 208,
+          "start": 91034,
+          "sha256": "ac9771651e2866d90bb46ee819679348169ad76c851b556448d34114ce20fce9"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 211,
+          "start": 92629,
+          "sha256": "73b44bea102ede9f1d39cea57e94f86ffd575693694e4fadc3f5e27984946af8"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 212,
+          "start": 93054,
+          "sha256": "43190de5eb369240e53cc925e7d134471647f34c2c167f6d48c88288e846ef88"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 212,
+          "start": 93108,
+          "sha256": "43190de5eb369240e53cc925e7d134471647f34c2c167f6d48c88288e846ef88"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 219,
+          "start": 96912,
+          "sha256": "da66b1c9a89ae775511a6463ed8b61999f614abea2bcb11e46b24d9c9bdd8c68"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 221,
+          "start": 98104,
+          "sha256": "9947f69598379791f07c3a22b9a235437b00efef840ee89dbcc15638545959af"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 221,
+          "start": 98269,
+          "sha256": "9947f69598379791f07c3a22b9a235437b00efef840ee89dbcc15638545959af"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 234,
+          "start": 103697,
+          "sha256": "7e8385d72596bd11b46d9d3b9a9917889856f3f13eb8eb8f3bcea28ac666f5eb"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 261,
+          "start": 121959,
+          "sha256": "e0bbf58243eb4aaa4cb40388e2dff2da2b5c7cdc056ff85fd9e837a0b264db62"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 266,
+          "start": 125161,
+          "sha256": "893b2fc234cc69a9c25fc330e80d1a140711419ec54917ac36e60848e72ef640"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:44+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0047",
+        "http": 200,
+        "sha256": "0dd33503a7d6f6a722498d955b0b8de54185bb9114492f9bca0bfd2a3bfbf8b5",
+        "file": "uksc-2024-0047.html"
+      },
+      "citation": "[2026] UKSC 6",
+      "case": "UKSC/2024/0047",
+      "handed": "2026-02-25",
+      "characters": 191611,
+      "blocks": 389,
+      "sha256": "04bcc2e6677375997a1e21ee1ea67bdaf08fd2668b37b19107b5495f080e49c5",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 189,
+          "start": 94273,
+          "sha256": "f308f066269673ec38bf7fd012c353a32473ae0455033f798adca192ba95a745"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapproved",
+          "block": 220,
+          "start": 109763,
+          "sha256": "142a22d25e0ceead5acbdd1350b6b64d0ba0c42317e6fd65bfab04e73beae07b"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 234,
+          "start": 120092,
+          "sha256": "c6842038852c6c18517fd639426e3e204902ca2a614ec3a6e7744768d570c0aa"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 359,
+          "start": 176247,
+          "sha256": "d6686d7d5db19ee6db6bf359632bf74bfd01a6266cc06b4e862d47758adf736d"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 365,
+          "start": 178758,
+          "sha256": "69d4052c80145a3a870e97f71477a1bdd56f676491264cab5955d111a77ad0a6"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:46+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0135",
+        "http": 200,
+        "sha256": "70e63914407cb69d22cb684e49c5e9a974b985918cf038dd76ada129fbf8e39c",
+        "file": "uksc-2024-0135.html"
+      },
+      "citation": "[2026] UKSC 7",
+      "case": "UKSC/2024/0135",
+      "handed": "2026-02-25",
+      "characters": 24436,
+      "blocks": 65,
+      "sha256": "21df5b22b6dedb9707ed306af146ea42fd62fde3fb86d95a373cc2c73d97dd7c",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:48+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0059",
+        "http": 200,
+        "sha256": "37459dd77492d26e50fbcd91efe4db18bdfe26315c8a4f5f393466e4c75794b5",
+        "file": "uksc-2025-0059.html"
+      },
+      "citation": "[2026] UKSC 8",
+      "case": "UKSC/2025/0059",
+      "handed": "2026-02-26",
+      "characters": 114449,
+      "blocks": 254,
+      "sha256": "9e059c86fd2bba3e79b1dd5eb6269ba72b523a4cda0f0bd039744a773c70c28b",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 220,
+          "start": 89263,
+          "sha256": "8d2dde32f0630983b66005c33bdc7134407b3e63a62a0c98c6203b973037294c"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:49+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0079",
+        "http": 200,
+        "sha256": "c0f6d870a011fc1082e2abb6db2944e6b20865bc31b70f1218669ff876030352",
+        "file": "uksc-2025-0079.html"
+      },
+      "citation": "[2026] UKSC 8",
+      "case": "UKSC/2025/0079",
+      "handed": "2026-02-26",
+      "characters": 114449,
+      "blocks": 254,
+      "sha256": "9e059c86fd2bba3e79b1dd5eb6269ba72b523a4cda0f0bd039744a773c70c28b",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 220,
+          "start": 89263,
+          "sha256": "8d2dde32f0630983b66005c33bdc7134407b3e63a62a0c98c6203b973037294c"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:51+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0155",
+        "http": 200,
+        "sha256": "d311dabbdb68f8d99ea88ccf108fa780d0b2f945eac7783631585eb73d5fda16",
+        "file": "uksc-2024-0155.html"
+      },
+      "citation": "[2026] UKSC 9",
+      "case": "UKSC/2024/0155",
+      "handed": "2026-03-04",
+      "characters": 118400,
+      "blocks": 271,
+      "sha256": "07fa0145f273b85a573101962fb11a850352ce87b50e099072e5ce2df0072e4f",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:53+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0156",
+        "http": 200,
+        "sha256": "50107332bb13fccdd51dd8aefdd2a1fb18189ef25621951d9ca717e61fcb14ef",
+        "file": "uksc-2024-0156.html"
+      },
+      "citation": "[2026] UKSC 9",
+      "case": "UKSC/2024/0156",
+      "handed": "2026-03-04",
+      "characters": 118400,
+      "blocks": 271,
+      "sha256": "07fa0145f273b85a573101962fb11a850352ce87b50e099072e5ce2df0072e4f",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:54+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0102",
+        "http": 200,
+        "sha256": "88140bd94fde5da2b7f0fc653c9dd0474066c0174403535ec4643723bba1ae59",
+        "file": "uksc-2024-0102.html"
+      },
+      "citation": "[2026] UKSC 10",
+      "case": "UKSC/2024/0102",
+      "handed": "2026-03-25",
+      "characters": 61528,
+      "blocks": 172,
+      "sha256": "1f2d51e4d3093f485cbad946a6b3f374c80a72ed7cb9a02b0c78d67d77a4b2d1",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:56+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0103",
+        "http": 200,
+        "sha256": "be893b5072926873b43ec8fe58cd5418fa162fab27b029f2007f0706a252b0fb",
+        "file": "uksc-2024-0103.html"
+      },
+      "citation": "[2026] UKSC 10",
+      "case": "UKSC/2024/0103",
+      "handed": "2026-03-25",
+      "characters": 61528,
+      "blocks": 172,
+      "sha256": "1f2d51e4d3093f485cbad946a6b3f374c80a72ed7cb9a02b0c78d67d77a4b2d1",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:58+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0114",
+        "http": 200,
+        "sha256": "ae2d87fbc25646636e3c8c7baeecca7328e4e4f7aa27c190ad001fc9aac92c15",
+        "file": "uksc-2024-0114.html"
+      },
+      "citation": "[2026] UKSC 11",
+      "case": "UKSC/2024/0114",
+      "handed": "2026-04-01",
+      "characters": 57264,
+      "blocks": 132,
+      "sha256": "b24611798ef74e78f5b350f8ff0e7d9843170eb6db401f4da09eab9f28acaa86",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:04:59+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0069",
+        "http": 200,
+        "sha256": "d722cc9e6dbaf5aa4759eaa8e1ecaae9772752adb214470d98abb531f97f47fe",
+        "file": "uksc-2025-0069.html"
+      },
+      "citation": "[2026] UKSC 12",
+      "case": "UKSC/2025/0069",
+      "handed": "2026-04-15",
+      "characters": 83551,
+      "blocks": 141,
+      "sha256": "8ada6c0658052ce07f6831d1ad152c0553212961798551afc520578d802c7aeb",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:01+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0039",
+        "http": 200,
+        "sha256": "7b494f9f113459de8aa0002ad52c898b38fd871bd4c9a0248b3b52fc28091338",
+        "file": "uksc-2025-0039.html"
+      },
+      "citation": "[2026] UKSC 13",
+      "case": "UKSC/2025/0039",
+      "handed": "2026-04-22",
+      "characters": 117133,
+      "blocks": 227,
+      "sha256": "7c58c5e5a5a750b308e11e7a49fed99ad85c7c99eff01653581f3a31a958158a",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:02+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0067",
+        "http": 200,
+        "sha256": "460038682b34cf88b79bfca63e8ac726a443889706796493aa3aa9c7b5cff9e4",
+        "file": "uksc-2025-0067.html"
+      },
+      "citation": "[2026] UKSC 14",
+      "case": "UKSC/2025/0067",
+      "handed": "2026-04-22",
+      "characters": 118576,
+      "blocks": 271,
+      "sha256": "3c209f40aa153e09011dc5a65c2e410976c57ee2dc1795ee6dc7fae810becf04",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:04+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0068",
+        "http": 200,
+        "sha256": "a8c552e30dd719a8a992eea679b2eecd1810bfb1a89a1dee2a016aeeed2b06ad",
+        "file": "uksc-2025-0068.html"
+      },
+      "citation": "[2026] UKSC 14",
+      "case": "UKSC/2025/0068",
+      "handed": "2026-04-22",
+      "characters": 118576,
+      "blocks": 271,
+      "sha256": "3c209f40aa153e09011dc5a65c2e410976c57ee2dc1795ee6dc7fae810becf04",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:05+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0013",
+        "http": 200,
+        "sha256": "75804adb42cf3a038948a45084226667452f4adb4a9b74425afc024b18f2bb35",
+        "file": "uksc-2025-0013.html"
+      },
+      "citation": "[2026] UKSC 15",
+      "case": "UKSC/2025/0013",
+      "handed": "2026-05-07",
+      "characters": 208920,
+      "blocks": 422,
+      "sha256": "b987330d16b26eaafde7b564786f4d927b09ad4dec901b63b565510b2e7e30ad",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 108,
+          "start": 53735,
+          "sha256": "84786fdde600ab62302ef2ef1452d352c0bfd9364127240543314307317c960f"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 118,
+          "start": 58413,
+          "sha256": "4845a1393d6f5250e7af1e83f16ede43cd9a22ec237465275ee383e900d8e581"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 152,
+          "start": 78125,
+          "sha256": "aea14680926675c1e520e340cb5a931ba37045ba4e5a687c317415f178763e8f"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 268,
+          "start": 121577,
+          "sha256": "58e0f65d3dbe096777a65ac87479dc8656aff9486830621280360cf2fa0bd9f6"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:07+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0042",
+        "http": 200,
+        "sha256": "fa81f3b1d5951fc555b8a70d3c69743e35a237b0d4e1929bd4aa0a7a27325bd7",
+        "file": "uksc-2025-0042.html"
+      },
+      "citation": "[2026] UKSC 16",
+      "case": "UKSC/2025/0042",
+      "handed": "2026-06-02",
+      "characters": 239190,
+      "blocks": 427,
+      "sha256": "239a1312213119ae9f7f442223d3ff6b96dbc9c1d092f47f308cf27dcd10970d",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 37,
+          "start": 23413,
+          "sha256": "7dabeaa6b0dd25cb9385b2c13cb6b3dace0010ab01b62f6b4436a8ef8ffdd76b"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 43,
+          "start": 28378,
+          "sha256": "f63134a8cdd28696da45623635bcecff775ea758bc0dca61f212bf5d29340e9c"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 45,
+          "start": 29981,
+          "sha256": "0763d5ef1e4c800a503e0f1df9d0aca920d75eb166d4bbaf84087b15d951d43e"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 51,
+          "start": 37884,
+          "sha256": "6aa52742fd502c5f8d0bfba6eb100140278267134c1d4b70386d5136b285f264"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 51,
+          "start": 38103,
+          "sha256": "6aa52742fd502c5f8d0bfba6eb100140278267134c1d4b70386d5136b285f264"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 60,
+          "start": 44104,
+          "sha256": "bba9eb19a976558fe05a45649580ead3bb980b0d7bc1d60f1d95fd2539af878f"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 62,
+          "start": 45367,
+          "sha256": "194a9e7a3c553fe71c59cb4e747b3be8ba9f5f2aa3c81ba70232bcfe7cb19220"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 63,
+          "start": 45936,
+          "sha256": "83841adfa624a0c78a03794b88c77419b9ac42ae134ad095ffc9f3ebe0961fdb"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 69,
+          "start": 51289,
+          "sha256": "6e55424b0c8bdeb634433460a6cfbb317b2f2e897d752bee08dcf418189a90a8"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 70,
+          "start": 51828,
+          "sha256": "486ee95769414784b07359a35930610de75455bccf15e3ef209906b4144d7e2b"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 79,
+          "start": 57512,
+          "sha256": "b62d90caad186d832356535a1049704b139ab946a55dfe9ecac8abe39b7d7116"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 80,
+          "start": 57853,
+          "sha256": "13176ae0d2fbe62e2ef50931a114b2bf7510678f431651c9a431f8044a3f3e8f"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 111,
+          "start": 77553,
+          "sha256": "d6f69aa69678cbd59463405369642917d2129e542816bffd600b70de0fb3254f"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 248,
+          "start": 188770,
+          "sha256": "5a0baea81d93336a3f753739c75f408745a537a2c728fb7f0e27ae0cf7977995"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 253,
+          "start": 195460,
+          "sha256": "69aacb13c3e2fcaf07a61e5c28f8f44604aef076bd41fd58cb7b9ad33ef404f5"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 257,
+          "start": 199621,
+          "sha256": "644baa329d247bc34e4acdb68073518ac580ee47234fed271b19834e22e5c765"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 278,
+          "start": 216123,
+          "sha256": "68e0f0e78553dc5b063af6344381fd484d2c5548b263ddab27263e3ccb02c827"
+        },
+        {
+          "family": "follow",
+          "expression": "should not be followed",
+          "block": 279,
+          "start": 217317,
+          "sha256": "f6bb505f509ac1a9b3253c5e1d3aaff9a917182888e9b3fcb1c48b74c5a14d91"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 281,
+          "start": 217746,
+          "sha256": "77fddc3bed38c17fd18c24011a4b0f06f93a1ad6083862363eac0019765da6a5"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:09+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0122",
+        "http": 200,
+        "sha256": "511c8b7e0216128bac307416fccc5240ccf8092c5a6f7bdd32b79eae8182a67d",
+        "file": "uksc-2024-0122.html"
+      },
+      "citation": "[2026] UKSC 17",
+      "case": "UKSC/2024/0122",
+      "handed": "2026-06-17",
+      "characters": 107388,
+      "blocks": 224,
+      "sha256": "c3aa5b25cc8662335bb7d3f6d86d8b5f2878bfb14c93831a305e6cb076c379a1",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 121,
+          "start": 49002,
+          "sha256": "d3c44b88495cbacb739cccd9c9f816e6c4493b0bdc5fea905fbd9d96b920cf73"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapproving",
+          "block": 131,
+          "start": 50739,
+          "sha256": "ebacad4d5ab1bc3a9ad5e3b34538d33edae1dfe86800ab68ae13a9dc49107292"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:10+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0123",
+        "http": 200,
+        "sha256": "0b6ae4a5f44913153c5f4859a9a86697fedec349f8b9520d8b0409234cd89615",
+        "file": "uksc-2024-0123.html"
+      },
+      "citation": "[2026] UKSC 17",
+      "case": "UKSC/2024/0123",
+      "handed": "2026-06-17",
+      "characters": 107388,
+      "blocks": 224,
+      "sha256": "c3aa5b25cc8662335bb7d3f6d86d8b5f2878bfb14c93831a305e6cb076c379a1",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 121,
+          "start": 49002,
+          "sha256": "d3c44b88495cbacb739cccd9c9f816e6c4493b0bdc5fea905fbd9d96b920cf73"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapproving",
+          "block": 131,
+          "start": 50739,
+          "sha256": "ebacad4d5ab1bc3a9ad5e3b34538d33edae1dfe86800ab68ae13a9dc49107292"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:12+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0028",
+        "http": 200,
+        "sha256": "6e6b78841fbaa068778cd7281b097b5726ae3f6ff9342fc046dc9bacb530129d",
+        "file": "uksc-2025-0028.html"
+      },
+      "citation": "[2026] UKSC 18",
+      "case": "UKSC/2025/0028",
+      "handed": "2026-07-01",
+      "characters": 104947,
+      "blocks": 253,
+      "sha256": "50a6ecab458f584c273ed8d9525257491960cf0dcc2be7e293d2a8f7473f5cb7",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 124,
+          "start": 35387,
+          "sha256": "266809d05d2e9907dabc102e9d19cbeece03e09d55eb328e12b61b7f46b446ff"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:13+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0090",
+        "http": 200,
+        "sha256": "ea34c221f515958a3f6e596d1fdbdc191c66fb9b6b809a390b8daf8df1af6915",
+        "file": "uksc-2025-0090.html"
+      },
+      "citation": "[2026] UKSC 19",
+      "case": "UKSC/2025/0090",
+      "handed": "2026-07-01",
+      "characters": 60035,
+      "blocks": 100,
+      "sha256": "063626f602b3d404e61fbb13638fe7bcd2283ee8bd9d1fea8606bf6eeeb3fe43",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 38,
+          "start": 13597,
+          "sha256": "54d61724a0d19d7abd55406e9fc6556e435de4619d84813d6d8f117846429732"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 65,
+          "start": 35804,
+          "sha256": "f2e227b2ed690ec74c3cc4aa0d86f14cb82717297aade96ea78ec62e4298b934"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:15+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0149",
+        "http": 200,
+        "sha256": "b2133ea909aef7219f1763788dd0246e2e0b7afbed265c60f7af705c8ae7762c",
+        "file": "uksc-2025-0149.html"
+      },
+      "citation": "[2026] UKSC 21",
+      "case": "UKSC/2025/0149",
+      "handed": "2026-07-14",
+      "characters": 49588,
+      "blocks": 116,
+      "sha256": "b133b45bf6ef78813ab523e395b10dcc147f262f95a53d6a9be998addd1df0e7",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 54,
+          "start": 15297,
+          "sha256": "6dab63fee33a8eeef516f399506f1ad314dbea58f69548537e9c2f9e81202ea1"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:16+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0165",
+        "http": 200,
+        "sha256": "0c60189b1eb022a0fddf43dba383169f6ac805ea8cefc00272682eb14fe31151",
+        "file": "uksc-2025-0165.html"
+      },
+      "citation": "[2026] UKSC 20",
+      "case": "UKSC/2025/0165",
+      "handed": "2026-07-14",
+      "characters": 100420,
+      "blocks": 216,
+      "sha256": "34eb3a7705f57671ef81addbf01f96f950d0f80df05e7a486febfb6b6152ce3d",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:18+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0050",
+        "http": 200,
+        "sha256": "6985cbf70afe8615446fc819cf0b1223f4667c093680561e4abdbfe2d2a72ec2",
+        "file": "uksc-2025-0050.html"
+      },
+      "citation": "[2026] UKSC 22",
+      "case": "UKSC/2025/0050",
+      "handed": "2026-07-22",
+      "characters": 98054,
+      "blocks": 252,
+      "sha256": "9ef0bbf2603065d0305e1622d045983eb5e323d810746466b9ed7bb88a56bdb3",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:20+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0178",
+        "http": 200,
+        "sha256": "a834e48d4dffac2e11701c23ccdb3821cdf95b4f75109c366e7042f260c824ba",
+        "file": "uksc-2025-0178.html"
+      },
+      "citation": "[2026] UKSC 23",
+      "case": "UKSC/2025/0178",
+      "handed": "2026-07-22",
+      "characters": 75995,
+      "blocks": 202,
+      "sha256": "f9bb38f0921301d48fe2608e61d82257811a5b893c3d679267574c10ef79ee0d",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 69,
+          "start": 20975,
+          "sha256": "85800df1fc218fb096f652201a3393ee457ae8543dd4404deb96b063f3a1693e"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 134,
+          "start": 42462,
+          "sha256": "af0b6ea2a9b84f1d06e0ca34acb5bf115d962b923ec0f2bdc6c3c8565260c1af"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 134,
+          "start": 43108,
+          "sha256": "af0b6ea2a9b84f1d06e0ca34acb5bf115d962b923ec0f2bdc6c3c8565260c1af"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 192,
+          "start": 72776,
+          "sha256": "c95870d4700c0bc0fe601383502a932cdff1990c5ff93ae461b427e26544a322"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:21+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0024",
+        "http": 200,
+        "sha256": "ad252f5773760b0a3fcb91bdbf19bc0f29c83ce7fc3414220f184cca67524f0d",
+        "file": "uksc-2025-0024.html"
+      },
+      "citation": "[2026] UKSC 26",
+      "case": "UKSC/2025/0024",
+      "handed": "2026-07-27",
+      "characters": 43841,
+      "blocks": 100,
+      "sha256": "c61290f0c36d73fa28d474a6a51d2b81270a9ddb25f77c81d1c21a585edebf66",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:23+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0094",
+        "http": 200,
+        "sha256": "dcf0222fe52086be001f04aa2611ad627af7f748e36b7830d1e56e0f9088b782",
+        "file": "uksc-2025-0094.html"
+      },
+      "citation": "[2026] UKSC 29",
+      "case": "UKSC/2025/0094",
+      "handed": "2026-07-27",
+      "characters": 55873,
+      "blocks": 182,
+      "sha256": "dcb5fde767d6a137353a0cf19b07b38efbafcda6a73979f467540706156bb1aa",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:24+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0070",
+        "http": 200,
+        "sha256": "351dd5ead8bce79b4466e4899ce8be63e90fedb6668027e9be8246a01dd7380c",
+        "file": "uksc-2025-0070.html"
+      },
+      "citation": "[2026] UKSC 28",
+      "case": "UKSC/2025/0070",
+      "handed": "2026-07-27",
+      "characters": 70911,
+      "blocks": 181,
+      "sha256": "f90e2ca0a1a570932c00e2f8f121d3e2a4f4825f8212b97bd35a443832d82cbb",
+      "matches": [
+        {
+          "family": "disapprove",
+          "expression": "disapproved",
+          "block": 130,
+          "start": 40526,
+          "sha256": "f595cdb37977341a62a4e8722fa7212ab492a5d15319c2f288e947c17b5a1f65"
+        },
+        {
+          "family": "disapprove",
+          "expression": "disapproving",
+          "block": 135,
+          "start": 44997,
+          "sha256": "7770ae7ae228456aad3277b27fd8ce9a8e9f2fc311558e3c458c1689bdea6cba"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 139,
+          "start": 47646,
+          "sha256": "3293a850973e26a390ff66f1e24cd1a26f30103fc7cc19c89ee863648b203ce9"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:26+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2024-0152",
+        "http": 200,
+        "sha256": "b2ff2646701df0c73148cffaefdc0eb36cbe4535f7e1f6dd596c3526e356ccbb",
+        "file": "uksc-2024-0152.html"
+      },
+      "citation": "[2026] UKSC 25",
+      "case": "UKSC/2024/0152",
+      "handed": "2026-07-27",
+      "characters": 291269,
+      "blocks": 643,
+      "sha256": "49301124175da0a9f68d2ce83ba3d947e9abf787b037ca52d7e5cb386a37ccd7",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 84,
+          "start": 19707,
+          "sha256": "f94557327ed3b512639564f8c2d3a32c3dd3012cc3c87f54554e443722eeccd6"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 145,
+          "start": 47350,
+          "sha256": "51ecf58718d94447d37b578ac24220cf4e34ca07a4de98f8b945350fa9a1dc6a"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 172,
+          "start": 61557,
+          "sha256": "5e6d054bdabdfa11ae93be07829ad6be07bda1dee8c00b5591e0394ab8114260"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 173,
+          "start": 62573,
+          "sha256": "e86a407da11266a5d91116cb6d28b50bf66ddf4b83d7a4e69029bbd82f670645"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 377,
+          "start": 161283,
+          "sha256": "38aa8d4c1f4972bf33e6d0339c4479f5f3e337ace8d79a04e3a75aa04318fc75"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 380,
+          "start": 162763,
+          "sha256": "5832de4994ead7122b2095a84df47b5f0f2323103f12d7f456810c1b25c75e40"
+        },
+        {
+          "family": "depart",
+          "expression": "departing from",
+          "block": 440,
+          "start": 197887,
+          "sha256": "2df1064ba178f2d232b21bc5a0f9287621de168017ce8a16b91e709ea700d0ad"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 441,
+          "start": 198088,
+          "sha256": "65d5bd83e9cec8390c3bb4937e806fd77ec7c9d2603362cd1ec771f0dec05f5a"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 641,
+          "start": 290942,
+          "sha256": "30c94ee51193ff42cf68c3f6a4235961176e5e6d1d8e14694656523d8ff37c48"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:28+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0005",
+        "http": 200,
+        "sha256": "227e588abde423e256b6fb4868c2c2e1f9b815fcac0fd1decd3fb9516e4bf7e6",
+        "file": "uksc-2025-0005.html"
+      },
+      "citation": "[2026] UKSC 24",
+      "case": "UKSC/2025/0005",
+      "handed": "2026-07-27",
+      "characters": 179744,
+      "blocks": 518,
+      "sha256": "5b10716b975982638288aa823149d170116a7784614a6b453b0307ca8f1b14fb",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 80,
+          "start": 37304,
+          "sha256": "56a8e84fe5099852cf33b3408531d0b571ef1656b9c2c0b3f20d3c1fca69ef1c"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 162,
+          "start": 74516,
+          "sha256": "c0543b8720fb743c6193f3d6e773b30be0b9247ef78c56cc95009efbe3bf695e"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 163,
+          "start": 76140,
+          "sha256": "2efd8b3e1b98f2d2c8d13636c74f1b8767fc74257980adcfb92884be2393fd7c"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 178,
+          "start": 84800,
+          "sha256": "eea1ea0840666762352224e059e14fe4fe31eb244cf5f50228f9666b32742b32"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 199,
+          "start": 100771,
+          "sha256": "9e3f418970aca110906595aa508a688f33a03aa217a31c52ca4f2a438b3df64c"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 224,
+          "start": 116900,
+          "sha256": "b9803b7e6da16388f5937abba494d944d6b0b6fb828c07a8f8999d9b0a34a11a"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 278,
+          "start": 133210,
+          "sha256": "6d6f70d432031e1c1f4b180ed041376ccbd928d2c68e5fd8519b40b54cab69d2"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruling",
+          "block": 323,
+          "start": 149998,
+          "sha256": "65c19024687a9f0c9cca3a597872f17bbe200eb414f9f90a4c9416d92bb4ebbc"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 326,
+          "start": 152781,
+          "sha256": "79714908fae30f06cb3c93cb25101f6b24c5783c538d0588740a8068e86a16cf"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 330,
+          "start": 156234,
+          "sha256": "a0ad98fd88f14eb8b803b2e93d4d055647c8d723c738a2ff3e176d84b447a5db"
+        },
+        {
+          "family": "depart",
+          "expression": "departed from",
+          "block": 330,
+          "start": 156247,
+          "sha256": "a0ad98fd88f14eb8b803b2e93d4d055647c8d723c738a2ff3e176d84b447a5db"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 356,
+          "start": 170207,
+          "sha256": "403b722a4e51e08f0581f84a099f6770c08228c1fe08b5dc6741defc4a5125c5"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:29+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0058",
+        "http": 200,
+        "sha256": "afcde1435797e74df25de4cac8e3768d50081233c760e67944adacad41d43b12",
+        "file": "uksc-2025-0058.html"
+      },
+      "citation": "[2026] UKSC 27",
+      "case": "UKSC/2025/0058",
+      "handed": "2026-07-27",
+      "characters": 144454,
+      "blocks": 352,
+      "sha256": "e0c65d6e911e89f9238df2e6237acdb956ee9160824482dc4e627170804e5279",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:31+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0058-a",
+        "http": 200,
+        "sha256": "b58efaa5d9fa6d4c77810a3deb3ae625797df3163873826c8823fd9aa6b1b91c",
+        "file": "uksc-2025-0058-a.html"
+      },
+      "citation": "[2026] UKSC 27",
+      "case": "UKSC/2025/0058/A",
+      "handed": "2026-07-27",
+      "characters": 144454,
+      "blocks": 352,
+      "sha256": "e0c65d6e911e89f9238df2e6237acdb956ee9160824482dc4e627170804e5279",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:32+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0122",
+        "http": 200,
+        "sha256": "ead0001e4bbeed7552a48b978e271a3328f6c85d44e655af2d0616242241ac4b",
+        "file": "uksc-2025-0122.html"
+      },
+      "citation": "[2026] UKSC 30",
+      "case": "UKSC/2025/0122",
+      "handed": "2026-08-12",
+      "characters": 77090,
+      "blocks": 138,
+      "sha256": "794b08dfdb75738e252a4132d70807b407921e55313e00ab5182ab5156504a1b",
+      "matches": [
+        {
+          "family": "disapprove",
+          "expression": "disapproved",
+          "block": 8,
+          "start": 4526,
+          "sha256": "b352d956b9c446e12a265648b27ff6dd5ffd7d32b3afa8c48be017cb20f69521"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 125,
+          "start": 67604,
+          "sha256": "94cf4487b687aa808033b20f16305d6bf5a162e6e746c1d378911aa7f79d988c"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:34+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0170",
+        "http": 200,
+        "sha256": "f02ad3962029a9e0479b568651596b7f9d463f6b8cf02c1491ee8eff3f3fc811",
+        "file": "uksc-2025-0170.html"
+      },
+      "citation": "[2026] UKSC 31",
+      "case": "UKSC/2025/0170",
+      "handed": "2026-08-27",
+      "characters": 69030,
+      "blocks": 124,
+      "sha256": "278d34485274559a712a27fe883c8abb474ba914bcfcd6ab9687eef2885245b6",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:36+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2026-0074",
+        "http": 200,
+        "sha256": "882d88864b9955cafd4c8c65a5165c600b95f9b42c7d264c4e1b175e27b32561",
+        "file": "uksc-2026-0074.html"
+      },
+      "citation": "[2026] UKSC 32",
+      "case": "UKSC/2026/0074",
+      "handed": "2026-09-09",
+      "characters": 88207,
+      "blocks": 210,
+      "sha256": "cb00a20e4a00621b6ad757df72be56568833199145f6147147d380fc924821e8",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart further from",
+          "block": 206,
+          "start": 86294,
+          "sha256": "4ef68123504567622665bbc9a3d8a62394e4eb8b6e558ce586f3750a7f51e9da"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:37+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2026-0080",
+        "http": 200,
+        "sha256": "d0ff65f927dd9216820f63cc1c7c6a8c4a80bc7bfef7da3f67998fe1992eff1c",
+        "file": "uksc-2026-0080.html"
+      },
+      "citation": "[2026] UKSC 32",
+      "case": "UKSC/2026/0080",
+      "handed": "2026-09-09",
+      "characters": 88208,
+      "blocks": 210,
+      "sha256": "0eef0c72ec694fbb4dc191444ce4118060f136be6d0132fe00b58fe1feecc617",
+      "matches": [
+        {
+          "family": "depart",
+          "expression": "depart further from",
+          "block": 206,
+          "start": 86295,
+          "sha256": "4ef68123504567622665bbc9a3d8a62394e4eb8b6e558ce586f3750a7f51e9da"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:39+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0081",
+        "http": 200,
+        "sha256": "2fea024070d837860639ee0a699a27d84ff488fdfe34a50d7c3a6e4810bdc8e6",
+        "file": "uksc-2025-0081.html"
+      },
+      "citation": "[2026] UKSC 33",
+      "case": "UKSC/2025/0081",
+      "handed": "2026-09-17",
+      "characters": 41552,
+      "blocks": 76,
+      "sha256": "f9ad6a28fcace584cc29418dfc9ac1205c3dc01850eb473e2b78d273fa8fe19e",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:40+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0138",
+        "http": 200,
+        "sha256": "d4813c6ee1aaa058c39a9b8c9d6db82d26555b879d3630a4e684d66ca5f9c4b4",
+        "file": "uksc-2025-0138.html"
+      },
+      "citation": "[2026] UKSC 34",
+      "case": "UKSC/2025/0138",
+      "handed": "2026-09-22",
+      "characters": 142617,
+      "blocks": 287,
+      "sha256": "e0634f6ee3455f38a0d2a1bb28a2dea5fd9082ff427d6a763b9683ed4978ba3c",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:42+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0047",
+        "http": 200,
+        "sha256": "1b50614e57f15849076a0fe6620113a9610f3b1651ac83c4b26c8c2b561fedc8",
+        "file": "uksc-2025-0047.html"
+      },
+      "citation": "[2026] UKSC 35",
+      "case": "UKSC/2025/0047",
+      "handed": "2026-10-21",
+      "characters": 75439,
+      "blocks": 174,
+      "sha256": "b96449e6cbbbe2b6a0f438efda3344445d77428ec6e13bcb104eea0708f497ea",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:44+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0034",
+        "http": 200,
+        "sha256": "36fe151dd9f25954c06a3ccfa79747ef2b69d381a333240bdc38e8d16cc7c53b",
+        "file": "uksc-2025-0034.html"
+      },
+      "citation": "[2026] UKSC 36",
+      "case": "UKSC/2025/0034",
+      "handed": "2026-10-28",
+      "characters": 112083,
+      "blocks": 236,
+      "sha256": "2f5a6a7271aecf830b3aeede54ebdf679798c7e0dc379d74da8be261fc27a14b",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:45+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0119",
+        "http": 200,
+        "sha256": "5387bc148833fc4c5f0a4437540308f95adeecb143285b9f4e82478686594f19",
+        "file": "uksc-2025-0119.html"
+      },
+      "citation": "[2026] UKSC 37",
+      "case": "UKSC/2025/0119",
+      "handed": "2026-11-25",
+      "characters": 129784,
+      "blocks": 260,
+      "sha256": "78044dd96ba046e70bad75a4c08daffaad386d2ffb42bb0c0210d7ac63904a5c",
+      "matches": [
+        {
+          "family": "disapprove",
+          "expression": "disapproved",
+          "block": 166,
+          "start": 59112,
+          "sha256": "98c04417ae74fa51586360fc476976802cbb0f57919c3a0f70c993c39e397711"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 172,
+          "start": 63973,
+          "sha256": "670333b5f3721930b4bd486c53fbc921b08df786e818a3993efac7097db8207d"
+        },
+        {
+          "family": "wrong",
+          "expression": "wrongly decided",
+          "block": 177,
+          "start": 68742,
+          "sha256": "22c191d10c26ac24a1907b5f9463ce6f49deff2fe01a172ee5ed2e335fd537f8"
+        },
+        {
+          "family": "depart",
+          "expression": "depart from",
+          "block": 239,
+          "start": 117200,
+          "sha256": "2d391639eb2480cd6b67a801651060c04359f2567039898df1273e32830952d8"
+        },
+        {
+          "family": "overrule",
+          "expression": "overrule",
+          "block": 249,
+          "start": 123603,
+          "sha256": "df8529572749665190d6358e7e910e7196a9b827b76b39a76059940fbe97e7fc"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:47+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0164",
+        "http": 200,
+        "sha256": "bb71a758e2ef2aa44155c6ff01dce909abe97d3f59e078c2dcec29191eaaee04",
+        "file": "uksc-2025-0164.html"
+      },
+      "citation": "[2026] UKSC 38",
+      "case": "UKSC/2025/0164",
+      "handed": "2026-11-25",
+      "characters": 63334,
+      "blocks": 130,
+      "sha256": "760342012e76a18087309fdb9c99be32950f594449e9d3e88ec48fcb2b474d55",
+      "matches": [
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 24,
+          "start": 8880,
+          "sha256": "57fa37c5ae16813e1395be450eb7d7bc2ebb03af4c2be35ce40890491b7db115"
+        },
+        {
+          "family": "overrule",
+          "expression": "overruled",
+          "block": 111,
+          "start": 51585,
+          "sha256": "d651057c70b0fdf6d530df4d386318d6588e92f63a7beb8f35c8de29edf7ec6e"
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:49+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2026-0005",
+        "http": 200,
+        "sha256": "292a828a21e9f3206bb3931a1f4bf2c49b5fa5d88bcbe20ac8e03c39d8b2aa81",
+        "file": "uksc-2026-0005.html"
+      },
+      "citation": "[2026] UKSC 39",
+      "case": "UKSC/2026/0005",
+      "handed": "2026-12-02",
+      "characters": 87048,
+      "blocks": 222,
+      "sha256": "3889f34f5ce0865f859da3c267d27a0012610b608134b08521b09b37af70709f",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:50+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2026-0008",
+        "http": 200,
+        "sha256": "86f4f6bbcdee84aebf647e7775bdc91a5c8dde7e864aedae6619f9225fec9a97",
+        "file": "uksc-2026-0008.html"
+      },
+      "citation": "[2026] UKSC 39",
+      "case": "UKSC/2026/0008",
+      "handed": "2026-12-02",
+      "characters": 87047,
+      "blocks": 222,
+      "sha256": "e03d0f077b3f9d325a170ace70a346332b1ea0b595b9b8e12ec019633f57e6c1",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:52+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0144",
+        "http": 200,
+        "sha256": "58e47047f6410525783d90c867c4dab528c84819fccfb69bec7badc167811f00",
+        "file": "uksc-2025-0144.html"
+      },
+      "citation": "[2026] UKSC 40",
+      "case": "UKSC/2025/0144",
+      "handed": "2026-12-02",
+      "characters": 144866,
+      "blocks": 314,
+      "sha256": "43634964f2312f072666bd6fe338786d70c6ff8f7ab1f3eb8a11beec97a81adf",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:53+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0145",
+        "http": 200,
+        "sha256": "54f58ee0575b5db5723f3d12ddc1fc5a61a4fb91f878d38fb2adfc69626f5f01",
+        "file": "uksc-2025-0145.html"
+      },
+      "citation": "[2026] UKSC 40",
+      "case": "UKSC/2025/0145",
+      "handed": "2026-12-02",
+      "characters": 144866,
+      "blocks": 314,
+      "sha256": "43634964f2312f072666bd6fe338786d70c6ff8f7ab1f3eb8a11beec97a81adf",
+      "matches": []
+    },
+    {
+      "receipt": {
+        "observed": "2026-12-13T02:05:55+00:00",
+        "url": "https://supremecourt.uk/cases/judgments/uksc-2026-0062",
+        "http": 200,
+        "sha256": "b983bfd383b301c6decdc6d64d90112d80fdc664e987680c6e021b1dce40889f",
+        "file": "uksc-2026-0062.html"
+      },
+      "citation": "[2026] UKSC 41",
+      "case": "UKSC/2026/0062",
+      "handed": "2026-12-02",
+      "characters": 58927,
+      "blocks": 134,
+      "sha256": "f0e9df3c783d01a472bfde1df98e7ac472bee9e0436862d0b0e9fe1a2e00d6b7",
+      "matches": []
+    }
+  ]
+}

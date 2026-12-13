@@ -1,0 +1,135 @@
+{
+  "citation": "[2025] UKSC 10",
+  "issues": [
+    {
+      "id": "order",
+      "statement": "The defendants’ appeal should be dismissed.",
+      "readings": {
+        "Lord Briggs": {"answer": "yes", "pins": [75,76], "reason": "He declines the change and proposes dismissal."},
+        "Lord Leggatt": {"answer": "yes", "pins": [77,208,238], "reason": "He would dismiss on his own analysis of the breach and its consequences."},
+        "Lord Burrows": {"answer": "yes", "pins": [242,300,301], "reason": "He declines the invitation to change the two leading decisions and dismisses."},
+        "Lady Rose": {"answer": "yes", "pins": [302,324,335], "reason": "She agrees in the result and expressly distinguishes her reasons from all three others."}
+      }
+    },
+    {
+      "id": "departure",
+      "statement": "Decline the invitation to depart from Regal (Hastings) and Boardman on this appeal.",
+      "readings": {
+        "Lord Briggs": {"answer": "yes", "pins": [1,43,44,75], "reason": "He identifies the two decisions and finds insufficient justification for changing the rule."},
+        "Lord Leggatt": {"answer": "yes", "pins": [86,139,142,144,176], "reason": "He would leave reconsideration for materially different facts. He sees both results as consistent with his causal test."},
+        "Lord Burrows": {"answer": "yes", "pins": [239,242,297,298,300], "reason": "He expressly declines both overruling and the proposed reinterpretation of the approach to the account."},
+        "Lady Rose": {"answer": "yes", "pins": [308,324,326,329,335], "reason": "She rejects the proposed judicial departure. Her reasons focus on codification and the institutional consequences of change."}
+      }
+    },
+    {
+      "id": "duty",
+      "statement": "The better explanation of this order is enforcement of a duty to account that arises on receipt of the profits, independently of demand or court order.",
+      "readings": {
+        "Lord Briggs": {"answer": "yes", "pins": [20,22,25,47,48], "reason": "He prefers an existing duty, even while accepting an alternative route to dismissal."},
+        "Lord Leggatt": {"answer": "no", "pins": [210,214,218,223,238], "reason": "He rejects the additional duty. In particular he asks how the amount could be due before the court exercises its discretion over an allowance."},
+        "Lord Burrows": {"answer": "no", "pins": [242,259,260,261,265], "reason": "He explains the duty analysis and prefers a remedy for a wrong here. This is a choice of analysis for this case, without deciding the character of every account."},
+        "Lady Rose": {"answer": "reserved", "pins": [303,305], "reason": "She expressly passes over the choice. Her account of Lord Briggs’s doubts describes his position."}
+      }
+    },
+    {
+      "id": "remedial-effect",
+      "statement": "A court order to account can have remedial effect following a breach of fiduciary duty.",
+      "readings": {
+        "Lord Briggs": {"answer": "yes", "pins": [20,47], "reason": "He accepts that the order can have remedial effect, recognises the claimant’s option of equitable compensation and says the court enforces an existing duty."},
+        "Lord Leggatt": {"answer": "yes", "pins": [211,212,238], "reason": "The order is among the remedies the claimant may choose."},
+        "Lord Burrows": {"answer": "yes", "pins": [257,261,262,265], "reason": "He characterises the elected monetary relief as disgorgement for a wrong."},
+        "Lady Rose": {"answer": "reserved", "pins": [303,304], "reason": "She does not adopt either account of the order. Paragraph 304 introduces the appellants’ own formulation."}
+      }
+    },
+    {
+      "id": "connection",
+      "statement": "A link to the fiduciary role or its breach is needed to bring these post-termination profits into the account.",
+      "readings": {
+        "Lord Briggs": {"answer": "yes", "pins": [4,25,36,42], "reason": "He looks at how the activity or the advantage of office actually contributed to the profit."},
+        "Lord Leggatt": {"answer": "yes", "pins": [136,154,159,201], "reason": "He requires causation by a wrong. The misuse of the opportunity after resignation supplies it."},
+        "Lord Burrows": {"answer": "yes", "pins": [243,262,269,270], "reason": "He requires a causal link to the breach and excludes unrelated gains."},
+        "Lady Rose": {"answer": "yes", "pins": [305,306], "reason": "She requires a sufficient connection with the former role and illustrates its limits with a later investment."}
+      }
+    },
+    {
+      "id": "causal-role",
+      "statement": "Some form of causal reasoning can help to identify accountable profits.",
+      "readings": {
+        "Lord Briggs": {"answer": "yes", "pins": [34,36,41,62,74], "reason": "The actual contribution of the position can matter. He gives a rent example where no causal analysis is needed."},
+        "Lord Leggatt": {"answer": "yes", "pins": [154,159,200], "reason": "A causal enquiry is essential on his analysis of the wrong."},
+        "Lord Burrows": {"answer": "yes", "pins": [262,270], "reason": "He requires causation but limits the counterfactual enquiry."},
+        "Lady Rose": {"answer": "qualified", "pins": [305,306], "reason": "She requires a connection. The discussion of whether to call it causal is framed by reference to Lord Briggs. I do not turn her example into a general endorsement of that terminology."}
+      }
+    },
+    {
+      "id": "but-for",
+      "statement": "Identifying these profits requires the ordinary but-for test, comparing what happened with performance of the relevant duty.",
+      "readings": {
+        "Lord Briggs": {"answer": "no", "pins": [34,36,38,67,69], "reason": "He rejects necessity. Proof of that connection could suffice in the example he discusses at paragraphs 68–69."},
+        "Lord Leggatt": {"answer": "yes", "pins": [163,170,172,200,201,206,238], "reason": "He regards the test as existing law. Keep the resignation, remove the wrongful exploitation and ask which gains remain."},
+        "Lord Burrows": {"answer": "qualified", "pins": [250,270,275,291], "reason": "He allows a general but-for description but excludes an enquiry into lawful alternative profits. He does not adopt Lord Leggatt’s precise comparison."},
+        "Lady Rose": {"answer": "qualified", "pins": [305,307,324,329], "reason": "She excludes the former fiduciary’s defence of making the profits anyway. That answers a particular argument without specifying how to construct Lord Leggatt’s comparison."}
+      }
+    },
+    {
+      "id": "consent",
+      "statement": "A principal’s likely agreement if asked cannot stand in for actual consent here.",
+      "readings": {
+        "Lord Briggs": {"answer": "yes", "pins": [5,40,47,58], "reason": "He excludes speculation about what would have happened if consent had been sought."},
+        "Lord Leggatt": {"answer": "yes", "pins": [177,178,181,238], "reason": "His comparison removes the unauthorised transaction and keeps the absence of actual consent fixed."},
+        "Lord Burrows": {"answer": "yes", "pins": [250,287,288,291], "reason": "He rules out this example of a hypothetical lawful alternative."},
+        "Lady Rose": {"answer": "yes", "pins": [307,312,324,333], "reason": "She identifies this specific defence in paragraph 307(ii) and rejects the proposed change."}
+      }
+    },
+    {
+      "id": "profit-share",
+      "statement": "The posited 50% profit-sharing agreement does not itself entitle the defendants to keep half the recovery services profits.",
+      "readings": {
+        "Lord Briggs": {"answer": "inferred", "pins": [5,38,47,75], "reason": "His exclusion of hypothetical alternative gains would dispose of that argument. He does not separately analyse the suggested 50% agreement."},
+        "Lord Leggatt": {"answer": "yes", "pins": [82,85,204,205,206,207,208], "reason": "A profit share from continuing to work for the claimants changes the resignation as well as the breach. His comparison leaves the resignation in place."},
+        "Lord Burrows": {"answer": "yes", "pins": [241,270,271,287,291], "reason": "He identifies the unmade agreement, uses profit sharing as his example and expressly excludes this class of alternative."},
+        "Lady Rose": {"answer": "inferred", "pins": [307,314,324], "reason": "Her general rejection points that way. The reference to 50% in paragraph 314 is in an email about business structures, outside any analysis of the proposed deduction."}
+      }
+    },
+    {
+      "id": "murad",
+      "statement": "The majority in Murad v Al-Saraj reached the wrong result.",
+      "readings": {
+        "Lord Briggs": {"answer": "silent", "pins": [19,28,62], "reason": "He cites the case on deterrence, the connection required and the meaning of earlier dicta. He gives no such verdict on the result."},
+        "Lord Leggatt": {"answer": "yes", "pins": [184,192,193,194,195], "reason": "He expressly attacks the result and also questions the scope of the underlying wrong."},
+        "Lord Burrows": {"answer": "silent", "pins": [253,254,255,256], "reason": "He describes the majority and dissent in Murad. Reporting a division leaves his own view of that result unassigned."},
+        "Lady Rose": {"answer": "silent", "pins": [], "reason": "Her discussion of departure from precedent does not address the result in Murad."}
+      }
+    },
+    {
+      "id": "allowance",
+      "statement": "The court can give credit for work and skill that generated the profits.",
+      "readings": {
+        "Lord Briggs": {"answer": "yes", "pins": [55,57,58,75], "reason": "He regards an uncertain, discretionary allowance as a way to mitigate the severity of the rule."},
+        "Lord Leggatt": {"answer": "yes", "pins": [208,211,217,218,238], "reason": "He accepts the allowance and uses its discretionary character as an objection to the independent duty."},
+        "Lord Burrows": {"answer": "yes", "pins": [241,293,294,295,296], "reason": "He discusses how an allowance may enter the net profit calculation. His view on availability is tentative and distinguishes deliberate or cynical breaches."},
+        "Lady Rose": {"answer": "silent", "pins": [304], "reason": "She reports the appellants’ criticism of discretionary allowances. She does not address their calculation or grant herself."}
+      }
+    },
+    {
+      "id": "rate",
+      "statement": "The Supreme Court selected 25% as a generally appropriate allowance for work and skill.",
+      "readings": {
+        "Lord Briggs": {"answer": "no", "pins": [13,57,58], "reason": "It was the trial judge’s allowance. Permission to challenge it was refused and he emphasises the uncertainty of the amount."},
+        "Lord Leggatt": {"answer": "no", "pins": [82,208,217], "reason": "He identifies a judicial discretion and the trial judge’s broad assessment. He describes the Court of Appeal’s limited review of the amount."},
+        "Lord Burrows": {"answer": "no", "pins": [241,295,296], "reason": "He records the refusal of permission to cross-appeal. The court had heard no detailed submissions about the allowance generally."},
+        "Lady Rose": {"answer": "silent", "pins": [304], "reason": "She does not select a percentage."}
+      }
+    },
+    {
+      "id": "directors",
+      "statement": "The Companies Act 2006 directors’ duties applied directly to Mr Rukhadze’s directorship of SCPI.",
+      "readings": {
+        "Lord Briggs": {"answer": "silent", "pins": [3,10], "reason": "He identifies the place of incorporation and discusses directors as fiduciaries. He makes no such statutory ruling."},
+        "Lord Leggatt": {"answer": "no", "pins": [109,110], "reason": "He expressly excludes direct application to the company incorporated in the British Virgin Islands, while drawing on the common law reflected in the Act."},
+        "Lord Burrows": {"answer": "silent", "pins": [264], "reason": "He refers to statutory codification in explaining the relationship between duties. That reference says nothing about direct application to SCPI."},
+        "Lady Rose": {"answer": "no", "pins": [325,326,330], "reason": "She expressly agrees with Lord Leggatt on non-application. The legislation informs her assessment of the consequences of judicial change."}
+      }
+    }
+  ]
+}

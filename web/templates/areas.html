@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% from 'parts.html' import intro, filters %}
+{% block main %}
+{{ intro('Areas of law', 'Find the studies, cases and proposals that bear on a particular question. Try “holiday pay”, “mental capacity” or “appeal”.') }}
+{{ filters('areas','Find an area', prompt='Search by subject or question') }}
+<div class="areas" id="areas">
+  {% for area in areas %}
+  <article data-item data-search="{{ area.search }}">
+    <a class="area-heading" href="{{ area.key }}.html"><h2>{{ area.name }}</h2>{{ icon('east') }}</a>
+    <p class="area-topics">{{ area.topics }}</p>
+    <ul>
+      {% for d in area.proposals %}<li><a href="{{ d.id }}.html">{{ guide[d.id].question }}</a></li>{% endfor %}
+      {% for chapter in area.preview %}<li><a href="{{ chapter.key }}.html">{{ chapter.title }}</a></li>{% endfor %}
+      {% if area.studies|length > area.preview|length %}<li><a class="more" href="{{ area.key }}.html#studies">All {{ area.studies|length }} studies {{ icon('east',14) }}</a></li>{% endif %}
+    </ul>
+  </article>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,113 @@
+{
+  "calendar.json": {
+    "url": "https://www.gov.uk/bank-holidays.json",
+    "observed": "2026-12-13T01:54:56+00:00",
+    "bytes": 20070,
+    "sha256": "d699abfad684b428392302cd9f3fd32f3550ff11ede9e6870954e5ea9046dd2c",
+    "file": "calendar.json.gz",
+    "fragment_bytes": 20070,
+    "fragment_sha256": "d699abfad684b428392302cd9f3fd32f3550ff11ede9e6870954e5ea9046dd2c"
+  },
+  "part6.html": {
+    "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06",
+    "observed": "2026-12-13T01:54:57+00:00",
+    "bytes": 156132,
+    "sha256": "b654603920aa86f7a4a8fd37187fa0ced53d505ddb08d1a11601ebe8789e746d",
+    "offset": 114260,
+    "length": 2228,
+    "file": "part6.html.gz",
+    "fragment_bytes": 2228,
+    "fragment_sha256": "4432f84987278328a5692d13ea25b80bac480ae4e0e227daddc32a90eb54f01a"
+  },
+  "practice.html": {
+    "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06/pd_part06a",
+    "observed": "2026-12-13T01:54:59+00:00",
+    "bytes": 98019,
+    "sha256": "6d7ec141b2840079ea245b2d02aa21da5494d9b170bf87fe15cd7559bd3254ae",
+    "offset": 74448,
+    "length": 10208,
+    "file": "practice.html.gz",
+    "fragment_bytes": 10208,
+    "fragment_sha256": "fe1801e4049c610bca997e4af6c00522b7a970989c0fb218206a179cd4e39ba6"
+  },
+  "guidance.html": {
+    "url": "https://ico.org.uk/for-organisations/foi/freedom-of-information-and-environmental-information-regulations/time-limits-for-compliance-under-the-eir/",
+    "observed": "2026-12-13T01:55:00+00:00",
+    "bytes": 65057,
+    "sha256": "a60e23baf00b23f4221d2527854da751e20c5f861df49b0f0d47c476048514a1",
+    "offset": 22374,
+    "length": 1693,
+    "file": "guidance.html.gz",
+    "fragment_bytes": 1693,
+    "fragment_sha256": "a05b3260e2217108d3c799cbcd31b826e61077efa83b736feba0d7a2c2da988f"
+  },
+  "4617989.xhtml": {
+    "url": "https://www.thegazette.co.uk/notice/4617989/data.xml",
+    "observed": "2026-12-13T01:55:01+00:00",
+    "bytes": 9170,
+    "sha256": "594df1c744be0244e3eb14d9b021a3ee885966ae46a66a23d9f657773e5e5be2",
+    "file": "4617989.xhtml.gz",
+    "fragment_bytes": 9170,
+    "fragment_sha256": "594df1c744be0244e3eb14d9b021a3ee885966ae46a66a23d9f657773e5e5be2"
+  },
+  "4631590.xhtml": {
+    "url": "https://www.thegazette.co.uk/notice/4631590/data.xml",
+    "observed": "2026-12-13T01:55:03+00:00",
+    "bytes": 9607,
+    "sha256": "bf9255b461c4fb90160c0864087f56aa5c35cd0c5e3fcf9a4fcdeb1b37718c0b",
+    "file": "4631590.xhtml.gz",
+    "fragment_bytes": 9607,
+    "fragment_sha256": "bf9255b461c4fb90160c0864087f56aa5c35cd0c5e3fcf9a4fcdeb1b37718c0b"
+  },
+  "4889639.xhtml": {
+    "url": "https://www.thegazette.co.uk/notice/4889639/data.xml",
+    "observed": "2026-12-13T01:55:04+00:00",
+    "bytes": 9157,
+    "sha256": "fe20cbb2d386e95f3c495390e14f772309bc417f07e9498691db549c89278877",
+    "file": "4889639.xhtml.gz",
+    "fragment_bytes": 9157,
+    "fragment_sha256": "fe20cbb2d386e95f3c495390e14f772309bc417f07e9498691db549c89278877"
+  },
+  "4918073.xhtml": {
+    "url": "https://www.thegazette.co.uk/notice/4918073/data.xml",
+    "observed": "2026-12-13T01:55:05+00:00",
+    "bytes": 10251,
+    "sha256": "84fff2dfe9adcba80d279cf0bf137b81c3d08e52016d5bddfc4171e566a70afa",
+    "file": "4918073.xhtml.gz",
+    "fragment_bytes": 10251,
+    "fragment_sha256": "84fff2dfe9adcba80d279cf0bf137b81c3d08e52016d5bddfc4171e566a70afa"
+  },
+  "5040417.xhtml": {
+    "url": "https://www.thegazette.co.uk/notice/5040417/data.xml",
+    "observed": "2026-12-13T01:55:06+00:00",
+    "bytes": 9104,
+    "sha256": "d1e702376ca6c2f3bb43461f2cbc6eb0aef53eae954368fd090dbab5b24b49a2",
+    "file": "5040417.xhtml.gz",
+    "fragment_bytes": 9104,
+    "fragment_sha256": "d1e702376ca6c2f3bb43461f2cbc6eb0aef53eae954368fd090dbab5b24b49a2"
+  },
+  "bromley.stream": {
+    "url": "https://ico.org.uk/media2/d5whc2qc/ic-429026-b0v0.pdf",
+    "observed": "2026-12-13T01:55:08+00:00",
+    "bytes": 95194,
+    "sha256": "6c9b524d942cedddd4ab478f68ad49e47e328bfc39b124421586e42514f71614",
+    "page": 5,
+    "offset": 22227,
+    "length": 2318,
+    "file": "bromley.stream.gz",
+    "fragment_bytes": 12858,
+    "fragment_sha256": "ab2fa30c1b33e3f11e3672aace4027fb65d64be81ef803253f57d8809f681f10"
+  },
+  "yorkshire.stream": {
+    "url": "https://ico.org.uk/media2/e1ppnevm/ic-398998-f5b2.pdf",
+    "observed": "2026-12-13T01:55:09+00:00",
+    "bytes": 120343,
+    "sha256": "0db619bdf70532a658137a08d9f3c9ad275306092b42d713d3ef0a8980fce578",
+    "page": 4,
+    "offset": 22684,
+    "length": 3221,
+    "file": "yorkshire.stream.gz",
+    "fragment_bytes": 19541,
+    "fragment_sha256": "2305c2cb08529261e95ac8b253defe50e06a53ed5b5c3da7fc696ad0affc51b3"
+  }
+}

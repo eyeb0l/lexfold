@@ -1,0 +1,498 @@
+{
+  "date": "2025-01-01",
+  "documents": 61,
+  "retained_rows": 33682,
+  "attribute_changes": [
+    {
+      "position": 1895,
+      "uri": "ukpga/2006/46/schedule/7/paragraph/5",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "position": 1896,
+      "uri": "ukpga/2006/46/schedule/7/paragraph/6",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "position": 1897,
+      "uri": "ukpga/2006/46/schedule/7/paragraph/7",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "position": 1898,
+      "uri": "ukpga/2006/46/schedule/7/paragraph/8",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "position": 1899,
+      "uri": "ukpga/2006/46/schedule/7/paragraph/9",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "position": 1900,
+      "uri": "ukpga/2006/46/schedule/7/paragraph/10",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "position": 1901,
+      "uri": "ukpga/2006/46/schedule/7/paragraph/11",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "position": 1988,
+      "uri": "ukpga/2006/46/schedule/11A/paragraph/17A",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "position": 1989,
+      "uri": "ukpga/2006/46/schedule/11A/paragraph/17B",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "position": 1990,
+      "uri": "ukpga/2006/46/schedule/11A/paragraph/17C",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "position": 1991,
+      "uri": "ukpga/2006/46/schedule/11A/paragraph/17D",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "position": 442,
+      "uri": "ukpga/1990/8/section/262",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-26"
+        ]
+      }
+    },
+    {
+      "position": 62,
+      "uri": "ukpga/1990/43/section/44ZA",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-12-04"
+        ]
+      }
+    },
+    {
+      "position": 81,
+      "uri": "ukpga/1984/27/section/64",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-26"
+        ]
+      }
+    },
+    {
+      "position": 120,
+      "uri": "ukpga/1984/27/section/99",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-12-07"
+        ]
+      }
+    },
+    {
+      "position": 147,
+      "uri": "ukpga/1984/27/section/122",
+      "fields": {
+        "versionEnd": [
+          null,
+          "2026-11-26"
+        ]
+      }
+    }
+  ],
+  "edge_occurrences": 7876,
+  "edge_methods": {
+    "Citation": 688,
+    "InternalLink": 5335,
+    "SampleTitle": 1853
+  },
+  "editorial_counts": {
+    "ukpga/2000/36": [
+      5,
+      5
+    ],
+    "asp/2002/13": [
+      7,
+      7
+    ],
+    "uksi/2004/3391": [
+      2,
+      2
+    ],
+    "ssi/2004/520": [
+      1,
+      1
+    ],
+    "ukpga/2018/12": [
+      9,
+      10
+    ],
+    "ukpga/2023/50": [
+      20,
+      20
+    ],
+    "ukpga/2015/15": [
+      31,
+      31
+    ],
+    "uksi/2013/3134": [
+      3,
+      3
+    ],
+    "ukpga/2002/40": [
+      74,
+      74
+    ],
+    "ukpga/2000/8": [
+      192,
+      192
+    ],
+    "ukpga/2012/21": [
+      3,
+      3
+    ],
+    "ukpga/2023/29": [
+      17,
+      19
+    ],
+    "ukpga/2006/46": [
+      45,
+      43
+    ],
+    "ukpga/2023/56": [
+      14,
+      14
+    ],
+    "ukpga/1996/18": [
+      157,
+      157
+    ],
+    "ukpga/2010/15": [
+      17,
+      17
+    ],
+    "uksi/1998/1833": [
+      0,
+      0
+    ],
+    "nisi/1996/1919": [
+      81,
+      81
+    ],
+    "ukpga/2003/1": [
+      51,
+      51
+    ],
+    "ukpga/2007/3": [
+      22,
+      22
+    ],
+    "ukpga/2009/4": [
+      33,
+      33
+    ],
+    "ukpga/2012/5": [
+      83,
+      83
+    ],
+    "uksi/2013/376": [
+      14,
+      18
+    ],
+    "ukpga/1992/4": [
+      224,
+      224
+    ],
+    "ukpga/1971/77": [
+      34,
+      34
+    ],
+    "ukpga/1981/61": [
+      26,
+      26
+    ],
+    "ukpga/2002/41": [
+      114,
+      114
+    ],
+    "ukpga/1990/8": [
+      821,
+      820
+    ],
+    "ukpga/1997/8": [
+      74,
+      74
+    ],
+    "nia/2011/25": [
+      1,
+      1
+    ],
+    "ukpga/1985/70": [
+      85,
+      92
+    ],
+    "ukpga/1988/50": [
+      19,
+      19
+    ],
+    "anaw/2016/1": [
+      37,
+      37
+    ],
+    "asp/2016/19": [
+      25,
+      25
+    ],
+    "nia/2022/20": [
+      0,
+      0
+    ],
+    "ukpga/1990/43": [
+      29,
+      21
+    ],
+    "ukpga/2021/30": [
+      0,
+      0
+    ],
+    "anaw/2016/3": [
+      9,
+      9
+    ],
+    "uksi/2015/102": [
+      275,
+      275
+    ],
+    "ukpga/2023/54": [
+      0,
+      0
+    ],
+    "ssi/2015/446": [
+      219,
+      219
+    ],
+    "ukpga/2020/17": [
+      331,
+      328
+    ],
+    "ukpga/2020/9": [
+      0,
+      0
+    ],
+    "ukpga/2003/44": [
+      197,
+      197
+    ],
+    "asp/2016/1": [
+      3,
+      3
+    ],
+    "ukpga/1988/52": [
+      295,
+      295
+    ],
+    "ukpga/1984/27": [
+      21,
+      23
+    ],
+    "nisi/1995/2994": [
+      23,
+      23
+    ],
+    "ukpga/1972/70": [
+      37,
+      47
+    ],
+    "asp/2003/1": [
+      0,
+      0
+    ],
+    "nia/2014/8": [
+      0,
+      0
+    ],
+    "ukpga/1983/54": [
+      201,
+      201
+    ],
+    "uksi/2002/253": [
+      4,
+      4
+    ],
+    "ukpga/2022/20": [
+      0,
+      0
+    ],
+    "ukpga/1997/12": [
+      7,
+      7
+    ],
+    "uksi/1998/3132": [
+      50,
+      50
+    ],
+    "ukpga/2007/15": [
+      34,
+      34
+    ],
+    "ukpga/1978/30": [
+      1,
+      1
+    ],
+    "ukpga/2013/2": [
+      0,
+      0
+    ],
+    "anaw/2019/4": [
+      27,
+      27
+    ],
+    "ukpga/1965/22": [
+      0,
+      0
+    ]
+  },
+  "ordered_edges_sha256": "359e6e09dd57f63e92825da208f3c93a14acc82ba8135f04209156dea71576cc",
+  "same_after_removing_source_hashes": {
+    "analysis": "11038677c23e9feccae6dabb3a9b8dc2d4ff436a1ab7848fae5b90dde0d92813",
+    "definitions": "9f0e70da2da85c2455ab342bfa99cc9630c2f69a33b63d0cd8395e02874756d8",
+    "sensitivity": "09df360ea5da39217d7e890c11d9d0baab46b125ca132e83d0c531e25c89c746",
+    "passages": "fd217d76c1c988642e1a465c3b775bab7d5db6f3e21d0c52e66889751457b562"
+  },
+  "shared": {
+    "addresses": 23,
+    "occurrences": 48,
+    "ordered_places_sha256": "bd4da61aae1ddef1b3a76ab0faa06f90e859f9da9e8df8119bd16f725b576650"
+  },
+  "graph": {
+    "both": 17,
+    "namedOnly": 341,
+    "taggedOnly": 0
+  },
+  "passages": {
+    "matches": 1853,
+    "locations_by_target": 1449,
+    "pairs": 358,
+    "hits_below_prospective": 22,
+    "p1_retained": 349,
+    "full_path_retained": 349,
+    "only_prospective": [
+      [
+        "asp/2016/19",
+        "ukpga/1992/4"
+      ],
+      [
+        "ukpga/2003/44",
+        "ukpga/1981/61"
+      ],
+      [
+        "ukpga/2003/44",
+        "ukpga/1990/8"
+      ],
+      [
+        "ukpga/2003/44",
+        "ukpga/2000/8"
+      ],
+      [
+        "ukpga/2003/44",
+        "ukpga/2002/41"
+      ],
+      [
+        "ukpga/2003/44",
+        "ukpga/2020/17"
+      ],
+      [
+        "ukpga/2007/15",
+        "ukpga/1965/22"
+      ],
+      [
+        "ukpga/2012/5",
+        "ukpga/2009/4"
+      ],
+      [
+        "ukpga/2021/30",
+        "anaw/2016/3"
+      ]
+    ],
+    "missed_at_p1": []
+  },
+  "table_matches": 106,
+  "definitions": {
+    "instruments": 61,
+    "instrumentsWithMatches": 58,
+    "textUnits": 250604,
+    "unitsWithQuotedBlocksExcluded": 7132,
+    "introductions": 7500,
+    "openOrEllipticalIntroductions": 1414,
+    "retained": 6086,
+    "distinctTerms": 3643,
+    "crossInstrumentTerms": 609,
+    "termsWithCrossInstrumentExactFormula": 159,
+    "crossInstrumentExactTermFormulas": 180,
+    "crossInstrumentTermsWithMultipleFormulas": 529
+  }
+}

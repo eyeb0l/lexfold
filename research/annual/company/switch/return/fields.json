@@ -1,0 +1,56 @@
+{
+  "archives": {
+    "994": "504c9dc643195bb5b9ab25a86b9cff59c6312de36ade035be01ca848d0b81bed",
+    "995": "50dbf54731dcb4b67d5965037aab7ffc64ff829528cf3c6d3cc91d61244b4984"
+  },
+  "fields": {
+    "P35A": {
+      "name": "RelevantGlobalExpenditure",
+      "type": "CTwholePoundStructure"
+    },
+    "P35B": {
+      "name": "UKrelevantGlobalExpenditure",
+      "type": "CTwholePoundStructure"
+    },
+    "P35C": {
+      "name": "QualifyingExpenditure",
+      "type": "CTwholePoundStructure"
+    },
+    "P35D": {
+      "name": "ExpenditureCreditClaimed",
+      "type": "CTpoundPenceStructure"
+    }
+  },
+  "types": {
+    "CTwholePoundStructure": {
+      "base": "IRnonNegativeWholeUnitsMonetaryStructure",
+      "maxInclusive": "99999999999.00"
+    },
+    "CTpoundPenceStructure": {
+      "base": "CT_IRnonNegativeMonetaryStructure",
+      "maxInclusive": "99999999999.99"
+    },
+    "IRnonNegativeWholeUnitsMonetaryStructure": {
+      "base": "CT_IRnonNegativeWholeUnitsMonetaryType"
+    },
+    "CT_IRnonNegativeWholeUnitsMonetaryType": {
+      "base": "CT_IRnonNegativeDecimalType",
+      "pattern": ".*\\.00"
+    },
+    "CT_IRnonNegativeDecimalType": {
+      "base": "CT_IRdecimalType",
+      "minInclusive": "0.00"
+    },
+    "CT_IRnonNegativeMonetaryStructure": {
+      "base": "CT_IRnonNegativeMonetaryType"
+    },
+    "CT_IRnonNegativeMonetaryType": {
+      "base": "CT_IRdecimalType",
+      "minInclusive": "0.00"
+    },
+    "CT_IRdecimalType": {
+      "base": "xsd:decimal",
+      "pattern": "-?(([1-9][0-9]*)|0)\\.[0-9]{2}"
+    }
+  }
+}

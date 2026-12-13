@@ -1,0 +1,39 @@
+{
+  "unit": "GBP",
+  "old_world": 1000000,
+  "new_world": 1000000,
+  "cases": [
+    {
+      "id": "at-limit", "old_europe": 800000, "old_uk": 600000, "new_uk": 600000,
+      "old_e": 800000, "original": 400000, "revised": 600000
+    },
+    {
+      "id": "more-europe", "old_europe": 900000, "old_uk": 600000, "new_uk": 600000,
+      "old_e": 800000, "original": 400000, "revised": 700000
+    },
+    {
+      "id": "shifted-uk", "old_europe": 900000, "old_uk": 700000, "new_uk": 500000,
+      "old_e": 800000, "original": 400000, "revised": 600000
+    },
+    {
+      "id": "cap-met", "old_europe": 800000, "old_uk": 600000, "new_uk": 800000,
+      "old_e": 800000, "original": 600000, "revised": 800000
+    },
+    {
+      "id": "cap-exceeded", "old_europe": 900000, "old_uk": 600000, "new_uk": 800000,
+      "old_e": 800000, "original": 600000, "revised": 800000
+    },
+    {
+      "id": "below-limit", "old_europe": 700000, "old_uk": 600000, "new_uk": 600000,
+      "old_e": 700000, "original": 500000, "revised": 600000
+    },
+    {
+      "id": "old-answer", "old_europe": 900000, "old_uk": 900000, "new_uk": 300000,
+      "old_e": 800000, "original": 400000, "revised": 400000
+    },
+    {
+      "id": "larger-uk", "old_europe": 700000, "old_uk": 900000, "new_uk": 300000,
+      "old_e": 700000, "original": 500000, "revised": 300000
+    }
+  ]
+}

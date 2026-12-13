@@ -1,0 +1,44 @@
+<figure id="nine-possibilities" class="field-cases">
+  <figcaption>Which answers did the files test?</figcaption>
+  <p>Each row compares the amount left with £1,000. Each column compares it with a fifth of the assessment. Read “yes” as payments due before any reduction. Where two records conflict, count both possibilities.</p>
+  <div class="case-controls" hidden>
+    <label><input type="checkbox" name="ordinary"> Exclude the two examples with a reduction claim</label>
+    <label><input type="checkbox" name="consistent"> Assume that improving either comparison alone can never turn a yes into a no</label>
+  </div>
+  <table>
+    <caption>Is a payment due?</caption>
+    <thead>
+      <tr><th rowspan="2" scope="col">Against<br>£1,000</th><th colspan="3" scope="colgroup">Against one fifth</th></tr>
+      <tr>{% for label in labels %}<th scope="col">{{ label }}</th>{% endfor %}</tr>
+    </thead>
+    <tbody>
+    {% for label, row in grid %}
+      <tr>
+        <th scope="row">{{ label }}</th>
+        {% for cell in row %}
+        {% set count = cell.plain + cell.claims %}
+        <td data-plain="{{ cell.plain }}" data-claims="{{ cell.claims }}" data-due="{{ 1 if cell.answer else 0 }}"{% if not count %} class="untried"{% endif %}>
+          <strong>{% if count %}{{ 'Yes' if cell.answer else 'No' }}{% else %}Open{% endif %}</strong>
+          <span>{{ count }} tests</span>
+        </td>
+        {% endfor %}
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p class="field-count" role="status" aria-atomic="true">Six of nine combinations tested. 8 of 512 rules fit the answers. Seven of those rules would give a wrong answer elsewhere in the table.</p>
+  <fieldset hidden>
+    <legend>Add examples from the assessors’ guide</legend>
+    <p>No reduction is claimed. Each example gives the amount left, then one fifth of the assessment.</p>
+    <div>
+    {% for row in examples %}
+      <label>
+        <input name="{{ row.code }}" type="checkbox" value="{{ row.index }}">
+        <span><strong>£{{ row.amount }} against £{{ row.fifth }}</strong>£{{ row.total }} assessed, £{{ row.paid }} deducted</span>
+      </label>
+    {% endfor %}
+    </div>
+    <button type="button">Restore the original files</button>
+  </fieldset>
+  <p class="field-limit">“Open” means both answers still fit. “Inferred” means the extra assumption settles a question that no file tested. These rules decide only whether payments are due. They say nothing about the amount to pay.</p>
+</figure>

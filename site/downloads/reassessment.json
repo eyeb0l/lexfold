@@ -1,0 +1,1329 @@
+{
+  "HOU-01": {
+    "title": "Two ninth editions, two answers for the first instalment",
+    "action": "narrow",
+    "evidence": "Suppose a new English private assured tenancy is agreed in September 2026. With the payer’s consent, £120 of the holding deposit becomes the first instalment of a £420 tenancy deposit. The other £300 is due later. The law treats the landlord as receiving that £120 on the agreement date. What amount should the landlord protect now?\n\nOn 13 December 2026 the mydeposits insured scheme page offered two links. Following ‘here’ led to a rule requiring protection of the full amount envisaged in the shorthold agreement. ‘Download now’ led to a rule requiring protection of each instalment as received. Both books call themselves the ninth edition. Both put the instruction at C1.3.\n\nThe July book expressly supersedes all previous editions from 27 July 2026. Its answer on these facts is £120. The later observation cannot establish which links appeared on 1 December.",
+    "consequence": "Ask the scheme to mark the older book as historical and lead with the effective date. Test whether readers get both the date and the amount right after that change. Moving the statutory receipt rule could help with the date. It cannot select the right scheme instructions.",
+    "sources": [
+      {
+        "url": "https://www.mydeposits.co.uk/content-hub/scheme-rules-insured-based-tenancy-deposit-protection/",
+        "title": "mydeposits, insured scheme rules page",
+        "pin": "Body link ‘here’ and button ‘Download now’, observed 13 December 2026",
+        "supports": "The two links led to different books on the observation date."
+      },
+      {
+        "url": "https://www.mydeposits.co.uk/wp-content/uploads/2023/01/mydeposits-scheme-rule-v03-1.pdf#page=12",
+        "title": "mydeposits, earlier insured scheme rules",
+        "pin": "Introduction, page 2, and C1.3, page 12",
+        "supports": "The introduction calls this the ninth edition and gives a 2014 date. C1.3 refers to the full amount envisaged in the shorthold agreement."
+      },
+      {
+        "url": "https://www.mydeposits.co.uk/wp-content/uploads/2026/07/mydeposits-insured-backed-scheme-rules-July-2026-1.pdf#page=13",
+        "title": "mydeposits, July 2026 insured scheme rules",
+        "pin": "Introduction, page 2, and C1.3, page 13",
+        "supports": "The ninth edition replaces earlier rules from 27 July 2026 and requires protection of each instalment as received."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/6/2026-12-01",
+        "title": "Tenant Fees Act 2019",
+        "pin": "Schedule 2, paragraph 6(b)",
+        "supports": "The payer must consent to applying the money towards the tenancy deposit."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/4/schedule/2/paragraph/7/2026-12-01",
+        "title": "Tenant Fees Act 2019",
+        "pin": "Schedule 2, paragraph 7",
+        "supports": "The agreement date applies to the amount converted for the purposes of section 213."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/213/2026-12-01",
+        "title": "Housing Act 2004",
+        "pin": "Section 213(1), (3)–(4) and commencement notes",
+        "supports": "The statute ties the initial requirements to those imposed by the scheme on receipt."
+      }
+    ],
+    "related": [
+      "place"
+    ]
+  },
+  "HOU-02": {
+    "title": "Registered on the last day, paid four working days late",
+    "action": "retain",
+    "evidence": "A Scottish letting agent registered a £550 deposit on 9 October 2024. The First-tier Tribunal identified that as the last day to pay it into the scheme. The money arrived on 15 October. Despite full repayment to the tenant, the tribunal awarded £150. A calculator using the registration date would have reported timely payment.\n\nWhich date starts the count? Another Scottish tenancy began on 23 April 2019. The tribunal found that an April payment was advance rent and the tenant paid the £400 deposit on 31 July. It counted 30 working days from receipt, accepting payment to the scheme on 12 September. It acknowledged that the regulation counted from the tenancy start and relied on what it understood to be the rule’s purpose. Those events preceded the November 2019 change introducing a receipt rule for agreed instalments. The Scottish Government’s October 2026 model agreement assumes payment at or before the start. It gives no answer for a single lump sum first due months later.\n\nA later move between schemes raises a different question. In Ukwu v Tait the Scottish Upper Tribunal found continuous protection but no proper notice of the transfer. The landlord had 30 working days from payment into the new scheme to update the information. Failure breached regulations 42 and 43. It did not breach regulation 3, so the tribunal could make no award under regulation 10.",
+    "consequence": "Keep the country examples. Ask for the tenancy start, receipt, registration and payment to the scheme separately. Keep the transfer date and the date of the revised notice too. Refer the late lump sum to an adviser. Extending the earlier tribunal’s reasoning to ordinary cases could change the answer.",
+    "sources": [
+      {
+        "url": "https://www.housingandpropertychamber.scot/sites/default/files/2025-07/Written%20Decision%20%28with%20Statement%20of%20Reasons%29%2024.5884_Redacted.pdf#page=3",
+        "title": "First-tier Tribunal for Scotland, FTS/HPC/PR/24/5884",
+        "pin": "18 June 2025, paragraphs 5, 9–14, 18, 19(a)–(b) and 21–22",
+        "supports": "The tribunal distinguished timely registration from late payment and ordered £150 despite the refund."
+      },
+      {
+        "url": "https://housingandpropertychamber.scot/sites/default/files/Other_specific_applications_decisions/2984%20-%20Written%20Decision_Redacted.pdf#page=9",
+        "title": "First-tier Tribunal for Scotland, FTS/HPC/PR/19/2984",
+        "pin": "Sections 10–13, especially finding 11.6 and the second paragraph of the reasons",
+        "supports": "The tribunal distinguished advance rent from a later deposit, counted from receipt and explained its interpretation of the earlier rules."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ssi/2011/176/regulation/3/2026-12-01",
+        "title": "Tenancy Deposit Schemes (Scotland) Regulations 2011",
+        "pin": "Regulation 3(1), (1A), (2A) and amendment notes",
+        "supports": "The general duty runs from the tenancy start. The early termination exception and the rule for agreed instalments came into force on 11 November 2019."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ssi/2011/176/regulation/42/2026-12-01",
+        "title": "Tenancy Deposit Schemes (Scotland) Regulations 2011",
+        "pin": "Regulation 42(2)(a)–(b), (3) and (4)",
+        "supports": "The information includes the dates of receipt and payment to the scheme, with special treatment for instalments and late payment."
+      },
+      {
+        "url": "https://www.gov.scot/publications/private-residential-tenancy-model-agreement/pages/section-3-model-prt-agreement/",
+        "title": "Scottish Government, model private residential tenancy agreement",
+        "pin": "6 October 2026, section 3, clause 11, Deposit, first and third paragraphs",
+        "supports": "The model explains deposits and instalments, then provides for payment at or before the tenancy start."
+      },
+      {
+        "url": "https://www.scotcourts.gov.uk/media/bs1nv4ko/2025ut24-decision-appeal-chinyelugo-elekwachi-ukwu-v-david-tait-kelly-ann-tait.pdf#page=14",
+        "title": "Ukwu and another v Tait and another, 2025UT24",
+        "pin": "Upper Tribunal for Scotland, 17 April 2025, pp 14–15",
+        "supports": "Protection continued. The separate duty to give revised information did not bring the transfer within the sanction for a breach of regulation 3."
+      }
+    ]
+  },
+  "HOU-03": {
+    "title": "A parent can be named on a form and still miss the pack",
+    "action": "narrow",
+    "evidence": "A parent pays the whole deposit for a new English private assured tenancy by arrangement with the tenant. The landlord completes the form, names both people and gives the tenant the information. Compare two files. In one the parent also gets the pack. In the other the parent gets nothing. The completed form, down to its signatures and dates, could be identical.\n\nThe Deposit Protection Service’s blank custodial and insured forms inspected on 13 December 2026 both ask for third-party details. Neither records how and when the pack went to each person. The service says landlords remain responsible for giving the information.\n\nTry the same payment on a new Welsh occupation contract. The custodial form’s Welsh footnote dates the regulations to 2024. They were made in 2022. Even finding the original PDF can mislead. Both explanatory notes give a choice of recipient, ‘or’ and ‘neu’r person’. The June correction expressly amends the English note. Section 45(2) requires both in both languages. The notes also count from receipt, while the Act counts from payment.",
+    "consequence": "Add one delivery record per recipient to the existing pack. Record the version supplied, date, method and evidence, including how the tenant was offered the chance to sign. Check the Welsh citation and record both payment and receipt if the dates differ. These materials do not establish when a disputed transfer counts as paid. A tenant’s signature cannot tell us what reached the parent.",
+    "sources": [
+      {
+        "url": "https://www.depositprotection.com/how-to-use-our-service/protecting-deposits/prescribed-information",
+        "title": "Deposit Protection Service, prescribed information",
+        "pin": "Questions on downloading the form and whether the service gives it to the tenants, observed 13 December 2026",
+        "supports": "The service offers forms for completion and leaves delivery to the landlord."
+      },
+      {
+        "url": "https://content-assets.computershare.com/eh96rkuu9740/5jSzmRyoJG1Irl0dRAkgEM/cddb2788c2985626d7e11d6085e32828/DPS-Prescribed-Information-Custodial-Form.pdf#page=3",
+        "title": "Deposit Protection Service, blank custodial form",
+        "pin": "Pages 1 and 3–4, addressees, third-party details, certification and note iii",
+        "supports": "The form asks for the payer’s details without a delivery record per recipient. Note iii gives 2024 for the Welsh regulations."
+      },
+      {
+        "url": "https://content-assets.computershare.com/eh96rkuu9740/7F1OFtvmlqBMfJry6s08SD/ecb9f316ecea2811fef42fa60e498d8f/DPS-Insured-Prescribed-Information-Form.pdf#page=3",
+        "title": "Deposit Protection Service, blank insured form linked in the download question",
+        "pin": "Pages 1, 3 and 4, addressees, item 7(e), certification and note 1",
+        "supports": "The form includes payer details and requires the terms to accompany it. The signature fields do not record delivery to each recipient."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/213/2026-12-01",
+        "title": "Housing Act 2004",
+        "pin": "Section 213(5), (6) and (10)",
+        "supports": "The tenant and a person paying on the tenant’s behalf under arrangements with the tenant must receive the information."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2007/797/article/2/2026-12-01",
+        "title": "Housing (Tenancy Deposits) (Prescribed Information) Order 2007",
+        "pin": "Article 2(1)(g)(v) and (vii), (3)–(5)",
+        "supports": "The English certificate addresses accuracy and the tenant’s opportunity to sign. It does not require a tenant signature."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/anaw/2016/1/section/45/2026-12-01",
+        "title": "Renting Homes (Wales) Act 2016",
+        "pin": "Section 45(2)(b) and commencement note",
+        "supports": "The Welsh duty covers both the contract-holder and a person paying on their behalf. Subsection (2) took effect on 1 December 2022."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/wsi/2022/250/pdfs/wsi_20220250_mi.pdf#page=1",
+        "title": "Renting Homes (Deposit Schemes) (Required Information) (Wales) Regulations 2022",
+        "pin": "Page 1, second paragraph of each explanatory note, and regulation 1",
+        "supports": "The original notes use alternatives for the recipients and refer to receipt. Check the English and Welsh columns together."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/wsi/2022/250/pdfs/wsics_20220250_en_001.pdf#page=1",
+        "title": "Correction slip to Welsh SI 2022/250",
+        "pin": "June 2022, page 1, correction to the English explanatory note",
+        "supports": "The correction replaces ‘or’ with ‘and’ in the description of the people to be informed."
+      },
+      {
+        "title": "Deddf Rhentu Cartrefi (Cymru) 2016, gofyniad i ddefnyddio cynllun blaendal",
+        "url": "https://www.legislation.gov.uk/anaw/2016/1/section/45/2026-12-01/welsh",
+        "pin": "Adran 45(2)(b), Welsh text",
+        "supports": "The section refers to the day the deposit is paid and includes both the contract-holder and anyone who paid on their behalf."
+      }
+    ]
+  },
+  "PLN-01": {
+    "title": "The owner wrote. Did the recording officer?",
+    "action": "narrow",
+    "evidence": "Bassetlaw District Council’s model condition 11LB27 names Historic England. It requires written notice to Historic England and a copy acknowledged by the council before demolition. Two of its alternatives say Historic England has stated that recording is complete or unwanted. Neither repeats the statutory requirement for that statement to be in writing.\n\nSuppose an owner with written consent follows the model after grant, obtains the council’s acknowledgement and gets a telephone call from the authorised officer declining to record the building. No month of access has passed. On those facts the owner has written evidence of the wrong communication. Section 8(2)(c)(ii) still requires a written statement from the Secretary or another authorised officer. Conversely, even a proper written reply leaves any valid conditions of the particular consent to be met.\n\nThis is a test of a published template. It establishes no defective grant or unlawful demolition.",
+    "consequence": "Start by testing model conditions. Separate the outgoing notice, any local acknowledgement and the recording body’s reply or opportunity for access. Reconsider a change to the statutory name if readers still choose the wrong recipient after seeing that guidance.",
+    "sources": [
+      {
+        "url": "https://www.bassetlaw.gov.uk/media/6113/dec-2020-conservation-standard-conditions-and-informatives-accessibility-checked.pdf#page=4",
+        "title": "Bassetlaw District Council, standard conservation conditions",
+        "pin": "Listed building condition 11LB27, Demolition – Standard 3, page 4",
+        "supports": "The model specifies writing for notice, lists the responses and calls for the local authority to acknowledge a copy."
+      },
+      {
+        "url": "https://www.bassetlaw.gov.uk/planning-and-building-control/planning-policy/conservation-and-heritage/guidance-and-useful-links/conservation-standard-conditions-informatives/",
+        "title": "Bassetlaw District Council, conservation standard conditions and informatives online",
+        "pin": "Updated 2 December 2025, 11LB27, opening words and alternatives (b) and (c)",
+        "supports": "The council’s web edition repeats the distinction between written notice and responses described as statements."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1990/9/section/8/2026-12-01",
+        "title": "Planning (Listed Buildings and Conservation Areas) Act 1990",
+        "pin": "Section 8(2)(b)–(d) and modification note for SI 2001/24",
+        "supports": "The recording alternatives require qualifying access or an authorised written statement. The works must also comply with the consent and its conditions."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2001/24/made",
+        "title": "Authorisation of Works (Listed Buildings) (England) Order 2001",
+        "pin": "Articles 1–2 and explanatory note",
+        "supports": "The Order substitutes the Commission at each occurrence in section 8(2) for English demolition works within its date rule."
+      },
+      {
+        "url": "https://historicengland.org.uk/about/what-we-do/historic-england-and-english-heritage/",
+        "title": "Historic England and the English Heritage Trust",
+        "pin": "Opening explanation of the two organisations and the change on 1 April 2015",
+        "supports": "Historic England is the current common name of the Historic Buildings and Monuments Commission for England."
+      }
+    ],
+    "related": [
+      "place"
+    ]
+  },
+  "PLN-02": {
+    "title": "Two official guides point to different subsections",
+    "action": "retain",
+    "evidence": "Where should a Welsh file citing the old section 8(2) send someone preparing to demolish a listed building? The official Table of Destinations gives section 89(1) of the 2023 Act and the recording condition in section 97(5) and (6). The reverse table agrees. It traces section 89(2) to the former section 8(3).\n\nYet the Welsh Government’s Drafters’ Notes put the explanation of the change to section 8(2) under section 89(2). The entry for section 97 refers readers back to that same note. The explanation describes the new recording condition accurately. Follow its subsection number in the Act, though, and the works have already taken place without authorisation. A later consent authorises them from the grant.\n\nThe apparent numbering slip is in the accompanying material. It shows why a link that opens successfully can still send an owner to the wrong stage of the process.",
+    "consequence": "Preserve the original citation and date. Test the bilingual display in both directions with separate files for proposed demolition and completed works. Flag the notes for editorial review. Decide continuity for an older grant separately under the saving provisions.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/asc/2023/3/pdfs/asctod_20230003_en_001.pdf#page=15",
+        "title": "Historic Environment (Wales) Act 2023, Table of Destinations",
+        "pin": "Page 15, Planning (Listed Buildings and Conservation Areas) Act 1990, rows for section 8(2) and (3)",
+        "supports": "The table splits the old demolition rule between sections 89(1) and 97(5)–(6) and assigns former section 8(3) to section 89(2)."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2023/3/pdfs/asctoo_20230003_en_001.pdf#page=13",
+        "title": "Historic Environment (Wales) Act 2023, Table of Origins",
+        "pin": "Page 13, rows for section 89(1) and (2)",
+        "supports": "The reverse mapping identifies former section 8(3) as the source of section 89(2)."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2023/3/pdfs/ascod_20230003_en_001.pdf#page=35",
+        "title": "Welsh Government, Drafters’ Notes to the Historic Environment (Wales) Act 2023",
+        "pin": "Page 35, entry for section 89(2), and page 38, entry for section 97(5), (6), (8) and (9)",
+        "supports": "The note discussing the recording safeguard gives subsection (2) under section 89 and the later entry repeats the reference."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2023/3/section/89/2026-12-01",
+        "title": "Historic Environment (Wales) Act 2023",
+        "pin": "Section 89(1)–(3)",
+        "supports": "Subsection (1) addresses consent and compliance. Subsection (2) gives effect to a later consent for works already undertaken."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2023/3/section/97/2026-12-01",
+        "title": "Historic Environment (Wales) Act 2023",
+        "pin": "Section 97(5)–(6) and commencement note",
+        "supports": "The mandatory recording condition, treated as present if omitted, came into force on 4 November 2024."
+      }
+    ],
+    "related": [
+      "welsh"
+    ]
+  },
+  "PLN-03": {
+    "title": "A donkey and a fountain at Dartington",
+    "action": "narrow",
+    "evidence": "In Dill the Supreme Court considered a photograph of a Henry Moore sculpture at Dartington Hall. The substantial plinth and the apparent unity of the design helped explain how the whole might qualify as a building. The court offered an illustration. It made no ruling on that sculpture.\n\nTwo entries first listed at Dartington on 26 January 2026 let us try the same question. Both feature work by Willi Soukop. The Swan Fountain entry describes a spring feeding a basin and water flowing through the carved swans. A reader can see how the pieces function together. The Donkey entry describes a bronze about 90 centimetres high, its platform and stone base, and how the sculpture came to the garden after exhibition at Chelsea. It leaves the relationship between those parts and the ground unexplained.\n\nThe entries give substantial reasons for their special interest. Neither tells us everything considered in the underlying decision.",
+    "consequence": "Ask the assessor to identify the whole structure being listed and explain how its installation, size and permanence support that judgement. Reuse the existing description where it does that work. Keep sensitive fixing details in the assessment file.",
+    "sources": [
+      {
+        "url": "https://supremecourt.uk/uploads/uksc_2019_0001_judgment_12d990b85b.pdf#page=24",
+        "title": "Dill v Secretary of State for Housing, Communities and Local Government [2020] UKSC 20",
+        "pin": "Paragraphs 31(ii), 52–54 and 56",
+        "supports": "The court discusses size, permanence and physical attachment, and illustrates the importance of the plinth and design of a Dartington sculpture."
+      },
+      {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1494163",
+        "title": "National Heritage List for England, Swan Fountain, Dartington",
+        "pin": "Entry 1494163, Date first listed, Reasons for Designation and Details",
+        "supports": "The entry describes the basin, the water supply and how the carved sculpture forms part of the fountain."
+      },
+      {
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1494697",
+        "title": "National Heritage List for England, Donkey sculpture, Dartington",
+        "pin": "Entry 1494697, Date first listed, Reasons for Designation, History and Details",
+        "supports": "The entry records the exhibition, acquisition, dimensions, platform and stone base. It gives no account of attachment to the ground."
+      }
+    ]
+  },
+  "ENV-01": {
+    "title": "Two planning checklists miss a 5 April application",
+    "action": "retain",
+    "evidence": "An English council receives an application for a small development on 14 February 2024 and grants permission on 3 April. The developer applies to vary a condition on 5 April. Both the government’s planning guidance table and Dartmoor’s local validation checklist describe variations of exempt small developments applied for after 12 April 2024. That misses this file.\n\nRegulation 3(1) exempts the original permission because the application preceded 2 April. Paragraph (2) carries that exemption to the section 73 permission without imposing a further April deadline. Even moving the date in the guidance back ten days would add a test absent from paragraph (2).\n\nFrom 6 August 2026 a different exemption makes earlier grants relevant even outside a chain of variations. In the government’s example a fresh application seeks three more years for a four-year temporary car park. The combined seven years defeat the five-year exemption for temporary development.",
+    "consequence": "Grant notices already have to mention exemptions and the rule on earlier gain plans. Link the notice to the original application and permission. Check both sets of guidance against the 5 April example. For temporary development also read the periods in conditions on earlier permissions for the same development. A shared address alone cannot establish that connection.",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/guidance/biodiversity-net-gain",
+        "title": "Biodiversity net gain, planning practice guidance for England",
+        "pin": "Updated 31 July 2026, paragraph 016, second row of the section 73 table, and paragraph 004a, temporary car park example",
+        "supports": "The table uses 12 April for the later application. The worked example combines two grants for the same temporary use."
+      },
+      {
+        "url": "https://www.dartmoor.gov.uk/__data/assets/pdf_file/0033/193767/2025-Local-Validation-Checklist-final-Updated-4-11-26.pdf#page=59",
+        "title": "Dartmoor National Park Authority, Local Validation Checklist",
+        "pin": "Annex A, Variations of Planning Permissions, item (iii)",
+        "supports": "The local checklist also specifies a section 73 application after 12 April 2024 for a development originally exempt as non-major."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2024/47/regulation/3/2026-12-01",
+        "title": "Biodiversity Gain Requirements (Exemptions) Regulations 2024",
+        "pin": "Regulation 3(1)–(3)",
+        "supports": "The threshold is 2 April 2024 for the original small development. A later section 73 permission inherits the original exemption."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2026/790/pdfs/uksi_20260790_en.pdf#page=3",
+        "title": "Biodiversity Gain (Town and Country Planning) (Amendments and Transitional Provisions) (England) Regulations 2026",
+        "pin": "Regulations 1(2) and 3(a), inserting regulation 7B(1)–(8)",
+        "supports": "The new temporary development exemption has date and habitat conditions and aggregates the specified periods for the same temporary development."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2015/595/article/35/2026-12-01",
+        "title": "Town and Country Planning (Development Management Procedure) (England) Order 2015",
+        "pin": "Article 35(1)(za)(i)–(ii) and amendment note",
+        "supports": "From 12 February 2024 the notice requirements include information about exemptions, transitional arrangements and the effect of section 73(2D) on earlier gain plans."
+      }
+    ]
+  },
+  "ENV-02": {
+    "title": "Does the extension include the old well?",
+    "action": "retain",
+    "evidence": "The 25 July 2025 emissions forecast for Wressle in North Lincolnshire sends readers to a 16 July study of emissions from using the oil and gas sold. Section 5.2 cites a 24 July study. The dates identify successive versions. The later one adds an explanation of how cumulative impacts were assessed.\n\nBoth passages give the same range as the later study. Take its high production forecast and assume all oil and gas sold is burnt. The study attributes 917,999 tonnes of carbon dioxide equivalent to future sales from the whole field and 788,115 tonnes to the extension.\n\nWhich figure includes the existing well? Both do. The proposed pipeline would take gas from all three wells, so the extension figure already includes gas from the first well. Only the larger figure includes its oil. These are the applicant’s estimates. The comparison cannot establish which version informed any council decision.",
+    "consequence": "Link each reused figure to the version, scenario, product and wells covered. Show which assumptions the authority accepted for the project and for the wider comparison. Test whether a resident can trace the existing well’s gas through both estimates and challenge the allocation.",
+    "sources": [
+      {
+        "url": "https://apps.northlincs.gov.uk/application/pa-2024-275",
+        "title": "Wressle Field, Scope 1, 2 and 3 Emissions Forecast for Egdon Resources",
+        "pin": "North Lincolnshire PA/2024/275, document 2302940, version 3, 25 July 2025, sections 2 and 5.2, printed pages 5–6 and 21",
+        "supports": "The summary cites 16 July, the detailed results cite 24 July and both report the same range for use of the products sold."
+      },
+      {
+        "url": "https://apps.northlincs.gov.uk/application/pa-2024-275",
+        "title": "Wressle Field, Scope 3 Category 11 Emissions Assessment for Egdon Resources",
+        "pin": "North Lincolnshire PA/2024/275, document 2302941, version 3, 24 July 2025, version control, sections 2, 6.2–6.3 and 7.2, tables 6 and 7",
+        "supports": "The version history identifies the July revisions. Scenario B assumes combustion of all sold product. The tables allocate gas sales from all three wells to the extension."
+      }
+    ]
+  },
+  "LOC-01": {
+    "title": "Whose reasons does the record give?",
+    "action": "narrow",
+    "evidence": "The notice granting permission for a football stadium at Sawston explained the planning conditions and pointed readers to a report online. The planning officer’s report recommended refusal. The committee had approved the scheme in principle and left officers to resolve matters including ecology and access.\n\nIn Oakley the Court of Appeal distinguished two questions. Why was the officer satisfied that permission could now be granted? Why had the committee accepted development in the Green Belt against that recommendation? Regulation 7 addressed the first question. The committee owed separate reasons at common law on these facts. The court did not decide whether a particular document qualified as a substitute under regulation 7(4).\n\nTry a new English application. Article 35(1)(a) and (b) require reasons for ordinary conditions and for refusal. A grant notice can satisfy those provisions without explaining why the authority approved the scheme. For statistical consistency the government also tells councils to use the issue date on the notice.",
+    "consequence": "Separate the recommendation, committee resolution and delegated grant. Identify whose reasons each document contains. Reuse a statutory record for the grant only if the law requires it to record that decision, its date and its reasons. Do not assume that issue and decision dates coincide.",
+    "sources": [
+      {
+        "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2017/71",
+        "title": "Oakley v South Cambridgeshire District Council [2017] EWCA Civ 71",
+        "pin": "Paragraphs 1, 6, 10–13, 40–41, 55–60, 69 and 77",
+        "supports": "The notice, contrary officer recommendation, delegation and different duties to give reasons are recorded in the judgment."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2014/2095/regulation/7/2026-12-01",
+        "title": "Openness of Local Government Bodies Regulations 2014",
+        "pin": "Regulation 7(1)–(4)",
+        "supports": "The alternative statutory requirement must concern the decision in question and require the information in paragraph (3)(a) and (b)."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2015/595/article/35/2026-12-01",
+        "title": "Town and Country Planning (Development Management Procedure) (England) Order 2015",
+        "pin": "Article 35(1)(a)–(b), (1A) and (5)",
+        "supports": "The notice must give reasons for refusal or for the specified conditions. The rule about conditions excludes the biodiversity gain condition."
+      },
+      {
+        "url": "https://www.gov.uk/guidance/determining-a-planning-application",
+        "title": "Planning practice guidance for England, determining a planning application",
+        "pin": "Paragraphs 020 and 021, references 21b-020-20140306 and 21b-021-20140306",
+        "supports": "The guidance discusses where to find reasons for approval and recommends the issue date on decision notices for statistical consistency."
+      }
+    ]
+  },
+  "TRA-01": {
+    "title": "One minute moves the reporting deadline overnight",
+    "action": "narrow",
+    "evidence": "An English traffic authority issues a section 14(2) notice for its own qualifying road works. Suppose a restriction ends at 4.30 pm on 3 October 2028. The authority has until 6.30 pm to report the stop. Change the time to 4.31 pm and the deadline moves to 10 am on 4 October. At 8 pm the later closure could have ended hours ago with its final update still lawfully outstanding.\n\nThe Department for Transport already provides data for route planners. The power to require digital information commenced on 15 May 2026. Regulations made in November 2026 bring the main rules into force on 11 February 2027 for measures made after that date, with special treatment for amended older measures. The initial data can include anticipated times. The additional duty to report each actual start and stop begins on 2 October 2028 and covers section 14 measures for the authority’s own road works.",
+    "consequence": "Test the English service against both deadlines and repeat with a utility’s works outside that additional duty. Then make an earlier submission inaccurate. Regulation 10(1) gives two working days to correct it, starting on the date the authority becomes aware, even if there was no duty to report an actual stop. Display the legal expiry, expected closure and last reported event separately. A missing stop report alone cannot establish that a road remains closed.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2026/437/regulation/2/made",
+        "title": "Automated Vehicles Act 2024 (Commencement No. 2) Regulations 2026",
+        "pin": "Regulation 2(b)",
+        "supports": "Section 93 came into force on 15 May 2026."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2026/1202/pdfs/uksi_20261202_en.pdf#page=8",
+        "title": "Traffic Orders and Notices (Provision of Digital Information) (England) Regulations 2026",
+        "pin": "Preamble and regulations 1, 3, 4(1)–(2), 7–8, 9(5)(a)–(c) and 10(1), especially page 8",
+        "supports": "The instrument sets two commencement dates, permits anticipated timings and prescribes the additional duty and reporting windows for qualifying notices. The separate correction period begins with awareness of the inaccuracy."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2026/1202/pdfs/uksiem_20261202_en_001.pdf#page=2",
+        "title": "Department for Transport explanatory memorandum to SI 2026/1202",
+        "pin": "Paragraphs 4.3–4.4, 5.4–5.8, 5.10 and 6.5",
+        "supports": "The service covers England, allows voluntary data and leaves existing traffic order procedures in place."
+      },
+      {
+        "url": "https://www.gov.uk/guidance/digital-traffic-regulation-orders-d-tro-service",
+        "title": "Department for Transport, digital traffic regulation orders service",
+        "pin": "22 September 2025, Digital traffic regulation orders, The D-TRO service and Access the service",
+        "supports": "The department describes the electronic extract, its use for route planning and road closures, and registration for access."
+      }
+    ]
+  },
+  "REP-01": {
+    "title": "When has an amendment finished its work?",
+    "action": "pause",
+    "evidence": "Westminster’s drafting guidance recommends repealing an amendment once it has been completely superseded. Parliamentary Counsel advises leaving it alone while any part still operates. An amendment can continue to give the earlier Act its effect.\n\nTake an English miscarriage of justice claim on which entitlement was established in November 2008. Suppose only the amount is sent back for reassessment. The old rule requires the assessor to consider other convictions when valuing suffering and similar harm. The replacement regime allows deductions for other convictions from the total award. A later assessment cannot move this claimant across that divide.\n\nSection 16 of the Interpretation Act normally protects previous operation, accrued rights and related proceedings. Does the right to compensation carry every feature of the assessment method with it? Subsection (2) of the proposed repeal expressly preserves the amendment and the law governing the assessment. It should settle the question without requiring the claimant to establish a separate right to the old method.",
+    "consequence": "The saving still leaves the reader tracing the old amendment through another Act. Annotate section 28 with the Scottish exception and the 2008 test. Revisit repeal if a review of surviving claims and references shows that section 28 has been completely superseded in the territories concerned.",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/drafting-bills-for-parliament/2024-03-19-drafting-guidance#repeal-of-amendments",
+        "title": "Office of the Parliamentary Counsel drafting guidance",
+        "pin": "Paragraphs 6.1.6–6.1.10, Repeal of amendments",
+        "supports": "Westminster practice distinguishes complete supersession from an amendment that continues to operate and acknowledges a competing interpretation."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1995/35/section/28/2026-12-01",
+        "title": "Criminal Appeal Act 1995",
+        "pin": "Section 28, inserting section 133(4A)(c) of the Criminal Justice Act 1988",
+        "supports": "The original provision addresses other convictions when valuing suffering, harm to reputation or similar damage."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2008/4/section/61/2026-12-01",
+        "title": "Criminal Justice and Immigration Act 2008",
+        "pin": "Section 61(4), (7) and (9), especially new section 133A(3)(b), and commencement note",
+        "supports": "The replacement permits a deduction from the total for other convictions. It took effect on 1 December 2008 in England and Wales and Northern Ireland."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2008/4/schedule/27/paragraph/22/2026-12-01",
+        "title": "Criminal Justice and Immigration Act 2008",
+        "pin": "Schedule 27, paragraph 22(2) and (7)",
+        "supports": "The assessment amendments reach earlier applications only where entitlement remained undetermined before commencement."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2008/4/pdfs/ukpgaen_20080004_en.pdf#page=73",
+        "title": "Explanatory notes to the Criminal Justice and Immigration Act 2008",
+        "pin": "Paragraphs 439–441",
+        "supports": "The notes distinguish the previous treatment of other convictions from a deduction against the whole award."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/16/2026-12-01",
+        "title": "Interpretation Act 1978",
+        "pin": "Section 16(1)(b), (c) and (e)",
+        "supports": "The default saving covers past operation, accrued rights and associated proceedings and remedies unless a contrary intention appears."
+      }
+    ],
+    "related": [
+      "appeal"
+    ]
+  },
+  "INF-01": {
+    "title": "One late review, two different findings",
+    "action": "retain",
+    "evidence": "One seven-part request to a London planning authority sought records of a planning enforcement investigation and details of staff training on the Equality Act. In April 2025 the Information Commissioner agreed with the authority’s decision to split the work. The planning material fell under the Environmental Information Regulations. The training records were too far removed from a particular environmental measure and fell under the Freedom of Information Act.\n\nThe applicant asked for a review on 5 September 2024. The authority completed it on 6 December. The Commissioner found a statutory breach for the environmental material and poor practice for the rest. He ordered fresh responses under both regimes. The authority could still argue that compiling the environmental material alone would impose a manifestly unreasonable burden.",
+    "consequence": "Keep the trial and follow each item through review. Ask staff to identify which deadlines are binding, who can see each answer and which reasons for refusal remain open. Score the initial split and any later breach separately. A routing checklist alone would have given this file a pass. Limit this trial to authorities covered by the UK schemes.",
+    "sources": [
+      {
+        "url": "https://ico.org.uk/media2/t53e021k/ic-346143-x9b1.pdf#page=3",
+        "title": "Information Commissioner, Old Oak and Park Royal Development Corporation",
+        "pin": "IC-346143-X9B1, 8 April 2025, paragraphs 2–3, 5–10 and 54–58",
+        "supports": "The Commissioner accepted the split, distinguished the two consequences of the review delay and set different terms for the fresh responses."
+      }
+    ]
+  },
+  "INF-02": {
+    "title": "A refusal letter cannot always give the last date to complain",
+    "action": "narrow",
+    "evidence": "Northern Ireland’s Department for Regional Development refused part of a request on 21 June 2013. The applicant sought a review on 29 October and the department answered on 3 December. The Information Commissioner considered that the department could have declined the late application. The department chose to review the refusal anyway.\n\nThe regulator’s guidance gives a harder example. Later correspondence may first persuade an applicant that the authority holds more records. Under regulation 11 the applicant has 40 working days after the date on which they believe the authority failed to comply. Where that date is disputed the regulator examines the circumstances. A fixed expiry date calculated from dispatch could cut off a complaint too soon.",
+    "consequence": "Limit the trial to notices. The draft still needs the applicant’s account of the failure. Ask the applicant to make the representations in writing under regulation 11(2) and invite relevant dates. On acknowledgement, explain that the authority must notify its decision as soon as possible and within 40 working days after receipt. Scottish regulation 16 ties the applicant’s period to receipt or a missed step and allows the authority at most 20 working days.",
+    "sources": [
+      {
+        "url": "https://ico.org.uk/media2/migrated/decision-notices/1042596/fer_0536600.pdf#page=7",
+        "title": "Information Commissioner, Department for Regional Development",
+        "pin": "FER0536600, 28 October 2014, paragraphs 4, 6 and 29–30",
+        "supports": "The department carried out a review that the Commissioner considered it could have refused as late."
+      },
+      {
+        "url": "https://ico.org.uk/for-organisations/foi/freedom-of-information-and-environmental-information-regulations/internal-reviews-under-the-environmental-information-regulations-eir/#recognise",
+        "title": "ICO guidance on internal reviews under the environmental regulations",
+        "pin": "How do we recognise a request for an internal review? Examples 1 and 2",
+        "supports": "The regulator describes later discovery and misclassification, and explains how it approaches disputed dates."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2004/3391/regulation/11/2026-12-01",
+        "title": "Environmental Information Regulations 2004",
+        "pin": "Regulation 11(1)–(4)",
+        "supports": "Written representations and notification of the decision have different triggers and separate 40-working-day limits."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/16/2026-12-01",
+        "title": "Environmental Information (Scotland) Regulations 2004",
+        "pin": "Regulation 16(2) and (4)",
+        "supports": "The Scottish rules specify receipt or the due date for an omitted step, and 20 working days for notification."
+      }
+    ],
+    "related": [
+      "clocks"
+    ]
+  },
+  "INF-03": {
+    "title": "Unknown outcomes could reverse the comparison",
+    "action": "retain",
+    "evidence": "In the Cabinet Office’s 2025 return, the Home Office changed its initial decision in 72 of 374 reviews with a known outcome (19.3%). At the Department for Work and Pensions the figure was 151 of 464 (32.5%). These were reviews of requests where the authority initially withheld information. Both figures count partial reversals. Neither identifies a change of legal route.\n\nThe Home Office had 248 further reviews without a recorded outcome. Work and Pensions had seven. Suppose all seven led to reversals. That department’s rate would reach 158 of 471 (33.55%). With 137 reversals among the 248, the Home Office would overtake it at 209 of 622 (33.60%). With 136 it would still be behind. The calculation shows how much could change without predicting any outcome.",
+    "consequence": "Keep the sampled check of correspondence. Select requests by date of receipt and follow the same files to a second count. Record changes of regime separately from changes in disclosure. Check why outcomes are missing. If all were still open, sampling only completed reviews would have excluded 39.9% of the Home Office cases and 1.5% at Work and Pensions.",
+    "sources": [
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/6aa2c12462ec7fe7bedf5389/foi_statistics_2025_statistical_tables_V2.ods",
+        "title": "Cabinet Office, annual freedom of information tables for 2025, revised edition",
+        "pin": "Worksheet 14_IRs, table 14b, cells B20–F20 and B24–F24",
+        "supports": "The two departments’ totals, known outcomes, full confirmations, partial confirmations and overturns supply the counts in this comparison."
+      },
+      {
+        "url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-annual-2025/freedom-of-information-statistics-annual-2025-bulletin#internal-reviews",
+        "title": "Cabinet Office, annual freedom of information bulletin for 2025",
+        "pin": "Section 6.1, Internal reviews",
+        "supports": "The published measure combines full and partial reversals and uses reviews with a known outcome as the denominator."
+      }
+    ],
+    "related": [
+      "followup"
+    ]
+  },
+  "INF-04": {
+    "title": "What can close a complaint after the regulator accepts it?",
+    "action": "narrow",
+    "evidence": "A letter template released by the ICO in August 2025 accepts a complaint for investigation when a requested internal review has been outstanding for more than 40 working days. It also warns the applicant about what happens next. If the review arrives before allocation to a case officer and the applicant says nothing further, the case will close. A dissatisfied applicant should send the review and explain the remaining grounds.\n\nThe covering letter says staff can adapt or dispense with these templates. They show how an accepted case could end before investigation. They cannot tell us how often that happened, whether applicants were content, or whether the Information Commission has retained that wording since taking over on 30 September 2026.\n\nOn 13 December the regulator’s public route for an overdue review invited a complaint after 40 working days and asked for it within six weeks of a final response or last substantive contact. If that contact was the day the review was requested and silence followed, six weeks contain at most 30 weekdays. The suggested window could close before the invitation applies. Section 50(2)(b) asks about undue delay. It sets no six-week bar.",
+    "consequence": "For FOIA complaints, test a reminder at both stages and give one usable route where the authority has gone silent. Explain how to approach the Commission during a delay and how to keep a dispute open if the review then arrives. Distinguish refusals for failure to exhaust local review from later closure. Defer the proposed change to section 50(2)(a). It would address only the first. Check the grounds given for closing each case before inferring abandonment.",
+    "sources": [
+      {
+        "url": "https://ico.org.uk/media2/psan1i0g/ic-401667-d8g1-disclosure-2-foi-complaints-templates.pdf#page=21",
+        "title": "ICO, templates for freedom of information complaints",
+        "pin": "IC-401667-D8G1, disclosure 2, PDF page 21, additions to case acceptance letters",
+        "supports": "The two letters address acceptance without a review and the applicant’s response if the review arrives before allocation."
+      },
+      {
+        "url": "https://ico.org.uk/media2/5lpnr5jn/our-response-to-ic-401667-d8g1.pdf#page=1",
+        "title": "ICO response to the request for complaint templates",
+        "pin": "IC-401667-D8G1, 1 August 2025, page 1, Our response",
+        "supports": "Case officers may adapt the centrally held letters or choose their own wording."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/50/2026-12-01",
+        "title": "Freedom of Information Act 2000",
+        "pin": "Section 50(1)–(3)",
+        "supports": "Failure to exhaust a qualifying complaints procedure and withdrawal or abandonment are separate exceptions to the duty to decide."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2026/1015/made",
+        "title": "Data (Use and Access) Act 2025, ninth commencement regulations",
+        "pin": "SI 2026/1015, regulations 2–3",
+        "supports": "The office of Commissioner ended and functions transferred to the Commission on 30 September 2026 with continuity for existing business."
+      },
+      {
+        "title": "Information Commissioner, complaint route for an overdue review",
+        "url": "https://ico.org.uk/make-a-complaint/foi-and-eir-complaints/foi-and-eir-complaints/shared/results/a7/",
+        "pin": "Observed 13 December 2026, invitation to complain and timing of complaints",
+        "supports": "The same page gives the 40-working-day and six-week indications. A routing message cannot establish how the Commission would handle an individual complaint."
+      }
+    ],
+    "related": [
+      "changes"
+    ]
+  },
+  "DAT-01": {
+    "title": "Whose cases are missing from the exemption records?",
+    "action": "retain",
+    "evidence": "In its decision of 19 December 2025 the European Commission removed the immigration exclusion from its assessment of UK data protection for transfers from the EU. It relied on safeguards including fresh decisions for each relevant right, consideration of vulnerability and recorded reasons. The European Data Protection Board had encouraged it to monitor how the exemption was applied. Neither assessment supplies a rate of unjustified restrictions.\n\nThe Home Office audit faces a sampling problem. Paragraph 4B requires a record when the Secretary of State decides that giving effect to a right would be likely to prejudice the specified immigration objectives. Where an officer considers the exemption and decides against applying it, that paragraph requires no corresponding entry. A sample drawn solely from those records would miss the comparison group.",
+    "consequence": "Keep the audit. Draw a sample of access requests independently of the exemption records and check which restrictions can be traced back to reasons. For repeat requests, compare what the officer knew each time. Report missing records separately from cases where the duty never arose. Limit access to authorised reviewers and publish only aggregate findings.",
+    "sources": [
+      {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32025D2574#page=10",
+        "title": "European Commission, decision on UK data protection adequacy",
+        "pin": "Implementing Decision (EU) 2025/2574, recitals 8 and 37–39 and Article 1",
+        "supports": "The Commission assessed the amended safeguards and removed the immigration exclusion from its earlier adequacy decision."
+      },
+      {
+        "url": "https://www.edpb.europa.eu/system/files/documents/2025-10/edpb_opinion_202526_united_kingdom_adequacy_gdpr_en.pdf#page=14",
+        "title": "European Data Protection Board, Opinion 26/2025 on UK adequacy",
+        "pin": "Section 2.2.2, paragraphs 35–37",
+        "supports": "The Board acknowledged the safeguards and encouraged monitoring of their application."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/2/2026-12-01#schedule-2-paragraph-4A",
+        "title": "Data Protection Act 2018, Schedule 2",
+        "pin": "Paragraphs 4A(2)–(4) and 4B(1)–(2)",
+        "supports": "Fresh consideration applies on each occasion. The duty to record reasons attaches to the particular decision described in paragraph 4A(4)."
+      }
+    ]
+  },
+  "DAT-02": {
+    "title": "The search rule was in print before its backdated start",
+    "action": "retain",
+    "evidence": "On 29 November 2023 the Commons added a reasonable and proportionate search rule to the Data Protection and Digital Information Bill. New clause 7 already contained the proposed wording for UK GDPR Article 15(1A) and the date 1 January 2024. That Bill fell. On 23 October 2024 the government introduced a different Bill with the same paragraph and date in clause 78. It received Royal Assent on 19 June 2025.\n\nA reader on 1 January 2025 could therefore have found the words in two different Bills. Neither appearance made them an enacted amendment. The explanatory notes describe the provision as codifying case law, a separate question from when the statutory words acquired authority.",
+    "consequence": "Keep both historical views and label the status of every source. Test a search for that exact paragraph on 1 January 2025. The contemporaneous results should distinguish a failed Bill from a live proposal. The reconstructed law should credit the 2025 Act and show its deemed start. A publication date by itself cannot do all three jobs.",
+    "sources": [
+      {
+        "url": "https://hansard.parliament.uk/Commons/2023-11-29/debates/46EF0AA6-C729-4751-A3DA-6A3683EB8B87/details",
+        "title": "House of Commons, Data Protection and Digital Information Bill",
+        "pin": "29 November 2023, new clause 7(1)(a) and (5), and the decision immediately following",
+        "supports": "The Commons added the proposed paragraph and the 1 January 2024 date in November 2023."
+      },
+      {
+        "url": "https://bills.parliament.uk/bills/3430/news",
+        "title": "UK Parliament, progress of the Data Protection and Digital Information Bill",
+        "pin": "Latest news, end of the 2023–24 session",
+        "supports": "The earlier Bill made no further progress after prorogation."
+      },
+      {
+        "url": "https://bills.parliament.uk/publications/56527/documents/5211",
+        "title": "Data (Use and Access) Bill as introduced in the Lords",
+        "pin": "HL Bill 40, printed pages 91–92, clause 78(1)(a) and (5)",
+        "supports": "The new Bill repeats the proposed paragraph and the date of deemed effect."
+      },
+      {
+        "url": "https://bills.parliament.uk/bills/3825/stages",
+        "title": "UK Parliament, stages of the Data (Use and Access) Bill",
+        "pin": "Lords first reading and Royal Assent",
+        "supports": "The Bill was introduced on 23 October 2024 and received Royal Assent on 19 June 2025."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/78/enacted",
+        "title": "Data (Use and Access) Act 2025",
+        "pin": "Section 78(1)(a) and (5)",
+        "supports": "The enacted insertion is treated as having come into force on 1 January 2024."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2025/18/pdfs/ukpgaen_20250018_en.pdf#page=86",
+        "title": "Explanatory notes to the Data (Use and Access) Act 2025",
+        "pin": "Printed page 83, paragraphs 630–631",
+        "supports": "The notes describe the search requirement as codifying a principle in domestic case law."
+      }
+    ],
+    "related": [
+      "changes",
+      "masked"
+    ]
+  },
+  "CON-01": {
+    "title": "The car was still waiting for repair on day 35",
+    "action": "narrow",
+    "evidence": "A driver took possession of a used car on hire purchase on 17 April 2025. She reported a leak to the dealer on 17 May, day 30. The finance company said she asked to reject the car on 22 May, day 35, and was too late. The Financial Ombudsman accepted that she had agreed to repairs in time to stop the clock. The car remained unrepaired and the driver had been asked to pay half the cost. The Ombudsman upheld her complaint.\n\nNeither proposed deadline could yet be calculated. Both depend on the date of return and assume that the goods supplied in response still fail to conform. The decisive event came earlier, when she agreed to the repair. A receipt issued only on return would have missed the dispute.",
+    "consequence": "Record what the consumer asked for or agreed to, who was told and when. Distinguish a repair request from a fault report or a warranty enquiry. Leave the expiry date open while the repair is pending. Check separately under section 23(6) whether the trader has had reasonable time to repair or whether allowing that time would cause significant inconvenience. The demand for half the cost raises another question. Section 23(2)(b) makes the trader bear necessary costs where the consumer requires a repair. Agreement alone can stop the clock. The Ombudsman’s decision does not settle that separate costs question.",
+    "sources": [
+      {
+        "url": "https://www.financial-ombudsman.org.uk/decision/DRN-5816600.pdf#page=2",
+        "title": "Financial Ombudsman Service, complaint against MotoNovo Finance",
+        "pin": "DRN-5816600, pages 1–3, especially the discussion of section 22 on page 2",
+        "supports": "The finance company relied on the date of rejection. The Ombudsman found a timely agreement to repair, an unfinished repair and an open rejection period."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22/2026-12-01",
+        "title": "Consumer Rights Act 2015, time limit for short-term rejection",
+        "pin": "Section 22(3) and (6)–(8)",
+        "supports": "The waiting period begins with a request or agreement and ends when the consumer receives the goods supplied in response."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23/2026-12-01",
+        "title": "Consumer Rights Act 2015, repair and replacement",
+        "pin": "Section 23(2), (5) and (6)",
+        "supports": "Subsection (2)(b) deals with necessary costs. Subsection (6) also covers an agreement to repair and limits a switch of remedy."
+      }
+    ],
+    "related": [
+      "formal",
+      "rules"
+    ]
+  },
+  "CON-02": {
+    "title": "The heaters and the fireplaces needed different answers",
+    "action": "retain",
+    "evidence": "On 26 September 2022 Fischer Future Heat UK and Premier Radiators undertook to tell buyers that the rules for cancelling a sale of goods applied to their heaters. They carved out bespoke fireplaces. The same document separately addressed call-out charges for faulty products and required managers to check the advice sales staff gave. Leicester City Council accepted the undertakings. They record commitments by two traders and give no measure of how often a buyer was turned away.\n\nTry the same off-premises sale twice. A customer changes their mind about a fireplace made to their specifications. Regulation 28 excludes the ordinary cancellation route for those goods. Now the fireplace has a manufacturing fault that makes it of unsatisfactory quality at delivery. Section 19 gives the buyer a route to remedies even though the specification is identical.",
+    "consequence": "Keep the two questions about the sale and the reason for return. Include a standard heater sold with fitting work and a genuinely made-to-order fireplace. Test staff advice as well as screens. Check whether someone disputing the description ‘bespoke’ can reach a person before the claim is closed.",
+    "sources": [
+      {
+        "url": "https://www.leicester.gov.uk/sites/default/files/2026-03/Signed%20undertaking%20Fischer%20Future%20Heat%20and%20Premier%20Radiators%202022.pdf#page=4",
+        "title": "Leicester City Council, undertakings from Fischer Future Heat UK and Premier Radiators",
+        "pin": "26 September 2022, company undertakings 1(c)–(e), 1(o) and 2(a)",
+        "supports": "The cancellation undertaking distinguishes heaters from bespoke fireplaces. Separate undertakings address faults and spot checks of sales advice."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/28/2026-12-01",
+        "title": "Consumer Contracts Regulations 2013, exceptions to cancellation",
+        "pin": "Regulation 28(1)(b)",
+        "supports": "The exception covers goods made to the consumer’s specifications or clearly personalised."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19/2026-12-01",
+        "title": "Consumer Rights Act 2015, remedies for goods",
+        "pin": "Section 19(1) and (3)",
+        "supports": "A breach of the quality term in section 9 can give rise to rejection, repair, replacement or price reduction on their respective conditions."
+      }
+    ]
+  },
+  "CO-01": {
+    "title": "A 1% shareholder can require an audit",
+    "action": "narrow",
+    "evidence": "Suppose an otherwise exempt UK private company has issued 900 class A and 100 class B shares, each with a nominal value of £1. One member owns ten B shares. That is 1% of the company’s shares by number and nominal value, but exactly 10% of class B. A valid notice from that member during the financial year, at least one month before it ends, requires an audit under section 476.\n\nGOV.UK’s short guide already separates financial years at 6 April 2025. Its explanation of the 10% test omits the separate route through a class of shares. Companies House’s WebFiling help for micro-entities does mention it. We read both on 13 December 2026. GOV.UK’s data record an update on 14 October. The WebFiling server reports a modification on 3 December, so its wording on 1 December is uncertain.",
+    "consequence": "Clarify the member’s right beside the suggested balance-sheet declaration before building a calculator. Repeat the example with a member who owns ten A shares instead. Ten A shares represent only 1.11% of that class and 1% of the company, so the member cannot require this audit alone. The company’s size stays the same. There is no evidence here of a missed audit.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/476/2026-12-01",
+        "title": "Companies Act 2006, members’ right to require an audit",
+        "pin": "Section 476(1)–(3)",
+        "supports": "The nominal value test can be met within any class. The notice must fall within the prescribed part of the financial year."
+      },
+      {
+        "url": "https://www.gov.uk/audit-exemptions-for-private-limited-companies#if-shareholders-ask-for-an-audit",
+        "title": "GOV.UK, audit exemption for private limited companies",
+        "pin": "Dated threshold tables, Audit exemption statement and If shareholders ask for an audit",
+        "supports": "The guide gives both sets of thresholds and the section 476 statement, then describes ownership of 10% by number or value."
+      },
+      {
+        "url": "https://www.gov.uk/api/content/audit-exemptions-for-private-limited-companies",
+        "title": "GOV.UK content record for the audit exemption guide",
+        "pin": "updated_at and details.body, retrieved 13 December 2026",
+        "supports": "The record dates the update to 14 October 2026 and includes the guidance text. It does not identify which passage changed on that date."
+      },
+      {
+        "url": "https://ewf.companieshouse.gov.uk/help/en/stdwf/microExclusions.html",
+        "title": "Companies House WebFiling, micro-entity accounts exceptions",
+        "pin": "Audit exemptions, bullet on members requiring an audit, observed 13 December 2026",
+        "supports": "The filing help explicitly mentions 10% of any class of shares."
+      }
+    ],
+    "related": [
+      "changes"
+    ]
+  },
+  "FIN-01": {
+    "title": "A genuine firm and a genuine fund can both match",
+    "action": "narrow",
+    "evidence": "On 16 March 2026 the Financial Conduct Authority warned that an impostor had copied details of both Oberon Investments Limited and an authorised fund, TM Oberon Funds ICVC. A person checking those two names could find a genuine entry for each. The authorised firm had no connection with the impostor. The warning gives no evidence about whether anyone consulted Companies House.\n\nThe FCA already offers Firm Checker for a proposed purchase. It shows permissions and contact details. Its separate Financial Services Register can answer a historical question about authorisation when a product was bought. An appointed representative may have several principals, so the relevant principal may need to confirm which business it has agreed to cover.",
+    "consequence": "Test a link from Companies House to Firm Checker against finding the checker independently. In a simulation, let both names match but vary who supplied the contact number. Score whether the reader reaches the genuine firm through an independently obtained channel. Drop the link if it increases confidence in the copied offer without improving that check.",
+    "sources": [
+      {
+        "url": "https://www.fca.org.uk/news/warnings/oberonsyscom-clone-fca-firms#section-fca-authorised-firm-details",
+        "title": "FCA warning about an impersonation of Oberon Investments",
+        "pin": "16 March 2026, FCA authorised firm details, Funds cloned by this firm and How to protect yourself",
+        "supports": "The warning identifies both a genuine firm and an authorised fund and advises using contact details obtained through Firm Checker."
+      },
+      {
+        "url": "https://www.fca.org.uk/consumers/how-check-firm-individual-authorised#section-how-to-check-a-firm",
+        "title": "FCA, how to check a firm or individual is authorised",
+        "pin": "22 September 2026, How to check a firm, Firm information and contact details, and Appointed representatives",
+        "supports": "The FCA distinguishes current product checks from historic authorisation and describes how to confirm a representative’s permitted business with its principal."
+      }
+    ]
+  },
+  "FIN-02": {
+    "title": "Who sold the £300 fridge?",
+    "action": "retain",
+    "evidence": "A shop offers a £300 fridge on credit from a finance company. The company buys it from the shop under a prior arrangement, then sells it to the buyer. The FCA’s consumer page says a business providing its own credit falls outside the new rules. Its page for firms spells out an exception that fits this sale.\n\nSuppose the buyer signs on 15 July 2026, can use the money only for this fridge and owes three monthly payments of £100. Assume ordinary commercial fixed-sum credit, no interest, fees or security and no other exemption. Article 60F(7A)(b) brings the arrangement into regulation. An agreement the day before would escape this change. Yet the buyer and lender are the parties to the sale. Sections 11(1)(a) and 12(a) apply. The buyer can pursue the lender as seller for a breach. Section 75 gives no additional claim here.\n\nKeep the price, payment plan and date. Let the shop sell the fridge to the buyer, with the same lender financing it by prior arrangement. Now sections 11(1)(b) and 12(b) apply. A claim against the shop for breach of the sale contract can also be brought against the lender under section 75. The cash price of the single item clears £100 even though none of the three payments does.",
+    "consequence": "Record who offered the goods, who sold them, who extended credit, the date and how the money could be used. A single field asking whether the agreement is regulated gives the same answer in both July sales. It cannot identify the right basis of the claim.",
+    "sources": [
+      {
+        "url": "https://www.fca.org.uk/consumers/buy-now-pay-later#tab-1893206",
+        "title": "FCA, Buy Now Pay Later for consumers",
+        "pin": "6 August 2026, What’s regulated, What’s not regulated and Refunds",
+        "supports": "The consumer explanation distinguishes same-business credit from third-party finance and identifies the date of entry into the agreement."
+      },
+      {
+        "url": "https://www.fca.org.uk/firms/regulating-buy-now-pay-later#section-who-this-applies-to",
+        "title": "FCA, regulating Buy Now Pay Later",
+        "pin": "15 July 2026, Who this applies to",
+        "supports": "The FCA identifies the additional case in which an arrangement with a merchant makes the lender the legal supplier."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2025/859/made#article-3",
+        "title": "Financial Services and Markets Act 2000 (Regulated Activities etc.) (Amendment) Order 2025",
+        "pin": "SI 2025/859, articles 1 and 3(3), inserting article 60F(7A)–(7C) into the Regulated Activities Order",
+        "supports": "Article 60F(7A)(b) expressly covers the lender’s prior purchase arrangement. The date of the agreement and absence of security over land matter."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/75/2026-12-01",
+        "title": "Consumer Credit Act 1974, creditor liability for supplier breaches",
+        "pin": "Section 75(1) and (3)",
+        "supports": "The statutory price test uses the cash price of the single item. Liability still depends on the type of agreement, the supplier claim and other exclusions."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2001/544/article/60F/2026-12-01",
+        "title": "Regulated Activities Order 2001, instalment exemptions",
+        "pin": "Article 60F(2), (7A)–(7C)",
+        "supports": "The different-party and onward-sale routes remove the exemption subject to the specified conditions and exceptions."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/11/2026-12-01",
+        "title": "Consumer Credit Act 1974, restricted use",
+        "pin": "Section 11(1)(a)–(b) and (3)",
+        "supports": "The other party to the financed sale matters. A restriction on paper alone might leave the buyer free in fact."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/12/2026-12-01",
+        "title": "Consumer Credit Act 1974, credit involving a supplier",
+        "pin": "Section 12(a)–(c)",
+        "supports": "These categories distinguish the creditor’s own sale from a sale by someone else under prior arrangements. Only (b) and (c) are listed in section 75(1)."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/189/2026-12-01",
+        "title": "Consumer Credit Act 1974, interpretation",
+        "pin": "Section 189(1), supplier and regulated deferred payment credit agreement",
+        "supports": "The creditor is the supplier in a section 11(1)(a) transaction. The definition of regulated deferred payment credit refers to article 60F."
+      }
+    ]
+  },
+  "LX-IMM-01": {
+    "action": "retain",
+    "title": "Two changes on the same day need different answers",
+    "evidence": "Someone in the UK applies for settlement on the Private Life route on 28 July 2025. Assume a valid application still awaiting a decision on 29 July. Two sets of changes to that route take effect that morning. Only the list containing APP PL5, which rewrites PL 15.1 on continuous residence, expressly protects earlier applications for permission to stay.\n\nWould that cover this application? We think so. Paragraph 6.2 includes leave to remain in the definition and settlement can mean indefinite leave to remain. APP PL5 itself changes a settlement rule. There is room to question that reading. The definitions yield to a contrary intention, and PL 18 distinguishes settlement from a shorter permission to stay.\n\nOn our reading the old PL 15.1 survives for this case. The same saving does not cover APP PL1 to APP PL4, which include the changes to PL 14. Odelola illustrates why the context of a change matters to someone already waiting. One date beside the appendix cannot capture the distinction.",
+    "consequence": "Test each amending instruction separately. Let the reader see where a choice of text depends on interpretation. Sometimes even the day of the change needs a second source. Both changes in CP 1373 depended on a treaty entering into force. The treaty record supplies 6 August 2025. Selecting a version cannot decide whether the settlement requirements are met.",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-836-24-june-2025/statement-of-changes-to-the-immigration-rules-hc-836-24-june-2025-accessible#implementation",
+        "title": "Statement of changes to the Immigration Rules: HC 836, 24 June 2025 (accessible)",
+        "pin": "Implementation, last two groups and Changes to Appendix Private Life, APP PL1–5",
+        "supports": "The groups take effect on the same date. Only the last group carries this saving. APP PL5 changes the continuous residence provisions."
+      },
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/6a63207ce2d191f0bc8b6e4c/Immigration_Rules_-_Archive_22-07-25.pdf#page=25",
+        "title": "Home Office, Immigration Rules in the week ending 28 July 2025",
+        "pin": "Paragraph 6.2(b) and definitions, pp 8, 25 and 32. Private Life, PL 11.3, PL 14 to 15 and PL 18, pp 1352–55",
+        "supports": "The general definitions admit the wider meaning. PL 18 deals separately with settlement and a possible grant of limited permission."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/immigration-rules-archive-22-july-2025-to-28-july-2025",
+        "title": "Home Office, Immigration Rules archive, 22 to 28 July 2025",
+        "pin": "Archive dates, documents and update history",
+        "supports": "This is the archived edition. The July 2026 correction notice concerns the Graduate route, GR 9.3 and GR 9.4."
+      },
+      {
+        "url": "https://publications.parliament.uk/pa/ld200809/ldjudgmt/jd090520/odelol.pdf#page=4",
+        "title": "Odelola v Secretary of State for the Home Department [2009] UKHL 25",
+        "pin": "Lord Hoffmann, paragraphs 3–8",
+        "supports": "The language and context matter. In that case a change applied to an undecided application."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-cp-1373-5-august-2025/statement-of-changes-to-the-immigration-rules-cp-1373-5-august-2025-accessible#implementation",
+        "title": "Statement of changes to the Immigration Rules: CP 1373, 5 August 2025 (accessible)",
+        "pin": "Implementation, paragraphs 9.1 and APP UEATS1",
+        "supports": "Both depend on the treaty entering into force."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/ukfrance-agreement-on-the-prevention-of-dangerous-journeys-cs-france-no22025",
+        "title": "Foreign, Commonwealth & Development Office, UK–France agreement on the prevention of dangerous journeys",
+        "pin": "Details, entry into force and republication as Treaty Series 39",
+        "supports": "The agreement entered into force on 6 August 2025."
+      }
+    ],
+    "related": [
+      "immigration",
+      "omissions",
+      "implementation",
+      "references"
+    ]
+  },
+  "LX-CRIM-01": {
+    "action": "narrow",
+    "title": "When ‘none’ should have been ‘any’",
+    "evidence": "For an adult aged at least 21 at conviction in England and Wales, the new presumption in section 277A has a conviction threshold of 22 March 2026. It also needs an available suspended sentence order, a term of at most twelve months and no statutory exclusion. Exceptional circumstances can then justify departing from it.\n\nOn 10 July 2026 the Sentencing Council corrected “none” to “any” in guidance on when to consider discretionary suspension. On 6 August it changed the list itself. Following Morgan, it separated exceptional circumstances from the statutory exclusions. The revised wording directs the court towards immediate custody after the qualifying finding of exceptional circumstances, without another pass through the table.\n\nIn Wilson, the offence took place on 29 December 2023. The conviction came after 22 March 2026, so the judge considered the new presumption. On 14 July the judge found no exclusion under subsection (3), found exceptional circumstances under subsection (2), considered discretion and ordered 18 weeks’ immediate custody. Paragraph 39 refers to discretion under section 278. For this cohort a special custodial sentence under that section actually prevents suspension. Query the reference. The discrepancy alone tells us neither what influenced the judge nor whether the sentence would differ.",
+    "consequence": "Keep a row per offence. Add one for the hearing, since another offence dealt with at the same time can affect availability. Record whether the order was available, the presumption applied, any exception was engaged and the court exercised discretion. A sentence length and conviction date alone cannot test these branches.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2026/2/section/1/enacted",
+        "title": "Sentencing Act 2026, suspension of short terms",
+        "pin": "Section 1, insertion of section 277A",
+        "supports": "Conviction date, age, term, availability and the exceptional circumstances test."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2026/2/section/49/enacted",
+        "title": "Sentencing Act 2026, commencement",
+        "pin": "Section 49(4)",
+        "supports": "Sections 1 and 2 commence at the end of the two-month period beginning with passage."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/277A/2026-03-22",
+        "title": "Sentencing Code, presumption of suspension",
+        "pin": "Section 277A(1)–(3), 22 March 2026",
+        "supports": "The date is a threshold for the new presumption. Subsection (3) excludes cases separately from subsection (2)."
+      },
+      {
+        "url": "https://sentencingcouncil.org.uk/updates/correction-to-imposition-of-community-and-custodial-sentences-guideline/",
+        "title": "Sentencing Council, Correction to Imposition of community and custodial sentences guideline",
+        "pin": "10 July 2026, corrected final paragraph under question 3 · © Crown copyright",
+        "supports": "The Council dates the edit to 20 May and identifies the altered quantifier in guidance for convictions on or after 22 March."
+      },
+      {
+        "url": "https://www.judiciary.uk/wp-content/uploads/2026/07/14-July-2026-Faris-WILLSON-Sentencing-Remarks-46XY1078424.pdf#page=6",
+        "title": "R v Faris Wilson, sentencing remarks",
+        "pin": "14 July 2026, paragraphs 1–4, 8, 36–40 and 42",
+        "supports": "The offence preceded the change. The conviction followed it. The judge separates exclusions, exceptional circumstances and discretion. Paragraph 39 names section 278."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/277/2026-07-14",
+        "title": "Sentencing Code, availability of a suspended order",
+        "pin": "Section 277(2)–(3B), especially (2A)(b) and (3A)",
+        "supports": "For the later cohort a section 278 sentence for this offence or a specified sentence for another offence on the occasion can exclude suspension."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/278/2026-07-14",
+        "title": "Sentencing Code, special custodial sentence",
+        "pin": "Section 278, heading and subsection (1)",
+        "supports": "This provision concerns offenders of particular concern. It is not a general discretion to suspend."
+      },
+      {
+        "url": "https://sentencingcouncil.org.uk/updates/amendment-to-imposition-of-community-and-custodial-sentences-guideline-as-a-result-of-case-law/",
+        "title": "Sentencing Council, Amendment to Imposition of community and custodial sentences guideline as a result of case law",
+        "pin": "6 August 2026, explanation and amended wording · © Crown copyright",
+        "supports": "The Council explains the change following Morgan. Its summary uses “must” and its published replacement wording uses “should”."
+      },
+      {
+        "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1181",
+        "title": "Fiona Hodge and others v R [2026] EWCA Crim 1181",
+        "pin": "Paragraphs 28–30",
+        "supports": "The Court of Appeal quotes Morgan on the table and reproduces the subsequent guideline."
+      }
+    ],
+    "related": [
+      "suspension",
+      "convictions",
+      "proofs"
+    ]
+  },
+  "LX-MAINT-01": {
+    "action": "retain",
+    "title": "The farming system a search did not find",
+    "evidence": "The Law Commission told Parliament about a late eighteenth-century statute about inclosure that looked obsolete. Its team found no use for the Act in legal or historical sources. During consultation a solicitor identified its importance to a traditional farming system on the Isle of Axholme and in parts of Nottinghamshire.\n\nThere is a limit to the example. Paragraph 10 of the Commission’s evidence gives the place, century, subject and professional role of the respondent. It gives no chapter number or text of the submission. It supports the need to test a negative search. It cannot by itself identify which provisions still matter today.\n\nThere is also a risk that survives even a complete search for past users. Parliamentary Counsel advises against generally repealing an amending provision while its amendment still has work to do. A future application can turn on the continuing operation of the amendment.",
+    "consequence": "Publish a file for each proposition about a provision, including those dropped from the Bill. Record who was approached, the missing response or reference, any residual use and the reason for leaving the law alone. For a textual amendment include the receiving provision, every territorial version and the cases left under the previous wording. Apply that test first to REP-01.",
+    "sources": [
+      {
+        "url": "https://committees.parliament.uk/writtenevidence/45595/html",
+        "title": "Law Commission, evidence on the draft Deregulation Bill, DDB0205",
+        "pin": "16 September 2013, paragraphs 8–12, especially paragraph 10",
+        "supports": "An example of a use discovered by consultation after legal and historical research drew a blank."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/drafting-bills-for-parliament/2024-03-19-drafting-guidance#repeal-of-amendments",
+        "title": "Office of the Parliamentary Counsel drafting guidance",
+        "pin": "Paragraphs 6.1.6–6.1.10, Repeal of amendments",
+        "supports": "Westminster practice distinguishes complete supersession from an amendment that continues to operate and acknowledges a competing interpretation."
+      }
+    ],
+    "related": [
+      "repeal",
+      "REP-01",
+      "appeal"
+    ]
+  },
+  "LX-MAINT-02": {
+    "action": "narrow",
+    "title": "Does an old plan get fifteen extra years?",
+    "evidence": "Take a Welsh local development plan adopted on 3 January 2016. Does it cease to be the plan at the end of the period stated in it? Section 19(9) of the Planning (Wales) Act 2026 appears to say yes. A second Act switches off that subsection for plans adopted before 4 January 2016. A plan adopted one day later falls outside this saving.\n\nNow take an objection to a blight notice under ground 4. For land identified in the old plan, the usual period in section 326(5)(a) starts on the day the counter-notice is served. The saving replaces its end point. Count 15 years from the date of the counter-notice, which could differ from the day of service. A longer period specified in the notice needs a separate check. None of this extends the plan by 15 years.\n\nAfter the Senedd committee queried expiry, the Counsel General explained the clarification and the move of the blight provision from a later paragraph. Both can be traced in Welsh and English. This tests the enacted scheme ahead of full commencement. The Welsh Government expects the new framework in October 2027.",
+    "consequence": "Use the existing committee and drafting record. For each boundary affected by scrutiny, test a case in both languages. Here we need the adoption date, the date on the counter-notice, the day of service and the question being decided. Check the appointed days under both Acts before applying either rule.",
+    "sources": [
+      {
+        "url": "https://laiddocuments.senedd.wales/cr-ld17593-en.pdf#page=84",
+        "title": "Report on the Planning (Wales) Bill and the Planning (Consequential Provisions) (Wales) Bill",
+        "pin": "Recommendation 4 and preceding discussion of section 19(9) · © Senedd Commission Copyright 2025",
+        "supports": "Stakeholders raised uncertainty about expiry. The committee asked the Counsel General to consider clarification."
+      },
+      {
+        "url": "https://record.senedd.wales/Committee/15719",
+        "title": "Senedd, Legislation, Justice and Constitution Committee",
+        "pin": "19 January 2026, Counsel General on amendments 21 and 22",
+        "supports": "Amendments 21 and 22 address recommendation 4. The blight rule moved from a later paragraph."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/6/section/19/enacted",
+        "title": "Planning (Wales) Act 2026, local development plans",
+        "pin": "Section 19(5)–(6) and (9)",
+        "supports": "The period specified in a plan normally determines the end of its status under the new provision."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/7/schedule/5/paragraph/11/enacted",
+        "title": "Planning (Consequential Provisions) (Wales) Act 2026",
+        "pin": "Schedule 5, paragraph 11(1)–(2)",
+        "supports": "The adoption cut-off and the new end point measured from the date of the counter-notice."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/6/section/326/enacted",
+        "title": "Planning (Wales) Act 2026, objections to blight notices",
+        "pin": "Section 326(4)–(5), especially ground 4 and subsection (5)(b)",
+        "supports": "The period begins on service. Subsection (5)(b) provides for a longer period specified in the counter-notice."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/6/section/19/enacted/welsh",
+        "title": "Deddf Cynllunio (Cymru) 2026",
+        "pin": "Adran 19(5)–(6), (9)",
+        "supports": "The Welsh text ties the end of the plan to the period in subsection (5)."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/7/schedule/5/paragraph/11/enacted/welsh",
+        "title": "Deddf Cynllunio (Darpariaethau Canlyniadol) (Cymru) 2026",
+        "pin": "Atodlen 5, paragraff 11(1)–(2)",
+        "supports": "The Welsh text also gives 4 January 2016 and the 15-year period."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/6/section/326/enacted/welsh",
+        "title": "Deddf Cynllunio (Cymru) 2026, gwrth-hysbysiadau",
+        "pin": "Adran 326(4)–(5)",
+        "supports": "The Welsh text also starts the period with service and allows a longer stated period."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/6/enacted#section-409",
+        "title": "Planning (Wales) Act 2026",
+        "pin": "Section 409(1)–(3)",
+        "supports": "Sections 19 and 326 require an appointed day under the principal Act."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asc/2026/7/enacted#section-5",
+        "title": "Planning (Consequential Provisions) (Wales) Act 2026, coming into force",
+        "pin": "Section 5(1)–(2)",
+        "supports": "Schedule 5 requires an appointed day."
+      },
+      {
+        "url": "https://www.gov.wales/consolidation-planning-law",
+        "title": "Welsh Government, consolidation of planning law",
+        "pin": "Implementation and commencement of the Acts",
+        "supports": "The published date is an expectation. The start of the new framework still depends on further instruments."
+      }
+    ],
+    "related": [
+      "welsh",
+      "changes"
+    ]
+  },
+  "TX-01": {
+    "title": "When £900 still means two payments of £450",
+    "action": "narrow",
+    "evidence": "Suppose the income tax left after deductions for 2025–26 is £900. That misses the £1,000 minimum for payments on account for 2026–27. Now change the earlier figures to £5,000 assessed and £4,000 deducted. The £1,000 left is exactly one fifth of the assessment. Both tests are met. Assume ordinary UK income tax only, with all adjustments already made and no direction disapplying the rules.\n\nNow the taxpayer makes a valid, timely claim explaining why only £900 will remain for 2026–27. Section 59A(4) sets each instalment at half that estimate. Testing £900 against the minimum again would erase two £450 payments. HMRC’s instructions expressly say that reduced payments totalling below £1,000 remain payable. The paper calculation also puts the claim after the two tests.",
+    "consequence": "Test the same £900 in both places. Ask HMRC staff and software suppliers to distinguish a change to last year’s assessment from a claim about this year. Keep the equality checks and reconcile the conflicting manual instructions first. Remaking the threshold regulations would leave this distinction untouched. We have no evidence that HMRC bills either case wrongly.",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A/2026-12-01",
+        "title": "Taxes Management Act 1970",
+        "pin": "Section 59A(1)–(5), (8)–(10), especially (4) and (4A)",
+        "supports": "The initial tests use the preceding year. A reasoned claim about a lower positive excess for the current year resets each payment to half the stated amount. A later assessment or amendment of the preceding year has a separate rule."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1997/2491/made",
+        "title": "Payments on account amendment of 1997",
+        "pin": "Regulation 2, amending regulation 4 of SI 1996/1654",
+        "supports": "The prescribed fraction changed from one quarter to one fifth."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2008/838/made",
+        "title": "Payments on account amendment of 2008",
+        "pin": "Regulations 1 and 2, amending regulation 3 of SI 1996/1654",
+        "supports": "The cash minimum rose to £1,000 from 2009–10."
+      },
+      {
+        "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam1010",
+        "title": "HMRC guidance on calculating payments on account",
+        "pin": "SAM1010, Exceptions, second bullet and final note",
+        "supports": "The exclusion uses more than 80% deducted. The note confirms payments totalling less than £1,000 after a claim remain payable."
+      },
+      {
+        "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam121490",
+        "title": "HMRC instructions on notional tax and payments on account",
+        "pin": "SAM121490, opening explanation and final paragraph",
+        "supports": "The opening includes exactly 80% deducted in the exclusion. The closing instruction concerns removing payments where the test excludes them."
+      },
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/69c4fc274a06660f0854422a/SA110-Notes-2026.pdf#page=26",
+        "title": "HMRC Tax Calculation Summary notes for 2025–26",
+        "pin": "Pages TCSN 26–27, boxes A356–A361",
+        "supports": "Both strict less-than comparisons precede the reduction claim and the choice of instalment."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1996/1654/made",
+        "title": "Income Tax (Payments on Account) Regulations 1996 as made",
+        "pin": "Regulations 1–4",
+        "supports": "The original regulations link the cash amount to section 59A(1)(c) and the fraction to section 59A(1)(d). The two subsequent instruments amend these provisions separately."
+      }
+    ],
+    "related": [
+      "boundaries",
+      "formal"
+    ]
+  },
+  "EM-01": {
+    "title": "A copied answer can carry the hirer’s mistake",
+    "action": "narrow",
+    "evidence": "HMRC already lets someone who completes Check Employment Status for Tax download or print their answers, the result and the reasons. The tool can leave status undecided. Someone who stops halfway has to start again. A second copy would neither settle an uncertain case nor recover an unfinished session.\n\nConsider the question of sending someone else to do the work. HMRC reports actual cases where a contract allowed substitution but also let the client reject a proposed substitute. Clients gave incorrect answers in the tax tool. The October 2026 employment rights guidance for Great Britain asks what happens in practice if the contract promises a choice but the individual has to do the work personally. The same printed answer could mislead a second reader.",
+    "consequence": "Test a short supplement to the existing printout. Give a worker and a hirer separate space to record who could refuse a substitute, an actual example if there is one and any disagreement. Using fictional cases, compare advisers who see the tax result at the start with those who see it only after assessing the facts. Stop reuse if it makes them less likely to spot a restriction. HMRC gives no rate of error or evidence of mistakes spreading between enquiries.",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11170",
+        "title": "HMRC on the output of Check Employment Status for Tax",
+        "pin": "ESM11170, opening paragraph, possible outcomes and final paragraph",
+        "supports": "The completed answers and reasoning can be retained by the participant. The service has no save-and-return facility for unfinished sessions and includes undetermined outcomes."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/help-to-comply-with-the-reformed-off-payroll-working-rules-ir35-gfc4/making-status-determinations-part-8#information-you-need-to-use-the-cest-tool",
+        "title": "HMRC guidance on making off-payroll status determinations",
+        "pin": "Guidelines for Compliance 4, part 8, Information you need to use the CEST tool, paragraphs on personal service",
+        "supports": "HMRC records incorrect answers when substitution was subject to rejection and describes the need to check both terms and practice."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/employment-status-and-employment-rights/employment-status-and-rights-support-for-individuals#assessing-your-employment-status-and-knowing-your-rights",
+        "title": "Employment status and rights for individuals",
+        "pin": "14 October 2026, introduction and Assessing your employment status and knowing your rights",
+        "supports": "The guidance distinguishes the Great Britain rights categories from tax status and illustrates personal performance despite written permission to send someone else."
+      }
+    ],
+    "related": [
+      "employment",
+      "outcomes"
+    ]
+  },
+  "EM-02": {
+    "title": "Who could take the calls?",
+    "action": "retain",
+    "evidence": "In Forkuoh a vehicle recovery control room had to keep its phones staffed overnight. There was no set break rota. The call handler often ate or studied at his desk. The tribunal nevertheless found that a controller could cover his work and there was enough quiet time after midnight to take a break away. It dismissed the complaint in September 2025. A count of breaks spent at the desk would have missed the decisive evidence.\n\nParagraph 40 describes adequate arrangements for shifts of six hours or more. Would an adult working exactly six hours be entitled to the break under regulation 12(1)? Go back to paragraph 24. The ordinary statutory trigger is more than six hours of daily working time. An employer can cover a wider group.\n\nThe original study left Grange at the point where the case went back to the tribunal. After excluding late claims and days off, 14 working days remained. Abellio conceded it could not show that arrangements allowed breaks on those days. The complaint succeeded for all 14 days. The Employment Appeal Tribunal upheld the £750 award, which reflected evidence about Mr Grange’s health.",
+    "consequence": "Keep the Great Britain rota exercise. Take an adult working 12 hours with no special exception or modifying agreement. Try the shift twice, changing only whether the colleague on duty can take calls for 20 uninterrupted minutes. Ask who could leave the desk, and when. Then hold the cover constant and compare six hours of daily working time with six hours and one minute. They cannot tell us how often breaks are missed or set a price per missed break.",
+    "sources": [
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/6992d282ceeaa48d377f6b8f/Mr_A_Forkuoh_v_DRS_Kent_Limites_6009169-2025_reserved_judgment.pdf#page=9",
+        "title": "Forkuoh v DRS Kent Ltd, Employment Tribunal 6009169/2025",
+        "pin": "26 September 2025, paragraphs 12, 15–17, 24 and 37–41",
+        "supports": "The tribunal considered who could cover the desk and how the shift operated, including the quieter period after midnight. This was a first-instance finding. Compare the statutory test in paragraph 24 with the description of the arrangements in paragraph 40."
+      },
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/599d779fe5274a28b579096c/Mr_L_Grange_v_Abellio_London_Ltd_2303118-2014_Remedy.pdf#page=4",
+        "title": "Grange v Abellio London Ltd, Employment Tribunal 2303118/2014",
+        "pin": "Judgment on remedy, paragraphs 14–16 and 20–22",
+        "supports": "The tribunal identified the period still in time, excluded absence, recorded the concession on the remaining days and assessed the effect on health."
+      },
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/5c800fb5ed915d07d5dd1b2a/Mr_L_Grange_v_Abellio_London_Ltd_UKEAT_0304_17_JOJ.pdf#page=8",
+        "title": "Grange v Abellio London Ltd, second appeal, UKEAT/0304/17/JOJ",
+        "pin": "Paragraphs 15–17, 19–22 and 70–73",
+        "supports": "The appeal judgment records the 14 days and explains why the evidence supported £750. Both the appeal and cross-appeal failed."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/12/2026-12-01",
+        "title": "Working Time Regulations 1998",
+        "pin": "Regulation 12(1)–(5)",
+        "supports": "For the ordinary adult example the working day exceeds six hours and the default break is 20 uninterrupted minutes. Agreements and the distinct young-worker rule matter."
+      }
+    ]
+  },
+  "SS-01": {
+    "title": "A payroll mistake reported accurately",
+    "action": "narrow",
+    "evidence": "For 16 February to 15 March 2024, Ms Riley’s gross taxable earnings were £725.34. Her employer wrongly deducted £27.60 in tax and accurately reported the £697.74 she received. That put her below the then £722 earnings threshold for exemption from the benefit cap. The cap reduced that month’s Universal Credit by £1,264.83. The employer refunded the tax later.\n\nIn a decision published on 27 November 2026 the Upper Tribunal upheld the reduction. The report matched the payment, and the mistaken deduction did not take the payment outside the statutory definition of employed earnings. The judge contrasted a previous case where a refund of a uniform deposit had been counted as earnings. There the classification itself was wrong.",
+    "consequence": "In Great Britain, start with a breakdown available on request and prompts where a figure is disputed. Show the amount paid, what counted as earnings, which period was used and any threshold crossed. Let claimants query each point and challenge the award. Moving the payday would not have answered Ms Riley’s complaint. DWP says it usually adjusts shifted monthly paydays automatically. Neither source measures failures or establishes that another routine notice would help.",
+    "sources": [
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/6b0991e044b16eb36a9dc0ab/UA-2025-001710-USTA.pdf#page=2",
+        "title": "Riley v Secretary of State for Work and Pensions [2026] UKUT 415 (AAC)",
+        "pin": "Paragraphs 2, 10 (findings 3–6), 17–23 and 25–28",
+        "supports": "The figures, the reimbursement, the two grounds under regulation 61(3)(b) and the distinction from the uniform deposit in NM are in the reasons. The appeal was dismissed."
+      },
+      {
+        "url": "https://www.gov.uk/administrative-appeals-tribunal-decisions/lisa-riley-v-secretary-of-state-for-work-and-pensions-uc-2026-ukut-415-aac",
+        "title": "Upper Tribunal publication record for Riley",
+        "pin": "Decision date and publication date",
+        "supports": "The tribunal decided the appeal on 26 October and published it on 27 November 2026."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2013/376/regulation/61/2026-12-01",
+        "title": "Universal Credit Regulations 2013",
+        "pin": "Regulation 61(2)–(7)",
+        "supports": "The exceptions to using reported information differ from the powers to move earnings between assessment periods."
+      },
+      {
+        "url": "https://www.gov.uk/guidance/universal-credit-and-earnings#if-youre-paid-monthly-and-your-payday-changes",
+        "title": "DWP guidance on Universal Credit and earnings",
+        "pin": "If you’re paid monthly and your payday changes, and the following section on more frequent pay",
+        "supports": "DWP describes usual automatic adjustment for a shifted monthly payday and invites claimants to raise apparent discrepancies through their account."
+      }
+    ]
+  },
+  "RG-01": {
+    "title": "The register listed £184 less for two exams",
+    "action": "narrow",
+    "evidence": "On 21 April 2026 the Solicitors Regulation Authority announced the fees for the new academic year in England and Wales. Its notice applies the change to candidates booking to take the exams from October 2026 onwards. For someone sitting both parts of the Solicitors Qualifying Examination at the new rates, the fees add up to £5,092.\n\nWhen we checked the Regulated Professions Register on 13 December, both its UK and overseas recognition sections still gave £1,934 and £2,974. That is £4,908, exactly the old total. This later observation cannot establish what the register displayed on 1 December, whether anyone relied on it or how many applicants need both exams. It does show how a fully populated entry can mislead.",
+    "consequence": "Ask regulators to make each applicable statement of absence on their own sites. In the voluntary index, link straight to the fee schedule and show which sittings it covers. Copy a figure only if someone will remove it when the tariff changes. Section 8 addresses information on regulator-maintained sites and specifies fees payable to regulators. A discrepancy in the central index is insufficient to establish a statutory breach.",
+    "sources": [
+      {
+        "url": "https://www.sra.org.uk/news/news/releases/sqe-2026",
+        "title": "Solicitors Regulation Authority announcement of examination fees",
+        "pin": "21 April 2026, SQE fees, final two bullets",
+        "supports": "For 2026–27 the fees are £2,006 and £3,086. The regulator gives the corresponding 2025–26 rates and explains the change for assessments from October 2026."
+      },
+      {
+        "url": "https://www.regulated-professions.service.gov.uk/professions/solicitor-1",
+        "title": "Regulated Professions Register entry for solicitors in England and Wales",
+        "pin": "Routes to recognition within the UK and Recognition for professionals outside the UK, both Fees entries, observed 13 December 2026",
+        "supports": "Both routes displayed the former examination fees. The separate exemption application charge is excluded from the comparison."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2022/20/section/8/2026-12-01",
+        "title": "Professional Qualifications Act 2022",
+        "pin": "Section 8(1), (2)(i), (3), (4) and (6)",
+        "supports": "The section identifies the website, update duty, relevant fees, six kinds of absence and treatment of joint and territorial regulators."
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/professional-qualifications-act-2022-guidance-for-regulators/professional-qualifications-act-2022-guidance-duties-on-regulators-to-publish-information-on-requirements-to-practise-section-8#interaction-with-the-regulated-professions-register",
+        "title": "Government guidance on publishing requirements to practise",
+        "pin": "Interaction with the Regulated Professions Register, first paragraph",
+        "supports": "Supplying the central register is voluntary and complements the duties on regulators’ own sites."
+      }
+    ]
+  },
+  "RG-02": {
+    "title": "Waiting for references can mean getting a second certificate",
+    "action": "replace",
+    "evidence": "Take a solicitor who has been entitled to practise in England and Wales and now seeks admission in Northern Ireland. Admission to the roll alone is a different question. The Solicitors Regulation Authority already accepts third-party requests for a certificate of good standing and charges no fee for it. The Law Society of Northern Ireland’s online overview tells the applicant to upload the certificate. Page 6 of its handbook also allows the issuing regulator to send it directly.\n\nThe same page identifies a reason for asking twice. The certificate should be dated within three months of the application. If it grows older than that while the Society waits for evidence such as references, the Society requires a replacement. Even a perfectly addressed request could arrive too early. We have no count of replacements.",
+    "consequence": "On this route, replace the proposed new form with a prompt about direct delivery, a receipt and a warning when evidence is about to expire. Check how many repeat requests follow expiry before treating them as duplication. The three-month limit comes from the Society’s handbook. Section 9 governs requested information held and required for a decision between UK regulators, subject to data protection. It does not set a certificate lifetime or extend this UK duty to the Republic of Ireland.",
+    "sources": [
+      {
+        "url": "https://lawsoc-ni.org/assets/general/files/Admission-Handbook-Qualified-Reciprocal-Solicitor-LSNI.pdf#page=6",
+        "title": "Law Society of Northern Ireland admission handbook for qualified reciprocal solicitors",
+        "pin": "Pages 4–6, especially Certificate of Good Standing on page 6",
+        "supports": "The handbook identifies the jurisdictions, permits direct delivery to the Society and expressly requires a replacement if the certificate ages beyond three months while other material is outstanding."
+      },
+      {
+        "url": "https://lawsoc-ni.org/becoming-a-solicitor/qualified-solicitor/qualified-reciprocal-solicitor",
+        "title": "Law Society of Northern Ireland overview of reciprocal admission",
+        "pin": "Qualified Reciprocal Solicitor, supporting evidence checklist, Certificate/s of Good Standing, observed 13 December 2026",
+        "supports": "The overview asks for an upload and directs applicants to the handbook for fuller instructions. The route requires actual admission in a reciprocal jurisdiction."
+      },
+      {
+        "url": "https://www.sra.org.uk/solicitors/certificates/certificate-good-standing/",
+        "title": "Solicitors Regulation Authority certificate of good standing",
+        "pin": "Opening eligibility list and What you get, updated 10 January 2023",
+        "supports": "The regulator accepts third-party requests, specifies eligibility and charges no application fee. The certificate can include personal and regulatory information."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2022/20/section/9/2026-12-01",
+        "title": "Professional Qualifications Act 2022",
+        "pin": "Section 9(1)–(5)",
+        "supports": "The duty concerns corresponding professions in different parts of the UK, a qualifying request, held information required for the decision and data protection."
+      }
+    ]
+  },
+  "PR-01": {
+    "title": "An option to extend has its own cut-off",
+    "action": "retain",
+    "evidence": "On 6 January 2026 Guy’s and St Thomas’ NHS Foundation Trust published a change to a system through which buyers can procure training technology. Its notice moved the end date from 26 March 2026 to 27 March 2028. It also reserved the possibility of extending, shortening or terminating categories or the whole system ‘at any time’.\n\nThose last words need a date beside them. The notice identifies the 2015 regime. For a dynamic purchasing system preserved under regulation 5, its period of validity cannot change after 23 February 2026. The final expiry date of 23 February 2029 gives no permission to extend up to then. The January notice preceded the cut-off. A review of individual categories need not change the system’s duration. We found no evidence here of an unlawful extension.",
+    "consequence": "Keep the file note and put it in front of the buyer at each review. For this English example, record the original establishment, the dated change and the last day the duration could change. Ask the next officer whether a buyer in March 2027 could extend the system to 27 September 2028. The February 2026 cut-off rules it out even though the new end date would fall before February 2029.",
+    "sources": [
+      {
+        "url": "https://www.find-tender.service.gov.uk/Notice/000595-2026/PDF#page=2",
+        "title": "Guy’s and St Thomas’ NHS Foundation Trust notice 2026/S 000-000595",
+        "pin": "6 January 2026, sections II.1.4, VI.6 and VII.1.2, pages 2–3",
+        "supports": "The notice names the older regime, refers back to notice 2023/S 000-024186, gives the annual review wording and substitutes a March 2028 end date."
+      },
+      {
+        "url": "https://www.noecpc.nhs.uk/contracts/immersive-simulation-and-related-technologies-dps/",
+        "title": "NHS procurement catalogue for immersive, simulation and related technologies",
+        "pin": "NHS LPP/2022/012, validity dates and Framework Overview, observed 13 December 2026",
+        "supports": "The NHS listing displays a validity period from 27 March 2024 to 27 March 2028 and identifies NHS London Procurement Partnership as operator."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01",
+        "title": "Procurement Act 2023 transitional and saving provisions, SI 2024/716",
+        "pin": "Regulation 5(1), (3)(a) and (4)(a)–(b)",
+        "supports": "The saving covers systems established before 24 February 2025. It prohibits changes to their validity period after 23 February 2026 and sets a latest expiry in February 2029."
+      }
+    ],
+    "related": [
+      "changes"
+    ]
+  },
+  "PR-02": {
+    "title": "Two corrections to one award in the same minute",
+    "action": "retain",
+    "evidence": "At 4.19 pm on 14 February 2025, East Suffolk Council published two corrections to the notice for its strategic recruitment partner. Both point to notice 2025/S 000-005205. One changed the total procurement value in section II.1.7. The other changed the contract value in V.2.4. Both give the replacement figure as 5,000,000. Keeping whichever correction sorted last would lose one instruction.\n\nThere is a further trap. In December 2025 Hull City Council used the same type of notice to change a skills training lot from £88,000 to £132,000. It attributed the increase to a contract variation. Replacing the earlier figure everywhere would obscure what changed after award.",
+    "consequence": "For English files still subject to regulation 84, retain the reference to each original field and link every correction to it. Record whether a later value changes the award record or describes a subsequent event. Leave the selection reasons in the file. These examples test how to keep references usable. They establish neither a duty to produce a report on either particular file nor a defect in either council’s internal records. Check the framework exceptions first.",
+    "sources": [
+      {
+        "url": "https://www.find-tender.service.gov.uk/Notice/005237-2025/PDF#page=3",
+        "title": "East Suffolk Council notice 2025/S 000-005237",
+        "pin": "Page 1, publication time, and page 3, VI.6 and VII.1.2",
+        "supports": "The first correction identifies the original notice, changes II.1.7 and prints the replacement as 5000000.00. Its old value contains two decimal points."
+      },
+      {
+        "url": "https://www.find-tender.service.gov.uk/Notice/005238-2025/PDF#page=3",
+        "title": "East Suffolk Council notice 2025/S 000-005238",
+        "pin": "Page 1, publication time, and page 3, VI.6 and VII.1.2",
+        "supports": "A separate correction with the same published minute and original reference targets V.2.4. It replaces 777245.37 with 5000000.00."
+      },
+      {
+        "url": "https://www.find-tender.service.gov.uk/Notice/080117-2025/PDF#page=3",
+        "title": "Hull City Council notice 2025/S 000-080117",
+        "pin": "5 December 2025, sections VI.6, VII.1.2 and VII.2, lot 42",
+        "supports": "The council changes both values in V.2.4 and explains the £44,000 increase as a variation."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01",
+        "title": "Public Contracts Regulations 2015",
+        "pin": "Regulation 84(1)(a)–(d), (2)–(3) and (7)–(9)",
+        "supports": "A report can refer to covered material in a qualifying award notice. Specific framework awards are excepted and documentation must still justify decisions."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2026-12-01",
+        "title": "Procurement Act 2023 transitional and saving provisions, SI 2024/716",
+        "pin": "Regulation 5(1)–(4)",
+        "supports": "The 2015 regime continues in specified circumstances, subject to modifications."
+      }
+    ],
+    "related": [
+      "changes"
+    ]
+  },
+  "CJ-01": {
+    "title": "The guide puts the certificate before the act it certifies",
+    "action": "narrow",
+    "evidence": "The Money Claim Online guide for England and Wales gives claimants 14 days from issue both to send separate particulars of claim and to file the N215 certificate confirming service. Practice Direction 7C starts the first period when the claim form is served and the second when the particulars are served. The guide refers to 7E.6 and recommends a different email address from the one in paragraph 6.2 of PD 7C.\n\nSuppose a qualifying claim is issued on Monday 2 November 2026. The claimant has said that details will follow and included a summary. The court’s claim form is deemed served on Saturday 7 November, the fifth day after issue. The claimant leaves the particulars at the defendant’s permitted address for service in England at noon on Tuesday 17 November. Assume no transfer or contrary order. The guide puts the certificate on 16 November at the latest, a day before service. Paragraph 6.1(2) gives until 1 December. The four-month limit for domestic service of the claim form does not shorten this example.",
+    "consequence": "An earlier target can leave a sensible margin, but the guide presents it as compulsory. Reconcile the reference and filing addresses with HMCTS. Correct the guide and test the two starting events where claimants choose separate particulars. Ask which court service they used before offering the ordinary date table. Changing rule 6.26 alone would leave both starting events untouched. We have no evidence that either inbox failed or any filing was rejected.",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/money-claim-online-user-guide/money-claim-online-mcol-user-guide#serving-additional-particulars-of-claim",
+        "title": "HM Courts and Tribunals Service Money Claim Online user guide",
+        "pin": "19 August 2025, Serving additional particulars of claim, N215 and further information",
+        "supports": "The guide measures both sending the particulars and filing N215 from issue. It describes both as mandatory. It names a filing address and cites 7E.6."
+      },
+      {
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07/pd_part07e#6.1",
+        "title": "Practice Direction 7C on Money Claim Online",
+        "pin": "Paragraphs 4, 5.2(2), 5.5, 5.7 and 6.1–6.4",
+        "supports": "The court serves the form. Day five counts even on a non-business day. Paragraph 6.1(1) imports rule 7.4(1)(b), and 6.1(2) allows 14 days from service of the particulars to file N215. Filing the particulars themselves is a separate question. Paragraph 6.2 gives the email option."
+      },
+      {
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07#7.4",
+        "title": "Civil Procedure Rules, Part 7",
+        "pin": "Rules 7.4(1)(b)–(4), 7.5(1) and 7.12(1)–(3)",
+        "supports": "Service of the claim form starts the period for serving particulars, subject to the latest permitted time for serving the form. Rule 7.12 allows a practice direction to modify the rules for claims started electronically."
+      },
+      {
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part02#2.8",
+        "title": "Civil Procedure Rules, Part 2",
+        "pin": "Rule 2.8(1)–(5), especially example (iii)",
+        "supports": "Counting excludes the starting day. The special treatment of short periods does not apply to either 14-day interval."
+      },
+      {
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06#6.26",
+        "title": "Civil Procedure Rules, Part 6",
+        "pin": "Rules 6.1(a), 6.20(1)(c), 6.23(1)–(4) and 6.26, table, row 3",
+        "supports": "Part 6 gives way where a practice direction makes different provision. For the separate particulars, leaving them at a permitted address before 4.30 pm on a business day gives same-day service."
+      }
+    ],
+    "related": [
+      "clocks"
+    ]
+  }
+}
