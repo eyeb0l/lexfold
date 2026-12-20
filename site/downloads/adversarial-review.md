@@ -154,7 +154,7 @@ SI 2024/716 reg 5(2), (3)(c)–(e), (4) distinguishes submission, actual publica
 Accept a field recording the actual legal trigger and proof rather than a mandatory notice identifier for every file. Keep separate legal review for cross-border procurements and no claim of universal UK coverage.
 
 - [The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2024 · regulation 5 · 1 January 2025](https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01)
-- [Procurement Act 2023 amended commencement and saving provisions · as made](https://www.legislation.gov.uk/uksi/2024/959/made)
+- [The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) (Amendment) Regulations 2024 · as made](https://www.legislation.gov.uk/uksi/2024/959/made)
 - [The Public Contracts Regulations 2015 · regulation 1 · 1 January 2025](https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01)
 
 ## PR-02

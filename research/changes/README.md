@@ -3,6 +3,7 @@
 This study asks which of Lexfold’s own cited texts changed between **1 January 2025** and **1 December 2026**. It is a comparison of publisher-supplied XML reconstructed on 13 December 2026, with separate legal readings. The sample is purposive and the endpoint is fixed. Nothing here certifies that a proposal is ready for use under later law.
 
 - [The findings](essay.md) lead with the public procurement transition, followed by draft sites, company thresholds, retrospective amendment and the measurement checks.
+- [The follow-up on the four excluded pairs](versions/README.md) takes the two commencement questions and the two revocations through to worked examples. It also checks the earlier change to Northern Ireland deposit periods.
 - [Which appeal quashes the conviction?](appeal.md) examines a cross-reference in both territorial versions of section 133 of the Criminal Justice Act 1988.
 - [The right number, the wrong consent](welsh.md) compares six descriptions in bilingual Welsh legislation.
 - [One amendment, eight destinations](masked.md) compares each target of one substitution with a later amendment to the same six provisions.

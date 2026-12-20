@@ -41,6 +41,8 @@ In [*Kolicaj*, paragraphs 80 and 82](https://supremecourt.uk/uploads/uksc_2025_0
 
 A correction applied to both references would break a working one. In [*URS v BDW*](contribution.html), the two references sit within **one paragraph**. There the distinction changes the date a legal clock can start to run.
 
+What happens if two references to the same number belong to different judgments? [Try paragraph 25 in the 23 editions of *Swiss International*](twentyfive.html).
+
 ## How much does the question matter?
 
 In *Mitchell v Al Jaber* a seller’s claim over property may depend on what can be inferred from the transaction. [Paragraph 72](https://supremecourt.uk/uploads/uksc_2024_0075_0076_judgment_beb05d4339.pdf#page=22) directs the reader to 67 for a quotation. [Paragraph 73](https://supremecourt.uk/uploads/uksc_2024_0075_0076_judgment_beb05d4339.pdf#page=23) does it again, this time in approval of the way Newey LJ put the question.

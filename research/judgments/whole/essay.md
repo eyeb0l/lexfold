@@ -106,7 +106,7 @@ We [joined the two lists](downloads/matching-cases.json) after seeing the readin
 
 We sent those 47 questions back to the earlier cases. Three further AI reading assignments received shuffled lists of cases and questions. We withheld the key to the later cases. Did the earlier court use its answer to decide a live issue, or did it offer an observation it could have left out?
 
-**In 16 of the 47, the reader could not verify the earlier reasons.** We have left those entries open, even where the Supreme Court gives a clear account of what happened.
+**The first readers could not verify the earlier reasons in 16 of the 47.** This table preserves their answers. The follow-up below reports what we could establish afterwards.
 
 | First reading of the earlier reasons | Later court describes a ground of decision | Later court describes an aside | Later account unclear |
 | --- | --- | --- | --- |
@@ -116,11 +116,42 @@ We sent those 47 questions back to the earlier cases. Three further AI reading a
 
 Of the other 31, the two accounts gave the same specific answer in 21. In nine the later judgment left us unsure. The remaining case shows how easy it is to ask questions of different sizes.
 
-In [*The Polar*, paragraphs 41 and 42](readings.html#case-2024-2), the Supreme Court picked out a general presumption about insurance in *The Ocean Victory*. It treated that suggestion as an aside. Our earlier reading counted the Court of Appeal’s decision about the particular insurance clause as an alternative ground. Compare the general proposition at paragraph 83 of *The Ocean Victory* with the construction of clause 12 at paragraph 89. It had already found no breach but went on to decide who would bear the loss if there had been one. A judge can decide the second issue without adopting a general presumption. We have kept both readings for review.
-
 The distinction matters in practice. At [Cresta Court](management.html) the Supreme Court declined to follow one passage in an earlier judgment and relied on another to explain why.
 
 [Check all 47 questions and first answers](downloads/earlier-reasons.json). The file separates the earlier decision, the later court’s account of it and the use the later court made of its own answer. We wrote the questions with the later judgments in view. In 14 searches the readers reported possible exposure to later material. The readers shared a model family and the earlier source reports still need independent checking. The table describes this exercise alone.
+
+## Did the insurance clause decide the case?
+
+*The Ocean Victory* ran aground at Kashima. The insurers seeking to recover for the loss of the ship faced two questions. Had the charterers broken their promise about the safety of the port? And if so, could the owners recover the insured loss from the charterers who had taken the ship from them?
+
+The [Court of Appeal found no breach](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=36). That disposed of the appeal. It left one further issue, causation, alone. But it chose to answer the insurance question, which the parties had argued in full. That choice helps us distinguish two propositions in the same judgment.
+
+* **This contract.** At [paragraph 81](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=45) the court had the joint policy, the termination of the charter on total loss and the division of the insurance proceeds before it. At [paragraphs 89 and 92–93](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=47) it held that the parties had agreed to look to the insurance for this loss. There would be no liability of the charterers to the owners for them to pass down the chain of contracts. On our test the court applied that answer as an alternative ground.
+* **Other contracts.** At [paragraph 83](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=46) the court suggested a starting presumption even where the contract simply requires one party to insure. Its next two paragraphs draw on that idea. That is the strongest reason for counting it as part of the decision. But the court had already explained how this particular bargain worked. It could have left the case of insurance in one name open without changing either answer. On the question we actually put, about the general presumption, the follow-up counts this as **an aside**.
+
+The appeal to the Supreme Court helps locate the difference. All five judges agreed there was no breach. Three agreed with the Court of Appeal on the insurance issue. Read [Lord Toulson’s agreement at paragraph 128](https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf#page=54) with its subject in view. He was discussing this charter’s joint insurance provisions. When counsel in [*The Polar*](https://supremecourt.uk/uploads/uksc_2022_0009_judgment_d71917e30c.pdf#page=13) relied on that passage, Lord Hamblen expressly treated the earlier generalisation as an aside and rejected a presumption even for insurance in joint names.
+
+[A fresh reading of the insurance question](scope.html) tests the strongest objection to that distinction and follows the conditional reasoning into the order in *McLaren Murdoch*. It also records exactly how far the seven searches and three transcription checks got on 20 December.
+
+## What changed when we found the reports?
+
+We found reasons for **nine of the 16** questions left open. Four came from courts, two from scans of law reports and three from transcriptions. The follow-up reader knew the later answers. The [review file](downloads/earlier-review.json) keeps the first returns, objections to the new readings, source details and the remaining searches separate.
+
+Take [*The Guildford*, printed page 370](https://archive.org/download/law-reports-family-division_1956/law-reports-family-division_1956.pdf#page=404). After a collision the master refused an offer of a tow. The judge put the burden on the owners of the ship that refused. They had to show that the decision was reasonable. He heard evidence, took nautical advice and [found it reasonable](https://archive.org/download/law-reports-family-division_1956/law-reports-family-division_1956.pdf#page=407). He used that test even though we cannot tell whether reversing the burden would have changed the outcome. In [*Armstead*](readings.html#case-2024-6) the Supreme Court disagreed about the burden of proving an intervening event. There was no such event in *Armstead*. The burden that mattered there concerned remoteness.
+
+There is a harder example in [*McLaren Murdoch*, paragraphs 43–44](https://www.scotcourts.gov.uk/media/p2tmwfzk/ca128_00-mclaren-murdoch-and-hamilton-limited-vthe-abercromby-motor-group-ltd.pdf#page=18). The judge had already held that the garage company had suffered its own loss. He then explained why it could also have recovered for loss suffered by another company. He applied that reasoning to specific items in the counterclaim. We count this as a second ground under the same test we used for the insurance clause. In [*Forthwell*](readings.html#case-2026-33) the Supreme Court expressly called it obiter. A count of answers applied to the facts cannot tell a lawyer what binds the next court.
+
+| Earlier reasons | What to look for | Later decision |
+| --- | --- | --- |
+| [*DR*, paragraph 30](https://casenode.ai/case/uk.ewhc.admin.2002.1810/r-on-the-application-of-d-r-v-mersey-care-nhs-trust-2002-ewhc-1810-admin#para-30) | The purpose of the hospital visits mattered. The judge set no minimum number of hours. | [*RM* in Northern Ireland](readings.html#case-2024-7) |
+| [*Zagrean* and linked appeals, paragraphs 81–85](https://caselaw.nationalarchives.gov.uk/ewhc/admin/2016/2786/data.pdf#page=23) | The ruling about missing a trial concerns Sunca and Chihaia. [Zagrean’s own appeal](https://caselaw.nationalarchives.gov.uk/ewhc/admin/2016/2786/data.pdf#page=2) concerned prison conditions. | [*Bertino*](readings.html#case-2024-9) |
+| [*Rambler Cycle*, printed pages 443–451](https://archive.org/download/mlj_1964_1/MLJ%201964%201%20443.pdf#page=1) | The goods had been discharged and stored before misdelivery. All three judges held that the time bar in issue did not apply to this claim. | [*Fimbank*](readings.html#case-2024-38) |
+| [*Clunis*, final part of the judgment](https://lawcarenigeria.com/clunis-v-camden-islington-health-authority-1997-ewca-civ-2918-5th-december-1997/) | A plea of guilty on grounds of diminished responsibility left the effect of an insanity verdict open. | [*Lewis-Ranwell*](readings.html#case-2026-2) |
+| [*Tethyan Copper*, paragraph 51](https://cms.eccourts.org/wp-content/uploads/2021/11/25.05.2021-Tethyan-Copper-Company-Pty-Limited-v-Islamic-Republic-Of-Pakistan-et-al-.pdf#page=11) | Which country’s courts Pakistan had undertaken to open. The [later application for a stay](https://cms.eccourts.org/wp-content/uploads/2021/07/04.06.2021-Tethyan-Copper-Company-Pty-Limited-v-Islamic-Republic-Of-Pakistan-et-al-.pdf#page=14) did not decide the merits. | [*Spain*](readings.html#case-2026-9) |
+| [*McMenemy*, paragraph 14](https://www.scotcourts.gov.uk/media/gdmp4b2w/2007csih25-william-mcmenemy-vcapita-business-services-limited.pdf#page=6) | The court asked whether part-time status was the sole reason for the treatment. The later court accepted the outcome and changed the test. | [*Augustine*](readings.html#case-2026-30) |
+| [*Batchelor*, paragraph 18](https://casenode.ai/case/uk.ewca.civ.2001.1051/william-batchelor-v-peter-robert-marlow-2001-ewca-civ-1051#para-18) | The parties agreed on the test for reasonable use. The court still had to apply it to the parking spaces. | [*Stenner*](readings.html#case-2026-38) |
+
+**Seven sets of reasons remain unverified.** In one of them we can now read a [contemporary report of the order in *Re Kooperman*](https://archive.org/download/sim_solicitors-journal_1928-06-16_72_24/sim_solicitors-journal_1928-06-16_72_24.pdf#page=12), in the left column of page 400. The judge appointed a receiver and authorised a sale. The report mentions a precedent when describing the application. It gives no reason why the judge thought he had jurisdiction. Counting the applicant’s argument as the judge’s reason would invent an answer to the very question we set out to test.
 
 ## How to check the readings
 

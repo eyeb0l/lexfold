@@ -24,8 +24,8 @@ class ReadingCopies(unittest.TestCase):
     def test_complete_repeatable_inventory(self):
         with (ROOT / "tests/research.toml").open("rb") as f:
             self.assertEqual([r["profile"] for r in self.records.values()], tomllib.load(f)["lean"])
-        self.assertEqual(len({r["download"] for r in self.records.values()}), 32)
-        self.assertEqual(sum(len(r["claims"]) for r in self.records.values()), 352)
+        self.assertEqual(len({r["download"] for r in self.records.values()}), 34)
+        self.assertEqual(sum(len(r["claims"]) for r in self.records.values()), 374)
         self.assertEqual(standalone.inventory(), self.records)
         with patch.dict(standalone.MODULES, {"unreviewed": ("New",)}):
             with self.assertRaisesRegex(ValueError, "registered Lean"):

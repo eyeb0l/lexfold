@@ -1,0 +1,176 @@
+{
+  "assignment": [
+    "oak-4",
+    "ash-12"
+  ],
+  "archive_sha256": "00134e8571104ea8448d7c9114aef5eb8cd828b4b4d8fa62ae7e4b7d9d7e4b84",
+  "return_sha256": "ee791cb619515b8960e5b280789e81b2a071f998e5d0f15f2f05ab2803eb2ef7",
+  "receipt": "e12e62dcef0a9dfd275309e65f88480d6f156e14eadd0b030cda6fe094f5f2bf",
+  "method": "A separate AI reader received the existing question pack and two IDs, without this discussion or previous answers. The reader consulted the earlier courts’ PDFs. The return and receipt were preserved outside the publication before comparison. The two questions were deliberately selected. This exercise cannot measure human agreement, independence or accuracy.",
+  "readings": {
+    "oak-4": {
+      "fresh": {
+        "finding": "applied",
+        "exposure": "prior",
+        "limits": "Recalled that a later appeal divided on joint insurance. Reported no knowledge of its treatment of the precise presumption and no consultation of the later reasons.",
+        "reason": "Read [83] as the starting point used at [84–89, 92]. Joint cover strengthened the inference. The fully argued answer defeated the contractual claim in the alternative. The reader did not treat the extension to every other arrangement as decided."
+      },
+      "assessment": "The exact question is about what the requirement to insure presumptively does. The court states that proposition and reasons from a stronger example. I retain aside for the extension to an obligation to insure without those features. The fresh reading exposes why a simple label loses information. The presumption lends support in the joint case, and applied is defensible if that is what is being coded.",
+      "steps": [
+        [
+          "oak-4",
+          "1,64–67",
+          "choice",
+          "Longmore LJ gives the court’s reasons with Gloster and Underhill LJJ. An abnormal occurrence disposes of breach. The contrast with causation is decisive. After full argument they choose to answer the insurance question on an assumed breach."
+        ],
+        [
+          "oak-4",
+          "81–83",
+          "proposition",
+          "Joint interests, termination on total loss and distribution of the proceeds already support this construction. The court then discusses the warning about negligence and puts forward a wider starting point, stronger where there is joint insurance."
+        ],
+        [
+          "oak-4",
+          "84–85",
+          "objection",
+          "The same group and a safe-port obligation independent of negligence are added to the case for exclusion. The inference in [85] runs straight on. A judge can use a presumption even when the other evidence alone would suffice. But the provision considered on its own at [85] is the whole of clause 12, including joint insurance."
+        ],
+        [
+          "oak-4",
+          "86–89",
+          "answer",
+          "The contrary drafting inference comes from the express exclusion in the alternative, owner-insured clause 13. The different commercial roles and drafting history answer it. Paragraph 89 identifies the resulting scheme for the vessel."
+        ],
+        [
+          "oak-4",
+          "92–95",
+          "order",
+          "Assuming breach, no corresponding insured liability to pass down the charter chain. The bailment route was not pursued. The court leaves the further time-bar point and allows the appeal, setting aside the order below."
+        ],
+        [
+          "2017-35",
+          "53,57,88–89,92–93,106",
+          "disagreement",
+          "Lord Clarke and Lord Sumption agree there was no breach. They would not read the insurance provisions as removing the underlying damages liability. The division concerns the conditional answer."
+        ],
+        [
+          "2017-35",
+          "108,114,126–128",
+          "agreement",
+          "Lord Toulson agrees with Lord Clarke about breach and limitation. His agreement with the Court of Appeal’s reasoning and conclusion on issue two expressly concerns the effect of the charter’s joint insurance provisions. Lord Mance agrees and adds reasons. His rule at [114] assumes agreed protection for both. Lord Hodge agrees with both judgments."
+        ],
+        [
+          "2017-35",
+          "134–136,139–144",
+          "application",
+          "At [135] Lord Toulson actually quotes the Court of Appeal at [88] on the alternative clause. At [139] the fund may be exclusive or coexist with an action. At [141–142] he endorses the answer on clauses 12 and 29. The restriction on the vessel’s use retains work to do. The joint fund also avoids disputes."
+        ],
+        [
+          "2017-35",
+          "145–146",
+          "limit",
+          "The conclusion is conditional on breach. Other possible methods of recovery further down the chain and the case of insolvency of the insurer remain open. Lord Toulson agrees with Lord Mance’s additional reasons."
+        ],
+        [
+          "2024-2",
+          "38–42,57,75",
+          "later",
+          "Lord Hamblen for the court distinguishes the joint scheme. He addresses the argument from [128], calls the general statement at [83] obiter and rejects a default even with joint names. The necessary effect of the whole bargain matters. In this voyage charter with no joint names, he finds no agreed exclusive fund."
+        ]
+      ],
+      "distinctions": [
+        [
+          "If the promise to insure were all we knew, would it presumptively displace inter-party recovery?",
+          "aside",
+          "The general extension would cover a case the court never had. The express decision to reach insurance does not define every statement on the way as another ground."
+        ],
+        [
+          "Did the starting point contribute to the reasoning on the joint facts?",
+          "contested",
+          "The transition from [83] through [85] supports yes. Paragraphs [81] and [86–89] show how the court reasons from the particular bargain. Logical redundancy alone cannot resolve use."
+        ],
+        [
+          "Did clause 12 allocate this insured loss on the assumed breach?",
+          "applied",
+          "The court explicitly chooses to decide it, answers the clause 13 objection, then traces the consequence for this claim."
+        ]
+      ]
+    },
+    "ash-12": {
+      "fresh": {
+        "finding": "applied",
+        "exposure": "none known",
+        "limits": "No prior knowledge of the later treatment reported. The opinion was read from the court PDF. The separate printed citation was not checked.",
+        "reason": "The architects disputed losses borne by others. The judge used the suggested rule at [43] and twice at [44], including for supervision, even though the finding of the defenders’ own loss had already answered the objection."
+      },
+      "assessment": "Count a concrete alternative for this study. The court says what happens on each disputed head if the loss belonged elsewhere, down to who must account. A test restricted to the facts as found would exclude all three applications. Forthwell both calls the earlier answer obiter and rejects the proposed general rule. That is a separate question from how the earlier judge used the rule.",
+      "steps": [
+        [
+          "ash-12",
+          "1–2,32–34",
+          "choice",
+          "The fee claim and counterclaim are different. The defective heating is the loss, incurred on completion by the then owners. The later transfer of the Fiat showroom and Carden’s payment for repairs are collateral. No gap arises on that finding."
+        ],
+        [
+          "ash-12",
+          "39–42",
+          "proposition",
+          "Lord Drummond Young rejects substantial damages for breach alone. He proposes recovery of measurable third-party loss by the innocent contracting party on the third party’s behalf, with a duty to account. He posits a rule of law independent of intention and excepts the case of a direct remedy."
+        ],
+        [
+          "ash-12",
+          "43",
+          "application",
+          "For the Fiat unit the judge states what follows if the loss were Carden’s. The defenders could still recover, on its behalf. Reimbursement and the transfer price do not defeat that hypothetical route."
+        ],
+        [
+          "ash-12",
+          "44",
+          "application",
+          "For units 2–4 he deals with missing proof of payment or recharge and expressly reapplies [42], with accounting to those who incurred the expense. He then invokes [42] again for necessary supervision by another group company’s employee."
+        ],
+        [
+          "ash-12",
+          "45–46",
+          "order",
+          "The separate mains-supply objection turns on reasonableness. The announced decree covers £29,375.57 in fees and a £54,706 counterclaim, £19,234 for unit 1 plus £35,472 for units 2–4. Interest remains for discussion. There is no separate award to a group company or extra award for supervision."
+        ],
+        [
+          "2026-33",
+          "1–3,32,35–37",
+          "later",
+          "The Supreme Court refuses withdrawal after settlement. Lord Doherty for the court calls the conditional discussion obiter and points out the error in treating Lord Clyde’s analysis as the majority view in Panatown."
+        ],
+        [
+          "2026-33",
+          "39–44",
+          "answer",
+          "The proposed exception is too wide and indefinite. It could extend to third parties outside the parties’ contemplation. The appeal is dismissed. A label does not convey the rejection of the rule."
+        ],
+        [
+          "2026-33",
+          "45–47",
+          "limit",
+          "The court recognises the established Albazero exception. The distinct broader ground was outside the parties’ case and expressly left undecided. Refusal of the suggested rule does not resolve that debate."
+        ]
+      ],
+      "distinctions": [
+        [
+          "Who sustained the loss on the judge’s findings?",
+          "applied",
+          "The defenders, on completion. The later payer is not necessarily the person who suffered that loss."
+        ],
+        [
+          "If another company suffered the loss, could the defenders still sue?",
+          "applied",
+          "A conditional application on three actual objections. A stricter test requiring an indispensable ground would return aside."
+        ],
+        [
+          "Was a gap found to exist, or a separate recovery ordered for a third party?",
+          "no",
+          "The operative premise was the defenders’ own loss. The duty to account belongs to the alternative."
+        ]
+      ]
+    }
+  }
+}

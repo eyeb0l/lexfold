@@ -28,11 +28,19 @@ For an independent format check, unpack a [W3C EPUBCheck release](https://www.w3
 java -jar /path/to/epubcheck.jar site/downloads/report.epub
 ```
 
-For a browser check, extract the EPUB into a fresh temporary directory. Open each `EPUB/*.xhtml` locally with its neighbouring `book.css` in an offline browser context. Inspect for external requests and compare the document’s scroll width with its client width at a 320 CSS pixel viewport, including 16, 24 and 32 pixel root text. Run axe-core on the rendered documents. The repository pins Playwright and axe-core in `tests/package-lock.json`. Browser checks and EPUBCheck cannot establish how an individual e-reader or screen reader handles pagination, notes, pronunciation or table navigation.
+For a browser check, install the locked dependencies under `tests/` and the corresponding Playwright browsers. Run from the root after building the downloads. The optional print check needs Chrome or Chromium and the [PDF readers](REPLAY.md#choose-what-to-run).
+
+```sh
+python3 -B tests/editions.py chrome --axe --print
+python3 -BS tests/editions.py firefox
+python3 -BS tests/editions.py webkit
+```
+
+The [launcher](../tests/editions.py) extracts the published book and blank TX-01 version 3 masters into a fresh temporary directory. The [browser check](../tests/editions.cjs) opens each file offline at 320 CSS pixels and measures overflow with 16, 24 and 32 pixel root text. It tries a text field and a checkbox on every case. With `--axe`, inspect both the errors and the separate manual review list. With `--print` the launcher checks the blank copies on A4 and US Letter for pagination, blank pages and characters outside the paper. It compares the extracted text of each PDF page in order with its HTML master, including amounts, numbered instructions and printed folios. It ignores whitespace to allow for line wrapping. This cannot catch every visual defect, such as overlapping characters or an invisible checkbox. It discards the test PDFs. Browser checks and EPUBCheck cannot establish how an individual e-reader or screen reader handles pagination, notes, pronunciation or table navigation.
 
 ## Maintaining the edition
 
 * `tools/downloads.py` passes the ordered Markdown report to `ebook.publish(target, chapters, report)` before rewriting links for the standalone Markdown file. Add studies to the normal reading order and subject register. The EPUB uses those study keys, titles and groups. It checks the five reference sections against the catalogue and fails if their structure changes unexpectedly.
-* The draft wording keeps its literal clause numbers. Source law and later checks come from `research/draft_review/baselines/results.json`. Tables with more than four columns are arranged as labelled groups of field and value pairs. Review new Welsh quotations when extending the language annotations in `tools/ebook.py`.
+* The draft wording keeps its literal clause numbers. Source law and later checks come from `research/draft_review/baselines/results.json`. Tables with more than four columns are arranged as labelled groups of field and value pairs. Each value names its record and field through explicit header references. Retest WebKit when changing wrapping or hyphenation. Review new Welsh quotations when extending the language annotations in `tools/ebook.py`.
 * Update `MODIFIED` for a new release. The timestamp stays fixed during rebuilds. A content-derived identifier, stable document ordering and fixed ZIP metadata make repeated builds comparable in the same environment. The writer checks the packaged manifest, spine, contents, document identifiers and links before replacing the previous file.
 * The title page, notices and package metadata carry the research limits and reuse notices. See [EPUB 3.3](https://www.w3.org/TR/epub-33/) for packaging and navigation and [EPUB Accessibility 1.1](https://www.w3.org/TR/epub-a11y-11/) for accessibility metadata. The book makes no conformance certification claim.

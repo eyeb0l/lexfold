@@ -49,6 +49,17 @@ The [Information Commission took over functions on 30 September 2026](https://ww
 
 **The earlier text already includes a later Act.** The reconstructed [1 January 2025 version of UK GDPR Article 15](https://www.legislation.gov.uk/eur/2016/679/article/15/2025-01-01) contains the reasonable and proportionate search provision. [Section 78 of the Data (Use and Access) Act 2025](https://www.legislation.gov.uk/ukpga/2025/18/section/78/enacted) received Royal Assent on 19 June 2025 and treats the amendments as in force from 1 January 2024. Paragraph 1A therefore matches at both dates. Other parts of [Article 15](https://www.legislation.gov.uk/eur/2016/679/article/15/2026-12-01) changed. A reconstruction made today cannot show what a reader could have known on the earlier date.
 
+## When the dates both come too late
+
+A Northern Ireland landlord receives a deposit for a covered private tenancy on **1 January 2025**. The [two pages we compared](comparison.html#nisi-2006-1459-article-5B) agree. Both already include an earlier change.
+
+* [31 March 2023](https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2023-03-31). Article 5B(3) gave 14 days for the initial requirements of an approved scheme. Paragraph (6)(b) gave 28 days for the information.
+* [1 April 2023](https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2023-04-01). [Section 5 of the Private Tenancies Act (Northern Ireland) 2022](https://www.legislation.gov.uk/nia/2022/20/section/5/enacted) changed the periods to 28 and 35 days. For the start date follow [section 14(7)](https://www.legislation.gov.uk/nia/2022/20/section/14/enacted) to [article 2 and the Schedule of the commencement order](https://www.legislation.gov.uk/nisr/2023/20/made#schedule).
+
+Apply [article 5B(1) and (3)](https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2025-01-01) to the January deposit. It must be dealt with in accordance with an approved scheme from receipt. For the initial requirements, 1 January is day one, so the last day is **28 January**. Under [paragraphs (5) and (6)](https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2025-01-01#article-5B-6-b), give the prescribed information by **4 February**. If a parent paid on the tenant’s behalf under an arrangement with the tenant, give it to both.
+
+The old information rule and the new scheme rule each say *28 days*. Put the duty beside the number. This example assumes direct receipt by the landlord and leaves out deposits straddling the change. [Return to the deposit question](HOU-02.html) or [inspect the dates](downloads/deposit-dates.json).
+
 ## Three results that deserve a closer reading
 
 In [the compensation case](appeal.html), a new reference leads to an appeal about a designation. The power to quash a conviction appears two sections later. In [the Welsh consent case](welsh.html), both languages point to the same numbered provision but describe different consents. A check that merely opens the destination passes in each case.
@@ -64,6 +75,8 @@ We took every legislation.gov.uk URL ending in `/2025-01-01` in the source lists
 We fetched both dated XML versions on 13 December 2026. We checked the identity, date and territorial versions before comparing ordered legislative text blocks and table cells. We collapsed whitespace, preserved punctuation and separated retained deletions from the amended wording. Where a retained repeal had an explicit territorial limit we compared its two sides. Headings, numbering on its own, footnotes, editorial notes and legal changes made elsewhere are outside the text count.
 
 **Four pairs failed the version check.** The baseline files for [Procurement Act 2023, section 2](https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-01-01) and [Automated Vehicles Act 2024, section 93](https://www.legislation.gov.uk/ukpga/2024/10/section/93/2025-01-01) contain text marked for a later date. The provisions came into force on 24 February 2025 and [15 May 2026](https://www.legislation.gov.uk/uksi/2026/437/regulation/2/made) respectively. The later versions of regulations [1](https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2026-12-01) and [84](https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01) of the 2015 procurement regulations are marked repealed. A successful download would have hidden all four problems.
+
+[Revisit all four](unpaired.html). What records a council must keep may turn on a Sunday submission even if its contract notice goes online on Monday. A new order closing a road may fall outside the reporting rule on the very day that rule starts.
 
 ### What went wrong in the first pass
 

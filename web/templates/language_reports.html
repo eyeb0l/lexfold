@@ -1,0 +1,23 @@
+<details id="language-reports">
+  <summary>Compare all 23 language editions of <i>Swiss International</i></summary>
+  <p>Each row opens the report at paragraph 29 or 30. The last column gives the reference to <i>Faust</i> within paragraph 30.</p>
+  <div class="tablewrap" tabindex="0" role="region" aria-label="Swiss International by language">
+    <table>
+      <thead>
+        <tr><th scope="col">Language</th><th scope="col">[29] in PDF</th><th scope="col">[30] in PDF</th><th scope="col">[30] online</th><th scope="col"><i>Faust</i></th></tr>
+      </thead>
+      <tbody>
+      {% for edition in editions %}
+        <tr>
+          <th scope="row">{{ edition.language }}</th>
+          {% for n in ('29', '30') %}
+          <td><a href="{{ edition.pdf }}#page={{ edition.pages[n] }}"><span class="sr">{{ edition.language }} [{{ n }}], </span>page {{ edition.pages[n] }}</a></td>
+          {% endfor %}
+          <td><a href="{{ edition.xhtml }}#point30">{{ edition.language }} text</a></td>
+          <td>{% if edition.faust == 26 %}<strong>[26]</strong>{% else %}[{{ edition.faust }}]{% endif %}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</details>

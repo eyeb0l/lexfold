@@ -1,0 +1,13 @@
+{
+  "Lexfold.Holdings.one_flat": "On one flat, a name starts either a complete membership or an incomplete group. Each further name belongs to the same holding.",
+  "Lexfold.Holdings.bounded": "Complete holdings cannot outnumber qualifying flats, which cannot outnumber all flats.",
+  "Lexfold.Holdings.accounted": "Across the building, each membership entry contributes once to the complete groups, the starts of incomplete groups or the additional names.",
+  "Lexfold.Holdings.repeated": "Counting each person once and then adding every repeat recovers the number of entries.",
+  "Lexfold.Holdings.balance": "Start with the number of different people. Add repeat appearances, then subtract extra names on the same flat and one for each incomplete group.",
+  "Lexfold.Holdings.headcount_high": "Counting people overstates support exactly when extra names and incomplete groups together outnumber repeat appearances.",
+  "Lexfold.Holdings.headcount_low": "Counting people understates support exactly when repeat appearances outnumber extra names and incomplete groups together.",
+  "Lexfold.Holdings.required": "Once the building meets the numerical conditions, the complete holdings must reach two or half of all flats rounded up, whichever is larger.",
+  "Lexfold.Holdings.enough_agrees": "With those building conditions, the counts in sections 79 and 81 agree for joint and repeated holdings under this interpretation.",
+  "Lexfold.Holdings.wrong_headcount": "The count of people gives the same answer about the threshold exactly when both counts reach it or both fall short.",
+  "Lexfold.Holdings.partial_credit": "Counting partly represented flats changes a failure into a pass exactly when they cover a positive shortfall."
+}

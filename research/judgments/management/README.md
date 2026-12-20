@@ -11,4 +11,6 @@ python3 -BS tests/research.py judgments/management --lean /path/to/lean
 
 The first command compares a grid of counts with the independent Python implementation and checks the recorded results. The second also builds the proof modules, compares each line with the Lean computation, rejects changes to the propositions and passes the exports to the six proof checkers. See [the replay guide](../../../docs/REPLAY.md) for tool versions.
 
-A qualifying flat and a qualifying tenant are different units. This model assumes a one-to-one correspondence. It omits joint leases, multiple holdings and all non-numerical tests. The arithmetic can show how far a paraphrase drifts under these assumptions. The court’s reading of the earlier decision and the facts supporting the inputs remain editorial judgements.
+A qualifying flat and a qualifying tenant are different units. The original model assumes a one-to-one correspondence. It omits joint leases, multiple holdings and all non-numerical tests. The arithmetic can show how far a paraphrase drifts under these assumptions. The court’s reading of the earlier decision and the facts supporting the inputs remain editorial judgements.
+
+The [holdings extension](holdings/README.md) checks the choice of unit against English tribunal decisions, keeps admissions distinct from agreements and invitations, and compares two statutory periods. It adds a separate module and tests. The two commands above include both studies.

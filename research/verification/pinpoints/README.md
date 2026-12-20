@@ -63,6 +63,12 @@ For outstanding PDF checks, `readings` links the [separate documentary review](.
 
 The check reads original markup without running scripts. It cannot establish scrolling, focus, visibility, legal effect or live availability. The [separate browser study](../../annual/display/essay.md) investigated internal navigation in the Acts.
 
+## Direct retries on 15 December
+
+The [retry ledger](retries.json) covers all 52 outstanding PDF destinations at this observation. We made one request per document. Of the 38 requests, 27 returned HTTP 403, ten returned HTTP 202 with no body and one failed at name resolution. These are access outcomes in this environment. The recorded digests concern the failure responses. They cannot authenticate the missing PDFs.
+
+In 47 instances at least one earlier review cited the exact link. Of the other five, four now have separate [official report pages](../../judgments/whole/follow/reports/README.md) with two agreeing PDF counts and a check of the numbered passage. The original addresses remain unchecked. The fifth is [page 41 of Commons Bill 205](https://publications.parliament.uk/pa/bills/cbill/59-01/0205/240205.pdf#page=41). A fresh reading of the indexed text found the start of clause 43 on printed page 37. The search for 210A was across the indexed document. We could not run the two PDF counters on that file.
+
 ## Replay and extend
 
 Run from the project root after building. The first command reconciles the built edition with the frozen observations and catches changes in routes, links, counts, captions, warnings, roles, replacements and receipts. The second checks the XML against the archived corpus and [amending texts](laws/manifest.json), reruns the [title and shortest path tests](title_marks.py) and verifies the [print digest](print/manifest.json). The third tests parser behaviour and rejects faulty controls. All three run offline with the standard library.
@@ -86,6 +92,17 @@ python3 -B research/verification/pinpoints/record.py --supplement "$captures" --
 python3 -B -S tests/pinpoints.py
 ```
 
-With neither option the recorder compares its extraction to the saved files. A new corpus also requires a reviewed refresh of `atlas_marks.py --write`. Rebuild the downloadable materials after changing the record.
+Where only a subset of original captures is available, first validate the previous projection and use this narrower extension.
+
+```sh
+python3 -B research/verification/pinpoints/record.py --supplement "$captures" --extend
+python3 -BS tests/pinpoints.py
+```
+
+This is an incremental update. It checks the previous observation digest and refuses to lose a recorded document or an existing HTML target. A new target on a known page requires the same response bytes and unchanged evidence for the earlier targets. For a PDF previously counted by an earlier study alone, both readers must confirm the reported length on the same digest before the record can be upgraded. Unavailable documents stay marked as such. A new citation to a previously counted physical PDF page range uses that document’s existing count. Neither procedure checks what a judge meant or whether the cited page actually supports the sentence. On 15 December 2026, new copies confirmed 29 previously reported page destinations on 11 PDFs. Six further documents allowed seven previously unverified PDF destinations to be checked.
+
+The 20 December extension for [earlier judgments](../../judgments/whole/earlier/checks/README.md) and [right to manage](../../judgments/management/capacity/README.md) adds 150 distinct fragments and covers 60 additional documents. It brings the total to 8,886 in 2,403 documents. The 6,059 PDF page destinations with agreeing page counts are separate from the 52 still unchecked. This extension leaves those 52 open.
+
+With no mode selected the recorder compares its extraction to the saved files. A new corpus also requires a reviewed refresh of `atlas_marks.py --write`. Rebuild the downloadable materials after changing the record.
 
 Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Contains Parliamentary information licensed under the [Open Parliament Licence v3.0](https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/).

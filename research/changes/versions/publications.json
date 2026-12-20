@@ -1,0 +1,41 @@
+{
+  "dated_attempt": {
+    "url": "https://www.legislation.gov.uk/uksi/2026/1202/2026-12-01/data.xml",
+    "observed": "2026-12-15T19:28:24+00:00",
+    "http": 404,
+    "sha256": "8d7de3be28241ce79361025b8980b18c94d260f29637bf9c4ba31a9fdc05fa2e",
+    "bytes": 12243,
+    "title": "Legislation.gov.uk"
+  },
+  "av-digital": {
+    "title": "Traffic Orders and Notices (Provision of Digital Information) (England) Regulations 2026, SI 2026/1202",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1202/pdfs/uksi_20261202_en.pdf",
+    "observed": "2026-12-15T19:33:07+00:00",
+    "http": 200,
+    "sha256": "c076f8381fa8a28300bdcdee98496454288e0a1bad467f902e4ff6f55d8d8a93",
+    "bytes": 317468,
+    "pages": 12,
+    "starts": {
+      "1": 1,
+      "3": 2,
+      "7": 6,
+      "8": 6,
+      "9": 7,
+      "9(4)": 7,
+      "9(5)": 8,
+      "10": 8
+    }
+  },
+  "av-digital-em": {
+    "title": "Explanatory memorandum to SI 2026/1202",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1202/pdfs/uksiem_20261202_en_001.pdf",
+    "observed": "2026-12-15T19:28:30+00:00",
+    "http": 200,
+    "sha256": "1409f6e9df07e597a0ef91b7a41bf0805dbbfbe915c2cf774d287b6237ccd305",
+    "bytes": 660401,
+    "pages": 6,
+    "starts": {
+      "5.7": 3
+    }
+  }
+}

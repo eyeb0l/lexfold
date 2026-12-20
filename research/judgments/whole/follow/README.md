@@ -1,5 +1,7 @@
 # Can you find what was promised?
 
+The [15 December follow-up](reports/README.md) traces two references to paragraph 25 across 23 language editions and adds direct report pages to three entries in the register. The earlier decisions below stand.
+
 Across 130 UK Supreme Court judgments delivered from 2024 to 1 December 2026, the [main search](../references/phrases.py) found 1,364 directions such as “paras 53 to 58 above”. The [earlier reading](../references/README.md) considered the first such direction in each of the 116 judgments with a match. This reading includes **all 1,364**, and keeps the 14 hits from a supplementary search for a different word order separate.
 
 The earlier study, including the *Lipton* exception, was known when the [plan](protocol.md) was written. The numbers are descriptive results for two wording patterns in an observed collection. They cannot estimate a court-wide error rate.

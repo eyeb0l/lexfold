@@ -8,6 +8,20 @@
       "limit": "Each qualifying tenant holds just one flat. The count alone cannot decide whether a claim notice is valid or who may object."
     },
     {
+      "file": "Holdings.lean",
+      "article": "management",
+      "question": "Can two members represent four flats?",
+      "example": "Two people each hold two flats. Elsewhere, four names appear without their joint holders. Counting names alone can understate or overstate support.",
+      "limit": "The English examples supply the qualifying holders and their membership in each capacity. The proof cannot determine who joined, who was served or what follows from a default."
+    },
+    {
+      "file": "Capacity.lean",
+      "article": "capacity",
+      "question": "Why can the count jump from two to four?",
+      "example": "One missing answer affects both of A’s flats. A second uncertainty confined to one lease can bring three back into play. Test which combinations of findings settle the threshold.",
+      "limit": "Each flat needs all the facts on its list. Shared questions have one answer. Separate unknowns can vary freely. The proof cannot tell us which questions the law or the evidence links."
+    },
+    {
       "file": "Review.lean",
       "article": "boundaries",
       "question": "Can three examples distinguish eight readings?",

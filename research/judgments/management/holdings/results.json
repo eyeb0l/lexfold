@@ -1,0 +1,50 @@
+{
+  "counts": {
+    "eligible": 31005,
+    "false_pass_by_people": 18614,
+    "false_fail_by_people": 270,
+    "false_pass_by_partial": 19231,
+    "offsetting_errors": 3735,
+    "blocks": 31464
+  },
+  "claims": [
+    "Lexfold.Holdings.one_flat",
+    "Lexfold.Holdings.bounded",
+    "Lexfold.Holdings.accounted",
+    "Lexfold.Holdings.repeated",
+    "Lexfold.Holdings.balance",
+    "Lexfold.Holdings.headcount_high",
+    "Lexfold.Holdings.headcount_low",
+    "Lexfold.Holdings.required",
+    "Lexfold.Holdings.enough_agrees",
+    "Lexfold.Holdings.wrong_headcount",
+    "Lexfold.Holdings.partial_credit"
+  ],
+  "checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda_bin",
+    "con-leche",
+    "con-ron"
+  ],
+  "lean": "4.36.0",
+  "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "trace_sha256": "4224221ec822719791d2619a4b0191649cf00abd8ac0122cd0b095cd2f00af2c",
+  "inputs": {
+    "../model/Membership.lean": "4a844a5f1e63fd536bf10cdbadfe42f984789609be768f4175adf822734e7e7b",
+    "Holdings.lean": "a8280abcdf10eb25da483fb1afd146d9cc64443e71d55397ce1cc6c5c3e8bd70",
+    "Statements.lean": "f65688d11fe6a27afbadd17ef485d768fdffbc3d1fa562382c476e8fd284a0c7",
+    "Trace.lean": "4a40c38da83a2ce1f23dfc8493be61992eae8d85792d22a8024909b73b6ef972",
+    "descriptions.json": "5c630c9a3c5d6def82c1abc38efcb18d35d5c7290c122ef3dbdfc8bcfaa0d41e",
+    "counts.py": "401ff54234546dda151faee0da1ea9435cc29cd6f6e942553672e179cf0541b5",
+    "verify.py": "786ac82421599e1bf1c993874b29708ddf708bd4ffd521a46644c48b4ae8ef17",
+    "../independent/eligibility.py": "4675d3602dd508f587cd05345687591c93bb83831cf04378e8690cbd224034fe",
+    "../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92"
+  }
+}

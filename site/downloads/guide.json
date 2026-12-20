@@ -7,7 +7,7 @@
   },
   "HOU-02": {
     "question": "Does a landlord always have a month to protect a deposit?",
-    "answer": "No. For a covered private tenancy in Northern Ireland, count from and include the day the landlord receives the deposit. The scheme requirements have a 28-day limit and the information duty has a 35-day limit.",
+    "answer": "No. In Northern Ireland the deposit must be dealt with under an approved scheme from receipt. Since 1 April 2023, a landlord receiving a covered deposit has 28 days to meet the initial scheme requirements and 35 days to give the prescribed information. Count the day of receipt as day one.",
     "scope": "UK comparison",
     "links": ["HOU-01", "HOU-03"]
   },
@@ -57,7 +57,7 @@
     "question": "When does a temporary road closure expire?",
     "answer": "A map can show where a restriction operates. To find its end date you also need the legal instrument, the reason for the restriction and any continuation.",
     "scope": "Great Britain",
-    "links": ["territories"]
+    "links": ["unpaired#when-does-the-council-have-to-send-the-data", "territories"]
   },
   "REP-01": {
     "question": "Has the amendment to compensation law finished its work?",
@@ -195,13 +195,13 @@
     "question": "Which event keeps a procurement under the old rules?",
     "answer": "For one route, submitting a notice for publication is enough. Another route depends on publication itself. An award date cannot distinguish them.",
     "scope": "Public Contracts Regulations 2015",
-    "links": ["updates", "PR-02", "changes"]
+    "links": ["unpaired#which-notice-went-out", "corrections#which-end-date", "updates", "PR-02", "changes"]
   },
   "PR-02": {
     "question": "Can an award notice replace a procurement report?",
     "answer": "A reference to an award notice can cover information it already contains. The authority must still preserve the material needed to justify its decisions.",
     "scope": "Public Contracts Regulations 2015",
-    "links": ["PR-01", "LOC-01"]
+    "links": ["unpaired#which-record-must-it-keep", "corrections", "PR-01", "LOC-01"]
   },
   "CJ-01": {
     "question": "When does an emailed court document count as served?",

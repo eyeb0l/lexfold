@@ -32,9 +32,13 @@ SUPPLEMENTS = sorted(SAFEGUARDS.glob("*/manifest.json")) + COMPANY_PAGES + PASSA
 
 
 def files():
-    for name in ("changes/evidence","changes/controls","validation/changes/evidence","territories/evidence","formal/evidence",
+    for name in ("changes/evidence","changes/controls","changes/versions/evidence",
+                 "changes/versions/deposits/evidence","validation/changes/evidence","territories/evidence","formal/evidence",
                  "models/convictions/evidence","models/clocks/evidence","models/place/evidence",
-                 "boundary/evidence","liberty/evidence","judgments/management/evidence","judgments/statutes/evidence","reassessment/information",
+                 "boundary/evidence","liberty/evidence","judgments/management/evidence",
+                 "judgments/management/holdings/evidence","judgments/management/capacity/evidence",
+                 "judgments/whole/earlier/checks/statutes","judgments/whole/earlier/checks/vat",
+                 "judgments/statutes/evidence","reassessment/information",
                  "reassessment/housing","validation/references/evidence","annual/evidence","annual/primary/evidence",
                  "annual/partials/evidence",
                  "reassessment/institutions/evidence","annual/editions",
@@ -43,7 +47,13 @@ def files():
                  "annual/company/evidence",*(m.parent.relative_to(RESEARCH) for m in OUTWARD+SUPPLEMENTS),
                  "validation/bilingual/controls","annual/printing/controls","validation/references/minister"):
         directory=RESEARCH/name
-        for row in read(directory/"manifest.json").values():
+        # Some dated Companies Act requests returned text whose edition
+        # had already ended. They are diagnostic observations only.
+        rejected = (read(directory.parent/"record.json")["legislation"]["outside"]
+                    if name == "judgments/management/capacity/evidence" else {})
+        for key, row in read(directory/"manifest.json").items():
+            if key in rejected:
+                continue
             if row.get("file","").endswith(".xml.gz") and row["url"].endswith("/data.xml"):
                 yield (row.get("resolved") or row["url"]).removesuffix("/data.xml"), directory/row["file"], row["observed"],row["sha256"]
     # Re-use the second dated copy here. The two saved versions remain separately
@@ -225,8 +235,71 @@ def published_pages():
         pages[record["url"]]=dict(url=record["url"],http=record["http"],
             checked_utc=record["observed"],sha256=record["sha256"],
             status="pdf-signature-verified" if pdf else "accessible",title=label)
+    from direction_reader import LANGUAGES
+    reports=read(RESEARCH/"judgments/whole/follow/reports/receipts.json")
+    add(reports["work"],"Swiss International Air Lines · Publications Office catalogue")
+    for key,entry in reports["reports"].items():
+        case={"61981CJ0052":"Faust v Commission","61998CJ0446":"Fazenda Pública","62020CJ0709":"CG"}.get(
+            entry["work"],"Swiss International Air Lines")
+        title=case+" · "+LANGUAGES[entry["language"]]
+        add(entry["pdf"],title+" report",True)
+        if "xhtml" in entry:
+            add(entry["xhtml"],title+" web edition")
+    tenders=read(RESEARCH/"reassessment/work/releases/receipts.json")
+    for key in ("manual","policy","releases"):
+        add(tenders[key],tenders[key]["title"])
+    for key,item in tenders["packages"].items():
+        add(item,"Find a Tender · Procurement ocds-h6vhtk-"+key+" · Releases")
+    for key,item in tenders["notices"].items():
+        add(item,"Find a Tender · Notice "+key+" · Release")
+    publications=read(RESEARCH/"changes/versions/publications.json")
+    for key in ("av-digital","av-digital-em"):
+        add(publications[key],publications[key]["title"],True)
     # Match the sources used to assess discrepancies between Court editions.
     whole=RESEARCH/"judgments/whole"
+    for key,item in read(RESEARCH/"judgments/management/holdings/documents.json").items():
+        if key not in {"avon", "a1"}:
+            add(item,item["title"]+" · "+item["citation"],True)
+    for item in read(RESEARCH/"judgments/management/capacity/documents.json").values():
+        if "same_as" not in item:
+            add(item,item["title"]+" · "+item["citation"],True)
+    earlier=read(whole/"earlier/review/results.json")
+    def judgment(key,title):
+        source=earlier["sources"][key]
+        add(source,title,"pages" in source)
+    for item in earlier["records"]:
+        if "review" in item:
+            note=item["review"]
+            judgment(item["id"],note["name"]+" "+note["citation"])
+            if other:=note.get("related"):
+                judgment(other["source"],other["decision"])
+        elif order:=item["outstanding"].get("order"):
+            judgment(item["id"],order["citation"])
+    checks=read(whole/"earlier/checks/sources.json")
+    vat=read(whole/"earlier/checks/vat/manifest.json")
+    add(vat["printed"],"Value Added Tax (General) (Amendment) Regulations 1989 · SI 1989/1132",True)
+    add(vat["1993/856"],"Value Added Tax (General) (Amendment) (No. 3) Regulations 1993 · SI 1993/856")
+    for key,label in {
+        "ilaw-moo": "Mooyer [2002] Lloyd’s Rep IR 45 · Report entry",
+        "v-cr": "Croke v Wiseman · 15 October 1981 · Transcript preview only",
+        "nz28": "New Zealand Law Journal · 5 February 1929 · Leading English cases",
+        "tna-ch": "The National Archives · Chancery Division records since 1875",
+        "clunis-ecthr": "Clunis v United Kingdom · 45049/98 · Admissibility decision",
+        "croke-r": "JR v Sheffield Teaching Hospitals NHS Foundation Trust [2017] EWHC 1245 (QB)",
+        "croke-totham": "Totham v King’s College Hospital NHS Foundation Trust [2015] EWHC 97 (QB)",
+        "rice-ind": "The Independent · Law report summaries · 18 April 1994",
+        "rice-ut": "HMRC v Prudential Assurance Company Ltd [2023] UKUT 54 (TCC)",
+        "rice-ca": "Prudential Assurance Company Ltd v HMRC [2024] EWCA Civ 300",
+        "rice-1983": "Value Added Tax Act 1983 · As enacted",
+        "rice-legacy": "Value Added Tax (General) Regulations 1985 · SI 1985/886 · As made",
+        "rice-nz-clean": "New Zealand Inland Revenue · GST on immigration services · Expired draft INS0110",
+        "noga-hc": "King Crude Carriers SA v Ridgebury November LLC [2023] EWHC 3220 (Comm)",
+        "noga-ca": "King Crude Carriers SA v Ridgebury November LLC [2024] EWCA Civ 719",
+        "burnden": "Burnden Holdings (UK) Ltd v Fielding [2019] EWHC 1566 (Ch)",
+        "pri-ca": "THG plc v Zedra Trust Company (Jersey) Ltd [2024] EWCA Civ 158",
+        "pri-hk-alt": "Securities and Futures Commission v Lu Ruifeng [2022] HKCA 326 · Third-party text",
+    }.items():
+        add(checks[key],label,"pages" in checks[key])
     for controls in (whole/"editions/context", whole/"contribution"):
         statutes=read(controls/"statutes/manifest.json")
         for item in read(controls/"sources.json").values():

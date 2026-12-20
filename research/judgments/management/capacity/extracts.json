@@ -1,0 +1,237 @@
+{
+  "checked": "2026-12-20",
+  "method": "Exa web search returned BAILII text extracts. Paired spans agree after joining whitespace-separated tokens with single spaces, including headings and OCR errors within the spans. Compare two search results for the same path on BAILII (including one indexed mirror), except for Wentworth House where one result contains two addresses. A pair is not independent reporting. Other points rely on a single extract. Dates are dates on decisions, not index issue dates.",
+  "limit": "Provisional. All six direct PDF requests were refused. No page images inspected. Neither the words nor the omissions have been checked against complete copies.",
+  "cases": {
+    "queenswood": {
+      "title": "Queenswood Lodge RTM Company Ltd v Assethold Ltd",
+      "citation": "LON/00AR/LOA/2011/0004",
+      "date": "2012-03-01",
+      "paired": [
+        {
+          "first": 12,
+          "last": 19,
+          "sha256": "f78d50d4ff98a35a5db592025c2b9fa552599843312a0fba57bc8d6f9c7a92ba"
+        }
+      ],
+      "extracts": [
+        {
+          "index_url": "http://www.bailii.org/ew/cases/EWLVT/2012/LON_00AR_LOA_2011_0004.pdf",
+          "copy": "index-queen-pc",
+          "sha256": "3e22b58bfbb2941cba6582981e5bda25bc32523eb470ef40b9af80795537d11b",
+          "bytes": 16041
+        },
+        {
+          "index_url": "http://www.bailii.org/ew/cases/EWLVT/2012/LON_00AR_LOA_2011_0004.pdf",
+          "copy": "index-oldJoint",
+          "sha256": "8755c1592baf2e261f02687966361aee445b1885a5692218526906d8aadf417f",
+          "bytes": 21434
+        }
+      ],
+      "requests": [
+        {
+          "copy": "equeen",
+          "url": "https://www.bailii.org/ew/cases/EWLVT/2012/LON_00AR_LOA_2011_0004.pdf",
+          "observed": "2026-12-20T11:18:58+00:00",
+          "http": 403,
+          "type": "text/html",
+          "bytes": 158,
+          "sha256": "180f384f59c06dd3e41bdf462162c6537e57dde43aa4f19d32190d028cf648f7",
+          "title": "403 Forbidden"
+        }
+      ],
+      "finding": "The notice was dated 23 August 2011 [3]. Eleven members and applications were in evidence [13]. The notice gave both names for flat 6, the register associated only one with it. The other had applied in respect of both 6 and 7. The panel accepted membership and rejected the objection [15–19, 21].",
+      "limit": "Do not infer the entire ownership of flat 7, or that applying only for 7 would suffice for 6. The generalisation about an internal register at [18] must be read against company law. Paragraph 12 uses qualifying tenants for the denominator. All 13 flats were described as qualifying [2]. The date at the end is 1 March, the index gives 2 March as issue."
+    },
+    "devonshire": {
+      "title": "2 Devonshire Road RTM Company Ltd, first claim",
+      "citation": "CHI/21UD/LRM/2011/0016",
+      "date": "2012-02-06",
+      "paired": [
+        {
+          "first": 24,
+          "last": 24,
+          "sha256": "f725539b8cc9eb87151ea7a665c7ef67eaaabab837dbdf87cd909103b7b3e054"
+        },
+        {
+          "first": 27,
+          "last": 31,
+          "sha256": "b0146ce6a7c204c0b6a51ff671be575248db809531640fb70c305981ce15c70b"
+        }
+      ],
+      "extracts": [
+        {
+          "index_url": "https://knyvet.bailii.org/ew/cases/EWLVT/2012/CHI_21UD_LRM_2011_0016.pdf",
+          "copy": "index-knox-pc",
+          "sha256": "591effe7347459f7b9b8f729c7fa6c1f170b3d4ef34edf2ea85fc71267463f03",
+          "bytes": 15931
+        },
+        {
+          "index_url": "https://www.bailii.org/ew/cases/EWLVT/2012/CHI_21UD_LRM_2011_0016.pdf",
+          "copy": "index-oldPortfolio",
+          "sha256": "ae74e8998a0553206c105fe690062081520bbaa6194f63e0b7d9488f7ea1baac",
+          "bytes": 21108
+        }
+      ],
+      "requests": [
+        {
+          "copy": "eknox",
+          "url": "https://www.bailii.org/ew/cases/EWLVT/2012/CHI_21UD_LRM_2011_0016.pdf",
+          "observed": "2026-12-20T11:18:58+00:00",
+          "http": 403,
+          "type": "text/html",
+          "bytes": 158,
+          "sha256": "180f384f59c06dd3e41bdf462162c6537e57dde43aa4f19d32190d028cf648f7",
+          "title": "403 Forbidden"
+        }
+      ],
+      "finding": "Five flats, three needed. On the evidence the company holding flat 3 was not shown to have been entered by 5 September 2011. A representative’s entry, its cancellation, the order of amendments, missing original and credibility mattered [3–4, 13, 24–32]. That disposed of the claim [33].",
+      "limit": "Not a finding of permanent non-membership. The further notice point is separate. Do not adopt [24] on the force of a register without checking section 127. The date on the decision is 6 February, the index gives 9 February as issue."
+    },
+    "devonshire-later": {
+      "title": "2 Devonshire Road RTM Company Ltd, later claim",
+      "citation": "CHI/21UD/LRM/2012/0015",
+      "date": "2012-12-10",
+      "paired": [
+        {
+          "first": 1,
+          "last": 1,
+          "sha256": "bc2163d312181d3c267b7b310668271adb304bd7b848269205fe2508290c4016"
+        },
+        {
+          "first": 6,
+          "last": 6,
+          "sha256": "8b2f796d2ae158bccf9fa4ccacbdced88a4551201350d9baecc1bcfee976ff59"
+        },
+        {
+          "first": 20,
+          "last": 21,
+          "sha256": "c59268eed7ae2313103f5e4e453b0c9eb5dd7827466dc132a205441284049420"
+        }
+      ],
+      "extracts": [
+        {
+          "index_url": "http://www.bailii.org/ew/cases/EWLVT/2012/CHI_21UD_LRM_2012_0015.pdf",
+          "copy": "index-knox2-pc",
+          "sha256": "b3b5f4030e25f30ab8b1251d770ea1cb8996ecdcd20486c4de7bb48cfb024b09",
+          "bytes": 13296
+        },
+        {
+          "index_url": "http://www.bailii.org/ew/cases/EWLVT/2012/CHI_21UD_LRM_2012_0015.pdf",
+          "copy": "index-knox2-case",
+          "sha256": "72f155f39fe50ffd0c3fd81fd48d4f509014d0f1ff21e0cf51fbf3b309835695",
+          "bytes": 15935
+        }
+      ],
+      "requests": [
+        {
+          "copy": "eknox2",
+          "url": "https://www.bailii.org/ew/cases/EWLVT/2012/CHI_21UD_LRM_2012_0015.pdf",
+          "observed": "2026-12-20T11:24:03+00:00",
+          "http": 403,
+          "type": "text/html",
+          "bytes": 158,
+          "sha256": "180f384f59c06dd3e41bdf462162c6537e57dde43aa4f19d32190d028cf648f7",
+          "title": "403 Forbidden"
+        }
+      ],
+      "finding": "A new claim on 29 May 2012 succeeded. With further evidence of authority and assent, the panel found the company on the register by the earlier hearing and still there in May. The company, a sole tenant and a joint pair supplied the three holdings [1–2, 6, 20–21].",
+      "limit": "No decision on the counterfactual first claim. The reference in [20] to 29 September 2011 conflicts with [6] and the first decision [4], where that was the counter-notice date. An inference about when the entry existed differs from the tentative language of the earlier [31]. The date at the end is 10 December, the index gives 14 December as issue."
+    },
+    "fairfield": {
+      "title": "Flats 2–24 (Even) Fairfield Drive RTM Company Ltd and two Woodlands Road companies v Castleview Securities Ltd",
+      "citation": "MAN/00EM/LRM/2017/0005–7",
+      "date": "2017-12-11",
+      "paired": [
+        {
+          "first": 1,
+          "last": 6,
+          "sha256": "d6d219942ddf49696d0ab6032f1975cc673eefe2066bc1163e12f4b75db98052"
+        },
+        {
+          "first": 37,
+          "last": 40,
+          "sha256": "e992ac8598439ff2aec4bf3c9a977f4ba03d48ad1ec14f669ba0844647cd0c43"
+        }
+      ],
+      "extracts": [
+        {
+          "index_url": "https://www.bailii.org/uk/cases/UKFTT/PC/2017/RP_MAN_00EM_LRM_2017_0005.pdf",
+          "copy": "index-dewan-pc",
+          "sha256": "0daeda75fefcbd956b41cab37035ab9d07614f45dc82485e21236f9010c30254",
+          "bytes": 16846
+        },
+        {
+          "index_url": "http://www.bailii.org/uk/cases/UKFTT/PC/2017/RP_MAN_00EM_LRM_2017_0005.pdf",
+          "copy": "index-oldDual",
+          "sha256": "8a64016daf1fedae5a679777bc8843968ad98aca357eb84103580aa97ebba910",
+          "bytes": 21211
+        }
+      ],
+      "requests": [
+        {
+          "copy": "edewan",
+          "url": "https://www.bailii.org/uk/cases/UKFTT/PC/2017/RP_MAN_00EM_LRM_2017_0005.pdf",
+          "observed": "2026-12-20T11:18:58+00:00",
+          "http": 403,
+          "type": "text/html",
+          "bytes": 158,
+          "sha256": "180f384f59c06dd3e41bdf462162c6537e57dde43aa4f19d32190d028cf648f7",
+          "title": "403 Forbidden"
+        }
+      ],
+      "finding": "In each of three blocks, twelve separate long occupational underleases to the same sole subscriber. One entry at 27 April 2017. Entries repeated on 14 June [1–6]. The panel rejected a limit based on identity, entertained the further objection, found a register defect and technical shortfall, then allowed the claims on these facts [37–40].",
+      "limit": "Do not mistake counsel’s case [24–30, 34–35] for the ruling. No different flats for different co-holders, competing subscribers, or finding that later entries supplied the threshold retrospectively. Test [39] against sections 112–113 of the Companies Act and the articles. Reconsider [40] in light of A1 Properties and Avon."
+    },
+    "wentworth": {
+      "title": "Wentworth House (Pyrford Road) RTM Co Ltd v Gateway Properties LLP",
+      "citation": "CHI/43UM/LRM/2017/0004",
+      "date": "2017-10-16",
+      "paired": [
+        {
+          "first": 21,
+          "last": 31,
+          "sha256": "14b2c3608afa7d90e0dd2109f9f771c88e237c96814940f0ba4d6e369467df26"
+        }
+      ],
+      "extracts": [
+        {
+          "index_url": "http://www.bailii.org/uk/cases/UKFTT/PC/2017/RP_CHI_43UM_LRM_2017_0004.pdf",
+          "copy": "index-wentworth",
+          "sha256": "2644454aaea6b9fbb783e44e6ca66dfb304a610e300b183c74cd4c7cba3cfdd4",
+          "bytes": 26745
+        },
+        {
+          "index_url": "https://www.bailii.org/ew/cases/EWLVT/2017/CHI_43UM_LRM_2017_0004.pdf",
+          "copy": "index-wentworth",
+          "sha256": "2644454aaea6b9fbb783e44e6ca66dfb304a610e300b183c74cd4c7cba3cfdd4",
+          "bytes": 26745
+        }
+      ],
+      "requests": [
+        {
+          "copy": "went-pc",
+          "url": "https://www.bailii.org/uk/cases/UKFTT/PC/2017/RP_CHI_43UM_LRM_2017_0004.pdf",
+          "observed": "2026-12-20T11:13:20+00:00",
+          "http": 403,
+          "type": "text/html",
+          "bytes": 158,
+          "sha256": "180f384f59c06dd3e41bdf462162c6537e57dde43aa4f19d32190d028cf648f7",
+          "title": "403 Forbidden"
+        },
+        {
+          "copy": "went-lvt",
+          "url": "https://www.bailii.org/ew/cases/EWLVT/2017/CHI_43UM_LRM_2017_0004.pdf",
+          "observed": "2026-12-20T11:13:20+00:00",
+          "http": 403,
+          "type": "text/html",
+          "bytes": 158,
+          "sha256": "180f384f59c06dd3e41bdf462162c6537e57dde43aa4f19d32190d028cf648f7",
+          "title": "403 Forbidden"
+        }
+      ],
+      "finding": "The applicant said every joint tenant was included individually [21–23]. The panel regarded that as an error, yet upheld the claim [24–31]. The notice gave the grouping the register should have shown. The joint provisions mattered, including the rule for competing votes.",
+      "limit": "Provisional. Neither full file inspected. Not an absent co-holder, a decision on the scope of admission across flats or an appellate ruling. The consultation paper at 3.29 and note 142 uses Property in the respondent’s name."
+    }
+  }
+}

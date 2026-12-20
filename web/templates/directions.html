@@ -103,6 +103,12 @@
           <ul class="dir-docs">
           {% for u, label, note in r.other.sources %}<li><a href="{{ u }}">{{ label }}</a> <span>{{ note }}</span></li>{% endfor %}
           </ul>
+          {% if r.alternatives %}
+          <p>We also checked these pages in the <a href="twentyfive.html">Publications Office reports</a>.</p>
+          <ul class="dir-docs dir-alternatives">
+          {% for item in r.alternatives %}<li><a href="{{ item.url }}">{{ item.label }}</a></li>{% endfor %}
+          </ul>
+          {% endif %}
         </div>
         {% endif %}
         {% if r.later %}

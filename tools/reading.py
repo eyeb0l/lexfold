@@ -12,6 +12,7 @@ from figures import chart
 import amending
 import assent
 import destinations
+import direction_reader
 import enactments
 import field_cases
 import finance
@@ -25,7 +26,7 @@ import propositions
 import quotations
 import report_entries
 from library import (
-    ROOT, FIELDS, DRAFT_FIELDS, GROUPS, COMPANIONS, ROUTES, DECISIONS, area_id, read, url,
+    ROOT, RESEARCH, FIELDS, DRAFT_FIELDS, GROUPS, COMPANIONS, ROUTES, DECISIONS, area_id, read, url,
     reassessments, draft_reviews, draft_baselines, MODEL_LIMITS, locators,
 )
 from publisher import PlainText, render_article
@@ -38,12 +39,16 @@ DRAFT_ANCHORS = ("explanatory-notes", "provision-correspondence", "consequential
                  "transition-and-savings", "cases-under-both-texts", "limits-of-equivalence")
 
 COMPANION_TEXT = {
-    "fieldwork": "Try four extra files. See how many wrong rules could still produce a perfect set of answers.",
+    "capacity": "Hold the first five flats steady and change just the evidence about who joined.",
+    "corrections": "See which facts can be carried across and which decisions the council still needs to explain.",
+    "unpaired": "Open each entry to compare the reason for exclusion with the later reading of the law.",
+    "fieldwork": "Test the original and revised tax files. How many wrong rules could still give a perfect answer?",
     "notices": "Open each warning against its appointment, repeal or saving. See the evidence and what could change the answer.",
     "ranges": "Check the text around each link against the instruction and the law it changes.",
     "reports": "Choose one entry to set aside in each of the eight groups. See which decisions a single answer would leave out.",
     "van": "Compare the source paragraph, the printed reference and what came back from its link.",
     "assent": "Check each judge’s paragraph in the judgment. Compare two readings of the same thirteen statements.",
+    "twentyfive": "Start in a UK Supreme Court judgment and check who supplied the paragraph number.",
     "follow": "Open the passage and its destination, compare both readings and try the page suggested by a reader.",
     "editions": "Look up a numbered paragraph in any of the 130 judgments. Check both page numbers and open the Court’s PDF at the passage.",
     "opening": "Read the two explanations for any judgment. Inspect the objections and open the Court’s PDF at the cited paragraph.",
@@ -226,6 +231,9 @@ def chapter_pages(pub, chapters, stages, guide):
             body = body[:posn] + Markup(pub.render(template, data=data)) + body[posn:]
             if k in {"boundary","liberty","references"}:
                 scripts.append("positions" if k == "references" else "reading")
+        if k == "twentyfive":
+            body = insert_before(body, "two-directions-that-work",
+                                 pub.render("language_reports", editions=direction_reader.editions()))
         if k == "fieldwork":
             body = insert_before(body, "what-would-count-as-an-improvement",
                                  pub.render("field_cases", **field_cases.figure()))
@@ -247,6 +255,20 @@ def chapter_pages(pub, chapters, stages, guide):
             body = insert_before(body, "two-changes-one-address",
                                  pub.render("intervals", data=interval_pages.figure()))
             scripts.append("intervals")
+        if k == "management":
+            example = read(ROOT / "research/judgments/management/holdings/law.json")["examples"]["exercise"]
+            body = insert_before(body, "which-missing-record-would-matter", pub.render("holdings", data=example))
+            scripts.append("holdings")
+        if k == "capacity":
+            record = read(ROOT / "research/judgments/management/capacity/record.json")
+            examples = {
+                key: dict(label=c["label"], facts=c["facts"], question=c["question"], sheet=c["sheet"],
+                          order=list(c["sheet"]["facts"]), initial=c["initial"])
+                for key, c in record["examples"].items()
+            }
+            body = insert_before(body, "which-lease-counts", pub.render("capacity", examples=examples))
+            body = insert_before(body, "who-can-object", pub.render("invitations", dates=record["dates"]))
+            scripts.append("capacity")
         if k == "van":
             body = insert_before(body, "how-we-found-the-exchange",
                                  pub.render("van", data=destinations.diagram()))
@@ -318,6 +340,7 @@ def chapter_pages(pub, chapters, stages, guide):
             extra.insert(0,("downloads/actions.json","Download the 35 tasks"))
         period = {
             "management": "21 January 2022 · Judgment in 2026",
+            "capacity": "England · Checked 20 December 2026",
             "fieldwork": "Law at 1 January 2025 · Pilot design",
             "notices": "1 January 2025 and 1 December 2026",
             "ranges": "2025 legislation as enacted",
@@ -325,10 +348,12 @@ def chapter_pages(pub, chapters, stages, guide):
             "van": "1 January 2025 · Links checked 13 December 2026",
             "intervals": "Pages for 1 January 2025",
             "assent": "2024 to 1 December 2026",
+            "twentyfive": "Court of Justice · Reports checked 15 December 2026",
             "follow": "2024 to 1 December 2026",
             "contribution": "England and Wales · 21 May 2025",
             "editions": "2024 to 1 December 2026",
             "opening": "2024 to 1 December 2026",
+            "scope": "Earlier decisions · Checked 20 December 2026",
             "earlier-text": "1 January 2025",
             "conversion": "Independent films · October 2024 to April 2025",
             "developer": "20 March 2025 to 1 December 2026",
@@ -430,6 +455,7 @@ def change_message(changes, record):
 
 
 def record_pages(pub, chapters, dossiers, drafts, areas, reviews, guide, stages, registry, changes):
+    deposit = read(RESEARCH/"changes/versions/deposits/results.json")
     items = {d["id"]:d for d in dossiers + drafts}
     critiques = {r["id"]:r for r in reviews}
     classified = {key:s for s in stages for key in s["ids"]}
@@ -444,6 +470,10 @@ def record_pages(pub, chapters, dossiers, drafts, areas, reviews, guide, stages,
     support = [("scrutiny","Critical review"),("source-list","Supporting sources")]
     links = {key: chapter["title"] for key, chapter in chapters.items()}
     links.update(ROUTES)
+    links["corrections#which-end-date"] = "One purchasing system, three different dates"
+    links.update({"unpaired#which-notice-went-out":"When submission counts",
+                  "unpaired#which-record-must-it-keep":"A report, a notice or a record?",
+                  "unpaired#when-does-the-council-have-to-send-the-data":"When the council must report a closure"})
     links.update({i:d["title"] for i,d in items.items()})
     links.update({i:g["question"] for i,g in guide.items()})
     links.update({"histories#holiday-pay":"A gap in holiday pay", "histories#parallel-laws":"The same words across a border",
@@ -483,6 +513,7 @@ def record_pages(pub, chapters, dossiers, drafts, areas, reviews, guide, stages,
         pub.page(
             key, g["question"], "dossier", current="catalogue", body_class="reading",
             description=g["answer"], item=d, g=g, guide=guide, area_key=area_id(d["area"]),
+            deposit=deposit if key == deposit["proposal"] else None,
             draft=draft, sections=sections, stage=classified[key], task=task, kinds=[GROUPS[k] for k in kinds],
             note=note, decision=decision, changed=changed, outline=outline, links=sidebar,
             critique=critiques[key], registry=registry, related=related, route=routes[key],

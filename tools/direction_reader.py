@@ -35,13 +35,42 @@ def context():
     return other, notes
 
 
+LANGUAGES = {
+    "BUL": "Bulgarian", "CES": "Czech", "DAN": "Danish", "DEU": "German", "ELL": "Greek",
+    "ENG": "English", "EST": "Estonian", "FIN": "Finnish", "FRA": "French", "HRV": "Croatian",
+    "HUN": "Hungarian", "ITA": "Italian", "LAV": "Latvian", "LIT": "Lithuanian", "MLT": "Maltese",
+    "NLD": "Dutch", "POL": "Polish", "POR": "Portuguese", "RON": "Romanian", "SLK": "Slovak",
+    "SLV": "Slovenian", "SPA": "Spanish", "SWE": "Swedish",
+}
+
+
+@cache
+def reports():
+    return read(HERE / "reports/results.json")
+
+
+def editions():
+    study = reports()
+    if study["languages"].keys() != LANGUAGES.keys():
+        raise ValueError("Check report languages")
+    for key, language in sorted(LANGUAGES.items(), key=lambda row: row[1]):
+        locations = study["evidence"]["reports"][key]
+        facts = study["languages"][key]
+        yield dict(language=language, pdf=locations["pdf"]["url"], xhtml=locations["xhtml"]["url"],
+                   pages=facts["pages"], faust=facts["faust_in_30"])
+
+
+
 def origins():
     other, notes = context()
+    urls = [r[fmt] for r in editions() for fmt in ("pdf", "xhtml")]
+    yield "twentyfive#language-reports", "Swiss International in 23 languages", urls
     for k in sorted(other.keys() | notes.keys()):
         citation, source, _ = cite(k)
         label = f"{citation} [{source}] · {other[k]['to'] if k in other else notes[k]['title']}"
         sources = [u for u, _, _ in other.get(k, {}).get("sources", [])]
         sources += [u for u, _ in notes.get(k, {}).get("sources", [])]
+        sources.extend(item["url"] for item in reports()["direction_register"].get(k, ()))
         yield "directions#" + anchor(k), label, sources
 
 
@@ -116,6 +145,7 @@ def register(judgments):
             extra=places(book, extra), aid=aid.get(k, []), other=cross,
             second=check, second_pins=places(book, check[1]) if check else [],
             editorial=contest, editorial_pins=places(book, contest["pins"]) if contest else [],
+            alternatives=reports()["direction_register"].get(k, ()),
             later=notes.get(k), flags=tags, warning=warnings.get(k), also=[],
         )
         readings.append(item)

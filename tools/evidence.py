@@ -114,14 +114,21 @@ def mark_changes(before,after):
 
 
 def comparison(pub,chapters,changes,items):
+    deposit = read(RESEARCH/"changes/versions/deposits/results.json")
+    follow = read(RESEARCH/"changes/versions/results.json")["records"]
+    if follow.keys() != {r["id"] for r in changes["rows"] if r["status"] == "unresolved"}:
+        raise ValueError("Revisit every unpaired reference")
     keys = set()
     for row in changes["rows"]:
+        row["follow_up"] = follow.get(row["id"], {}).get("follow_up")
         row["records"] = [*row["dossiers"], *([row["draft"]] if row["draft"] else [])]
         keys.update(row["records"])
         row["note"] = {"ukpga-1988-33-section-133":"appeal","asc-2023-3-section-88":"welsh",
         "ukpga-2000-36-section-40":"masked","uksi-2004-3391-regulation-13":"masked",
         "uksi-2024-716-regulation-5":"changes","ukpga-2020-17-section-2":"convictions"}.get(row["id"])
         segment_text = []
+        if row["follow_up"]:
+            segment_text.extend((row["follow_up"]["conclusion"], row["follow_up"]["limit"]))
         for segment in row["segments"]:
             segment["first"],segment["second"] = mark_changes(segment["before"],segment["after"])
             segment_text.extend((segment["before"] or "", segment["after"] or ""))
@@ -132,5 +139,5 @@ def comparison(pub,chapters,changes,items):
     settings = [("record","Proposal or draft",[(k,k+" · "+items[k]) for k in sorted(keys)]),
                 ("status","Result",list(STATES.items()))]
     pub.page("comparison","Compare two dates","comparison",current="report",data=changes, rows=ordered,
-             options=settings, statuses=STATES, chapters=chapters, items=items,
+             options=settings, statuses=STATES, chapters=chapters, items=items, deposit=deposit,
              description="Compare the wording of the dated legislative provisions cited by Lexfold’s proposals and drafts, with both sources beside each result.")

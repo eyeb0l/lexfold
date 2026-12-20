@@ -1,0 +1,33 @@
+<figure id="five-flats" class="holdings" data-cases="{{ data.cases|tojson|forceescape }}" data-gaps="{{ data.unresolved|tojson|forceescape }}">
+  <figcaption>Whose flats count?</figcaption>
+  <p>Keep the same five flats. Treat each person’s membership or agreement as settled before invitations go out and unchanged when the claim is made. Anyone else needs an invitation.</p>
+  <p>If someone has agreed but the record of admission is unclear, try both possibilities. For A, assume a single answer covers both leases.</p>
+  <form hidden>
+    <fieldset>
+      <legend>Choose each holder’s position</legend>
+      {% for name, flat, chosen in [('A','Flats 1 and 2','member'), ('B','Flat 3 with C','member'), ('C','Flat 3 with B','agreed'), ('D','Flat 4','in time')] %}
+      <label><span><b>{{ name }}</b> {{ flat }}</span>
+        <select name="{{ name }}">
+          {% for option in data.options %}<option value="{{ option.outcome }}" data-member="{{ '?' if option.member is none else option.member|int }}"{% if chosen == option.outcome %} selected{% endif %}>{{ option.label }}</option>{% endfor %}
+        </select>
+      </label>
+      {% endfor %}
+    </fieldset>
+    <button type="reset">Restore the example</button>
+  </form>
+  <div class="counted-flats">
+    {% for group in ['A', 'A', 'B and C', 'D', 'No qualifying tenant'] %}
+    <div{% if data.cases['1100'].credit[loop.index0] %} class="credited"{% endif %}>
+      <span>Flat {{ loop.index }}</span>
+      <strong>{{ group }}</strong>
+      <small>{{ 'Counts' if data.cases['1100'].credit[loop.index0] else 'Does not count' }}</small>
+    </div>
+    {% endfor %}
+  </div>
+  <div role="status" aria-atomic="true">
+    <strong>2 of 5 flats count. One more needed.</strong>
+    <div>2 members. Flat 3 needs both B and C.</div>
+    <span>Invitations in time for everyone who needed one.</span>
+  </div>
+  <p>Count only. The result assumes effective notice on the days shown. It cannot decide the effect of a late or missing invitation.</p>
+</figure>

@@ -107,7 +107,18 @@ class Comparison(TestCase):
                      for row in block.splitlines()[2:]] for block in blocks if block.startswith("| ")]
 
         _, responses, searches, earlier, bounds = tables("README.md")
-        primary, periods, intersection, comparison = tables("essay.md")
+        primary, periods, intersection, comparison, followup = tables("essay.md")
+        review = json.loads((study.HERE / "earlier/review/results.json").read_bytes())
+        questions = {r["id"]: r for r in review["records"]}
+        # Two further reports are discussed in the text immediately before the table.
+        self.assertEqual(len(followup) + 2, review["summary"]["reasons_recovered"])
+        for key, (original, reading, later) in zip(
+            ("elm-4", "ash-15", "ash-14", "ash-16", "elm-3", "ash-11", "oak-15"), followup, strict=True
+        ):
+            self.assertEqual(questions[key]["first"]["finding"], "unseen")
+            self.assertIn("](" + review["sources"][key]["url"], original)
+            self.assertTrue(reading)
+            self.assertIn("](readings.html#case-" + questions[key]["later"]["key"] + ")", later)
         matched = json.loads((study.HERE / "intersection/results.json").read_bytes())["records"]
         joint = Counter((r["authority"], r["web"], r["paper"]) for r in matched if r["overlap"] == "same")
         self.assertEqual(sum(joint.values()), self.reports["all"]["point"]["same"])

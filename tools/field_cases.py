@@ -1,5 +1,6 @@
 """Build the comparison table from the independent solve and the staff examples."""
 import csv
+import json
 import re
 
 from library import RESEARCH
@@ -42,5 +43,12 @@ def figure():
             or sum(c["plain"] + c["claims"] for c in cells) != 16
             or any(c["answer"] is None for c in cells)):
         raise ValueError("Recheck the grid against the staff examples")
+    revision = json.loads((BASE / "v3/results.json").read_bytes())
+    a, b = (revision["by_form"][key] for key in "AB")
+    if a != b or a["without_claim"]["represented"] != 9 or a["all"]["branches"] != 13:
+        raise ValueError("Check revised threshold counts")
+    for cell, name in zip(cells, (x+y for x in "<=>" for y in "<=>"), strict=True):
+        cell["revised"] = a["without_claim"]["cells"][name]
+        cell["reductions"] = a["all"]["cells"][name] - cell["revised"]
     return dict(labels=labels, grid=[(label, cells[i*3:i*3+3]) for i, label in enumerate(labels)],
                 examples=examples)

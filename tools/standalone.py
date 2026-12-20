@@ -35,6 +35,8 @@ MODULES = {
     "judgments/assent/issues": ("Assent",),
     "judgments/chronology": ("Timeline", "Decisions", "Observed"),
     "judgments/limits": ("Language",),
+    "judgments/management/holdings": ("judgments/management/model/Membership", "Holdings"),
+    "judgments/management/capacity": ("Capacity",),
     "judgments/management/model": ("Membership",),
     "judgments/reports": ("Pairs",),
     "judgments/whole/fractions": ("Fractions",),

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Read 352 statements in ordinary language, inspect the Lean and check each file independently.">
+  <meta name="description" content="Read 374 statements in ordinary language, inspect the Lean and check each file independently.">
   <meta name="theme-color" content="#fafaf6">
   <title>The proof library — Lexfold</title>
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
@@ -50,7 +50,7 @@
   </div>
 </header>
 <main class="wrap" id="main" tabindex="-1">
-<nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="report.html">Research</a></nav><div class="page-head"><h1>The proof library</h1><p class="standfirst">Start with a question. Read the answer in English, then check the exact claim in Lean. Each of the 32 studies has a file you can run on its own.</p></div>
+<nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="report.html">Research</a></nav><div class="page-head"><h1>The proof library</h1><p class="standfirst">Start with a question. Read the answer in English, then check the exact claim in Lean. Each of the 34 studies has a file you can run on its own.</p></div>
 
 <div class="reading-grid">
   <aside class="rail">
@@ -239,6 +239,288 @@
           </ol>
           <div class="check-command">
             <p>Run <code>lean Membership.lean</code> with Lean 4.36.0. The line numbers and definitions refer to <a download href="downloads/Membership.lean">this file</a>.</p>
+            <p>Study checks include six further runs on the exported proofs. <a href="#checking">How to check a file</a></p>
+          </div>
+        </details>
+      </article>
+      <article class="proof-study" id="holdings" data-item>
+        <div class="point">
+          <h3><a href="#holdings">Can two members represent four flats?</a></h3>
+          <p>Two people each hold two flats. Elsewhere, four names appear without their joint holders. Counting names alone can understate or overstate support.</p>
+        </div>
+        <div class="proof-links">
+          <a class="more" href="management.html">Read the study<span class="sr"> for Holdings.lean</span> <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          <a class="more" href="downloads/Holdings.lean" download><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Holdings.lean <small>10 KB</small></a>
+        </div>
+        <details class="proof-set">
+          <summary><b>11 results</b><span class="sr"> for Holdings.lean</span></summary>
+          <div class="reading-limit"><p>The English examples supply the qualifying holders and their membership in each capacity. The proof cannot determine who joined, who was served or what follows from a default.</p></div>
+          <ol>
+            <li id="lexfold-holdings-one-flat">
+              <p>On one flat, a name starts either a complete membership or an incomplete group. Each further name belongs to the same holding.</p>
+              <div class="formal">
+                <a href="#lexfold-holdings-one-flat" class="line-id">Line 179<span class="sr"> in Holdings.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Holdings.one_flat</span></summary>
+                  <p><strong>Lexfold.Holdings.one_flat</strong></p>
+                  <code>theorem one_flat (r : Flat) : represented r + partialOnly r + additional r = (names r).length</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-holdings-bounded">
+              <p>Complete holdings cannot outnumber qualifying flats, which cannot outnumber all flats.</p>
+              <div class="formal">
+                <a href="#lexfold-holdings-bounded" class="line-id">Line 192<span class="sr"> in Holdings.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Holdings.bounded</span></summary>
+                  <p><strong>Lexfold.Holdings.bounded</strong></p>
+                  <code>theorem bounded (b : Block) : tally represented b ≤ tally present b ∧ tally present b ≤ b.length</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-holdings-accounted">
+              <p>Across the building, each membership entry contributes once to the complete groups, the starts of incomplete groups or the additional names.</p>
+              <div class="formal">
+                <a href="#lexfold-holdings-accounted" class="line-id">Line 203<span class="sr"> in Holdings.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Holdings.accounted</span></summary>
+                  <p><strong>Lexfold.Holdings.accounted</strong></p>
+                  <code>theorem accounted (b : Block) : tally represented b + tally partialOnly b + tally additional b = (entries b).length</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-holdings-repeated">
+              <p>Counting each person once and then adding every repeat recovers the number of entries.</p>
+              <div class="formal">
+                <a href="#lexfold-holdings-repeated" class="line-id">Line 213<span class="sr"> in Holdings.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Holdings.repeated</span></summary>
+                  <p><strong>Lexfold.Holdings.repeated</strong></p>
+                  <code>theorem repeated (xs : List Nat) : people xs + repeats xs = xs.length</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-holdings-balance">
+              <p>Start with the number of different people. Add repeat appearances, then subtract extra names on the same flat and one for each incomplete group.</p>
+              <div class="formal">
+                <a href="#lexfold-holdings-balance" class="line-id">Line 221<span class="sr"> in Holdings.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Holdings.balance</span></summary>
+                  <p><strong>Lexfold.Holdings.balance</strong></p>
+                  <code>theorem balance (b : Block) : tally represented b + tally additional b + tally partialOnly b = people (entries b) + repeats (entries b)</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-holdings-headcount-high">
+              <p>Counting people overstates support exactly when extra names and incomplete groups together outnumber repeat appearances.</p>
+              <div class="formal">
+                <a href="#lexfold-holdings-headcount-high" class="line-id">Line 228<span class="sr"> in Holdings.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Holdings.headcount_high</span></summary>
+                  <p><strong>Lexfold.Holdings.headcount_high</strong></p>
+                  <code>theorem headcount_high (b : Block) : tally represented b &lt; people (entries b) ↔ repeats (entries b) &lt; tally additional b + tally partialOnly b</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-holdings-headcount-low">
+              <p>Counting people understates support exactly when repeat appearances outnumber extra names and incomplete groups together.</p>
+              <div class="formal">
+                <a href="#lexfold-holdings-headcount-low" class="line-id">Line 234<span class="sr"> in Holdings.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Holdings.headcount_low</span></summary>
+                  <p><strong>Lexfold.Holdings.headcount_low</strong></p>
+                  <code>theorem headcount_low (b : Block) : people (entries b) &lt; tally represented b ↔ tally additional b + tally partialOnly b &lt; repeats (entries b)</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-holdings-required">
+              <p>Once the building meets the numerical conditions, the complete holdings must reach two or half of all flats rounded up, whichever is larger.</p>
+              <div class="formal">
+                <a href="#lexfold-holdings-required" class="line-id">Line 242<span class="sr"> in Holdings.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Holdings.required</span></summary>
+                  <p><strong>Lexfold.Holdings.required</strong></p>
+                  <code>theorem required (b : Block) (building : premises b.length (tally present b)) : supported b ↔ threshold b ≤ tally represented b</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-holdings-enough-agrees">
+              <p>With those building conditions, the counts in sections 79 and 81 agree for joint and repeated holdings under this interpretation.</p>
+              <div class="formal">
+                <a href="#lexfold-holdings-enough-agrees" class="line-id">Line 247<span class="sr"> in Holdings.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Holdings.enough_agrees</span></summary>
+                  <p><strong>Lexfold.Holdings.enough_agrees</strong></p>
+                  <code>theorem enough_agrees (b : Block) (building : premises b.length (tally present b)) : supported b ↔ enough b.length (tally represented b)</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-holdings-wrong-headcount">
+              <p>The count of people gives the same answer about the threshold exactly when both counts reach it or both fall short.</p>
+              <div class="formal">
+                <a href="#lexfold-holdings-wrong-headcount" class="line-id">Line 253<span class="sr"> in Holdings.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Holdings.wrong_headcount</span></summary>
+                  <p><strong>Lexfold.Holdings.wrong_headcount</strong></p>
+                  <code>theorem wrong_headcount (b : Block) (building : premises b.length (tally present b)) : (supported b ↔ threshold b ≤ people (entries b)) ↔ (threshold b ≤ min (tally represented b) (people (entries b)) ∨ max (tally represented b) (people (entries b)) &lt; threshold b)</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-holdings-partial-credit">
+              <p>Counting partly represented flats changes a failure into a pass exactly when they cover a positive shortfall.</p>
+              <div class="formal">
+                <a href="#lexfold-holdings-partial-credit" class="line-id">Line 260<span class="sr"> in Holdings.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Holdings.partial_credit</span></summary>
+                  <p><strong>Lexfold.Holdings.partial_credit</strong></p>
+                  <code>theorem partial_credit (b : Block) (building : premises b.length (tally present b)) : (threshold b ≤ tally represented b + tally partialOnly b ∧ ¬ supported b) ↔ (tally represented b &lt; threshold b ∧ threshold b - tally represented b ≤ tally partialOnly b)</code>
+                </details>
+              </div>
+            </li>
+          </ol>
+          <div class="check-command">
+            <p>Run <code>lean Holdings.lean</code> with Lean 4.36.0. The line numbers and definitions refer to <a download href="downloads/Holdings.lean">this file</a>.</p>
+            <p>Study checks include six further runs on the exported proofs. <a href="#checking">How to check a file</a></p>
+          </div>
+        </details>
+      </article>
+      <article class="proof-study" id="capacity" data-item>
+        <div class="point">
+          <h3><a href="#capacity">Why can the count jump from two to four?</a></h3>
+          <p>One missing answer affects both of A’s flats. A second uncertainty confined to one lease can bring three back into play. Test which combinations of findings settle the threshold.</p>
+        </div>
+        <div class="proof-links">
+          <a class="more" href="capacity.html">Read the study<span class="sr"> for Capacity.lean</span> <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-east"/></svg></a>
+          <a class="more" href="downloads/Capacity.lean" download><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Capacity.lean <small>9 KB</small></a>
+        </div>
+        <details class="proof-set">
+          <summary><b>11 results</b><span class="sr"> for Capacity.lean</span></summary>
+          <div class="reading-limit"><p>Each flat needs all the facts on its list. Shared questions have one answer. Separate unknowns can vary freely. The proof cannot tell us which questions the law or the evidence links.</p></div>
+          <ol>
+            <li id="lexfold-capacity-completion">
+              <p>Setting every missing answer alike leaves each known answer undisturbed.</p>
+              <div class="formal">
+                <a href="#lexfold-capacity-completion" class="line-id">Line 39<span class="sr"> in Capacity.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Capacity.completion</span></summary>
+                  <p><strong>Lexfold.Capacity.completion</strong></p>
+                  <code>theorem completion (base : Answers) (holes : List Nat) (v : Bool) : Fits base holes (fill base holes v)</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-capacity-increasing">
+              <p>Turning unfavourable answers into favourable ones cannot reduce the number of represented flats.</p>
+              <div class="formal">
+                <a href="#lexfold-capacity-increasing" class="line-id">Line 44<span class="sr"> in Capacity.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Capacity.increasing</span></summary>
+                  <p><strong>Lexfold.Capacity.increasing</strong></p>
+                  <code>theorem increasing (b : Block) (x y : Answers) (more : ∀ i, x i = true → y i = true) : score b x ≤ score b y</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-capacity-extremes">
+              <p>Every possible total lies between the totals obtained by resolving all gaps against or in favour of credit.</p>
+              <div class="formal">
+                <a href="#lexfold-capacity-extremes" class="line-id">Line 60<span class="sr"> in Capacity.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Capacity.extremes</span></summary>
+                  <p><strong>Lexfold.Capacity.extremes</strong></p>
+                  <code>theorem extremes (b : Block) (base : Answers) (holes : List Nat) (n : Nat) (h : Possible b base holes n) : score b (fill base holes false) ≤ n ∧ n ≤ score b (fill base holes true)</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-capacity-one-answer">
+              <p>If only one answer is missing, those extremes are the only possible totals. They can coincide.</p>
+              <div class="formal">
+                <a href="#lexfold-capacity-one-answer" class="line-id">Line 76<span class="sr"> in Capacity.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Capacity.one_answer</span></summary>
+                  <p><strong>Lexfold.Capacity.one_answer</strong></p>
+                  <code>theorem one_answer (b : Block) (base : Answers) (i n : Nat) : Possible b base [i] n ↔ n = score b (fill base [i] false) ∨ n = score b (fill base [i] true)</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-capacity-one-step">
+              <p>Changing one answer can add no more flats than the number that rely on it.</p>
+              <div class="formal">
+                <a href="#lexfold-capacity-one-step" class="line-id">Line 92<span class="sr"> in Capacity.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Capacity.one_step</span></summary>
+                  <p><strong>Lexfold.Capacity.one_step</strong></p>
+                  <code>theorem one_step (b : Block) (x y : Answers) (i : Nat) (h : Apart x y i) : score b y ≤ score b x + reach b i</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-capacity-crossing">
+              <p>If the threshold can go either way, two completions exist which differ on a single missing answer and give opposite results.</p>
+              <div class="formal">
+                <a href="#lexfold-capacity-crossing" class="line-id">Line 116<span class="sr"> in Capacity.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Capacity.crossing</span></summary>
+                  <p><strong>Lexfold.Capacity.crossing</strong></p>
+                  <code>theorem crossing (b : Block) (base : Answers) (holes : List Nat) (t : Nat) (lo : score b (fill base holes false) &lt; t) (hi : t ≤ score b (fill base holes true)) : ∃ i ∈ holes, ∃ x y, Fits base holes x ∧ Fits base holes y ∧ Apart x y i ∧ score b x &lt; t ∧ t ≤ score b y</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-capacity-gap">
+              <p>Two consecutive attainable totals differ by at most the number of flats relying on some single missing answer.</p>
+              <div class="formal">
+                <a href="#lexfold-capacity-gap" class="line-id">Line 147<span class="sr"> in Capacity.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Capacity.gap</span></summary>
+                  <p><strong>Lexfold.Capacity.gap</strong></p>
+                  <code>theorem gap (b : Block) (base : Answers) (holes : List Nat) (l u : Nat) (low : Possible b base holes l) (high : Possible b base holes u) (lt : l &lt; u) (adjacent : ∀ n, l &lt; n → n &lt; u → ¬ Possible b base holes n) : ∃ i ∈ holes, u ≤ l + reach b i</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-capacity-no-holes">
+              <p>If each missing answer affects at most one flat, every whole number between the extremes is attainable.</p>
+              <div class="formal">
+                <a href="#lexfold-capacity-no-holes" class="line-id">Line 162<span class="sr"> in Capacity.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Capacity.no_holes</span></summary>
+                  <p><strong>Lexfold.Capacity.no_holes</strong></p>
+                  <code>theorem no_holes (b : Block) (base : Answers) (holes : List Nat) (n : Nat) (locality : ∀ i ∈ holes, reach b i ≤ 1) : Possible b base holes n ↔ score b (fill base holes false) ≤ n ∧ n ≤ score b (fill base holes true)</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-capacity-sufficient">
+              <p>To see if confirmed answers guarantee a pass, check the total with every other missing answer against credit.</p>
+              <div class="formal">
+                <a href="#lexfold-capacity-sufficient" class="line-id">Line 177<span class="sr"> in Capacity.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Capacity.sufficient</span></summary>
+                  <p><strong>Lexfold.Capacity.sufficient</strong></p>
+                  <code>theorem sufficient (b : Block) (a : Answers) (us s : List Nat) (t : Nat) : (∀ x, Fits a us x → Agree us s true x → t ≤ score b x) ↔ t ≤ score b (trial a us s true)</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-capacity-blocking">
+              <p>To see if negative answers rule out a pass, check the total with every other missing answer in favour of credit.</p>
+              <div class="formal">
+                <a href="#lexfold-capacity-blocking" class="line-id">Line 194<span class="sr"> in Capacity.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Capacity.blocking</span></summary>
+                  <p><strong>Lexfold.Capacity.blocking</strong></p>
+                  <code>theorem blocking (b : Block) (a : Answers) (us s : List Nat) (t : Nat) : (∀ x, Fits a us x → Agree us s false x → score b x &lt; t) ↔ score b (trial a us s false) &lt; t</code>
+                </details>
+              </div>
+            </li>
+            <li id="lexfold-capacity-two-groups">
+              <p>Suppose two groups hold more than two qualifying flats and only one group joins. Counting by flat gives a pass exactly when its flats cover the other group’s flats and all flats without a qualifying tenant combined.</p>
+              <div class="formal">
+                <a href="#lexfold-capacity-two-groups" class="line-id">Line 212<span class="sr"> in Capacity.lean</span></a>
+                <details>
+                  <summary>Lean statement<span class="sr"> for Lexfold.Capacity.two_groups</span></summary>
+                  <p><strong>Lexfold.Capacity.two_groups</strong></p>
+                  <code>theorem two_groups (a b empty : Nat) (more : 2 &lt; a + b) : ((a + b = 2 ∧ a = 2) ∨ (a + b ≠ 2 ∧ a + b + empty ≤ 2 * a)) ↔ b + empty ≤ a</code>
+                </details>
+              </div>
+            </li>
+          </ol>
+          <div class="check-command">
+            <p>Run <code>lean Capacity.lean</code> with Lean 4.36.0. The line numbers and definitions refer to <a download href="downloads/Capacity.lean">this file</a>.</p>
             <p>Study checks include six further runs on the exported proofs. <a href="#checking">How to check a file</a></p>
           </div>
         </details>
@@ -4602,9 +4884,9 @@
       <h3>What to look for</h3>
       <p>Find <a href="#lexfold-review-bothequalities">bothEqualities</a>. The amounts are in pence. The proof shows why an assessment of £5,000 with £4,000 deducted is special. The excess is exactly £1,000 and the deduction is exactly 80%. It is the only pair where making either threshold strict changes a yes to a no.</p>
       <p>Read the definition of <code>reading</code> at the start of the file. It already assumes which amounts to compare. A mistake in classifying a deduction can survive every check. The <a href="boundaries.html">study of the thresholds</a> explains the choice.</p>
-      <h3>What the 352 results cover</h3>
+      <h3>What the 374 results cover</h3>
       <p>Each entry pairs a reading with the declaration from the file, with spacing simplified. Some declarations use variables introduced earlier. The total counts results with separate statement checks, once each, even when another study uses the same proof. It excludes helper lemmas.</p>
-      <p>The <a href="downloads.html#reproduce-the-publication">research archives</a> contain the evidence, separate checks and replay instructions in <code>docs/REPLAY.md</code>. The annual link counts, case histories and territorial lookup use Lean directly. For the other 29 studies we also check the exported proofs with <code>leanchecker</code>, <code>leanchecker-paranoid</code>, <code>lean4lean</code>, <code>nanoda_bin</code>, <code>con-leche</code> and <code>con-ron</code>. Those checks still use the same definitions.</p>
+      <p>The <a href="downloads.html#reproduce-the-publication">research archives</a> contain the evidence, separate checks and replay instructions in <code>docs/REPLAY.md</code>. The annual link counts, case histories and territorial lookup use Lean directly. For the other 31 studies we also check the exported proofs with <code>leanchecker</code>, <code>leanchecker-paranoid</code>, <code>lean4lean</code>, <code>nanoda_bin</code>, <code>con-leche</code> and <code>con-ron</code>. Those checks still use the same definitions.</p>
     </section>
   </div>
 </div>

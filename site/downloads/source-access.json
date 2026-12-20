@@ -1,7 +1,7 @@
 {
-  "checked_utc": "2026-12-13T18:50:57+00:00",
+  "checked_utc": "2026-12-20T13:39:00+00:00",
   "scope": "Distinct citation addresses without fragments. Each row has its own date. Archived matches use the XML response at the stated path, verified against its digest and dc:identifier. Reading-only entries identify a consulted text without a direct HTTP check. The Supreme Court study retains projected data and digests, without the full reasons. XML checks are identified separately. An accessible locator does not establish legal effect or which version was in force.",
-  "distinct_urls": 2291,
+  "distinct_urls": 2496,
   "sources": [
     {
       "url": "https://aims.niassembly.gov.uk/officialreport/minutesofevidencereport.aspx?AgendaId=15479&eveID=8755",
@@ -55,6 +55,30 @@
       "title": "PA/2024/275 | North Lincolnshire Planning",
       "sha256": "b4e35d866281bea0f3646f127eb07a2a89898b9552856535f7ed20ded23258df",
       "checked_utc": "2026-12-13T03:18:48+00:00"
+    },
+    {
+      "url": "https://archive.org/download/law-reports-family-division_1956/law-reports-family-division_1956.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:47:49+00:00",
+      "sha256": "97fd3c1a48134a5d80d78371630f95cd1483add5f61e4159d02e3c2aad42b5d0",
+      "status": "pdf-signature-verified",
+      "title": "Temple Bar (Owners) v Guildford (Owners) (The Guildford) [1956] P 364"
+    },
+    {
+      "url": "https://archive.org/download/mlj_1964_1/MLJ%201964%201%20443.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:47:05+00:00",
+      "sha256": "bc66b0fbcb73d42e9d7c2402029b470e6738b85e12978ecefad5e414e9e9cf56",
+      "status": "pdf-signature-verified",
+      "title": "Peninsular & Oriental Steam Navigation Co Ltd and others v Rambler Cycle Co Ltd (1964) 30 MLJ 443, Federal Court Civil Appeal No 37 of 1963 (Singapore)"
+    },
+    {
+      "url": "https://archive.org/download/sim_solicitors-journal_1928-06-16_72_24/sim_solicitors-journal_1928-06-16_72_24.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:48:20+00:00",
+      "sha256": "081615f6e013e9f01b5f8641879bba1060134e454c19fd283dce3f171fb96f52",
+      "status": "pdf-signature-verified",
+      "title": "In re Kooperman (1928) 72 Solicitors’ Journal 400, left column"
     },
     {
       "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/504139/Independent_Freedom_of_Information_Commission_Report.pdf",
@@ -132,6 +156,22 @@
       "title": "Grange v Abellio London Ltd, second appeal, UKEAT/0304/17/JOJ"
     },
     {
+      "url": "https://assets.publishing.service.gov.uk/media/5da9bd1be5274a5cad31aabd/TF9_3DG_BIR_00GG_LRM_2019_0002_decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:41:20+00:00",
+      "sha256": "515910993dd93ca5d85ddc2a8b54bad3072c3176f01bbc675f7a2229e7732cd7",
+      "status": "pdf-signature-verified",
+      "title": "Hampton House Management RTM Company Limited v RG Securities (No.2) Limited · BIR/00GG/LRM/2019/0002"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/5efc609bd3bf7f7690b33a4e/Decision_18-20_Sloane_Gardens__002_.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:40:31+00:00",
+      "sha256": "a2f6d203b4ab04331dfd0aa667e2cce2c4d77b12969e3d9def3a77a173c2a286",
+      "status": "pdf-signature-verified",
+      "title": "18–20 Sloane Gardens RTM Company Limited v 18–20 Sloane Gardens Limited and Cadogan Estate Limited · LON/00AW/LRM/2020/0002"
+    },
+    {
       "url": "https://assets.publishing.service.gov.uk/media/5f47cbc48fa8f53636e86261/6.6136_LC_Immigration-Rules-Report_FINAL_311219_WEB.pdf",
       "http": 200,
       "status": "pdf-signature-verified",
@@ -144,6 +184,38 @@
       "status": "pdf-signature-verified",
       "sha256": "83d34f0641f0f4147bd456cd3c94fa3230cc5e6fb139c1f1276eb55927e9c746",
       "checked_utc": "2026-12-13T02:14:31+00:00"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/60eea77ce90e0764cfc229b6/decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:39:47+00:00",
+      "sha256": "ecd3b39b38c79287f5bc8c984e199972f27e61364f94dffdaa30a93b19cccf4f",
+      "status": "pdf-signature-verified",
+      "title": "18–20 Sloane Gardens Limited v 18–20 Sloane Gardens RTM Company Limited · LON/00AW/LCP/2021/0001"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6167d70f8fa8f5297a62a144/Decision_St_James_Court_R_Latham_6_Oct.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:39:22+00:00",
+      "sha256": "cc8a9012a37588b854b265f1e641542fd6e7337de460d2c451e5976b1da5cade",
+      "status": "pdf-signature-verified",
+      "title": "St James’ and Craven Court (London) RTM Company Ltd v SEP Properties Ltd · LON/00BK/LRM/2021/0021"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/61b9f26f8fa8f50382035014/RTM-Report-final-N5.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:21:47+00:00",
+      "sha256": "4764fc91e3bff8515f348976763d5db7ca3ea2d711387f839bd93150d3d07d4e",
+      "status": "pdf-signature-verified",
+      "title": "Law Commission, Leasehold home ownership: exercising the right to manage · Law Com No 393, HC 585"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/630dfcbed3bf7f3664b65b98/RTM_-_decision_confirming_the_right_to_manage__26_Sept_2019_.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:38:19+00:00",
+      "sha256": "8fb48052ff31ebf4249f00f9739180aea4f2b44ba39bfdf98ce7255584a2b5c0",
+      "status": "pdf-signature-verified",
+      "title": "46 Belsize Road RTM Company Limited v Assethold Limited · LON/00AG/LRM/2022/0014"
     },
     {
       "url": "https://assets.publishing.service.gov.uk/media/631af4608fa8f5020b48553d/ssac-minutes-october-2020.pdf",
@@ -160,12 +232,60 @@
       "title": "Northumbria Healthcare NHS Foundation Trust v HMRC [2022] UKUT 267 (TCC)"
     },
     {
+      "url": "https://assets.publishing.service.gov.uk/media/63ad5fe2d3bf7f7c1534fdff/01Nov22_Decision_in_1-9_Nonet_House__131-133_Lower_Clapton_Road__E5_0NP.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:37:51+00:00",
+      "sha256": "bf4eff8c7469934d8b65234dc7cfd64f722b2884336ff89e189f3cff5f192e8e",
+      "status": "pdf-signature-verified",
+      "title": "Nonet House RTM Company Ltd v Assethold Limited · LON/00AM/LRM/2022/0028"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/64071a658fa8f527fc6d9d6c/HMRC_v_Prudential_UT-2021-000175.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:04:11+00:00",
+      "sha256": "eb519d27d5bdb235fdc3708fd1f957e8f9728c5cedd55578828c66992d319425",
+      "status": "pdf-signature-verified",
+      "title": "HMRC v Prudential Assurance Company Ltd [2023] UKUT 54 (TCC)"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/644002716dda69000c11e11d/27_March_2023_Decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:37:26+00:00",
+      "sha256": "ff9bfef3fdd81378a11fc984f2a60af8c66910604cbf47ef958ce0153cd0abc0",
+      "status": "pdf-signature-verified",
+      "title": "Southview Court RTM companies v SE Estates and Agency Management Ltd · CHI/21UD/LRM/2020/0005–8"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/646f771cab40bf000c196aa7/25_May_2023_Highkiln_Decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:37:23+00:00",
+      "sha256": "a1f98636af22c8bc803d75d182ee3d782ae15dee56a527739436a247e2be8a65",
+      "status": "pdf-signature-verified",
+      "title": "Highkiln · CHI/21UD/LRM/2022/0006"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/649994af831311000c296351/Carlton_Drive_-_final_decision__26.6.23_.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:37:17+00:00",
+      "sha256": "2c052bbb453b68bf32db8d46fe4be8d46c1146028a994363df5cfbe627179abc",
+      "status": "pdf-signature-verified",
+      "title": "Carlton Gate (Putney) · LON/00BJ/LRM/2023/0009"
+    },
+    {
       "url": "https://assets.publishing.service.gov.uk/media/64b662630ea2cb001315e478/Draft_legislation_-_audiovisual_creative_tax_reliefs_reform.pdf",
       "http": 200,
       "checked_utc": "2026-12-13T09:00:42+00:00",
       "sha256": "6b8e0c041ad985abbbbbfc8ed7102fe9c26bb1b670e3a3f56911698182f5ef30",
       "status": "pdf-signature-verified",
       "title": "Creative tax reliefs · July 2023 draft"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/65cb7c22a7ded0000e79e53d/Banff_Hse_RTM_decision_13-2-24.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T19:03:12+00:00",
+      "sha256": "8ff2c7032cbc7f96c983d7a3890ac37ce8c521a4bce0d5234b3058c6cc7f295f",
+      "status": "pdf-signature-verified",
+      "title": "Banff House RTM Co Ltd v Clegtone Properties Ltd · LON/00AG/LRM/2023/0033"
     },
     {
       "url": "https://assets.publishing.service.gov.uk/media/65cf873c423931001bb7b937/E03074471_-_HC_556_-_Immigration_Rules_Changes__Web_Accessible_.pdf",
@@ -191,6 +311,22 @@
       "checked_utc": "2026-12-13T01:39:10+00:00"
     },
     {
+      "url": "https://assets.publishing.service.gov.uk/media/662fa49a9e82181baa98a94b/Upper_Richmond_Road_-_final_decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T19:03:13+00:00",
+      "sha256": "4b0ccc93d45eeb08fba49551d489345efbf50046b7b86861617a68c968b907b9",
+      "status": "pdf-signature-verified",
+      "title": "226 URR RTM Ltd v Heavenly Homes London Ltd · LON/00BJ/LRM/2023/0042"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/664c6fb4b7249a4c6e9d3862/Kaleidoscope_Apartments_-_decision__7.1.22_.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:36:23+00:00",
+      "sha256": "6f0509e8ddc6d22a0f2edb89b640a78c8c638d2336b2c7b3526f983d70f4ea02",
+      "status": "pdf-signature-verified",
+      "title": "Kaleidoscope Apartments · LON/00BE/LRM/2021/0026"
+    },
+    {
       "url": "https://assets.publishing.service.gov.uk/media/664dc0da993111924d9d397f/Immigration+Rules+-+Archive+11-04-24.pdf",
       "http": 200,
       "checked_utc": "2026-12-13T04:30:44+00:00",
@@ -207,6 +343,14 @@
       "title": "Immigration Rules · 16 May 2024 to 5 June 2024"
     },
     {
+      "url": "https://assets.publishing.service.gov.uk/media/666868f943c77d8616f75fe8/9_Henry_Road_Decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:36:18+00:00",
+      "sha256": "d9c27c32cb1ad3d2b1845b839fb60137f4b06a22da5bbf9780b06caab1edbe56",
+      "status": "pdf-signature-verified",
+      "title": "9 Henry Road RTM Company Limited v Chancery Lane Investments Limited · LON/00AC/LRM/2023/0026"
+    },
+    {
       "url": "https://assets.publishing.service.gov.uk/media/667978b77cca63d35059c885/SA110-Notes-2024.pdf",
       "http": 200,
       "status": "pdf-signature-verified",
@@ -219,6 +363,22 @@
       "status": "pdf-signature-verified",
       "sha256": "f8156d036c62233255d553df4fa7c85bab1f3745a7a776148ea28c8a90b14196",
       "checked_utc": "2026-12-13T02:14:31+00:00"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/66d9b7d1608fb761b681113f/46_Newport_Road_Woolstone_Milton_Keynes_-_RTM_decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:36:03+00:00",
+      "sha256": "64e27c08e595acaa57436d81bc2e2eda3e017279586021dd36b840590b9db34d",
+      "status": "pdf-signature-verified",
+      "title": "46 Newport Road RTM Company Limited v Assethold Limited · CAM/00MG/LRM/2023/0006"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/66ffe566e84ae1fd8592ee45/Upper_Richmond_Road_-_costs_decision__9.9.24_.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T19:03:54+00:00",
+      "sha256": "4f7a541e1c4b1ec266f2144f75c985a0d2eef9869b04ec33d6124d1a802249f7",
+      "status": "pdf-signature-verified",
+      "title": "226 URR RTM Ltd v Heavenly Homes London Ltd (costs) · LON/00BJ/LRM/2023/0009 as printed"
     },
     {
       "url": "https://assets.publishing.service.gov.uk/media/6710c8ef3b919067bb48334c/Immigration_Rules_-_Archive_10-09-24.pdf",
@@ -271,6 +431,14 @@
       "sha256": "8411c0bcb334e9625ea1bf3c423bf3ea0598d8c8f26643d96a8de730c39a87ca",
       "status": "pdf-signature-verified",
       "title": "Statement of changes to the Immigration Rules: HC 733, 12 March 2025 · PDF"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/67dd55894fed20c7f559f412/RTM_decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:35:22+00:00",
+      "sha256": "c457094b1fe65881fc4de7190f6d4974561a37f291eabe4341aef61d4c595feb",
+      "status": "pdf-signature-verified",
+      "title": "Cubix Apartments · LON/00BG/LRM/2024/0605"
     },
     {
       "url": "https://assets.publishing.service.gov.uk/media/68120076eb665b24fe008558/Check_Employment_Status_For_Tax_tool_logic.ods",
@@ -327,12 +495,28 @@
       "title": "Statement of changes to the Immigration Rules: HC 1298, 4 September 2025 · PDF"
     },
     {
+      "url": "https://assets.publishing.service.gov.uk/media/68db9d60c487360cc70c9ef9/Novel_House_RTM_-_Decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:32:44+00:00",
+      "sha256": "077321d8a3ba8ff29247496b9f0047fa04e6d710cac9c7e3b9d2e285ffb32a2f",
+      "status": "pdf-signature-verified",
+      "title": "Novel House · LON/00AG/LRM/2025/0011"
+    },
+    {
       "url": "https://assets.publishing.service.gov.uk/media/68ee3f1582670806f9d5e043/E03453738_-_HC_1333_-_Immigration_Rules_Changes__Web_Accessible_.pdf",
       "http": 200,
       "checked_utc": "2026-12-13T04:28:15+00:00",
       "sha256": "de594d01df2b68ca3aa7ce05a13a64aad64535b06a52964b50feb25849213de4",
       "status": "pdf-signature-verified",
       "title": "Statement of changes to the Immigration Rules: HC 1333, 14 October 2025 · PDF"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/68f3a2f628f6872f1663f06d/250922_RTM_Decision_Blocks_BCD_Maltings_Close__E3.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:34:26+00:00",
+      "sha256": "e9e135680c7fc85cd2ba18987ebeafdfe697b99eafa3348a0354088cb9e56eb9",
+      "status": "pdf-signature-verified",
+      "title": "Blocks B, C and D, Maltings Close · LON/00BG/LRM/2025/0015"
     },
     {
       "url": "https://assets.publishing.service.gov.uk/media/6937ed307a605b2d61cd8f2e/E03502890_-_HC_1491_-_Immigration_Rules_Changes__Web_Accessible_.pdf",
@@ -350,12 +534,52 @@
       "checked_utc": "2026-12-13T02:14:31+00:00"
     },
     {
+      "url": "https://assets.publishing.service.gov.uk/media/69414e8f58a21370f58f2fb7/DECISION_-_Vizion_RTM.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:32:35+00:00",
+      "sha256": "207972488f1ebda01f94f9e66dca5209e285786998c40c2ded7c360e92e94040",
+      "status": "pdf-signature-verified",
+      "title": "Vizion RTM Company Ltd v Avon Ground Rents Ltd · CAM/00MG/LRM/2025/0003"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/69467e962f0261139350899c/251212_J_Vance_Decision_Canary_Riverside.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:34:11+00:00",
+      "sha256": "2cb6f133c953e5cf9e1d00db6cf603f11d4b5dc54bfaf734744b746d94aafb44",
+      "status": "pdf-signature-verified",
+      "title": "Canary Riverside Estate · LON/00BG/LRM/2025/0022"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6964edc15534c732221e0d72/5-1-26_Adelphi_Wharf_decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:32:38+00:00",
+      "sha256": "5b2b5106da0fe9839344e9b03820f2ef56482317efbdf53046de2b893fea77d5",
+      "status": "pdf-signature-verified",
+      "title": "Adelphi Wharf, phases 2 and 3 · MAN/00BR/LRM/2024/0603"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6968f95050a5ef67d031a7f5/2-1-26_Royal_Riverside_decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:32:41+00:00",
+      "sha256": "ae447ee85a9fc720acd3d0167ac765534b881cbd94e07afc2fda21a28123f7a2",
+      "status": "pdf-signature-verified",
+      "title": "Royal Riverside · MAN/00CG/LRM/2024/0003"
+    },
+    {
       "url": "https://assets.publishing.service.gov.uk/media/6992d282ceeaa48d377f6b8f/Mr_A_Forkuoh_v_DRS_Kent_Limites_6009169-2025_reserved_judgment.pdf",
       "http": 200,
       "checked_utc": "2026-12-13T02:57:24+00:00",
       "sha256": "d9e5d74b855e05e732fe9453f38389999bc9a793e64445784d60eba5a574b823",
       "status": "pdf-signature-verified",
       "title": "Forkuoh v DRS Kent Ltd, Employment Tribunal 6009169/2025"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/699879c4bfdab2546272c091/2026_February_18_-_Decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T19:03:54+00:00",
+      "sha256": "c4bcb45603c48dabdbea46a0580e9f5f83a7650d62f842427e331610e8a0974b",
+      "status": "pdf-signature-verified",
+      "title": "Oatlands RTM Company Ltd v G&O Estates Ltd and another · HAV/43UF/LRM/2025/0611"
     },
     {
       "url": "https://assets.publishing.service.gov.uk/media/69a9a1f58fd807b03bbe92e5/E03553349_-_HC_1691_-_Immigration_Rules_Changes__Web_Accessible_.pdf",
@@ -390,6 +614,14 @@
       "title": "Sponsor an International Agreement worker · April 2026"
     },
     {
+      "url": "https://assets.publishing.service.gov.uk/media/69f3336295de5140ec7eef1d/RTM_-_23_Alexandra_Road_Addiscombe_CRO_6EY_-.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:33:37+00:00",
+      "sha256": "45a4a2c3671d7fce542c81cfb71e51f96ab7529db5981e3a3ac65ab971f33258",
+      "status": "pdf-signature-verified",
+      "title": "Alexandra Three RTM Company Ltd v Assethold Ltd · LON/00AH/LRM/2024/0611"
+    },
+    {
       "url": "https://assets.publishing.service.gov.uk/media/69f488444b0f7395324fbbe3/Mr_M_Cope_v_Ramsay_Health_Care_UK_Operations_Limited_-_2407426_2024_-_Reasons.pdf",
       "http": 200,
       "status": "pdf-signature-verified",
@@ -402,6 +634,22 @@
       "status": "pdf-signature-verified",
       "sha256": "ee82d58ea297f588f951224e6fb90634603750184b4ff4bd55a1f28dcb2de51b",
       "checked_utc": "2026-12-13T01:39:10+00:00"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a3936fd0bea238415c9a3c6/Decison_17__17A_Whitworth_Rd_SE25_6XN_170626.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:33:30+00:00",
+      "sha256": "9a198af12fab05473c6551acd732de2a483ac2ff31f0f82c3645d01eefdbd4de",
+      "status": "pdf-signature-verified",
+      "title": "17 Whitworth Road RTM Company Limited v Sterling Rose Freeholds Limited · LON/00AH/LRM/2026/0010"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a47f97bd200ca05e289e566/Leasehold8_0726.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T11:35:22+00:00",
+      "sha256": "80c4b18b8bb9f10289d64f5b978507ff05b167e4ad14023b5435f66ede6a938c",
+      "status": "pdf-signature-verified",
+      "title": "HM Courts & Tribunals Service, Applications relating to Right to Manage · Leasehold 8 (07.26)"
     },
     {
       "url": "https://assets.publishing.service.gov.uk/media/6a4f651d559c26eacf438f9b/E03632547__HC_259__-_Immigration_Rules_Changes__Web_Accessible_.pdf",
@@ -447,6 +695,22 @@
       "status": "pdf-signature-verified",
       "sha256": "92a53c7f7397b66580ff600f1a1323163f371983bd0dd200b9715ff57e2627a1",
       "checked_utc": "2026-12-13T01:39:10+00:00"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a8427968d785493a9c89720/Law_Russell_House_63_Vicar_Lane_Bradford_BD1_5BN_Final_Order_17.8.26.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:32:34+00:00",
+      "sha256": "bf0651b7a4676a67ee96eee6d7e7ff99a466a9efe7d06b086f155330559dea35",
+      "status": "pdf-signature-verified",
+      "title": "Law Russell House 63 Vicar Lane RTM Company Ltd v Transpennine Projects Ltd · MAN/00CX/LRM/2024/0004"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a886ad1d166fab554a3c3c1/2026_August_21_Decision.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:33:09+00:00",
+      "sha256": "628ed803c9a0c72d6e925dbd1060e77d0719ace22cd63ad58660da01c8648ee3",
+      "status": "pdf-signature-verified",
+      "title": "Tudor Court (Folkestone) RTM Company Ltd v Flatwise Ltd · HAV/29UL/LCO/2025/0003"
     },
     {
       "url": "https://assets.publishing.service.gov.uk/media/6a96e3559a177a1decf97c25/E03678010__HC_584__-_Immigration_Rules_Changes__Web_Accessible_.pdf",
@@ -528,6 +792,14 @@
       "status": "pdf-signature-verified",
       "sha256": "4681f9c9a867e800ebef4d9056cabcfdf5bc24d6ff0771f9f02a05e70a8aedf6",
       "checked_utc": "2026-12-13T04:43:26+00:00"
+    },
+    {
+      "url": "https://babelcite.com/case/142570",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:14:54+00:00",
+      "sha256": "7b1259fb06b94f204eb953e35c07d074c448d921c36cc7fb10b968f2764e3ccd",
+      "status": "accessible",
+      "title": "Securities and Futures Commission v Lu Ruifeng [2022] HKCA 326 · Third-party text"
     },
     {
       "url": "https://bills-api.parliament.uk/api/v1/Publications/54172/Documents/4413/Download",
@@ -668,6 +940,14 @@
       "checked_utc": "2026-12-13"
     },
     {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:37:18+00:00",
+      "sha256": "246d5cf2682a6c58a010edcb73a00edde1aaa5bd0b338abaca82c2a243cf583c",
+      "status": "pdf-signature-verified",
+      "title": "Gard Marine & Energy Ltd v China National Chartering Co Ltd (The Ocean Victory) [2015] EWCA Civ 16"
+    },
+    {
       "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/74",
       "http": 200,
       "status": "accessible",
@@ -689,6 +969,14 @@
       "status": "accessible",
       "title": "Secretary of State for Work And Pensions v Johnson & Ors - Find Case Law - The National Archives",
       "checked_utc": "2026-11-25T03:11:42.480908+00:00"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/1705/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T10:56:58+00:00",
+      "sha256": "baac425b85c59cb9a149e0b02f882f2f06d3cb66956c8c34b092bcfffd881da2",
+      "status": "pdf-signature-verified",
+      "title": "Boodia v Yatsyna · [2021] EWCA Civ 1705"
     },
     {
       "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/1941",
@@ -728,6 +1016,14 @@
       "checked_utc": "2026-11-25T03:11:42.480908+00:00"
     },
     {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/616/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T10:12:03+00:00",
+      "sha256": "bcdc987c6a1ad763fb4772d990b425946a5b44905d0bc1a15756ce5548ca5e05",
+      "status": "pdf-signature-verified",
+      "title": "Avon Ground Rents Ltd v Canary Gateway (Block A) RTM Co Ltd · [2023] EWCA Civ 616"
+    },
+    {
       "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1453",
       "status": "reading-only",
       "http": null,
@@ -740,6 +1036,54 @@
       "http": null,
       "title": "THG v Zedra [2024] EWCA Civ 158",
       "checked_utc": "2026-12-13"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/158/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:04:14+00:00",
+      "sha256": "a8692cdd42f7a1b88f947de2ab8e06c5a9295a371b192f6e7678d65b9f8bf9f9",
+      "status": "pdf-signature-verified",
+      "title": "THG plc v Zedra Trust Company (Jersey) Ltd [2024] EWCA Civ 158"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/300/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:04:11+00:00",
+      "sha256": "2bd62e5f7e792ab62924e4d29504f33e7ea80047f50f87a5152dc8d2b0bf44f5",
+      "status": "pdf-signature-verified",
+      "title": "Prudential Assurance Company Ltd v HMRC [2024] EWCA Civ 300"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/719/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:04:15+00:00",
+      "sha256": "62f064b55c26a06d0032cbbcc7169558b1b50a0852a5eadb079f473873ccebd9",
+      "status": "pdf-signature-verified",
+      "title": "King Crude Carriers SA v Ridgebury November LLC [2024] EWCA Civ 719"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/934/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T10:14:51+00:00",
+      "sha256": "2c76d3f5b8cc9653c167d24520df9c5cd49aae9f104de86516c43c776be74d0d",
+      "status": "pdf-signature-verified",
+      "title": "Bland v Keegan · [2024] EWCA Civ 934"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/1016/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T10:14:51+00:00",
+      "sha256": "58a1e31e1472079d404fbf7295c608e71af525ea8ef4c6c8a736e2ad34f9ae57",
+      "status": "pdf-signature-verified",
+      "title": "Avon Freeholds Ltd v Cresta Court E RTM Co Ltd · [2025] EWCA Civ 1016"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/11/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:39:03+00:00",
+      "sha256": "4ec11818454fe6a56b838964490d7a9d5ce38d7043b07ee8b68f98dcd37a29d9",
+      "status": "pdf-signature-verified",
+      "title": "Khan v D’Aubigny · [2025] EWCA Civ 11"
     },
     {
       "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/193",
@@ -802,11 +1146,35 @@
       "checked_utc": "2026-12-13T04:22:24+00:00"
     },
     {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2016/2786/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:37:18+00:00",
+      "sha256": "0f846c3c16d6a8ef90b8b027b769bb47842aff8f15e8ec5b1678d84cc96809a8",
+      "status": "pdf-signature-verified",
+      "title": "The Court in Mures and another v Zagrean and linked appeals [2016] EWHC 2786 (Admin)"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2019/1566/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:44:21+00:00",
+      "sha256": "eeac88e5ad590c158ab2bc00b8451cd75c938b3d206db7eb7484a2d2d90add43",
+      "status": "pdf-signature-verified",
+      "title": "Burnden Holdings (UK) Ltd v Fielding [2019] EWHC 1566 (Ch)"
+    },
+    {
       "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2023/364",
       "status": "reading-only",
       "http": null,
       "title": "Mitchell v Al Jaber [2023] EWHC 364 (Ch)",
       "checked_utc": "2026-12-13"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2023/3220/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:04:15+00:00",
+      "sha256": "7b66306a419a58d025047591af41a328426c54f57533a05a0ee7ef3ae0b6a184",
+      "status": "pdf-signature-verified",
+      "title": "King Crude Carriers SA v Ridgebury November LLC [2023] EWHC 3220 (Comm)"
     },
     {
       "url": "https://caselaw.nationalarchives.gov.uk/ewhc/fam/2010/16",
@@ -821,6 +1189,22 @@
       "http": null,
       "title": "Re H (deceased) [2020] EWHC 1134 (Fam)",
       "checked_utc": "2026-12-13"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/qb/2015/97/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:04:11+00:00",
+      "sha256": "bcc9f784632ff7337b82f4d4281443e010d6447258a84a6ee55c98c99bc57851",
+      "status": "pdf-signature-verified",
+      "title": "Totham v King’s College Hospital NHS Foundation Trust [2015] EWHC 97 (QB)"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/qb/2017/1245/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:04:13+00:00",
+      "sha256": "ec132566e7687e5e70dd1e3514df29bc057b38f705c64e34e58214ae338bdb36",
+      "status": "pdf-signature-verified",
+      "title": "JR v Sheffield Teaching Hospitals NHS Foundation Trust [2017] EWHC 1245 (QB)"
     },
     {
       "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2005/1179",
@@ -872,11 +1256,51 @@
       "checked_utc": "2026-12-13"
     },
     {
+      "url": "https://caselaw.nationalarchives.gov.uk/ukut/lc/2020/358/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T10:12:03+00:00",
+      "sha256": "46417dd74211eaf80342091347d73dce88384ce40a5e6345ff24ff6a7d61fac1",
+      "status": "pdf-signature-verified",
+      "title": "Avon Ground Rents Ltd v Canary Gateway (Blocks A and B) RTM companies · [2020] UKUT 358 (LC)"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ukut/lc/2024/140/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:39:03+00:00",
+      "sha256": "f87c26a23293e37348fa25218f0e12f37cf8a5dcd67226acec1f731b6ad5b1ea",
+      "status": "pdf-signature-verified",
+      "title": "Newcastle City Council v Abdallah · [2024] UKUT 140 (LC)"
+    },
+    {
       "url": "https://caselaw.nationalarchives.gov.uk/ukut/lc/2026/218",
       "status": "reading-only",
       "http": null,
       "title": "Waltham Forest v Great House (Buildings) [2026] UKUT 218 (LC)",
       "checked_utc": "2026-12-13"
+    },
+    {
+      "url": "https://caselaw.nationalarchives.gov.uk/ukut/lc/2026/501/data.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T10:23:37+00:00",
+      "sha256": "b38cfc1c2a60321b67d5ec905d19ede26647e0fa496f16c1e8c494fdccab246c",
+      "status": "pdf-signature-verified",
+      "title": "Octagon Overseas Ltd and others v Canary Riverside RTM Co Ltd and others · [2026] UKUT 501 (LC)"
+    },
+    {
+      "url": "https://casenode.ai/case/uk.ewca.civ.2001.1051/william-batchelor-v-peter-robert-marlow-2001-ewca-civ-1051",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:39:56+00:00",
+      "sha256": "f39f58656156c211890b4eeb8e739a0b0953165703c0d48b92da191f8425d321",
+      "status": "accessible",
+      "title": "Batchelor v Marlow [2001] EWCA Civ 1051"
+    },
+    {
+      "url": "https://casenode.ai/case/uk.ewhc.admin.2002.1810/r-on-the-application-of-d-r-v-mersey-care-nhs-trust-2002-ewhc-1810-admin",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:39:56+00:00",
+      "sha256": "abceca5be18c4f61b83167fe74445b70ae9a861a9a56c543e316f2c3688b2ecb",
+      "status": "accessible",
+      "title": "R (DR) v Mersey Care NHS Trust [2002] EWHC 1810 (Admin)"
     },
     {
       "url": "https://casenode.ai/case/uk.ewhc.kb.2026.1669/hamad-al-haroun-v-ahmad-al-fahad-al-ahmad-al-sabah-ors-2026-ewhc-1669-kb",
@@ -913,6 +1337,30 @@
       "sha256": "2bcc83d8ccd92796ede0b6ecc1d180c00fdc944ac5c8b32e846a8f71fc61c590",
       "status": "pdf-signature-verified",
       "title": "Law Commission, Mental Capacity and Deprivation of Liberty, CP 222, July 2015"
+    },
+    {
+      "url": "https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2025/12/Right-to-manage-consultation-paper_FINAL_WEB_240119.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T19:02:18+00:00",
+      "sha256": "c0e74e1427d650eb6f8fc37ee8b65a742497506bedcaf8b84a42163429d575db",
+      "status": "pdf-signature-verified",
+      "title": "Law Commission, Leasehold home ownership: exercising the right to manage · Consultation Paper 243"
+    },
+    {
+      "url": "https://cms.eccourts.org/wp-content/uploads/2021/07/04.06.2021-Tethyan-Copper-Company-Pty-Limited-v-Islamic-Republic-Of-Pakistan-et-al-.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:38:06+00:00",
+      "sha256": "923977bc734e8c28f04541d51ca339973d009948ac3ae599bb93ffc7fc6a42e5",
+      "status": "pdf-signature-verified",
+      "title": "Tethyan Copper Company Pty Ltd v Islamic Republic of Pakistan and others, BVIHCMAP2021/0014, 4 June 2021"
+    },
+    {
+      "url": "https://cms.eccourts.org/wp-content/uploads/2021/11/25.05.2021-Tethyan-Copper-Company-Pty-Limited-v-Islamic-Republic-Of-Pakistan-et-al-.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:38:05+00:00",
+      "sha256": "fd4024ba270102de4ebbf38e5669aae04915aa81dd43b10ed1d6da164e548fad",
+      "status": "pdf-signature-verified",
+      "title": "Tethyan Copper Company Pty Ltd v Islamic Republic of Pakistan BVIHC (COM) 2020/0196"
     },
     {
       "url": "https://committees.parliament.uk/oralevidence/16971/html",
@@ -1186,6 +1634,14 @@
       "checked_utc": "2026-12-13"
     },
     {
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/pdf?filename=CLUNIS+v.+THE+UNITED+KINGDOM.pdf&id=001-6027&library=ECHR&logEvent=False",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:24:08+00:00",
+      "sha256": "7d89ee9e673005397d862b07a5c06e84e505007a0b37d8cc0a2e16a0fd20bb03",
+      "status": "pdf-signature-verified",
+      "title": "Clunis v United Kingdom · 45049/98 · Admissibility decision"
+    },
+    {
       "url": "https://hudoc.echr.coe.int/app/conversion/pdf/?library=ECHR&id=001-142192&filename=001-142192.pdf",
       "status": "reading-only",
       "http": null,
@@ -1451,11 +1907,59 @@
       "checked_utc": "2026-12-13T03:45:19+00:00"
     },
     {
+      "url": "https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j1357/LRX-5-2017.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T13:05:21+00:00",
+      "sha256": "10c0c28fa91764520517a174e16216bb0013ca86f7b5859e6d755214825c8a6e",
+      "status": "pdf-signature-verified",
+      "title": "Assethold Ltd v 110 Boulevard RTM Company Ltd · [2017] UKUT 316 (LC)"
+    },
+    {
       "url": "https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j1976/LC-2023-716%20WRs.pdf",
       "http": 200,
       "status": "pdf-signature-verified",
       "sha256": "85b7d29221add99c4203d409784a178ef224fae88b8f31090f357f792a221c7d",
       "checked_utc": "2026-12-13T02:38:19+00:00"
+    },
+    {
+      "url": "https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j284/LRX-52-2004.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T19:03:25+00:00",
+      "sha256": "e0ae62d7f0c57cbb6ba0e7defbcfef34e3820dfcf723817be962a6ab52902906",
+      "status": "pdf-signature-verified",
+      "title": "Sinclair Gardens Investments (Kensington) Ltd v Oak Investments RTM Company Ltd · LRX/52/2004"
+    },
+    {
+      "url": "https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j532/LRX-124-2007.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T10:19:18+00:00",
+      "sha256": "65011030fcfa35c5fa7845bcdecc98c231097142a870929f8f0622fcbace0a4e",
+      "status": "pdf-signature-verified",
+      "title": "Southall Court (Residents) Ltd and others v Buy Your Freehold Ltd and others · LRX/124/2007 and LRX/137/2007"
+    },
+    {
+      "url": "https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j799/LRX-37-2011.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T10:58:35+00:00",
+      "sha256": "faa331d2c5cbbb595eb19623c9b2fb77c83a46f708f832f4fccdbd9821049634",
+      "status": "pdf-signature-verified",
+      "title": "Gateway Property Holdings Ltd v 6–10 Montrose Gardens RTM Company Ltd · [2011] UKUT 349 (LC)"
+    },
+    {
+      "url": "https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j877/LRX-180-2011.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T11:19:54+00:00",
+      "sha256": "da00576e89e7ea382b707544f68986baa37fd83de473d4c798b760739323f1ed",
+      "status": "pdf-signature-verified",
+      "title": "Assethold Ltd v 14 Stansfield Road RTM Company Ltd · [2012] UKUT 262 (LC)"
+    },
+    {
+      "url": "https://lawcarenigeria.com/clunis-v-camden-islington-health-authority-1997-ewca-civ-2918-5th-december-1997/",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:51:09+00:00",
+      "sha256": "a16820f82fba39064c1b3363b4720a24548ebc4379895489c6d272ad579db3fc",
+      "status": "accessible",
+      "title": "Clunis v Camden and Islington Health Authority [1998] QB 978"
     },
     {
       "url": "https://lawcarenigeria.com/gregson-v-channel-four-television-corporation-2000-ewca-civ-214-11-july-2000/",
@@ -1515,6 +2019,422 @@
       "title": "Formalizing all US case law in Lean | Lexifina",
       "sha256": "3cce2f88a3287698d60e7625df98be37f95e24637c4d169950361dc7f754ea0b",
       "checked_utc": "2026-12-13T01:39:10+00:00"
+    },
+    {
+      "url": "https://library.victoria.ac.nz/databases/nzlawjournal/pubs/1928/1928-23-343.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:48:39+00:00",
+      "sha256": "99f0f3c9de289a9f7f277ae11db1b069c89c9be2b8746f24b34635b0f4397a70",
+      "status": "pdf-signature-verified",
+      "title": "New Zealand Law Journal · 5 February 1929 · Leading English cases"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/15553183-7da5-4e56-9e7d-7d886b97084e.0002.03/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:23:29+00:00",
+      "sha256": "74aa2d1bd03d22ec6a8d6bf1568ed77bab7e9f311ac980a27de52e0c24032ed0",
+      "status": "pdf-signature-verified",
+      "title": "Faust v Commission · English report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/15553183-7da5-4e56-9e7d-7d886b97084e.0003.03/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:23:29+00:00",
+      "sha256": "21458889178c6f6c851670a775eebe350c42a7807f5755c8a411847252ecbf8e",
+      "status": "pdf-signature-verified",
+      "title": "Faust v Commission · German report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/448fb2d9-e54e-11eb-a1a5-01aa75ed71a1.0001.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:19:48+00:00",
+      "sha256": "1431bcd9b2ddc0c070c163dab3ce6e2bcc571891e3cf19a3171aa59ef7fda588",
+      "status": "pdf-signature-verified",
+      "title": "CG · English report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/5d5243b3-e0c4-401e-b37a-cf50d7f52d2b.0002.03/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:19:04+00:00",
+      "sha256": "f10522f109405b04516c862d88ec9e43df97dc2ba87a648c180b7d88651e4035",
+      "status": "pdf-signature-verified",
+      "title": "Fazenda Pública · English report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0001.03/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:19:47+00:00",
+      "sha256": "4eb4b5e472db98d66d240398af45c8e1c29d9c04a685ada45270fbead322a1e8",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · English report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0001.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:42+00:00",
+      "sha256": "b54014d37e2ea48c6119372f0720afed0fddd0f6173b2a03b7b5a5d1a0adf1e2",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · English web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0002.03/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:19:48+00:00",
+      "sha256": "32d69693f5c8c37b4a4428706ee897efb3a89e659f88d1bebac05a0c1d61eb90",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · French report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0002.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:47+00:00",
+      "sha256": "135a016cd5fee9f81530a91cefc7b7eef8e86e7639b84a44e5751848a1ab1e1c",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · French web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0003.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:11+00:00",
+      "sha256": "47ccbf89c70a4bd6c1cb56eb96b0b74fb3e962b52c569c75afe4f28baaa5a1f2",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Danish report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0003.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:36+00:00",
+      "sha256": "4e4a34b05103535de67ed7f7cc38e7a4de3d20b6dce9a1ba63f5a028a5454d39",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Danish web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0004.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:03+00:00",
+      "sha256": "408fd4db244b1a973345e4b3096944da71d8264fb23ac75f2d981ce041feda26",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Bulgarian report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0004.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:32+00:00",
+      "sha256": "205bb5de86e0d64cf799cc72379dff092f682e7437c06cce2c72aa9f067eae3e",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Bulgarian web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0005.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:25:06+00:00",
+      "sha256": "ef9a518dd8b51bd9a5a6d2e6b5edc5eb1096a3f89965fe85ec245bb165b3214f",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Portuguese report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0005.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:22:05+00:00",
+      "sha256": "db3e91dba831a8c9fe25f763171d69aadb51be219050bd11f6ab408b42a49ed7",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Portuguese web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0006.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:25:02+00:00",
+      "sha256": "df0579a9c401c5aa9b28de0c91949cb579013757f6f42166e1b4a58cfbaec072",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Polish report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0006.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:22:03+00:00",
+      "sha256": "472135614b2a35db14958bdd577d6b5e0aef1d3c117aae7dcef173b1478cd13a",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Polish web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0007.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:45+00:00",
+      "sha256": "e465eb4a1af7d15b91fd2f0d0ee449dbe9d28abbda2ce0e0ffaec3639a523962",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Latvian report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0007.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:55+00:00",
+      "sha256": "e1c129d569078fee8a924c97c2909326afb3a7b0c70b28beec86f46ac5b38e5c",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Latvian web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0008.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:53+00:00",
+      "sha256": "a2ee9f569d1d7cebd19c788d880c2d1fe54c607d7dc2ae07795c8ae395a1cd65",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Maltese report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0008.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:59+00:00",
+      "sha256": "996835e8c5a1f82497934f745362ad9ba23f4f561285e47300078d8cbd9b63ef",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Maltese web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0009.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:16+00:00",
+      "sha256": "0609bdf6f7b85e4c0087513abbe78bbdb08fe8f8e568867c822a171e162b5ada",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · German report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0009.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:38+00:00",
+      "sha256": "465b22928fd26d86551c71d9c0c9b258d6ab2ba4f28bf1ba480903a525a9a5d5",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · German web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0010.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:28+00:00",
+      "sha256": "bcf5a03fe237f257c6def835ebe257e80d4c0f281f8229245ea42c5650acea1a",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Finnish report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0010.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:45+00:00",
+      "sha256": "e8850d3521553d18173421a2668c7246e12f964240c8e77e4ff73866c1b8a64c",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Finnish web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0011.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:23:28+00:00",
+      "sha256": "59898025b2ca64c42d9c26cba5406e9e008be8b0d55cb50bdf1a6d8cec84fa9d",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Swedish report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0011.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:22:15+00:00",
+      "sha256": "ecaab7d70d0b5e63f2b0c73826f358a0c9d3e329a8093a73e49c6e5ad44bb752",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Swedish web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0012.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:24+00:00",
+      "sha256": "edbd4ac145ef94fe0168b5b0c793f479d724558f16c1866782c7b65dc5759126",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Estonian report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0012.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:43+00:00",
+      "sha256": "a2750d384f1022110085e61bc0570f798baa97b8f3451074b95aca7e43c094fa",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Estonian web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0013.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:25:23+00:00",
+      "sha256": "ed7f80a857a0a48dc33b2316e3798129f20c49cde4c3d0dd0fe5cdf4f40b0e9a",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Spanish report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0013.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:22:13+00:00",
+      "sha256": "ba43200c6327311689ccd31511ffcc683eefe82f240b1e478dbe79874be8e215",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Spanish web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0014.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:49+00:00",
+      "sha256": "0ff037cf0ff0156174bb801c214598c40c367d8a4499de17d892e96fad155dcb",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Lithuanian report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0014.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:57+00:00",
+      "sha256": "b1d7e6480e37d988620edf073f4328a058dec4beae47b7591e0b6e8bde0365f9",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Lithuanian web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0015.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:25:14+00:00",
+      "sha256": "34ef72b3cd97c67f5cc42414387adcf62dd616c225716b4452f0ac9ae267739b",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Slovak report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0015.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:22:09+00:00",
+      "sha256": "cb319184f29f5a1baa02aabdc432dce6c31fc7ea7561e67958ae03628f8c9def",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Slovak web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0016.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:07+00:00",
+      "sha256": "d65b87c5afc1013ac58e36b0b1e430787506734e1a34e36e66427db04ac317c1",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Czech report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0016.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:34+00:00",
+      "sha256": "5e787c4a5a2113afd277828eb22fc024f1d4c322dfcf2a983c8f916858da7382",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Czech web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0017.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:57+00:00",
+      "sha256": "96d5ab2a7645177d8be38eece6fe2da11591e5b86ee6fedce6de0680620007a0",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Dutch report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0017.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:22:01+00:00",
+      "sha256": "6a7aaff172795a7f8b5bb837c80d5e316576fafc8685b151388f512c702b6292",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Dutch web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0018.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:36+00:00",
+      "sha256": "a56e08f4f4cd7f321d235825758afcc980b2208aab9a83834d654a651ae13ec2",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Hungarian report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0018.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:51+00:00",
+      "sha256": "f1aef56e9a3d64f126d7257b0faf2edb80812246d9df8925e15f091c8818adca",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Hungarian web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0019.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:20+00:00",
+      "sha256": "91dd74a66f1e57e727216049fc8cc730f9a38922785fe18033974b3b004e17ad",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Greek report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0019.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:40+00:00",
+      "sha256": "4e190486669f3b8c2c7079570a59722f0dba96a6463cf63ea65c62d0b49d1d39",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Greek web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0020.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:25:18+00:00",
+      "sha256": "993a3d2d7124a33b162eac941f7b2df30437da599f3e54d8aaaa85716d9a9e60",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Slovenian report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0020.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:22:11+00:00",
+      "sha256": "83fa673ebbdbfddf56cd5443a749de9a6193b1c416e4804b96379f7f7ba82887",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Slovenian web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0021.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:41+00:00",
+      "sha256": "ab5ce0342d192be50c9cf1daa3e38f5bfab2f1b27e3e2cfc862b8b6bb4e5033b",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Italian report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0021.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:53+00:00",
+      "sha256": "6237b50d7e2a8679037e90fc310c7b7ad85c9a3b2ada0cf2714818a3b9ca3eb3",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Italian web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0022.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:25:10+00:00",
+      "sha256": "c303bb6cd9acf99ab6d2fa385588d114bd4a9eaf3bc2c43ac9b28e9cf430d012",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Romanian report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0022.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:22:07+00:00",
+      "sha256": "57ccf23b4ff81a6374f7788a5f2f3698794f6e39c8fdd55b9566c741f58362c5",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Romanian web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0023.04/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:24:32+00:00",
+      "sha256": "ea5292541650e4df14ea395cee4adcc476301a0f2f4c249d757b087e2e0023f1",
+      "status": "pdf-signature-verified",
+      "title": "Swiss International Air Lines · Croatian report"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0023.05/DOC_1",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:21:49+00:00",
+      "sha256": "12ab0c9f43863d42ffcadbe3042fa37efae80888b6b9c8f93651e499f5abd613",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Croatian web edition"
+    },
+    {
+      "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1/rdf/object/full",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:18:33+00:00",
+      "sha256": "63d5eeebd11ff495bd58163d7a3de1ac4299ccb734d50848c829abd7eb472a09",
+      "status": "accessible",
+      "title": "Swiss International Air Lines · Publications Office catalogue"
     },
     {
       "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0004/amend/renters_rm_pbc_1115.pdf",
@@ -3257,6 +4177,14 @@
       "checked_utc": "2026-12-13T15:46:28+00:00"
     },
     {
+      "url": "https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:35:37+00:00",
+      "sha256": "153e6944a7d30de7a214a0b804bf76836442b120023ca21d8ae7fe53de1fce84",
+      "status": "pdf-signature-verified",
+      "title": "Gard Marine & Energy Ltd v China National Chartering Co Ltd (The Ocean Victory) [2017] UKSC 35"
+    },
+    {
       "url": "https://supremecourt.uk/uploads/uksc_2015_0154_judgment_f8ea579496.pdf",
       "http": 200,
       "checked_utc": "2026-12-13T03:27:46+00:00",
@@ -4425,6 +5353,14 @@
       "checked_utc": "2026-12-13T10:28:50+00:00"
     },
     {
+      "url": "https://vlex.co.uk/vid/james-patrick-croke-minor-793395173",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:23:02+00:00",
+      "sha256": "f4a73d1b62ae3ead11ef1f2aceec11d8e6a9cf1f96e82f85e1963a8e302caa58",
+      "status": "accessible",
+      "title": "Croke v Wiseman · 15 October 1981 · Transcript preview only"
+    },
+    {
       "url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20220704032646id_/https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1083184/psi-04-2013-early-removal-scheme-release-foreign-national-prisoners.pdf",
       "http": 200,
       "checked_utc": "2026-12-13T10:54:30+00:00",
@@ -4710,6 +5646,14 @@
       "checked_utc": "2026-12-13T03:18:49+00:00"
     },
     {
+      "url": "https://www.find-tender.service.gov.uk/Developer/Documentation",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:01:17+00:00",
+      "sha256": "b33137241b66f6243ceaa448c67285bdda3dbcf179a8921e0dc6cebadb4623d4",
+      "status": "accessible",
+      "title": "Data and API documentation - Find a Tender"
+    },
+    {
       "url": "https://www.find-tender.service.gov.uk/Notice/000595-2026/PDF",
       "http": 403,
       "status": "transport-restricted-or-unavailable",
@@ -4736,6 +5680,102 @@
       "status": "transport-restricted-or-unavailable",
       "title": "403 Forbidden",
       "checked_utc": "2026-12-13T03:18:49+00:00"
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/000595-2026?limit=100&updatedTo=2026-12-01T23:59:59",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:09:07+00:00",
+      "sha256": "d75dec3565d857808a5ff41e25829e901997565f150b9d0df0b6adf757312a3e",
+      "status": "accessible",
+      "title": "Find a Tender · Notice 000595-2026 · Release"
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005205-2025?limit=100&updatedTo=2026-12-01T23:59:59",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:09:07+00:00",
+      "sha256": "fbac406ca0e2d17a38d4cb16728f0eb80ab4bd6589e845a7297b236ce02a17c5",
+      "status": "accessible",
+      "title": "Find a Tender · Notice 005205-2025 · Release"
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005234-2025?limit=100&updatedTo=2026-12-01T23:59:59",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:09:08+00:00",
+      "sha256": "7a847e89eac83c970303aca336e3f5342aa05aff94f32b677fd06aa065ae1ec3",
+      "status": "accessible",
+      "title": "Find a Tender · Notice 005234-2025 · Release"
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005237-2025?limit=100&updatedTo=2026-12-01T23:59:59",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:09:08+00:00",
+      "sha256": "72a6ded1e917462ff29468997e4e3e7c6f794952baed895e6e6cb2d4d37e124b",
+      "status": "accessible",
+      "title": "Find a Tender · Notice 005237-2025 · Release"
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005238-2025?limit=100&updatedTo=2026-12-01T23:59:59",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:09:08+00:00",
+      "sha256": "894a3a6cd70365f7747b04c830cac5fe21685638c24c2ac53981f761c3145771",
+      "status": "accessible",
+      "title": "Find a Tender · Notice 005238-2025 · Release"
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/006150-2025?limit=100&updatedTo=2026-12-01T23:59:59",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:09:09+00:00",
+      "sha256": "b5c3f124d59d26fd7ef373d17cfd73cb1afebbabf916683a97fd03073b5c0fb6",
+      "status": "accessible",
+      "title": "Find a Tender · Notice 006150-2025 · Release"
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/007526-2024?limit=100&updatedTo=2026-12-01T23:59:59",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:09:09+00:00",
+      "sha256": "44402aed375bdee8e0eab9e6510831bd3247248718f574ca07d669dd3c997f36",
+      "status": "accessible",
+      "title": "Find a Tender · Notice 007526-2024 · Release"
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/024186-2023?limit=100&updatedTo=2026-12-01T23:59:59",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:09:10+00:00",
+      "sha256": "e409015bfd793752f9eef5e0549014a2b929c05ca260d52c9f5f846f9632df34",
+      "status": "accessible",
+      "title": "Find a Tender · Notice 024186-2023 · Release"
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/057690-2025?limit=100&updatedTo=2026-12-01T23:59:59",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:09:10+00:00",
+      "sha256": "4bb22ae9db56a8e41834d8eb184712599c472f6b32cbc011bec5868b57b0e85c",
+      "status": "accessible",
+      "title": "Find a Tender · Notice 057690-2025 · Release"
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/080117-2025?limit=100&updatedTo=2026-12-01T23:59:59",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:09:10+00:00",
+      "sha256": "f946dcc2c0b225918cf6b21b8017ad36a8e7b76a1dce5dbcc4dbf0cca2915294",
+      "status": "accessible",
+      "title": "Find a Tender · Notice 080117-2025 · Release"
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-0446dd?limit=100&updatedTo=2026-12-01T23:59:59",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:06:28+00:00",
+      "sha256": "d540545d77e9b768e531ac82fd0deaea43761a77c928c4be59719b6ef18f5d5a",
+      "status": "accessible",
+      "title": "Find a Tender · Procurement ocds-h6vhtk-0446dd · Releases"
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/apidocumentation/1.0/GET-ocdsReleasePackages",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:01:20+00:00",
+      "sha256": "965c43ca6a3577f17db3b26745b2772b941ba979fc5414e9790df4d52d69964b",
+      "status": "accessible",
+      "title": "GET /api/{version}/ocdsReleasePackages"
     },
     {
       "url": "https://www.flintshire.gov.uk/en/PDFFiles/Business-AdviceGuidance/Guidance-for-Business-Consumer-Rights-Act.pdf",
@@ -5096,6 +6136,14 @@
       "status": "accessible",
       "title": "Open and accountable local government: plain English guide - GOV.UK",
       "checked_utc": "2026-11-25T03:11:42.480908+00:00"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/open-contracting",
+      "http": 200,
+      "checked_utc": "2026-12-15T20:01:28+00:00",
+      "sha256": "0113a2bbfde797cc97304ea85304821534febd77cb5faefb90518e2d5fad1225",
+      "status": "accessible",
+      "title": "Open Contracting - GOV.UK"
     },
     {
       "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-plan-phase/guidance-transitional-and-saving-arrangements-html",
@@ -5823,6 +6871,22 @@
       "status": "pdf-signature-verified",
       "sha256": "491469a2ba184d293d902f45e0a110358b53571cda2c83ebcef7a272dbaf63b1",
       "checked_utc": "2026-12-13T03:18:50+00:00"
+    },
+    {
+      "url": "https://www.i-law.com/ilaw/doc/view.htm?id=152310",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:20:20+00:00",
+      "sha256": "c7de55ccb3570103c8f3c9262fa431e6e54327abf2d6c52ca84f385db665e01a",
+      "status": "accessible",
+      "title": "Mooyer [2002] Lloyd’s Rep IR 45 · Report entry"
+    },
+    {
+      "url": "https://www.independent.co.uk/arts-entertainment/law-report-case-summaries-1370823.html",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:02:41+00:00",
+      "sha256": "c09c50a1598d97c0e30f69252c9e4aaf25ec86bdb54a969cfb758ee9337866ec",
+      "status": "accessible",
+      "title": "The Independent · Law report summaries · 18 April 1994"
     },
     {
       "url": "https://www.judiciary.uk/wp-content/uploads/2014/10/judgment-re-x.pdf",
@@ -8236,12 +9300,32 @@
       "instrument_title": "Mental Capacity Act (Northern Ireland) 2016"
     },
     {
+      "url": "https://www.legislation.gov.uk/nia/2022/20/section/14/enacted",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/nia/2022/20/section/14/enacted",
+      "checked_utc": "2026-12-15T19:34:55+00:00",
+      "sha256": "37ac2c9831f2839f7ac202dbfe993edfb8b80d088f34af8021a2c528de99d09f",
+      "archive": "research/changes/versions/deposits/evidence/nia-2022-20-section-14-enacted.xml.gz",
+      "instrument_title": "Private Tenancies Act (Northern Ireland) 2022"
+    },
+    {
       "url": "https://www.legislation.gov.uk/nia/2022/20/section/5/2025-01-01",
       "http": 200,
       "status": "xml-locator-matched",
       "title": "Private Tenancies Act (Northern Ireland) 2022",
       "xml_identifier": "http://www.legislation.gov.uk/nia/2022/20/section/5/2025-01-01",
       "checked_utc": "2026-11-25T03:11:42.480908+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/nia/2022/20/section/5/enacted",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/nia/2022/20/section/5/enacted",
+      "checked_utc": "2026-12-15T19:34:42+00:00",
+      "sha256": "bbb5c5dfd4257149233fbfe67494e9f6d0ee90fdfb7e9e18173bdd8525687086",
+      "archive": "research/changes/versions/deposits/evidence/nia-2022-20-section-5-enacted.xml.gz",
+      "instrument_title": "Private Tenancies Act (Northern Ireland) 2022"
     },
     {
       "url": "https://www.legislation.gov.uk/nia/2025/1/enacted",
@@ -8412,6 +9496,26 @@
       "instrument_title": "The Employment Rights (Northern Ireland) Order 1996"
     },
     {
+      "url": "https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2023-03-31",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/nisi/2006/1459/article/5B/2023-03-31",
+      "checked_utc": "2026-12-15T19:33:56+00:00",
+      "sha256": "f937f8489b8359fc5d378a5cb2f15ff56ced52412a9433fe46c300aa21e9bfe3",
+      "archive": "research/changes/versions/deposits/evidence/nisi-2006-1459-article-5B-2023-03-31.xml.gz",
+      "instrument_title": "The Private Tenancies (Northern Ireland) Order 2006"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2023-04-01",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/nisi/2006/1459/article/5B/2023-04-01",
+      "checked_utc": "2026-12-15T19:34:24+00:00",
+      "sha256": "605e3dd43c7869a2f8be176f5b51e46854f39d0d550541c6e20175d794677b31",
+      "archive": "research/changes/versions/deposits/evidence/nisi-2006-1459-article-5B-2023-04-01.xml.gz",
+      "instrument_title": "The Private Tenancies (Northern Ireland) Order 2006"
+    },
+    {
       "url": "https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2025-01-01",
       "status": "archived-xml-matched",
       "http": 200,
@@ -8555,11 +9659,13 @@
     },
     {
       "url": "https://www.legislation.gov.uk/nisr/2023/20/made",
+      "status": "archived-xml-matched",
       "http": 200,
-      "status": "xml-locator-matched",
-      "title": "The Private Tenancies (2022 Act) (Commencement No.1) Order (Northern Ireland) 2023",
       "xml_identifier": "http://www.legislation.gov.uk/nisr/2023/20/made",
-      "checked_utc": "2026-11-25T03:11:42.480908+00:00"
+      "checked_utc": "2026-12-15T19:33:39+00:00",
+      "sha256": "990f14b9ba91ab3d473897acb71b3f03afa300ad088ae08c0c5de2c71167def1",
+      "archive": "research/changes/versions/deposits/evidence/nisr-2023-20-made.xml.gz",
+      "instrument_title": "The Private Tenancies (2022 Act) (Commencement No.1) Order (Northern Ireland) 2023"
     },
     {
       "url": "https://www.legislation.gov.uk/pdfs/GuideToRevisedLegislation_Jan_2012.pdf",
@@ -9377,6 +10483,16 @@
       "instrument_title": "Interpretation Act 1978"
     },
     {
+      "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/13/2025-01-01",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/1978/30/section/13/2025-01-01",
+      "checked_utc": "2026-12-15T19:37:24+00:00",
+      "sha256": "c581f100c4bfa82c6075ed3c30ad0e1904a683d2025bcd81b5f1fe9fb61a1afa",
+      "archive": "research/changes/versions/evidence/ukpga-1978-30-section-13-2025-01-01.xml.gz",
+      "instrument_title": "Interpretation Act 1978"
+    },
+    {
       "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/14/2025-01-01",
       "status": "archived-xml-matched",
       "http": 200,
@@ -9507,6 +10623,16 @@
       "instrument_title": "Interpretation Act 1978"
     },
     {
+      "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/7/2026-09-15",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/1978/30/section/7/2026-09-15",
+      "checked_utc": "2026-12-20T12:36:26+00:00",
+      "sha256": "91919f0b9859e4e9f46ad1cbe6f39059c8ca5c64a8c01f23645b3a9d3976fb49",
+      "archive": "research/judgments/management/capacity/evidence/ukpga-1978-30-section-7-2026-09-15.xml.gz",
+      "instrument_title": "Interpretation Act 1978"
+    },
+    {
       "url": "https://www.legislation.gov.uk/ukpga/1978/47/pdfs/ukpga_19780047_en.pdf",
       "http": 200,
       "checked_utc": "2026-12-13T16:07:53+00:00",
@@ -9537,6 +10663,26 @@
       "sha256": "1564f6a8ea12380063443c7899974e3a650061f73c712c520b6a0a8a43e53437",
       "status": "accessible",
       "title": "Limitation Act 1980, section 10"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/8/2000-05-23",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/1980/58/section/8/2000-05-23",
+      "checked_utc": "2026-12-20T12:16:58+00:00",
+      "sha256": "5e444d0bc6d61d9531f32c90c2fe4662b7d4090a70b4df6026933ac162c78049",
+      "archive": "research/judgments/whole/earlier/checks/statutes/ukpga-1980-58-section-8-2000-05-23.xml.gz",
+      "instrument_title": "Limitation Act 1980"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/9/2000-05-23",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/1980/58/section/9/2000-05-23",
+      "checked_utc": "2026-12-20T12:15:57+00:00",
+      "sha256": "ce5b86f03c8a8a8833762f2eae73831e325900a2dfdb9748545cf6373bca4d5d",
+      "archive": "research/judgments/whole/earlier/checks/statutes/ukpga-1980-58-section-9-2000-05-23.xml.gz",
+      "instrument_title": "Limitation Act 1980"
     },
     {
       "url": "https://www.legislation.gov.uk/ukpga/1981/61/part/IV/2025-01-01",
@@ -9667,6 +10813,14 @@
       "instrument_title": "British Nationality Act 1981"
     },
     {
+      "url": "https://www.legislation.gov.uk/ukpga/1983/55/pdfs/ukpga_19830055_en.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:07:44+00:00",
+      "sha256": "5ca7927dd2e09631775263b7d54c890ed1bf5cf9bdc180554a19215e6f79c967",
+      "status": "pdf-signature-verified",
+      "title": "Value Added Tax Act 1983 · As enacted"
+    },
+    {
       "url": "https://www.legislation.gov.uk/ukpga/1984/27/section/14/2025-01-01",
       "http": 200,
       "checked_utc": "2026-12-13T10:39:06+00:00",
@@ -9679,9 +10833,9 @@
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/ukpga/1984/27/section/14/2026-12-01",
-      "checked_utc": "2026-12-13T01:16:23+00:00",
-      "sha256": "9c47b2f144dab4512547b898cab597dde29fc5a02a37fa278c3828d2db7d7dd1",
-      "archive": "research/changes/evidence/ukpga-1984-27-section-14-2026-12-01.xml.gz",
+      "checked_utc": "2026-12-15T19:32:43+00:00",
+      "sha256": "f61ae66fd001e1c040f8f9422ffd6c5c5a0d59962ca2a2fd52eca0f8fc40330e",
+      "archive": "research/changes/versions/evidence/ukpga-1984-27-section-14-2026-12-01.xml.gz",
       "instrument_title": "Road Traffic Regulation Act 1984"
     },
     {
@@ -9699,9 +10853,9 @@
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/ukpga/1984/27/section/15/2026-12-01",
-      "checked_utc": "2026-12-13T01:16:34+00:00",
+      "checked_utc": "2026-12-15T19:32:49+00:00",
       "sha256": "c990264e46e0c23db632b45cfc8b75983f93c2a0df1482ccd87619efc0f61ad1",
-      "archive": "research/changes/evidence/ukpga-1984-27-section-15-2026-12-01.xml.gz",
+      "archive": "research/changes/versions/evidence/ukpga-1984-27-section-15-2026-12-01.xml.gz",
       "instrument_title": "Road Traffic Regulation Act 1984"
     },
     {
@@ -9723,6 +10877,16 @@
       "instrument_title": "Films Act 1985"
     },
     {
+      "url": "https://www.legislation.gov.uk/ukpga/1985/6/section/22/2007-01-04",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/1985/6/section/22/2007-01-04",
+      "checked_utc": "2026-12-20T10:28:09+00:00",
+      "sha256": "90ef2eab394c406039b5f80a6e0d3896cfc1305f80bd60eb8f2ccaac50357463",
+      "archive": "research/judgments/management/capacity/evidence/ukpga-1985-6-section-22-2007-01-04.xml.gz",
+      "instrument_title": "Companies Act 1985"
+    },
+    {
       "url": "https://www.legislation.gov.uk/ukpga/1985/69/section/2",
       "http": 200,
       "status": "xml-locator-matched",
@@ -9739,6 +10903,46 @@
       "title": "Landlord and Tenant Act 1985",
       "xml_identifier": "http://www.legislation.gov.uk/ukpga/1985/70/schedule/paragraph/9/2025-01-01",
       "checked_utc": "2026-11-25T03:14:44.677768+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/238/2024-02-23",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/1986/45/section/238/2024-02-23",
+      "checked_utc": "2026-12-20T12:14:22+00:00",
+      "sha256": "9de84c4c4a21ca7f1d37851fd6c1de47e4fc6a307de9c1110e3f8b7dbdc2fb88",
+      "archive": "research/judgments/whole/earlier/checks/statutes/ukpga-1986-45-section-238-2024-02-23.xml.gz",
+      "instrument_title": "Insolvency Act 1986"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/239/2024-02-23",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/1986/45/section/239/2024-02-23",
+      "checked_utc": "2026-12-20T12:18:41+00:00",
+      "sha256": "6f7fde38d6d56f221582063dcd60b5d3035264e7fc8dc04f5afdd44b6f8665c4",
+      "archive": "research/judgments/whole/earlier/checks/statutes/ukpga-1986-45-section-239-2024-02-23.xml.gz",
+      "instrument_title": "Insolvency Act 1986"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/239/2026-02-25",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/1986/45/section/239/2026-02-25",
+      "checked_utc": "2026-12-20T12:13:42+00:00",
+      "sha256": "f7d58b9518c9d586497d4a45aa7231dec81ca66ce488f7e0598888c2dede7355",
+      "archive": "research/judgments/whole/earlier/checks/statutes/ukpga-1986-45-section-239-2026-02-25.xml.gz",
+      "instrument_title": "Insolvency Act 1986"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/241/2024-02-23",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/1986/45/section/241/2024-02-23",
+      "checked_utc": "2026-12-20T12:16:13+00:00",
+      "sha256": "07ac1065621e13a4d834d899bc963e13379715c03e577683af2c7973e3baa33e",
+      "archive": "research/judgments/whole/earlier/checks/statutes/ukpga-1986-45-section-241-2024-02-23.xml.gz",
+      "instrument_title": "Insolvency Act 1986"
     },
     {
       "url": "https://www.legislation.gov.uk/ukpga/1988/33/section/133/2025-01-01",
@@ -11301,9 +12505,67 @@
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2022-01-21",
-      "checked_utc": "2026-12-13T18:50:57+00:00",
-      "sha256": "cccbece6fb11c2660069c733047a7306653147f9351a4dbbc01d4c8d4088d02a",
-      "archive": "research/judgments/management/evidence/ukpga-2002-15-part-2-chapter-1-2022-01-21.xml.gz",
+      "checked_utc": "2026-12-20T11:11:26+00:00",
+      "sha256": "346aedb0d901bca239a765371a91c76f1b11b3e2abe54092d65095f70926a8ba",
+      "archive": "research/judgments/management/capacity/evidence/ukpga-2002-15-part-2-chapter-1-2022-01-21.xml.gz",
+      "instrument_title": "Commonhold and Leasehold Reform Act 2002"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15",
+      "checked_utc": "2026-12-20T11:12:32+00:00",
+      "sha256": "69e190f6f63a85d1dd790936bd37351b4e94a2c73d065e468931783ef020778a",
+      "archive": "research/judgments/management/capacity/evidence/ukpga-2002-15-part-2-chapter-1-2026-09-15.xml.gz",
+      "instrument_title": "Commonhold and Leasehold Reform Act 2002"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2002/15/pdfs/ukpgaen_20020015_en.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T10:58:35+00:00",
+      "sha256": "9c74f6085df81371d23b3ea95394485ce6daea12c7bffaaacf8dd09381ef22e0",
+      "status": "pdf-signature-verified",
+      "title": "Commonhold and Leasehold Reform Act 2002, explanatory notes · 2002 c 15"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2002/15/schedule/6/2024-12-24",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2002/15/schedule/6/2024-12-24",
+      "checked_utc": "2026-12-20T12:36:10+00:00",
+      "sha256": "a89b3d72566f43f60054bbf4133351bf557116a07bb058bb15445a042a1ce0e7",
+      "archive": "research/judgments/management/capacity/evidence/ukpga-2002-15-schedule-6-2024-12-24.xml.gz",
+      "instrument_title": "Commonhold and Leasehold Reform Act 2002"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2002/15/schedule/6/2026-12-20",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2002/15/schedule/6/2026-12-20",
+      "checked_utc": "2026-12-20T09:44:21+00:00",
+      "sha256": "ec7b62cfd84bed81350721f487acca42bd3b7c6050b95ef924f91fb7a59d360e",
+      "archive": "research/judgments/management/capacity/evidence/ukpga-2002-15-schedule-6-2026-12-20.xml.gz",
+      "instrument_title": "Commonhold and Leasehold Reform Act 2002"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2002/15/section/107/2025-03-02",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2002/15/section/107/2025-03-02",
+      "checked_utc": "2026-12-15T19:10:25+00:00",
+      "sha256": "57aefd14e98d24ec00e252a049d702cd00265b7fe99b8e49be43c2f456bc2399",
+      "archive": "research/judgments/management/holdings/evidence/ukpga-2002-15-section-107-2025-03-02.xml.gz",
+      "instrument_title": "Commonhold and Leasehold Reform Act 2002"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2002/15/section/107/2025-03-03",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2002/15/section/107/2025-03-03",
+      "checked_utc": "2026-12-15T19:10:31+00:00",
+      "sha256": "bb1757d9efa345b3d00a2a7d6d593992f8a2cb38b47b1608b96920e42caad2a4",
+      "archive": "research/judgments/management/holdings/evidence/ukpga-2002-15-section-107-2025-03-03.xml.gz",
       "instrument_title": "Commonhold and Leasehold Reform Act 2002"
     },
     {
@@ -11433,6 +12695,16 @@
       "instrument_title": "Land Registration Act 2002"
     },
     {
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/27/2022-01-21",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2002/9/section/27/2022-01-21",
+      "checked_utc": "2026-12-20T12:44:17+00:00",
+      "sha256": "6e818ef17c648e38e95c0731d4032a981cdc391752a7a1e5122b1f2b36b038da",
+      "archive": "research/judgments/management/capacity/evidence/ukpga-2002-9-section-27-2022-01-21.xml.gz",
+      "instrument_title": "Land Registration Act 2002"
+    },
+    {
       "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/60/2025-02-26",
       "status": "archived-xml-matched",
       "http": 200,
@@ -11440,6 +12712,16 @@
       "checked_utc": "2026-12-13T02:19:47+00:00",
       "sha256": "8aae091501c1cd51355362dbc7436e4e01265fc89dc7370cb6cedc23fb10cc42",
       "archive": "research/boundary/evidence/ukpga-2002-9-section-60-2025-02-26.xml.gz",
+      "instrument_title": "Land Registration Act 2002"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/74/2022-02-09",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2002/9/section/74/2022-02-09",
+      "checked_utc": "2026-12-20T12:44:05+00:00",
+      "sha256": "b6804d6dc94b38187b091c65fcd05fe46db84cdc1d2c5d893eca7a464267c8ae",
+      "archive": "research/judgments/management/capacity/evidence/ukpga-2002-9-section-74-2022-02-09.xml.gz",
       "instrument_title": "Land Registration Act 2002"
     },
     {
@@ -12095,6 +13377,26 @@
       "checked_utc": "2026-12-13T03:58:57+00:00"
     },
     {
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/part/8/2022-01-21",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2006/46/part/8/2022-01-21",
+      "checked_utc": "2026-12-20T09:43:10+00:00",
+      "sha256": "c2676947f2c803035bc732ae7b83ddd0777d56038368fd323f0517aec8294d4d",
+      "archive": "research/judgments/management/capacity/evidence/ukpga-2006-46-part-8-2022-01-21.xml.gz",
+      "instrument_title": "Companies Act 2006"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/part/8/2026-12-20",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2006/46/part/8/2026-12-20",
+      "checked_utc": "2026-12-20T09:42:14+00:00",
+      "sha256": "767ef58609ce65df38ca436c136671094759f3434c68198126fde4cf814497af",
+      "archive": "research/judgments/management/capacity/evidence/ukpga-2006-46-part-8-2026-12-20.xml.gz",
+      "instrument_title": "Companies Act 2006"
+    },
+    {
       "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/112/1/2025-01-01/data.xml",
       "status": "archived-xml-matched",
       "http": 200,
@@ -12115,6 +13417,16 @@
       "instrument_title": "Companies Act 2006"
     },
     {
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/112/2022-01-21",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2006/46/section/112/2022-01-21",
+      "checked_utc": "2026-12-15T19:02:40+00:00",
+      "sha256": "948995215b835ba512bd34ddc395220c1e5471fb2b0861771045f378cdda01d2",
+      "archive": "research/judgments/management/holdings/evidence/ukpga-2006-46-section-112-2022-01-21.xml.gz",
+      "instrument_title": "Companies Act 2006"
+    },
+    {
       "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/112/2025-01-01",
       "status": "archived-xml-matched",
       "http": 200,
@@ -12132,6 +13444,26 @@
       "checked_utc": "2026-12-13T10:00:38+00:00",
       "sha256": "0a13b089e8099248131573412b77ed633ca702cdc9b1c9616eecb8cafc24ccb2",
       "archive": "research/verification/retrieval/evidence/19.xml.gz",
+      "instrument_title": "Companies Act 2006"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/125/2022-01-21",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2006/46/section/125/2022-01-21",
+      "checked_utc": "2026-12-15T19:10:37+00:00",
+      "sha256": "da4d2affc93da1815882950fd6d2a4141fc470b9f3ef79d8a44f4d04071f6fcd",
+      "archive": "research/judgments/management/holdings/evidence/ukpga-2006-46-section-125-2022-01-21.xml.gz",
+      "instrument_title": "Companies Act 2006"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/127/2022-01-21",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2006/46/section/127/2022-01-21",
+      "checked_utc": "2026-12-15T19:07:19+00:00",
+      "sha256": "01729cf702df67be9f74bd435fbe7b63052d12521731daf56b9d3cc24ac54d18",
+      "archive": "research/judgments/management/holdings/evidence/ukpga-2006-46-section-127-2022-01-21.xml.gz",
       "instrument_title": "Companies Act 2006"
     },
     {
@@ -14186,6 +15518,16 @@
       "title": "Procurement Act 2023"
     },
     {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/115A/2026-12-01",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/54/section/115A/2026-12-01",
+      "checked_utc": "2026-12-15T19:27:15+00:00",
+      "sha256": "ab6c591c02de1e4c2511b1c73d1998f91b919949065b797fb4f47ac63c561ab1",
+      "archive": "research/changes/versions/evidence/ukpga-2023-54-section-115A-2026-12-01.xml.gz",
+      "instrument_title": "Procurement Act 2023"
+    },
+    {
       "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/119/enacted",
       "status": "archived-xml-matched",
       "http": 200,
@@ -14193,6 +15535,16 @@
       "checked_utc": "2026-12-13T01:34:38+00:00",
       "sha256": "2f7e4d5d2eca61cbf71c98f70d18ecd9824c503f4cec1a93b9be7bac62856db2",
       "archive": "research/changes/controls/ukpga-2023-54-section-119-enacted.xml.gz",
+      "instrument_title": "Procurement Act 2023"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/127/enacted",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/54/section/127/enacted",
+      "checked_utc": "2026-12-15T19:24:30+00:00",
+      "sha256": "94ae48aed3a3d8e15e84b61342d701ddb67666d8627f202b86d528e99da19b3a",
+      "archive": "research/changes/versions/evidence/ukpga-2023-54-section-127-enacted.xml.gz",
       "instrument_title": "Procurement Act 2023"
     },
     {
@@ -14204,13 +15556,63 @@
       "title": "Procurement Act 2023"
     },
     {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-02-23",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-02-23",
+      "checked_utc": "2026-12-15T19:24:07+00:00",
+      "sha256": "ee466b8f058e605263f312f81c4a67c618e5f1d6540201cc10bad911d02a939a",
+      "archive": "research/changes/versions/evidence/ukpga-2023-54-section-2-2025-02-23.xml.gz",
+      "instrument_title": "Procurement Act 2023"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-02-24",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-02-24",
+      "checked_utc": "2026-12-15T19:24:13+00:00",
+      "sha256": "211577fd42062c45144159254d617ade6d9e8b34a4f8c8d57ce3112d2359350e",
+      "archive": "research/changes/versions/evidence/ukpga-2023-54-section-2-2025-02-24.xml.gz",
+      "instrument_title": "Procurement Act 2023"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/2/2026-07-15",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/54/section/2/2026-07-15",
+      "checked_utc": "2026-12-15T19:28:07+00:00",
+      "sha256": "fed17604a163e96bc9dd199396bac6b84826b129fad1f81dd4d82e017b4f8566",
+      "archive": "research/changes/versions/evidence/ukpga-2023-54-section-2-2026-07-15.xml.gz",
+      "instrument_title": "Procurement Act 2023"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/2/2026-07-16",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/54/section/2/2026-07-16",
+      "checked_utc": "2026-12-15T19:28:13+00:00",
+      "sha256": "f8ad97dfb2b0900f29f3f9facada5fd7aa4343e382f84c70e9ae14ff88d07ee2",
+      "archive": "research/changes/versions/evidence/ukpga-2023-54-section-2-2026-07-16.xml.gz",
+      "instrument_title": "Procurement Act 2023"
+    },
+    {
       "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/2/2026-12-01",
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/54/section/2/2026-12-01",
-      "checked_utc": "2026-12-13T01:23:09+00:00",
+      "checked_utc": "2026-12-15T19:24:19+00:00",
       "sha256": "a71ef48aa33d51232728c0c8327189d23e15fcb583bc12fe23b25068cb1a5452",
-      "archive": "research/changes/evidence/ukpga-2023-54-section-2-2026-12-01.xml.gz",
+      "archive": "research/changes/versions/evidence/ukpga-2023-54-section-2-2026-12-01.xml.gz",
+      "instrument_title": "Procurement Act 2023"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/21/2026-12-01",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/54/section/21/2026-12-01",
+      "checked_utc": "2026-12-15T19:31:28+00:00",
+      "sha256": "e98db07cfb1ca6f3dbc48f416f753e3d7a98388232a361829cbc254206a2cc22",
+      "archive": "research/changes/versions/evidence/ukpga-2023-54-section-21-2026-12-01.xml.gz",
       "instrument_title": "Procurement Act 2023"
     },
     {
@@ -14236,6 +15638,46 @@
       "sha256": "0d96998258837b134ef16b0474d72999f152d4314c4afd3977dc21cf0bfbf42c",
       "status": "accessible",
       "title": "Procurement Act 2023"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/50/2026-12-01",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/54/section/50/2026-12-01",
+      "checked_utc": "2026-12-15T19:29:13+00:00",
+      "sha256": "aac2d787ee8461abfdf15b89b5376e1cd56db3290cc817f54cec3ad5a53a1542",
+      "archive": "research/changes/versions/evidence/ukpga-2023-54-section-50-2026-12-01.xml.gz",
+      "instrument_title": "Procurement Act 2023"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/53/2026-12-01",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/54/section/53/2026-12-01",
+      "checked_utc": "2026-12-15T19:29:00+00:00",
+      "sha256": "138ea17b2973d09de456e7c8079615a55423060665afc7ee2ab3ec52c273e8ef",
+      "archive": "research/changes/versions/evidence/ukpga-2023-54-section-53-2026-12-01.xml.gz",
+      "instrument_title": "Procurement Act 2023"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/83B/2026-12-01",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/54/section/83B/2026-12-01",
+      "checked_utc": "2026-12-15T19:27:44+00:00",
+      "sha256": "a49da46c2a2e75cdfdb08205baea6a35981d562b94247980d5ec14b9a57440a8",
+      "archive": "research/changes/versions/evidence/ukpga-2023-54-section-83B-2026-12-01.xml.gz",
+      "instrument_title": "Procurement Act 2023"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/98/2026-12-01",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/54/section/98/2026-12-01",
+      "checked_utc": "2026-12-15T19:28:47+00:00",
+      "sha256": "26bacdf1397b025bb0e0762ebf74ad7a34aea426134adcb95a70bb08d556c37a",
+      "archive": "research/changes/versions/evidence/ukpga-2023-54-section-98-2026-12-01.xml.gz",
+      "instrument_title": "Procurement Act 2023"
     },
     {
       "url": "https://www.legislation.gov.uk/ukpga/2023/55/schedule/17/paragraph/2/enacted",
@@ -14278,6 +15720,16 @@
       "instrument_title": "Levelling-up and Regeneration Act 2023"
     },
     {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/56/schedule/1/enacted",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2023/56/schedule/1/enacted",
+      "checked_utc": "2026-12-20T10:27:37+00:00",
+      "sha256": "bf7466548297b0d8faaeff942730ba2be857478962888dd524dc06f13a0f88b8",
+      "archive": "research/judgments/management/capacity/evidence/ukpga-2023-56-schedule-1-enacted.xml.gz",
+      "instrument_title": "Economic Crime and Corporate Transparency Act 2023"
+    },
+    {
       "url": "https://www.legislation.gov.uk/ukpga/2023/57/schedule/enacted",
       "status": "archived-xml-matched",
       "http": 200,
@@ -14302,9 +15754,29 @@
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/ukpga/2024/10/section/93/2025-01-01",
-      "checked_utc": "2026-12-13T01:23:14+00:00",
+      "checked_utc": "2026-12-15T19:24:36+00:00",
       "sha256": "54afa79b77dc58e914e7d48e766c0a3b71810d30e6880facedcb3348f11c4d0a",
-      "archive": "research/changes/evidence/ukpga-2024-10-section-93-2025-01-01.xml.gz",
+      "archive": "research/changes/versions/evidence/ukpga-2024-10-section-93-2025-01-01.xml.gz",
+      "instrument_title": "Automated Vehicles Act 2024"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2024/10/section/93/2026-05-14",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2024/10/section/93/2026-05-14",
+      "checked_utc": "2026-12-15T19:24:41+00:00",
+      "sha256": "0cf7dd7ea36f0ee44ee833f74ec33452d821e6b053260ef8ad0beded64154054",
+      "archive": "research/changes/versions/evidence/ukpga-2024-10-section-93-2026-05-14.xml.gz",
+      "instrument_title": "Automated Vehicles Act 2024"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2024/10/section/93/2026-05-15",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2024/10/section/93/2026-05-15",
+      "checked_utc": "2026-12-15T19:24:47+00:00",
+      "sha256": "74a47c1e03aa20d293846d23b49b48ba3bc444c9e44ba05d15a11aaa287b8e7c",
+      "archive": "research/changes/versions/evidence/ukpga-2024-10-section-93-2026-05-15.xml.gz",
       "instrument_title": "Automated Vehicles Act 2024"
     },
     {
@@ -14312,9 +15784,9 @@
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/ukpga/2024/10/section/93/2026-12-01",
-      "checked_utc": "2026-12-13T01:23:19+00:00",
+      "checked_utc": "2026-12-15T19:24:53+00:00",
       "sha256": "95981c06a714d099b099bd0867fb8b49ca993571014e551698d471acb70f4c96",
-      "archive": "research/changes/evidence/ukpga-2024-10-section-93-2026-12-01.xml.gz",
+      "archive": "research/changes/versions/evidence/ukpga-2024-10-section-93-2026-12-01.xml.gz",
       "instrument_title": "Automated Vehicles Act 2024"
     },
     {
@@ -14335,6 +15807,16 @@
       "checked_utc": "2026-12-13T01:23:30+00:00",
       "sha256": "6103b63ec5906c3b3b0c7724161fcba1e0c02c63c49150b7614aa05d2ad96161",
       "archive": "research/changes/evidence/ukpga-2024-10-section-99-2026-12-01.xml.gz",
+      "instrument_title": "Automated Vehicles Act 2024"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2024/10/section/99/enacted",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2024/10/section/99/enacted",
+      "checked_utc": "2026-12-15T19:25:05+00:00",
+      "sha256": "451cd374250b4f19aaaeeacca7a77fdff63dee55b5456799809a3599c4290041",
+      "archive": "research/changes/versions/evidence/ukpga-2024-10-section-99-enacted.xml.gz",
       "instrument_title": "Automated Vehicles Act 2024"
     },
     {
@@ -14418,6 +15900,16 @@
       "checked_utc": "2026-12-13T06:03:43+00:00",
       "sha256": "db5decaeb858a0a72ef0ab3c9875ad6799344ce0f0a790148cd4cc9573183958",
       "archive": "research/changes/notices/evidence/ukpga-2024-22-section-124-2026-12-01.xml.gz",
+      "instrument_title": "Leasehold and Freehold Reform Act 2024"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2024/22/section/51/enacted",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2024/22/section/51/enacted",
+      "checked_utc": "2026-12-20T10:36:05+00:00",
+      "sha256": "67a08026d7b29de0a9772630ef427bad31306f2e59e2f920d59b9a65bc0f9387",
+      "archive": "research/judgments/management/capacity/evidence/ukpga-2024-22-section-51-enacted.xml.gz",
       "instrument_title": "Leasehold and Freehold Reform Act 2024"
     },
     {
@@ -15854,6 +17346,16 @@
       "title": "Employment Rights Act 2025"
     },
     {
+      "url": "https://www.legislation.gov.uk/ukpga/2025/36/section/32/enacted",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/ukpga/2025/36/section/32/enacted",
+      "checked_utc": "2026-12-15T19:27:21+00:00",
+      "sha256": "9ca1ffeca638fd4762f10801ba7c71bf417d61cbf31d513b3bb70575ce2b12ad",
+      "archive": "research/changes/versions/evidence/ukpga-2025-36-section-32-enacted.xml.gz",
+      "instrument_title": "Employment Rights Act 2025"
+    },
+    {
       "url": "https://www.legislation.gov.uk/ukpga/2025/36/section/64/2026-12-01",
       "http": 200,
       "checked_utc": "2026-12-13T04:08:43+00:00",
@@ -16417,6 +17919,32 @@
       "title": "The Guard Dogs Act 1975 (Commencement No. 1) Order 1975",
       "xml_identifier": "http://www.legislation.gov.uk/uksi/1975/1767/made",
       "checked_utc": "2026-11-25T03:11:42.480908+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1985/886/pdfs/uksi_19850886_en.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:07:44+00:00",
+      "sha256": "b31a4a6b5ea41dda3ddb380da0a282ed2d64c122aa4e0e4289831f59b28a985e",
+      "status": "pdf-signature-verified",
+      "title": "Value Added Tax (General) Regulations 1985 · SI 1985/886 · As made"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1989/1132/pdfs/uksi_19891132_en.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T13:39:00+00:00",
+      "sha256": "d6f6184639850aa0609ab33534306b4ae127feb55c423f7f2b0f2ff8aea05a65",
+      "status": "pdf-signature-verified",
+      "title": "Value Added Tax (General) (Amendment) Regulations 1989 · SI 1989/1132"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1992/1215/regulation/10/made",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/1992/1215/regulation/10/made",
+      "checked_utc": "2026-12-15T19:35:45+00:00",
+      "sha256": "8045a002d300836c4db2abba66680e668f17bc23201b268fbe5a395cfdd73bfa",
+      "archive": "research/changes/versions/evidence/uksi-1992-1215-regulation-10-made.xml.gz",
+      "instrument_title": "The Road Traffic (Temporary Restrictions) Procedure Regulations 1992"
     },
     {
       "url": "https://www.legislation.gov.uk/uksi/1995/3061/article/3/made",
@@ -17247,6 +18775,14 @@
       "instrument_title": "The Local Authorities (Access to Meetings and Documents) (Period of Notice) (England) Order 2002"
     },
     {
+      "url": "https://www.legislation.gov.uk/uksi/2003/2120/pdfs/uksi_20032120_en.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T11:41:24+00:00",
+      "sha256": "51bbf26eb94b83402e8abfa443cb08fe970a04dbd17ed6acfd4942a8e1862433",
+      "status": "pdf-signature-verified",
+      "title": "The RTM Companies (Memorandum and Articles of Association) (England) Regulations 2003, as made · SI 2003/2120"
+    },
+    {
       "url": "https://www.legislation.gov.uk/uksi/2003/282/pdfs/uksi_20030282_en.pdf",
       "http": 200,
       "checked_utc": "2026-12-13T12:11:33+00:00",
@@ -17560,6 +19096,34 @@
       "instrument_title": "The Clean Neighbourhoods and Environment Act 2005 (Commencement No. 5) Order 2008"
     },
     {
+      "url": "https://www.legislation.gov.uk/uksi/2009/2767/2022-01-21",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2009/2767/2022-01-21",
+      "checked_utc": "2026-12-15T19:02:26+00:00",
+      "sha256": "083a73acd62525f5fcf0471e4d32de649a5fa140bbba09e487c58a526eb57cb4",
+      "archive": "research/judgments/management/holdings/evidence/uksi-2009-2767-2022-01-21.xml.gz",
+      "instrument_title": "The RTM Companies (Model Articles) (England) Regulations 2009"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2009/2767/2026-12-20",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2009/2767/2026-12-20",
+      "checked_utc": "2026-12-20T09:42:00+00:00",
+      "sha256": "00fb00c4806c2a9b893e029d06810befb8c90be8a1a7364565c1a257d9aee5b7",
+      "archive": "research/judgments/management/capacity/evidence/uksi-2009-2767-2026-12-20.xml.gz",
+      "instrument_title": "The RTM Companies (Model Articles) (England) Regulations 2009"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2009/2767/pdfs/uksi_20092767_en.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T11:41:24+00:00",
+      "sha256": "5701116fadfcbc11b90c036c54e30f8a23d9d652d0cf92a59b80ff04a4093853",
+      "status": "pdf-signature-verified",
+      "title": "The RTM Companies (Model Articles) (England) Regulations 2009, as made · SI 2009/2767"
+    },
+    {
       "url": "https://www.legislation.gov.uk/uksi/2009/3218/pdfs/uksi_20093218_en.pdf",
       "http": 200,
       "checked_utc": "2026-12-13T12:11:39+00:00",
@@ -17596,6 +19160,14 @@
       "sha256": "02451bce8984a3a8f5e590b3cd048acfc2b8f27d02992e78fe4689b72a923eac",
       "archive": "research/changes/notices/evidence/uksi-2010-2921-made.xml.gz",
       "instrument_title": "The Courts Act 2003 (Commencement No. 14) Order 2010"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2010/825/pdfs/uksi_20100825_en.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:48:42+00:00",
+      "sha256": "d76225d6251f9c710eac06ffe9b3c1dfe9339eefaabe1bb12e531f7a03622f92",
+      "status": "pdf-signature-verified",
+      "title": "The Right to Manage (Prescribed Particulars and Forms) (England) Regulations 2010, as made · SI 2010/825"
     },
     {
       "url": "https://www.legislation.gov.uk/uksi/2011/88/made",
@@ -18004,9 +19576,19 @@
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01",
-      "checked_utc": "2026-12-13T01:26:16+00:00",
-      "sha256": "5f936ab4dc933218d2cd79a3dca42a19a29db117ada38e1b778f47aec2ea30c7",
-      "archive": "research/changes/evidence/uksi-2015-102-regulation-1-2025-01-01.xml.gz",
+      "checked_utc": "2026-12-15T19:25:29+00:00",
+      "sha256": "2c67bb332760d3f1c3a4c3b1f90b4cb34f82027eebefa6ba02a52860bc33615a",
+      "archive": "research/changes/versions/evidence/uksi-2015-102-regulation-1-2025-01-01.xml.gz",
+      "instrument_title": "The Public Contracts Regulations 2015"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-02-23",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-02-23",
+      "checked_utc": "2026-12-15T19:25:36+00:00",
+      "sha256": "cb0589ebee4ae2a2e18f2d7097a489272080d91bedd0d984cc591bb406638f78",
+      "archive": "research/changes/versions/evidence/uksi-2015-102-regulation-1-2025-02-23.xml.gz",
       "instrument_title": "The Public Contracts Regulations 2015"
     },
     {
@@ -18014,9 +19596,9 @@
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/uksi/2015/102/regulation/1/2026-12-01",
-      "checked_utc": "2026-12-13T01:26:21+00:00",
+      "checked_utc": "2026-12-15T19:25:48+00:00",
       "sha256": "48347f4a4ed661158bc1fedf03b8ee8c302e892125703d9c746edbe8cc64371b",
-      "archive": "research/changes/evidence/uksi-2015-102-regulation-1-2026-12-01.xml.gz",
+      "archive": "research/changes/versions/evidence/uksi-2015-102-regulation-1-2026-12-01.xml.gz",
       "instrument_title": "The Public Contracts Regulations 2015 (revoked)"
     },
     {
@@ -18100,6 +19682,26 @@
       "instrument_title": "The Public Contracts Regulations 2015"
     },
     {
+      "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/49/2025-02-23",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2015/102/regulation/49/2025-02-23",
+      "checked_utc": "2026-12-15T19:31:54+00:00",
+      "sha256": "85c55e1de12bada8d2f1083a15d5f773d0481d3914cccae08d29d72771ee1c75",
+      "archive": "research/changes/versions/evidence/uksi-2015-102-regulation-49-2025-02-23.xml.gz",
+      "instrument_title": "The Public Contracts Regulations 2015"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/50/2025-02-23",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2015/102/regulation/50/2025-02-23",
+      "checked_utc": "2026-12-15T19:32:01+00:00",
+      "sha256": "4a5dc4d1cabd7f08da56e9ce578d2f7d87937bd6bff17b4f0084625d4b28bc00",
+      "archive": "research/changes/versions/evidence/uksi-2015-102-regulation-50-2025-02-23.xml.gz",
+      "instrument_title": "The Public Contracts Regulations 2015"
+    },
+    {
       "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/51/2025-02-23",
       "status": "archived-xml-matched",
       "http": 200,
@@ -18144,9 +19746,9 @@
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01",
-      "checked_utc": "2026-12-13T01:26:27+00:00",
+      "checked_utc": "2026-12-15T19:25:54+00:00",
       "sha256": "8f4c9474a1ee299593b321be3eaa3da84b74034144ee6b10936589661b07d17e",
-      "archive": "research/changes/evidence/uksi-2015-102-regulation-84-2025-01-01.xml.gz",
+      "archive": "research/changes/versions/evidence/uksi-2015-102-regulation-84-2025-01-01.xml.gz",
       "instrument_title": "The Public Contracts Regulations 2015"
     },
     {
@@ -18154,9 +19756,9 @@
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01",
-      "checked_utc": "2026-12-13T01:26:27+00:00",
+      "checked_utc": "2026-12-15T19:25:54+00:00",
       "sha256": "8f4c9474a1ee299593b321be3eaa3da84b74034144ee6b10936589661b07d17e",
-      "archive": "research/changes/evidence/uksi-2015-102-regulation-84-2025-01-01.xml.gz",
+      "archive": "research/changes/versions/evidence/uksi-2015-102-regulation-84-2025-01-01.xml.gz",
       "instrument_title": "The Public Contracts Regulations 2015"
     },
     {
@@ -18164,9 +19766,9 @@
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-02-23",
-      "checked_utc": "2026-12-13T05:57:36+00:00",
+      "checked_utc": "2026-12-15T19:25:59+00:00",
       "sha256": "91cdc4fe8c5d8bfb74895ec89b0f409483346ec10921f561eae79046fe1b8162",
-      "archive": "research/changes/notices/evidence/uksi-2015-102-regulation-84-2025-02-23.xml.gz",
+      "archive": "research/changes/versions/evidence/uksi-2015-102-regulation-84-2025-02-23.xml.gz",
       "instrument_title": "The Public Contracts Regulations 2015"
     },
     {
@@ -18174,9 +19776,9 @@
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01",
-      "checked_utc": "2026-12-13T01:26:32+00:00",
+      "checked_utc": "2026-12-15T19:26:11+00:00",
       "sha256": "3776a52bf07b036b8cfa2be7cfa792bd761cd3e681beafea3a9df6c07dfe5264",
-      "archive": "research/changes/evidence/uksi-2015-102-regulation-84-2026-12-01.xml.gz",
+      "archive": "research/changes/versions/evidence/uksi-2015-102-regulation-84-2026-12-01.xml.gz",
       "instrument_title": "The Public Contracts Regulations 2015 (revoked)"
     },
     {
@@ -18184,10 +19786,20 @@
       "status": "archived-xml-matched",
       "http": 200,
       "xml_identifier": "http://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01",
-      "checked_utc": "2026-12-13T01:26:32+00:00",
+      "checked_utc": "2026-12-15T19:26:11+00:00",
       "sha256": "3776a52bf07b036b8cfa2be7cfa792bd761cd3e681beafea3a9df6c07dfe5264",
-      "archive": "research/changes/evidence/uksi-2015-102-regulation-84-2026-12-01.xml.gz",
+      "archive": "research/changes/versions/evidence/uksi-2015-102-regulation-84-2026-12-01.xml.gz",
       "instrument_title": "The Public Contracts Regulations 2015 (revoked)"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2015/102/regulation/99/2025-02-23",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2015/102/regulation/99/2025-02-23",
+      "checked_utc": "2026-12-15T19:32:06+00:00",
+      "sha256": "8eba4efebd746db91c53156ca432b8f935f02e6ffd493201aad721f7fea27e89",
+      "archive": "research/changes/versions/evidence/uksi-2015-102-regulation-99-2025-02-23.xml.gz",
+      "instrument_title": "The Public Contracts Regulations 2015"
     },
     {
       "url": "https://www.legislation.gov.uk/uksi/2015/102/schedule/4A/2025-02-23",
@@ -18759,6 +20371,26 @@
       "checked_utc": "2026-12-13T18:29:15+00:00"
     },
     {
+      "url": "https://www.legislation.gov.uk/uksi/2024/692/regulation/1/made",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2024/692/regulation/1/made",
+      "checked_utc": "2026-12-15T19:27:10+00:00",
+      "sha256": "67299646ba76c212f346a8ccb060a933e94c714d665f00778caff20d4823562e",
+      "archive": "research/changes/versions/evidence/uksi-2024-692-regulation-1-made.xml.gz",
+      "instrument_title": "The Procurement Regulations 2024"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2024/692/regulation/47/made",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2024/692/regulation/47/made",
+      "checked_utc": "2026-12-15T19:27:04+00:00",
+      "sha256": "1822e9c750f1b9bf395f1aadb6ff07a4d8ae7bb0c5347c3fea61a5ac0309232b",
+      "archive": "research/changes/versions/evidence/uksi-2024-692-regulation-47-made.xml.gz",
+      "instrument_title": "The Procurement Regulations 2024"
+    },
+    {
       "url": "https://www.legislation.gov.uk/uksi/2024/692/regulation/5/2026-12-01",
       "status": "archived-xml-matched",
       "http": 200,
@@ -18767,6 +20399,16 @@
       "sha256": "6904be47b95639f6875eaef00ead761babe0144dca0ad4295cf8fcff5e373d7b",
       "archive": "research/changes/notices/procurement/evidence/uksi-2024-692-regulation-5-2026-12-01.xml.gz",
       "instrument_title": "The Procurement Regulations 2024"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2024/716/2026-12-01",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2024/716/2026-12-01",
+      "checked_utc": "2026-12-15T19:26:16+00:00",
+      "sha256": "b7c378de73d3273a9d3a4938ebc3128e3ec152b89e0e503cf86b5185dfb4fd2c",
+      "archive": "research/changes/versions/evidence/uksi-2024-716-2026-12-01.xml.gz",
+      "instrument_title": "The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2024"
     },
     {
       "url": "https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01",
@@ -18828,11 +20470,13 @@
     },
     {
       "url": "https://www.legislation.gov.uk/uksi/2024/959/made",
+      "status": "archived-xml-matched",
       "http": 200,
-      "status": "xml-locator-matched",
-      "title": "The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) (Amendment) Regulations 2024",
       "xml_identifier": "http://www.legislation.gov.uk/uksi/2024/959/made",
-      "checked_utc": "2026-11-25T03:11:42.480908+00:00"
+      "checked_utc": "2026-12-15T19:26:28+00:00",
+      "sha256": "3ac85535cbdca32f33caf052fb923b6255bd7dd5cd2b4baed81b83a6670644ec",
+      "archive": "research/changes/versions/evidence/uksi-2024-959-made.xml.gz",
+      "instrument_title": "The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) (Amendment) Regulations 2024"
     },
     {
       "url": "https://www.legislation.gov.uk/uksi/2024/959/regulation/2/made",
@@ -18863,6 +20507,34 @@
       "sha256": "b88b24b815115e5cb44b45174d8fa3c57e990c1998d7cb74daf2e0038fe35a6e",
       "archive": "research/verification/sameday/notes/evidence/threshold.xml.gz",
       "instrument_title": "The Criminal Justice Act 2003 (Removal of Prisoners for Deportation) Order 2025"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2025/130/made",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2025/130/made",
+      "checked_utc": "2026-12-20T10:37:33+00:00",
+      "sha256": "c47d4612cf068f6dd810966e8d0ab87379453042bc39e19ae7076b6e95d92fd0",
+      "archive": "research/judgments/management/capacity/evidence/uksi-2025-130-made.xml.gz",
+      "instrument_title": "The RTM Companies (Model Articles) (England) (Amendment) Regulations 2025"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2025/130/pdfs/uksiem_20250130_en_001.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T10:38:47+00:00",
+      "sha256": "3a56128c0ac8ae9d671da9fa9960fcdead70d3ae9b6a9bc75a70fb4fb76f21bb",
+      "status": "pdf-signature-verified",
+      "title": "Explanatory memorandum to the RTM Companies (Model Articles) (England) (Amendment) Regulations 2025 · SI 2025/130, memorandum"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2025/131/made",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2025/131/made",
+      "checked_utc": "2026-12-20T10:36:20+00:00",
+      "sha256": "cc83c2a490b4c551b96d7e25e89c254d8e15bad7c1584b271114693dbda774d8",
+      "archive": "research/judgments/management/capacity/evidence/uksi-2025-131-made.xml.gz",
+      "instrument_title": "The Leasehold and Freehold Reform Act 2024 (Commencement No. 3) Regulations 2025"
     },
     {
       "url": "https://www.legislation.gov.uk/uksi/2025/1318/regulation/2/made",
@@ -18969,18 +20641,30 @@
       "instrument_title": "The Leasehold and Freehold Reform Act 2024 (Commencement No. 4 and Saving Provision) (England) Regulations 2026"
     },
     {
+      "url": "https://www.legislation.gov.uk/uksi/2026/1202/made",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2026/1202/made",
+      "checked_utc": "2026-12-15T19:28:19+00:00",
+      "sha256": "77eec6e01cb3f44f00f9a684d221dadb3b97a2215c77e5d10da9d694e478851a",
+      "archive": "research/changes/versions/evidence/uksi-2026-1202-made.xml.gz",
+      "instrument_title": "The Traffic Orders and Notices (Provision of Digital Information) (England) Regulations 2026"
+    },
+    {
       "url": "https://www.legislation.gov.uk/uksi/2026/1202/pdfs/uksi_20261202_en.pdf",
       "http": 200,
-      "status": "pdf-signature-verified",
+      "checked_utc": "2026-12-15T19:33:07+00:00",
       "sha256": "c076f8381fa8a28300bdcdee98496454288e0a1bad467f902e4ff6f55d8d8a93",
-      "checked_utc": "2026-12-13T03:19:25+00:00"
+      "status": "pdf-signature-verified",
+      "title": "Traffic Orders and Notices (Provision of Digital Information) (England) Regulations 2026, SI 2026/1202"
     },
     {
       "url": "https://www.legislation.gov.uk/uksi/2026/1202/pdfs/uksiem_20261202_en_001.pdf",
       "http": 200,
-      "status": "pdf-signature-verified",
+      "checked_utc": "2026-12-15T19:28:30+00:00",
       "sha256": "1409f6e9df07e597a0ef91b7a41bf0805dbbfbe915c2cf774d287b6237ccd305",
-      "checked_utc": "2026-12-13T03:19:30+00:00"
+      "status": "pdf-signature-verified",
+      "title": "Explanatory memorandum to SI 2026/1202"
     },
     {
       "url": "https://www.legislation.gov.uk/uksi/2026/1249/pdfs/uksi_20261249_en.pdf",
@@ -19027,6 +20711,16 @@
       "xml_identifier": "http://www.legislation.gov.uk/uksi/2026/297/regulation/6/made",
       "instrument_title": "The Procurement Act 2023 (Specified International Agreements and Saving Provision) (Amendment) Regulations 2026",
       "checked_utc": "2026-12-13T01:43:42+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2026/3/made",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2026/3/made",
+      "checked_utc": "2026-12-15T19:27:39+00:00",
+      "sha256": "39740643ef2e4e6764eb33359c613869bd2cb3ca5470ad8e39b0167d4d5e6ce2",
+      "archive": "research/changes/versions/evidence/uksi-2026-3-made.xml.gz",
+      "instrument_title": "The Employment Rights Act 2025 (Commencement No. 1 and Transitional and Saving Provisions) Regulations 2026"
     },
     {
       "url": "https://www.legislation.gov.uk/uksi/2026/325/made",
@@ -19114,6 +20808,16 @@
       "instrument_title": "The Renters’ Rights Act 2025 (Commencement No. 2 and Transitional and Saving Provisions) Regulations 2026"
     },
     {
+      "url": "https://www.legislation.gov.uk/uksi/2026/437/made",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2026/437/made",
+      "checked_utc": "2026-12-15T19:25:16+00:00",
+      "sha256": "0342d3abcd2fbd3195f05caac15334afedfc0eda9c1aed31790248ff402b6e76",
+      "archive": "research/changes/versions/evidence/uksi-2026-437-made.xml.gz",
+      "instrument_title": "The Automated Vehicles Act 2024 (Commencement No. 2) Regulations 2026"
+    },
+    {
       "url": "https://www.legislation.gov.uk/uksi/2026/437/regulation/2/made",
       "status": "archived-xml-matched",
       "http": 200,
@@ -19122,6 +20826,16 @@
       "sha256": "05e2300380f3e6769af861f110ec90d9901cb0f733fe105f329d238739338329",
       "archive": "research/changes/controls/uksi-2026-437-regulation-2-made.xml.gz",
       "instrument_title": "The Automated Vehicles Act 2024 (Commencement No. 2) Regulations 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2026/57/made",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2026/57/made",
+      "checked_utc": "2026-12-20T09:45:48+00:00",
+      "sha256": "1f82f76f6f0573d31f03397e3e9d2da1d23741a9f6492250403fb1dfa3a6d1f1",
+      "archive": "research/judgments/management/capacity/evidence/uksi-2026-57-made.xml.gz",
+      "instrument_title": "The Economic Crime and Corporate Transparency Act 2023 (Commencement No. 7) Regulations 2026"
     },
     {
       "url": "https://www.legislation.gov.uk/uksi/2026/746/made",
@@ -19167,6 +20881,26 @@
       "sha256": "03f88216a8a37ed6471ea691df528b9975aea285dd2b593a98943e5cc2e89baf",
       "archive": "research/changes/controls/uksi-2026-82-made.xml.gz",
       "instrument_title": "The Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2026/832/regulation/2/made",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2026/832/regulation/2/made",
+      "checked_utc": "2026-12-15T19:30:37+00:00",
+      "sha256": "70ad264a022d6cada5fab2797f20beac3fc38b0e5e13f4a09229337d7feea176",
+      "archive": "research/changes/versions/evidence/uksi-2026-832-regulation-2-made.xml.gz",
+      "instrument_title": "The British Steel Limited Property Transfer Regulations 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2026/833/made",
+      "status": "archived-xml-matched",
+      "http": 200,
+      "xml_identifier": "http://www.legislation.gov.uk/uksi/2026/833/made",
+      "checked_utc": "2026-12-15T19:28:01+00:00",
+      "sha256": "679568a2ce3b7b49a810cbbee24780566b7935babfe8e6ab323e27f75956b96d",
+      "archive": "research/changes/versions/evidence/uksi-2026-833-made.xml.gz",
+      "instrument_title": "The Modification of the Law (British Steel Limited Property Transfer) Regulations 2026"
     },
     {
       "url": "https://www.legislation.gov.uk/understanding-legislation",
@@ -19450,6 +21184,14 @@
       "title": "Freedom of Information performance and... - The National Archives",
       "sha256": "179373c5c972e1587067bca43ff26de2ae9e082040771e7c2786b6d87f7745c7",
       "checked_utc": "2026-12-13T02:14:32+00:00"
+    },
+    {
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/civil-court-cases-chancery-division-since-1875/",
+      "http": 200,
+      "checked_utc": "2026-12-20T09:30:04+00:00",
+      "sha256": "adaccb2e0b35f8c30f2e4c4adc4aa59893efad975903813e930aefc01ad91cc6",
+      "status": "accessible",
+      "title": "The National Archives · Chancery Division records since 1875"
     },
     {
       "url": "https://www.nationalarchives.gov.uk/news/increase-in-fees/",
@@ -19782,12 +21524,28 @@
       "checked_utc": "2026-12-13T03:45:20+00:00"
     },
     {
+      "url": "https://www.scotcourts.gov.uk/media/gdmp4b2w/2007csih25-william-mcmenemy-vcapita-business-services-limited.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:38:24+00:00",
+      "sha256": "5b15eb389ea93b004bbf32832ddc5401b690935d05ee5b7b4e567fd666cadb5b",
+      "status": "pdf-signature-verified",
+      "title": "McMenemy v Capita Business Services Ltd [2007] CSIH 25"
+    },
+    {
       "url": "https://www.scotcourts.gov.uk/media/j0ym05jv/2005csih56-pacitti-jones-vclaire-obrien.pdf",
       "http": 200,
       "checked_utc": "2026-12-13T14:06:30+00:00",
       "sha256": "c64e03d3d2ceab797a1ae35827de6063c510b3a637ff24ba9e793c784a4a352c",
       "status": "pdf-signature-verified",
       "title": "Pacitti Jones v O’Brien [2005] CSIH 56"
+    },
+    {
+      "url": "https://www.scotcourts.gov.uk/media/p2tmwfzk/ca128_00-mclaren-murdoch-and-hamilton-limited-vthe-abercromby-motor-group-ltd.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-15T18:38:25+00:00",
+      "sha256": "e0771f8bc6ee37c3e057c54b6baba3b30afb4f59e0e815a9670ab6b67a10bd73",
+      "status": "pdf-signature-verified",
+      "title": "McLaren Murdoch & Hamilton Ltd v The Abercromby Motor Group Ltd 2003 SCLR 323"
     },
     {
       "url": "https://www.scotlawcom.gov.uk/sites/default/files/2026-02/Annual_Report_2023_-_Published_Version.pdf",
@@ -19833,6 +21591,14 @@
       "title": "Sea Shepherd UK (Appellant) v Fish & Fish Limited (Respondent) - UK Supreme Court",
       "sha256": "9297f99d6d861c94fcecec3ccd0434cd16ef6960970ed59e53db0ba81be145fb",
       "checked_utc": "2026-12-13T18:12:50+00:00"
+    },
+    {
+      "url": "https://www.taxpolicy.ird.govt.nz/-/media/project/ir/tp/publications/2013/2013-ip-gst-treatment-immigration/2013-ip-gst-treatment-immigration-is-pdf.pdf",
+      "http": 200,
+      "checked_utc": "2026-12-20T12:14:53+00:00",
+      "sha256": "52af1dc3033d40b3ac2022edb142c3f9112f44f9af4524b5d50e4d61c80289cc",
+      "status": "pdf-signature-verified",
+      "title": "New Zealand Inland Revenue · GST on immigration services · Expired draft INS0110"
     },
     {
       "url": "https://www.thegazette.co.uk/London/issue/47968/page/12353/data.pdf",

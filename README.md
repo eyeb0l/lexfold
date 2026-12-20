@@ -4,6 +4,12 @@ An independent, AI-assisted study of how people find, interpret and apply UK law
 
 The original legal baseline is **1 January 2025**. The December 2026 follow-up compares dated texts, revisits all 35 proposals and follows specific points through Supreme Court judgments up to **1 December 2026**. Later observations have separate dates. The [method](site/method.html) sets out what each collection can establish.
 
+On **20 December** we revisited [what the earlier judges actually decided](site/scope.html) and [who counts towards the right to manage](site/capacity.html). Compare three readings of a charter’s insurance clause or change the leases and dates in a five-flat building. The [checks](docs/CHECKS.md) distinguish the source evidence from what the examples prove.
+
+The **15 December** work follows up [the missing earlier judgments](site/opening.html#what-changed-when-we-found-the-reports), [joint leases and incomplete membership records](site/management.html#five-flats), [four difficult version checks](site/unpaired.html), [award corrections](site/corrections.html) and [a reference in 23 languages](site/twentyfive.html). The [revised payment exercise](site/fieldwork.html) has yet to be run with people.
+
+For a fresh reading of the earlier judgments, start with the [question pack](site/downloads/earlier-questions.zip). It keeps the later pairings and Lexfold’s answers out of the reader’s materials.
+
 ## Read or serve the publication
 
 Open **site/index.html** directly, or serve the ready-built static directory from this repository.
@@ -36,9 +42,14 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python tools/corpus.py
 .venv/bin/python tools/diagnostics.py
+.venv/bin/python tools/corpus_sensitivity.py
+.venv/bin/python tools/definitions.py
+.venv/bin/python tools/passages.py
 .venv/bin/python tools/build.py
 .venv/bin/python tests/audit.py
 ```
+
+To check the whole reconstruction against an existing publication, run `.venv/bin/python tests/rebuild.py`. See the [validation record](docs/CHECKS.md) for the separate research, proof and reader checks.
 
 Use the included data/sources.json and data/comparisons.json for offline builds. For a new observation, tools/corpus.py --fetch fetches *missing* captures from the fixed date and data/sample.txt. Work in a copy and retain the old captures and digests. Never describe a later fetch as an exact replication. tools/sources.py updates the citation-use index and fetches titles for new URLs. A successful title request is not a legal verification. tools/compare_sources.py refreshes the anchored legislative extracts. See the field directories for individual evidence acquisition, assumptions and test commands.
 

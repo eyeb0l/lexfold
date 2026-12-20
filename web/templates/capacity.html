@@ -1,0 +1,46 @@
+<figure id="which-flats" class="holdings capacity" data-arrangements="{{ examples|tojson|forceescape }}">
+  <figcaption>Which flats can the company count?</figcaption>
+  <form hidden>
+    <label class="choice">Choose a set of holdings
+      <select name="arrangement">
+        {% for name, item in examples.items() %}<option value="{{ name }}">{{ item.label }}</option>{% endfor %}
+      </select>
+    </label>
+    <p data-situation>{{ examples.leases.facts }}</p>
+    <p data-question>{{ examples.leases.question }}</p>
+    <fieldset data-members>
+      <legend>Is each person a member on the claim date?</legend>
+    </fieldset>
+    <fieldset data-coverage>
+      <legend>If admitted, does membership extend to this interest?</legend>
+      <p>Start with “Yes” for a single membership covering every holding. Vary an answer to test a narrower reading. “Yes” here cannot supply a missing member.</p>
+    </fieldset>
+    <button type="reset">Reset this arrangement</button>
+  </form>
+  <noscript><p>{{ examples.leases.facts }} A’s membership is uncertain. If A joined, assume it covers both flats. Everyone else has joined.</p></noscript>
+  <p data-building>4 of 5 flats have a qualifying tenant. At least 4 are needed for the numerical building test.</p>
+  <div class="counted-flats">
+    {% for row in examples.leases.sheet.rows %}
+    {% set credited = examples.leases.initial.credit[loop.index0] %}
+    <div{% if credited is none %} class="uncertain"{% elif credited %} class="credited"{% endif %}>
+      <span>Flat {{ row.flat }}</span>
+      <strong>{{ (row.people|join(" and ")) or "No qualifying tenant" }}</strong>
+      <small>{{ "Unclear" if credited is none else "Counts" if credited else "Does not count" }}</small>
+    </div>
+    {% endfor %}
+  </div>
+  <div role="status" aria-atomic="true">
+    <strong data-count>2 or 4 flats can count.</strong>
+    <div data-threshold>Section 79(5) requires 3. The answer depends on A’s membership.</div>
+    <div data-alternative hidden></div>
+  </div>
+  <details data-follow hidden>
+    <summary>Which findings would settle the count?</summary>
+    <p>Each line gives one way to settle it, whatever the other missing records show.</p>
+    <p><b>Enough</b> if every answer on one line is yes.</p>
+    <ul data-pass></ul>
+    <p><b>Too few</b> if every answer on one line is no.</p>
+    <ul data-fail></ul>
+  </details>
+  <p>Each flat needs all its qualifying holders. The result addresses numbers alone. Check title, authority, dates and notices separately.</p>
+</figure>

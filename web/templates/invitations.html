@@ -1,0 +1,50 @@
+<figure id="invitation-dates" class="holdings capacity" data-records="{{ dates.results|tojson|forceescape }}">
+  <figcaption>Would C still need an invitation?</figcaption>
+  <p>Use the original five flats. A counts for both leases. B has joined. C shares flat 3 with B. D has not joined. Give the claim notice on <b>15 September 2026</b>.</p>
+  <form hidden>
+    <fieldset class="histories">
+      <legend>What does C’s record show?</legend>
+      <div>
+        {% for name, label in dates.histories.items() %}
+        <label><input type="radio" name="history" value="{{ name }}"{% if name=='pending' %} checked{% endif %}>{{ label }}</label>
+        {% endfor %}
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>When did they receive invitations?</legend>
+      {% for field, label, options, initial in [('c','Invitation given to C',dates.invitations,'none'),('d','Invitation given to D',dates.d_choices,'first')] %}
+      <label>{{ label }}
+        <select name="{{ field }}">
+          {% for name, text in options.items() %}<option value="{{ name }}"{% if name==initial %} selected{% endif %}>{{ text }}</option>{% endfor %}
+        </select>
+      </label>
+      {% endfor %}
+    </fieldset>
+    <button type="reset">Reset these dates</button>
+  </form>
+  <noscript><p>C has agreed by 31 August but entry is still pending. D alone needs an invitation and gets one on 1 September.</p></noscript>
+  <div role="status" aria-atomic="true">
+    <strong data-membership>2 of 5 flats count. One more needed.</strong>
+    <div data-at-start>At the invitation stage, invite D.</div>
+    <div data-at-claim>At the claim, check D. The last required invitation was given 14 days before the claim.</div>
+  </div>
+  <p>These are effective dates, with title unchanged. On the assumption recorded in <i>Avon</i> at paragraph 39, agreement by the claim date can change whose invitation matters. The result says nothing about relief.</p>
+</figure>
+
+<figure id="default-dates" class="holdings capacity" data-defaults="{{ dates.applications|tojson|forceescape }}">
+  <figcaption>How long since the demand?</figcaption>
+  <p>Start a separate example. Assume a default. Unless stated otherwise an interested person gave a written demand to put it right on <b>16 September 2026</b>.</p>
+  <form hidden>
+    <label class="choice">Proposed application under section 107
+      <select name="application">
+        {% for name, text in dates.checks.items() %}<option value="{{ name }}"{% if name=='fourteen' %} selected{% endif %}>{{ text }}</option>{% endfor %}
+      </select>
+    </label>
+  </form>
+  <noscript><p>On 30 September the default is still outstanding.</p></noscript>
+  <div role="status" aria-atomic="true">
+    <strong>14 days since the demand.</strong>
+    <div>Too early. More than 14 days must pass without correction.</div>
+  </div>
+  <p>Assume the dates and the applicant’s interest as given. An order is discretionary.</p>
+</figure>

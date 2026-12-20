@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "complete": 646,
+    "pass_if": 3231,
+    "fail_if": 7320,
+    "records": 11181,
+    "with_gaps": 79,
+    "dependent": 2407,
+    "consistent_completions": 94836,
+    "original": 81
+  },
+  "claims": [
+    "Lexfold.Capacity.completion",
+    "Lexfold.Capacity.increasing",
+    "Lexfold.Capacity.extremes",
+    "Lexfold.Capacity.one_answer",
+    "Lexfold.Capacity.one_step",
+    "Lexfold.Capacity.crossing",
+    "Lexfold.Capacity.gap",
+    "Lexfold.Capacity.no_holes",
+    "Lexfold.Capacity.sufficient",
+    "Lexfold.Capacity.blocking",
+    "Lexfold.Capacity.two_groups"
+  ],
+  "checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda_bin",
+    "con-leche",
+    "con-ron"
+  ],
+  "lean": "4.36.0",
+  "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "trace_sha256": "f93a2f6d5075aade3bb484ab31408b3ff1af57e339bab08e8822a98685661a53",
+  "inputs": {
+    "Capacity.lean": "d934f6f9853b30718194354222c3a7574d696e789d970d9d47a4c263bcf07a74",
+    "Statements.lean": "4f6d4e3f5306099f2395abb13370a63344f70e8bbde4056842215a6e1c80a703",
+    "Trace.lean": "bba567e1afec3a78b782789a4231b671acd00cd329c3050501e5793787ee6908",
+    "descriptions.json": "c45d29583fb71a019431eb8018ea2539bad9df717bf5cbf438505aa5add3d71c",
+    "examples.json": "cc505cf8cb5d556720d316d959acdf51e654e9b240ce38b2a3a2c72472f146c6",
+    "ledger.py": "5638b5d751e7cfa3893b1a9ab99399973a81fb893e44e054c0dc57b72ab290b1",
+    "trials.py": "ff5c2c22e06b90025c0f2a884357513210367f8b644567e68989530ae05106f3",
+    "verify.py": "576f5ff43f384abd4086a427aaf2c6d0d7376acf89208fb8d097be87b819efda",
+    "../holdings/counts.py": "401ff54234546dda151faee0da1ea9435cc29cd6f6e942553672e179cf0541b5",
+    "../holdings/law.json": "1fdf1ef6ef446dd6a98fe5ef53b80a461689d6bb1980973f03f7ec759b837f19",
+    "../independent/eligibility.py": "4675d3602dd508f587cd05345687591c93bb83831cf04378e8690cbd224034fe",
+    "../../../formal/verify.py": "30b5df6af3cdd37658d880d1e6848c47dae9daca60d2c72ae771849ae80d4a92"
+  }
+}

@@ -30,7 +30,7 @@ from library import (
 )
 from markdown_it import MarkdownIt
 
-MODIFIED = "2026-12-13T00:00:00Z"
+MODIFIED = "2026-12-20T00:00:00Z"
 MIME = b"application/epub+zip"
 EPUB = "http://www.idpf.org/2007/ops"
 XHTML = "http://www.w3.org/1999/xhtml"
@@ -81,8 +81,10 @@ code, pre { white-space: pre-wrap; word-wrap: break-word; overflow-wrap: anywher
 table { border-collapse: collapse; width: 100%; text-align: left; margin: 1.3em 0; }
 caption { text-align: left; font-style: italic; margin-bottom: .45em; }
 thead { border-bottom: .13em solid; }
+/* In WebKit automatic hyphenation can push a cell past the page edge
+   with enlarged text. Allow long words to wrap at the available width. */
 th, td { text-align: left; vertical-align: top; padding: .42em .24em; border-bottom: .05em solid;
-         word-wrap: break-word; overflow-wrap: anywhere; hyphens: auto; }
+         word-wrap: break-word; overflow-wrap: anywhere; hyphens: manual; }
 th[scope="rowgroup"] { border-top: .13em solid; }
 tr { page-break-inside: avoid; }
 """
@@ -132,7 +134,7 @@ class Page:
         return XML + b"<!DOCTYPE html>\n" + ET.tostring(root, encoding="utf-8")
 
 
-def format_table(table, caption):
+def format_table(table, caption, number):
     headers = table.find("thead/tr")
     rows = table.find("tbody")
     if headers is None or not len(headers) or rows is None or any(len(row) != len(headers) for row in rows):
@@ -146,17 +148,24 @@ def format_table(table, caption):
         table.remove(rows)
         fields = list(headers)
         headers.clear()
-        node(headers, "th", "Field")
-        node(headers, "th", "Value")
-        for record in rows:
+        key = f"table-{number}"
+        node(headers, "th", "Field", id=key + "-field")
+        node(headers, "th", "Value", id=key + "-value")
+        for index, record in enumerate(rows, 1):
             body = node(table, "tbody")
-            first = node(node(body, "tr"), "th", label(fields[0]) + " · ", scope="rowgroup", colspan="2")
+            group = f"{key}-record-{index}"
+            first = node(node(body, "tr"), "th", label(fields[0]) + " · ",
+                         id=group, scope="rowgroup", colspan="2")
             first.text += record[0].text or ""
             first.extend(record[0])
             for i, (field, value) in enumerate(zip(fields[1:], record[1:], strict=True), 1):
                 row = node(body, "tr")
                 heading = deepcopy(field)
-                heading.set("scope", "row")
+                # The same field recurs once per record. Tie each value to
+                # its own observation even in readers that ignore rowgroup.
+                heading_id = f"{group}-field-{i}"
+                heading.attrib.update(scope="row", id=heading_id, headers=f"{group} {key}-field")
+                value.set("headers", f"{group} {heading_id} {key}-value")
                 if label(field) == "Rate":
                     heading.text = "Rate · " + label(fields[i - 1])
                 row.append(heading)
@@ -179,7 +188,7 @@ def format_page(page):
                 item.set("id", slug(topic))
         elif item.tag == "table":
             table_number += 1
-            format_table(item, f"{topic} · Table {table_number}")
+            format_table(item, f"{topic} · Table {table_number}", table_number)
         elif item.tag in ("em", "strong", "td") and label(item).strip("“”") in WELSH:
             item.attrib.update({"xml:lang": "cy", "lang": "cy"})
 
@@ -429,7 +438,7 @@ def contents(pages):
 # These full articles are in the book. Their interactive figures live on
 # the site. Only exact locators get a companion note, so a mistyped heading
 # elsewhere in the same chapter still fails the link check.
-SITE_FIGURES = {"followup.html#possible-returns", "notices.html#compare-five"}
+SITE_FIGURES = {"followup.html#possible-returns", "notices.html#compare-five", "management.html#five-flats"}
 
 
 def resolve_links(page, keys):

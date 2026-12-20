@@ -9,6 +9,7 @@
 </div>
 <div class="explainer">
   <p>Matching words may operate differently if another provision has changed. Different words can leave a proposal intact. For each draft we distinguish the place it would amend from other references in its supporting material. <a href="changes.html">Read the findings and method</a>.</p>
+  <p>The four unresolved pairs still fail the version check. <a href="unpaired.html">Read what we found by following the commencement and saving provisions</a>.</p>
   <p class="small">The extracts show runs of changed text. Deletions are struck through and additions are underlined. Follow both dated links to see the provision in context. <a href="downloads/changes.json">Download all comparisons</a>.</p>
 </div>
 <section id="evidence">
@@ -20,6 +21,20 @@
       <summary><span class="summary-title">{{ r.title }}<small>{{ r.provision }}{% if r.amendment_site %} · Proposed amendment here{% endif %}</small></span><span class="state {{ r.status }}">{{ statuses[r.status] }}</span></summary>
       <div class="record-body">
         <p>{{ r.reason }}{% if r.note %} <a href="{{ r.note }}.html">Read “{{ chapters[r.note].title }}”</a>{% endif %}</p>
+        {% if r.id == deposit.comparison %}
+        <section>
+          <h3>The change was earlier</h3>
+          <p>Compare <a href="{{ deposit.sources.before }}">31 March 2023</a> with <a href="{{ deposit.sources.after }}">{{ deposit.start|date }}</a>. The period for meeting the scheme requirements rose from {{ deposit.periods.initial.former_days }} to {{ deposit.periods.initial.days }} days. For giving information it rose from {{ deposit.periods.information.former_days }} to {{ deposit.periods.information.days }} days. Both start with receipt.</p>
+          <p><a href="changes.html#when-the-dates-both-come-too-late">Check the amendment and commencement</a> or <a href="{{ deposit.proposal }}.html#deposit-dates">return to the example</a>.</p>
+        </section>
+        {% endif %}
+        {% if r.follow_up %}
+        <section>
+          <h3>Follow-up on 15 December 2026</h3>
+          <p>{{ r.follow_up.conclusion }}</p>
+          <p>{{ r.follow_up.limit }} <a href="unpaired.html#{{ r.follow_up.link }}">Check the reasoning and sources</a>.</p>
+        </section>
+        {% endif %}
         <div class="subnav">
           <a href="{{ r.before_url }}">1 January 2025 {{ icon('leave',15) }}</a>
           <a href="{{ r.after_url }}">1 December 2026 {{ icon('leave',15) }}</a>

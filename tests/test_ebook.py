@@ -200,6 +200,24 @@ class ReadingEdition(unittest.TestCase):
                             for field, row in zip(fields[1:], rows[1:], strict=True):
                                 self.assertTrue(text(row[0]).startswith(field))
 
+    def test_reflow_associates_each_value_with_its_own_record_and_field(self):
+        checked = 0
+        for key, page in self.pages.items():
+            for table in page.findall(".//{*}table"):
+                headings = {el.get("id"): el for el in table.findall(".//{*}th[@id]")}
+                cols = table.find("{*}thead/{*}tr")
+                for body in table.findall("{*}tbody"):
+                    group = body[0][0]
+                    if group.get("scope") != "rowgroup":
+                        continue
+                    with self.subTest(page=key, record=text(group)):
+                        for field, value in body[1:]:
+                            self.assertEqual([headings[h] for h in field.get("headers").split()], [group, cols[0]])
+                            self.assertEqual([headings[h] for h in value.get("headers").split()],
+                                             [group, field, cols[1]])
+                            checked += 1
+        self.assertGreater(checked, 0)
+
     def test_film_exercise_is_playable_on_paper(self):
         page = self.pages["conversion"]
         rows = [[text(c) for c in row] for row in page.findall(".//{*}tbody/{*}tr")]

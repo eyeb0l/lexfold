@@ -13,7 +13,9 @@ import zipfile
 from markdown_it import MarkdownIt
 
 import ebook
+import earlier_reader
 from field_sheets import print_kit
+import field_revision
 from propositions import TOPICS, proof_kit
 from library import DOWNLOAD, ROOT, RESEARCH, area_id, FIELDS, DRAFT_FIELDS, ROUTES, DECISIONS, read, reassessments, draft_reviews, draft_baselines
 
@@ -23,7 +25,15 @@ CREDITS = ROOT / "docs/CREDITS.md"
 ARCHIVES = ("research-materials.zip", "official-captures.zip", "companion-captures.zip")
 COMPANIONS = {"blocks", "display", "safeguards", "football", "company"}
 EVIDENCE = {
+    "payment-tests.json":"fieldwork/v3/results.json",
     "earlier-reasons.json":"judgments/whole/earlier/results.json",
+    "corrections.json":"reassessment/work/releases/results.json",
+    "earlier-review.json":"judgments/whole/earlier/review/results.json",
+    "earlier-checks.json":"judgments/whole/earlier/checks/results.json",
+    "pdf-retries.json":"verification/pinpoints/retries.json",
+    "holdings.json":"judgments/management/holdings/law.json",
+    "capacity.json":"judgments/management/capacity/record.json",
+    "tribunal-search.json.gz":"judgments/management/capacity/attachments.json.gz",
     "notices.json":"changes/notices/register/results.json",
     "amending-directions.tsv":"annual/company/ranges/directions.tsv",
     "amending-words.json.gz":"annual/company/ranges/register.json.gz",
@@ -45,6 +55,7 @@ EVIDENCE = {
     "assent-changes.json":"judgments/assent/second/results.json",
     "follow-notes.json":"judgments/whole/follow/notes.json",
     "follow-pages.json":"judgments/whole/follow/places.json",
+    "language-reports.json":"judgments/whole/follow/reports/results.json",
     "follow-others.json":"judgments/whole/follow/whose/results.json",
     "follow-sources.json":"judgments/whole/follow/witnesses.json",
     "possible-returns.json":"longitudinal/distribution/results.json",
@@ -162,6 +173,8 @@ EVIDENCE = {
     "convictions.json":"models/convictions/results.json",
     "place.json":"models/place/results.json",
     "changes.json":"changes/results.json",
+    "versions.json":"changes/versions/results.json",
+    "deposit-dates.json":"changes/versions/deposits/results.json",
     "territories.json":"territories/results.json",
     "formal.json":"formal/results.json",
     "boundaries.json":"validation/rules/results.json",
@@ -180,7 +193,10 @@ GROUPS = {
         ("adversarial-review.md","Objections and decisions","A separate AI critique of each proposal and draft."),
     ],
     "Plan a reader study": [
-        ("TX-01-masters.zip","Payments on account · organiser’s print masters","Includes staff answers. Read the protocol and issue the assigned reader sheets separately. No participants have been tested."),
+        (field_revision.REVIEW_PACK,"Payments on account · independent review","Start here for a fresh reading. Sixteen files, source locations and a blank return. No answers, card or digest."),
+        (field_revision.STUDY_PACK,"Payments on account · version 3 print masters","Organisers only. Includes answers, staff records and a local agreement template. No participants or live draw."),
+        ("payment-tests.json","Which payment rules pass?","All 512 eligibility tables tested against both versions. Includes the answers and the material conflicts."),
+        ("TX-01-masters.zip","Earlier version 2 print masters","Retained for comparison. Includes answers to the original twelve files."),
     ],
     "A claim for tax relief": [
         ("film-documents.json","The film certificate window","Dated provisions, correction and commencement checks, the Treasury letter and the two instruments."),
@@ -240,7 +256,13 @@ GROUPS = {
         ("service.json","Service abroad","The move from one rule to another and the dates in a charging order example."),
     ],
     "Reading a judgment": [
-        ("earlier-reasons.json","What the earlier court decided","47 questions, first readings and the later Court’s account. Sixteen earlier texts remain unverified."),
+        ("earlier-reasons.json","What the earlier court decided","47 questions, first readings and the later Court’s account. Sixteen earlier texts were missing on the first pass."),
+        ("holdings.json","Which flats count?","Joint leases, repeated names and the two notice periods, with dated provisions and tribunal decisions."),
+        ("capacity.json","Can A join twice?","Fifteen arrangements, two timing tests, dated law, 58 documents and five provisional tribunal readings."),
+        ("tribunal-search.json.gz","Finding the tribunal decisions","Two GOV.UK searches, attachment receipts and both sets of PDF page locations. Dates fourteen days apart and possible matches with a missing year are separate."),
+        (earlier_reader.PACK,"Read the earlier judgments","For a fresh reader. All 47 questions, a separate source list, blank return and local checker. Contains no answers or later pairings."),
+        ("earlier-review.json","What the earlier reports add","Two insurance questions, nine recovered sets of reasons, one reported order and six open searches."),
+        ("earlier-checks.json","Does a second reason count?","Two fresh AI readings, seven open searches, three transcription checks and comparisons of passages quoted by later courts."),
         ("report-index.json","Which report identifies the judgment?","The paired citations in 130 judgments, rival readings of each reference and the sixteen largest consistent indexes."),
         ("report-entries.tsv","Neutral citations and law reports","Each recognised court reference with its paragraph, first page in the PDF and the report if the two appear together."),
         ("report-readings.json","Two courts or two ways to cite the same case?","Individual assessments of the eight conflicts, further readings and sources for checking them."),
@@ -253,6 +275,7 @@ GROUPS = {
         ("assent-changes.json","Where the readings differ","Four differences in Lady Rose’s reasons. Compare the relevant paragraphs and explanations."),
         ("follow-notes.json","Further up the chain","Eight checks against related paragraphs, other decisions, guidance or parliamentary evidence."),
         ("follow-pages.json","Pages to try instead","Twenty-five proposed passages in eleven judgments, including two more directions questioned on the second reading."),
+        ("language-reports.json","Which paragraph 25?","References and links across 23 languages, with the page locations and source receipts."),
         ("follow-others.json","Whose paragraph?","The earlier speaker, the source and destination and an account of each of 25 directions set aside."),
         ("follow-sources.json","Nine supporting documents","The addresses, dates and file fingerprints of the additional documents checked directly."),
         ("follow.tsv","Where a direction leads","All 1,378 phrases, with both readings where available and links to the Court editions."),
@@ -322,6 +345,9 @@ GROUPS = {
         ("formal.json","Tax and repair rules","Statements, example inputs, results and changes that break the proofs."),
         ("boundaries.json","Independent boundary checks","Competing readings of the tax rules and calendar examples."),
         ("changes.json","Two dates, one provision","Every location, result and changed passage including inconclusive comparisons."),
+        ("corrections.json","Which £5 million?","Original fields, correction instructions and data receipts for 16 procurement notices."),
+        ("versions.json","Four unpaired provisions","Why the words and the law diverged, with the dated evidence, limits and examples for each comparison."),
+        ("deposit-dates.json","The two deposit deadlines","Northern Ireland’s earlier periods, the day they changed and an example counting from receipt."),
         ("clocks.json","Working days","The calendar tests, comparisons at the service cut-off and the evidence checked."),
         ("clock-dates.csv","638 trigger dates","Compare days of posting, sending and receiving under the two rules."),
         ("foi-panel.csv","Requests by body and quarter","The counts and bounds behind the twelve-quarter study, ready for a spreadsheet."),
@@ -365,6 +391,7 @@ GROUPS = {
         ("sources.json","Citation register","Titles, publishers, web addresses and the pages that use them."),
         ("source-access.json","Source checks","Retrieval dates, identities, digests where recorded and access limits."),
         ("source-readings.json","Follow-up readings","What we could establish after a failed request or a mismatch, with the supporting passages and earlier readings."),
+        ("pdf-retries.json","PDF page checks still open","52 page references in 38 files. Includes failed requests and a separate reading of Commons Bill 205."),
     ],
     "Reproduce the publication": [
         ("research-materials.zip","1. Code and research","Studies, reviews, evidence, templates, tests and instructions. To rebuild the whole publication, extract all three numbered archives into the same directory."),
@@ -471,7 +498,10 @@ def data_files(dossiers,drafts,areas,reviews,stages,tables):
                 raise ValueError("Conflicting proof downloads " + name)
             (DOWNLOAD/name).write_bytes(body)
     write_archive(DOWNLOAD/"Lean-studies.zip",guide.items())
+    write_archive(DOWNLOAD/earlier_reader.PACK,earlier_reader.kit().items())
     write_archive(DOWNLOAD/"TX-01-masters.zip",print_kit().items())
+    for name, files in field_revision.kits().items():
+        write_archive(DOWNLOAD/name, files.items())
     for name,source in EVIDENCE.items():
         shutil.copyfile(RESEARCH/source,DOWNLOAD/name)
     shutil.copyfile(ROOT/"docs/source-access.json",DOWNLOAD/"source-access.json")

@@ -124,6 +124,213 @@
     ]
   },
   {
+    "file": "Holdings.lean",
+    "article": "management",
+    "question": "Can two members represent four flats?",
+    "example": "Two people each hold two flats. Elsewhere, four names appear without their joint holders. Counting names alone can understate or overstate support.",
+    "limit": "The English examples supply the qualifying holders and their membership in each capacity. The proof cannot determine who joined, who was served or what follows from a default.",
+    "anchor": "holdings",
+    "topic": "Dates and eligibility",
+    "folder": "judgments/management/holdings",
+    "claims": [
+      {
+        "name": "Lexfold.Holdings.one_flat",
+        "formal": "theorem one_flat (r : Flat) : represented r + partialOnly r + additional r = (names r).length",
+        "line": 179,
+        "anchor": "lexfold-holdings-one-flat",
+        "statement": "On one flat, a name starts either a complete membership or an incomplete group. Each further name belongs to the same holding."
+      },
+      {
+        "name": "Lexfold.Holdings.bounded",
+        "formal": "theorem bounded (b : Block) : tally represented b ≤ tally present b ∧ tally present b ≤ b.length",
+        "line": 192,
+        "anchor": "lexfold-holdings-bounded",
+        "statement": "Complete holdings cannot outnumber qualifying flats, which cannot outnumber all flats."
+      },
+      {
+        "name": "Lexfold.Holdings.accounted",
+        "formal": "theorem accounted (b : Block) : tally represented b + tally partialOnly b + tally additional b = (entries b).length",
+        "line": 203,
+        "anchor": "lexfold-holdings-accounted",
+        "statement": "Across the building, each membership entry contributes once to the complete groups, the starts of incomplete groups or the additional names."
+      },
+      {
+        "name": "Lexfold.Holdings.repeated",
+        "formal": "theorem repeated (xs : List Nat) : people xs + repeats xs = xs.length",
+        "line": 213,
+        "anchor": "lexfold-holdings-repeated",
+        "statement": "Counting each person once and then adding every repeat recovers the number of entries."
+      },
+      {
+        "name": "Lexfold.Holdings.balance",
+        "formal": "theorem balance (b : Block) : tally represented b + tally additional b + tally partialOnly b = people (entries b) + repeats (entries b)",
+        "line": 221,
+        "anchor": "lexfold-holdings-balance",
+        "statement": "Start with the number of different people. Add repeat appearances, then subtract extra names on the same flat and one for each incomplete group."
+      },
+      {
+        "name": "Lexfold.Holdings.headcount_high",
+        "formal": "theorem headcount_high (b : Block) : tally represented b < people (entries b) ↔ repeats (entries b) < tally additional b + tally partialOnly b",
+        "line": 228,
+        "anchor": "lexfold-holdings-headcount-high",
+        "statement": "Counting people overstates support exactly when extra names and incomplete groups together outnumber repeat appearances."
+      },
+      {
+        "name": "Lexfold.Holdings.headcount_low",
+        "formal": "theorem headcount_low (b : Block) : people (entries b) < tally represented b ↔ tally additional b + tally partialOnly b < repeats (entries b)",
+        "line": 234,
+        "anchor": "lexfold-holdings-headcount-low",
+        "statement": "Counting people understates support exactly when repeat appearances outnumber extra names and incomplete groups together."
+      },
+      {
+        "name": "Lexfold.Holdings.required",
+        "formal": "theorem required (b : Block) (building : premises b.length (tally present b)) : supported b ↔ threshold b ≤ tally represented b",
+        "line": 242,
+        "anchor": "lexfold-holdings-required",
+        "statement": "Once the building meets the numerical conditions, the complete holdings must reach two or half of all flats rounded up, whichever is larger."
+      },
+      {
+        "name": "Lexfold.Holdings.enough_agrees",
+        "formal": "theorem enough_agrees (b : Block) (building : premises b.length (tally present b)) : supported b ↔ enough b.length (tally represented b)",
+        "line": 247,
+        "anchor": "lexfold-holdings-enough-agrees",
+        "statement": "With those building conditions, the counts in sections 79 and 81 agree for joint and repeated holdings under this interpretation."
+      },
+      {
+        "name": "Lexfold.Holdings.wrong_headcount",
+        "formal": "theorem wrong_headcount (b : Block) (building : premises b.length (tally present b)) : (supported b ↔ threshold b ≤ people (entries b)) ↔ (threshold b ≤ min (tally represented b) (people (entries b)) ∨ max (tally represented b) (people (entries b)) < threshold b)",
+        "line": 253,
+        "anchor": "lexfold-holdings-wrong-headcount",
+        "statement": "The count of people gives the same answer about the threshold exactly when both counts reach it or both fall short."
+      },
+      {
+        "name": "Lexfold.Holdings.partial_credit",
+        "formal": "theorem partial_credit (b : Block) (building : premises b.length (tally present b)) : (threshold b ≤ tally represented b + tally partialOnly b ∧ ¬ supported b) ↔ (tally represented b < threshold b ∧ threshold b - tally represented b ≤ tally partialOnly b)",
+        "line": 260,
+        "anchor": "lexfold-holdings-partial-credit",
+        "statement": "Counting partly represented flats changes a failure into a pass exactly when they cover a positive shortfall."
+      }
+    ],
+    "bytes": 10008,
+    "sha256": "e48f1447170273c612657f35da122af69dd882bf5c38e28810bfd986f6dd658b",
+    "profile": "judgments/management/holdings/verify.py",
+    "sources": [
+      "judgments/management/model/Membership.lean",
+      "judgments/management/holdings/Holdings.lean"
+    ],
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ]
+  },
+  {
+    "file": "Capacity.lean",
+    "article": "capacity",
+    "question": "Why can the count jump from two to four?",
+    "example": "One missing answer affects both of A’s flats. A second uncertainty confined to one lease can bring three back into play. Test which combinations of findings settle the threshold.",
+    "limit": "Each flat needs all the facts on its list. Shared questions have one answer. Separate unknowns can vary freely. The proof cannot tell us which questions the law or the evidence links.",
+    "anchor": "capacity",
+    "topic": "Dates and eligibility",
+    "folder": "judgments/management/capacity",
+    "claims": [
+      {
+        "name": "Lexfold.Capacity.completion",
+        "formal": "theorem completion (base : Answers) (holes : List Nat) (v : Bool) : Fits base holes (fill base holes v)",
+        "line": 39,
+        "anchor": "lexfold-capacity-completion",
+        "statement": "Setting every missing answer alike leaves each known answer undisturbed."
+      },
+      {
+        "name": "Lexfold.Capacity.increasing",
+        "formal": "theorem increasing (b : Block) (x y : Answers) (more : ∀ i, x i = true → y i = true) : score b x ≤ score b y",
+        "line": 44,
+        "anchor": "lexfold-capacity-increasing",
+        "statement": "Turning unfavourable answers into favourable ones cannot reduce the number of represented flats."
+      },
+      {
+        "name": "Lexfold.Capacity.extremes",
+        "formal": "theorem extremes (b : Block) (base : Answers) (holes : List Nat) (n : Nat) (h : Possible b base holes n) : score b (fill base holes false) ≤ n ∧ n ≤ score b (fill base holes true)",
+        "line": 60,
+        "anchor": "lexfold-capacity-extremes",
+        "statement": "Every possible total lies between the totals obtained by resolving all gaps against or in favour of credit."
+      },
+      {
+        "name": "Lexfold.Capacity.one_answer",
+        "formal": "theorem one_answer (b : Block) (base : Answers) (i n : Nat) : Possible b base [i] n ↔ n = score b (fill base [i] false) ∨ n = score b (fill base [i] true)",
+        "line": 76,
+        "anchor": "lexfold-capacity-one-answer",
+        "statement": "If only one answer is missing, those extremes are the only possible totals. They can coincide."
+      },
+      {
+        "name": "Lexfold.Capacity.one_step",
+        "formal": "theorem one_step (b : Block) (x y : Answers) (i : Nat) (h : Apart x y i) : score b y ≤ score b x + reach b i",
+        "line": 92,
+        "anchor": "lexfold-capacity-one-step",
+        "statement": "Changing one answer can add no more flats than the number that rely on it."
+      },
+      {
+        "name": "Lexfold.Capacity.crossing",
+        "formal": "theorem crossing (b : Block) (base : Answers) (holes : List Nat) (t : Nat) (lo : score b (fill base holes false) < t) (hi : t ≤ score b (fill base holes true)) : ∃ i ∈ holes, ∃ x y, Fits base holes x ∧ Fits base holes y ∧ Apart x y i ∧ score b x < t ∧ t ≤ score b y",
+        "line": 116,
+        "anchor": "lexfold-capacity-crossing",
+        "statement": "If the threshold can go either way, two completions exist which differ on a single missing answer and give opposite results."
+      },
+      {
+        "name": "Lexfold.Capacity.gap",
+        "formal": "theorem gap (b : Block) (base : Answers) (holes : List Nat) (l u : Nat) (low : Possible b base holes l) (high : Possible b base holes u) (lt : l < u) (adjacent : ∀ n, l < n → n < u → ¬ Possible b base holes n) : ∃ i ∈ holes, u ≤ l + reach b i",
+        "line": 147,
+        "anchor": "lexfold-capacity-gap",
+        "statement": "Two consecutive attainable totals differ by at most the number of flats relying on some single missing answer."
+      },
+      {
+        "name": "Lexfold.Capacity.no_holes",
+        "formal": "theorem no_holes (b : Block) (base : Answers) (holes : List Nat) (n : Nat) (locality : ∀ i ∈ holes, reach b i ≤ 1) : Possible b base holes n ↔ score b (fill base holes false) ≤ n ∧ n ≤ score b (fill base holes true)",
+        "line": 162,
+        "anchor": "lexfold-capacity-no-holes",
+        "statement": "If each missing answer affects at most one flat, every whole number between the extremes is attainable."
+      },
+      {
+        "name": "Lexfold.Capacity.sufficient",
+        "formal": "theorem sufficient (b : Block) (a : Answers) (us s : List Nat) (t : Nat) : (∀ x, Fits a us x → Agree us s true x → t ≤ score b x) ↔ t ≤ score b (trial a us s true)",
+        "line": 177,
+        "anchor": "lexfold-capacity-sufficient",
+        "statement": "To see if confirmed answers guarantee a pass, check the total with every other missing answer against credit."
+      },
+      {
+        "name": "Lexfold.Capacity.blocking",
+        "formal": "theorem blocking (b : Block) (a : Answers) (us s : List Nat) (t : Nat) : (∀ x, Fits a us x → Agree us s false x → score b x < t) ↔ score b (trial a us s false) < t",
+        "line": 194,
+        "anchor": "lexfold-capacity-blocking",
+        "statement": "To see if negative answers rule out a pass, check the total with every other missing answer in favour of credit."
+      },
+      {
+        "name": "Lexfold.Capacity.two_groups",
+        "formal": "theorem two_groups (a b empty : Nat) (more : 2 < a + b) : ((a + b = 2 ∧ a = 2) ∨ (a + b ≠ 2 ∧ a + b + empty ≤ 2 * a)) ↔ b + empty ≤ a",
+        "line": 212,
+        "anchor": "lexfold-capacity-two-groups",
+        "statement": "Suppose two groups hold more than two qualifying flats and only one group joins. Counting by flat gives a pass exactly when its flats cover the other group’s flats and all flats without a qualifying tenant combined."
+      }
+    ],
+    "bytes": 8740,
+    "sha256": "d934f6f9853b30718194354222c3a7574d696e789d970d9d47a4c263bcf07a74",
+    "profile": "judgments/management/capacity/verify.py",
+    "sources": [
+      "judgments/management/capacity/Capacity.lean"
+    ],
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda_bin",
+      "con-leche",
+      "con-ron"
+    ]
+  },
+  {
     "file": "Review.lean",
     "article": "boundaries",
     "question": "Can three examples distinguish eight readings?",

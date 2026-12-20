@@ -1,0 +1,220 @@
+{
+  "leases": {
+    "label": "A has two separate leases",
+    "facts": "A holds flats 1 and 2 under separate leases. B and C hold flat 3 together. D holds flat 4. Flat 5 has no qualifying tenant.",
+    "question": "A’s entry is missing from the file. Start with one answer for both leases. Then ask what the evidence establishes for each.",
+    "flats": 5,
+    "deeds": {
+      "L1": {"flats": [1], "holders": ["A"]},
+      "L2": {"flats": [2], "holders": ["A"]},
+      "L3": {"flats": [3], "holders": ["B", "C"]},
+      "L4": {"flats": [4], "holders": ["D"]}
+    },
+    "members": {"A": null, "B": true, "C": true, "D": true},
+    "coverage": {"A/L1": true, "A/L2": true}
+  },
+  "demise": {
+    "label": "A has one lease of two flats",
+    "facts": "Change just the instrument. One lease now covers flats 1 and 2. B and C hold flat 3 together. D holds flat 4. Flat 5 has no qualifying tenant.",
+    "question": "The two flats share both the lease and the question about A. Which totals are possible?",
+    "flats": 5,
+    "deeds": {
+      "L1": {"flats": [1, 2], "holders": ["A"]},
+      "L2": {"flats": [3], "holders": ["B", "C"]},
+      "L3": {"flats": [4], "holders": ["D"]}
+    },
+    "members": {"A": null, "B": true, "C": true, "D": true},
+    "coverage": {}
+  },
+  "jointdemise": {
+    "label": "One joint lease, two flats",
+    "facts": "A and B hold flats 1 and 2 together under one lease. C holds flat 3, D holds flat 4 and flat 5 has no qualifying tenant. A, B and C have joined.",
+    "question": "The joint papers identify both people but describe only flat 1. Assume A is covered for both. Test a doubt about B for flat 2. The separate answers explore a disputed reading of the papers.",
+    "flats": 5,
+    "deeds": {
+      "L1": {"flats": [1, 2], "holders": ["A", "B"]},
+      "L2": {"flats": [3], "holders": ["C"]},
+      "L3": {"flats": [4], "holders": ["D"]}
+    },
+    "members": {"A": true, "B": true, "C": true, "D": false},
+    "coverage": {"B/L1/1": true, "B/L1/2": null}
+  },
+  "short": {
+    "label": "Short letting of flat 3",
+    "facts": "A has one long lease of flats 1–3 and lets flat 3 to B on a short tenancy. D holds flat 4. Flat 5 has no qualifying tenant.",
+    "question": "A is both a qualifying tenant and a landlord. B has no qualifying flat. A landlord’s claim notice is a separate task.",
+    "flats": 5,
+    "deeds": {
+      "L1": {"flats": [1, 2, 3], "holders": ["A"]},
+      "L2": {"flats": [3], "holders": ["B"], "out_of": "L1", "short": true},
+      "L3": {"flats": [4], "holders": ["D"]}
+    },
+    "members": {"A": true, "D": false},
+    "coverage": {}
+  },
+  "long": {
+    "label": "B’s 25-year underlease",
+    "facts": "A still holds flats 1–3 on one long lease. B now holds flat 3 under a qualifying 25-year lease from A. D holds flat 4. Flat 5 has no qualifying tenant.",
+    "question": "B replaces A for flat 3. A is still a landlord. Try changing B’s membership and watch which flat moves.",
+    "flats": 5,
+    "deeds": {
+      "L1": {"flats": [1, 2, 3], "holders": ["A"]},
+      "L2": {"flats": [3], "holders": ["B"], "out_of": "L1"},
+      "L3": {"flats": [4], "holders": ["D"]}
+    },
+    "members": {"A": true, "B": false, "D": false},
+    "coverage": {}
+  },
+  "pair": {
+    "label": "One pair, two leases",
+    "facts": "A and B hold both flat 1 and flat 2, on separate leases. C and D hold one flat apiece. Flat 5 has no qualifying tenant.",
+    "question": "Both names are needed on each flat. One unresolved entry for B can affect both together.",
+    "flats": 5,
+    "deeds": {
+      "L1": {"flats": [1], "holders": ["A", "B"]},
+      "L2": {"flats": [2], "holders": ["B", "A"]},
+      "L3": {"flats": [3], "holders": ["C"]},
+      "L4": {"flats": [4], "holders": ["D"]}
+    },
+    "members": {"A": true, "B": null, "C": true, "D": true},
+    "coverage": {"A/L1": true, "A/L2": true, "B/L1": true, "B/L2": true}
+  },
+  "overlap": {
+    "label": "A with B and A with C",
+    "facts": "A and B hold flat 1. A and C hold flat 2. D holds flat 3 and E holds flat 4. Flat 5 has no qualifying tenant.",
+    "question": "The file for A and B is complete. C has joined. Does the evidence about A extend to the holding with C? Compare both readings.",
+    "flats": 5,
+    "deeds": {
+      "L1": {"flats": [1], "holders": ["A", "B"]},
+      "L2": {"flats": [2], "holders": ["A", "C"]},
+      "L3": {"flats": [3], "holders": ["D"]},
+      "L4": {"flats": [4], "holders": ["E"]}
+    },
+    "members": {"A": true, "B": true, "C": true, "D": true, "E": false},
+    "coverage": {"A/L1": true, "A/L2": null}
+  },
+  "solo": {
+    "label": "A takes a joint lease later",
+    "facts": "A holds flat 1 alone and subscribes at incorporation. A and C then take flat 2 together. B holds flat 3 and D holds flat 4. Flat 5 has no qualifying tenant.",
+    "question": "C joins. Test what A’s earlier membership establishes for the new pair. Changing A’s membership also varies the initial facts about subscription or later cessation.",
+    "flats": 5,
+    "deeds": {
+      "L1": {"flats": [1], "holders": ["A"]},
+      "L2": {"flats": [2], "holders": ["A", "C"]},
+      "L3": {"flats": [3], "holders": ["B"]},
+      "L4": {"flats": [4], "holders": ["D"]}
+    },
+    "members": {"A": true, "B": true, "C": true, "D": false},
+    "coverage": {"A/L1": true, "A/L2": null}
+  },
+  "company": {
+    "label": "A signs for a company?",
+    "facts": "X Ltd holds flats 1 and 2 under one lease. A, its director, holds flat 3 personally. D holds flat 4. Flat 5 has no qualifying tenant.",
+    "question": "A personal application proves nothing by itself about X Ltd. Check who assented, authority and the name entered. Keep the two legal persons separate.",
+    "flats": 5,
+    "deeds": {
+      "L1": {"flats": [1, 2], "holders": ["X Ltd"]},
+      "L2": {"flats": [3], "holders": ["A"]},
+      "L3": {"flats": [4], "holders": ["D"]}
+    },
+    "members": {"X Ltd": null, "A": true, "D": true},
+    "coverage": {}
+  },
+  "two": {
+    "label": "Two flats, three people",
+    "facts": "A and B hold flat 1 together. C holds flat 2. These are the only flats.",
+    "question": "Half the flats would be one. The two-tenant rule requires both holdings. Try admitting C and then removing just B.",
+    "flats": 2,
+    "deeds": {
+      "L1": {"flats": [1], "holders": ["A", "B"]},
+      "L2": {"flats": [2], "holders": ["C"]}
+    },
+    "members": {"A": true, "B": true, "C": false},
+    "coverage": {}
+  },
+  "three": {
+    "label": "Two qualify out of three",
+    "facts": "A and B hold flat 1 together. C holds flat 2. Flat 3 has no qualifying tenant.",
+    "question": "The special rule still applies. Half of three rounded up would give the same number, for a different reason.",
+    "flats": 3,
+    "deeds": {
+      "L1": {"flats": [1], "holders": ["A", "B"]},
+      "L2": {"flats": [2], "holders": ["C"]}
+    },
+    "members": {"A": true, "B": true, "C": false},
+    "coverage": {}
+  },
+  "station": {
+    "label": "The Station Road split",
+    "facts": "A has two flats. B and C together hold the third. A subscribed at incorporation and B joined. C did neither before the claim.",
+    "question": "Use one answer for A’s two holdings. This is the smallest split that can change the outcome if “only two” means two distinct groups. Compare Station Road.",
+    "flats": 3,
+    "deeds": {
+      "L1": {"flats": [1], "holders": ["A"]},
+      "L2": {"flats": [2], "holders": ["A"]},
+      "L3": {"flats": [3], "holders": ["B", "C"]}
+    },
+    "members": {"A": true, "B": true, "C": false},
+    "coverage": {}
+  },
+  "portfolios": {
+    "label": "Two owners, four flats",
+    "facts": "A holds flats 1, 2 and 3 on separate leases. B holds flat 4. There are no other flats.",
+    "question": "Counting by flat takes the ordinary half rule. Reading “only two” by distinct tenants would demand B as well. Keep A’s status common for this comparison.",
+    "flats": 4,
+    "deeds": {
+      "L1": {"flats": [1], "holders": ["A"]},
+      "L2": {"flats": [2], "holders": ["A"]},
+      "L3": {"flats": [3], "holders": ["A"]},
+      "L4": {"flats": [4], "holders": ["B"]}
+    },
+    "members": {"A": true, "B": false},
+    "coverage": {}
+  },
+  "fairfield": {
+    "label": "One subscriber, twelve flats",
+    "facts": "Each flat has its own long lease to A and B, then a long underlease to A alone. A was the sole subscriber, entered once. Only A qualifies under the twelve underleases.",
+    "question": "The tool counts flats on a shared membership answer. Compare the register objection in Fairfield Drive below. Changing A’s status here changes the facts about membership.",
+    "flats": 12,
+    "deeds": {
+      "H1": {"flats": [1], "holders": ["A", "B"]},
+      "H2": {"flats": [2], "holders": ["A", "B"]},
+      "H3": {"flats": [3], "holders": ["A", "B"]},
+      "H4": {"flats": [4], "holders": ["A", "B"]},
+      "H5": {"flats": [5], "holders": ["A", "B"]},
+      "H6": {"flats": [6], "holders": ["A", "B"]},
+      "H7": {"flats": [7], "holders": ["A", "B"]},
+      "H8": {"flats": [8], "holders": ["A", "B"]},
+      "H9": {"flats": [9], "holders": ["A", "B"]},
+      "H10": {"flats": [10], "holders": ["A", "B"]},
+      "H11": {"flats": [11], "holders": ["A", "B"]},
+      "H12": {"flats": [12], "holders": ["A", "B"]},
+      "L1": {"flats": [1], "holders": ["A"], "out_of": "H1"},
+      "L2": {"flats": [2], "holders": ["A"], "out_of": "H2"},
+      "L3": {"flats": [3], "holders": ["A"], "out_of": "H3"},
+      "L4": {"flats": [4], "holders": ["A"], "out_of": "H4"},
+      "L5": {"flats": [5], "holders": ["A"], "out_of": "H5"},
+      "L6": {"flats": [6], "holders": ["A"], "out_of": "H6"},
+      "L7": {"flats": [7], "holders": ["A"], "out_of": "H7"},
+      "L8": {"flats": [8], "holders": ["A"], "out_of": "H8"},
+      "L9": {"flats": [9], "holders": ["A"], "out_of": "H9"},
+      "L10": {"flats": [10], "holders": ["A"], "out_of": "H10"},
+      "L11": {"flats": [11], "holders": ["A"], "out_of": "H11"},
+      "L12": {"flats": [12], "holders": ["A"], "out_of": "H12"}
+    },
+    "members": {"A": true},
+    "coverage": {}
+  },
+  "building": {
+    "label": "Three qualify out of five",
+    "facts": "A holds flats 1 and 2. B holds flat 3. Flats 4 and 5 have no qualifying tenant.",
+    "question": "Two members represent three flats. Can any change in membership produce the fourth qualifying flat the building needs?",
+    "flats": 5,
+    "deeds": {
+      "L1": {"flats": [1, 2], "holders": ["A"]},
+      "L2": {"flats": [3], "holders": ["B"]}
+    },
+    "members": {"A": true, "B": true},
+    "coverage": {}
+  }
+}

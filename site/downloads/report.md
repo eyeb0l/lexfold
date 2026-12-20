@@ -15,9 +15,11 @@ December 2026 edition. AI-assisted research on UK legislation. The common histor
 
 - [Who said “overruled”?](#read-judgments)
 - [Six good leads, one good quotation](#read-opening)
+- [Does a second reason count?](#read-scope)
 - [Who agreed with whom?](#read-assent)
 - [Both copies send you to the wrong paragraph](#read-editions)
 - [Which paragraph 31?](#read-reports)
+- [Which paragraph 25?](#read-twentyfive)
 - [A full stop in paragraph 12](#read-follow)
 - [Two references to paragraph 228](#read-contribution)
 - [The case that arrived a week before judgment](#read-chronology)
@@ -28,6 +30,7 @@ December 2026 edition. AI-assisted research on UK legislation. The common histor
 - [What an overruling leaves open](#read-liberty)
 - [What survives a later ruling?](#read-authority)
 - [Half of what?](#read-management)
+- [Can A join twice?](#read-capacity)
 - [Serving a creditor abroad](#read-service)
 - [When the judge reached for the table](#read-suspension)
 
@@ -93,6 +96,8 @@ December 2026 edition. AI-assisted research on UK legislation. The common histor
 
 - [One section, several versions](#read-territories)
 - [When does a draft need another look?](#read-changes)
+- [Which £5 million?](#read-corrections)
+- [When the dated page gives no answer](#read-unpaired)
 - [Which amendments are overdue?](#read-notices)
 - [One application, two editions](#read-immigration)
 - [Nine changes missing from the lists](#read-omissions)
@@ -153,15 +158,23 @@ Now put £900 in each of two different boxes on the file.
 | The balance left last year, instead of £1,000 | Below the cash threshold. No payments on account. |
 | This year’s estimated balance in a valid reduction claim, after last year’s £1,000 passed both tests | Two payments of £450. |
 
-[Read the tax dossier](#read-TX-01) or [check the threshold calculation](#read-formal). We prepared a short card to help a reader decide which figure matters. [Testing the trial itself](#read-fieldwork) exposed a shortcut that could pass every original file and fail on a new one. No participants have taken the trial.
+[Read the tax dossier](#read-TX-01) or [check the threshold calculation](#read-formal). We prepared a short card to help a reader decide which figure matters. [Testing the trial itself](#read-fieldwork) exposed a shortcut that could pass every original file. A reader who waits only when payment itself is in doubt would give an instruction even if both records require payment but disagree about the amount. Each revised form tests that mistake and all nine comparisons with the two thresholds. No participants have taken the trial.
 
 ### When a court counts flats
 
-Four of the five flats in a building have qualifying tenants. Two have joined a company that wants to take over management. Half the qualifying tenants have joined. Has the company got enough members?
+Four of the five flats in a building each have a different sole qualifying tenant. Two have joined a company that wants to take over management. Half the qualifying tenants have joined. Has the company got enough members?
 
 [One paragraph of a Supreme Court judgment](#read-management) suggests yes. The statutory test on these facts gives **no**. We can prove exactly when the shortcut changes the count. Whether the freeholder could object to a missing invitation was a separate legal question.
 
+The count can go wrong in the other direction. At Banff House two members held four of the eight flats between them. The tribunal counted four. [Work through an example](#read-management) with a joint lease, a member who holds two flats and an incomplete register.
+
 A search for forms of the word *overrule* illustrates the same need to read around a passage. It picked out six Supreme Court judgments in 2025. In all six we found an earlier view the majority rejected. Only once did the matched words themselves do that work. [See what reading the other 43 judgments added](#read-opening).
+
+We went back to 16 earlier decisions whose reasons we had been unable to verify. We [found reasons in nine](#read-opening) and a report of the order in a tenth. That report tells us the judge appointed a receiver. It gives no reason why the court had jurisdiction.
+
+### Two corrections in the same minute
+
+An English council corrected an award notice twice in the space of 26 seconds. Both notices said **£5 million**. One changed the value of the procurement. The other changed a contract total and repeated an instruction from six minutes earlier. Grouping by time gives the right number of corrections and [puts the wrong ones together](#read-corrections).
 
 ### A repeal to leave alone
 
@@ -172,6 +185,8 @@ Of 35 proposals reconsidered (website · Which proposals survived review?, `reas
 ### What the evidence can support
 
 The original legal baseline is **1 January 2025**. A separate [comparison with 1 December 2026](#read-changes) checked 125 places cited in the research. At 24 the supplied text changed, 97 matched and four comparisons remain unresolved. A match cannot tell us that the same people or events are still covered.
+
+[Reopening all four unresolved comparisons](#read-unpaired) showed why the distinction matters. A regulation which appears as a row of dots on the later page can still require a council to keep a report. In the example, the day it sent a notice matters more than the day the notice appeared.
 
 The strongest findings identify particular ways to get a question wrong. We know much less about how often that happens or how much a remedy would help. Even [twelve quarters of information-request figures](#read-followup) leave a simple question open. Did the share answered in full and in time rise or fall between the summers of 2024 and 2025?
 
@@ -193,6 +208,8 @@ The original studies ask a common historical question at **1 January 2025**. We 
 
 The follow-up studies use their own dates. The comparison of cited provisions (website · Compare the law at two dates, `comparison.html`) takes two dated views, 1 January 2025 and 1 December 2026. It covers 125 distinct locations in 51 instruments cited 262 times. A whole schedule and a single paragraph each count as one location. Of the 51 locations cited by the seven drafts, 11 changed. Only seven were places the drafts would amend directly. [One of those seven changed](#read-changes).
 
+Keep a failed comparison in the count even after finding a way to answer a narrower question. In the [four follow-ups](#read-unpaired), we requested the files again, checked which versions the publisher returned and read the commencement and saving provisions against specific facts. The resulting answers leave the original comparison intact.
+
 A later decision can also change the reading of words that stayed the same. Before using a proposal, check its reassessment (website · Which proposals survived review?, `reassessment.html`), [later developments](#read-updates) and the law for the facts and date in question. No study here supplies a comprehensive current citator.
 
 ### Choose the right collection
@@ -213,6 +230,8 @@ These collections answer different questions. A count of links, time spent findi
 For the Supreme Court readings we kept the web and PDF answers separately. [Open the two accounts](#read-opening), follow the paragraph numbers and look at the reasons either side. An argument made by counsel, a comment in passing and a ground of decision can each use exactly the words a search is looking for.
 
 The readers were AI systems. Different assignments can repeat the same mistake. Where we could not verify an earlier judgment we kept the gap visible. An agreement rate measures what those assignments returned. A lawyer still needs to check the characterisation, its scope and any subsequent treatment.
+
+Check what the number belongs to as well. In [one judgment in 23 languages](#read-twentyfive), paragraph 29 mentions paragraph 25 twice. The first directs the reader back within the judgment. The second refers to a different case. A working link on one number cannot vouch for the other.
 
 ### Try to break the rule
 
@@ -439,7 +458,7 @@ We [joined the two lists](matching-cases.json) after seeing the readings. Of the
 
 We sent those 47 questions back to the earlier cases. Three further AI reading assignments received shuffled lists of cases and questions. We withheld the key to the later cases. Did the earlier court use its answer to decide a live issue, or did it offer an observation it could have left out?
 
-**In 16 of the 47, the reader could not verify the earlier reasons.** We have left those entries open, even where the Supreme Court gives a clear account of what happened.
+**The first readers could not verify the earlier reasons in 16 of the 47.** This table preserves their answers. The follow-up below reports what we could establish afterwards.
 
 | First reading of the earlier reasons | Later court describes a ground of decision | Later court describes an aside | Later account unclear |
 | --- | --- | --- | --- |
@@ -449,11 +468,42 @@ We sent those 47 questions back to the earlier cases. Three further AI reading a
 
 Of the other 31, the two accounts gave the same specific answer in 21. In nine the later judgment left us unsure. The remaining case shows how easy it is to ask questions of different sizes.
 
-In *The Polar*, paragraphs 41 and 42 (website · Two readings of each judgment, `readings.html#case-2024-2`), the Supreme Court picked out a general presumption about insurance in *The Ocean Victory*. It treated that suggestion as an aside. Our earlier reading counted the Court of Appeal’s decision about the particular insurance clause as an alternative ground. Compare the general proposition at paragraph 83 of *The Ocean Victory* with the construction of clause 12 at paragraph 89. It had already found no breach but went on to decide who would bear the loss if there had been one. A judge can decide the second issue without adopting a general presumption. We have kept both readings for review.
-
 The distinction matters in practice. At [Cresta Court](#read-management) the Supreme Court declined to follow one passage in an earlier judgment and relied on another to explain why.
 
 [Check all 47 questions and first answers](earlier-reasons.json). The file separates the earlier decision, the later court’s account of it and the use the later court made of its own answer. We wrote the questions with the later judgments in view. In 14 searches the readers reported possible exposure to later material. The readers shared a model family and the earlier source reports still need independent checking. The table describes this exercise alone.
+
+### Did the insurance clause decide the case?
+
+*The Ocean Victory* ran aground at Kashima. The insurers seeking to recover for the loss of the ship faced two questions. Had the charterers broken their promise about the safety of the port? And if so, could the owners recover the insured loss from the charterers who had taken the ship from them?
+
+The [Court of Appeal found no breach](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=36). That disposed of the appeal. It left one further issue, causation, alone. But it chose to answer the insurance question, which the parties had argued in full. That choice helps us distinguish two propositions in the same judgment.
+
+* **This contract.** At [paragraph 81](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=45) the court had the joint policy, the termination of the charter on total loss and the division of the insurance proceeds before it. At [paragraphs 89 and 92–93](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=47) it held that the parties had agreed to look to the insurance for this loss. There would be no liability of the charterers to the owners for them to pass down the chain of contracts. On our test the court applied that answer as an alternative ground.
+* **Other contracts.** At [paragraph 83](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=46) the court suggested a starting presumption even where the contract simply requires one party to insure. Its next two paragraphs draw on that idea. That is the strongest reason for counting it as part of the decision. But the court had already explained how this particular bargain worked. It could have left the case of insurance in one name open without changing either answer. On the question we actually put, about the general presumption, the follow-up counts this as **an aside**.
+
+The appeal to the Supreme Court helps locate the difference. All five judges agreed there was no breach. Three agreed with the Court of Appeal on the insurance issue. Read [Lord Toulson’s agreement at paragraph 128](https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf#page=54) with its subject in view. He was discussing this charter’s joint insurance provisions. When counsel in [*The Polar*](https://supremecourt.uk/uploads/uksc_2022_0009_judgment_d71917e30c.pdf#page=13) relied on that passage, Lord Hamblen expressly treated the earlier generalisation as an aside and rejected a presumption even for insurance in joint names.
+
+[A fresh reading of the insurance question](#read-scope) tests the strongest objection to that distinction and follows the conditional reasoning into the order in *McLaren Murdoch*. It also records exactly how far the seven searches and three transcription checks got on 20 December.
+
+### What changed when we found the reports?
+
+We found reasons for **nine of the 16** questions left open. Four came from courts, two from scans of law reports and three from transcriptions. The follow-up reader knew the later answers. The [review file](earlier-review.json) keeps the first returns, objections to the new readings, source details and the remaining searches separate.
+
+Take [*The Guildford*, printed page 370](https://archive.org/download/law-reports-family-division_1956/law-reports-family-division_1956.pdf#page=404). After a collision the master refused an offer of a tow. The judge put the burden on the owners of the ship that refused. They had to show that the decision was reasonable. He heard evidence, took nautical advice and [found it reasonable](https://archive.org/download/law-reports-family-division_1956/law-reports-family-division_1956.pdf#page=407). He used that test even though we cannot tell whether reversing the burden would have changed the outcome. In *Armstead* (website · Two readings of each judgment, `readings.html#case-2024-6`) the Supreme Court disagreed about the burden of proving an intervening event. There was no such event in *Armstead*. The burden that mattered there concerned remoteness.
+
+There is a harder example in [*McLaren Murdoch*, paragraphs 43–44](https://www.scotcourts.gov.uk/media/p2tmwfzk/ca128_00-mclaren-murdoch-and-hamilton-limited-vthe-abercromby-motor-group-ltd.pdf#page=18). The judge had already held that the garage company had suffered its own loss. He then explained why it could also have recovered for loss suffered by another company. He applied that reasoning to specific items in the counterclaim. We count this as a second ground under the same test we used for the insurance clause. In *Forthwell* (website · Two readings of each judgment, `readings.html#case-2026-33`) the Supreme Court expressly called it obiter. A count of answers applied to the facts cannot tell a lawyer what binds the next court.
+
+| Earlier reasons | What to look for | Later decision |
+| --- | --- | --- |
+| [*DR*, paragraph 30](https://casenode.ai/case/uk.ewhc.admin.2002.1810/r-on-the-application-of-d-r-v-mersey-care-nhs-trust-2002-ewhc-1810-admin#para-30) | The purpose of the hospital visits mattered. The judge set no minimum number of hours. | *RM* in Northern Ireland (website · Two readings of each judgment, `readings.html#case-2024-7`) |
+| [*Zagrean* and linked appeals, paragraphs 81–85](https://caselaw.nationalarchives.gov.uk/ewhc/admin/2016/2786/data.pdf#page=23) | The ruling about missing a trial concerns Sunca and Chihaia. [Zagrean’s own appeal](https://caselaw.nationalarchives.gov.uk/ewhc/admin/2016/2786/data.pdf#page=2) concerned prison conditions. | *Bertino* (website · Two readings of each judgment, `readings.html#case-2024-9`) |
+| [*Rambler Cycle*, printed pages 443–451](https://archive.org/download/mlj_1964_1/MLJ%201964%201%20443.pdf#page=1) | The goods had been discharged and stored before misdelivery. All three judges held that the time bar in issue did not apply to this claim. | *Fimbank* (website · Two readings of each judgment, `readings.html#case-2024-38`) |
+| [*Clunis*, final part of the judgment](https://lawcarenigeria.com/clunis-v-camden-islington-health-authority-1997-ewca-civ-2918-5th-december-1997/) | A plea of guilty on grounds of diminished responsibility left the effect of an insanity verdict open. | *Lewis-Ranwell* (website · Two readings of each judgment, `readings.html#case-2026-2`) |
+| [*Tethyan Copper*, paragraph 51](https://cms.eccourts.org/wp-content/uploads/2021/11/25.05.2021-Tethyan-Copper-Company-Pty-Limited-v-Islamic-Republic-Of-Pakistan-et-al-.pdf#page=11) | Which country’s courts Pakistan had undertaken to open. The [later application for a stay](https://cms.eccourts.org/wp-content/uploads/2021/07/04.06.2021-Tethyan-Copper-Company-Pty-Limited-v-Islamic-Republic-Of-Pakistan-et-al-.pdf#page=14) did not decide the merits. | *Spain* (website · Two readings of each judgment, `readings.html#case-2026-9`) |
+| [*McMenemy*, paragraph 14](https://www.scotcourts.gov.uk/media/gdmp4b2w/2007csih25-william-mcmenemy-vcapita-business-services-limited.pdf#page=6) | The court asked whether part-time status was the sole reason for the treatment. The later court accepted the outcome and changed the test. | *Augustine* (website · Two readings of each judgment, `readings.html#case-2026-30`) |
+| [*Batchelor*, paragraph 18](https://casenode.ai/case/uk.ewca.civ.2001.1051/william-batchelor-v-peter-robert-marlow-2001-ewca-civ-1051#para-18) | The parties agreed on the test for reasonable use. The court still had to apply it to the parking spaces. | *Stenner* (website · Two readings of each judgment, `readings.html#case-2026-38`) |
+
+**Seven sets of reasons remain unverified.** In one of them we can now read a [contemporary report of the order in *Re Kooperman*](https://archive.org/download/sim_solicitors-journal_1928-06-16_72_24/sim_solicitors-journal_1928-06-16_72_24.pdf#page=12), in the left column of page 400. The judge appointed a receiver and authorised a sale. The report mentions a precedent when describing the application. It gives no reason why the judge thought he had jurisdiction. Counting the applicant’s argument as the judge’s reason would invent an answer to the very question we set out to test.
 
 ### How to check the readings
 
@@ -464,6 +514,150 @@ One check deliberately put the wrong answers against the first judgment of 2025 
 The six reading assignments, one per year and format, used a common model family. They could share blind spots. The readers could navigate and search the judgments. They did not inspect every line or independently retrieve every earlier authority. Different instructions went with different editions, so a difference between the answers cannot be attributed to the format. We sometimes used outside material at the later review stage.
 
 These are results for a fixed collection and a deliberately broad question. A count of changed propositions, a list of overruled UK precedents or an opinion on whether a particular case is still good law would require different evidence.
+
+[Contents](#read-contents)
+
+<a id="read-scope"></a>
+
+## Does a second reason count?
+
+The ship was lost. The port was safe within the meaning of the charter. That answer was enough to dispose of the claim. Yet the judges went on to decide what the insurance would have covered if they were wrong about the port.
+
+Try reading [paragraphs 64–66 of *The Ocean Victory*](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=36). Two further questions have become unnecessary. The judges leave causation alone. They expressly choose to decide who must bear the insured loss.
+
+For this study, a court **applies** a proposition when it uses its answer to dispose of a live issue. That includes an alternative ground the court actually adopts. It tells us something about the work the judge did. Whether another court must follow the answer is a different enquiry.
+
+### What does the promise to insure tell us?
+
+Here is the question we gave the readers.
+
+> Does a clause requiring insurance presumptively confine recovery to the policy?
+
+A fresh AI reader, given the question pack without the [previous answers](#read-opening), said **applied**. The first reader had said the same. The follow-up had said **aside**. The new reader remembered a divided appeal on joint insurance, but reported no knowledge of the later treatment of this precise point.
+
+Consider three possible reasons for the charterers to win.
+
+1. They kept their promise about the safety of the port. That is the court’s primary finding.
+2. Even assuming breach, these owners and charterers agreed to look to their joint insurance for this loss. No such liability could pass down the chain of contracts. That is the court’s answer at [paragraphs 92–93](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=48).
+3. A promise to insure generally points towards that result, even where there is no agreement for joint cover. That is the disputed proposition.
+
+The strongest evidence for the new reading is [the sequence at 83–85](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=46). The court states a starting point, says the inference is stronger with joint cover, adds the connection between these companies and explains why negligence is no obstacle. It then draws a conclusion. A judge can use a presumption even when the rest of the evidence would be enough.
+
+Now look at what is left in the contract at paragraph 85. **Clause 12 on its own still includes joint insurance.** Back at [paragraph 81](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=45) the judges had already explained the effect of joint interests, termination of the charter on total loss and payment of the proceeds.
+
+The comparison that could undo their conclusion is with clause 13. In the alternative arrangement the owners take out cover and the wording expressly rules out recovery against the charterers. Why omit those words in clause 12? [Paragraphs 88–89](https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf#page=47) answer by looking at who pays for cover, how long the charter runs and why the draftsman provided an alternative for the shorter charter.
+
+So the fresh reader has identified a genuine use for the starting point in explaining the joint case. **I would still count the extension to a bare obligation to insure as an aside.** The judges had to confront the competing construction of clause 12. They never had to resolve a claim under an arrangement stripped of its joint features. The difference between the readings turns on the scope of the question. A vote between the readers would conceal that.
+
+### What did Lord Toulson agree with?
+
+Read [paragraph 128 of the appeal](https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf#page=54) one sentence at a time. Lord Toulson agrees there was no breach. On limitation he agrees with Lord Clarke. His agreement with the Court of Appeal’s reasoning and conclusion concerns **the effect of this charter’s joint insurance provisions**.
+
+Three passages show what that agreement covers.
+
+* [At 135](https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf#page=57) he quotes the Court of Appeal’s paragraph **88**, the answer to the clause 13 objection.
+* [At 139](https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf#page=58) he asks whether the fund is the sole route to compensation or can coexist with an action for breach. [At 141–142](https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf#page=59) he endorses the construction of this bargain. Clause 29 restricts the vessel’s use. Clause 12 deals with insured loss. The parties have provided a fund and avoided disputes between themselves.
+* [At 145–146](https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf#page=60) he leaves other possible claims against the time charterers and the effect of an insolvent insurer open. He agrees with Lord Mance’s further reasons. [Lord Mance at 114](https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf#page=48) starts with agreement to protect both parties.
+
+Lord Hodge agrees with both on insurance. [Lord Clarke](https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf#page=36) and [Lord Sumption](https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf#page=47) take the other view. The division is three to two on the conditional question. All five agree about breach.
+
+The distinction mattered in [*The Polar*, paragraphs 38–42](https://supremecourt.uk/uploads/uksc_2022_0009_judgment_d71917e30c.pdf#page=12). Counsel relied on Lord Toulson’s agreement to support the wider presumption. Lord Hamblen for the court expressly calls that generalisation obiter. Even joint insurance creates no default answer. The question is what necessarily follows from the contract as a whole. [The charterer had to bear extra premiums](https://supremecourt.uk/uploads/uksc_2022_0009_judgment_d71917e30c.pdf#page=19) without joint cover. The court [found no exclusive fund](https://supremecourt.uk/uploads/uksc_2022_0009_judgment_d71917e30c.pdf#page=25).
+
+### Who lost out when the heating failed?
+
+The architects’ clients owned the Fiat showroom when it was completed with inadequate heating. Another company later took the property and paid for repairs. Who could claim the cost?
+
+In [*McLaren Murdoch*, paragraph 34](https://www.scotcourts.gov.uk/media/p2tmwfzk/ca128_00-mclaren-murdoch-and-hamilton-limited-vthe-abercromby-motor-group-ltd.pdf#page=13), Lord Drummond Young separates the loss from the cost of putting it right. The owners had suffered the loss on completion. It did not first arise when somebody paid the bill.
+
+He nevertheless [formulates a second route at 42](https://www.scotcourts.gov.uk/media/p2tmwfzk/ca128_00-mclaren-murdoch-and-hamilton-limited-vthe-abercromby-motor-group-ltd.pdf#page=17). Where breach causes measurable loss to somebody else who lacks a direct remedy, he would allow the contracting party to sue on their behalf and require it to account to them. He treats the right as supplied by law regardless of intention. Look for each application on [the final sheet of the opinion](https://www.scotcourts.gov.uk/media/p2tmwfzk/ca128_00-mclaren-murdoch-and-hamilton-limited-vthe-abercromby-motor-group-ltd.pdf#page=18).
+
+| Objection | What the judge does if the loss fell elsewhere |
+| --- | --- |
+| Another company paid for the Fiat unit | Applies the rule to that company. Reimbursement and the sale price do not defeat recovery on its behalf. |
+| No proof of who finally bore the costs for units 2 to 4 | Applies the rule again, with a duty to account to the companies which incurred the expense. |
+| Another company employed the supervisor | Finds the work necessary, then invokes the same alternative for those services. |
+
+The announced counterclaim award is **£54,706**. The two sums for the units, £19,234 and £35,472, account for every pound. There is no second recovery for the people who paid. The fee claim is separate and interest remains for discussion.
+
+The new reader reported no knowledge of the later treatment. Both readings made with the opinion available counted the alternative as **applied**. The first return had left the text unseen. The best objection is that there was no gap to fill on the facts the judge found. A test confined to indispensable grounds would exclude this answer.
+
+In [*Forthwell*, paragraph 32](https://supremecourt.uk/uploads/uksc_2025_0081_judgment_81fecab561.pdf#page=12), Lord Doherty calls the earlier view obiter. The court goes further. It [rejects the claimed support in *Panatown*](https://supremecourt.uk/uploads/uksc_2025_0081_judgment_81fecab561.pdf#page=15) and explains why [the proposed exception is too wide and indefinite](https://supremecourt.uk/uploads/uksc_2025_0081_judgment_81fecab561.pdf#page=16). The [appeal fails](https://supremecourt.uk/uploads/uksc_2025_0081_judgment_81fecab561.pdf#page=17). The court recognises the established *Albazero* exception and leaves the distinct broader ground open. Recording only that the earlier judge used his rule would give a dangerously incomplete account of the law.
+
+### Can the customer still sue?
+
+In *Mooyer* the customer could go to court against the insurer even after using an ombudsman. That fact can do two different jobs.
+
+1. **What kind of decision was this?** In paragraph 12 the judge uses the customer’s freedom to sue as part of the explanation for why this voluntary scheme falls outside judicial review. The replacement statutory regime does not govern this dispute.
+2. **If review were available, should the court refuse it anyway?** In paragraph 15 the judge deals with the cost of litigation and the customer’s ability to present his case. He says he would have upheld an objection based on an alternative remedy.
+
+That is a real answer about this claimant. Why treat it differently from the heating case? Newman J expressly says the court need not decide the objection. He gives his answer conditionally and moves on to the merits for completeness. The concluding reference to all the reasons is the strongest contrary indication. On balance the second point looks like an aside. Compare [*McAleenon*, paragraph 57](https://supremecourt.uk/uploads/uksc_2023_0092_judgment_a1c5bfb7ea.pdf#page=19), where the later court both calls it obiter and doubts the answer.
+
+**This reading is provisional.** The [report entry](https://www.i-law.com/ilaw/doc/view.htm?id=152310) identifies Newman J and the citation. Two search renderings of the same court transcript agree from paragraphs 11 to 16. One breaks off during paragraph 4. The other supplies the missing authorities but is shorter at 9 and 10. We could not retrieve the complete transcript directly. The count stays at [nine recoveries from 16 gaps](#read-opening).
+
+### Where to look for the missing reasons
+
+In *Croke v Wiseman*, the question concerns earnings in the years the child would have lived but for the injury. The [opening of the appeal transcript](https://vlex.co.uk/vid/james-patrick-croke-minor-793395173) gives the date, 15 October 1981, and appeal number 81/0371. We can follow Lord Denning’s doubts about awarding both care costs and earnings. The preview breaks off in his judgment.
+
+Two more judges spoke. [Lord Reed in *CCC*](https://supremecourt.uk/uploads/uksc_2023_0111_judgment_bcc0527041.pdf#page=10) explains why the distinction matters. Griffiths and Shaw LJJ allowed for earnings during the child’s remaining lifetime while refusing an award for the lost years. Look at [Shaw LJ’s difficulty with the reasoning](https://supremecourt.uk/uploads/uksc_2023_0111_judgment_bcc0527041.pdf#page=12) before treating agreement in the result as agreement on every reason. We still need all three opinions in [1982] 1 WLR 71 or [1981] 3 All ER 852.
+
+We can now read a longer stretch of Griffiths LJ’s argument. [*JR*, paragraph 24](https://caselaw.nationalarchives.gov.uk/ewhc/qb/2017/1245/data.pdf#page=9), quotes pages 82C–83C. Follow the example of two doctors. On one side of it he explains the objection to providing for hypothetical dependants. On the other he explains what the injured child will need to live on. The argument that follows in paragraph 25 is the defendant’s.
+
+In *CCC*, [Lord Burrows at 113](https://supremecourt.uk/uploads/uksc_2023_0111_judgment_bcc0527041.pdf#page=31) quotes the first of those discussions. The versions differ by one word, “that” or “the”, before “child”. [Lady Rose at 203](https://supremecourt.uk/uploads/uksc_2023_0111_judgment_bcc0527041.pdf#page=56) quotes the later discussion. The two versions of that passage agree throughout, including the final refusal of an extra sum for the lost years. [*Totham*, paragraph 44](https://caselaw.nationalarchives.gov.uk/ewhc/qb/2015/97/data.pdf#page=10), extracts shorter pieces of both. None of these comparisons tells us how far Shaw LJ accepted the distinction.
+
+In *Re Kooperman* a Belgian trustee was appointed receiver of English leaseholds. We have a [contemporary report of the order](https://archive.org/download/sim_solicitors-journal_1928-06-16_72_24/sim_solicitors-journal_1928-06-16_72_24.pdf#page=12) and a [second account, at printed page 350](https://library.victoria.ac.nz/databases/nzlawjournal/pubs/1928/1928-23-343.pdf#page=8). The latter points to [1928] WN 101. Neither tells us why the judge had jurisdiction. [*Kireeva*, paragraphs 70–73](https://supremecourt.uk/uploads/uksc_2022_0037_judgment_b2ea23ba65.pdf#page=19), attributes the reported legal argument to counsel and says there was no reasoned judgment.
+
+The [Chancery guide, sections 5.4 and 7.1](https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/civil-court-cases-chancery-division-since-1875/), gives two ways to look further at Kew. Use the 1928 A–K indexes IND 1/24111 and 24112 to find an order number. For affidavits, take care. The two catalogue entries covering K refer to an index whose own description covers L to P. The preceding index, IND 1/24091, explicitly includes both volumes. Even a successful search might yield only the application and order.
+
+Four other searches illustrate why the precise question matters.
+
+| Earlier report to obtain | What to separate | Later court’s account |
+| --- | --- | --- |
+| *OLL* [1997] 3 All ER 897 | Misdirection of a service’s own crew and interference with a different rescuer | [*Tindall*, 55–58](https://supremecourt.uk/uploads/uksc_2023_0059_judgment_869376f90e.pdf#page=21) |
+| *B J Rice* [1996] STC 581 | Liability to VAT and the time to account for it | [*Prudential*, 30–33](https://supremecourt.uk/uploads/uksc_2024_0065_judgment_3adb73afbc.pdf#page=14) |
+| *Noga* (No 3) [2002] CLC 207 | Nigeria’s claim to DM300 million under the third agreement and Noga’s separate US dollar dispute | [*King Crude Carriers*, 39–42](https://supremecourt.uk/uploads/uksc_2024_0106_judgment_updated_7ceea2730b.pdf#page=14) |
+| *Priory Garage* [2001] BPIR 144 | What the parties accepted at page 149 and what the judge decided about the remedy at page 160 | [*THG*, 142](https://supremecourt.uk/uploads/uksc_2024_0047_judgment_5ab10b6bdc.pdf#page=41) and [the dissent, 218](https://supremecourt.uk/uploads/uksc_2024_0047_judgment_5ab10b6bdc.pdf#page=63) |
+
+### What would change the answer?
+
+**Which helicopter?** The two helicopters in *Tindall* at 55 are a hypothetical example from pages 907–908 of *OLL*. The actual allegation concerned directions given to the Royal Navy. The [later court at 57](https://supremecourt.uk/uploads/uksc_2023_0059_judgment_869376f90e.pdf#page=22) treats the Navy as a separate rescuer. It says the directions arguably made matters worse. That was enough to question the strike-out. It would take evidence at trial to establish what would have happened without those directions.
+
+**Which invoice?** In *Rice* the consultant had sent a bill for £150 before registration. The client paid over four years later. Compare [the Upper Tribunal at 39–44](https://assets.publishing.service.gov.uk/media/64071a658fa8f527fc6d9d6c/HMRC_v_Prudential_UT-2021-000175.pdf#page=9) with [the Court of Appeal at 16–20](https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/300/data.pdf#page=7). The bill was an ordinary invoice.
+
+Which regulation 23? [The 1985 text](https://www.legislation.gov.uk/uksi/1985/886/pdfs/uksi_19850886_en.pdf#page=13) splits the period of service into successive parts. From [1 August 1989](https://www.legislation.gov.uk/uksi/1989/1132/pdfs/uksi_19891132_en.pdf#page=1) a [replacement for the whole regulation](https://www.legislation.gov.uk/uksi/1989/1132/pdfs/uksi_19891132_en.pdf#page=2) treats services as “separately and successively supplied”. Those words also occur in the enabling power. Read [the beginning of section 5(9)](https://www.legislation.gov.uk/ukpga/1983/55/pdfs/ukpga_19830055_en.pdf#page=8) and [the end, with the definition in subsection (10)](https://www.legislation.gov.uk/ukpga/1983/55/pdfs/ukpga_19830055_en.pdf#page=9). The [explanatory note](https://www.legislation.gov.uk/uksi/1989/1132/pdfs/uksi_19891132_en.pdf#page=3) says the redraft introduced no substantive change.
+
+Under either version, paragraph (1) takes the earlier of receipt of payment and issue of a **tax** invoice. The ordinary bill alone could not do that work. Paragraph (2) sets a different test. Where an invoice sets out the required details of a series of payments in advance, the earlier of the [due date and receipt](https://www.legislation.gov.uk/uksi/1985/886/pdfs/uksi_19850886_en.pdf#page=14) counts for each. Establishing the dates of the work, bill and payment still matters. Neither the number 23 nor the date of judgment identifies the version the court applied.
+
+The dispute was whether fixing the time of supply could also bring the transaction into charge. [The report of Macpherson J’s decision](https://www.independent.co.uk/arts-entertainment/law-report-case-summaries-1370823.html) goes against Mr Rice. The majority on appeal found for him. Compare [Ward LJ’s explanation at page 590](https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/300/data.pdf#page=8) with [Sir Ralph Gibson’s dissent as described in *Prudential*](https://supremecourt.uk/uploads/uksc_2024_0065_judgment_3adb73afbc.pdf#page=15). The Supreme Court [confined the majority’s answer to its facts](https://supremecourt.uk/uploads/uksc_2024_0065_judgment_3adb73afbc.pdf#page=28).
+
+There is a second index entry to try, [1996] BVC 211. An [expired New Zealand draft at 98](https://www.taxpolicy.ird.govt.nz/-/media/project/ir/tp/publications/2013/2013-ip-gst-treatment-immigration/2013-ip-gst-treatment-immigration-is-pdf.pdf#page=15) gives that citation. It calls a comment by Ward LJ an aside. The comment concerns the interval between payments. It says nothing about the status of his answer on liability.
+
+**Which debt?** The [first judge in *King Crude Carriers*](https://caselaw.nationalarchives.gov.uk/ewhc/comm/2023/3220/data.pdf#page=22) lists four ways Nigeria said it could recover. One was that the debt arose on signature and everything else was machinery for paying it. The judge reports that Rix LJ left that route open. Whether the defendants’ failure to help release their frozen accounts supported a claim in debt, damages or both is a different question.
+
+The [Court of Appeal at 60](https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/719/data.pdf#page=19) adds paragraph 120(1) of *Noga* to the places to look for the answer on interest. Compare [the Supreme Court at 40–42](https://supremecourt.uk/uploads/uksc_2024_0106_judgment_updated_7ceea2730b.pdf#page=14). It reads Rix LJ as awarding the debt even on the assumption that release was a condition. Damages might have produced the same result. As in the heating case, two grounds could do work without changing the sum.
+
+### A payment or two leases?
+
+The liquidator in *Priory Garage* wanted the transfers of two leases set aside. Start with [section 8 of the Limitation Act 1980](https://www.legislation.gov.uk/ukpga/1980/58/section/8/2000-05-23). The parties accepted a starting point of twelve years for an action on a specialty. Did the shorter six years for recovering money under an enactment in [section 9](https://www.legislation.gov.uk/ukpga/1980/58/section/9/2000-05-23) apply instead? The distinction mattered. [Lord Burrows at 218](https://supremecourt.uk/uploads/uksc_2024_0047_judgment_5ab10b6bdc.pdf#page=63) places the winding up in March 1993 and the proceedings in July 1999.
+
+Read the judgments quoting page 160 side by side.
+
+* [*Burnden*, paragraph 511](https://caselaw.nationalarchives.gov.uk/ewhc/ch/2019/1566/data.pdf#page=110), says a simple payment **is** an example of a case within section 9(1). [*THG* in the Court of Appeal at 106](https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/158/data.pdf#page=28) says it **might be** and mentions section 8(2) as well. Check conclusion (3) in the report before choosing either wording.
+* On conclusion (4) the texts converge. The judge could look behind the pleading to find the relief genuinely sought. Compare [the end of paragraph 106 and the result at 107](https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/158/data.pdf#page=29) with [the quotations in the Supreme Court at 151](https://supremecourt.uk/uploads/uksc_2024_0047_judgment_5ab10b6bdc.pdf#page=43). On these facts the judge gave priority to setting aside the transfers. The twelve years applied. The [Supreme Court majority at 155](https://supremecourt.uk/uploads/uksc_2024_0047_judgment_5ab10b6bdc.pdf#page=45) later rejected the approach to section 9.
+* The English appeal quotation ends with (4). A [transcription of a Hong Kong appeal, paragraph 48](https://babelcite.com/case/142570), quotes part of (4), marks a gap, then gives a warning in (5) about waiting beyond six years. It leaves the question about the simple payment unresolved.
+
+There is a trap in following the cross-references. [Paragraph 104 of the English appeal](https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/158/data.pdf#page=27) labels its quotation 239(3). The words about undoing a **transaction** point to [238(3)](https://www.legislation.gov.uk/ukpga/1986/45/section/238/2024-02-23). [Section 239(3)](https://www.legislation.gov.uk/ukpga/1986/45/section/239/2024-02-23) concerns a **preference**. Both powers appear together in [section 241(1)](https://www.legislation.gov.uk/ukpga/1986/45/section/241/2024-02-23). In the Supreme Court at 142, follow the reference to [section 239(2)](https://www.legislation.gov.uk/ukpga/1986/45/section/239/2026-02-25) one step further. Subsection (2) lets the office-holder apply. The power to restore the position is in (3).
+
+### How much of the text agrees?
+
+All three websites hosting the transcriptions returned different files from the ones checked on 15 December. A page can change without a word of the judgment changing. We compared the new transcriptions with passages indexed from BAILII and with six quotations in later judgments. We kept word breaks, case, punctuation and numbers.
+
+* [*Batchelor*](https://casenode.ai/case/uk.ewca.civ.2001.1051/william-batchelor-v-peter-robert-marlow-2001-ewca-civ-1051#para-18) matches the indexed text across 21 paragraphs and a separately marked order. The [quotation in *Stenner*](https://supremecourt.uk/uploads/uksc_2025_0164_judgment_d5c1ba506a.pdf#page=15) calls the owner the plaintiff where the transcript says appellant, twice. The two questions about use of the land survive.
+* In [*Clunis*](https://lawcarenigeria.com/clunis-v-camden-islington-health-authority-1997-ewca-civ-2918-5th-december-1997/) seven blocks agree, including the reservation about criminal responsibility and the order. [*Lewis-Ranwell*, paragraph 70](https://supremecourt.uk/uploads/uksc_2024_0043_judgment_6b574c28a3.pdf#page=24), quotes the start of the reservation and the conclusion on the plea actually entered. [The Strasbourg decision](https://hudoc.echr.coe.int/app/conversion/docx/pdf?filename=CLUNIS+v.+THE+UNITED+KINGDOM.pdf&id=001-6027&library=ECHR&logEvent=False#page=7) also quotes the conclusion, changing the party labels, and the separate point about a private action.
+* In [*DR*](https://casenode.ai/case/uk.ewhc.admin.2002.1810/r-on-the-application-of-d-r-v-mersey-care-nhs-trust-2002-ewhc-1810-admin#para-30) the checks cover paragraphs 19–21 and 28–34, then the sentence dismissing the claim. [*RM*, paragraph 46](https://supremecourt.uk/uploads/uksc_2022_0144_0145_judgment_22ed5a4c4e.pdf#page=22), quotes part of paragraph 30. It stops before the sentence about Barking and varies the way times and a statutory reference are written. The focus on the function of the visits remains.
+
+These are checks on specified passages. The websites can share a source and a later court can shorten a quotation. **None of the three has been collated in full against an authorised report.**
+
+[Download the evidence and comparison](earlier-checks.json) for the sources, the limits of each search, the two reading histories and the exact places where the quotations differ. To give someone the exercise without revealing any answers, use only [the original question pack](earlier-questions.zip).
 
 [Contents](#read-contents)
 
@@ -678,6 +872,59 @@ There is a [third paragraph 31](https://supremecourt.uk/uploads/uksc_2021_0130_j
 
 [Contents](#read-contents)
 
+<a id="read-twentyfive"></a>
+
+## Which paragraph 25?
+
+A reader following a link in a judgment can land on the right number in the wrong case. Try this example about flights between the EU and Switzerland.
+
+In *Swiss International Air Lines* the Court of Justice had to consider why the EU treated flights to Switzerland differently from flights to most other countries outside the Union. Turn to [page 7 of the English report](https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0001.03/DOC_1#page=7). Paragraph 29 mentions paragraph 25 twice. The second 25 works. The first one sends the reader short of the cases it promises.
+
+### The two numbers
+
+| Where the reader starts | What the number belongs to | What the reader finds |
+| --- | --- | --- |
+| The opening of [29] | [25] of *Swiss International* | An explanation of the need for freedom of action and a reference to the Advocate General’s Opinion at point 65 |
+| The citation of *Faust* later in [29] | [25] of [*Faust v Commission*](https://publications.europa.eu/resource/cellar/15553183-7da5-4e56-9e7d-7d886b97084e.0002.03/DOC_1#page=17) | A finding about differences in the treatment of imports from other countries |
+
+Where are the earlier judgments? **One paragraph further on, at [26].** All three judgments cited in [29] appear there, together with a fourth. Paragraphs 30 and 32 themselves send the reader to [26]. That is strong evidence of where to look. It gives an editor no warrant to alter the judgment.
+
+This matters to someone reading a UK Supreme Court decision (website · Where does the reference lead?, `directions.html#dir-24-5-67-1`) that quotes the passage. Searching paragraph 25 of the UK judgment introduces a third numbering scheme.
+
+### What if we follow the link?
+
+In the [English web edition](https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0001.04/DOC_1#point29) the first 25 has no link. The second is linked to the identifier for *Faust*, with a fragment for its paragraph 25. A search of the links alone will find a plausible case and miss the problem.
+
+We took the 23 language editions the [Publications Office catalogue](https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1/rdf/object/full) lists for this one decision. In all 23, [29] first points to 25, while [30] and [32] point to 26. All 23 list the same four case identifiers in [26], the same three in [29] and none in [25]. The numbers agree between each web edition and its PDF. This is one comparison of editions. It tells us nothing about the frequency of the problem across different judgments.
+
+Now look only at the paragraph numbers **after** the identifiers of other cases in [26], [29] and [30]. We counted the two ends of a range separately. Each edition prints 13 such numbers. Of the 299 printed numbers, 282 have links to numbered paragraphs. [Portuguese](https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0005.05/DOC_1#point29) lacks all 13 links, [Hungarian](https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0018.05/DOC_1#point29) two in [29] and [Slovenian](https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0020.05/DOC_1#point30) two in [30]. The numbers themselves survive. A link count would make these editions look less specific than they are.
+
+### The Swedish 26
+
+At paragraph 30 of [the Swedish report](https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0011.04/DOC_1#page=7) the first 26 points back to this judgment. A second 26 follows the citation of *Faust*. The [Swedish web edition](https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0011.05/DOC_1#point30) both prints and links to 26 there. The other 22 editions give 25. Swedish [26] and [29] both cite *Faust* at 25 too.
+
+Turn to page 17 of *Faust*, in [English](https://publications.europa.eu/resource/cellar/15553183-7da5-4e56-9e7d-7d886b97084e.0002.03/DOC_1#page=17) or [German](https://publications.europa.eu/resource/cellar/15553183-7da5-4e56-9e7d-7d886b97084e.0003.03/DOC_1#page=17). Both reports have the same sequence.
+
+* **[25]** The Court explains when a difference in treatment of traders can follow automatically from lawful differences in the treatment of other countries.
+* **[26]** The importer puts forward a further objection. It invokes legitimate expectations over the interruption of imports from Taiwan.
+* **[27]** The Court rejects that objection.
+
+*Swiss International* [30] concerns the first point. A reader relying on the second number in the Swedish passage would reach **a party’s argument on a different ground**. The content of the earlier decision is the reason to try 25. Even unanimous agreement among the later editions could not settle that question.
+
+### Find the two passages
+
+A quick way to check the numbering is to find the first PDF page of each paragraph. In English [30] starts on page 7. In [French it starts on page 8](https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0002.03/DOC_1#page=8). Page numbers cannot reliably be copied between versions.
+
+### Two directions that work
+
+In *Fazenda Pública* the reader starts at [21] on [page 10](https://publications.europa.eu/resource/cellar/5d5243b3-e0c4-401e-b37a-cf50d7f52d2b.0002.03/DOC_1#page=10). Follow the two references back to [page 9](https://publications.europa.eu/resource/cellar/5d5243b3-e0c4-401e-b37a-cf50d7f52d2b.0002.03/DOC_1#page=9). The earlier cases help the national court decide whether Porto supplies parking under rules specific to public bodies or on the same terms as private operators.
+
+In *CG*, concerning a claim for universal credit in Northern Ireland, [88] on [page 17](https://publications.europa.eu/resource/cellar/448fb2d9-e54e-11eb-a1a5-01aa75ed71a1.0001.04/DOC_1#page=17) looks back to [62] on [page 13](https://publications.europa.eu/resource/cellar/448fb2d9-e54e-11eb-a1a5-01aa75ed71a1.0001.04/DOC_1#page=13) for the status that comes with Union citizenship. The argument about the application of the Charter continues on the later page.
+
+The checks on 15 December 2026 used official reports served by the EU Publications Office. The original EUR-Lex PDF addresses in the register (website · Where does the reference lead?, `directions.html`) did not supply the files on a direct retry. We cannot compare the bytes at those addresses. The earlier readings and their labels stand. [Inspect the language list, paragraph numbers, linked targets and file receipts](language-reports.json).
+
+[Contents](#read-contents)
+
 <a id="read-follow"></a>
 
 ## A full stop in paragraph 12
@@ -722,6 +969,8 @@ In [*Kolicaj*, paragraphs 80 and 82](https://supremecourt.uk/uploads/uksc_2025_0
 [Point (ii)](https://supremecourt.uk/uploads/uksc_2025_0043_judgment_9526f1bffd.pdf#page=11) supplies the first answer. [Point (iii)](https://supremecourt.uk/uploads/uksc_2025_0043_judgment_9526f1bffd.pdf#page=12) supplies the second. There is a qualification worth seeing. The submission of May 2020 was read together with a paragraph of the Nationality Instructions.
 
 A correction applied to both references would break a working one. In [*URS v BDW*](#read-contribution), the two references sit within **one paragraph**. There the distinction changes the date a legal clock can start to run.
+
+What happens if two references to the same number belong to different judgments? [Try paragraph 25 in the 23 editions of *Swiss International*](#read-twentyfive).
 
 ### How much does the question matter?
 
@@ -1478,27 +1727,73 @@ The examples below are invented. All pass the first test. We keep the special ca
 
 Look at the middle two rows. A file turns up proving that the fifth flat also has a qualifying tenant. Nobody joins. On the shorthand, the company suddenly falls below the threshold. On the statutory count it was one short all along.
 
+### Can two members represent four flats?
+
+At [Banff House](https://assets.publishing.service.gov.uk/media/65cb7c22a7ded0000e79e53d/Banff_Hse_RTM_decision_13-2-24.pdf#page=2) there were eight flats. One company member held flats 1 and 5. Another held 2 and 7. The landlord’s objection was simple. Two members were fewer than four. The [First-tier Tribunal disagreed](https://assets.publishing.service.gov.uk/media/65cb7c22a7ded0000e79e53d/Banff_Hse_RTM_decision_13-2-24.pdf#page=3). Between them the two members held four flats, enough for section 79(5). The landlord had been barred from further participation after failing to comply with directions. The tribunal dealt with the objection on the applicant’s papers.
+
+The converse happened at [226 Upper Richmond Road](https://assets.publishing.service.gov.uk/media/662fa49a9e82181baa98a94b/Upper_Richmond_Road_-_final_decision.pdf#page=3). Ten names appeared against 14 flats. Surely seven would count?
+
+Look at [flats 5, 6, 9 and 10](https://assets.publishing.service.gov.uk/media/662fa49a9e82181baa98a94b/Upper_Richmond_Road_-_final_decision.pdf#page=16). Two people held each lease together. On each, only one was recorded as a member. The tribunal found no evidence that an application had been made for both. It [counted six qualifying memberships](https://assets.publishing.service.gov.uk/media/662fa49a9e82181baa98a94b/Upper_Richmond_Road_-_final_decision.pdf#page=18). The company was one short. The tribunal confirmed that count in [the costs decision, paragraph 9](https://assets.publishing.service.gov.uk/media/66ffe566e84ae1fd8592ee45/Upper_Richmond_Road_-_costs_decision__9.9.24_.pdf#page=3).
+
+The starting point is the flat. [Section 74](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2022-01-21#section-74) gives qualifying tenants a right to join. That right alone supplies no member. [Section 75](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2022-01-21#section-75) allows at most one qualifying tenant per flat. A qualifying long leaseholder can hold several flats. A superior leaseholder drops out where section 75(6) applies. Joint tenants together constitute the qualifying tenant, and [section 112(5)](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2022-01-21#section-112-5) generally directs us to all of them. Count the flats with a qualifying tenant for [section 72](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2022-01-21#section-72). Under [section 79](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2022-01-21#section-79) count how many of those holdings are represented by membership. Keep the special rule for two qualifying tenants.
+
+This is a reading of the legislation tested against two first-instance decisions. Compare [the Law Commission’s joint lease example](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2025/12/Right-to-manage-consultation-paper_FINAL_WEB_240119.pdf#page=58) with [its three separate leases](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2025/12/Right-to-manage-consultation-paper_FINAL_WEB_240119.pdf#page=59). Section 112(4) also recognises that one lease can include several flats. The two decisions do not settle every question about such a lease, overlapping joint interests or the authority of one person to apply for another.
+
+### What proves membership?
+
+For an ordinary new member, [section 112 of the Companies Act 2006](https://www.legislation.gov.uk/ukpga/2006/46/section/112/2022-01-21) requires agreement and entry in the register. Check separately for a subscriber at incorporation and, at this date, for an election to use the central register. In the dated text the link for subsection (1) is used twice. Read the **printed (3)** for the election.
+
+The [prescribed articles for England](https://www.legislation.gov.uk/uksi/2009/2767/2022-01-21#schedule-paragraph-26) say how joint holders apply, in what order their names go on the register and what happens once they are admitted. Article 27 also deals with later changes in the group. Article 33 lets one joint member cast a vote and resolves competing votes by seniority in the register. A power to vote does not prove that everyone needed for membership joined.
+
+At Upper Richmond Road the tribunal treated the register as conclusive on the evidence before it. Take care with that word. [Section 127](https://www.legislation.gov.uk/ukpga/2006/46/section/127/2022-01-21) calls the register prima facie evidence. [Section 125](https://www.legislation.gov.uk/ukpga/2006/46/section/125/2022-01-21) allows an application to correct it. At [Oatlands, paragraphs 17–24](https://assets.publishing.service.gov.uk/media/699879c4bfdab2546272c091/2026_February_18_-_Decision.pdf#page=4), the tribunal accepted documentary evidence of the applications and invitations and disregarded a typing error. The tribunal’s further view about a possible defect was conditional. Do not turn a misspelling into a missing member, or fill a missing place from a signature without checking whom it covered.
+
+Consider a five-flat building. A holds two flats. B and C hold a third together. D holds a fourth and the fifth has no qualifying tenant. If A and B have joined, C has only agreed to join and D has been invited, two flats count. If C now joins before the claim, three count. If D was never invited, the number is still three. The omission raises another question.
+
+### Which missing record would matter?
+
+Suppose C agreed to join but the evidence of admission is missing. Keep A and B as members. If D stayed outside the company, C’s record could change the count from two to three. If D joined, the company has at least three without C. The same uncertainty remains, but it cannot change whether the threshold is met.
+
+Now suppose only A’s membership is uncertain and the answer covers both flats. B, C and D have all joined. **Either two flats count or four do.** Three is impossible. Treating each of A’s flats as a separate unknown would invent a third answer. If those records really could differ, check the two capacities separately.
+
+[Change the facts about A](#read-capacity). Try one lease of two flats, a new joint holder or a signature by a company director. In each case ask whether the same evidence still answers both questions.
+
 ### A missed invitation
 
 The real building, Cresta Court in London, had 20 flats. The company already had enough members. It had failed to invite the tenant of Flat 17 to participate.
 
 [Paragraphs 30 to 34](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=11) give the sequence. Registration of Ms O’Connor’s lease was pending. The parties eventually agreed she had been a qualifying tenant throughout. The company sent out invitations in November 2021 but never sent one to her. It gave the freeholder the claim notice on **21 January 2022**. She agreed to join on **26 January**, five days later.
 
-An agreement to join matters to the invitation rule. Section 78(1) requires an invitation to each qualifying tenant who has neither joined nor agreed to join. Section 79(2) requires at least 14 days between the last required invitation and the claim notice. The membership count asks who actually belongs to the company on the relevant date. An agreement five days later could not put an invitation into the November post.
+[Move the claim five days later](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=12), as the Court does at paragraph 35(iii). On the [common ground at paragraph 39](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=14), if she had joined **or agreed** by the claim date, neither section 78(1) nor section 79(2) would have been infringed in relation to her. The membership count still asks who actually belonged to the company then. On the real dates the agreement came too late even for the invitation point. [Try changing the dates](#read-capacity).
 
-Could the freeholder use that omission to defeat the claim when Ms O’Connor had raised no objection?
+The identity of the recipient matters too. In [*Sinclair Gardens*, paragraphs 2–4](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j284/LRX-52-2004.pdf#page=3), one joint tenant had joined. The other was still owed an invitation. The [Lands Tribunal’s conclusion](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j284/LRX-52-2004.pdf#page=6) that the omission did not defeat that claim should be read with the later Supreme Court decisions. Receiving an invitation, agreeing to join and joining are three different events.
+
+### Two periods of 14 days
+
+[Section 79(2)](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2022-01-21#section-79-2) asks whether each required invitation was given **at least** 14 days before the claim notice. There is a separate procedure to require someone to put a default right. [Section 107(2)](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2022-01-21#section-107-2) requires a prior [written notice](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2022-01-21#section-111-1) demanding correction and **more than** 14 days without correction before an application. Compare [the short account in *Avon*, paragraph 28](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=10) with those words.
+
+| Whole days elapsed from the relevant notice | Invitation interval met | Default interval met |
+| --- | --- | --- |
+| 13 | No | No |
+| 14 | Yes | No |
+| 15 | Yes | Yes |
+
+These are two different starting events. The table assumes the notice was effectively given and, for the default interval, that the default continues. It gives no date of service from a date of posting. The middle row is our reading. [Paragraphs 51–52](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=17) treat 13 days as one short. The Court had no invitation exactly on the boundary to decide. In [paragraph 61](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=20) it considers what might happen if the company deliberately invited nobody. It did not order a fresh start at Cresta Court.
+
+The forum also depends on the date. Compare [2 March 2025](https://www.legislation.gov.uk/ukpga/2002/15/section/107/2025-03-02) and [3 March](https://www.legislation.gov.uk/ukpga/2002/15/section/107/2025-03-03). [Section 51 of the 2024 Act](https://www.legislation.gov.uk/ukpga/2024/22/section/51/enacted) moved the initial application from the county court to the appropriate tribunal, [commencing on 3 March](https://www.legislation.gov.uk/uksi/2025/131/made). It left the interval alone. The new subsection (3) provides for county court enforcement of non-money orders.
 
 ### Two uses of the same earlier judgment
 
-Read [*A1 Properties v Tudor Studios*, paragraphs 67 to 69](https://supremecourt.uk/uploads/uksc_2023_0047_judgment_000f38a34e.pdf#page=28) ([2024] UKSC 27). The appeal concerned a failure to serve a landlord. Paragraph 69 sounds conclusive about the different failure to invite a tenant. But the Court had expressly left open the very objection the freeholder later made in *Avon*.
+Could the freeholder use the missed invitation to defeat the claim when Ms O’Connor had raised no objection?
 
-In [*Avon*, paragraphs 73 to 75](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=24), the Court held that the earlier comment formed no part of the decision in *A1* and declined to follow it. The freeholder could not rely on the omission in its counter-notice. Yet just [two paragraphs later](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=25) the Court drew support from [*A1*, paragraphs 91 and 92](https://supremecourt.uk/uploads/uksc_2023_0047_judgment_000f38a34e.pdf#page=35). Whose opportunity to oppose the transfer had been lost? The invitation protected the tenant. The omission caused the freeholder no prejudice.
+Read [*A1 Properties v Tudor Studios*, paragraphs 67 to 69](https://supremecourt.uk/uploads/uksc_2023_0047_judgment_000f38a34e.pdf#page=28) ([2024] UKSC 27). The appeal concerned a different notice, the claim itself. An intermediate landlord entitled to receive it under section 79(6) had been left out. [Paragraphs 86–88](https://supremecourt.uk/uploads/uksc_2023_0047_judgment_000f38a34e.pdf#page=33) explain who could have the transfer set aside and the effect of tribunal approval. In that case the landlord had joined the proceedings and had the opportunity to object. Paragraph 69 sounds conclusive about the different failure to invite a tenant. But the Court had expressly left open the very objection the freeholder later made in *Avon*.
+
+In [*Avon*, paragraphs 73 to 75](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=24), the Court held that the earlier comment formed no part of the decision in *A1* and declined to follow it. The freeholder could not rely on the omission in its [section 84 counter-notice](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2022-01-21#section-84). Yet just [two paragraphs later](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=25) the Court drew support from [*A1*, paragraphs 91 and 92](https://supremecourt.uk/uploads/uksc_2023_0047_judgment_000f38a34e.pdf#page=35). Whose opportunity to oppose the transfer had been lost? The invitation protected the tenant. The omission caused the freeholder no prejudice.
 
 [The company won its appeal](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=26). That tells us who could raise this objection on these facts. A tenant seeking a remedy would have a different question. And a single label against *A1* would lose one of the two things the Court did with it. Compare both readings of *Avon* (website · Two readings of each judgment, `readings.html#case-2026-31`).
 
 ### How far can the shorthand go wrong?
 
-Five flats, four qualifying tenants and two members is the **first** discrepancy. There is no fixed upper limit to the shortfall. Start with six flats, four qualifying tenants and two members. The shorthand passes and the company is one short. Double all three numbers and it is two short. Multiply by any positive whole number and the shortfall grows by the same factor.
+Return to the original model with a different sole qualifying tenant for each qualifying flat. Five flats, four qualifying tenants and two members is the **first** discrepancy. There is no fixed upper limit to the shortfall. Start with six flats, four qualifying tenants and two members. The shorthand passes and the company is one short. Double all three numbers and it is two short. Multiply by any positive whole number and the shortfall grows by the same factor.
 
 For any building of four flats or more in this model, the largest possible shortfall is half the flats rounded up, less one third of the flats rounded up. The one third comes from taking half of the smallest qualifying share allowed by section 72.
 
@@ -1506,7 +1801,220 @@ There is a useful check in section 81(2). If the claim names a member who is not
 
 We checked the arithmetic in Lean and compared it with a separate Python implementation for every possible set of three counts through 60 flats. Of the 22,278 combinations that passed the building test, 2,099 changed answer under the shorthand. Those are combinations of numbers. They tell us nothing about the frequency of mistakes in real claims.
 
+The separate extension (website · The proof library, `proof-library.html#holdings`) counts complete holdings. For each member who appears on more than one flat, add the repeat appearances to the headcount. Subtract every name after the first on each flat. Finally subtract one for each partly represented holding. A flat with no admitted holder contributes nothing at any stage. At Banff House the two repeat appearances explain the difference. At Upper Richmond Road the four incomplete holdings explain it. The two effects can even cancel. [Check the dated texts, case readings and worked counts](holdings.json).
+
 The proofs start after we have decided which flats, tenants and members to count. They cannot identify a qualifying tenant from a lease, establish service of an invitation or decide the consequence of leaving somebody out.
+
+[Contents](#read-contents)
+
+<a id="read-capacity"></a>
+
+## Can A join twice?
+
+A owns two flats. The company has one entry for A in its register of members. Someone has put a tick against each flat. Can the company count both towards the number it needs to take over management?
+
+**I would start by counting both**, if A is the qualifying tenant of each in the same capacity, the membership is established and nothing else in the file cuts across that reading. Change one fact. The second lease is held jointly with C. Now even an impeccable entry for A tells us too little.
+
+This is a study of the statutory right to manage in England. Start on the day the company gives its claim notice. For the examples use the law on 15 September 2026. Take one self-contained residential building, an eligible company and no exclusion under [Schedule 6](https://www.legislation.gov.uk/ukpga/2002/15/schedule/6/2026-12-20). Leave the claims procedure for a moment.
+
+### The missing page
+
+Return to [the five flats](#read-management). A holds flats 1 and 2. B and C hold flat 3 together. D holds flat 4. Nobody qualifies on flat 5. Four out of five clears the [building test](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-72-1). The company needs [three of the five](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-79-5).
+
+B, C and D have all joined. That accounts for two flats. The page about A is missing.
+
+| What the page might establish | Flats counted | Enough? |
+| --- | --- | --- |
+| A never joined | 3 and 4 | No |
+| A joined and both holdings count | 1, 2, 3 and 4 | Yes |
+| A joined but only the first holding counts | 1, 3 and 4 | Yes |
+
+The [original example](#read-management) allows only the first two rows. A single fact supplies both ticks or neither. To get the third row we need a reason to distinguish the holdings. A’s application might identify only flat 1. If investigation shows the second lease belongs to A’s company, we have a different holder altogether.
+
+Try two changes below. Leave A’s membership uncertain and make the second lease uncertain too. Three is now possible. Next mark the first lease as covered and A as a member. The company has enough even if we never find out about the second lease. That still leaves a reason to look for it when preparing the claim particulars.
+
+### Which lease counts?
+
+One piece of paper can let a whole floor. [Section 112(4)](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-112-4) expressly allows a qualifying tenant’s lease to include other flats. Draw a column for each flat and write the leases down it, with the superior lease at the top. Under [sections 75–77](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-75) only one qualifying tenant can emerge from a column. Check the long lease conditions and exceptions before crediting anyone.
+
+Suppose A has a long lease of flats 1–3 and sublets flat 3 to B. D holds flat 4 and stays outside the company. Flat 5 has no qualifying tenant. Only A has joined.
+
+- With an ordinary short letting to B, A qualifies on three flats. That is enough.
+- Give B a qualifying 25-year underlease instead. A still has the very same lease. But B displaces A on flat 3. A now supplies two. B or D would have to join.
+
+At [*Cubix Apartments*, paragraph 16](https://assets.publishing.service.gov.uk/media/67dd55894fed20c7f559f412/RTM_decision.pdf#page=5), the tribunal did just this subtraction. It started with 23 members holding 30 flats. A 25-year underlease of flat 45 took that flat out of their column. **29 of 50** remained. Read the printed reference to section 78(5) in that passage against [section 75(5)–(6)](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-75-5). The register disclosed on 5 July could not by itself resolve the earlier invitation dates for flats 30 and 48. Even putting both aside for a check would leave 27. The tribunal did not deduct them.
+
+In [*Canary Gateway*](https://caselaw.nationalarchives.gov.uk/ukut/lc/2020/358/data.pdf#page=15) the Upper Tribunal separated the shared-ownership flats from the social-rent flats. A housing association was a landlord throughout. It qualified on each social-rent flat under leases covering many flats. The two companies had to invite it. See [paragraph 46](https://caselaw.nationalarchives.gov.uk/ukut/lc/2020/358/data.pdf#page=15) for section 112(4), even though [paragraph 59](https://caselaw.nationalarchives.gov.uk/ukut/lc/2020/358/data.pdf#page=18) prints 110(4).
+
+The [Court of Appeal case](https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/616/data.pdf#page=2) concerned a fresh claim. Of 17 shared owners, five had acquired the full share. The [other twelve qualified too](https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/616/data.pdf#page=10) because their leases were granted for more than 21 years. Compare [the original explanatory notes, paragraph 132](https://www.legislation.gov.uk/ukpga/2002/15/pdfs/ukpgaen_20020015_en.pdf#page=37). A summary built around the size of the share would miss a separate route into the definition.
+
+At [*Canary Riverside*](https://assets.publishing.service.gov.uk/media/69467e962f0261139350899c/251212_J_Vance_Decision_Canary_Riverside.pdf#page=36) one 999-year lease included 45 flats and a reception area. The tribunal examined [how the flats were occupied](https://assets.publishing.service.gov.uk/media/69467e962f0261139350899c/251212_J_Vance_Decision_Canary_Riverside.pdf#page=39) and [found a qualifying tenant on each](https://assets.publishing.service.gov.uk/media/69467e962f0261139350899c/251212_J_Vance_Decision_Canary_Riverside.pdf#page=41). Would one membership have supplied 45 ticks? The building [cleared the numerical test anyway](https://assets.publishing.service.gov.uk/media/69467e962f0261139350899c/251212_J_Vance_Decision_Canary_Riverside.pdf#page=8). The [appeal decided on 14 December 2026](https://caselaw.nationalarchives.gov.uk/ukut/lc/2026/501/data.pdf#page=7) was about the building and its boundaries. Its [dismissal](https://caselaw.nationalarchives.gov.uk/ukut/lc/2026/501/data.pdf#page=13) supplies no appellate decision on the 45 ticks.
+
+#### The buyer has the keys. Who gets the invitation?
+
+Ask what the buyer acquired. [Section 27 of the Land Registration Act 2002](https://www.legislation.gov.uk/ukpga/2002/9/section/27/2022-01-21) covers both a transfer of a registered estate and the grant out of it of a lease for more than seven years. Here the difference is what remains in place until registration.
+
+- **A transfer.** At [46 Belsize Road](https://assets.publishing.service.gov.uk/media/630dfcbed3bf7f3664b65b98/RTM_-_decision_confirming_the_right_to_manage__26_Sept_2019_.pdf#page=2) the seller held the existing legal lease. The tribunal took the invitation as given on 8 or 9 February 2022. The fresh registration application was made on the 9th, registration completed on the 22nd. Compare [section 74](https://www.legislation.gov.uk/ukpga/2002/9/section/74/2022-02-09) on the effect of the entry from the time of application. [The tribunal kept the seller](https://assets.publishing.service.gov.uk/media/630dfcbed3bf7f3664b65b98/RTM_-_decision_confirming_the_right_to_manage__26_Sept_2019_.pdf#page=6) as the person to invite. The buyer applied to join on the 24th, before receipt of the claim on the 25th. The argument about that agreement at [paragraph 22](https://assets.publishing.service.gov.uk/media/630dfcbed3bf7f3664b65b98/RTM_-_decision_confirming_the_right_to_manage__26_Sept_2019_.pdf#page=6) was the company’s alternative.
+- **A new grant.** At [Cresta Court](https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/1016/data.pdf#page=3) the buyer had a new 150-year lease in equity. There was no competing legal lease. [The Court of Appeal](https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/1016/data.pdf#page=14) held that she qualified during the wait for registration. [That issue did not go to the Supreme Court](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=5).
+
+At [*Nonet House*](https://assets.publishing.service.gov.uk/media/63ad5fe2d3bf7f7c1534fdff/01Nov22_Decision_in_1-9_Nonet_House__131-133_Lower_Clapton_Road__E5_0NP.pdf#page=2) the landlord said the company had missed one of two buyers. The company said it invited the registered holders, named one buyer and also addressed an invitation to the qualifying leaseholder without giving a name. [Paragraph 11](https://assets.publishing.service.gov.uk/media/63ad5fe2d3bf7f7c1534fdff/01Nov22_Decision_in_1-9_Nonet_House__131-133_Lower_Clapton_Road__E5_0NP.pdf#page=3) says the buyers could not join until registration. Look at the heading. That passage gives **the company’s case**. [The tribunal’s finding at 13](https://assets.publishing.service.gov.uk/media/63ad5fe2d3bf7f7c1534fdff/01Nov22_Decision_in_1-9_Nonet_House__131-133_Lower_Clapton_Road__E5_0NP.pdf#page=4) was that there was no breach of section 78(1). It does not tell us which invitation sufficed or when the buyers could join.
+
+Keep the land register and the company’s register of members apart. Each answers a different question.
+
+### One name against twelve flats
+
+[At Banff House](https://assets.publishing.service.gov.uk/media/65cb7c22a7ded0000e79e53d/Banff_Hse_RTM_decision_13-2-24.pdf#page=2) two members held four of eight flats. The tribunal counted all four. An earlier decision puts the objection to a single entry more sharply.
+
+**A source warning.** For *Fairfield Drive*, *Queenswood Lodge*, *Wentworth House* and both *Devonshire Road* decisions I have only indexed passages. Six requests for the PDFs failed. The [record of the searches](capacity.json) identifies the passages I could compare. These five readings are provisional.
+
+At *Fairfield Drive* (MAN/00EM/LRM/2017/0005–7, 11 December 2017) take each of three blocks separately. Each contained twelve flats. Above each flat stood a lease to two people. Below it a long occupational underlease to one of them, A, alone. A subscribed for membership of each company. On 27 April each register showed A once. The entries were repeated on 14 June.
+
+The tempting answer at paragraphs 34–35, that membership once would do, was **counsel’s argument**. The tribunal rejected a personal limit on the flats A could hold [37]. It nevertheless appears to have required twelve entries and found a technical shortfall [39]. It allowed the claims on the unusual facts, including that nobody else could have been entered [40]. That is a precarious route to the result. A later entry cannot simply be carried back to April.
+
+I would ask what a second entry would add. [Section 112 of the Companies Act 2006](https://www.legislation.gov.uk/ukpga/2006/46/part/8/2026-12-20#section-112) makes a subscriber a member on registration of the company. The company must enter the subscriber. [Section 113](https://www.legislation.gov.uk/ukpga/2006/46/part/8/2026-12-20#section-113) requires names, addresses and dates. I find no express requirement there to enter the same sole member once for every flat. [Article 33(2)](https://www.legislation.gov.uk/uksi/2009/2767/2026-12-20#schedule-paragraph-33) can allocate a vote for each flat even where one name recurs. That helps explain the ticks. It does not decide what the register must contain.
+
+The strongest contrary evidence is in the articles themselves. The [suggested application](https://www.legislation.gov.uk/uksi/2009/2767/pdfs/uksi_20092767_en.pdf#page=9) identifies a flat, and the order of names on the register can matter **in respect of a particular flat**. But the request is to join the company, other forms are allowed and the ordering provision deals with joint interests. Compare the [earlier application](https://www.legislation.gov.uk/uksi/2003/2120/pdfs/uksi_20032120_en.pdf#page=6) and the express duty then to [record entitlements on a poll](https://www.legislation.gov.uk/uksi/2003/2120/pdfs/uksi_20032120_en.pdf#page=9). A record allocating votes and a record identifying members answer different questions. Check [the transition](https://www.legislation.gov.uk/uksi/2009/2767/2026-12-20#regulation-3) for an older company.
+
+The practical test is whether every tick can be traced back to the right people, the right lease and membership at the relevant time. Keep a list by flat alongside the register. [The English claim form](https://www.legislation.gov.uk/uksi/2010/825/pdfs/uksi_20100825_en.pdf#page=7) connects names and flat addresses to [lease particulars](https://www.legislation.gov.uk/uksi/2010/825/pdfs/uksi_20100825_en.pdf#page=8). That is a reason to record the links even on the view that one membership suffices.
+
+### Where the pairs overlap
+
+A and B hold flat 1. A and C hold flat 2. The first pair wants A to appear first and the second wants C first. An alphabetical list loses the second instruction. Now let A and B hold both flats, choosing A first on flat 1 and B first on flat 2. No single ordering of the two names can record both choices.
+
+[Article 26(4)–(6)](https://www.legislation.gov.uk/uksi/2009/2767/2026-12-20#schedule-paragraph-26) does three jobs. Once admitted, the holders count jointly for that flat. Their applications must identify the others and give the order of names. The directors must register the applicant when satisfied of the application and entitlement. [Article 33(4)](https://www.legislation.gov.uk/uksi/2009/2767/2026-12-20#schedule-paragraph-33) explains why order matters if joint holders tender competing votes.
+
+Suppose the file contains A and B’s joint papers, C’s entry and nothing linking A’s admission to flat 2. D has joined for flat 3. E stays out on flat 4. Flat 5 has no qualifying tenant.
+
+- If A’s admission extends to flat 2 and C’s covers that pair, three count.
+- If the evidence establishes the first pair alone and the second pair’s position is open, the answer is **two or three**. C cannot supply A’s place.
+- If A owns flat 1 alone and later takes flat 2 with C, keep the original admission separate from the change in the joint holding. [Article 27(4)](https://www.legislation.gov.uk/uksi/2009/2767/2026-12-20#schedule-paragraph-27) even preserves membership based on another interest in specified cases where a fellow holder drops out or fails to apply. Check the event and the applicable 28 or 56 days. Survival of membership tells us little about the missing application.
+
+I found no appellate decision settling the first two alternatives. *Queenswood Lodge* (LON/00AR/LOA/2011/0004, 1 March 2012, [13–19]) comes close. The register linked only one of two holders to flat 6. But the other had applied for **both 6 and 7**, and both names were on the notice for 6. The panel accepted the position. It did not have to decide whether an application naming 7 alone would have worked. In *Wentworth House* (CHI/43UM/LRM/2017/0004, 16 October 2017, [21–31]) all the names were present. The problem was the grouping.
+
+Put those beside three fully available decisions.
+
+| What is wrong with the papers? | What did the tribunal have? |
+| --- | --- |
+| One joint holder missing on four flats | [Upper Richmond Road, 56–63](https://assets.publishing.service.gov.uk/media/662fa49a9e82181baa98a94b/Upper_Richmond_Road_-_final_decision.pdf#page=16). No proof that the applications covered both. Six complete holdings when seven were needed. |
+| Joint holders admitted individually | [Oatlands, 15–23](https://assets.publishing.service.gov.uk/media/699879c4bfdab2546272c091/2026_February_18_-_Decision.pdf#page=3). Applications, invitations and evidence about a typing error. The articles grouped the admitted holders. |
+| One name duplicated on a form | [Highkiln, 30–36](https://assets.publishing.service.gov.uk/media/646f771cab40bf000c196aa7/25_May_2023_Highkiln_Decision.pdf#page=8). The joint wording and register helped identify the missing name. Compare [Kaleidoscope, 23–28](https://assets.publishing.service.gov.uk/media/664c6fb4b7249a4c6e9d3862/Kaleidoscope_Apartments_-_decision__7.1.22_.pdf#page=7) on applying for another. |
+
+A person may have authority to act for another. A shared address, marriage or a right to cast the joint vote is a poor substitute for evidence of it. For trustees, read the power, the contrary-direction exception and the conditions on consent together in [section 109](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-109). Check [section 126 of the Companies Act](https://www.legislation.gov.uk/ukpga/2006/46/part/8/2026-12-20#section-126) before expecting to find notice of a trust on the register.
+
+### Who signed for the company?
+
+X Ltd holds the first two flats. A, its director, holds the third personally. D holds the fourth. Only A and D certainly belong to the RTM company. Find evidence that **X Ltd** joined and the count jumps from two to four. Another copy of A’s personal application changes nothing.
+
+At 2 Devonshire Road five flats meant three were needed. Compare two claims by the same company.
+
+| Claim date | What could the tribunal establish about flat 3? |
+| --- | --- |
+| 5 September 2011 | The representative’s entry had been cancelled. The missing original and sequence of alterations mattered. Entry of the corporate tenant by the claim date was unproved (CHI/21UD/LRM/2011/0016, [24–33]). |
+| 29 May 2012 | Further evidence of authority and agreement. The corporate tenant was on the register by the January hearing and still there in May. The new claim succeeded (CHI/21UD/LRM/2012/0015, [6, 20–21]). |
+
+The second decision’s paragraph 20 appears to use the counter-notice date, 29 September, for the first claim. Compare its paragraph 6 with paragraph 4 of the first decision. A finding about January does not establish membership the previous September.
+
+For a fully available comparison, try [*Adelphi Wharf*, paragraphs 179–194](https://assets.publishing.service.gov.uk/media/6964edc15534c732221e0d72/5-1-26_Adelphi_Wharf_decision.pdf#page=33). Where both names appeared in the underlying records, an omission in the claim particulars was one thing. See [section 81(1)–(2)](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-81). Where somebody signed in a personal capacity for a flat held by a company, the evidence of membership itself was at stake.
+
+The tribunal needed 198 of 396. Its running count went from 208 up to 213, then down to 211, 206 and 203. Even the alternative deduction of eleven from 211 left 200. Take care with [the five additions](https://assets.publishing.service.gov.uk/media/6964edc15534c732221e0d72/5-1-26_Adelphi_Wharf_decision.pdf#page=34). Check subscription at incorporation. Being a director alone will not do. Compare [the applicant’s figures](https://assets.publishing.service.gov.uk/media/6964edc15534c732221e0d72/5-1-26_Adelphi_Wharf_decision.pdf#page=25) with [the several units on one form](https://assets.publishing.service.gov.uk/media/6964edc15534c732221e0d72/5-1-26_Adelphi_Wharf_decision.pdf#page=35). We can reproduce the subtractions. We cannot certify a list of distinct flats from those totals.
+
+For anyone other than a subscriber look for agreement **and** entry. In [*Southall Court*](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j532/LRX-124-2007.pdf#page=3) there was no register. Even allowing 24 agreements in a building of 48 flats, the company was left with its subscriber under [the law in January 2007](https://www.legislation.gov.uk/ukpga/1985/6/section/22/2007-01-04). Contrast [*14 Stansfield Road*](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j877/LRX-180-2011.pdf#page=9), where a complaint about defects in the register failed to establish a shortfall. Read [*Bland v Keegan*](https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/934/data.pdf#page=12) on assent alongside [the separate problem of removal](https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/934/data.pdf#page=17), [rectification](https://www.legislation.gov.uk/ukpga/2006/46/part/8/2026-12-20#section-125) and [the register’s evidential force](https://www.legislation.gov.uk/ukpga/2006/46/part/8/2026-12-20#section-127).
+
+Order the events before trusting a date. At [9 Henry Road](https://assets.publishing.service.gov.uk/media/666868f943c77d8616f75fe8/9_Henry_Road_Decision.pdf#page=2) the consent was dated 17 March 2023, incorporation 29 March and the claim 5 April. [Paragraph 10](https://assets.publishing.service.gov.uk/media/666868f943c77d8616f75fe8/9_Henry_Road_Decision.pdf#page=3) relies on the agreement and mentions a change in members on 3 April. Paragraph 7 describes changes of directors. [Paragraph 13](https://assets.publishing.service.gov.uk/media/666868f943c77d8616f75fe8/9_Henry_Road_Decision.pdf#page=4) puts membership as early as **3 March**, before the company existed. We cannot take that as an entry date or silently change the month.
+
+#### Which register, on which day?
+
+On 21 January 2022 a company could have [an election in force](https://www.legislation.gov.uk/ukpga/2006/46/part/8/2022-01-21#section-128B). In that case check the [central register procedure](https://www.legislation.gov.uk/ukpga/2006/46/part/8/2022-01-21#section-128E), including delivery and registration of the document. A search of the company’s own book could miss a member.
+
+That option [ended on 26 January 2026](https://www.legislation.gov.uk/uksi/2026/57/made). Compare [the repeal](https://www.legislation.gov.uk/ukpga/2023/56/schedule/1/enacted) with [section 128ZA](https://www.legislation.gov.uk/ukpga/2006/46/part/8/2026-12-20#section-128ZA) on restoring information and dates. The [English articles](https://www.legislation.gov.uk/uksi/2009/2767/2026-12-20#schedule-paragraph-26) still refer to the election. Those references cannot keep it alive.
+
+Even a dated link can mislead. In our checks the official XML requested for **26 January** described an edition ending that day and still showed the election. So did the response for **22 February**. The edition returned for **23 February** showed the omission. We used the commencement instrument to date the change. We excluded 27 out-of-period responses from the dated evidence and kept them for inspection.
+
+### When do both have to join?
+
+Two flats. A and B hold one together. C holds the other. Three people, **two** qualifying tenants. [Section 79(4)](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-79-4) requires both. A and B together account for only one. Add a third flat with no qualifying tenant and the same special rule applies.
+
+Now let A hold two flats and B and C hold a third together. A and B join. C does nothing.
+
+- Count qualifying tenancies flat by flat. There are three. Under section 79(5) A supplies the two needed.
+- Count distinct holders or groups for the words “only two”. There are two. Under section 79(4) the incomplete pair defeats the claim.
+
+This is the shape of [52 Station Road](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j284/LRX-52-2004.pdf#page=3). The first tribunal spoke of effectively two qualifying tenants [when discussing prejudice](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j284/LRX-52-2004.pdf#page=3). The Lands Tribunal [decided the invitation issue](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j284/LRX-52-2004.pdf#page=6). Treating that appeal as a ruling on the count would assume the very point in dispute.
+
+There is real support for counting people in groups. In [*110 Boulevard*, paragraph 4](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j1357/LRX-5-2017.pdf#page=3), the Upper Tribunal described **four qualifying tenants**. Count the flats and there were five. Count the individuals and there were also five. One person held two flats and a couple held a third together. The two differences cancel out. All had joined, so the judge had no need to choose a denominator.
+
+I favour the first reading. It uses the same unit in both subsections. It fits [the notes on the count](https://www.legislation.gov.uk/ukpga/2002/15/pdfs/ukpgaen_20020015_en.pdf#page=38), [the Law Commission’s examples](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2025/12/Right-to-manage-consultation-paper_FINAL_WEB_240119.pdf#page=59) and the way *Banff House* and *Cubix* work. The strongest objection is the choice of **tenants** in subsection (4) where [section 72](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-72) expressly counts **flats**. The [Commission’s reform proposal](https://assets.publishing.service.gov.uk/media/61b9f26f8fa8f50382035014/RTM-Report-final-N5.pdf#page=92) cannot settle that objection.
+
+The difference is predictable. Take more than two qualifying flats divided between two groups. Only the first group participates in full and assume the second supplies no complete holding. The readings disagree whenever the first group holds at least as many flats as **all the others together**, including those without a qualifying tenant. That happens in 8,554 of the 20,978 possible divisions we checked through 60 flats after the building test. These figures give no estimate of how often such a dispute arises.
+
+### What happened between invitation and claim?
+
+Put A back in flats 1 and 2. B and C hold flat 3 together. B has joined. D, on flat 4, stays outside. Assume A’s membership covers both flats. Nobody qualifies on flat 5.
+
+On 31 August C has neither joined nor agreed. [Section 78(1)](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-78-1) puts C on the invitation list. B’s membership does nothing for C. Compare [*Sinclair Gardens*](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j284/LRX-52-2004.pdf#page=3) with [*Carlton Gate*](https://assets.publishing.service.gov.uk/media/649994af831311000c296351/Carlton_Drive_-_final_decision__26.6.23_.pdf#page=10) and [*Royal Riverside*](https://assets.publishing.service.gov.uk/media/6968f95050a5ef67d031a7f5/2-1-26_Royal_Riverside_decision.pdf#page=10). Asking whether the company must send two separate envelopes is different from asking whether it may leave someone out altogether.
+
+Suppose C receives no invitation but agrees on 14 September. The company gives the claim notice on 15 September. In [*Avon Freeholds*, paragraph 39](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=14), the parties accepted that if the tenant joined **or agreed** by the claim date, neither invitation provision was infringed in relation to that tenant. Compare [the five-day change at paragraph 35(iii)](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=12). On that footing C’s agreement settles the invitation point for C. With entry still pending, the company remains one flat short. Complete the admission before the claim and it has three.
+
+What would prove C’s agreement? At [*Southview Court*](https://assets.publishing.service.gov.uk/media/644002716dda69000c11e11d/27_March_2023_Decision.pdf#page=13) a reply to a direct question about joining the company sufficed. On another flat a show of hands for taking over management fell short. [The entry could be challenged](https://assets.publishing.service.gov.uk/media/644002716dda69000c11e11d/27_March_2023_Decision.pdf#page=14) and [the date on a letter](https://assets.publishing.service.gov.uk/media/644002716dda69000c11e11d/27_March_2023_Decision.pdf#page=14) differed from the date of signing found by the judge. Check [the findings at 33](https://assets.publishing.service.gov.uk/media/644002716dda69000c11e11d/27_March_2023_Decision.pdf#page=11) too. The chronology is uneven. [Paragraph 7](https://assets.publishing.service.gov.uk/media/644002716dda69000c11e11d/27_March_2023_Decision.pdf#page=3) puts service in 2022, paragraph 8 the resulting applications in 2020.
+
+Does assent itself have to come a fortnight early? [The Court of Appeal in *Avon*](https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/1016/data.pdf#page=3) says assent that early would have sufficed. The later common ground goes further. At [*Alexandra Three*](https://assets.publishing.service.gov.uk/media/69f3336295de5140ec7eef1d/RTM_-_23_Alexandra_Road_Addiscombe_CRO_6EY_-.pdf#page=4) the lease belonged to a company. For a claim on 11 September 2024 the tribunal asked who still needed an invitation on 28 August. It [found membership from 3 August](https://assets.publishing.service.gov.uk/media/69f3336295de5140ec7eef1d/RTM_-_23_Alexandra_Road_Addiscombe_CRO_6EY_-.pdf#page=5) and also relied on agreement. A director’s appointment alone could not establish the company’s membership. The case leaves C’s last-minute agreement untested.
+
+#### Was the invitation in time?
+
+For anyone who still needs an invitation, [section 79(2)](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-79-2) says at least 14 days. On the reading used here, 1 September to 15 September suffices. The 2nd is a day short. [*Avon*, paragraphs 51–52](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=17) treats 13 days as one short. The Court did not have to rule on a notice exactly at 14. For the case against automatically adding a clear day see [*Boodia*](https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/1705/data.pdf#page=8), including [the contrary example](https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/1705/data.pdf#page=9) and [the different statutory setting](https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/1705/data.pdf#page=10).
+
+[*St James’ and Craven Court*](https://assets.publishing.service.gov.uk/media/6167d70f8fa8f5297a62a144/Decision_St_James_Court_R_Latham_6_Oct.pdf#page=8) gives an actual cut-off. For a claim on 19 April 2021 the tribunal said **no later than 5 April**. It allowed different dates for different people. [The facts](https://assets.publishing.service.gov.uk/media/6167d70f8fa8f5297a62a144/Decision_St_James_Court_R_Latham_6_Oct.pdf#page=5) did not require a decision on delivery on the last day itself.
+
+We looked for dates fourteen days apart across 381 tribunal attachments. After checking broken digits and setting aside duplicate files, 211 pairs remained. Two decisions identified a last day, this one and *Vizion* below. We found no case in those pairs decided on the sufficiency of delivery exactly on that day.
+
+- [*Law Russell House*](https://assets.publishing.service.gov.uk/media/6a8427968d785493a9c89720/Law_Russell_House_63_Vicar_Lane_Bradford_BD1_5BN_Final_Order_17.8.26.pdf#page=2) gives 26 April and 10 May 2024. The May claim was withdrawn. The tribunal [said “more than fourteen days”](https://assets.publishing.service.gov.uk/media/6a8427968d785493a9c89720/Law_Russell_House_63_Vicar_Lane_Bradford_BD1_5BN_Final_Order_17.8.26.pdf#page=6) but accepted a claim of 31 July after an invitation of 28 June. Either test gives the same result there.
+- At [17 Whitworth Road](https://assets.publishing.service.gov.uk/media/6a3936fd0bea238415c9a3c6/Decison_17__17A_Whitworth_Rd_SE25_6XN_170626.pdf#page=2) the claim of 17 September 2025 was also withdrawn. The [certificate for 3 September](https://assets.publishing.service.gov.uk/media/6a3936fd0bea238415c9a3c6/Decison_17__17A_Whitworth_Rd_SE25_6XN_170626.pdf#page=8) was evidence of posting. The finding about giving notices to the tenants concerned copies of the November claim.
+- At [46 Newport Road](https://assets.publishing.service.gov.uk/media/66d9b7d1608fb761b681113f/46_Newport_Road_Woolstone_Milton_Keynes_-_RTM_decision.pdf#page=2) the two dates were entry on the register and sending the claim. The invitations were dated seven weeks before the entry.
+- In the [company’s account of *Sloane Gardens*](https://assets.publishing.service.gov.uk/media/60eea77ce90e0764cfc229b6/decision.pdf#page=3), day fourteen was when it gave notice of **withdrawal**. Read the [original decision](https://assets.publishing.service.gov.uk/media/5efc609bd3bf7f7690b33a4e/Decision_18-20_Sloane_Gardens__002_.pdf#page=3) for the fresh claim. Invitations on 21 November 2019, claim on **6 December**, fifteen days later. [The question about delivery](https://assets.publishing.service.gov.uk/media/5efc609bd3bf7f7690b33a4e/Decision_18-20_Sloane_Gardens__002_.pdf#page=11) was whether the qualifying tenants had notified the company of another address in England and Wales. [The tribunal found they had not](https://assets.publishing.service.gov.uk/media/5efc609bd3bf7f7690b33a4e/Decision_18-20_Sloane_Gardens__002_.pdf#page=13).
+
+**When did the executor receive it?** A separate search for dates with missing years or months found 50 possible pairs. At [*Novel House*](https://assets.publishing.service.gov.uk/media/68db9d60c487360cc70c9ef9/Novel_House_RTM_-_Decision.pdf#page=9) the claim was served around 19–20 November. On [4 December](https://assets.publishing.service.gov.uk/media/68db9d60c487360cc70c9ef9/Novel_House_RTM_-_Decision.pdf#page=8) the executor confirmed receipt of the invitation. Take 20 November and the gap is exactly fourteen days, with the events in the wrong order.
+
+The [tribunal found](https://assets.publishing.service.gov.uk/media/68db9d60c487360cc70c9ef9/Novel_House_RTM_-_Decision.pdf#page=27) that the executor had received the invitation on **24 October**. It held that the copy was itself a notice. It separately considered [the deceased leaseholder’s name on it](https://assets.publishing.service.gov.uk/media/68db9d60c487360cc70c9ef9/Novel_House_RTM_-_Decision.pdf#page=28) and found that the invitation [reached the right person](https://assets.publishing.service.gov.uk/media/68db9d60c487360cc70c9ef9/Novel_House_RTM_-_Decision.pdf#page=29). The [order](https://assets.publishing.service.gov.uk/media/68db9d60c487360cc70c9ef9/Novel_House_RTM_-_Decision.pdf#page=1) gives 18 November 2024 as the relevant date, also the [date on the claim](https://assets.publishing.service.gov.uk/media/68db9d60c487360cc70c9ef9/Novel_House_RTM_-_Decision.pdf#page=2). The account of service differs. Whichever November date one takes, at least 25 days had elapsed.
+
+Count from effective giving. [Section 111](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-111) expressly permits post. Compare [*Khan v D’Aubigny*](https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/11/data.pdf#page=13), where [a contract mattered](https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/11/data.pdf#page=20). Under [section 7 of the Interpretation Act](https://www.legislation.gov.uk/ukpga/1978/30/section/7/2026-09-15), subject to contrary intention, check the address, prepayment and posting. The ordinary time of delivery applies unless disproved. [*Abdallah*](https://caselaw.nationalarchives.gov.uk/ukut/lc/2024/140/data.pdf#page=7) treats the second working day for first class as a rebuttable assumption in a housing licensing case.
+
+#### Four flats in a block of 381
+
+[*Vizion*](https://assets.publishing.service.gov.uk/media/69414e8f58a21370f58f2fb7/DECISION_-_Vizion_RTM.pdf#page=6) shows how much turns on that distinction. The claim went by first class post on Friday 20 December 2024. The panel found service on Tuesday the 24th on the evidence of collection. It worked back to [10 December for the invitations](https://assets.publishing.service.gov.uk/media/69414e8f58a21370f58f2fb7/DECISION_-_Vizion_RTM.pdf#page=6). One witness’s statement allowed for deliveries as late as the 20th. He meant the 1st, he said. [A flight on the 14th](https://assets.publishing.service.gov.uk/media/69414e8f58a21370f58f2fb7/DECISION_-_Vizion_RTM.pdf#page=7) could not put the deliveries before the deadline. The panel would have found the evidence insufficient.
+
+Yet [it would have accepted the membership count](https://assets.publishing.service.gov.uk/media/69414e8f58a21370f58f2fb7/DECISION_-_Vizion_RTM.pdf#page=7). Of 381 flats, 191 were needed. The landlord’s figure of 187 would leave a gap of four. The register, admitted late, mattered particularly for four flats held jointly by the same couple and a corrected name on a fifth. [Paragraph 40](https://assets.publishing.service.gov.uk/media/69414e8f58a21370f58f2fb7/DECISION_-_Vizion_RTM.pdf#page=8) gives no reconciled total. We cannot assume that all five had been left out of the 187.
+
+Why were both observations alternatives? [The landlord conceded 42.75%](https://assets.publishing.service.gov.uk/media/69414e8f58a21370f58f2fb7/DECISION_-_Vizion_RTM.pdf#page=3) non-residential use for this application alone. That defeated the claim under [the 25% limit then in force](https://www.legislation.gov.uk/ukpga/2002/15/schedule/6/2024-12-24). [The later increase to 50%](https://assets.publishing.service.gov.uk/media/69414e8f58a21370f58f2fb7/DECISION_-_Vizion_RTM.pdf#page=4) could not save it.
+
+For a second attempt, distinguish [withdrawal of a claim](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j799/LRX-37-2011.pdf#page=9) from [withdrawal of the invitation itself](https://assets.publishing.service.gov.uk/media/68f3a2f628f6872f1663f06d/250922_RTM_Decision_Blocks_BCD_Maltings_Close__E3.pdf#page=20). Check who has changed and [whether a claim is still in force](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-81-3).
+
+### Who can object?
+
+A may be a qualifying tenant on two flats, a landlord on the third and a member of the company. Check each role.
+
+- **Invitation.** Membership or agreement can take A off the list. [The invitation](https://www.legislation.gov.uk/uksi/2010/825/pdfs/uksi_20100825_en.pdf#page=6) itself names the members.
+- **Claim.** [Section 79(6)–(7)](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-79-6) covers landlords, other specified parties and appointed managers, subject to the provision for people who cannot be found or identified. Check even a short letting. Receipt under subsection (6) matters for the [counter-notice](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-84-1).
+- **Copy.** [Section 79(8)–(9)](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-79-8) includes qualifying tenants even if they joined. Check also for an appointing court or tribunal.
+
+In [*110 Boulevard*](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j1357/LRX-5-2017.pdf#page=4) the Upper Tribunal accepted [an email containing the copy](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j1357/LRX-5-2017.pdf#page=6). It then said it [would have dismissed the appeal anyway](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j1357/LRX-5-2017.pdf#page=7). Every qualifying tenant was taking part. The judge [expressly called this second discussion unnecessary](https://landschamber.decisions.tribunals.gov.uk/judgmentfiles/j1357/LRX-5-2017.pdf#page=6). That ruling on **copies** leaves open how to give the original claim to a landlord.
+
+Keep the [March 2025 changes to landlord votes](https://www.legislation.gov.uk/uksi/2025/130/pdfs/uksiem_20250130_en_001.pdf#page=2) in their place. The [English regulations](https://www.legislation.gov.uk/uksi/2025/130/made) changed the articles, including the residual vote for a freeholder satisfying the conditions and the one-third cap. They did not rewrite section 79(6).
+
+In [*A1 Properties*](https://supremecourt.uk/uploads/uksc_2023_0047_judgment_000f38a34e.pdf#page=33) an intermediate landlord missed the claim notice but had the opportunity to put its case to the tribunal. In [*Avon*](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=24) a landlord sought to rely on somebody else’s missed invitation. It failed. Consider separately a landlord who was itself entitled to participate as a qualifying tenant and lost that opportunity. Neither result supplies a missing member.
+
+Older cases took different routes. [*Southview Court*](https://assets.publishing.service.gov.uk/media/644002716dda69000c11e11d/27_March_2023_Decision.pdf#page=14) treated a missed invitation as fatal to each of two claims. At [*Hampton House*](https://assets.publishing.service.gov.uk/media/5da9bd1be5274a5cad31aabd/TF9_3DG_BIR_00GG_LRM_2019_0002_decision.pdf#page=2) the company gave the claim on 10 April 2019. [It invited a missed tenant on 14 May](https://assets.publishing.service.gov.uk/media/5da9bd1be5274a5cad31aabd/TF9_3DG_BIR_00GG_LRM_2019_0002_decision.pdf#page=5). She applied to join exactly fourteen days later. [The tribunal found a waiver](https://assets.publishing.service.gov.uk/media/5da9bd1be5274a5cad31aabd/TF9_3DG_BIR_00GG_LRM_2019_0002_decision.pdf#page=5). Under [*Avon*, paragraph 58](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=19), a landlord in that position cannot defeat the claim on that procedural objection. The [reasons at 75–76](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=24) do not depend on finding a waiver. Nothing in a May application establishes membership in April.
+
+#### The other fortnight
+
+Finally suppose an interested person gives a written demand on 16 September to put right an outstanding default. Under [section 107](https://www.legislation.gov.uk/ukpga/2002/15/part/2/chapter/1/2026-09-15#section-107) **more than** 14 days must elapse without correction before applying. The 30th is too early. On 1 October the interval has passed. The tribunal still needs a default it can order someone to put right. Read [the application form](https://assets.publishing.service.gov.uk/media/6a47f97bd200ca05e289e566/Leasehold8_0726.pdf#page=2) against the statute’s date of giving.
+
+At [*Tudor Court*](https://assets.publishing.service.gov.uk/media/6a886ad1d166fab554a3c3c1/2026_August_21_Decision.pdf#page=5) the demand and application dates were 18 days apart. The tribunal found [no ascertainable acquisition date](https://assets.publishing.service.gov.uk/media/6a886ad1d166fab554a3c3c1/2026_August_21_Decision.pdf#page=30) and no breach of the duties relied on. The application failed. As for an order to start again after a deliberate failure to invite, [*Avon*, paragraph 61](https://supremecourt.uk/uploads/uksc_2025_0170_judgment_be9272fc1b.pdf#page=20) illustrates a possibility. It was not the order made.
+
+### Check the examples
+
+[Download the holdings, cases and dates](capacity.json) or [inspect the tribunal search](tribunal-search.json.gz). The search covers 370 publications and 381 attachments from two overlapping lists. We screened the text, including an OCR pass over sparse pages, then read selected decisions. The first download records why we kept or set aside each date pair. The search file gives both sets of page locations. This cannot establish that no other case exists.
+
+The formal checks (website · The proof library, `proof-library.html#capacity`) start from stated assumptions. A separate enumeration tries every combination of yes, no and missing evidence in the fifteen examples. It checks which totals are possible and which sets of answers would settle the membership test without a single answer to spare. It cannot tell us what A signed, which reading a tribunal will adopt or what relief it would grant.
 
 [Contents](#read-contents)
 
@@ -1766,23 +2274,35 @@ Consider just the decision whether payments are due. Compare the amount left wit
 
 One such rule accepts exactly £1,000 automatically. Try £5,010 assessed and £4,010 deducted (website · Test the rules, `rules.html?assessed=5010&deducted=4010#tax`). A fifth is £1,002. The shortcut would call for two £500 payments when neither is due.
 
-There is a limit to this objection. Insist that improving one comparison while leaving the other unchanged can never turn a yes into a no. Only one of the eight rules survives. We have no evidence about which shortcuts people actually use. The revised materials reserve the extra examples for assessors. A future study would need fresh cases to test readers on these mistakes.
+There is a limit to this objection. Insist that improving one comparison while leaving the other unchanged can never turn a yes into a no. Only one of the eight rules survives. We have no evidence about which shortcuts people actually use. The second version kept the same files and gave the extra examples only to assessors.
 
 ### What would count as an improvement?
 
-The proposed pilot has 24 places for people who routinely calculate or check UK Self Assessment payments on account. Everyone would get a short guide to the law. Half, chosen at random, would also get a card setting out the steps and how to handle conflicting records. Each reader would tackle six files once. The standard allowance of 15 minutes includes time spent reading the card.
+**A reader can get the decision to wait right for the wrong reason.** Suppose each instalment should be £800 under one record and £750 under the other. Someone who wrongly calculated £800 and nothing would still wait. A tick against “hold” conceals that mistake.
 
-The 24 places cover two forms, with and without the card, in six different orders. That gives every file a turn at coming first. It offers no assurance that the study would detect harm.
+The [third version](TX-01-v3-masters.zip) changes the questions. Take **£7,000 assessed** and **£5,400 or £5,500 deducted**. Both remainders clear both thresholds. In one form there is no reduction, so the checker must establish the right deduction before saying £800 or £750. In the other form a valid reduction to £800 makes each instalment **£400** on either record. The same discrepancy has stopped mattering to this instruction.
+
+Each form now has eight files. Five contain a conflict. Two require the checker to wait, once because only one record calls for payment and once because the amounts differ. The other three test when it is safe to go ahead. Both forms cover all nine threshold combinations even if we leave out the reduction.
+
+Try all 512 yes-or-no rules for the nine squares, keeping the arithmetic and the instruction to wait fixed. **Only one rule gets every final instruction right** on either new form. But the final instructions can show just 128 distinct patterns of answers. Recording the amount under each alternative lets us distinguish all 512. [Inspect the enumerated results](payment-tests.json). Someone who uses different rules from file to file falls outside this test.
+
+### What would a trial measure?
+
+The revised proposal has 32 places for people who routinely calculate or check UK Self Assessment payments on account. Everyone would get a short guide to the law. Half, chosen at random, would also get a card setting out the steps and how to handle conflicting records. The proposed 20 minutes include time spent reading the card. We have yet to test whether that is enough.
+
+Eight orders give each file a turn at coming first for each form and presentation. The number of places follows from that design. It offers no assurance that the study would detect harm.
 
 Two assessors would mark the work independently without being told who had the card. They would record the instruction, the reasoning and the sources separately. The main comparison would be the proportion of readers in each group who gave at least one materially wrong instruction. A reader could avoid giving a wrong figure by putting every file aside. That is why unnecessary referrals and incomplete work get separate counts.
 
-Here is an **invented example** from the marking guide. Imagine four readers in each group. One person working from the guide alone gives a wrong instruction. Nobody with the card does. That looks like a gain of 25 percentage points.
+Here is an **invented example** from the earlier marking guide. Imagine four readers in each group. One person working from the guide alone gives a wrong instruction. Nobody with the card does. That looks like a gain of 25 percentage points.
 
 Now suppose two of the four with the card left work unfinished. Everyone else finished. If one of those two had made a mistake on the missing work, the groups would tie. If both had, the card group would be 25 points worse. The [proof of the limits](Envelope.lean) checks that arithmetic. It cannot tell us which outcome is more likely.
 
 A promising result could justify a larger study. It could tell us little about mistakes on real returns. The [tax proposal](#read-TX-01) raises a separate question about rewriting the regulations. Neither group would see the [draft text](#read-TX-D1).
 
-The [organiser’s print masters](TX-01-masters.zip) include answers. The [research archive](research-materials.zip) contains the audit and the code. Before any trial, an independent UK tax practitioner would need to solve both forms against the dated law. The organisers would also need to check accessible copies and agree how to protect participants and their records.
+Before inviting volunteers, give an independent UK tax practitioner only the [review files and blank return](TX-01-v3-review.zip). Anyone who has read this page has already seen some answers. Record that exposure. Check reasons and legal objections even if all the figures agree.
+
+The [organiser’s pack](TX-01-v3-masters.zip) includes answers, separate marking records and a template for local consent arrangements. The [earlier pack](TX-01-masters.zip) preserves the original files. The [research archive](research-materials.zip) contains the audit and code. Independent review, access checks and arrangements for protecting volunteers and their records remain outstanding.
 
 [Contents](#read-contents)
 
@@ -4329,6 +4849,17 @@ The [Information Commission took over functions on 30 September 2026](https://ww
 
 **The earlier text already includes a later Act.** The reconstructed [1 January 2025 version of UK GDPR Article 15](https://www.legislation.gov.uk/eur/2016/679/article/15/2025-01-01) contains the reasonable and proportionate search provision. [Section 78 of the Data (Use and Access) Act 2025](https://www.legislation.gov.uk/ukpga/2025/18/section/78/enacted) received Royal Assent on 19 June 2025 and treats the amendments as in force from 1 January 2024. Paragraph 1A therefore matches at both dates. Other parts of [Article 15](https://www.legislation.gov.uk/eur/2016/679/article/15/2026-12-01) changed. A reconstruction made today cannot show what a reader could have known on the earlier date.
 
+### When the dates both come too late
+
+A Northern Ireland landlord receives a deposit for a covered private tenancy on **1 January 2025**. The two pages we compared (website · Compare the law at two dates, `comparison.html#nisi-2006-1459-article-5B`) agree. Both already include an earlier change.
+
+* [31 March 2023](https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2023-03-31). Article 5B(3) gave 14 days for the initial requirements of an approved scheme. Paragraph (6)(b) gave 28 days for the information.
+* [1 April 2023](https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2023-04-01). [Section 5 of the Private Tenancies Act (Northern Ireland) 2022](https://www.legislation.gov.uk/nia/2022/20/section/5/enacted) changed the periods to 28 and 35 days. For the start date follow [section 14(7)](https://www.legislation.gov.uk/nia/2022/20/section/14/enacted) to [article 2 and the Schedule of the commencement order](https://www.legislation.gov.uk/nisr/2023/20/made#schedule).
+
+Apply [article 5B(1) and (3)](https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2025-01-01) to the January deposit. It must be dealt with in accordance with an approved scheme from receipt. For the initial requirements, 1 January is day one, so the last day is **28 January**. Under [paragraphs (5) and (6)](https://www.legislation.gov.uk/nisi/2006/1459/article/5B/2025-01-01#article-5B-6-b), give the prescribed information by **4 February**. If a parent paid on the tenant’s behalf under an arrangement with the tenant, give it to both.
+
+The old information rule and the new scheme rule each say *28 days*. Put the duty beside the number. This example assumes direct receipt by the landlord and leaves out deposits straddling the change. [Return to the deposit question](#read-HOU-02) or [inspect the dates](deposit-dates.json).
+
 ### Three results that deserve a closer reading
 
 In [the compensation case](#read-appeal), a new reference leads to an appeal about a designation. The power to quash a conviction appears two sections later. In [the Welsh consent case](#read-welsh), both languages point to the same numbered provision but describe different consents. A check that merely opens the destination passes in each case.
@@ -4345,6 +4876,8 @@ We fetched both dated XML versions on 13 December 2026. We checked the identity,
 
 **Four pairs failed the version check.** The baseline files for [Procurement Act 2023, section 2](https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-01-01) and [Automated Vehicles Act 2024, section 93](https://www.legislation.gov.uk/ukpga/2024/10/section/93/2025-01-01) contain text marked for a later date. The provisions came into force on 24 February 2025 and [15 May 2026](https://www.legislation.gov.uk/uksi/2026/437/regulation/2/made) respectively. The later versions of regulations [1](https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2026-12-01) and [84](https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01) of the 2015 procurement regulations are marked repealed. A successful download would have hidden all four problems.
 
+[Revisit all four](#read-unpaired). What records a council must keep may turn on a Sunday submission even if its contract notice goes online on Monday. A new order closing a road may fall outside the reporting rule on the very day that rule starts.
+
 #### What went wrong in the first pass
 
 | Alternative reading of the XML | Differences found in 121 comparable pairs | What it missed |
@@ -4359,6 +4892,147 @@ The territorial error was ours. An initial pass removed all the words marked as 
 After that correction, all 24 changed references and none of the 97 matches had a newly linked operative amending provision in the publisher’s textual annotations. Both checks use the same source, and one informed the other. Their agreement is a consistency check. It cannot measure how many unapplied or indirect changes we missed.
 
 We also held the legal date fixed and compared 50 files previously retrieved on 25 November. The XML bytes differed in 28. All 49 comparable bodies matched. The fiftieth was the uncommenced automated vehicles provision. This is why the archive records both retrieval dates and the words used in each comparison.
+
+[Contents](#read-contents)
+
+<a id="read-corrections"></a>
+
+## Which £5 million?
+
+At 4.19 pm on 14 February 2025 East Suffolk Council published two corrections to the same award notice. Both gave a new value of £5 million. Could a clerk file one and ignore the other?
+
+**No.** One concerned the procurement. The other concerned a contract. To find a repeated instruction, the clerk would have to look back six minutes.
+
+### Three notices, two fields
+
+The [original award](https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005205-2025?limit=100&updatedTo=2026-12-01T23:59:59) for a recruitment partner put £777,245.37 against the procurement and the same figure against the contract. The contract already had a third figure, an **estimate** of £5 million. Search for that number alone and it looks as if nothing changed.
+
+| Notice on 14 February | Time in the data feed | Field named in the correction | Old entry as printed | New entry |
+| --- | --- | --- | --- | --- |
+| [005234](https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005234-2025?limit=100&updatedTo=2026-12-01T23:59:59) | 16:13:02 | V.2.4 · contract total | 777245.37 | 5000000.00 |
+| [005237](https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005237-2025?limit=100&updatedTo=2026-12-01T23:59:59) | 16:19:03 | II.1.7 · procurement total | 777.245.37 | 5000000.00 |
+| [005238](https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005238-2025?limit=100&updatedTo=2026-12-01T23:59:59) | 16:19:29 | V.2.4 · contract total | 777245.37 | 5000000.00 |
+
+Group by the minute and you get two piles. **Both are wrong.** The first and third notices have identical instructions, down to the bytes between the change tags in the published XML. The middle notice belongs on its own. It also has two stops in the old figure. The original supplies a plausible reading. Preserve both entries and flag the difference for a person to resolve.
+
+Suppose a report refers to the contract value. Keep the award number, contract 2233-PPT-O, field V.2.4, both corrections to it and a record of the version used. Keep the procurement figure separately. None of those entries tells the reader how much the council paid or why it chose that supplier.
+
+### A deadline that reappeared seven times
+
+The [same procurement](https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-0446dd?limit=100&updatedTo=2026-12-01T23:59:59) contains ten corrections in all. The other seven point back to the [invitation](https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/007526-2024?limit=100&updatedTo=2026-12-01T23:59:59) of **8 March 2024**. Each moves the tender deadline from noon on 12 April to noon on 26 April 2024. The same change appears twice on 3 April 2024, three times on 14 February 2025 and twice on 20 February 2025.
+
+There are seven publications to retain and one distinct instruction in the fields checked. The evidence does not explain the repetition. Applying a fortnight’s extension seven times would invent a date.
+
+There is another trap. The invitation’s release date in the data feed is 20 February 2025 at 12:10:21 GMT, the exact time on [the last correction](https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/006150-2025?limit=100&updatedTo=2026-12-01T23:59:59). Sorting on that date would put the invitation **after the award**. Its own publication number, date and place in the daily archive establish the earlier publication. For a rule that turns on [submission for publication](#read-unpaired), the council would still need evidence of when it sent the notice.
+
+### Which lot?
+
+Hull City Council’s [correction](https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/080117-2025?limit=100&updatedTo=2026-12-01T23:59:59) says lot 42. Here is what a reader finds in the [award](https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/057690-2025?limit=100&updatedTo=2026-12-01T23:59:59).
+
+| Work described in the title | Lot number in the description | Lot number in the award | Contract number | Original total |
+| --- | --- | --- | --- | --- |
+| Construction plant | 1 | 42 | 1 | £88,000 |
+| Logistics and warehousing | 4 | 43 | 5 | £76,500 |
+
+Searching the descriptions for lot number 42 finds neither. The printed award number and the full title identify the construction course. On the other course even the contract number and the description number differ. The data feed supplies no direct link from either award to its lot.
+
+The correction changes **two lines** for lot 42, the estimate and the total. Each moves from £88,000 to £132,000. The council describes **one uplift of £44,000** for a variation. It gives no replacement for the £164,500 procurement total in the award. Leave that field alone. An explanation of an uplift also leaves open what authorised the variation.
+
+### Which end date?
+
+A [January 2026 correction](https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/000595-2026?limit=100&updatedTo=2026-12-01T23:59:59) to an NHS purchasing system for simulation and related technologies changes 26 March 2026 to 27 March 2028. Can the reader confirm the old date from the [original notice](https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/024186-2023?limit=100&updatedTo=2026-12-01T23:59:59)?
+
+The duration field gives 48 months. Its counterpart in the data feed gives 1,440 days. Neither supplies the old calendar date. The original deadline of **3 September 2027** is for receiving tenders. Copying that into a box for expiry would answer the wrong question.
+
+For a system within [regulation 5(4)(b)](https://www.legislation.gov.uk/uksi/2024/716/2026-12-01#regulation-5-4-b), the period of validity cannot be changed after 23 February 2026 and ends by the end of 23 February 2029. The correction was published on 6 January 2026. That tells us what was announced. Establishing when and how the period was validly changed needs the underlying records. [Test a later review of the system](#read-PR-01).
+
+### What can go in the report?
+
+Where the old rules still require a report, [regulation 84(3)](https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-02-23) permits a reference to information in the award notice. [The duty to document decisions](#read-unpaired) remains. The field checks here are a proposed way of keeping that reference useful. A change notice alone cannot settle what the decision file ought to say.
+
+On 15 December 2026 we compared the [daily XML archives](https://www.gov.uk/government/publications/open-contracting) with the [Find a Tender data feed](https://www.find-tender.service.gov.uk/Developer/Documentation). We took all 12 releases returned for East Suffolk’s procurement and the two named pairs for Hull and the NHS. The [query limit on updates](https://www.find-tender.service.gov.uk/apidocumentation/1.0/GET-ocdsReleasePackages) was 1 December at 23:59:59. These are two exports of the same service. They agree with the particulars transcribed from four earlier PDF readings. We could not check the page numbers against the PDF files.
+
+[Inspect the 16 pairs, source addresses and comparisons](corrections.json).
+
+[Contents](#read-contents)
+
+<a id="read-unpaired"></a>
+
+## When the dated page gives no answer
+
+An English council sent a contract notice to the publication service on 23 February 2025. It went online on 24 February. Does the council need the old written report when it awards the contract on 1 December 2026?
+
+**Yes, on the facts below.** On the day of the award, [the page for the report](https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2026-12-01) has a row of dots. The evidence the council needs is the receipt from the publication service.
+
+This is one of four comparisons we set aside (website · Compare the law at two dates, `comparison.html?status=unresolved#evidence`). On two pages the words arrived before the law took effect. On two others the words had gone, although the rules could still govern a purchase. We went back to all four.
+
+### Which notice went out?
+
+Take an ordinary, above-threshold purchase of supplies by an English council. Assume a valid open competition, a required contract notice and no special regime. The council has proof of submission under [regulation 51(2)](https://www.legislation.gov.uk/uksi/2015/102/regulation/51/2025-02-23). Follow [regulation 26(8)](https://www.legislation.gov.uk/uksi/2015/102/regulation/26/2025-02-23) to [regulation 49](https://www.legislation.gov.uk/uksi/2015/102/regulation/49/2025-02-23). Now read the saving.
+
+| Notice submitted on 23 February and published on 24 February | Which event had to precede 24 February 2025? | Did it? |
+| --- | --- | --- |
+| Required contract notice for this competition | [Submission for publication](https://www.legislation.gov.uk/uksi/2024/716/2026-12-01#regulation-5-3-c) | Yes |
+| Voluntary transparency notice in another purchase | [Publication itself](https://www.legislation.gov.uk/uksi/2024/716/2026-12-01#regulation-5-3-d) | No |
+
+The second row assumes the notice described in [regulation 99(3)(b)](https://www.legislation.gov.uk/uksi/2015/102/regulation/99/2025-02-23). It tests that route alone. Check the other routes, including earlier contact to begin a negotiated procedure, before ruling out a saving. A missing receipt leaves a question of proof. It cannot move the date of submission.
+
+[Section 119](https://www.legislation.gov.uk/ukpga/2023/54/section/119/enacted) and [Schedule 11, paragraph 5](https://www.legislation.gov.uk/ukpga/2023/54/schedule/11/paragraph/5/enacted) revoked the Public Contracts Regulations 2015. But [regulation 5 of the commencement regulations](https://www.legislation.gov.uk/uksi/2024/716/2026-12-01#regulation-5) preserves them for the first purchase, with modifications. In those circumstances [the new Act does not apply](https://www.legislation.gov.uk/uksi/2024/716/2026-12-01#regulation-5-4-a).
+
+This answers the question about regulation 1 (website · Compare the law at two dates, `comparison.html#uksi-2015-102-regulation-1`). Read [the last general text, paragraphs (7) to (9)](https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-02-23). Part 2 covers this English example and does not extend to Scotland. Part 4 has wider extent and separate exclusions for certain devolved functions. Carry the place and the identity of the buyer into the file alongside the receipt. [What to record at the changeover](#read-PR-01).
+
+### Which record must it keep?
+
+Here are three files on the same council’s desk. Assume each contract is awarded on 1 December 2026. Keep the subject matter and the type of buyer fixed.
+
+* **The saved open competition.** [Regulation 84(1)](https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-02-23) requires an individual report. Under paragraph (3) the council can refer to its [regulation 50 award notice](https://www.legislation.gov.uk/uksi/2015/102/regulation/50/2025-02-23) for the information the notice actually contains. A notice giving the value cannot tell you how the council handled a conflict of interest if it says nothing about that.
+* **A saved framework concluded in 2024.** Assume a valid four-year framework with one supplier and an award within its terms under [regulation 33(7)](https://www.legislation.gov.uk/uksi/2015/102/regulation/33/2025-02-23). Regulation 84(2) excuses the report. Change to a multi-supplier framework with competition reopened under paragraph (8)(c) and that excuse goes. In all these saved examples, paragraphs (7) to (9) require documentation of the decisions and at least three years’ retention from award. [Regulation 50(4)](https://www.legislation.gov.uk/uksi/2015/102/regulation/50/2025-02-23) also dispenses with a separate results notice for each contract under the framework. That exception reaches both kinds of framework award.
+* **A fresh competition begun in 2026.** Assume an open procedure under [section 21](https://www.legislation.gov.uk/ukpga/2023/54/section/21/2026-12-01), with no saving, defence or security contract, or special exception. The [section 50 award notice](https://www.legislation.gov.uk/ukpga/2023/54/section/50/2026-12-01) precedes entry into the contract. The [section 53 details notice](https://www.legislation.gov.uk/ukpga/2023/54/section/53/2026-12-01) follows it. [Section 98](https://www.legislation.gov.uk/ukpga/2023/54/section/98/2026-12-01) requires records explaining material decisions and records of relevant pre-contract communications with suppliers. If the council enters into the contract, the [three-year period](https://www.legislation.gov.uk/ukpga/2023/54/section/98/2026-12-01#section-98-4) begins on **entry**. There are separate rules for no award and for an award without entry. Longer duties can survive.
+
+A field called *award notice* could mean a record of an intended contract or a record of a result. The [proposal for reusing information](#read-PR-02) needs the regime, notice version and field being reused. [See what happened when a council published two corrections in the same minute](#read-corrections).
+
+### Who is buying?
+
+[Section 2 of the Procurement Act 2023 on 1 January 2025](https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-01-01) supplied a definition of contracting authority. It matched the enacted provision. It was awaiting [commencement](https://www.legislation.gov.uk/ukpga/2023/54/section/127/enacted). Even copying those words forward to the first day would give the wrong text.
+
+**24 February 2025.** The [commencement schedule](https://www.legislation.gov.uk/uksi/2024/716/2026-12-01#schedule) includes both sections 2 and 11. [Regulation 2 of SI 2024/959](https://www.legislation.gov.uk/uksi/2024/959/regulation/2/made) moved the start from October 2024. Section 11 matters because [regulation 1(2) of SI 2024/692](https://www.legislation.gov.uk/uksi/2024/692/regulation/1/made) ties a set of amendments to its commencement. [Regulation 47(2) and (3)](https://www.legislation.gov.uk/uksi/2024/692/regulation/47/made) qualified the exclusion of devolved Scottish authorities and inserted [section 115A](https://www.legislation.gov.uk/ukpga/2023/54/section/115A/2026-12-01). For one such authority participating in a reserved procurement arrangement, check who conducts the selection and whether subsection (4) covers the authority. Compare [23 February](https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-02-23) with [24 February](https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-02-24).
+
+**6 January 2026.** [Section 32(3) of the Employment Rights Act 2025](https://www.legislation.gov.uk/ukpga/2025/36/section/32/enacted) added [subsection (1A)](https://www.legislation.gov.uk/ukpga/2023/54/section/2/2026-12-01#section-2-1A). It points to a [special meaning for Scottish contracts in Part 5A](https://www.legislation.gov.uk/ukpga/2023/54/section/83B/2026-12-01). [The appointment](https://www.legislation.gov.uk/uksi/2026/3/made#regulation-2-16-b) was limited to making regulations or preparing and publishing a code. The appearance of the new line does not establish a general duty on buyers.
+
+**16 July 2026.** The words [the day before](https://www.legislation.gov.uk/ukpga/2023/54/section/2/2026-07-15) and [on the day](https://www.legislation.gov.uk/ukpga/2023/54/section/2/2026-07-16) match. Yet [regulation 7 of SI 2026/833](https://www.legislation.gov.uk/uksi/2026/833/made#regulation-7) prevents [the company called BCo](https://www.legislation.gov.uk/uksi/2026/832/regulation/2/made) and its group undertakings from being treated as contracting authorities for this Act while BCo is wholly owned by the Secretary of State or is wholly owned by a group undertaking wholly owned by the Secretary of State. We checked the condition in the instrument. We did not investigate the company’s ownership.
+
+### When does the council have to send the data?
+
+For a road closure, first separate the power, the regulations and the order.
+
+1. **15 May 2026.** [Section 93 of the Automated Vehicles Act 2024](https://www.legislation.gov.uk/ukpga/2024/10/section/93/2025-01-01) was waiting for [appointment](https://www.legislation.gov.uk/ukpga/2024/10/section/99/enacted) at the baseline. The section reads the same on [14 May](https://www.legislation.gov.uk/ukpga/2024/10/section/93/2026-05-14) and [15 May](https://www.legislation.gov.uk/ukpga/2024/10/section/93/2026-05-15). [Regulation 2(b)](https://www.legislation.gov.uk/uksi/2026/437/made#regulation-2-b) brought it into force on the latter day. It empowers the Secretary of State for England and the Welsh Ministers for Wales to require information by regulations.
+2. **16 November 2026.** The Secretary of State made [the English regulations](https://www.legislation.gov.uk/uksi/2026/1202/made). They were laid on 19 November. The dated XML request for 1 December returned a missing page. We used the original instrument and checked its printed copy. On 1 December the first reporting phase was still ahead.
+3. **11 February 2027.** The [first phase](https://www.legislation.gov.uk/uksi/2026/1202/made#regulation-1) is due to begin. But [regulation 3](https://www.legislation.gov.uk/uksi/2026/1202/made#regulation-3) says **after** the commencement date. On the printed words an order made on 11 February itself is outside paragraph (1). The same order made on 12 February is inside, assuming no exclusion. An order made on 10 February and taking effect on 12 February still has a making date of 10 February.
+
+There is a second way in. If the later order amends an order made **before** 11 February, paragraphs (2) and (3) bring in just the amended provisions of that older order. A measure made on 11 February falls between *before* and *after* here too. Compare [the printed rule](https://www.legislation.gov.uk/uksi/2026/1202/pdfs/uksi_20261202_en.pdf#page=2) with [the Department’s summary at paragraph 5.7](https://www.legislation.gov.uk/uksi/2026/1202/pdfs/uksiem_20261202_en_001.pdf#page=3). Flag the day itself for review before using a rule that starts every record on 11 February.
+
+### One minute later
+
+For a covered [section 14 order](https://www.legislation.gov.uk/ukpga/1984/27/section/14/2026-12-01) send the basic information electronically on the day the authority makes the order. That includes the making date, the date it comes into force, its duration or expected duration and the restrictions and exceptions. See [regulations 4, 5 and 8](https://www.legislation.gov.uk/uksi/2026/1202/made). For a section 14 notice use the day of issue. The cross-reference to [regulation 10(2) of the 1992 procedure regulations](https://www.legislation.gov.uk/uksi/1992/1215/regulation/10/made) is to the procedure for the notice, which includes its date and maximum duration.
+
+Under [regulation 7](https://www.legislation.gov.uk/uksi/2026/1202/made#regulation-7) a second phase, due on **2 October 2028**, adds actual start and stop times for the authority’s own works. Take a qualifying new measure in that phase, on an ordinary day with no clock change.
+
+| Actual start or stop | Latest submission of that time |
+| --- | --- |
+| 07:59 | 10:00 the same day |
+| 08:00 | 10:00 the same day |
+| 16:30 | 18:30 the same day |
+| 16:31 | 10:00 the next day |
+
+That last minute moves the deadline by fifteen and a half hours. [Regulation 9(4) and (5)](https://www.legislation.gov.uk/uksi/2026/1202/made#regulation-9) uses the next day here. The separate rule for [correcting inaccurate data](https://www.legislation.gov.uk/uksi/2026/1202/made#regulation-10) allows two working days beginning with the date the authority became aware. These examples use exact whole minutes. They make no assumption about rounding seconds or handling an authority’s existing orders when the second phase begins.
+
+The legal expiry of the restriction is a different question again. Return to [section 15](https://www.legislation.gov.uk/ukpga/1984/27/section/15/2026-12-01) and [the proposal for checking road closures](#read-TRA-01). Both future phases above describe the instrument as made. Recheck later legislation before using them.
+
+### What the second retrieval established
+
+On 15 December 2026 we obtained fresh copies of the eight original XML files and checked each provision on either side of the change. Seven pairs of original and fresh files matched byte for byte. In the eighth, four amendment records had their attributes in a different order. All eight matched after XML canonicalisation.
+
+All four exclusions remain in [the original comparison](#read-changes). A repealed page cannot supply the words of a saved rule. An enacted text cannot prove that the provision was yet in general operation. Preparatory acts may have separate authority under [section 13 of the Interpretation Act 1978](https://www.legislation.gov.uk/ukpga/1978/30/section/13/2025-01-01). [Inspect the observations, source locations and worked examples](versions.json).
 
 [Contents](#read-contents)
 
@@ -5807,7 +6481,7 @@ A resident seeking records about land may have rights under environmental inform
 A new Act can simplify future procurement while increasing the reconstruction work on a live contract. By 1 January 2025 the general transition was scheduled for 24 February. Different trigger events preserve existing procedures, some with modified duties. A tender submission date or contract signature alone cannot determine the governing regime. The 2015 reporting rules also illustrate that an apparent duplicate can be satisfied by a reference, while a separate obligation to justify the decision survives.
 
 - [The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2024 · regulation 5 · 1 January 2025](https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01)
-- [Procurement Act 2023 amended commencement and saving provisions · as made](https://www.legislation.gov.uk/uksi/2024/959/made)
+- [The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) (Amendment) Regulations 2024 · as made](https://www.legislation.gov.uk/uksi/2024/959/made)
 - [The Public Contracts Regulations 2015 · regulation 84 · 1 January 2025](https://www.legislation.gov.uk/uksi/2015/102/regulation/84/2025-01-01)
 - [The Public Contracts Regulations 2015 · regulation 1 · 1 January 2025](https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01)
 - [Procurement Act 2023 · section 2 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-01-01)
@@ -5987,7 +6661,7 @@ High confidence in the located dependency; moderate in the finite-model comparis
 
 ### HOU-02 · Test deposit advice against four separate clocks
 
-**Does a landlord always have a month to protect a deposit?** No. For a covered private tenancy in Northern Ireland, count from and include the day the landlord receives the deposit. The scheme requirements have a 28-day limit and the information duty has a 35-day limit.
+**Does a landlord always have a month to protect a deposit?** No. In Northern Ireland the deposit must be dealt with under an approved scheme from receipt. Since 1 April 2023, a landlord receiving a covered deposit has 28 days to meet the initial scheme requirements and 35 days to give the prescribed information. Count the day of receipt as day one.
 
 UK comparison
 
@@ -8534,7 +9208,7 @@ Strong evidence of distinct trigger events. Actual recosting, dispute reduction 
 #### Sources
 
 - [The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2024 · regulation 5 · 1 January 2025](https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01)
-- [Procurement Act 2023 amended commencement and saving provisions · as made](https://www.legislation.gov.uk/uksi/2024/959/made)
+- [The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) (Amendment) Regulations 2024 · as made](https://www.legislation.gov.uk/uksi/2024/959/made)
 - [The Public Contracts Regulations 2015 · regulation 1 · 1 January 2025](https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01)
 - [Procurement Act 2023 · section 2 · 1 January 2025](https://www.legislation.gov.uk/ukpga/2023/54/section/2/2025-01-01)
 
@@ -9597,7 +10271,7 @@ SI 2024/716 reg 5(2), (3)(c)–(e), (4) distinguishes submission, actual publica
 Accept a field recording the actual legal trigger and proof rather than a mandatory notice identifier for every file. Keep separate legal review for cross-border procurements and no claim of universal UK coverage.
 
 - [The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2024 · regulation 5 · 1 January 2025](https://www.legislation.gov.uk/uksi/2024/716/regulation/5/2025-01-01)
-- [Procurement Act 2023 amended commencement and saving provisions · as made](https://www.legislation.gov.uk/uksi/2024/959/made)
+- [The Procurement Act 2023 (Commencement No. 3 and Transitional and Saving Provisions) (Amendment) Regulations 2024 · as made](https://www.legislation.gov.uk/uksi/2024/959/made)
 - [The Public Contracts Regulations 2015 · regulation 1 · 1 January 2025](https://www.legislation.gov.uk/uksi/2015/102/regulation/1/2025-01-01)
 
 [Objections and decisions](#read-reviews) · [Contents](#read-contents)
@@ -10105,6 +10779,8 @@ The source entries and evidence registers identify the publisher, edition and da
 
 Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The National Archives and the contributing legislatures supply the legislation and explanatory material on legislation.gov.uk. The contribution study uses the Law Commission’s [Law of Contract, Report on Contribution](https://assets.publishing.service.gov.uk/media/5a7cddefed915d71e1e4e1db/0181.pdf), Law Com No 79, HC 181 (1977), as supplied by GOV.UK. The study records identify the departments and other bodies responsible for the statistical returns.
 
+Contains public sector information from Find a Tender, published by the Cabinet Office under the Open Government Licence v3.0. The notice study uses selected fields from the [daily XML and open contracting data](https://www.gov.uk/government/publications/open-contracting) for East Suffolk Council, Hull City Council and Guy’s and St Thomas’ NHS Foundation Trust.
+
 Contains Parliamentary information licensed under the [Open Parliament Licence v3.0](https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/).
 
 Contains information licensed under the [Scottish Parliament Copyright Licence](https://www.parliament.scot/about/copyright). The election study includes page 2 of the Scottish Parliament’s *Minutes of Proceedings*, 17 December 2024. The register gives separate digests for that extract and the complete source.
@@ -10120,7 +10796,7 @@ The following credits follow the [ICO’s terms of reuse](https://ico.org.uk/glo
 
 ## Decisions of the courts
 
-Short extracts identify the point under discussion. For the full reasons and the publisher’s terms, follow the judgment links. The Supreme Court studies give paragraph and page references. The research archives omit the Court’s full judgments.
+Short extracts identify the point under discussion. For the full reasons and the publisher’s terms, follow the judgment links. The Supreme Court studies give paragraph and page references. The research archives omit the Court’s full judgments. The right-to-manage search includes publication metadata from GOV.UK and search results by physical sheet. It omits the tribunal texts and the OCR copies. The earlier decisions study records receipt details and comparisons. Follow the links in the registers for the source materials.
 
 * [*Michael O’Donnell v Department for Communities* [2020] NICA 36](https://www.judiciaryni.uk/files/judiciaryni/decisions/Michael%20O%27Donnell%20v%20Department%20for%20Communities.pdf), © Crown copyright, [Judiciary NI](https://www.judiciaryni.uk/crown-copyright).
 * [*British Airways plc v De Mello* [2024] EAT 53](https://assets.publishing.service.gov.uk/media/662247d849d7b8813ba7e4fb/British_Airways_PLC_v_Ms_T_De_Mello_and_Others__2024__EAT_53.pdf) and [*Deksne v Ambitions Ltd* [2024] EAT 171](https://assets.publishing.service.gov.uk/media/673b0a98fc572967fe66a919/Ms_A_Deksne_v_Ambitions_Ltd__2024__EAT_171.pdf), © EAT 2024.

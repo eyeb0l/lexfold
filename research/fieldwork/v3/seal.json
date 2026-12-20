@@ -1,0 +1,74 @@
+{
+  "protocol_version": 3,
+  "date": "2026-12-15",
+  "status": "Unadministered design. No participants, results or live draw.",
+  "design": {
+    "forms": 2,
+    "files": 16,
+    "outcomes": 26,
+    "places": 32,
+    "orders": 8,
+    "planned_seconds": 1200,
+    "abstract_mark_sequences": 65536
+  },
+  "previous_sources": {
+    "gate": "aed120e47dab5d11c152ca0fd68a86cabec73aa8443591d4d06ff503754a96a2",
+    "original": "e1536b46c1cfe3c619f50b27d492b849d7962deba92c8165031ed33bc441a9ef",
+    "fraction_change": "ffc8d69f5a20f68a26cb6a50d1b4d983409565a1d9360bb8cb928d30fc12e4a4",
+    "money_change": "38c3c99f3cf9f4675ba037940f5e08cd5362df9ef3c0efa52f4345ce29fa9a92"
+  },
+  "sha256": {
+    "../../../tools/field_revision.py": "4766a5bf3260344d50ec8faa338f4af3b3d21eb962afc89331010ad3a2d75655",
+    "../../../tools/field_sheets.py": "3d2ba4b0b813f2d47116329bf30f0e5631664eb2a8ec6f76ba25e06003e675ab",
+    "../assurance.json": "68e6f79f6f8485396927b27d0ffc78e4d7281da2db7b0267209af932d5594e2d",
+    "../card.md": "cb77a2d3a1524e7e2c7199bd02c42776d030271ff8dcb96a1ab1f91009bf209d",
+    "../keys.json": "a865f902b1373c28241533487b64f5ee5ea0355721da7db991df65b475b5293b",
+    "../sources.md": "94b76a39f01a9f7bf0d992b109ad2cbb19017fcc02c9e55c9dce32f5860b0c36",
+    "../study.py": "1057051910684b42397dec54d3c171795cef1547b0456c9a60a4760cdd47e6f6",
+    "../verify.py": "4a52862da3a62855aa9c4d4e8e5216ca43ba3ee17d9311faab1c730ae9fef419",
+    "README.md": "76cdccd94eab8c80b54983026628bbff9a092e3b1a61750842d67c6254ebba94",
+    "assessor.md": "81042dedd6aea45f539ee4feef2536c11d912d09edafb85691b021458aa407e4",
+    "cases.json": "35e1240ea98d6d9ab09a23dbbeecee5e6b81858fbe811b6a5988192aad52e163",
+    "check.py": "ecdd9901ce06eafe494532b95235df2c30fd96b59ce4f1b894014318e084b070",
+    "design.py": "cb758f333ddf435963b8ef10047145c922f10a82020cd42bef1ef29bd353a538",
+    "intro.md": "2a5255aaa6fc8492dcc6aae174f04b00c2750216fc7dd5d85f563e612a1cbe16",
+    "key.csv": "105ecc18a5b02e24e26dd47da7650765e5edaa953b381b0270f40e1f90c1b946",
+    "materials.py": "54f3f6e90ab4b10fd7d339a8b716efeba90793b1fbef187c8fae80088c703a8a",
+    "operations.md": "bffaea8294f5c0b2a7614adce88233e921288d40bc9062d0dbb8c4ad555455b1",
+    "practice.md": "8be46fc8ce7121b03b93be1a0cbc54cc22017c1dc6da4fbd02c4700af2e178ab",
+    "records.md": "505ed1d916fd22abca57f7cafdda45fee3149149156d62db73dad22d6e80b541",
+    "review.md": "5f51239c175b4dead445cdfa1b08b014325ae4525a4c0fc9c5812cb52a722a54",
+    "score.py": "499eee799c80127673dfbeb83134016fdb78f1a6fcb1a54cddd6e80b5a1eac53",
+    "test_revision.py": "5da1a6100f16df80fed827d184e10569689ec835b2286dce866edcbc094544b5",
+    "volunteer.md": "4e46f2dd5fb068c3c603e4000cc973df08a8d748995c8ebccefb0f18031f343d"
+  },
+  "readers": {
+    "A/A1.md": "2caa1fea28989397050cb6e52f629aa4b3699544e85a3d0d800b06c0f3b689e5",
+    "A/A2.md": "2aed2f106bdba03768e9db0e3106e53d5ceada897cd4c58d5cb979a5747d6f2f",
+    "A/A3.md": "84f9ea9ed8fda49a09faa589c5d99aab23bae9e5b2a414ecb4de3ae92de6ad1c",
+    "A/A4.md": "10c1ce3550a9a9da90d4c9ffef13e92096e58da45d182071aa81153fb3babbf5",
+    "A/A5.md": "c66ad01fff842c0e5d9d438b58fa6de1621f1d0b214e319dd4b91d5f32c6c55a",
+    "A/A6.md": "0e70d3328348018ec04cfa6ab32619d37dbe33b1c811028f48eeb502161f1396",
+    "A/A7.md": "ecc77bf3e7cb71dee709cf7c9e5b749af92f4bebc6d1d26f0aa83ef1eafd684f",
+    "A/A8.md": "99457edc2def7932a4de3da95d25d60f5165b8b6d0ca4e60945dfb6d61ddbcf4",
+    "A/intro.md": "6b32b467ffde445a5f932e33639628a58254ae9344741ac8f70efe48dabc585a",
+    "B/B1.md": "7ea38c174356143adde9c2679e9f6cc033d723814a4dbb728378ee104fa4b0c4",
+    "B/B2.md": "18d8886ac015591d4185cd0db0ce85145e8ed44c5a1b2d13b2984466619fae6f",
+    "B/B3.md": "ab896e219fa8909d6bf24de846c6a31ca38f5e240ad5d6fbccfb01a64fad8b1b",
+    "B/B4.md": "04bbb88e1170c870a0f517bafebae0d6d30dd99053c78e9a47c2328c5be734f7",
+    "B/B5.md": "3d41e96281847fc88e9076ed1e95354891774f547272a9b810adee0eeac6eb22",
+    "B/B6.md": "ba0695935b535d196a46a7983296cfa14d6fd994c3c9f9467b845dc35ac77b74",
+    "B/B7.md": "8284e211191029522b8955197bf03c4fb34b420ced07c7b94ba39e6ac557b0f0",
+    "B/B8.md": "f33ebc0a016a017cbce1127ceb7e427c0fb4528c9e3bc4805e2876678159dfdd",
+    "B/intro.md": "e20f755401dc9b58dcbb5ba0f2e8de4d5dbe93bc835c36a992454a227f591c98",
+    "card.md": "fff5058595f242ab42c8b54105a2cbe6d97f25d15faa80b899fc503f73b80e21",
+    "sources.md": "4307ed628c8d6c200031d2a9986c8976ad2c3ebad7f06e5f1cca89e3dbd60c30"
+  },
+  "review": {
+    "brief.md": "af3942923a5ffc81babeeb7f488ee31e74d0ca1b7573294dbd66d12a6dd397f7",
+    "return.csv": "93bb262e69dad9e40fe8dd20a10a82847169b088d6c5de89843b9d3a5fb79a0b"
+  },
+  "results": {
+    "results.json": "833356d74be72fba6e93e18bc82f9b31ee0423f6e1ec0b9f53560f08417b9293"
+  }
+}

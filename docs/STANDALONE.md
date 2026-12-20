@@ -15,8 +15,8 @@ which axioms the named proofs use.
 
 ## What is in the files
 
-Each of the 32 [registered Lean studies](../tests/research.toml) has one
-reading copy. The catalogue lists the 352 results named by the studies’
+Each of the 34 [registered Lean studies](../tests/research.toml) has one
+reading copy. The catalogue lists the 374 results named by the studies’
 independent statement checks. Each line number refers to the downloaded file,
 starting at 1. Displayed theorem headers collapse whitespace. The full source
 gives the surrounding namespace, variables and definitions.
@@ -30,6 +30,8 @@ import or repeated `import Init`. It preserves proofs, definitions and data.
 | `Authority.lean` | Both `Savings` and `History`, including the dated entries |
 | `Timeline.lean` | `Timeline`, the 92 pairs in `Decisions` and the proofs in `Observed` |
 | `Certificate.lean` | The complete uncompressed [annual certificate](../research/annual/certificate/README.md), including the 19,542 link records and intermediate proofs |
+| `Holdings.lean` | `Membership` followed by the [joint and multiple holdings study](../research/judgments/management/holdings/README.md) |
+| `Capacity.lean` | The [shared and separate questions study](../research/judgments/management/capacity/README.md), including both tests for missing records |
 | `Filing.lean` | `Timing` followed by `Filing` |
 | `Inputs.lean` and `Carry.lean` | Each includes `Switch` before its own study |
 | `Review.lean` | The formal study’s `Rules` followed by the validation study’s `Boundaries` |
@@ -67,5 +69,5 @@ rule would work in practice.
 For the independent type checks, comparisons, deliberate changes and proof
 exports, follow the [research replay instructions](REPLAY.md). The registered
 drivers for the annual certificate, authority and territories use Lean
-directly. The other 29 also run six checkers on exported proofs. The
+directly. The other 31 also run six checkers on exported proofs. The
 standalone command does not repeat those study-specific tests.

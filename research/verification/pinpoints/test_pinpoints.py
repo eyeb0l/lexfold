@@ -5,6 +5,8 @@ from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
+from urllib.parse import urldefrag
 from xml.etree import ElementTree as ET
 
 import atlas_marks
@@ -185,7 +187,91 @@ class TitleMarks(unittest.TestCase):
             title_marks.sensitivity([hit, hit], notes, graph)
 
 
+class IncrementalEvidence(unittest.TestCase):
+    def setUp(self):
+        self.paper = "https://example.org/volume.pdf"
+        self.old = {
+            self.paper: dict(sha256="a"*64, observed="2026-11-30", pages=4, register="study"),
+            BASE: dict(sha256="b"*64, observed="2026-12-01", targets={"regulation-2-1": "id"}),
+        }
+        self.links = [self.paper + "#page=3", PIN, "https://example.org/new#one"]
+        self.digest = record.sha256(record.serial(self.old)).hexdigest()
+
+    def extend(self, new):
+        with patch.object(record, "project", return_value=new) as project:
+            result = record.extend(self.links, [], self.old, self.digest)
+            if BASE + "#other" not in self.links:
+                self.assertNotIn(PIN, project.call_args.args[0])
+        return result
+
+    def test_preserve_untouched_receipts_and_count_the_same_paper(self):
+        paper = dict(sha256="a"*64, observed="2026-12-14", pages=4)
+        page = dict(sha256="c"*64, observed="2026-12-14", targets={"one": "id"})
+        updated = self.extend({self.paper: paper, "https://example.org/new": page})
+        self.assertEqual(updated, {BASE: self.old[BASE], self.paper: paper, "https://example.org/new": page})
+        self.assertEqual(classify(self.links[0], self.old), "reported-pages")
+        self.assertEqual(classify(self.links[0], updated), "counted-pages")
+        for change in (dict(sha256="d"*64), dict(pages=3)):
+            with self.assertRaisesRegex(ValueError, "Different"):
+                self.extend({self.paper: paper | change})
+
+    def test_cannot_drop_a_destination_or_change_the_input(self):
+        self.links.remove(PIN)
+        with self.assertRaisesRegex(ValueError, "Missing previously observed address"):
+            self.extend({})
+        self.links.append(BASE + "#other")
+        with self.assertRaisesRegex(ValueError, "Missing previously observed target"):
+            self.extend({})
+        self.old[BASE]["observed"] = "2026-12-08"
+        with self.assertRaisesRegex(ValueError, "Previous observations changed"):
+            self.extend({})
+
+    def test_new_anchor_on_same_copy_needs_complete_evidence(self):
+        self.links.append(BASE + "#other")
+        with self.assertRaisesRegex(ValueError, "Supply the original"):
+            self.extend({})
+        page = dict(sha256="b"*64, observed="2026-12-15", targets={"other": "name"})
+        with self.assertRaisesRegex(ValueError, "Changed target"):
+            self.extend({BASE: page})
+        page["targets"]["regulation-2-1"] = "id"
+        updated = self.extend({BASE: page})
+        self.assertEqual(updated[BASE]["observed"], "2026-12-01")
+        self.assertEqual(classify(self.links[-1], updated), "name")
+        self.assertEqual(self.old[BASE]["targets"], {"regulation-2-1": "id"})
+
+
 class Evidence(unittest.TestCase):
+    def test_failed_requests_have_their_own_receipts(self):
+        folder = Path(__file__).parent
+        retries = json.loads((folder/"retries.json").read_bytes())
+        rows = retries["documents"]
+        self.assertEqual(Counter(row["http"] for row in rows), {403: 27, 202: 10, 0: 1})
+        self.assertEqual(len(set(row["url"] for row in rows)), 38)
+        for row in rows:
+            self.assertEqual(row["observed"][:10], retries["date"])
+            self.assertEqual(row["http"] == 403, row["bytes"] > 0)
+            self.assertRegex(row["sha256"], r"^[a-f0-9]{64}$")
+            self.assertNotIn("pages", row)
+        attempted = {row["url"]+"#page="+str(n) for row in rows for n in row["wanted"]}
+        self.assertEqual(len(attempted), 52)
+        before = set(retries["unmatched_reading_pages"])
+        self.assertEqual(len(before), 5)
+        self.assertTrue(before <= attempted)
+        study = folder.parents[1]/"judgments/whole/follow/reports/results.json"
+        reports = json.loads(study.read_bytes())["direction_register"]
+        earlier = {ref["original"] for refs in reports.values() for ref in refs}
+        self.assertEqual(earlier | {retries["bill"]["url"]}, before)
+        checked = json.loads(record.gzip.decompress(record.OBSERVATIONS.read_bytes()))
+        for entries in reports.values():
+            for ref in entries:
+                self.assertNotEqual(urldefrag(ref["original"]).url, urldefrag(ref["url"]).url)
+                self.assertEqual(classify(ref["url"], checked), "counted-pages")
+        outstanding = [r for r in record.read(record.RESULTS)["review"] if r["result"] == "unchecked-pdf"]
+        # A later, successful direct check must be allowed to shrink this list.
+        for row in outstanding:
+            if row["url"] in attempted:
+                self.assertEqual(row["url"] in before, not any(r["match"] == "link" for r in row["readings"]))
+
     def test_subordinate_identifier_does_not_overrule_printed_number(self):
         raw = b'''<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation">
                   <P1 IdURI="http://www.legislation.gov.uk/id/a/2000/1/rule/19.14">

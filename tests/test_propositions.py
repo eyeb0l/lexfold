@@ -27,10 +27,10 @@ class Guide(unittest.TestCase):
         cls.readings = descriptions()
 
     def test_each_study_can_be_found_and_checked(self):
-        self.assertEqual(len(self.index), 32)
+        self.assertEqual(len(self.index), 34)
         self.assertEqual({s["folder"] for s in self.index}, set(self.inventory))
-        self.assertEqual(sum(1 for s in self.index if s["checkers"]), 29)
-        self.assertEqual(sum(len(s["claims"]) for s in self.index if s["checkers"]), 327)
+        self.assertEqual(sum(1 for s in self.index if s["checkers"]), 31)
+        self.assertEqual(sum(len(s["claims"]) for s in self.index if s["checkers"]), 349)
         links = [s["anchor"] for s in self.index]
         names = []
         for study in self.index:
@@ -44,7 +44,7 @@ class Guide(unittest.TestCase):
                 self.assertTrue(claim["formal"].startswith("theorem "))
                 names.append(claim["name"])
                 links.append(claim["anchor"])
-        self.assertEqual(len(names),352)
+        self.assertEqual(len(names),374)
         self.assertEqual(len(names),len(set(names)))
         self.assertEqual(len(links),len(set(links)))
 

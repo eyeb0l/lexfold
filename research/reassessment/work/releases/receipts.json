@@ -1,0 +1,317 @@
+{
+  "archives": {
+    "2023-08-17": {
+      "bytes": 447175,
+      "catalogue": "august-20232",
+      "file": "ukft-august.zip",
+      "http": 200,
+      "observed": "2026-12-15T20:03:30+00:00",
+      "sha256": "7ad2b978a2d6d3324bd65039c6240463f902dcb68d5539046dd5f754eab82958",
+      "url": "https://cdp-sirsi-production-fts-471112843276.s3.eu-west-2.amazonaws.com/Harvester/2023-08/UK%20Public%20Procurement%20Notices%20-%2017th%20August%202023.zip"
+    },
+    "2024-03-08": {
+      "bytes": 501112,
+      "catalogue": "march-2024",
+      "file": "ukft-march8.zip",
+      "http": 200,
+      "observed": "2026-12-15T20:05:31+00:00",
+      "sha256": "260beb220e37f9faa9f9406aba70aa8859dc9d438c044f78b66779e604dd381d",
+      "url": "https://cdp-sirsi-production-fts-471112843276.s3.eu-west-2.amazonaws.com/Harvester/2024-03/UK%20Public%20Procurement%20Notices%20-%208th%20March%202024.zip"
+    },
+    "2024-04-03": {
+      "bytes": 491766,
+      "catalogue": "april-2024",
+      "file": "ukft-april3.zip",
+      "http": 200,
+      "observed": "2026-12-15T20:05:29+00:00",
+      "sha256": "872936a621e58c7098bcd0dcadd443f800463eeac742dc24b5684bd3a2a4e8da",
+      "url": "https://cdp-sirsi-production-fts-471112843276.s3.eu-west-2.amazonaws.com/Harvester/2024-04/UK%20Public%20Procurement%20Notices%20-%203rd%20April%202024.zip"
+    },
+    "2025-02-14": {
+      "bytes": 728861,
+      "catalogue": "february-2025",
+      "file": "ukft-february.zip",
+      "http": 200,
+      "observed": "2026-12-15T20:03:33+00:00",
+      "sha256": "7d94b01c4a1ce5a6a7d5e0901336c8dc293f96178347e1589b90d94a98889118",
+      "url": "https://cdp-sirsi-production-fts-471112843276.s3.eu-west-2.amazonaws.com/Harvester/2025-02/UK%20Public%20Procurement%20Notices%20-%2014th%20February%202025.zip"
+    },
+    "2025-02-20": {
+      "bytes": 1453786,
+      "catalogue": "february-2025",
+      "file": "ukft-february20.zip",
+      "http": 200,
+      "observed": "2026-12-15T20:05:27+00:00",
+      "sha256": "406571a63434a2fdfaf6689f939c8f65fc1baa8b288630b31d0c631fdd24ada6",
+      "url": "https://cdp-sirsi-production-fts-471112843276.s3.eu-west-2.amazonaws.com/Harvester/2025-02/UK%20Public%20Procurement%20Notices%20-%2020th%20February%202025.zip"
+    },
+    "2025-09-18": {
+      "bytes": 897545,
+      "catalogue": "september-2025",
+      "file": "ukft-september.zip",
+      "http": 200,
+      "observed": "2026-12-15T20:03:35+00:00",
+      "sha256": "172853717561600ebe1317b6b3e9e9e2c07166d64bd743f5d3c249f6ee7c7816",
+      "url": "https://cdp-sirsi-production-fts-471112843276.s3.eu-west-2.amazonaws.com/Harvester/2025-09/UK%20Public%20Procurement%20Notices%20-%2018th%20September%202025.zip"
+    },
+    "2025-12-05": {
+      "bytes": 1096613,
+      "catalogue": "december-2025",
+      "file": "ukft-december.zip",
+      "http": 200,
+      "observed": "2026-12-15T20:03:37+00:00",
+      "sha256": "039cecbd771e72ad99c5d3d8a1295cdea5e8704fbfee831d401f6671ccc00d71",
+      "url": "https://cdp-sirsi-production-fts-471112843276.s3.eu-west-2.amazonaws.com/Harvester/2025-12/UK%20Public%20Procurement%20Notices%20-%205th%20December%202025.zip"
+    },
+    "2026-01-06": {
+      "bytes": 847675,
+      "catalogue": "january-2026",
+      "file": "ukft-january.zip",
+      "http": 200,
+      "observed": "2026-12-15T20:03:31+00:00",
+      "sha256": "291589cb9190f5459b9bd6fbf8cdba456159c1eaafeac12277480dbda7e16ee0",
+      "url": "https://cdp-sirsi-production-fts-471112843276.s3.eu-west-2.amazonaws.com/Harvester/2026-01/UK%20Public%20Procurement%20Notices%20-%206th%20January%202026.zip"
+    }
+  },
+  "catalogues": {
+    "april-2024": {
+      "bytes": 24417,
+      "file": "cat-april-2024.json",
+      "http": 200,
+      "observed": "2026-12-15T20:05:20+00:00",
+      "sha256": "ece7b05d062ebc3620de7c8d7ce6e9847680ef20dee9303ad693a8fb278c05f0",
+      "url": "https://ckan.publishing.service.gov.uk/api/3/action/package_show?id=uk-public-procurement-notices-april-2024"
+    },
+    "august-20232": {
+      "bytes": 26023,
+      "file": "cat-august-20232.json",
+      "http": 200,
+      "observed": "2026-12-15T20:02:48+00:00",
+      "sha256": "f1a10e1a6030a49300c4cc114ff8139555ff5375f58d5db77201bee159a338b7",
+      "url": "https://ckan.publishing.service.gov.uk/api/3/action/package_show?id=uk-public-procurement-notices-august-20232"
+    },
+    "december-2025": {
+      "bytes": 24600,
+      "file": "cat-december-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:02:54+00:00",
+      "sha256": "3e541d6f301d44fd485ba98c4a0bfffb8192f7ca0865b126d7cd6a5ec4e83618",
+      "url": "https://ckan.publishing.service.gov.uk/api/3/action/package_show?id=uk-public-procurement-notices-december-2025"
+    },
+    "february-2025": {
+      "bytes": 22272,
+      "file": "cat-february-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:02:50+00:00",
+      "sha256": "0ae3c4de1627c6292174b72620da3dafd86d7c9878e15bb108c5ea44d73ea2fa",
+      "url": "https://ckan.publishing.service.gov.uk/api/3/action/package_show?id=uk-public-procurement-notices-february-2025"
+    },
+    "january-2026": {
+      "bytes": 25315,
+      "file": "cat-january-2026.json",
+      "http": 200,
+      "observed": "2026-12-15T20:02:56+00:00",
+      "sha256": "b05bf6490d8eaf33ca413a90330a7acb164a5ecbad2a02b82846ec1e0d3fc492",
+      "url": "https://ckan.publishing.service.gov.uk/api/3/action/package_show?id=uk-public-procurement-notices-january-2026"
+    },
+    "march-2024": {
+      "bytes": 23647,
+      "file": "cat-march-2024.json",
+      "http": 200,
+      "observed": "2026-12-15T20:05:18+00:00",
+      "sha256": "e133eb166169cabfb8dc215bed2ef84652a8ad87b63417e5d1ccea6e742a5814",
+      "url": "https://ckan.publishing.service.gov.uk/api/3/action/package_show?id=uk-public-procurement-notices-march-2024"
+    },
+    "september-2025": {
+      "bytes": 24661,
+      "file": "cat-september-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:02:52+00:00",
+      "sha256": "3de975012da5e4cc1ba282c9b1c90e419f71471d9c9a4f288e6566c160247885",
+      "url": "https://ckan.publishing.service.gov.uk/api/3/action/package_show?id=uk-public-procurement-notices-september-2025"
+    }
+  },
+  "manual": {
+    "bytes": 20851,
+    "file": "ftapi-doc.html",
+    "http": 200,
+    "observed": "2026-12-15T20:01:20+00:00",
+    "sha256": "965c43ca6a3577f17db3b26745b2772b941ba979fc5414e9790df4d52d69964b",
+    "title": "GET /api/{version}/ocdsReleasePackages",
+    "url": "https://www.find-tender.service.gov.uk/apidocumentation/1.0/GET-ocdsReleasePackages"
+  },
+  "notices": {
+    "000595-2026": {
+      "bytes": 5318,
+      "file": "notice-000595-2026.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:07+00:00",
+      "sha256": "d75dec3565d857808a5ff41e25829e901997565f150b9d0df0b6adf757312a3e",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/000595-2026?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "005205-2025": {
+      "bytes": 10406,
+      "file": "notice-005205-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:07+00:00",
+      "sha256": "fbac406ca0e2d17a38d4cb16728f0eb80ab4bd6589e845a7297b236ce02a17c5",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005205-2025?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "005232-2025": {
+      "bytes": 4766,
+      "file": "notice-005232-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:07+00:00",
+      "sha256": "ac5890bbbaddc04098757257287d6b9aba40ef380cb63742331508c7b2c70a2b",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005232-2025?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "005233-2025": {
+      "bytes": 4766,
+      "file": "notice-005233-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:07+00:00",
+      "sha256": "cd7d1b3a8eedda178b43e650b249a5779000f1affcbf7de545f87ec9f10c3876",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005233-2025?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "005234-2025": {
+      "bytes": 4807,
+      "file": "notice-005234-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:08+00:00",
+      "sha256": "7a847e89eac83c970303aca336e3f5342aa05aff94f32b677fd06aa065ae1ec3",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005234-2025?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "005237-2025": {
+      "bytes": 4811,
+      "file": "notice-005237-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:08+00:00",
+      "sha256": "72a6ded1e917462ff29468997e4e3e7c6f794952baed895e6e6cb2d4d37e124b",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005237-2025?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "005238-2025": {
+      "bytes": 4807,
+      "file": "notice-005238-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:08+00:00",
+      "sha256": "894a3a6cd70365f7747b04c830cac5fe21685638c24c2ac53981f761c3145771",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005238-2025?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "005240-2025": {
+      "bytes": 4766,
+      "file": "notice-005240-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:08+00:00",
+      "sha256": "3df91d0c7d715e64647c1f729bbc61851ec98c8e5f3f512d96966389a5065630",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/005240-2025?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "006136-2025": {
+      "bytes": 4766,
+      "file": "notice-006136-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:09+00:00",
+      "sha256": "ec70db1bc1d79d758603e2a4823da0e234007c87e4fa796e18a71da9f2ea65c8",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/006136-2025?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "006150-2025": {
+      "bytes": 4766,
+      "file": "notice-006150-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:09+00:00",
+      "sha256": "b5c3f124d59d26fd7ef373d17cfd73cb1afebbabf916683a97fd03073b5c0fb6",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/006150-2025?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "007526-2024": {
+      "bytes": 9719,
+      "file": "notice-007526-2024.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:09+00:00",
+      "sha256": "44402aed375bdee8e0eab9e6510831bd3247248718f574ca07d669dd3c997f36",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/007526-2024?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "010683-2024": {
+      "bytes": 4776,
+      "file": "notice-010683-2024.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:09+00:00",
+      "sha256": "aa0d0cec7544e5b9036bff66b5935ed1505e8a71057c6068c1ee4750708a6708",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/010683-2024?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "010684-2024": {
+      "bytes": 4776,
+      "file": "notice-010684-2024.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:10+00:00",
+      "sha256": "e9aebb8a9f73b054fb1cbf6f0133250e226bb90f99575cc3d078c60b7c97fde4",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/010684-2024?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "024186-2023": {
+      "bytes": 15905,
+      "file": "notice-024186-2023.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:10+00:00",
+      "sha256": "e409015bfd793752f9eef5e0549014a2b929c05ca260d52c9f5f846f9632df34",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/024186-2023?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "057690-2025": {
+      "bytes": 13678,
+      "file": "notice-057690-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:10+00:00",
+      "sha256": "4bb22ae9db56a8e41834d8eb184712599c472f6b32cbc011bec5868b57b0e85c",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/057690-2025?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "080117-2025": {
+      "bytes": 5019,
+      "file": "notice-080117-2025.json",
+      "http": 200,
+      "observed": "2026-12-15T20:09:10+00:00",
+      "sha256": "f946dcc2c0b225918cf6b21b8017ad36a8e7b76a1dce5dbcc4dbf0cca2915294",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/080117-2025?limit=100&updatedTo=2026-12-01T23:59:59"
+    }
+  },
+  "packages": {
+    "034083": {
+      "bytes": 1165923,
+      "file": "ocds-034083.json",
+      "http": 200,
+      "observed": "2026-12-15T20:06:25+00:00",
+      "sha256": "ee9585f50b1d793ea0e32e48712818c496457d59bfbc91c3b3582c1444b8f6f3",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-034083?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "0397a1": {
+      "bytes": 27288,
+      "file": "ocds-0397a1.json",
+      "http": 200,
+      "observed": "2026-12-15T20:06:26+00:00",
+      "sha256": "5ef224675256cd9ba088819ba7a9eb35fbcc910783074eb0768f807d6c0739c7",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-0397a1?limit=100&updatedTo=2026-12-01T23:59:59"
+    },
+    "0446dd": {
+      "bytes": 49570,
+      "file": "ocds-0446dd.json",
+      "http": 200,
+      "observed": "2026-12-15T20:06:28+00:00",
+      "sha256": "d540545d77e9b768e531ac82fd0deaea43761a77c928c4be59719b6ef18f5d5a",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-0446dd?limit=100&updatedTo=2026-12-01T23:59:59"
+    }
+  },
+  "policy": {
+    "bytes": 100915,
+    "file": "ftgov.html",
+    "http": 200,
+    "observed": "2026-12-15T20:01:28+00:00",
+    "sha256": "0113a2bbfde797cc97304ea85304821534febd77cb5faefb90518e2d5fad1225",
+    "title": "Open Contracting - GOV.UK",
+    "url": "https://www.gov.uk/government/publications/open-contracting"
+  },
+  "releases": {
+    "bytes": 28473,
+    "file": "ft-annex.html",
+    "http": 200,
+    "observed": "2026-12-15T20:01:17+00:00",
+    "sha256": "b33137241b66f6243ceaa448c67285bdda3dbcf179a8921e0dc6cebadb4623d4",
+    "title": "Data and API documentation - Find a Tender",
+    "url": "https://www.find-tender.service.gov.uk/Developer/Documentation"
+  }
+}

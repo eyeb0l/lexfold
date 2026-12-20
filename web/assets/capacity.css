@@ -1,0 +1,33 @@
+.capacity label { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+.capacity label.choice { grid-template-columns:minmax(0,1fr); border:0; font-weight:600; }
+.capacity select { font-weight:430; width:100%; }
+.capacity .histories>div { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:.2rem .8rem; }
+.capacity .histories label { grid-template-columns:auto 1fr; gap:.65rem; padding-inline:.45rem; line-height:1.4; cursor:pointer; }
+.capacity .histories label:hover, .capacity .histories label:has(:checked) { background:var(--sage); color:var(--deep); }
+.capacity .histories input { width:1.15em; height:1.15em; accent-color:var(--green); }
+.capacity legend { padding-top:.15rem; font-size:1.06em; line-height:1.35; }
+.capacity form+p, .capacity [data-situation] { margin-top:.75rem; }
+.capacity fieldset p, .capacity p[data-building] { font-size:.94rem; }
+.capacity [data-question] { padding-left:.9rem; border-left:3px solid var(--green); }
+.capacity [data-building] { margin-top:.6rem; }
+.capacity [data-building].shortfall { color:var(--ruby); font-weight:620; }
+.capacity [data-alternative] { margin-top:.35rem; border-left:3px solid var(--rule); padding-left:.85rem; }
+.capacity [data-follow] { margin:1rem 0; border-block:1px solid var(--line); }
+.capacity summary { padding:.65rem 0; color:var(--green); font-weight:620; }
+.capacity summary:hover { color:var(--ruby); }
+.capacity [data-follow] p { margin:0 0 .4rem; }
+.capacity ul { margin:.5rem 0 1rem; }
+.capacity li { margin:0 0 .2rem; }
+.capacity p b { margin:0; }
+@container (min-width:34.01rem) {
+  .capacity .counted-flats { grid-template-columns:repeat(auto-fit,minmax(6.5rem,1fr)); }
+  .capacity .counted-flats:has(>:nth-child(12)) { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+@container (max-width:34rem) {
+  .capacity label { grid-template-columns:minmax(0,1fr); }
+}
+@media print {
+  .capacity [data-question] { break-after:avoid; }
+  .capacity fieldset, .capacity label { break-inside:avoid; }
+  .capacity .histories label:has(input:not(:checked)) { display:none; }
+}

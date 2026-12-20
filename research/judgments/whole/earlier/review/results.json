@@ -1,0 +1,1228 @@
+{
+  "reviewed": "2026-12-15",
+  "first_sha256": "bbf2ace5a5a0b6a8c776651b2e95e0bc5897e8319d94367a2c4c5fe0a7c836dd",
+  "scope": "Unblinded AI follow-up to the 16 gaps and the disputed insurance reading. First answers and later attributions are preserved. No estimate of accuracy.",
+  "fields": "Sources use the question id, the later case key or the related source key. PDF pages count from one. Starts map paragraph numbers to physical pages. Printed maps report pages to physical pages. Orders and leads supply no reasons.",
+  "summary": {
+    "first_unseen": 16,
+    "reasons_recovered": 9,
+    "recovered_by_source": {
+      "transcription": 3,
+      "court": 4,
+      "report": 2
+    },
+    "order_only": 1,
+    "no_text": 6,
+    "reasons_still_unverified": 7
+  },
+  "records": [
+    {
+      "id": "oak-4",
+      "question": "Does a clause requiring insurance presumptively confine recovery to the policy?",
+      "first": {
+        "name": "Gard Marine & Energy Ltd v China National Chartering Co Ltd (The Ocean Victory)",
+        "citation": "[2015] EWCA Civ 16",
+        "court": "Court of Appeal of England and Wales (Civil Division)",
+        "date": "2015-01-22",
+        "finding": "applied",
+        "lead": null
+      },
+      "later": {
+        "citation": "[2024] UKSC 2",
+        "name": "Herculito Maritime v Gunvor",
+        "key": "2024-2",
+        "address": 42,
+        "pins": [
+          41,
+          42,
+          57,
+          75
+        ],
+        "attributed": "aside",
+        "response": "applied",
+        "account": "Lord Hamblen calls Longmore LJ’s proposed starting presumption an aside. Agreement with the result and reasoning on the earlier appeal did not endorse it.",
+        "use": "The cargo interests needed the insurance arrangement to exclude recovery elsewhere. Reading the charter as a whole, the Court found no such arrangement. The later issues proceed on an assumption."
+      },
+      "review": {
+        "name": "Gard Marine & Energy Ltd v China National Chartering Co Ltd (The Ocean Victory)",
+        "citation": "[2015] EWCA Civ 16",
+        "court": "Court of Appeal of England and Wales (Civil Division)",
+        "date": "2015-01-22",
+        "speaker": "Judgment of the court, Longmore, Gloster and Underhill LJJ [1]",
+        "finding": "aside",
+        "answer": "At [83] the court suggested a default even for a bare obligation to insure, strengthened by joint insurance and subject to construction. It had no bare obligation before it. It assumed a joint policy in accordance with clause 12 [74].",
+        "use": "At [64] the port conditions were abnormal and the safe-port undertaking was not broken. The court left causation alone [65] but deliberately took the fully argued issue of recovery [66]. At [81] it had already reasoned from joint names, termination on total loss and distribution of the insurance money to an answer for these parties.",
+        "challenge": "The generalisation did some argumentative work. The court adds the corporate connection and the nature of the obligation [84] before drawing a conclusion [85]. Yet the general proposition extends beyond the facts. The court tests the actual wording against the unused alternative clause and the BIMCO material [86–89]. Its conclusion identifies the parties’ scheme and the commercial consequences. No rule for contracts without joint cover had to be chosen.",
+        "distinction": {
+          "question": "Under this demise charter, if there was a breach, could the registered owners recover the insured vessel loss from the demise charterers?",
+          "finding": "applied",
+          "reason": "No. Clause 12 allocated that loss to the insurance. That left no such liability to pass down the charter chain [89, 92–93]. The court did not decide the further limitation argument [94]. It allowed the appeal and set the order aside [95]. This is an express alternative on the particular charter."
+        },
+        "related": {
+          "source": "2017-35",
+          "decision": "Gard Marine & Energy Ltd v China National Chartering Co Ltd (The Ocean Victory) [2017] UKSC 35",
+          "role": "Appeal in the same litigation",
+          "reading": "All agreed there was no breach [47–48, 88, 92, 108, 127–128]. On the conditional insurance issue Lord Mance [114–118, 122], Lord Toulson [128–129, 134–136, 142–146] and Lord Hodge [127] supported the Court of Appeal’s conclusion. Lord Clarke [89] and Lord Sumption [93, 106] differed on that issue. The subject of Lord Toulson’s agreement at [128] is the effect of this charter’s joint insurance provisions. See also the limits on other possible claims at [126, 145–146]."
+        },
+        "later_reading": "In The Polar Lord Hamblen for the court [41–42] addresses counsel’s reliance on that very sentence in [128]. He calls the generalisation obiter and rejects any presumption even for joint names. Payment of the additional premium alone did not establish an insurance fund [57]. On the voyage charter there was no exclusion to carry across [75]. The court also dealt with the bills of lading and dismissed the appeal [99–100].",
+        "sensitivity": "Reading the question as one about the particular charter reproduces the first answer. Reading it as framed, about insurance obligations generally, changes my answer. A reader who treats [83–85] as an integrated rule and application could reasonably keep the original classification."
+      }
+    },
+    {
+      "id": "elm-8",
+      "question": "Who must prove or disprove an intervening cause once initial causation is established?",
+      "first": {
+        "name": "The Guildford (Owners of the Temple Bar v Owners of the Guildford)",
+        "citation": "[1956] P 364",
+        "court": "High Court of Justice of England and Wales (Admiralty Division)",
+        "date": null,
+        "finding": "unseen",
+        "lead": "https://www.i-law.com/ilaw/doc/view.htm?id=145135"
+      },
+      "later": {
+        "citation": "[2024] UKSC 6",
+        "name": "Armstead v Royal & Sun Alliance",
+        "key": "2024-6",
+        "address": 61,
+        "pins": [
+          56,
+          57,
+          59,
+          61,
+          74
+        ],
+        "attributed": "applied",
+        "response": "aside",
+        "account": "The Court describes the President in The Guildford following Lord Sumner on the burden of proving an intervening cause. It prefers the opposing line of cases.",
+        "use": "The hire agreement predated the collision. It could not be an intervening event. The burden of proof did matter to the result, but on remoteness."
+      },
+      "review": {
+        "name": "Temple Bar (Owners) v Guildford (Owners) (The Guildford)",
+        "citation": "[1956] P 364",
+        "court": "High Court of Justice of England and Wales, Probate, Divorce and Admiralty Division",
+        "date": "1956-06-27",
+        "speaker": "Lord Merriman P, with nautical advice from the Elder Brethren",
+        "finding": "applied",
+        "answer": "The Guildford’s owners, claiming for her loss, had to establish that refusing the other ship’s offer of a tow was reasonable. The Temple Bar’s owners did not have to establish that refusal was unreasonable. The allocation appears in the judgment at p 370, following argument summarised at p 369.",
+        "use": "He framed the disputed question that way, reviewed the evidence about the ships and took nautical advice at pp 371–372. He found the decision to wait for a tug reasonable. The respective awards were three quarters of the Temple Bar’s claim and one quarter of the Guildford’s counterclaim (p 373).",
+        "challenge": "The last page expressly says the burden needed no further consideration after that positive finding. The judge chose a test and found it met. He did not decide a factual tie by default. The report abridges the earlier review of collision evidence (p 369).",
+        "later_reading": "In Armstead, Lords Leggatt and Burrows [56–57, 59, 61–64] preferred the authorities placing proof of an intervening event on the defendant after factual causation is established. A pre-existing hire agreement could not break the chain. The allocation that mattered was on remoteness [74]. The appeal succeeded. Lord Briggs’s reservation concerned the concession about estimating loss [75–76].",
+        "sensitivity": "If the question is whether the burden determined the outcome, the answer is no. If it is whether the judge resolved an actual dispute about who bore it, the answer is yes."
+      }
+    },
+    {
+      "id": "elm-4",
+      "question": "How much treatment must take place in hospital to justify continuing detention while on leave?",
+      "first": {
+        "name": "R (DR) v Mersey Care NHS Trust",
+        "citation": "[2002] EWHC 1810 (Admin)",
+        "court": "High Court of Justice of England and Wales (Administrative Court)",
+        "date": "2002-08-07",
+        "finding": "unseen",
+        "lead": "https://vlex.co.uk/vid/r-dr-v-mersey-802520841"
+      },
+      "later": {
+        "citation": "[2024] UKSC 7",
+        "name": "Re RM (Northern Ireland)",
+        "key": "2024-7",
+        "address": 82,
+        "pins": [
+          45,
+          46,
+          48,
+          82,
+          83
+        ],
+        "attributed": "applied",
+        "response": "applied",
+        "account": "Wilson J first asked how much treatment the patient would receive in hospital, then applied the test to her weekly attendances under the English legislation.",
+        "use": "The Supreme Court rejects that gloss when applying the parallel Northern Ireland provisions. It restores the tribunal’s decision despite the plan for long-term residence in the community."
+      },
+      "review": {
+        "name": "R (DR) v Mersey Care NHS Trust",
+        "citation": "[2002] EWHC 1810 (Admin)",
+        "court": "High Court of Justice of England and Wales (Administrative Court)",
+        "date": "2002-08-07",
+        "speaker": "Wilson J",
+        "finding": "applied",
+        "answer": "On renewal under section 20(4) of the Mental Health Act 1983 the plan had to include a significant element of medical treatment in hospital. Overnight admission was unnecessary. The judge set no minimum number of hours [19–20, 29–31].",
+        "use": "He assessed the purposes of the planned attendances, including occupational therapy, monitoring and review. He expressly found the condition met [30–31], rejected a separate argument about the exercise of discretion [32–33] and dismissed the claim [35].",
+        "challenge": "The question could suggest that time is decisive. What mattered to the judge was the function of the work in hospital. A discussion of reform at [34] came after he resolved both arguments.",
+        "later_reading": "In RM, Lady Simler for the court [45–46, 48, 81–83] considered the English decisions in appeals under the Mental Health (Northern Ireland) Order 1986. She rejected the added test. Authorised article 15 leave with liability to recall supplied the necessary hospital connection. The court restored the tribunal’s decision. This was not an appeal from DR.",
+        "sensitivity": "Taking away the overnight requirement and imposing a significant component are separate steps. The later disagreement addresses the extra condition."
+      }
+    },
+    {
+      "id": "ash-15",
+      "question": "Does missing details of a trial through one's own fault establish deliberate absence?",
+      "first": {
+        "name": "The Court in Mures and another v Zagrean and linked appeals",
+        "citation": "[2016] EWHC 2786 (Admin)",
+        "court": "High Court of Justice (Divisional Court, Administrative Court)",
+        "date": "2016-11-04",
+        "finding": "unseen",
+        "lead": "https://juristeca.com/uk/administrative-court/sentencias/2016/11/case-no-co-2387-2016/romanian-prison-conditions"
+      },
+      "later": {
+        "citation": "[2024] UKSC 9",
+        "name": "Bertino v Public Prosecutor’s Office, Italy",
+        "key": "2024-9",
+        "address": 56,
+        "pins": [
+          50,
+          51,
+          55,
+          56,
+          58,
+          59
+        ],
+        "attributed": "unclear",
+        "response": "aside",
+        "account": "The Court quotes an overbroad statement in Zagrean about fault. It does not explain what part that statement played in the earlier extradition decision.",
+        "use": "The Court says at paragraph 51 that the appeal is already disposed of. The correction comes during further discussion of what defendants should know. The Court also deals with a certified question."
+      },
+      "review": {
+        "name": "The Court in Mures and another v Zagrean and linked appeals",
+        "citation": "[2016] EWHC 2786 (Admin)",
+        "court": "High Court of Justice (Divisional Court, Administrative Court)",
+        "date": "2016-11-04",
+        "speaker": "Cranston J for the Divisional Court with Sharp LJ",
+        "finding": "applied",
+        "answer": "For section 20 of the Extradition Act 2003 the court accepted that a person whose own conduct was to blame for ignorance of the trial date and time would be treated as deliberately absent [79–81]. In this set of appeals the question arose for Sunca and Chihaia. Zagrean’s own case concerned prison conditions [1–4].",
+        "use": "The court upheld the finding against Sunca on the wider evidence, including his signing a statement he knew gave a false address and then leaving the jurisdiction. A summons by itself would not suffice. This disposed of the need to consider a retrial [82–84]. Chihaia had personal knowledge through his mother. At [85] the court also expressly relied on his leaving without arranging to receive process.",
+        "challenge": "For Chihaia fault was a fallback. For Sunca the reasoning connects fault to specific conduct. Neither example decides that any minor lapse is enough. At [87] the court allows the judicial authority’s appeal in Zagrean’s case and dismisses the other two appeals on article 3. It gives no separate section 20 order there. The name on the article 8 point also changes between [86] and [87]. Leave that inconsistency visible.",
+        "later_reading": "In Bertino, Lords Stephens and Burnett for the court [50–51] had found enough to decide the appeal before criticising [81] at [55–56]. A failure of diligence alone could not establish waiver. They also addressed the certified question, allowing for exceptional conduct [58]. They found no unequivocal waiver, ordered discharge and quashed the extradition order [59].",
+        "sensitivity": "A reference to Zagrean alone misses the parties whose conduct was in issue. The criticism in Bertino targets the breadth of the formulation. It does not redetermine either finding of fact."
+      }
+    },
+    {
+      "id": "ash-1",
+      "question": "Is an action against an insurer an alternative to review of the complaints body?",
+      "first": {
+        "name": "R (Mooyer) v Personal Investment Authority Ombudsman Bureau Ltd",
+        "citation": "[2001] EWHC 247 (Admin)",
+        "court": "High Court of Justice (Administrative Court)",
+        "date": "2001-04-05",
+        "finding": "unseen",
+        "lead": "https://www.i-law.com/ilaw/doc/view.htm?id=152310"
+      },
+      "later": {
+        "citation": "[2024] UKSC 31",
+        "name": "Re McAleenon",
+        "key": "2024-31",
+        "address": 57,
+        "pins": [
+          55,
+          56,
+          57,
+          66
+        ],
+        "attributed": "aside",
+        "response": "aside",
+        "account": "The Bureau was outside judicial review. Newman J did not have to decide whether suing the insurer would have offered an adequate alternative.",
+        "use": "The Supreme Court had already answered the regulators’ argument. It expressly separates the different insurance dispute and questions what the judge would have done in that case."
+      },
+      "outstanding": {
+        "lead": "https://www.casemine.com/judgement/uk/5a8ff8ce60d03e7f57ecda44",
+        "search": "Searched the party names and Administrative Court citation. The National Archives route returned 404, the CaseNode address yielded no judgment and the CaseMine entry required sign-in for the original. The insurance report index was insufficient.",
+        "next": "Seek the approved transcript of R (Mooyer) v Personal Investment Authority Ombudsman Bureau Ltd, [2001] EWHC 247 (Admin), 5 April 2001. Check the actual reason for refusing relief and whether the insurer point stood alone."
+      }
+    },
+    {
+      "id": "ash-5",
+      "question": "Does it make a difference that two distinct rescue services were involved?",
+      "first": {
+        "name": "OLL Ltd v Secretary of State for Transport",
+        "citation": "[1997] 3 All ER 897",
+        "court": "High Court of Justice (Queen’s Bench Division)",
+        "date": null,
+        "finding": "unseen",
+        "lead": "https://londonlawtutor.com/cases/oll-ltd-v-secretary-of-state-for-transport.html"
+      },
+      "later": {
+        "citation": "[2024] UKSC 33",
+        "name": "Tindall v Chief Constable of Thames Valley Police",
+        "key": "2024-33",
+        "address": 57,
+        "pins": [
+          55,
+          56,
+          57,
+          58,
+          70,
+          88
+        ],
+        "attributed": "applied",
+        "response": "aside",
+        "account": "The coastguard claim was struck out. May J rejected the argument that misdirecting the Navy could have made matters worse by treating the rescue services together.",
+        "use": "The interference principle mattered here. The narrower question about two public rescue services did not. A private motorist had helped and the police had no reason to foresee displacing him."
+      },
+      "outstanding": {
+        "lead": "https://bl.libguides.com/reference-services/social-sciences/law-and-legal/modern-reports-and-cases",
+        "search": "Tried both Transport and Home Department titles, the coastguard and rescue facts, the June date and the All England citation. The public digitised series search found a 1997 index. The library guide identifies the series. Neither is the report.",
+        "next": "Check [1997] 3 All ER 897 in the bound volume and the case number there. Verify which service was said to be responsible for each act and whether the judge decided the suggested distinction."
+      }
+    },
+    {
+      "id": "ash-14",
+      "question": "Does the Hague Rules time bar cover misdelivery after discharge?",
+      "first": {
+        "name": "Rambler Cycle Co Ltd v Peninsular & Oriental Steam Navigation Co",
+        "citation": "[1968] 1 Lloyd’s Rep 42",
+        "court": "Federal Court of Malaysia (sitting in Singapore)",
+        "date": null,
+        "finding": "unseen",
+        "lead": "https://www.i-law.com/ilaw/doc/view.htm?id=146407"
+      },
+      "later": {
+        "citation": "[2024] UKSC 38",
+        "name": "Fimbank v KCH Shipping",
+        "key": "2024-38",
+        "address": 107,
+        "pins": [
+          95,
+          96,
+          107,
+          108,
+          110,
+          117
+        ],
+        "attributed": "applied",
+        "response": "applied",
+        "account": "The Malaysian Federal Court refused to apply the time bar to a shipper’s claim for misdelivery after discharge.",
+        "use": "The Court reaches the opposite conclusion on the Hague Rules and uses it as a step to the more widely worded Hague Visby Rules. The English decision does not reverse the Malaysian judgment."
+      },
+      "review": {
+        "name": "Peninsular & Oriental Steam Navigation Co Ltd and others v Rambler Cycle Co Ltd",
+        "citation": "(1964) 30 MLJ 443, Federal Court Civil Appeal No 37 of 1963 (Singapore)",
+        "court": "Federal Court of Malaysia (sitting in Singapore)",
+        "date": "1964-08-17",
+        "speaker": "Thomson LP, Wee Chong Jin CJ (Singapore) and Wylie CJ (Borneo), separate judgments",
+        "finding": "applied",
+        "answer": "All three held that article III rule 6 did not bar this misdelivery claim. The cargo had left the ship and gone into storage before release without production of the bills. The parties had agreed the effect of the answer on liability (pp 444–445, 449, 450–451).",
+        "use": "Thomson LP confined the time bar to the Rules’ field and applied the ordinary period (pp 446–448). Wee CJ separately distinguished discharge from delivery under article II (pp 448–450). Wylie CJ agreed as to the statutory period, checked for contractual extension and found none. He respected the limits of the stated case (pp 450–451). The appeal was dismissed (p 451).",
+        "challenge": "The MLJ heading at p 443 dates the appeal 17 August 1964. A secondary index gives 17 September. The year of the Lloyd’s report in the question is 1968. The ship, parties in reverse order, bill terms, judges and reasoning identify the decision. Keep the report’s date pending comparison with a court record.",
+        "later_reading": "In Fimbank, Lord Hamblen for the court [94–96] examined the reasoning of Thomson LP and Wee CJ. He rejected the proposed restriction of the Hague time bar [107–109] and applied the wider Hague Visby wording [110, 117]. The bank’s argument on clause 2(c) failed. The further contractual issue was unnecessary. The appeal was dismissed [125–127].",
+        "sensitivity": "A common outcome here has three explanations. Fimbank resolves an English appeal. It neither sets aside the Malaysian order nor establishes uniform international practice."
+      }
+    },
+    {
+      "id": "oak-8",
+      "question": "What power if any was exercised to realise English land following a foreign bankruptcy?",
+      "first": {
+        "name": "In re Kooperman",
+        "citation": "[1928] WN 101",
+        "court": null,
+        "date": null,
+        "finding": "unseen",
+        "lead": "https://s3-eu-west-1.amazonaws.com/pstorage-leicester-213265548798/18276959/U148708.pdf#page=147"
+      },
+      "later": {
+        "citation": "[2024] UKSC 39",
+        "name": "Kireeva v Bedzhamov",
+        "key": "2024-39",
+        "address": 73,
+        "pins": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          111
+        ],
+        "attributed": "unclear",
+        "response": "applied",
+        "account": "A receiver was appointed in uncontested proceedings. The short report supplies no reasoned decision on the source of the power invoked.",
+        "use": "The Court rejects reliance on that order. Recognising a foreign bankruptcy at common law gives the trustee no right to the bankrupt’s English land. Statutory routes are a separate matter."
+      },
+      "outstanding": {
+        "order": {
+          "citation": "In re Kooperman (1928) 72 Solicitors’ Journal 400, left column",
+          "court": "High Court of Justice of England and Wales (Chancery Division)",
+          "judge": "Astbury J",
+          "date": "1928-03-30",
+          "published": "1928-06-16",
+          "reporter": "L M May",
+          "record": "On an ex parte motion the judge appointed the Belgian curateur as receiver in England without security, with authority to sell the leaseholds, retain and handle the proceeds as trustee and meet costs from them. The application also sought vesting. The reported words of the judge contain no express vesting order. The reference to Bergerem v Marsh occurs in the account of the application.",
+          "limit": "This is a short contemporary report of the order. It supplies neither the judge’s full account of the facts nor a reason for the jurisdiction he exercised. Do not attribute counsel’s reasoning to the judge.",
+          "later_reading": "In Kireeva, Lords Lloyd-Jones and Richards for the court [70–73] discussed the other two reports, declined to rely on the order and considered it wrong. At [111–112] they rejected a common-law right of the foreign trustee to the English immovables and dismissed the appeal."
+        },
+        "lead": "https://onlinebooks.library.upenn.edu/webbin/serial?id=solicitorsjnl",
+        "search": "The Pennsylvania serial inventory led to the microfilm of volume 72, issue 24. I checked p 400 in the scan, including the reporter’s attribution and the start of the next case. No reasoned text verified.",
+        "next": "Compare [1928] WN 101 and (1928) 13 B&CR 49–50 with the Chancery order or any surviving note of the hearing. A fuller account of counsel’s argument would still not supply judicial reasons."
+      }
+    },
+    {
+      "id": "elm-16",
+      "question": "How do time-of-supply rules affect chargeability to VAT and the period for accounting?",
+      "first": {
+        "name": "B J Rice & Associates v Customs and Excise Commissioners",
+        "citation": "[1996] STC 581",
+        "court": "Court of Appeal of England and Wales (Civil Division)",
+        "date": null,
+        "finding": "unseen",
+        "lead": "https://www.gov.uk/hmrc-internal-manuals/vat-time-of-supply/vattos3800"
+      },
+      "later": {
+        "citation": "[2025] UKSC 34",
+        "name": "Prudential Assurance v HMRC",
+        "key": "2025-34",
+        "address": 82,
+        "pins": [
+          30,
+          31,
+          32,
+          81,
+          82,
+          83,
+          154
+        ],
+        "attributed": "applied",
+        "response": "applied",
+        "account": "The Court describes the earlier court using its view of the accounting provisions in a case involving a trader below the VAT registration threshold.",
+        "use": "The Court confines Rice to its facts in light of intervening House of Lords decisions. The timing rule matters to whether the supplies in this appeal took place within a VAT group."
+      },
+      "outstanding": {
+        "lead": "https://www.gov.uk/hmrc-internal-manuals/vat-time-of-supply/vattos3800",
+        "search": "Searched B J Rice and Rice & Associates, VAT, STC and British VAT reports. The catalogue hits for Simon’s Tax Cases were for other years. The HMRC manual and later judgments cannot establish the reasoning of the Court of Appeal.",
+        "next": "Locate [1996] STC 581 and compare each judgment on when tax is chargeable with its answer about the accounting period. Record the decision date from the report."
+      }
+    },
+    {
+      "id": "ash-13",
+      "question": "When one party prevents a condition being met, can the court treat it as fulfilled so as to give a claim in debt?",
+      "first": {
+        "name": "Compagnie Noga d’Importation et d’Exportation SA v Abacha (No 3)",
+        "citation": "[2002] CLC 207",
+        "court": "High Court of Justice (Commercial Court)",
+        "date": "2001-10-23",
+        "finding": "unseen",
+        "lead": "https://vlex.co.uk/vid/compagnie-noga-d-importation-806527425"
+      },
+      "later": {
+        "citation": "[2025] UKSC 39",
+        "name": "King Crude Carriers v Ridgebury November",
+        "key": "2025-39",
+        "address": 61,
+        "pins": [
+          40,
+          41,
+          42,
+          61,
+          63,
+          125
+        ],
+        "attributed": "applied",
+        "response": "applied",
+        "account": "Rix LJ applied the principle to a claim in debt. The later Court points out that ordinary compensation for breach might have produced the same financial result.",
+        "use": "The Court rejects a general English rule deeming a condition fulfilled when its fulfilment is wrongfully prevented. Neither construction nor implication of a term achieved that result in these contracts."
+      },
+      "outstanding": {
+        "lead": "https://vlex.co.uk/vid/compagnie-noga-d-importation-806527425",
+        "search": "Checked the October date, report and alternative spellings of Compagnie Noga. The CLC preview stops before the complete reasons. The public decision dated 3 May 2001 is a different stage of the litigation.",
+        "next": "Obtain the 23 October 2001 decision of Rix LJ at [2002] CLC 207. Locate the treatment of a claim in debt separately from any damages remedy."
+      }
+    },
+    {
+      "id": "ash-16",
+      "question": "What difference might an acquittal on grounds of insanity have made?",
+      "first": {
+        "name": "Clunis v Camden and Islington Health Authority",
+        "citation": "[1998] QB 978",
+        "court": "Court of Appeal of England and Wales (Civil Division)",
+        "date": "1997-12-05",
+        "finding": "unseen",
+        "lead": "https://vlex.co.uk/vid/clunis-v-camden-and-792913585"
+      },
+      "later": {
+        "citation": "[2026] UKSC 2",
+        "name": "Lewis-Ranwell v G4S Health Services",
+        "key": "2026-2",
+        "address": 165,
+        "pins": [
+          70,
+          165,
+          170
+        ],
+        "attributed": "aside",
+        "response": "applied",
+        "account": "The Court endorses the ground of decision in Clunis and isolates the suggestion about a verdict of insanity as an aside.",
+        "use": "The claimant here had that verdict. The majority applies the wider public policy test and holds that the illegality defence succeeds. The distinction in criminal law does not by itself settle the civil claim."
+      },
+      "review": {
+        "name": "Clunis v Camden and Islington Health Authority",
+        "citation": "[1998] QB 978",
+        "court": "Court of Appeal of England and Wales (Civil Division)",
+        "date": "1997-12-05",
+        "speaker": "Beldam LJ for the Court of Appeal with Potter LJ and Bracewell J",
+        "finding": "aside",
+        "answer": "The court left room for a different result if the claimant lacked the relevant understanding of the act or its wrongness. It did not decide that an insanity verdict would defeat the civil defence. The claimant had pleaded guilty to manslaughter on grounds of diminished responsibility.",
+        "use": "See the unnumbered transcript, first paragraph beginning with the claimant’s conviction for a serious offence, then the conclusion immediately above the heading on the authority’s duty (blocks 79 and 85). The court applied the bar on these facts. It also rejected the case based on the authority’s functions under section 117. Both grounds supported allowing the appeal and setting aside the order below (blocks 105–107).",
+        "challenge": "The contrast explains why diminished responsibility was insufficient. The outcome on a different verdict was never a live issue. The transcription identifies the approved Smith Bernal text, QBENI 97/0044/E. The later court places the comparison at [1998] QB 978, 989E–G. That printed edition was not inspected.",
+        "later_reading": "In Lewis-Ranwell, Lords Hodge and Lloyd-Jones for a unanimous court [70, 163–165, 170, 172] endorsed the conclusion in Clunis, but rejected the suggestion about insanity. The special verdict was now a fact. Applying the wider public policy analysis, the illegality defence succeeded and the appeal was allowed.",
+        "sensitivity": "The caveat in the earlier reasoning is weaker than a positive entitlement to damages. The later court gives it no such effect."
+      }
+    },
+    {
+      "id": "ash-4",
+      "question": "Could a young child recover for earnings in the lost years?",
+      "first": {
+        "name": "Croke v Wiseman",
+        "citation": "[1982] 1 WLR 71",
+        "court": "Court of Appeal of England and Wales (Civil Division)",
+        "date": null,
+        "finding": "unseen",
+        "lead": "https://ipsaloquitur.com/tort-law/cases/croke-v-wiseman/"
+      },
+      "later": {
+        "citation": "[2026] UKSC 5",
+        "name": "CCC v Sheffield Teaching Hospitals NHS Foundation Trust",
+        "key": "2026-5",
+        "address": 64,
+        "pins": [
+          48,
+          64,
+          136,
+          150,
+          152,
+          204,
+          205
+        ],
+        "attributed": "applied",
+        "response": "applied",
+        "account": "Croke refused a young child damages for earnings in the lost years. Lord Burrows identifies the age restriction as the rule explaining that result.",
+        "use": "The majority overrules the restriction and sends the claim back for assessment. Loss and amount still require proof. Compare the contrary reasoning at paragraphs 204 and 205."
+      },
+      "outstanding": {
+        "lead": "https://bl.libguides.com/reference-services/social-sciences/law-and-legal/modern-reports-and-cases",
+        "search": "Checked party names, the lost-years issue, the report citation and the available 1981 and 1982 volume listings. The British Library lists the Weekly Law Reports. The public digests and references in later appeals did not supply the judgments.",
+        "next": "Read Croke v Wiseman [1982] 1 WLR 71. Separate the judges’ views on the child’s claim from any assessment of evidence or quantum and check the date of judgment."
+      }
+    },
+    {
+      "id": "oak-14",
+      "question": "Where remedies are discretionary what decides the limitation period under section 9?",
+      "first": {
+        "name": "Re Priory Garage (Walthamstow) Ltd",
+        "citation": "[2001] BPIR 144",
+        "court": "High Court of Justice of England and Wales (Chancery Division)",
+        "date": "2000-05-23",
+        "finding": "unseen",
+        "lead": "https://www.gov.uk/guidance/technical-guidance-for-official-receivers/31-antecedent-recoveries"
+      },
+      "later": {
+        "citation": "[2026] UKSC 6",
+        "name": "THG v Zedra Trust Company",
+        "key": "2026-6",
+        "address": 155,
+        "pins": [
+          80,
+          142,
+          151,
+          155,
+          157,
+          158,
+          225
+        ],
+        "attributed": "applied",
+        "response": "applied",
+        "account": "The Supreme Court describes the judge adopting a test based on the relief sought. The separate question about actions on a specialty had proceeded on common ground.",
+        "use": "The majority rejects that test where the court can choose among remedies. It finds no applicable time limit in sections 8 or 9 for these company law applications."
+      },
+      "outstanding": {
+        "lead": "https://www.gov.uk/guidance/technical-guidance-for-official-receivers/31-antecedent-recoveries",
+        "search": "Checked Re Priory Garage (Walthamstow), Anwar v Giblet, John Randall QC, the BPIR reference and date. The Insolvency Service’s paragraph 31.17 identifies the case. Later citations and guidance do not provide the underlying reasoning.",
+        "next": "Obtain [2001] BPIR 144 or the Chancery transcript of 23 May 2000. Check the order sought and the reason for applying or excluding section 9."
+      }
+    },
+    {
+      "id": "elm-3",
+      "question": "Before which courts does article 54(1) of the ICSID Convention impose obligations?",
+      "first": {
+        "name": "Tethyan Copper Company Pty Ltd v Islamic Republic of Pakistan",
+        "citation": "BVIHC (COM) 2020/0196",
+        "court": "High Court of Justice of the British Virgin Islands (Commercial Division)",
+        "date": "2021-05-25",
+        "finding": "unseen",
+        "lead": "https://jusmundi.com/en/document/decision/en-tethyan-copper-company-pty-limited-v-islamic-republic-of-pakistan-judgment-of-the-hight-court-of-justice-of-the-british-virgin-islands-tuesday-25th-may-2021"
+      },
+      "later": {
+        "citation": "[2026] UKSC 9",
+        "name": "Spain v Infrastructure Services Luxembourg and Zimbabwe v Border Timbers",
+        "key": "2026-9",
+        "address": 142,
+        "pins": [
+          141,
+          142,
+          144,
+          145
+        ],
+        "attributed": "applied",
+        "response": "applied",
+        "account": "Wallbank J accepted the state’s claim to immunity. He read the obligation in article 54(1) as operating before the contracting state’s own courts.",
+        "use": "The Supreme Court reads the obligations as extending to other contracting states’ courts. That disposes of the registration appeals without deciding the other ground. The British Virgin Islands judgment was not on appeal."
+      },
+      "review": {
+        "name": "Tethyan Copper Company Pty Ltd v Islamic Republic of Pakistan",
+        "citation": "BVIHC (COM) 2020/0196",
+        "court": "High Court of Justice of the British Virgin Islands (Commercial Division)",
+        "date": "2021-05-25",
+        "speaker": "Wallbank J",
+        "finding": "applied",
+        "answer": "He read article 54(1) of the ICSID Convention as obliging Pakistan to allow recognition and enforcement in its own courts. It did not amount to submission to the BVI courts [50–51].",
+        "use": "After rejecting submission by conduct [49] he addressed a distinct treaty argument advanced at the return hearing. Adjudicative immunity at registration mattered separately from immunity against execution [52–55]. He set aside the orders of 10 December 2020 with delayed effect apart from an immediate discharge of specified receiverships [111–112].",
+        "challenge": "He also relied on the treaty’s domestic effect [50], disclosure failures and other grounds [52–56, 101]. The treaty answer disposed of an argument without bearing the whole order. The court’s published account at [113–114] gives the hearing transcript priority in a substantive conflict. That transcript was not checked.",
+        "related": {
+          "source": "bvi-stay",
+          "decision": "Tethyan Copper Company Pty Ltd v Islamic Republic of Pakistan and others, BVIHCMAP2021/0014, 4 June 2021",
+          "role": "Separate application for interim relief before the Eastern Caribbean Court of Appeal",
+          "reading": "Pereira CJ with Webster and Theodore JJA (Ag) [1, 29–33] refused a stay of the injunction orders and alternative interim relief. The existing immunity ruling was the starting point. This was no decision on the merits of the substantive appeal."
+        },
+        "later_reading": "In the Spain and Zimbabwe appeals, Lord Lloyd-Jones and Lady Simler for the UK Supreme Court [141–145] rejected the restriction to domestic courts. Read with article 53, article 54(1) supplied reciprocal obligations extending to recognition in other contracting states. That disposed of both registration appeals on the first ground.",
+        "sensitivity": "A later English registration dispute cannot change a BVI order. Registration and enforcement against particular state assets also present distinct questions."
+      }
+    },
+    {
+      "id": "ash-11",
+      "question": "How decisive must part-time status be in the decision to treat someone less favourably?",
+      "first": {
+        "name": "McMenemy v Capita Business Services Ltd",
+        "citation": "[2007] CSIH 25",
+        "court": "Court of Session (Inner House, Extra Division)",
+        "date": "2007-03-30",
+        "finding": "unseen",
+        "lead": "https://vlex.co.uk/vid/william-john-mcmenemy-appellant-803738701"
+      },
+      "later": {
+        "citation": "[2026] UKSC 30",
+        "name": "Augustine v Data Cars",
+        "key": "2026-30",
+        "address": 87,
+        "pins": [
+          31,
+          56,
+          57,
+          58,
+          59,
+          78,
+          85,
+          87
+        ],
+        "attributed": "unclear",
+        "response": "applied",
+        "account": "McMenemy endorsed a sole-cause test. On the facts as reported, part-time status played no part at all, so changing the standard need not change that result.",
+        "use": "The Court allows this appeal. For the Great Britain regulations, an effective cause is enough. It accepts the result in the Scottish case while rejecting aspects of its reasoning."
+      },
+      "review": {
+        "name": "McMenemy v Capita Business Services Ltd",
+        "citation": "[2007] CSIH 25",
+        "court": "Court of Session (Inner House, Extra Division)",
+        "date": "2007-03-30",
+        "speaker": "Lord Nimmo Smith giving the opinion of the court with Lords Eassie and Mackay of Drumadoon",
+        "finding": "applied",
+        "answer": "The Inner House asked whether the employer intended less favourable treatment solely because the employee was part-time. The parties accepted an approach to interpretation, but the court worked out the effect of the word solely and used that test [3, 5–6, 13–14].",
+        "use": "The employee did not work on Mondays. A hypothetical full-time worker on a Tuesday-to-Saturday shift would also lose Monday holidays. A part-time worker on Mondays would benefit. The court treated working days as the explanation, declined to consider justification, refused the appeal and saw no need for a reference [14–16].",
+        "challenge": "The status of the employer’s reason was a live question. The fact that a less demanding test would leave the result intact does not take the sole-reason test out of the court’s actual reasoning.",
+        "later_reading": "In Augustine, Lady Simler for the court accepted the result on those facts [56]. She questioned the shared premise about conforming interpretation [57–59, 78]. Under the Great Britain regulations part-time status need only be an effective cause [85–87]. The appeal was allowed.",
+        "sensitivity": "This is a control for the difference between using a test and needing the difference between two tests to reach a result. Neither test helps if part-time status played no causal part."
+      }
+    },
+    {
+      "id": "ash-12",
+      "question": "Who can claim for a third party’s loss in Scots law?",
+      "first": {
+        "name": "McLaren Murdoch & Hamilton Ltd v The Abercromby Motor Group Ltd",
+        "citation": "2003 SCLR 323",
+        "court": "Court of Session (Outer House)",
+        "date": "2002-11-22",
+        "finding": "unseen",
+        "lead": "https://vlex.co.uk/vid/mclaren-murdoch-and-hamilton-878397194"
+      },
+      "later": {
+        "citation": "[2026] UKSC 33",
+        "name": "Forthwell v Pontegadea",
+        "key": "2026-33",
+        "address": 39,
+        "pins": [
+          32,
+          35,
+          36,
+          39,
+          44,
+          46,
+          47
+        ],
+        "attributed": "aside",
+        "response": "applied",
+        "account": "The earlier claim concerned the defenders’ own loss. Lord Drummond Young discussed a claim for another company’s loss in case his first conclusion was wrong.",
+        "use": "The Court rejects his proposed solution for transferred loss in Scots law. It leaves a different argument, the broader ground based on the value of performance, open."
+      },
+      "review": {
+        "name": "McLaren Murdoch & Hamilton Ltd v The Abercromby Motor Group Ltd",
+        "citation": "2003 SCLR 323",
+        "court": "Court of Session (Outer House)",
+        "date": "2002-11-22",
+        "speaker": "Lord Drummond Young",
+        "finding": "applied",
+        "answer": "The innocent contracting party could, on the judge’s proposed rule, recover measurable loss for a third party and account to it, absent a direct claim by that third party. He grounded the rule in legal policy independently of intention [42].",
+        "use": "His first answer was that the defenders suffered their own loss on completion despite another company paying for repairs [32–34]. He then expressly applied the other route to recovery for Carden [43] and repeated it for other heads, including staff work [44]. He awarded the full counterclaim of £54,706, leaving interest for discussion [46].",
+        "challenge": "The judge found no need to transfer loss on his actual findings. That supports an aside classification on a necessity test. Here the narrower question is whether a court used an answer as an express alternative for the disputed heads. He did so twice. He never ordered payment to Carden.",
+        "later_reading": "In Forthwell, Lord Doherty for the court expressly called the discussion obiter [32]. He rejected the proposed general solution and the reading of Panatown behind it [35–36, 39–41]. The appeal failed [44]. He accepted a narrower exception and left open a distinct argument about the value of performance [46–47].",
+        "sensitivity": "The later court accurately describes the conditional character of the reasoning. Counting only indispensable grounds would exclude this route. A difference between the labels here does not establish a disagreement about what happened."
+      }
+    },
+    {
+      "id": "oak-15",
+      "question": "Can there be a parking easement if the owner has no reasonable use of the land?",
+      "first": {
+        "name": "Batchelor v Marlow",
+        "citation": "[2001] EWCA Civ 1051",
+        "court": "Court of Appeal of England and Wales (Civil Division)",
+        "date": "2001-06-28",
+        "finding": "unseen",
+        "lead": "https://www.studocu.com/en-gb/document/university-of-exeter/land-law/batchelor-v-marlow-case-law/117430567"
+      },
+      "later": {
+        "citation": "[2026] UKSC 38",
+        "name": "Stenner v Teignbridge District Council",
+        "key": "2026-38",
+        "address": 83,
+        "pins": [
+          4,
+          47,
+          48,
+          50,
+          74,
+          77,
+          79,
+          83
+        ],
+        "attributed": "applied",
+        "response": "applied",
+        "account": "The parties accepted the test in Batchelor. The court then applied it to what use the landowner would have left. Agreement on the test and application of it can coexist.",
+        "use": "The Court sets aside the test of reasonable use. The claimed parking rights fell short of exclusive possession amounting to an estate in the land. The appeal succeeds."
+      },
+      "review": {
+        "name": "Batchelor v Marlow",
+        "citation": "[2001] EWCA Civ 1051",
+        "court": "Court of Appeal of England and Wales (Civil Division)",
+        "date": "2001-06-28",
+        "speaker": "Tuckey LJ with Kay and Henry LJJ agreeing",
+        "finding": "applied",
+        "answer": "The right to park up to six cars occupied the whole area when parking was likely to be wanted and precluded other reasonable uses. That degree of exclusion prevented the asserted right from being an easement [1–3, 16–19].",
+        "use": "The parties agreed on the question of reasonable use [8–9, 13]. The court considered uses proposed for the remaining hours and asked separately about parking and other uses [16–18]. It allowed the appeal on capacity to be an easement [19–21]. The factual challenge was not argued [2].",
+        "challenge": "The court did not decide between rival formulations of the test. It did decide the contested application. Contrast the assumed equivalence of prescription and express grant at [6]. The transcription labels the separate order as outside the approved judgment.",
+        "later_reading": "In Stenner, Lords Sales and Hamblen for the court [47–50] distinguished the earlier source of the test, the parties’ agreement and subsequent treatment of Batchelor. They rejected the reasonable-use test [74, 77, 79–83]. The right claimed did not confer exclusive possession amounting to an estate. The appeal succeeded without the alternative ground [84].",
+        "sensitivity": "If the question were whether the judges selected the correct rule after competing submissions, agreement would prevent a positive answer. The issue here was whether this right could subsist on the agreed test."
+      }
+    }
+  ],
+  "sources": {
+    "oak-4": {
+      "kind": "court",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf",
+      "observed": "2026-12-15T18:37:18+00:00",
+      "http": 200,
+      "bytes": 890714,
+      "sha256": "246d5cf2682a6c58a010edcb73a00edde1aaa5bd0b338abaca82c2a243cf583c",
+      "pages": 48,
+      "starts": {
+        "1": 2,
+        "64": 36,
+        "65": 36,
+        "66": 36,
+        "70": 37,
+        "71": 39,
+        "74": 41,
+        "78": 44,
+        "81": 45,
+        "82": 45,
+        "83": 46,
+        "84": 46,
+        "85": 46,
+        "86": 46,
+        "87": 47,
+        "88": 47,
+        "89": 47,
+        "90": 47,
+        "91": 48,
+        "92": 48,
+        "93": 48,
+        "94": 48,
+        "95": 48
+      }
+    },
+    "2024-2": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2022_0009_judgment_d71917e30c.pdf",
+      "observed": "2026-12-15T18:35:37+00:00",
+      "http": 200,
+      "bytes": 327216,
+      "sha256": "fc385d13258ff29d716e8c5ba95418a16480f7135b5a9b523f84e61e0e39fade",
+      "pages": 37,
+      "starts": {
+        "31": 9,
+        "41": 13,
+        "42": 13,
+        "57": 19,
+        "75": 25,
+        "99": 33,
+        "100": 33
+      }
+    },
+    "elm-4": {
+      "kind": "transcription",
+      "url": "https://casenode.ai/case/uk.ewhc.admin.2002.1810/r-on-the-application-of-d-r-v-mersey-care-nhs-trust-2002-ewhc-1810-admin",
+      "requested": "https://casenode.ai/case/uk.ewhc.admin.2002.1810",
+      "observed": "2026-12-15T18:39:56+00:00",
+      "http": 200,
+      "bytes": 149072,
+      "sha256": "abceca5be18c4f61b83167fe74445b70ae9a861a9a56c543e316f2c3688b2ecb",
+      "paragraphs": [
+        1,
+        19,
+        20,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    "2024-7": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2022_0144_0145_judgment_22ed5a4c4e.pdf",
+      "observed": "2026-12-15T18:40:25+00:00",
+      "http": 200,
+      "bytes": 298103,
+      "sha256": "d6a113f67f5afba71d07730d85c9adae4558f7e4ce11bbe814ae19b888154864",
+      "pages": 35,
+      "starts": {
+        "45": 21,
+        "46": 22,
+        "48": 22,
+        "81": 33,
+        "82": 34,
+        "83": 34
+      }
+    },
+    "ash-15": {
+      "kind": "court",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2016/2786/data.pdf",
+      "observed": "2026-12-15T18:37:18+00:00",
+      "http": 200,
+      "bytes": 515683,
+      "sha256": "0f846c3c16d6a8ef90b8b027b769bb47842aff8f15e8ec5b1678d84cc96809a8",
+      "pages": 24,
+      "starts": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "79": 23,
+        "80": 23,
+        "81": 23,
+        "82": 23,
+        "83": 23,
+        "84": 24,
+        "85": 24,
+        "86": 24,
+        "87": 24
+      }
+    },
+    "2024-9": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2022_0103_judgment_63692e0200.pdf",
+      "observed": "2026-12-15T18:36:43+00:00",
+      "http": 200,
+      "bytes": 335567,
+      "sha256": "5df8a3cae3861f26287cf0301c58ef0920e7ef267ed877a5d42aeee06fcad6c6",
+      "pages": 30,
+      "starts": {
+        "50": 27,
+        "51": 27,
+        "55": 28,
+        "56": 29,
+        "58": 30,
+        "59": 30
+      }
+    },
+    "elm-3": {
+      "kind": "court",
+      "url": "https://cms.eccourts.org/wp-content/uploads/2021/11/25.05.2021-Tethyan-Copper-Company-Pty-Limited-v-Islamic-Republic-Of-Pakistan-et-al-.pdf",
+      "observed": "2026-12-15T18:38:05+00:00",
+      "http": 200,
+      "bytes": 252604,
+      "sha256": "fd4024ba270102de4ebbf38e5669aae04915aa81dd43b10ed1d6da164e548fad",
+      "pages": 27,
+      "starts": {
+        "1": 2,
+        "49": 11,
+        "50": 11,
+        "51": 11,
+        "52": 11,
+        "53": 12,
+        "54": 12,
+        "55": 12,
+        "56": 12,
+        "101": 25,
+        "111": 27,
+        "112": 27,
+        "113": 27,
+        "114": 27
+      }
+    },
+    "2026-9": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2024_0155_0156_judgment_bf1a2df59f.pdf",
+      "observed": "2026-12-15T18:38:06+00:00",
+      "http": 200,
+      "bytes": 420349,
+      "sha256": "1bee8aedcc3341ac6baa6757c84b961f7ec27a1041f654cd91b7fdae65e4db74",
+      "pages": 48,
+      "starts": {
+        "141": 47,
+        "142": 47,
+        "143": 47,
+        "144": 48,
+        "145": 48
+      }
+    },
+    "ash-11": {
+      "kind": "court",
+      "url": "https://www.scotcourts.gov.uk/media/gdmp4b2w/2007csih25-william-mcmenemy-vcapita-business-services-limited.pdf",
+      "observed": "2026-12-15T18:38:24+00:00",
+      "http": 200,
+      "bytes": 177755,
+      "sha256": "5b15eb389ea93b004bbf32832ddc5401b690935d05ee5b7b4e567fd666cadb5b",
+      "pages": 7,
+      "starts": {
+        "1": 1,
+        "3": 2,
+        "5": 3,
+        "6": 3,
+        "13": 6,
+        "14": 6,
+        "15": 7,
+        "16": 7
+      }
+    },
+    "2026-30": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2025_0122_judgment_f8eb0f1fbd.pdf",
+      "observed": "2026-12-15T18:38:25+00:00",
+      "http": 200,
+      "bytes": 348847,
+      "sha256": "22c8c8dd0504e94657137c1a984389e502b47d7604fc2e041746ef8b98ec6bfa",
+      "pages": 30,
+      "starts": {
+        "31": 12,
+        "56": 20,
+        "57": 20,
+        "58": 20,
+        "59": 21,
+        "78": 27,
+        "85": 29,
+        "86": 30,
+        "87": 30
+      }
+    },
+    "ash-12": {
+      "kind": "court",
+      "url": "https://www.scotcourts.gov.uk/media/p2tmwfzk/ca128_00-mclaren-murdoch-and-hamilton-limited-vthe-abercromby-motor-group-ltd.pdf",
+      "observed": "2026-12-15T18:38:25+00:00",
+      "http": 200,
+      "bytes": 307747,
+      "sha256": "e0771f8bc6ee37c3e057c54b6baba3b30afb4f59e0e815a9670ab6b67a10bd73",
+      "pages": 18,
+      "starts": {
+        "1": 1,
+        "32": 12,
+        "33": 13,
+        "34": 13,
+        "42": 17,
+        "43": 18,
+        "44": 18,
+        "46": 18
+      }
+    },
+    "2026-33": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2025_0081_judgment_81fecab561.pdf",
+      "observed": "2026-12-15T18:38:25+00:00",
+      "http": 200,
+      "bytes": 301707,
+      "sha256": "c049185da687792c4da1f183c592d0018d41b7c4d77e57310f715c7949c1044a",
+      "pages": 18,
+      "starts": {
+        "32": 12,
+        "35": 14,
+        "36": 15,
+        "39": 16,
+        "40": 16,
+        "41": 16,
+        "44": 17,
+        "46": 17,
+        "47": 17
+      }
+    },
+    "oak-15": {
+      "kind": "transcription",
+      "url": "https://casenode.ai/case/uk.ewca.civ.2001.1051/william-batchelor-v-peter-robert-marlow-2001-ewca-civ-1051",
+      "requested": "https://casenode.ai/case/uk.ewca.civ.2001.1051",
+      "observed": "2026-12-15T18:39:56+00:00",
+      "http": 200,
+      "bytes": 113914,
+      "sha256": "f39f58656156c211890b4eeb8e739a0b0953165703c0d48b92da191f8425d321",
+      "paragraphs": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        9,
+        13,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    "2026-38": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2025_0164_judgment_d5c1ba506a.pdf",
+      "observed": "2026-12-15T18:40:25+00:00",
+      "http": 200,
+      "bytes": 906053,
+      "sha256": "5279975a7dbccce38f83794ec595a077765888c1a8e5ff1c4f47bb76b10e9eb8",
+      "pages": 27,
+      "starts": {
+        "4": 3,
+        "47": 14,
+        "48": 15,
+        "49": 15,
+        "50": 15,
+        "74": 23,
+        "77": 24,
+        "79": 25,
+        "80": 25,
+        "81": 25,
+        "82": 26,
+        "83": 26,
+        "84": 26
+      }
+    },
+    "2017-35": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf",
+      "observed": "2026-12-15T18:35:37+00:00",
+      "http": 200,
+      "bytes": 553436,
+      "sha256": "153e6944a7d30de7a214a0b804bf76836442b120023ca21d8ae7fe53de1fce84",
+      "pages": 61,
+      "starts": {
+        "47": 20,
+        "48": 20,
+        "88": 36,
+        "89": 36,
+        "92": 37,
+        "93": 37,
+        "106": 47,
+        "108": 47,
+        "114": 48,
+        "115": 49,
+        "118": 50,
+        "122": 52,
+        "126": 53,
+        "127": 54,
+        "128": 54,
+        "129": 54,
+        "134": 57,
+        "136": 58,
+        "142": 59,
+        "143": 60,
+        "144": 60,
+        "145": 60,
+        "146": 61
+      }
+    },
+    "bvi-stay": {
+      "kind": "court",
+      "url": "https://cms.eccourts.org/wp-content/uploads/2021/07/04.06.2021-Tethyan-Copper-Company-Pty-Limited-v-Islamic-Republic-Of-Pakistan-et-al-.pdf",
+      "observed": "2026-12-15T18:38:06+00:00",
+      "http": 200,
+      "bytes": 239790,
+      "sha256": "923977bc734e8c28f04541d51ca339973d009948ac3ae599bb93ffc7fc6a42e5",
+      "pages": 16,
+      "starts": {
+        "1": 2,
+        "29": 14,
+        "30": 15,
+        "31": 15,
+        "32": 16,
+        "33": 16
+      }
+    },
+    "elm-8": {
+      "kind": "report",
+      "url": "https://archive.org/download/law-reports-family-division_1956/law-reports-family-division_1956.pdf",
+      "observed": "2026-12-15T18:47:49+00:00",
+      "http": 200,
+      "sha256": "97fd3c1a48134a5d80d78371630f95cd1483add5f61e4159d02e3c2aad42b5d0",
+      "bytes": 32884560,
+      "catalogue": "https://archive.org/metadata/law-reports-family-division_1956",
+      "file": "law-reports-family-division_1956.pdf",
+      "sha1": "a7ecdd33647247752f8d4e5f8f4757bcda1a9d56",
+      "pages": 546,
+      "printed": {
+        "364": 398,
+        "365": 399,
+        "366": 400,
+        "367": 401,
+        "368": 402,
+        "369": 403,
+        "370": 404,
+        "371": 405,
+        "372": 406,
+        "373": 407
+      }
+    },
+    "2024-6": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2022_0100_judgment_a19c01ff70.pdf",
+      "observed": "2026-12-15T18:48:32+00:00",
+      "http": 200,
+      "bytes": 293857,
+      "sha256": "e4d354811fd7f9d30bb0cca9ab6cadd18cea80db23171712a8fbc1d64ea6fd2a",
+      "pages": 24,
+      "starts": {
+        "56": 18,
+        "57": 18,
+        "59": 19,
+        "61": 19,
+        "62": 19,
+        "64": 20,
+        "74": 23,
+        "75": 23,
+        "76": 23
+      }
+    },
+    "ash-14": {
+      "kind": "report",
+      "url": "https://archive.org/download/mlj_1964_1/MLJ%201964%201%20443.pdf",
+      "observed": "2026-12-15T18:47:05+00:00",
+      "http": 200,
+      "sha256": "bc66b0fbcb73d42e9d7c2402029b470e6738b85e12978ecefad5e414e9e9cf56",
+      "bytes": 1097169,
+      "catalogue": "https://archive.org/metadata/mlj_1964_1",
+      "file": "MLJ 1964 1 443.pdf",
+      "sha1": "22b2b81c429a0318d6b42f08b5113236c3669ae2",
+      "pages": 9,
+      "printed": {
+        "443": 1,
+        "444": 2,
+        "445": 3,
+        "446": 4,
+        "447": 5,
+        "448": 6,
+        "449": 7,
+        "450": 8,
+        "451": 9
+      }
+    },
+    "2024-38": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2023_0085_judgment_updated_3_Dec2024_a5c1ebfaef.pdf",
+      "observed": "2026-12-15T18:47:11+00:00",
+      "http": 200,
+      "bytes": 410286,
+      "sha256": "98b66646b3d4a28f80a2223a32b7d073745f828a216e7e74df6dfa087270d05d",
+      "pages": 46,
+      "starts": {
+        "94": 27,
+        "95": 27,
+        "96": 28,
+        "107": 32,
+        "108": 32,
+        "109": 32,
+        "110": 33,
+        "117": 36,
+        "125": 38,
+        "126": 38,
+        "127": 38
+      }
+    },
+    "oak-8": {
+      "kind": "order",
+      "url": "https://archive.org/download/sim_solicitors-journal_1928-06-16_72_24/sim_solicitors-journal_1928-06-16_72_24.pdf",
+      "observed": "2026-12-15T18:48:20+00:00",
+      "http": 200,
+      "sha256": "081615f6e013e9f01b5f8641879bba1060134e454c19fd283dce3f171fb96f52",
+      "bytes": 6093206,
+      "catalogue": "https://archive.org/metadata/sim_solicitors-journal_1928-06-16_72_24",
+      "file": "sim_solicitors-journal_1928-06-16_72_24.pdf",
+      "sha1": "2d857416343eeae6f408496d8fc334c81805a46a",
+      "pages": 17,
+      "printed": {
+        "400": 12
+      }
+    },
+    "2024-39": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2022_0037_judgment_b2ea23ba65.pdf",
+      "observed": "2026-12-15T18:47:59+00:00",
+      "http": 200,
+      "bytes": 330766,
+      "sha256": "a7e2c0b6d2b877fc3a1300504f34df6de3caab627ca97f902a19242e76912133",
+      "pages": 29,
+      "starts": {
+        "69": 18,
+        "70": 19,
+        "71": 19,
+        "72": 19,
+        "73": 19,
+        "111": 29,
+        "112": 29
+      }
+    },
+    "ash-16": {
+      "kind": "transcription",
+      "url": "https://lawcarenigeria.com/clunis-v-camden-islington-health-authority-1997-ewca-civ-2918-5th-december-1997/",
+      "observed": "2026-12-15T18:51:09+00:00",
+      "http": 200,
+      "bytes": 121023,
+      "sha256": "a16820f82fba39064c1b3363b4720a24548ebc4379895489c6d272ad579db3fc",
+      "blocks": [
+        36,
+        79,
+        85,
+        86,
+        105,
+        106,
+        107
+      ],
+      "address": "Non-empty leaf divs in the entry-content element, counting from 1. These are locators for this copy only."
+    },
+    "2026-2": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2024_0043_judgment_6b574c28a3.pdf",
+      "observed": "2026-12-15T18:51:17+00:00",
+      "http": 200,
+      "bytes": 504885,
+      "sha256": "afa14b71f25e7104d3ee7517b069e0893de4586862ee24bd68cc45ba6afcdf48",
+      "pages": 57,
+      "starts": {
+        "70": 24,
+        "163": 55,
+        "164": 55,
+        "165": 55,
+        "170": 57,
+        "172": 57
+      }
+    }
+  }
+}

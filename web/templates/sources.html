@@ -6,11 +6,11 @@
 {% endmacro %}
 {% block main %}
 {{ intro('Source library', 'Follow a citation to the text or back to the study that uses it. The register covers ' + ('{:,}'.format(items|length)) + ' distinct addresses. Open a check to see the response, or a reading where we consulted the text without a direct request. Follow-ups explain what the sources support.') }}
-<div class="subnav"><a href="sources.html?reading=any" data-filter-link="sources" hidden>{{ reviewed }} follow-ups</a><a href="downloads/sources.json" download>{{ icon('download',16) }} Citation register</a><a href="downloads/source-access.json" download>Access checks</a><a href="downloads/source-readings.json" download>Follow-up readings</a><a href="method.html">Method</a></div>
+<div class="subnav"><a href="sources.html?reading=any" data-filter-link="sources" hidden>{{ reviewed }} follow-ups</a><a href="sources.html?reading=pdf" data-filter-link="sources" hidden>{{ page_count }} PDF page references still to check</a><a href="downloads/sources.json" download>{{ icon('download',16) }} Citation register</a><a href="downloads/source-access.json" download>Access checks</a><a href="downloads/source-readings.json" download>Follow-up readings</a><a href="method.html">Method</a></div>
 {{ filters('sources','Find a source',options,'Title, publisher, section or proposal') }}
 <ol class="sources" id="sources" data-page-size="30">
 {% for entry in items %}
-  <li id="s-{{ entry.id }}" data-item data-kind="{{ entry.kind }}" data-check="{{ entry.access }}" {% if entry.review %}data-reading="any|{{ entry.review.outcome }}"{% endif %} data-search="{{ entry.search }}">
+  <li id="s-{{ entry.id }}" data-item data-kind="{{ entry.kind }}" data-check="{{ entry.access }}" {% if entry.review %}data-reading="any|{{ entry.review.outcome }}{% if entry.missing %}|pdf{% endif %}"{% endif %} data-search="{{ entry.search }}">
     <div class="source-type">
       <span>{{ entry.kind }}</span>
       <span>{{ entry.host }}</span>
@@ -18,6 +18,14 @@
     <div>
       <h2><a href="{{ entry.url }}">{{ entry.title }} {{ icon('leave',18) }}</a></h2>
       <div class="uses">Cited in {% for href, label in entry.uses %}<a href="{{ href }}">{{ label }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</div>
+      {% for check in entry.missing %}
+      <p class="source-note" data-pdf-check="{{ check.url }}">
+        {% if check.label %}{{ check.label }} · {% endif %}<strong>PDF {{ 'page' if check.pages|length == 1 else 'pages' }} {{ check.pages|join(', ') }}</strong>.
+        We could not count the pages in this file on {{ retried }}.
+        {% if check.note %}{{ check.note }}{% endif %}
+        {% if check.route %}<a href="{{ check.route[0] }}">{{ check.route[1] }}</a>.{% endif %}
+      </p>
+      {% endfor %}
       {% if entry.receipt %}
       <details class="receipt">
         <summary>{{ entry.access }}{% if entry.date %} <span>{{ entry.date }}</span>{% endif %}</summary>

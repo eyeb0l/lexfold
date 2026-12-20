@@ -1,0 +1,45 @@
+{
+  "banff": {
+    "question": "Two company members hold four flats between them in an eight-flat building. Is the objection based on the number of individuals good?",
+    "answer": "No. Flats 1 and 5 were held by one member and 2 and 7 by another. The First-tier Tribunal counted four for section 79(5) and upheld the claim [9–12].",
+    "limit": "The respondent was barred after procedural defaults. The tribunal had the objection and the applicant’s bundle [7–8, 11]. This is a first-instance application of the rule. The decision does not specify the complete qualifying population or decide the case of one lease covering several flats. 4 July 2023 is the date on the notice [1].",
+    "model": "Keep these four flats fixed and vary how many of the other four have a qualifying tenant. All five completions satisfy the membership test. Only the three with at least six qualifying flats satisfy both building counts."
+  },
+  "rich": {
+    "question": "Where a flat has two joint tenants, does admitting one of them establish a qualifying membership for the flat?",
+    "answer": "On this evidence, no. Ten individuals or companies appeared as members for 14 flats. On flats 5, 6, 9 and 10 a second holder was missing. Six qualifying memberships fell short of seven [9–10, 56–63].",
+    "limit": "The tribunal examined membership itself, including the register, the lack of evidence of joint applications and the prescribed articles. It did not decide that no person can ever apply for others. Its reference to a conclusive register [63] needs care. Companies Act 2006 s 127 describes prima facie evidence, and s 125 provides for rectification. Sections 112 and 113 concern how membership arises and is recorded.",
+    "model": "Qualifying holdings are supplied separately from the individual entries. Section 81(2) cannot supply the missing seventh membership. The result does not depend on whether the inaccuracy in this instance falls within the opening words of that subsection."
+  },
+  "richcosts": {
+    "question": "How did the same tribunal describe the result when deciding costs?",
+    "answer": "It identified six out of 14 and reported that no permission to appeal had been sought [9]. This is a snapshot in September 2024, not a current search of the appeal register.",
+    "limit": "The cover of the costs decision gives 0009, unlike 0042 on the merits. The address, parties, decision date recalled in [9] and subject match. The merits decision itself uses 0009 for Carlton Gate [11]. Keep both published numbers visible."
+  },
+  "joint26": {
+    "question": "Does recording joint owners as individuals necessarily defeat the claim?",
+    "answer": "The First-tier Tribunal treated admitted joint holders as joint members under article 26(4), accepted the applications and invitation evidence and disregarded a typing mistake [9, 15–23].",
+    "limit": "The finding about all holders being members by the hearing does not establish every earlier entry. The tribunal’s further view on hypothetical non-compliance at [24] was conditional. Neither point warrants supplying a missing admission in the Upper Richmond Road example. No exact claim-date count reconstructed."
+  },
+  "oakct": {
+    "question": "Did the company need to invite the other joint tenant of the third flat when one had already become a member?",
+    "answer": "Yes. The Lands Tribunal treated that individual as owed an invitation [2–4]. It dismissed the landlord’s appeal, accepting actual awareness, inadvertence and absence of prejudice [10].",
+    "limit": "A 2004 claim under an earlier regime. The reasoning about the effect of non-service must now be read alongside Avon. The decision supplies evidence about the addressee, not a separate ruling on the modern prescribed articles or a general defence of informal knowledge."
+  },
+  "avon": {
+    "question": "Could the freeholder dispute the company’s entitlement under section 84 on the basis of the missed invitation to a tenant?",
+    "answer": "No. Lord Briggs for a unanimous Court distinguished the required numbers from procedural defaults [9, 15, 34]. The company already had the numbers. On 4 November 2021 other tenants received invitations. The tenant of flat 17 received none. Her 26 January 2022 agreement followed the 21 January claim. The parties had accepted that she qualified [30–35]. The freeholder’s ability to object was intact and the tenant had no counter-notice right. The Court restored the Upper Tribunal decision [73–81].",
+    "limit": "The Court did not dispense with section 78(1), backdate membership or order a restart. A default application under section 107 has separate conditions and a discretionary outcome [28, 35, 58–61]. Compare the statutory interval with the summary at [28].",
+    "model": "Fix membership on the claim date. Keep an earlier agreement, effective invitation and days between notices as separate facts. Do not infer entitlement, standing or remedy from the counts."
+  },
+  "a1": {
+    "question": "What happened when an intermediate landlord entitled to the claim notice was left out?",
+    "answer": "The issue was section 79(6). The effect was voidability at the instance of the omitted stakeholder unless or until tribunal approval in the circumstances at [87]. Here the omitted landlord joined the proceedings. There was no lost opportunity to put its case. The appeal was dismissed [86–88, 91–92, 98, 106].",
+    "limit": "That party’s own procedural protection differs from the invitation to a tenant. Paragraph 67 left the latter issue open. Avon declined to follow the observation at [69] and used the reasoning at [91–92]. Treat the right to raise an objection, the failure to comply and the outcome as separate questions."
+  },
+  "lawcom-rtm": {
+    "question": "Is the working interpretation consistent with the Law Commission’s account?",
+    "answer": "Consultation Paper 243, paragraphs 3.28–3.29 and 3.39, treats joint holders together and gives the example of three leases of three flats. Read paragraph 3.39 across printed pages 45 and 46. Consultation began on 28 January 2019.",
+    "limit": "This describes the law for consultation. It does not decide a disputed fact or make a voting rule the source of the claim threshold. The model treats one demise of several flats and overlapping joint interests as sensitivity cases only."
+  }
+}

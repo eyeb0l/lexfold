@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "law_at": "2025-01-01",
+  "assessment_year": "2023–24",
+  "payment_year": "2024–25",
+  "currency": "GBP",
+  "cases": [
+    {"id": "A1", "assessed": 4000, "deductions": [3000], "claim": null},
+    {"id": "A2", "assessed": 5500, "deductions": [4400, 4410], "claim": null},
+    {"id": "A3", "assessed": 4800, "deductions": [3850, 3840], "claim": null},
+    {"id": "A4", "assessed": 6000, "deductions": [4700, 4500], "claim": 900},
+    {"id": "A5", "assessed": 5000, "deductions": [4000], "claim": null},
+    {"id": "A6", "assessed": 4250, "deductions": [3260], "claim": null},
+    {"id": "A7", "assessed": 7000, "deductions": [5400, 5500], "claim": null},
+    {"id": "A8", "assessed": 5050, "deductions": [4050, 4042], "claim": null},
+    {"id": "B1", "assessed": 4500, "deductions": [3500], "claim": null},
+    {"id": "B2", "assessed": 6500, "deductions": [5210, 5200], "claim": null},
+    {"id": "B3", "assessed": 4700, "deductions": [3760, 3770], "claim": null},
+    {"id": "B4", "assessed": 7000, "deductions": [5400, 5500], "claim": 800},
+    {"id": "B5", "assessed": 5000, "deductions": [4000], "claim": null},
+    {"id": "B6", "assessed": 4400, "deductions": [3420], "claim": null},
+    {"id": "B7", "assessed": 6000, "deductions": [4700, 4500], "claim": null},
+    {"id": "B8", "assessed": 5100, "deductions": [4082, 4100], "claim": null}
+  ]
+}

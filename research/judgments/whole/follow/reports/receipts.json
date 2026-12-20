@@ -1,0 +1,782 @@
+{
+  "work": {
+    "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1/rdf/object/full",
+    "observed": "2026-12-15T20:18:33+00:00",
+    "http": 200,
+    "sha256": "63d5eeebd11ff495bd58163d7a3de1ac4299ccb734d50848c829abd7eb472a09",
+    "bytes": 987550,
+    "file": "eu-swi.rdf"
+  },
+  "reports": {
+    "BUL": {
+      "work": "62015CJ0272",
+      "language": "BUL",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0004.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:02+00:00",
+        "http": 200,
+        "sha256": "f309687e52b7b2d9f8c162d4b6e79a0fee20d83ef7a3a338efc80cd2857f5dc7",
+        "bytes": 2832,
+        "file": "pdf-meta-BUL.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0004.04/DOC_1",
+        "observed": "2026-12-15T20:24:03+00:00",
+        "http": 200,
+        "sha256": "408fd4db244b1a973345e4b3096944da71d8264fb23ac75f2d981ce041feda26",
+        "bytes": 1238929,
+        "file": "cellar-BUL.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.BUL.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0004.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0004.05/DOC_1",
+        "observed": "2026-12-15T20:21:32+00:00",
+        "file": "swiss-BUL.xhtml",
+        "http": 200,
+        "sha256": "205bb5de86e0d64cf799cc72379dff092f682e7437c06cce2c72aa9f067eae3e",
+        "bytes": 87360
+      }
+    },
+    "CES": {
+      "work": "62015CJ0272",
+      "language": "CES",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0016.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:06+00:00",
+        "http": 200,
+        "sha256": "e4db6f529c63322deeff24e5faa730f5d728554628d334af7622547a500a37fe",
+        "bytes": 2832,
+        "file": "pdf-meta-CES.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0016.04/DOC_1",
+        "observed": "2026-12-15T20:24:07+00:00",
+        "http": 200,
+        "sha256": "d65b87c5afc1013ac58e36b0b1e430787506734e1a34e36e66427db04ac317c1",
+        "bytes": 1061753,
+        "file": "cellar-CES.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.CES.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0016.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0016.05/DOC_1",
+        "observed": "2026-12-15T20:21:34+00:00",
+        "file": "swiss-CES.xhtml",
+        "http": 200,
+        "sha256": "5e787c4a5a2113afd277828eb22fc024f1d4c322dfcf2a983c8f916858da7382",
+        "bytes": 67511
+      }
+    },
+    "DAN": {
+      "work": "62015CJ0272",
+      "language": "DAN",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0003.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:10+00:00",
+        "http": 200,
+        "sha256": "26c329d2490eda0ed2dda5863701c5820bf978be032b4c9dfea5f3e2c2333470",
+        "bytes": 2832,
+        "file": "pdf-meta-DAN.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0003.04/DOC_1",
+        "observed": "2026-12-15T20:24:11+00:00",
+        "http": 200,
+        "sha256": "47ccbf89c70a4bd6c1cb56eb96b0b74fb3e962b52c569c75afe4f28baaa5a1f2",
+        "bytes": 766539,
+        "file": "cellar-DAN.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.DAN.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0003.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0003.05/DOC_1",
+        "observed": "2026-12-15T20:21:36+00:00",
+        "file": "swiss-DAN.xhtml",
+        "http": 200,
+        "sha256": "4e4a34b05103535de67ed7f7cc38e7a4de3d20b6dce9a1ba63f5a028a5454d39",
+        "bytes": 65731
+      }
+    },
+    "DEU": {
+      "work": "62015CJ0272",
+      "language": "DEU",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0009.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:14+00:00",
+        "http": 200,
+        "sha256": "35f256216d3ead8d6ccffb5ada2d53f0c18a915e4a5dec9f324192e04d290a90",
+        "bytes": 2832,
+        "file": "pdf-meta-DEU.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0009.04/DOC_1",
+        "observed": "2026-12-15T20:24:16+00:00",
+        "http": 200,
+        "sha256": "0609bdf6f7b85e4c0087513abbe78bbdb08fe8f8e568867c822a171e162b5ada",
+        "bytes": 776376,
+        "file": "cellar-DEU.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.DEU.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0009.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0009.05/DOC_1",
+        "observed": "2026-12-15T20:21:38+00:00",
+        "file": "swiss-DEU.xhtml",
+        "http": 200,
+        "sha256": "465b22928fd26d86551c71d9c0c9b258d6ab2ba4f28bf1ba480903a525a9a5d5",
+        "bytes": 67787
+      }
+    },
+    "ELL": {
+      "work": "62015CJ0272",
+      "language": "ELL",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0019.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:18+00:00",
+        "http": 200,
+        "sha256": "d8ce0dc143436a0f7a4beddf07223f457018045374f27912a33674bd67032ca1",
+        "bytes": 2832,
+        "file": "pdf-meta-ELL.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0019.04/DOC_1",
+        "observed": "2026-12-15T20:24:20+00:00",
+        "http": 200,
+        "sha256": "91dd74a66f1e57e727216049fc8cc730f9a38922785fe18033974b3b004e17ad",
+        "bytes": 967118,
+        "file": "cellar-ELL.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.ELL.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0019.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0019.05/DOC_1",
+        "observed": "2026-12-15T20:21:40+00:00",
+        "file": "swiss-ELL.xhtml",
+        "http": 200,
+        "sha256": "4e190486669f3b8c2c7079570a59722f0dba96a6463cf63ea65c62d0b49d1d39",
+        "bytes": 89805
+      }
+    },
+    "ENG": {
+      "work": "62015CJ0272",
+      "language": "ENG",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0001.03/rdf/object/full",
+        "observed": "2026-12-15T20:19:28+00:00",
+        "http": 200,
+        "sha256": "08859693255be4b4aac875f0a915068068c2c89a01066070e2ea46bf99cd5341",
+        "bytes": 2832,
+        "file": "pdf-meta-swi.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0001.03/DOC_1",
+        "observed": "2026-12-15T20:19:47+00:00",
+        "http": 200,
+        "sha256": "4eb4b5e472db98d66d240398af45c8e1c29d9c04a685ada45270fbead322a1e8",
+        "bytes": 769010,
+        "file": "cellar-swi.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.ENG.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0001.04/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0001.04/DOC_1",
+        "observed": "2026-12-15T20:21:42+00:00",
+        "file": "swiss-ENG.xhtml",
+        "http": 200,
+        "sha256": "b54014d37e2ea48c6119372f0720afed0fddd0f6173b2a03b7b5a5d1a0adf1e2",
+        "bytes": 67123
+      }
+    },
+    "EST": {
+      "work": "62015CJ0272",
+      "language": "EST",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0012.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:22+00:00",
+        "http": 200,
+        "sha256": "055e11e6a5f793e15f78d233b348bfd61ac0aaab936a47b3ceb55e9354645a41",
+        "bytes": 2832,
+        "file": "pdf-meta-EST.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0012.04/DOC_1",
+        "observed": "2026-12-15T20:24:24+00:00",
+        "http": 200,
+        "sha256": "edbd4ac145ef94fe0168b5b0c793f479d724558f16c1866782c7b65dc5759126",
+        "bytes": 945241,
+        "file": "cellar-EST.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.EST.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0012.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0012.05/DOC_1",
+        "observed": "2026-12-15T20:21:43+00:00",
+        "file": "swiss-EST.xhtml",
+        "http": 200,
+        "sha256": "a2750d384f1022110085e61bc0570f798baa97b8f3451074b95aca7e43c094fa",
+        "bytes": 64749
+      }
+    },
+    "FIN": {
+      "work": "62015CJ0272",
+      "language": "FIN",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0010.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:27+00:00",
+        "http": 200,
+        "sha256": "80a77bd78126de3b016705ae8c12ce66c40b67f44e16bab1fff752717cbf8bfd",
+        "bytes": 2832,
+        "file": "pdf-meta-FIN.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0010.04/DOC_1",
+        "observed": "2026-12-15T20:24:28+00:00",
+        "http": 200,
+        "sha256": "bcf5a03fe237f257c6def835ebe257e80d4c0f281f8229245ea42c5650acea1a",
+        "bytes": 767392,
+        "file": "cellar-FIN.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.FIN.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0010.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0010.05/DOC_1",
+        "observed": "2026-12-15T20:21:45+00:00",
+        "file": "swiss-FIN.xhtml",
+        "http": 200,
+        "sha256": "e8850d3521553d18173421a2668c7246e12f964240c8e77e4ff73866c1b8a64c",
+        "bytes": 69019
+      }
+    },
+    "FRA": {
+      "work": "62015CJ0272",
+      "language": "FRA",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0002.03/rdf/object/full",
+        "observed": "2026-12-15T20:19:29+00:00",
+        "http": 200,
+        "sha256": "d0365bc246ef946541045b634e592667fc64e50cf97e8aa9b2ee26d17ec25ac3",
+        "bytes": 2832,
+        "file": "pdf-meta-fr.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0002.03/DOC_1",
+        "observed": "2026-12-15T20:19:48+00:00",
+        "http": 200,
+        "sha256": "32d69693f5c8c37b4a4428706ee897efb3a89e659f88d1bebac05a0c1d61eb90",
+        "bytes": 1074783,
+        "file": "cellar-fr.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.FRA.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0002.04/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0002.04/DOC_1",
+        "observed": "2026-12-15T20:21:47+00:00",
+        "file": "swiss-FRA.xhtml",
+        "http": 200,
+        "sha256": "135a016cd5fee9f81530a91cefc7b7eef8e86e7639b84a44e5751848a1ab1e1c",
+        "bytes": 70561
+      }
+    },
+    "HRV": {
+      "work": "62015CJ0272",
+      "language": "HRV",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0023.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:31+00:00",
+        "http": 200,
+        "sha256": "ddb0b405d37f5f27a73a2043ce05693b5418feeac60f739c2dae13540c998647",
+        "bytes": 2832,
+        "file": "pdf-meta-HRV.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0023.04/DOC_1",
+        "observed": "2026-12-15T20:24:32+00:00",
+        "http": 200,
+        "sha256": "ea5292541650e4df14ea395cee4adcc476301a0f2f4c249d757b087e2e0023f1",
+        "bytes": 1052552,
+        "file": "cellar-HRV.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.HRV.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0023.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0023.05/DOC_1",
+        "observed": "2026-12-15T20:21:49+00:00",
+        "file": "swiss-HRV.xhtml",
+        "http": 200,
+        "sha256": "12ab0c9f43863d42ffcadbe3042fa37efae80888b6b9c8f93651e499f5abd613",
+        "bytes": 65012
+      }
+    },
+    "HUN": {
+      "work": "62015CJ0272",
+      "language": "HUN",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0018.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:35+00:00",
+        "http": 200,
+        "sha256": "5c02fa4343b8374811adfb973c26932dee6ff2cd5498ff87de942cca9d316f5f",
+        "bytes": 2832,
+        "file": "pdf-meta-HUN.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0018.04/DOC_1",
+        "observed": "2026-12-15T20:24:36+00:00",
+        "http": 200,
+        "sha256": "a56e08f4f4cd7f321d235825758afcc980b2208aab9a83834d654a651ae13ec2",
+        "bytes": 1157732,
+        "file": "cellar-HUN.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.HUN.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0018.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0018.05/DOC_1",
+        "observed": "2026-12-15T20:21:51+00:00",
+        "file": "swiss-HUN.xhtml",
+        "http": 200,
+        "sha256": "f1aef56e9a3d64f126d7257b0faf2edb80812246d9df8925e15f091c8818adca",
+        "bytes": 70230
+      }
+    },
+    "ITA": {
+      "work": "62015CJ0272",
+      "language": "ITA",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0021.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:39+00:00",
+        "http": 200,
+        "sha256": "c2b4f033d0e753cc7db423b62384a9e067a46c5f22424ff194d8e3590e8a5e22",
+        "bytes": 2832,
+        "file": "pdf-meta-ITA.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0021.04/DOC_1",
+        "observed": "2026-12-15T20:24:41+00:00",
+        "http": 200,
+        "sha256": "ab5ce0342d192be50c9cf1daa3e38f5bfab2f1b27e3e2cfc862b8b6bb4e5033b",
+        "bytes": 970042,
+        "file": "cellar-ITA.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.ITA.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0021.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0021.05/DOC_1",
+        "observed": "2026-12-15T20:21:53+00:00",
+        "file": "swiss-ITA.xhtml",
+        "http": 200,
+        "sha256": "6237b50d7e2a8679037e90fc310c7b7ad85c9a3b2ada0cf2714818a3b9ca3eb3",
+        "bytes": 68776
+      }
+    },
+    "LAV": {
+      "work": "62015CJ0272",
+      "language": "LAV",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0007.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:43+00:00",
+        "http": 200,
+        "sha256": "9128d98058a976f5666b07af401c76fd805fbb5779cc10f0c14f0beb1b672dbd",
+        "bytes": 2832,
+        "file": "pdf-meta-LAV.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0007.04/DOC_1",
+        "observed": "2026-12-15T20:24:45+00:00",
+        "http": 200,
+        "sha256": "e465eb4a1af7d15b91fd2f0d0ee449dbe9d28abbda2ce0e0ffaec3639a523962",
+        "bytes": 1270191,
+        "file": "cellar-LAV.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.LAV.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0007.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0007.05/DOC_1",
+        "observed": "2026-12-15T20:21:55+00:00",
+        "file": "swiss-LAV.xhtml",
+        "http": 200,
+        "sha256": "e1c129d569078fee8a924c97c2909326afb3a7b0c70b28beec86f46ac5b38e5c",
+        "bytes": 68820
+      }
+    },
+    "LIT": {
+      "work": "62015CJ0272",
+      "language": "LIT",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0014.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:47+00:00",
+        "http": 200,
+        "sha256": "ca88eb53cdfc2660da03e18cf4fc9531b223b4e958f6368928f36d8513cdcba5",
+        "bytes": 2832,
+        "file": "pdf-meta-LIT.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0014.04/DOC_1",
+        "observed": "2026-12-15T20:24:49+00:00",
+        "http": 200,
+        "sha256": "0ff037cf0ff0156174bb801c214598c40c367d8a4499de17d892e96fad155dcb",
+        "bytes": 1165130,
+        "file": "cellar-LIT.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.LIT.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0014.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0014.05/DOC_1",
+        "observed": "2026-12-15T20:21:57+00:00",
+        "file": "swiss-LIT.xhtml",
+        "http": 200,
+        "sha256": "b1d7e6480e37d988620edf073f4328a058dec4beae47b7591e0b6e8bde0365f9",
+        "bytes": 68783
+      }
+    },
+    "MLT": {
+      "work": "62015CJ0272",
+      "language": "MLT",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0008.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:52+00:00",
+        "http": 200,
+        "sha256": "4975ca14bf4571e70ec9dfabb8fce21f356fc1a0b1609d1667b289e0c9a8a5f5",
+        "bytes": 2832,
+        "file": "pdf-meta-MLT.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0008.04/DOC_1",
+        "observed": "2026-12-15T20:24:53+00:00",
+        "http": 200,
+        "sha256": "a2ee9f569d1d7cebd19c788d880c2d1fe54c607d7dc2ae07795c8ae395a1cd65",
+        "bytes": 1060696,
+        "file": "cellar-MLT.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.MLT.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0008.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0008.05/DOC_1",
+        "observed": "2026-12-15T20:21:59+00:00",
+        "file": "swiss-MLT.xhtml",
+        "http": 200,
+        "sha256": "996835e8c5a1f82497934f745362ad9ba23f4f561285e47300078d8cbd9b63ef",
+        "bytes": 69405
+      }
+    },
+    "NLD": {
+      "work": "62015CJ0272",
+      "language": "NLD",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0017.04/rdf/object/full",
+        "observed": "2026-12-15T20:24:56+00:00",
+        "http": 200,
+        "sha256": "54c32994ceeabdd183898cded3768c844df5e4a76bfccd2e95e40e5f1b642be6",
+        "bytes": 2832,
+        "file": "pdf-meta-NLD.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0017.04/DOC_1",
+        "observed": "2026-12-15T20:24:57+00:00",
+        "http": 200,
+        "sha256": "96d5ab2a7645177d8be38eece6fe2da11591e5b86ee6fedce6de0680620007a0",
+        "bytes": 768550,
+        "file": "cellar-NLD.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.NLD.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0017.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0017.05/DOC_1",
+        "observed": "2026-12-15T20:22:01+00:00",
+        "file": "swiss-NLD.xhtml",
+        "http": 200,
+        "sha256": "6a7aaff172795a7f8b5bb837c80d5e316576fafc8685b151388f512c702b6292",
+        "bytes": 67438
+      }
+    },
+    "POL": {
+      "work": "62015CJ0272",
+      "language": "POL",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0006.04/rdf/object/full",
+        "observed": "2026-12-15T20:25:00+00:00",
+        "http": 200,
+        "sha256": "8a8287c3f7cb9382a24e07f0368001df827e76f8bca07d6d728701a4529d9e4a",
+        "bytes": 2832,
+        "file": "pdf-meta-POL.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0006.04/DOC_1",
+        "observed": "2026-12-15T20:25:02+00:00",
+        "http": 200,
+        "sha256": "df0579a9c401c5aa9b28de0c91949cb579013757f6f42166e1b4a58cfbaec072",
+        "bytes": 1064756,
+        "file": "cellar-POL.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.POL.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0006.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0006.05/DOC_1",
+        "observed": "2026-12-15T20:22:03+00:00",
+        "file": "swiss-POL.xhtml",
+        "http": 200,
+        "sha256": "472135614b2a35db14958bdd577d6b5e0aef1d3c117aae7dcef173b1478cd13a",
+        "bytes": 67952
+      }
+    },
+    "POR": {
+      "work": "62015CJ0272",
+      "language": "POR",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0005.04/rdf/object/full",
+        "observed": "2026-12-15T20:25:04+00:00",
+        "http": 200,
+        "sha256": "d0177eaf289f8a409b7009e823a8109a495fbee49439153da5b8eb719273135d",
+        "bytes": 2832,
+        "file": "pdf-meta-POR.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0005.04/DOC_1",
+        "observed": "2026-12-15T20:25:06+00:00",
+        "http": 200,
+        "sha256": "ef9a518dd8b51bd9a5a6d2e6b5edc5eb1096a3f89965fe85ec245bb165b3214f",
+        "bytes": 885309,
+        "file": "cellar-POR.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.POR.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0005.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0005.05/DOC_1",
+        "observed": "2026-12-15T20:22:05+00:00",
+        "file": "swiss-POR.xhtml",
+        "http": 200,
+        "sha256": "db3e91dba831a8c9fe25f763171d69aadb51be219050bd11f6ab408b42a49ed7",
+        "bytes": 66931
+      }
+    },
+    "RON": {
+      "work": "62015CJ0272",
+      "language": "RON",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0022.04/rdf/object/full",
+        "observed": "2026-12-15T20:25:08+00:00",
+        "http": 200,
+        "sha256": "62d9176872e5afa9f902ee526b1e880db3b2ceec091147cc1caf5306917ecac2",
+        "bytes": 2832,
+        "file": "pdf-meta-RON.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0022.04/DOC_1",
+        "observed": "2026-12-15T20:25:10+00:00",
+        "http": 200,
+        "sha256": "c303bb6cd9acf99ab6d2fa385588d114bd4a9eaf3bc2c43ac9b28e9cf430d012",
+        "bytes": 1143638,
+        "file": "cellar-RON.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.RON.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0022.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0022.05/DOC_1",
+        "observed": "2026-12-15T20:22:07+00:00",
+        "file": "swiss-RON.xhtml",
+        "http": 200,
+        "sha256": "57ccf23b4ff81a6374f7788a5f2f3698794f6e39c8fdd55b9566c741f58362c5",
+        "bytes": 69017
+      }
+    },
+    "SLK": {
+      "work": "62015CJ0272",
+      "language": "SLK",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0015.04/rdf/object/full",
+        "observed": "2026-12-15T20:25:13+00:00",
+        "http": 200,
+        "sha256": "59bf13a536bcf38a1657ec37ecdd924e1be8a97ae63676a4a51892a077c9c3b8",
+        "bytes": 2832,
+        "file": "pdf-meta-SLK.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0015.04/DOC_1",
+        "observed": "2026-12-15T20:25:14+00:00",
+        "http": 200,
+        "sha256": "34ef72b3cd97c67f5cc42414387adcf62dd616c225716b4452f0ac9ae267739b",
+        "bytes": 1060894,
+        "file": "cellar-SLK.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.SLK.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0015.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0015.05/DOC_1",
+        "observed": "2026-12-15T20:22:09+00:00",
+        "file": "swiss-SLK.xhtml",
+        "http": 200,
+        "sha256": "cb319184f29f5a1baa02aabdc432dce6c31fc7ea7561e67958ae03628f8c9def",
+        "bytes": 67254
+      }
+    },
+    "SLV": {
+      "work": "62015CJ0272",
+      "language": "SLV",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0020.04/rdf/object/full",
+        "observed": "2026-12-15T20:25:17+00:00",
+        "http": 200,
+        "sha256": "7976fef8fab3062880e01d7b022045a71a6d7f4ddb15263e62f15edd33f51f66",
+        "bytes": 2832,
+        "file": "pdf-meta-SLV.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0020.04/DOC_1",
+        "observed": "2026-12-15T20:25:18+00:00",
+        "http": 200,
+        "sha256": "993a3d2d7124a33b162eac941f7b2df30437da599f3e54d8aaaa85716d9a9e60",
+        "bytes": 1143030,
+        "file": "cellar-SLV.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.SLV.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0020.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0020.05/DOC_1",
+        "observed": "2026-12-15T20:22:11+00:00",
+        "file": "swiss-SLV.xhtml",
+        "http": 200,
+        "sha256": "83fa673ebbdbfddf56cd5443a749de9a6193b1c416e4804b96379f7f7ba82887",
+        "bytes": 63445
+      }
+    },
+    "SPA": {
+      "work": "62015CJ0272",
+      "language": "SPA",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0013.04/rdf/object/full",
+        "observed": "2026-12-15T20:25:21+00:00",
+        "http": 200,
+        "sha256": "71da71ce2ddac754a867cb067334b6d15a8a97e56c9a8c94e309f4cd71c8f777",
+        "bytes": 2832,
+        "file": "pdf-meta-SPA.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0013.04/DOC_1",
+        "observed": "2026-12-15T20:25:23+00:00",
+        "http": 200,
+        "sha256": "ed7f80a857a0a48dc33b2316e3798129f20c49cde4c3d0dd0fe5cdf4f40b0e9a",
+        "bytes": 886116,
+        "file": "cellar-SPA.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.SPA.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0013.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0013.05/DOC_1",
+        "observed": "2026-12-15T20:22:13+00:00",
+        "file": "swiss-SPA.xhtml",
+        "http": 200,
+        "sha256": "ba43200c6327311689ccd31511ffcc683eefe82f240b1e478dbe79874be8e215",
+        "bytes": 70789
+      }
+    },
+    "SWE": {
+      "work": "62015CJ0272",
+      "language": "SWE",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0011.04/rdf/object/full",
+        "observed": "2026-12-15T20:23:27+00:00",
+        "http": 200,
+        "sha256": "73df1b47cd3dac72a0268cabce5b5cbd8dea7969b024e5082d9d8a34a8e30b78",
+        "bytes": 2832,
+        "file": "pdf-meta-se.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0011.04/DOC_1",
+        "observed": "2026-12-15T20:23:28+00:00",
+        "http": 200,
+        "sha256": "59898025b2ca64c42d9c26cba5406e9e008be8b0d55cb50bdf1a6d8cec84fa9d",
+        "bytes": 874779,
+        "file": "cellar-se.pdf"
+      },
+      "xhtml": {
+        "requested": "https://publications.europa.eu/resource/celex/62015CJ0272.SWE.xhtml",
+        "location": "http://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0011.05/DOC_1",
+        "url": "https://publications.europa.eu/resource/cellar/dc604c51-c76d-11e6-a6db-01aa75ed71a1.0011.05/DOC_1",
+        "observed": "2026-12-15T20:22:15+00:00",
+        "file": "swiss-SWE.xhtml",
+        "http": 200,
+        "sha256": "ecaab7d70d0b5e63f2b0c73826f358a0c9d3e329a8093a73e49c6e5ad44bb752",
+        "bytes": 66616
+      }
+    },
+    "CG": {
+      "work": "62020CJ0709",
+      "language": "ENG",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/448fb2d9-e54e-11eb-a1a5-01aa75ed71a1.0001.04/rdf/object/full",
+        "observed": "2026-12-15T20:19:29+00:00",
+        "http": 200,
+        "sha256": "86514036817cb52432c3879de48bcb6f9df0e0a0915da561428d8ce636bb90af",
+        "bytes": 3173,
+        "file": "pdf-meta-cg.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/448fb2d9-e54e-11eb-a1a5-01aa75ed71a1.0001.04/DOC_1",
+        "observed": "2026-12-15T20:19:48+00:00",
+        "http": 200,
+        "sha256": "1431bcd9b2ddc0c070c163dab3ce6e2bcc571891e3cf19a3171aa59ef7fda588",
+        "bytes": 1130948,
+        "file": "cellar-cg.pdf"
+      }
+    },
+    "FAZ": {
+      "work": "61998CJ0446",
+      "language": "ENG",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/5d5243b3-e0c4-401e-b37a-cf50d7f52d2b.0002.03/rdf/object/full",
+        "observed": "2026-12-15T20:19:29+00:00",
+        "http": 200,
+        "sha256": "aba9ba04083e4fe718b695f3873fcfb362f2270adf6528db0ba660edd64ea1e6",
+        "bytes": 3148,
+        "file": "pdf-meta-faz.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/5d5243b3-e0c4-401e-b37a-cf50d7f52d2b.0002.03/DOC_1",
+        "observed": "2026-12-15T20:19:04+00:00",
+        "http": 200,
+        "sha256": "f10522f109405b04516c862d88ec9e43df97dc2ba87a648c180b7d88651e4035",
+        "bytes": 679392,
+        "file": "cellar-faz.pdf"
+      }
+    },
+    "FAUST-ENG": {
+      "work": "61981CJ0052",
+      "language": "ENG",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/15553183-7da5-4e56-9e7d-7d886b97084e.0002.03/rdf/object/full",
+        "observed": "2026-12-15T20:23:28+00:00",
+        "http": 200,
+        "sha256": "2910364b5f4197170611832d7ad28a98e4282579b409f90eb3e2002e6c929d4c",
+        "bytes": 3148,
+        "file": "pdf-meta-en81.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/15553183-7da5-4e56-9e7d-7d886b97084e.0002.03/DOC_1",
+        "observed": "2026-12-15T20:23:29+00:00",
+        "http": 200,
+        "sha256": "74aa2d1bd03d22ec6a8d6bf1568ed77bab7e9f311ac980a27de52e0c24032ed0",
+        "bytes": 1075170,
+        "file": "cellar-en81.pdf"
+      }
+    },
+    "FAUST-DEU": {
+      "work": "61981CJ0052",
+      "language": "DEU",
+      "metadata": {
+        "url": "https://publications.europa.eu/resource/cellar/15553183-7da5-4e56-9e7d-7d886b97084e.0003.03/rdf/object/full",
+        "observed": "2026-12-15T20:23:28+00:00",
+        "http": 200,
+        "sha256": "279802db2e68b13ee25fb6a678c28fbb809d19bc349a15da17a43c48014ecf6d",
+        "bytes": 3148,
+        "file": "pdf-meta-de81.rdf"
+      },
+      "pdf": {
+        "url": "https://publications.europa.eu/resource/cellar/15553183-7da5-4e56-9e7d-7d886b97084e.0003.03/DOC_1",
+        "observed": "2026-12-15T20:23:29+00:00",
+        "http": 200,
+        "sha256": "21458889178c6f6c851670a775eebe350c42a7807f5755c8a411847252ecbf8e",
+        "bytes": 1195624,
+        "file": "cellar-de81.pdf"
+      }
+    }
+  }
+}

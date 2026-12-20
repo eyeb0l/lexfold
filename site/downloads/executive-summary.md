@@ -25,15 +25,23 @@ Now put £900 in each of two different boxes on the file.
 | The balance left last year, instead of £1,000 | Below the cash threshold. No payments on account. |
 | This year’s estimated balance in a valid reduction claim, after last year’s £1,000 passed both tests | Two payments of £450. |
 
-Read the tax dossier (website · TX-01, `TX-01.html`) or check the threshold calculation (website · A penny and a day, `formal.html`). We prepared a short card to help a reader decide which figure matters. Testing the trial itself (website · Would a check card prevent a wrong payment?, `fieldwork.html`) exposed a shortcut that could pass every original file and fail on a new one. No participants have taken the trial.
+Read the tax dossier (website · TX-01, `TX-01.html`) or check the threshold calculation (website · A penny and a day, `formal.html`). We prepared a short card to help a reader decide which figure matters. Testing the trial itself (website · Would a check card prevent a wrong payment?, `fieldwork.html`) exposed a shortcut that could pass every original file. A reader who waits only when payment itself is in doubt would give an instruction even if both records require payment but disagree about the amount. Each revised form tests that mistake and all nine comparisons with the two thresholds. No participants have taken the trial.
 
 ## When a court counts flats
 
-Four of the five flats in a building have qualifying tenants. Two have joined a company that wants to take over management. Half the qualifying tenants have joined. Has the company got enough members?
+Four of the five flats in a building each have a different sole qualifying tenant. Two have joined a company that wants to take over management. Half the qualifying tenants have joined. Has the company got enough members?
 
 One paragraph of a Supreme Court judgment (website · Half of what?, `management.html`) suggests yes. The statutory test on these facts gives **no**. We can prove exactly when the shortcut changes the count. Whether the freeholder could object to a missing invitation was a separate legal question.
 
+The count can go wrong in the other direction. At Banff House two members held four of the eight flats between them. The tribunal counted four. Work through an example (website · Half of what?, `management.html#what-proves-membership`) with a joint lease, a member who holds two flats and an incomplete register.
+
 A search for forms of the word *overrule* illustrates the same need to read around a passage. It picked out six Supreme Court judgments in 2025. In all six we found an earlier view the majority rejected. Only once did the matched words themselves do that work. See what reading the other 43 judgments added (website · Six good leads, one good quotation, `opening.html`).
+
+We went back to 16 earlier decisions whose reasons we had been unable to verify. We found reasons in nine (website · Six good leads, one good quotation, `opening.html#what-changed-when-we-found-the-reports`) and a report of the order in a tenth. That report tells us the judge appointed a receiver. It gives no reason why the court had jurisdiction.
+
+## Two corrections in the same minute
+
+An English council corrected an award notice twice in the space of 26 seconds. Both notices said **£5 million**. One changed the value of the procurement. The other changed a contract total and repeated an instruction from six minutes earlier. Grouping by time gives the right number of corrections and puts the wrong ones together (website · Which £5 million?, `corrections.html`).
 
 ## A repeal to leave alone
 
@@ -44,6 +52,8 @@ Of 35 proposals reconsidered (website · Which proposals survived review?, `reas
 ## What the evidence can support
 
 The original legal baseline is **1 January 2025**. A separate comparison with 1 December 2026 (website · When does a draft need another look?, `changes.html`) checked 125 places cited in the research. At 24 the supplied text changed, 97 matched and four comparisons remain unresolved. A match cannot tell us that the same people or events are still covered.
+
+Reopening all four unresolved comparisons (website · When the dated page gives no answer, `unpaired.html`) showed why the distinction matters. A regulation which appears as a row of dots on the later page can still require a council to keep a report. In the example, the day it sent a notice matters more than the day the notice appeared.
 
 The strongest findings identify particular ways to get a question wrong. We know much less about how often that happens or how much a remedy would help. Even twelve quarters of information-request figures (website · The missing column in the FOI tables, `followup.html`) leave a simple question open. Did the share answered in full and in time rise or fall between the summers of 2024 and 2025?
 

@@ -2,8 +2,9 @@
 
 <figure id="two-schedules" class="two-schedules">
   <figcaption>Universal Credit Act 2025 <span>Paragraph (6) in two amendments</span></figcaption>
+  <p id="schedule-guide">For <strong>Northern Ireland</strong> use Schedule 2, regulation 42. In the whole Act the link on (5) takes you to Great Britain instead. Switch to the individual provision to see the same words without the link.</p>
   <blockquote>{{ data.opening }}<mark>{{ data.mark }}</mark> “relevant evidence”…</blockquote>
-  <div class="schedule-switch">
+  <div class="schedule-switch" role="group" aria-label="Compare editions and views">
     <fieldset>
       <legend>Edition</legend>
       <label><input type="radio" name="edition" value="enacted" checked> As enacted</label>
@@ -38,6 +39,12 @@
   </div>
   <div class="journey-print">
     <span>Check the printed definition</span>
-    {% for row in data.comparisons[0].rows %}<a href="{{ row.pdf }}">{{ row.schedule }} (PDF) {{ icon('leave',12) }}</a>{% endfor %}
+    {% for row in data.comparisons[0].rows %}<a href="{{ row.pdf }}">{{ row.country }} · {{ row.schedule }} (PDF) {{ icon('leave',12) }}</a>{% endfor %}
   </div>
+  <div class="journey-print">
+    <span>Read from the start of the amendment in this edition</span>
+    <a href="act-ukpga-22.html#schedule-1-paragraph-7-d">Great Britain · regulation 41</a>
+    <a href="act-ukpga-22.html#schedule-2-paragraph-2-7-d">Northern Ireland · regulation 42</a>
+  </div>
+  <p class="small">Read down to (5), just before the definition in (6). Use Back to return to the comparison.</p>
 </figure>

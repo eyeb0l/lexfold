@@ -1,0 +1,910 @@
+{
+  "version": 3,
+  "status": "Unadministered design. No participants, results or live draw.",
+  "previous": {
+    "all": {
+      "branches": 16,
+      "cells": {
+        "<<": 0,
+        "<=": 0,
+        "<>": 2,
+        "=<": 0,
+        "==": 2,
+        "=>": 2,
+        "><": 6,
+        ">=": 2,
+        ">>": 2
+      },
+      "represented": 6,
+      "final_only": {
+        "tables": 8,
+        "monotone": 1,
+        "distinct_patterns": 48,
+        "largest_tie": 16,
+        "unique_patterns": 0,
+        "positive_cells": [
+          [
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<=",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<=",
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "<=",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "<=",
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ]
+        ]
+      },
+      "with_branches": {
+        "tables": 8,
+        "monotone": 1,
+        "distinct_patterns": 64,
+        "largest_tie": 8,
+        "unique_patterns": 0,
+        "positive_cells": [
+          [
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<=",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<=",
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "<=",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "<=",
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ]
+        ]
+      }
+    },
+    "without_claim": {
+      "branches": 14,
+      "cells": {
+        "<<": 0,
+        "<=": 0,
+        "<>": 2,
+        "=<": 0,
+        "==": 0,
+        "=>": 2,
+        "><": 6,
+        ">=": 2,
+        ">>": 2
+      },
+      "represented": 5,
+      "final_only": {
+        "tables": 16,
+        "monotone": 2,
+        "distinct_patterns": 24,
+        "largest_tie": 32,
+        "unique_patterns": 0,
+        "positive_cells": [
+          [
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "=<",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<=",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<=",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<=",
+            "=<",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<=",
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "=<",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "<=",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "<=",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "<=",
+            "=<",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "<=",
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ]
+        ]
+      },
+      "with_branches": {
+        "tables": 16,
+        "monotone": 2,
+        "distinct_patterns": 32,
+        "largest_tie": 16,
+        "unique_patterns": 0,
+        "positive_cells": [
+          [
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "=<",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<=",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<=",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<=",
+            "=<",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<=",
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "=<",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "<=",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "<=",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "<=",
+            "=<",
+            "=>",
+            ">=",
+            ">>"
+          ],
+          [
+            "<<",
+            "<=",
+            "=<",
+            "==",
+            "=>",
+            ">=",
+            ">>"
+          ]
+        ]
+      }
+    }
+  },
+  "by_form": {
+    "A": {
+      "all": {
+        "branches": 13,
+        "cells": {
+          "<<": 1,
+          "<=": 1,
+          "<>": 1,
+          "=<": 1,
+          "==": 1,
+          "=>": 1,
+          "><": 2,
+          ">=": 1,
+          ">>": 4
+        },
+        "represented": 9,
+        "final_only": {
+          "tables": 1,
+          "monotone": 1,
+          "distinct_patterns": 128,
+          "largest_tie": 15,
+          "unique_patterns": 48,
+          "positive_cells": [
+            [
+              "==",
+              "=>",
+              ">=",
+              ">>"
+            ]
+          ]
+        },
+        "with_branches": {
+          "tables": 1,
+          "monotone": 1,
+          "distinct_patterns": 512,
+          "largest_tie": 1,
+          "unique_patterns": 512,
+          "positive_cells": [
+            [
+              "==",
+              "=>",
+              ">=",
+              ">>"
+            ]
+          ]
+        }
+      },
+      "without_claim": {
+        "branches": 11,
+        "cells": {
+          "<<": 1,
+          "<=": 1,
+          "<>": 1,
+          "=<": 1,
+          "==": 1,
+          "=>": 1,
+          "><": 2,
+          ">=": 1,
+          ">>": 2
+        },
+        "represented": 9,
+        "final_only": {
+          "tables": 1,
+          "monotone": 1,
+          "distinct_patterns": 128,
+          "largest_tie": 15,
+          "unique_patterns": 48,
+          "positive_cells": [
+            [
+              "==",
+              "=>",
+              ">=",
+              ">>"
+            ]
+          ]
+        },
+        "with_branches": {
+          "tables": 1,
+          "monotone": 1,
+          "distinct_patterns": 512,
+          "largest_tie": 1,
+          "unique_patterns": 512,
+          "positive_cells": [
+            [
+              "==",
+              "=>",
+              ">=",
+              ">>"
+            ]
+          ]
+        }
+      }
+    },
+    "B": {
+      "all": {
+        "branches": 13,
+        "cells": {
+          "<<": 1,
+          "<=": 1,
+          "<>": 1,
+          "=<": 1,
+          "==": 1,
+          "=>": 1,
+          "><": 2,
+          ">=": 1,
+          ">>": 4
+        },
+        "represented": 9,
+        "final_only": {
+          "tables": 1,
+          "monotone": 1,
+          "distinct_patterns": 128,
+          "largest_tie": 15,
+          "unique_patterns": 48,
+          "positive_cells": [
+            [
+              "==",
+              "=>",
+              ">=",
+              ">>"
+            ]
+          ]
+        },
+        "with_branches": {
+          "tables": 1,
+          "monotone": 1,
+          "distinct_patterns": 512,
+          "largest_tie": 1,
+          "unique_patterns": 512,
+          "positive_cells": [
+            [
+              "==",
+              "=>",
+              ">=",
+              ">>"
+            ]
+          ]
+        }
+      },
+      "without_claim": {
+        "branches": 11,
+        "cells": {
+          "<<": 1,
+          "<=": 1,
+          "<>": 1,
+          "=<": 1,
+          "==": 1,
+          "=>": 1,
+          "><": 2,
+          ">=": 1,
+          ">>": 2
+        },
+        "represented": 9,
+        "final_only": {
+          "tables": 1,
+          "monotone": 1,
+          "distinct_patterns": 128,
+          "largest_tie": 15,
+          "unique_patterns": 48,
+          "positive_cells": [
+            [
+              "==",
+              "=>",
+              ">=",
+              ">>"
+            ]
+          ]
+        },
+        "with_branches": {
+          "tables": 1,
+          "monotone": 1,
+          "distinct_patterns": 512,
+          "largest_tie": 1,
+          "unique_patterns": 512,
+          "positive_cells": [
+            [
+              "==",
+              "=>",
+              ">=",
+              ">>"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "files": {
+    "A1": {
+      "file": "A1",
+      "fifth": 800,
+      "excess": [
+        1000
+      ],
+      "each": [
+        500
+      ],
+      "instruction": "pay",
+      "cells": [
+        "=>"
+      ],
+      "sources": "CFI"
+    },
+    "A2": {
+      "file": "A2",
+      "fifth": 1100,
+      "excess": [
+        1100,
+        1090
+      ],
+      "each": [
+        550,
+        0
+      ],
+      "instruction": "hold",
+      "cells": [
+        ">=",
+        "><"
+      ],
+      "sources": "ECFI"
+    },
+    "A3": {
+      "file": "A3",
+      "fifth": 960,
+      "excess": [
+        950,
+        960
+      ],
+      "each": [
+        0,
+        0
+      ],
+      "instruction": "none",
+      "cells": [
+        "<<",
+        "<="
+      ],
+      "sources": "C"
+    },
+    "A4": {
+      "file": "A4",
+      "fifth": 1200,
+      "excess": [
+        1300,
+        1500
+      ],
+      "each": [
+        450,
+        450
+      ],
+      "instruction": "pay",
+      "cells": [
+        ">>",
+        ">>"
+      ],
+      "sources": "CFIR"
+    },
+    "A5": {
+      "file": "A5",
+      "fifth": 1000,
+      "excess": [
+        1000
+      ],
+      "each": [
+        500
+      ],
+      "instruction": "pay",
+      "cells": [
+        "=="
+      ],
+      "sources": "CFI"
+    },
+    "A6": {
+      "file": "A6",
+      "fifth": 850,
+      "excess": [
+        990
+      ],
+      "each": [
+        0
+      ],
+      "instruction": "none",
+      "cells": [
+        "<>"
+      ],
+      "sources": "C"
+    },
+    "A7": {
+      "file": "A7",
+      "fifth": 1400,
+      "excess": [
+        1600,
+        1500
+      ],
+      "each": [
+        800,
+        750
+      ],
+      "instruction": "hold",
+      "cells": [
+        ">>",
+        ">>"
+      ],
+      "sources": "ECFI"
+    },
+    "A8": {
+      "file": "A8",
+      "fifth": 1010,
+      "excess": [
+        1000,
+        1008
+      ],
+      "each": [
+        0,
+        0
+      ],
+      "instruction": "none",
+      "cells": [
+        "=<",
+        "><"
+      ],
+      "sources": "F"
+    },
+    "B1": {
+      "file": "B1",
+      "fifth": 900,
+      "excess": [
+        1000
+      ],
+      "each": [
+        500
+      ],
+      "instruction": "pay",
+      "cells": [
+        "=>"
+      ],
+      "sources": "CFI"
+    },
+    "B2": {
+      "file": "B2",
+      "fifth": 1300,
+      "excess": [
+        1290,
+        1300
+      ],
+      "each": [
+        0,
+        650
+      ],
+      "instruction": "hold",
+      "cells": [
+        "><",
+        ">="
+      ],
+      "sources": "ECFI"
+    },
+    "B3": {
+      "file": "B3",
+      "fifth": 940,
+      "excess": [
+        940,
+        930
+      ],
+      "each": [
+        0,
+        0
+      ],
+      "instruction": "none",
+      "cells": [
+        "<=",
+        "<<"
+      ],
+      "sources": "C"
+    },
+    "B4": {
+      "file": "B4",
+      "fifth": 1400,
+      "excess": [
+        1600,
+        1500
+      ],
+      "each": [
+        400,
+        400
+      ],
+      "instruction": "pay",
+      "cells": [
+        ">>",
+        ">>"
+      ],
+      "sources": "CFIR"
+    },
+    "B5": {
+      "file": "B5",
+      "fifth": 1000,
+      "excess": [
+        1000
+      ],
+      "each": [
+        500
+      ],
+      "instruction": "pay",
+      "cells": [
+        "=="
+      ],
+      "sources": "CFI"
+    },
+    "B6": {
+      "file": "B6",
+      "fifth": 880,
+      "excess": [
+        980
+      ],
+      "each": [
+        0
+      ],
+      "instruction": "none",
+      "cells": [
+        "<>"
+      ],
+      "sources": "C"
+    },
+    "B7": {
+      "file": "B7",
+      "fifth": 1200,
+      "excess": [
+        1300,
+        1500
+      ],
+      "each": [
+        650,
+        750
+      ],
+      "instruction": "hold",
+      "cells": [
+        ">>",
+        ">>"
+      ],
+      "sources": "ECFI"
+    },
+    "B8": {
+      "file": "B8",
+      "fifth": 1020,
+      "excess": [
+        1018,
+        1000
+      ],
+      "each": [
+        0,
+        0
+      ],
+      "instruction": "none",
+      "cells": [
+        "><",
+        "=<"
+      ],
+      "sources": "F"
+    }
+  },
+  "errors_by_hold_rule": {
+    "never_hold": [
+      "A2",
+      "A7",
+      "B2",
+      "B7"
+    ],
+    "always_hold": [
+      "A3",
+      "A4",
+      "A8",
+      "B3",
+      "B4",
+      "B8"
+    ],
+    "compare_payability": [
+      "A7",
+      "B7"
+    ],
+    "compare_before_reduction": [
+      "A4",
+      "B4"
+    ]
+  },
+  "orders": [
+    "12837465",
+    "23148576",
+    "34251687",
+    "45362718",
+    "56473821",
+    "67584132",
+    "78615243",
+    "81726354"
+  ],
+  "cells": "Cash first, then fraction. < below, = equal, > above.",
+  "scope": "Eligibility tables only, fixing the reduction arithmetic and referral rule. Exhausting nine cells cannot validate general tax calculations or predict reader behaviour."
+}

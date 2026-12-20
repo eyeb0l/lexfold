@@ -4,6 +4,7 @@
   if (!figure) return;
   const cell = [...figure.querySelectorAll("td")];
   const examples = [...figure.querySelectorAll("fieldset input")];
+  const source = figure.querySelector("[name=series]");
   const ordinary = figure.querySelector("[name=ordinary]");
   const consistent = figure.querySelector("[name=consistent]");
   const status = figure.querySelector("[role=status]");
@@ -15,8 +16,11 @@
     (!value || i % 3 === 2 || rule[i+1]) && (!value || i >= 6 || rule[i+3])));
 
   function refresh() {
-    const counts = cell.map(({dataset:d}) => +d.plain + (ordinary.checked ? 0 : +d.claims));
-    for (const box of examples) if (box.checked) counts[+box.value]++;
+    const revised = source.value === "revised";
+    figure.querySelector("fieldset").hidden = revised;
+    const counts = cell.map(({dataset:d}) =>
+      +(revised ? d.revised : d.plain) + (ordinary.checked ? 0 : +(revised ? d.reductions : d.claims)));
+    if (!revised) for (const box of examples) if (box.checked) counts[+box.value]++;
     const series = consistent.checked ? ordered : rules;
     const matches = series.filter(rule => rule.every((value,i) =>
       !counts[i] || value === +cell[i].dataset.due));
@@ -38,6 +42,7 @@
   }
 
   figure.querySelector("button").addEventListener("click", () => {
+    source.value = "original";
     for (const box of figure.querySelectorAll("input")) box.checked = false;
     refresh();
   });

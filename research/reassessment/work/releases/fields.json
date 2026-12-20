@@ -1,0 +1,784 @@
+{
+  "processes": {
+    "034083": {
+      "count": 88,
+      "selected": [
+        "057690-2025",
+        "080117-2025"
+      ]
+    },
+    "0397a1": {
+      "count": 3,
+      "selected": [
+        "000595-2026",
+        "024186-2023"
+      ]
+    },
+    "0446dd": {
+      "count": 12,
+      "selected": [
+        "005205-2025",
+        "005232-2025",
+        "005233-2025",
+        "005234-2025",
+        "005237-2025",
+        "005238-2025",
+        "005240-2025",
+        "006136-2025",
+        "006150-2025",
+        "007526-2024",
+        "010683-2024",
+        "010684-2024"
+      ]
+    }
+  },
+  "records": {
+    "000595-2026": {
+      "ocds": {
+        "buyer": "Guy's and St Thomas' NHS Foundation Trust",
+        "change": {
+          "newValue": {
+            "date": "2028-03-27"
+          },
+          "oldValue": {
+            "date": "2026-03-26"
+          },
+          "where": {
+            "section": "II.2.7.4"
+          }
+        },
+        "note": null,
+        "ocid": "ocds-h6vhtk-0397a1",
+        "released": "2026-01-06T11:34:10Z",
+        "tags": [
+          "tenderUpdate"
+        ],
+        "title": "Immersive, Simulation and Related Technologies Dynamic Purchasing System"
+      },
+      "xml": {
+        "buyer": "Guy's and St Thomas' NHS Foundation Trust",
+        "change": {
+          "label": null,
+          "lot": null,
+          "new": {
+            "date": "2028-03-27"
+          },
+          "note": null,
+          "old": {
+            "date": "2026-03-26"
+          },
+          "section": "II.2.7.4"
+        },
+        "change_xml_sha256": "82bea21965a983e539fcdbbc1b8078b08916d79372ceb8dece5b437caabbedcf",
+        "dialect": "UK",
+        "form": "F14",
+        "published": "2026-01-06",
+        "sha256": "28bdfd3272c3743c68ea513881e737d756f63d9b1e504da1e1773c4b16091229",
+        "target": "2023/S 000-024186",
+        "title": "Immersive, Simulation and Related Technologies Dynamic Purchasing System"
+      }
+    },
+    "005205-2025": {
+      "ocds": {
+        "buyer": "East Suffolk Council",
+        "contracts": [
+          {
+            "gbp": "777245.37",
+            "lots": [
+              "1"
+            ],
+            "title": null
+          }
+        ],
+        "lots": [
+          {
+            "id": "1",
+            "title": null
+          }
+        ],
+        "ocid": "ocds-h6vhtk-0446dd",
+        "released": "2025-02-14T15:30:58Z",
+        "tags": [
+          "award",
+          "contract"
+        ],
+        "title": "Strategic Recruitment Partner"
+      },
+      "xml": {
+        "awards": [
+          {
+            "contract": "2233-PPT-O",
+            "estimate_gbp": "5000000",
+            "lot": null,
+            "title": null,
+            "total_gbp": "777245.37"
+          }
+        ],
+        "buyer": "East Suffolk Council",
+        "dialect": "ted",
+        "form": "F03",
+        "objects": [
+          {
+            "lot": null,
+            "title": null
+          }
+        ],
+        "procurement_gbp": "777245.37",
+        "published": "2025-02-14",
+        "sha256": "fb9bfd68c41119fe33b5956f23a58725f5c1375dab884bd2024b83536a7aed4d",
+        "title": "Strategic Recruitment Partner"
+      }
+    },
+    "005232-2025": {
+      "ocds": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "newValue": {
+            "date": "2024-04-26T12:00:00+01:00"
+          },
+          "oldValue": {
+            "date": "2024-04-12T12:00:00+01:00"
+          },
+          "where": {
+            "section": "IV.2.2"
+          }
+        },
+        "note": null,
+        "ocid": "ocds-h6vhtk-0446dd",
+        "released": "2025-02-14T16:09:24Z",
+        "tags": [
+          "tenderUpdate"
+        ],
+        "title": "Strategic Recruitment Partner"
+      },
+      "xml": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "label": null,
+          "lot": null,
+          "new": {
+            "date": "2024-04-26",
+            "time": "12:00"
+          },
+          "note": null,
+          "old": {
+            "date": "2024-04-12",
+            "time": "12:00"
+          },
+          "section": "IV.2.2"
+        },
+        "change_xml_sha256": "afd087611cd1ac81db83c8c9274dc473defb43d39b01590b228b44bdb8fe0d63",
+        "dialect": "ted",
+        "form": "F14",
+        "published": "2025-02-14",
+        "sha256": "43e680499d488b8e1f966fd494d8e9f79c0507dfe65a23a1f2699f4f70d486cd",
+        "target": "2024/S 000-007526",
+        "title": "Strategic Recruitment Partner"
+      }
+    },
+    "005233-2025": {
+      "ocds": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "newValue": {
+            "date": "2024-04-26T12:00:00+01:00"
+          },
+          "oldValue": {
+            "date": "2024-04-12T12:00:00+01:00"
+          },
+          "where": {
+            "section": "IV.2.2"
+          }
+        },
+        "note": null,
+        "ocid": "ocds-h6vhtk-0446dd",
+        "released": "2025-02-14T16:09:33Z",
+        "tags": [
+          "tenderUpdate"
+        ],
+        "title": "Strategic Recruitment Partner"
+      },
+      "xml": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "label": null,
+          "lot": null,
+          "new": {
+            "date": "2024-04-26",
+            "time": "12:00"
+          },
+          "note": null,
+          "old": {
+            "date": "2024-04-12",
+            "time": "12:00"
+          },
+          "section": "IV.2.2"
+        },
+        "change_xml_sha256": "afd087611cd1ac81db83c8c9274dc473defb43d39b01590b228b44bdb8fe0d63",
+        "dialect": "ted",
+        "form": "F14",
+        "published": "2025-02-14",
+        "sha256": "6e28e8c268a32ac5dddb59ef70777b1e432865cdf2126fb847d9a54cd4379777",
+        "target": "2024/S 000-007526",
+        "title": "Strategic Recruitment Partner"
+      }
+    },
+    "005234-2025": {
+      "ocds": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "newValue": {
+            "text": "5000000.00"
+          },
+          "oldValue": {
+            "text": "777245.37"
+          },
+          "where": {
+            "label": "Total value of contract.",
+            "section": "V.2.4"
+          }
+        },
+        "note": null,
+        "ocid": "ocds-h6vhtk-0446dd",
+        "released": "2025-02-14T16:13:02Z",
+        "tags": [
+          "tenderUpdate"
+        ],
+        "title": "Strategic Recruitment Partner"
+      },
+      "xml": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "label": "Total value of contract.",
+          "lot": null,
+          "new": {
+            "text": "5000000.00"
+          },
+          "note": null,
+          "old": {
+            "text": "777245.37"
+          },
+          "section": "V.2.4"
+        },
+        "change_xml_sha256": "33032dc1702472348f7899b1baaaf4e296daa7c3c4db0ab27a25d81822774511",
+        "dialect": "ted",
+        "form": "F14",
+        "published": "2025-02-14",
+        "sha256": "80c7b2567cda4562158ba11569c717b3a8b2ca56b6a88b6f07f177a10e453b72",
+        "target": "2025/S 000-005205",
+        "title": "Strategic Recruitment Partner"
+      }
+    },
+    "005237-2025": {
+      "ocds": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "newValue": {
+            "text": "5000000.00"
+          },
+          "oldValue": {
+            "text": "777.245.37"
+          },
+          "where": {
+            "label": "Total Value of Procurement",
+            "section": "II.1.7"
+          }
+        },
+        "note": null,
+        "ocid": "ocds-h6vhtk-0446dd",
+        "released": "2025-02-14T16:19:03Z",
+        "tags": [
+          "tenderUpdate"
+        ],
+        "title": "Strategic Recruitment Partner"
+      },
+      "xml": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "label": "Total Value of Procurement",
+          "lot": null,
+          "new": {
+            "text": "5000000.00"
+          },
+          "note": null,
+          "old": {
+            "text": "777.245.37"
+          },
+          "section": "II.1.7"
+        },
+        "change_xml_sha256": "8246f2b85477980e35939bb42142067af6a5d955fd7cae1aafc1b8d3fc7607ac",
+        "dialect": "ted",
+        "form": "F14",
+        "published": "2025-02-14",
+        "sha256": "b83df2c0691f4bbc08b8af1e9c6868551d689bc703c1549062ace2f6a565d063",
+        "target": "2025/S 000-005205",
+        "title": "Strategic Recruitment Partner"
+      }
+    },
+    "005238-2025": {
+      "ocds": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "newValue": {
+            "text": "5000000.00"
+          },
+          "oldValue": {
+            "text": "777245.37"
+          },
+          "where": {
+            "label": "Total value of contract.",
+            "section": "V.2.4"
+          }
+        },
+        "note": null,
+        "ocid": "ocds-h6vhtk-0446dd",
+        "released": "2025-02-14T16:19:29Z",
+        "tags": [
+          "tenderUpdate"
+        ],
+        "title": "Strategic Recruitment Partner"
+      },
+      "xml": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "label": "Total value of contract.",
+          "lot": null,
+          "new": {
+            "text": "5000000.00"
+          },
+          "note": null,
+          "old": {
+            "text": "777245.37"
+          },
+          "section": "V.2.4"
+        },
+        "change_xml_sha256": "33032dc1702472348f7899b1baaaf4e296daa7c3c4db0ab27a25d81822774511",
+        "dialect": "ted",
+        "form": "F14",
+        "published": "2025-02-14",
+        "sha256": "257f32b71d028b459aefab5bf91076a86fc677e96df628eef50dc2d6c3341ff7",
+        "target": "2025/S 000-005205",
+        "title": "Strategic Recruitment Partner"
+      }
+    },
+    "005240-2025": {
+      "ocds": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "newValue": {
+            "date": "2024-04-26T12:00:00+01:00"
+          },
+          "oldValue": {
+            "date": "2024-04-12T12:00:00+01:00"
+          },
+          "where": {
+            "section": "IV.2.2"
+          }
+        },
+        "note": null,
+        "ocid": "ocds-h6vhtk-0446dd",
+        "released": "2025-02-14T16:21:59Z",
+        "tags": [
+          "tenderUpdate"
+        ],
+        "title": "Strategic Recruitment Partner"
+      },
+      "xml": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "label": null,
+          "lot": null,
+          "new": {
+            "date": "2024-04-26",
+            "time": "12:00"
+          },
+          "note": null,
+          "old": {
+            "date": "2024-04-12",
+            "time": "12:00"
+          },
+          "section": "IV.2.2"
+        },
+        "change_xml_sha256": "afd087611cd1ac81db83c8c9274dc473defb43d39b01590b228b44bdb8fe0d63",
+        "dialect": "ted",
+        "form": "F14",
+        "published": "2025-02-14",
+        "sha256": "bcd5b0d1d7c01ee8a668b37bc5aa94fbf02f5fc40b1173298d832f9da94ed4ab",
+        "target": "2024/S 000-007526",
+        "title": "Strategic Recruitment Partner"
+      }
+    },
+    "006136-2025": {
+      "ocds": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "newValue": {
+            "date": "2024-04-26T12:00:00+01:00"
+          },
+          "oldValue": {
+            "date": "2024-04-12T12:00:00+01:00"
+          },
+          "where": {
+            "section": "IV.2.2"
+          }
+        },
+        "note": null,
+        "ocid": "ocds-h6vhtk-0446dd",
+        "released": "2025-02-20T12:04:37Z",
+        "tags": [
+          "tenderUpdate"
+        ],
+        "title": "Strategic Recruitment Partner"
+      },
+      "xml": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "label": null,
+          "lot": null,
+          "new": {
+            "date": "2024-04-26",
+            "time": "12:00"
+          },
+          "note": null,
+          "old": {
+            "date": "2024-04-12",
+            "time": "12:00"
+          },
+          "section": "IV.2.2"
+        },
+        "change_xml_sha256": "afd087611cd1ac81db83c8c9274dc473defb43d39b01590b228b44bdb8fe0d63",
+        "dialect": "ted",
+        "form": "F14",
+        "published": "2025-02-20",
+        "sha256": "6dfee8a091062ceb9cd85c6d768cd5eb11eebe9817bb4e756fb13ad9b444318a",
+        "target": "2024/S 000-007526",
+        "title": "Strategic Recruitment Partner"
+      }
+    },
+    "006150-2025": {
+      "ocds": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "newValue": {
+            "date": "2024-04-26T12:00:00+01:00"
+          },
+          "oldValue": {
+            "date": "2024-04-12T12:00:00+01:00"
+          },
+          "where": {
+            "section": "IV.2.2"
+          }
+        },
+        "note": null,
+        "ocid": "ocds-h6vhtk-0446dd",
+        "released": "2025-02-20T12:10:21Z",
+        "tags": [
+          "tenderUpdate"
+        ],
+        "title": "Strategic Recruitment Partner"
+      },
+      "xml": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "label": null,
+          "lot": null,
+          "new": {
+            "date": "2024-04-26",
+            "time": "12:00"
+          },
+          "note": null,
+          "old": {
+            "date": "2024-04-12",
+            "time": "12:00"
+          },
+          "section": "IV.2.2"
+        },
+        "change_xml_sha256": "afd087611cd1ac81db83c8c9274dc473defb43d39b01590b228b44bdb8fe0d63",
+        "dialect": "ted",
+        "form": "F14",
+        "published": "2025-02-20",
+        "sha256": "8658db87050957287c3221b5266990074fcc6a3591bfd8fa63eb3a2d9d6675bf",
+        "target": "2024/S 000-007526",
+        "title": "Strategic Recruitment Partner"
+      }
+    },
+    "007526-2024": {
+      "ocds": {
+        "buyer": "East Suffolk Council",
+        "lots": [
+          {
+            "id": "1",
+            "title": null
+          }
+        ],
+        "ocid": "ocds-h6vhtk-0446dd",
+        "released": "2025-02-20T12:10:21Z",
+        "tags": [
+          "tender"
+        ],
+        "tender_end": "2024-04-12T12:00:00+01:00",
+        "title": "Strategic Recruitment Partner"
+      },
+      "xml": {
+        "buyer": "East Suffolk Council",
+        "closing": [
+          "2024-04-12",
+          "12:00"
+        ],
+        "dialect": "ted",
+        "form": "F02",
+        "published": "2024-03-08",
+        "sha256": "bd531c276f224d65dd359b24b0b8d93abac6f15b01aaf251368331e60a6e87df",
+        "title": "Strategic Recruitment Partner"
+      }
+    },
+    "010683-2024": {
+      "ocds": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "newValue": {
+            "date": "2024-04-26T12:00:00+01:00"
+          },
+          "oldValue": {
+            "date": "2024-04-12T12:00:00+01:00"
+          },
+          "where": {
+            "section": "IV.2.2"
+          }
+        },
+        "note": null,
+        "ocid": "ocds-h6vhtk-0446dd",
+        "released": "2024-04-03T09:39:48+01:00",
+        "tags": [
+          "tenderUpdate"
+        ],
+        "title": "Strategic Recruitment Partner"
+      },
+      "xml": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "label": null,
+          "lot": null,
+          "new": {
+            "date": "2024-04-26",
+            "time": "12:00"
+          },
+          "note": null,
+          "old": {
+            "date": "2024-04-12",
+            "time": "12:00"
+          },
+          "section": "IV.2.2"
+        },
+        "change_xml_sha256": "afd087611cd1ac81db83c8c9274dc473defb43d39b01590b228b44bdb8fe0d63",
+        "dialect": "ted",
+        "form": "F14",
+        "published": "2024-04-03",
+        "sha256": "57589d07a95b0b6c4d185271f898945798bab09a5e04f1ec3e6994a918fe5f39",
+        "target": "2024/S 000-007526",
+        "title": "Strategic Recruitment Partner"
+      }
+    },
+    "010684-2024": {
+      "ocds": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "newValue": {
+            "date": "2024-04-26T12:00:00+01:00"
+          },
+          "oldValue": {
+            "date": "2024-04-12T12:00:00+01:00"
+          },
+          "where": {
+            "section": "IV.2.2"
+          }
+        },
+        "note": null,
+        "ocid": "ocds-h6vhtk-0446dd",
+        "released": "2024-04-03T09:39:57+01:00",
+        "tags": [
+          "tenderUpdate"
+        ],
+        "title": "Strategic Recruitment Partner"
+      },
+      "xml": {
+        "buyer": "East Suffolk Council",
+        "change": {
+          "label": null,
+          "lot": null,
+          "new": {
+            "date": "2024-04-26",
+            "time": "12:00"
+          },
+          "note": null,
+          "old": {
+            "date": "2024-04-12",
+            "time": "12:00"
+          },
+          "section": "IV.2.2"
+        },
+        "change_xml_sha256": "afd087611cd1ac81db83c8c9274dc473defb43d39b01590b228b44bdb8fe0d63",
+        "dialect": "ted",
+        "form": "F14",
+        "published": "2024-04-03",
+        "sha256": "7eb1a9e95419fff8760b6072c553cd818ac9befdf759c04f18517a9c6d34071a",
+        "target": "2024/S 000-007526",
+        "title": "Strategic Recruitment Partner"
+      }
+    },
+    "024186-2023": {
+      "ocds": {
+        "buyer": "Guy's and St Thomas' NHS Foundation Trust",
+        "lots": [
+          {
+            "id": "1",
+            "title": null
+          }
+        ],
+        "ocid": "ocds-h6vhtk-0397a1",
+        "period": {
+          "durationInDays": 1440
+        },
+        "released": "2023-08-17T14:00:02+01:00",
+        "tags": [
+          "tender"
+        ],
+        "tender_end": "2027-09-03T12:00:00+01:00",
+        "title": "Immersive, Simulation and Related Technologies Dynamic Purchasing System"
+      },
+      "xml": {
+        "buyer": "Guy's and St Thomas' NHS Foundation Trust",
+        "closing": [
+          "2027-09-03",
+          "12:00"
+        ],
+        "dated_end": null,
+        "dialect": "UK",
+        "duration": [
+          "48",
+          "MONTH"
+        ],
+        "form": "F02",
+        "published": "2023-08-17",
+        "sha256": "c086c166033128ba42bb9014ff9d40f791ae327f777081d446cdb4f3cfbc1c2f",
+        "title": "Immersive, Simulation and Related Technologies Dynamic Purchasing System"
+      }
+    },
+    "057690-2025": {
+      "ocds": {
+        "buyer": "Hull City Council",
+        "contracts": [
+          {
+            "gbp": "88000.0",
+            "lots": null,
+            "title": "Lot 42 - Construction Plant Bootcamp"
+          },
+          {
+            "gbp": "76500.0",
+            "lots": null,
+            "title": "Lot 43 - Logistics/Warehousing"
+          }
+        ],
+        "lots": [
+          {
+            "id": "1",
+            "title": "Lot 42 - Construction Plant Bootcamp"
+          },
+          {
+            "id": "4",
+            "title": "Lot 43 - Logistics/Warehousing"
+          }
+        ],
+        "ocid": "ocds-h6vhtk-034083",
+        "released": "2025-09-18T12:34:23+01:00",
+        "tags": [
+          "award",
+          "contract"
+        ],
+        "title": "Skills Bootcamp - Wave 6, Round 2"
+      },
+      "xml": {
+        "awards": [
+          {
+            "contract": "1",
+            "estimate_gbp": "88000.00",
+            "lot": "42",
+            "title": "Lot 42 - Construction Plant Bootcamp",
+            "total_gbp": "88000.00"
+          },
+          {
+            "contract": "5",
+            "estimate_gbp": "76500.00",
+            "lot": "43",
+            "title": "Lot 43 - Logistics/Warehousing",
+            "total_gbp": "76500.00"
+          }
+        ],
+        "buyer": "Hull City Council",
+        "dialect": "UK",
+        "form": "F03",
+        "objects": [
+          {
+            "lot": "1",
+            "title": "Lot 42 - Construction Plant Bootcamp"
+          },
+          {
+            "lot": "4",
+            "title": "Lot 43 - Logistics/Warehousing"
+          }
+        ],
+        "procurement_gbp": "164500.00",
+        "published": "2025-09-18",
+        "sha256": "617d961c34112f8faf2150ddc5e796d49a7dff2775bb28e60467f5aa9efd88a5",
+        "title": "Skills Bootcamp - Wave 6, Round 2"
+      }
+    },
+    "080117-2025": {
+      "ocds": {
+        "buyer": "Hull City Council",
+        "change": {
+          "newValue": {
+            "text": "Initial estimated total value of the contract/lot: £132,000\nTotal value of the contract/lot: £132,000"
+          },
+          "oldValue": {
+            "text": "Initial estimated total value of the contract/lot: £88,000\nTotal value of the contract/lot: £88,000"
+          },
+          "relatedLot": "42",
+          "where": {
+            "label": "V.2.4) Information on value of contract/lot (excluding VAT)",
+            "section": "5"
+          }
+        },
+        "note": "Uplift of £44,000 due to contract variation.",
+        "ocid": "ocds-h6vhtk-034083",
+        "released": "2025-12-05T12:25:05Z",
+        "tags": [
+          "tenderUpdate"
+        ],
+        "title": "Skills Bootcamp - Wave 6, Round 2"
+      },
+      "xml": {
+        "buyer": "Hull City Council",
+        "change": {
+          "label": "V.2.4) Information on value of contract/lot (excluding VAT)",
+          "lot": "42",
+          "new": {
+            "text": "Initial estimated total value of the contract/lot: £132,000\nTotal value of the contract/lot: £132,000"
+          },
+          "note": "Uplift of £44,000 due to contract variation.",
+          "old": {
+            "text": "Initial estimated total value of the contract/lot: £88,000\nTotal value of the contract/lot: £88,000"
+          },
+          "section": "5"
+        },
+        "change_xml_sha256": "0367e206dda64cf94f50dac171094bb73902ee95c13c340bc90474a25898484d",
+        "dialect": "UK",
+        "form": "F14",
+        "published": "2025-12-05",
+        "sha256": "eba39d192344a2af5582ec38ff14a0a91e10cc32e79031f77425b809e427bcfe",
+        "target": "2025/S 000-057690",
+        "title": "Skills Bootcamp - Wave 6, Round 2"
+      }
+    }
+  }
+}

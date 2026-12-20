@@ -2,11 +2,20 @@
    browser history, form events, narrative examples, and non-script fallbacks. */
 "use strict";
 const {site,fs,path,launch,reader,visit,assert,report}=require("./browser-kit.cjs");
+const capacity=require("./capacity.cjs");
 const engine=process.argv[2] || "chromium";
 const load=name=>JSON.parse(fs.readFileSync(path.join(site,"downloads",name+".json"),"utf8"));
 const visible=(page,list)=>page.locator("#"+list+">[data-item]:not([hidden])").count();
 const tick=page=>page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r()))));
 const contains=async(locator,s)=>assert((await locator.textContent()).includes(s),s+" missing from "+await locator.textContent());
+
+// Chromium can request the file: favicon after the document has loaded, even
+// on a same-document URL change. Let it finish before the next navigation.
+async function checkMark(page) {
+  await page.waitForLoadState("networkidle");
+  assert(await page.locator(".brand img").evaluateAll(images=>images.length>0 &&
+    images.every(i=>i.complete && i.naturalWidth>0 && i.currentSrc.endsWith("/mark.svg"))));
+}
 
 async function sharedAddresses(page) {
   const sample=load("retrieval");
@@ -234,12 +243,12 @@ async function filmWindow(page) {
 async function proofLibrary(page) {
   const studies=load("proof-index");
   const expected=studies.flatMap(s=>s.claims);
-  assert.deepEqual([studies.length,expected.length],[32,352]);
+  assert.deepEqual([studies.length,expected.length],[34,374]);
   await visit(page,"proof-library");
   const input=page.locator("#proof-query");
   const status=page.locator(".proof-lookup [role=status]");
   const visibleRows=page.locator(".proof-study:not([hidden]) li:not([hidden])");
-  await contains(status,"352 results in 32 studies");
+  await contains(status,"374 results in 34 studies");
   const published=await page.locator(".proof-set li").evaluateAll(rows=>rows.map(row=>({
     anchor:row.id,
     name:row.querySelector("strong").textContent,
@@ -294,6 +303,7 @@ async function proofLibrary(page) {
       const rect=e.getBoundingClientRect();
       return rect.bottom>0 && rect.top>=0 && rect.top<innerHeight/2;
     }),item.anchor+" must be on screen");
+    await checkMark(page);
   }
   await visit(page,"proof-library?q=Agnew");
   await page.locator('.proof-help a[href="#lexfold-review-bothequalities"]').click();
@@ -341,6 +351,7 @@ async function certificates(page) {
   await page.keyboard.press("ArrowRight");
   assert.equal(await result.getAttribute("data-option"),"31-20");
   assert.equal(new URL(page.url()).searchParams.get("example"),"direction");
+  await checkMark(page);
 
   await visit(page,"filing#five-checks");
   const sheet=page.locator("#five-checks"), status=sheet.locator("[role=status]");
@@ -361,6 +372,7 @@ async function certificates(page) {
     assert.equal(new URL(page.url()).searchParams.get("answers"),states==="---"?null:states);
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   }
+  await checkMark(page);
   await visit(page,"filing?answers=110#five-checks");
   await contains(status,"Last day or filing");
   await sheet.getByRole("button",{name:"Reset"}).click();
@@ -425,7 +437,7 @@ async function sourceNotes(page) {
   assert.equal(initial.length,52);
   assert.equal(notes.filter(item=>item.earlier).length,3);
   await visit(page,"sources");
-  await page.locator('[data-filter-link="sources"]').click();
+  await page.getByRole("link",{name:notes.length+" follow-ups"}).click();
   await page.waitForURL("**/sources.html?reading=any");
   const field=page.locator('[name="reading"]');
   assert.equal(await field.inputValue(),"any");
@@ -458,7 +470,36 @@ async function sourceNotes(page) {
   await page.locator('[data-filter="sources"] [type="reset"]').click();
   await tick(page);
   assert.equal(await visible(page,"sources"),30);
-  return {readings:notes.length,earlier:3};
+  const retries=load("pdf-retries");
+  await page.getByRole("link",{name:"52 PDF page references still to check"}).click();
+  await page.waitForURL("**/sources.html?reading=pdf");
+  assert.equal(await field.inputValue(),"pdf");
+  const outstanding=page.locator("#sources [data-pdf-check]");
+  const alerts=await outstanding.evaluateAll(rows=>rows.map(item=>({
+    url:item.dataset.pdfCheck, text:item.textContent, title:item.querySelector("strong").textContent,
+    covered:item.closest("[data-item]").dataset.reading.split("|").includes("pdf"),
+    link:item.querySelector("a")?.getAttribute("href") || null
+  })));
+  assert.equal(alerts.length,38);
+  assert.equal(retries.documents.length,alerts.length);
+  for(const doc of retries.documents){
+    const mark=alerts.find(x=>x.url===doc.url);
+    assert(mark?.covered && mark.text.includes("15 December 2026"),doc.url);
+    assert.equal(mark.title,"PDF "+(doc.wanted.length===1?"page ":"pages ")+doc.wanted.join(", "));
+    const host=new URL(doc.url).hostname;
+    assert.equal(mark.link,host==="eur-lex.europa.eu"?"twentyfive.html":
+      host==="www.find-tender.service.gov.uk"?"corrections.html":null);
+    if(doc.url===retries.bill.url.split("#")[0])assert(mark.text.includes(retries.bill.finding));
+  }
+  assert.equal(await page.locator("#sources>li:not([hidden]):not(:has([data-pdf-check]))").count(),0);
+  assert.equal(await visible(page,"sources"),30);
+  await page.getByRole("button",{name:"Next",exact:true}).first().click();
+  assert.equal(await visible(page,"sources"),7);
+  await checkMark(page);
+  await page.reload();
+  assert.equal(await visible(page,"sources"),7);
+  await checkMark(page);
+  return {readings:notes.length,earlier:3,uncheckedPDFs:alerts.length};
 }
 
 async function navigation(page) {
@@ -574,7 +615,7 @@ async function filters(page) {
   assert.equal(url.searchParams.get("texts-page"),"2");
   assert.equal(url.searchParams.get("findings-test"),"pair");
   await page.reload();
-  await page.waitForLoadState("networkidle");
+  await checkMark(page);
   assert.equal(await visible(page,"texts"),7);
   await visit(page,"pointers?findings-later=plain#checks");
   assert.equal(await visible(page,"findings"),10);
@@ -678,10 +719,74 @@ async function safeguards(page) {
   await page.emulateMedia({media:"screen"});
 }
 
+async function depositRoutes(page) {
+  const example=load("deposit-dates");
+  await visit(page,example.proposal);
+  const head=page.locator(".page-head");
+  await contains(head,"Since 1 April 2023");
+  await contains(head,"28 January 2025");
+  await contains(head,"4 February 2025");
+  for (const key of ["article","information","order","amendment"]) {
+    assert.equal(await head.locator('a[href="'+example.sources[key]+'"]').count(),1);
+  }
+  const go=head.locator('a[href="comparison.html#'+example.comparison+'"]');
+  await go.focus();
+  await page.keyboard.press("Enter");
+  await page.waitForURL("**/comparison.html#"+example.comparison);
+  const row=page.locator("#"+example.comparison);
+  if(!await row.evaluate(e=>e.open)) await row.locator("summary").click();
+  await contains(row,"14 to 28 days");
+  await contains(row,"28 to 35 days");
+  for (const key of ["before","after","article","later"]) {
+    assert.equal(await row.locator('a[href="'+example.sources[key]+'"]').count(),1);
+  }
+  await row.locator('a[href="'+example.proposal+'.html#deposit-dates"]').click();
+  await page.waitForURL("**/"+example.proposal+".html#deposit-dates");
+  assert(await page.locator("#deposit-dates").isVisible());
+}
+
+async function unpaired(page) {
+  await depositRoutes(page);
+  const expected=load("versions").records;
+  await visit(page,"comparison?status=unresolved#evidence");
+  assert.equal(await visible(page,"comparison"),4);
+  assert.deepEqual((await page.locator('#comparison>[data-item]:visible').evaluateAll(els=>els.map(e=>e.id))).sort(),
+                   Object.keys(expected).sort());
+  for(const [key,r] of Object.entries(expected)) {
+    await visit(page,"comparison#"+key);
+    const row=page.locator("#"+key);
+    assert(await row.evaluate(el=>el.open));
+    await contains(row,r.follow_up.conclusion);
+    await contains(row,r.follow_up.limit);
+    const target="unpaired.html#"+r.follow_up.link;
+    await row.locator('a[href="'+target+'"]').click();
+    await page.waitForURL("**/"+target);
+    assert(await page.locator("h2#"+r.follow_up.link).isVisible());
+  }
+}
+
+async function scheduleRoute(page) {
+  await visit(page,"blocks#two-schedules");
+  const figure=page.locator("#two-schedules");
+  await contains(figure.locator("#schedule-guide"),"Northern Ireland");
+  for (const [anchor,territory] of [["schedule-2-paragraph-2-7-d","Northern Ireland"],
+                                    ["schedule-1-paragraph-7-d","Great Britain"]]) {
+    const route=figure.locator('a[href="act-ukpga-22.html#'+anchor+'"]');
+    await contains(route,territory);
+    await route.focus();
+    await page.keyboard.press("Enter");
+    await page.waitForURL("**/act-ukpga-22.html#"+anchor);
+    assert(await page.locator("#"+anchor).isVisible());
+    await page.goBack();
+    await page.waitForURL("**/blocks.html#two-schedules");
+    assert(await figure.isVisible());
+  }
+}
+
 async function schedules(page) {
   const data=load("quotations").rows;
   const byId=new Map(data.map(r=>[r.code,r]));
-  await visit(page,"blocks#two-schedules");
+  await scheduleRoute(page);
   for (const date of ["enacted","2026-12-01"]) {
     await page.locator('input[value="'+date+'"]').check();
     for (const frame of ["whole","part"]) {
@@ -707,6 +812,7 @@ async function schedules(page) {
   await page.emulateMedia({media:"screen"});
   await page.locator('a[href="quotations.html?pair=exact#checks"]').first().click();
   const form=page.locator("[data-filter=marks]");
+  await form.locator("[role=status]").filter({hasText:"62 matching"}).waitFor();
   await contains(form.locator("[role=status]"),"62 matching");
   const all=await page.locator("#marks>details").evaluateAll(xs=>xs.map(el=>({
     id:el.id.slice(5),quote:el.querySelector("blockquote").textContent,
@@ -829,6 +935,7 @@ async function readingDesk(page) {
   await contains(tabs.locator('a[href="#out-1"] b'),"section 1(2)");
   await page.locator('.act-head a[lang="en"]').click();
   assert.equal(await page.locator("#statute").getAttribute("lang"),"en-GB");
+  await checkMark(page);
   await visit(page,"annotations?group=quotes#checks");
   const checks=page.locator("[data-filter=marks]");
   await contains(checks.locator("[role=status]"),"69 matching");
@@ -926,6 +1033,7 @@ async function readingDesk(page) {
       await guide.locator("button").click();
       assert.equal(await page.evaluate(()=>document.activeElement.id),id);
     }
+    await checkMark(page);
   }
   await visit(page,"act-ukpga-32");
   await tabs.locator("summary").click();
@@ -964,8 +1072,10 @@ async function hearingDates(page) {
   await page.keyboard.press("ArrowLeft");
   await contains(result,"2 of 3 delivered by 12 November 2024");
   assert.equal(await slider.getAttribute("aria-valuetext"),"12 November 2024");
+  await checkMark(page);
   await page.reload();
   await contains(result,"2 of 3 delivered by 12 November 2024");
+  await checkMark(page);
   await page.locator("#case-picker").selectOption("2026-4");
   await contains(result,"3 of 3 delivered by 10 December 2025");
   await contains(page.locator("[data-day-note]"),"order is unknown");
@@ -1680,7 +1790,8 @@ async function directions(page) {
   const anchor=k=>"dir-"+k.replaceAll(".","-");
   const where="directions-list";
   await visit(page,"directions");
-  const result=await page.evaluate(({rows,notes,books,other,later})=>{
+  const alternatives=load("language-reports").direction_register;
+  const result=await page.evaluate(({rows,notes,books,other,later,alternatives})=>{
     const count={phrases:0, second:0, pages:0, separate:0, cases:0};
     const list=document.querySelector("#directions-list");
     const byId=(node,sel)=>[...node.querySelectorAll(sel)].map(a=>a.getAttribute("href"));
@@ -1705,7 +1816,9 @@ async function directions(page) {
       check(links.join("|")===expected.join("|"),"local targets");
       if(other[k]) {
         count.separate++;
-        const ext=byId(node,".dir-docs a");
+        const ext=byId(node,".dir-docs:not(.dir-alternatives) a");
+        const supplement=byId(node,".dir-alternatives a");
+        check(JSON.stringify(supplement)===JSON.stringify((alternatives[k]||[]).map(e=>e.url)),"alternative publications");
         check(JSON.stringify(ext)===JSON.stringify(other[k].sources.map(e=>e[0])),"external evidence");
         check(node.textContent.includes(other[k].explanation),"external explanation");
       }
@@ -1719,7 +1832,7 @@ async function directions(page) {
     count.cases=distinct.size;
     if(list.children.length!==count.phrases)throw Error("Extra direction");
     return count;
-  },{rows,notes,books,other,later});
+  },{rows,notes,books,other,later,alternatives});
   assert.deepEqual(result,{phrases:1378,second:202,pages:25,separate:25,cases:116});
   assert.equal(await visible(page,where),25);
   const f=page.locator('[data-filter="directions-list"]');
@@ -1973,6 +2086,119 @@ async function assent(page) {
   return comparison;
 }
 
+async function holdings(page) {
+  await visit(page,"management#five-flats");
+  const figure=page.locator("#five-flats");
+  const result=figure.getByRole("status");
+  await contains(result,"2 of 5 flats count. One more needed.");
+  await contains(result,"Flat 3 needs both B and C.");
+  const third=figure.getByRole("combobox",{name:"C Flat 3 with B"});
+  await third.selectOption("member");
+  await contains(result,"3 of 5 flats count. Membership threshold met.");
+  await figure.getByRole("combobox",{name:"D Flat 4"}).selectOption("omitted");
+  await contains(result,"3 of 5 flats count. Membership threshold met.");
+  await contains(result,"D was not invited.");
+  const checked=await figure.evaluate(root=>{
+    const fields=[...root.querySelectorAll("select")];
+    const flats=[...root.querySelectorAll(".counted-flats > div")];
+    const [headline,members,invites]=root.querySelector('[role=status]').children;
+    let trials=0;
+    for(let i=0;i<625;i++) {
+      const choices=fields.map((field,j)=>field.selectedIndex=Math.floor(i/5**j)%5);
+      fields[0].dispatchEvent(new Event("change",{bubbles:true}));
+      const [a,b,c,d]=choices.map(n=>n===0);
+      const total=2*a+(b&&c)+d;
+      const expected=[a,a,b&&c,d,false];
+      const who=choices.filter(n=>!n).length;
+      const failed=choices.flatMap((n,j)=>n<3?[]:["ABCD"[j]+(n===3?" was invited late.":" was not invited.")]);
+      if(!headline.textContent.startsWith(total+" of 5 flats") ||
+        headline.textContent.includes("threshold met")!==(a&&(b&&c||d)) ||
+        !members.textContent.startsWith(who+" member") ||
+        members.textContent.includes("needs both")!==(b!==c) ||
+        flats.some((flat,j)=>flat.classList.contains("credited")!==expected[j] ||
+          (flat.querySelector("small").textContent==="Counts")!==expected[j]) ||
+        invites.textContent!==(failed.length?failed.join(" "):choices.includes(2)
+          ?"Invitations in time for everyone who needed one.":"No invitations needed on these facts.")) {
+        throw Error("Five-flat example differs for "+choices.join("/")+" at "+root.querySelector('[role=status]').textContent);
+      }
+      trials++;
+    }
+    return trials;
+  });
+  assert.equal(checked,625);
+  const uncertain=await figure.evaluate(root=>{
+    const fields=[...root.querySelectorAll("select")];
+    const flats=[...root.querySelectorAll(".counted-flats > div")];
+    const [headline,members,invites]=root.querySelector('[role=status]').children;
+    let total=0;
+    for(let i=0;i<6**4;i++){
+      const choices=fields.map((field,j)=>field.selectedIndex=Math.floor(i/6**j)%6);
+      if(!choices.includes(5))continue;
+      fields[0].dispatchEvent(new Event("change",{bubbles:true}));
+      const completions=[];
+      for(let mask=0;mask<16;mask++){
+        const [a,b,c,d]=choices.map((x,j)=>x===0 || x===5 && Boolean(mask & (1<<j)));
+        completions.push([a,a,b&&c,d,false]);
+      }
+      const counts=[...new Set(completions.map(row=>row.filter(Boolean).length))].sort();
+      const status=new Set(counts.map(n=>n>=3));
+      const expected=counts.length<3?counts.join(" or "):counts.slice(0,-1).join(", ")+" or "+counts.at(-1);
+      const failed=choices.flatMap((n,j)=>[3,4].includes(n)?["ABCD"[j]+(n===3?" was invited late.":" was not invited.")]:[]);
+      // Recover each alternative from the visible words. It must describe a
+      // minimal way of deciding the file, even where two flats rise together.
+      const alternatives=[...members.querySelectorAll("li")].map(item=>{
+        const names=item.textContent.match(/\b[A-D]\b/g)||[];
+        if(!names.length || names.some(name=>choices["ABCD".indexOf(name)]!==5))
+          throw Error("Expected only missing names in "+item.textContent);
+        const enough=item.textContent.startsWith("Enough if ");
+        const bits=names.reduce((mask,name)=>mask|(1<<"ABCD".indexOf(name)),0);
+        return {enough,bits};
+      });
+      for(let mask=0;mask<16 && status.size===2;mask++) {
+        const found=alternatives.filter(({enough,bits})=>(bits&mask)===(enough?bits:0));
+        const decision=completions[mask].filter(Boolean).length>=3;
+        if(!found.length || found.some(item=>item.enough!==decision))
+          throw Error("Wrong advice for "+choices+" completed with "+mask);
+      }
+      if(alternatives.some((x,i)=>alternatives.some((y,j)=>i!==j && x.enough===y.enough && (x.bits&y.bits)===y.bits)))
+        throw Error("Redundant alternative for "+choices);
+      if(!headline.textContent.includes(" "+expected+". ")||
+         headline.textContent.includes("depends")!==(status.size===2)||
+         headline.textContent.includes("threshold met")!==(status.size===1&&status.has(true))||
+         members.textContent.includes("Enough if")!==(status.size===2)||
+         flats.some((f,j)=>f.querySelector("small").textContent!==(completions.every(r=>r[j])?"Counts":
+              completions.some(r=>r[j])?"Unclear":"Does not count"))||
+         invites.textContent!==(failed.length?failed.join(" "):choices.includes(2)
+           ?"Invitations in time for everyone who needed one.":"No invitations needed on these facts."))
+        throw Error("Missing evidence "+choices+" gave "+root.querySelector("[role=status]").textContent);
+      total++;
+    }
+    return total;
+  });
+  assert.equal(uncertain,671);
+  assert.deepEqual(await result.getByRole("listitem").allTextContents(),[
+    "Enough if A and D are members.",
+    "Enough if A, B and C are members.",
+    "Too few if A is not a member.",
+    "Too few if neither B nor D is a member.",
+    "Too few if neither C nor D is a member."
+  ]);
+  const selects=figure.getByRole("combobox");
+  for(const index of [1,2,3])await selects.nth(index).selectOption("member");
+  await contains(result,"The possible counts are 2 or 4.");
+  await contains(result,"Enough if A is a member.");
+  const reset=figure.getByRole("button",{name:"Restore the example"});
+  await reset.focus();
+  await page.keyboard.press("Space");
+  await tick(page);
+  await contains(result,"One more needed.");
+  await contains(result,"Invitations in time");
+  assert.equal(await third.inputValue(),"agreed");
+  await page.setViewportSize({width:320,height:720});
+  assert(await figure.evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+  return checked+uncertain;
+}
+
 async function van(page) {
   const notes=load("note-destinations").rows, proof=load("matched-pairs");
   await visit(page,"van#try-the-four-notes");
@@ -2199,6 +2425,26 @@ async function notices(page) {
   return {readings:evidence.length,notices:cells.length,sources:evidence.flat().length};
 }
 
+async function languageReports(page) {
+  await visit(page,"twentyfive");
+  const panel=page.locator("#language-reports");
+  await panel.locator("summary").press("Enter");
+  const rows=panel.locator("tbody tr");
+  assert.equal(await rows.count(),23);
+  const outlier=rows.filter({hasText:"[26]"});
+  assert.equal(await outlier.count(),1);
+  await contains(outlier.locator("th"),"Swedish");
+  await contains(outlier.locator("strong"),"[26]");
+  assert.equal(await rows.filter({hasText:"[25]"}).count(),22);
+  assert.equal(await panel.locator('a[href$="#point30"]').count(),23);
+  const links=await panel.locator('a[href*="#page="]').evaluateAll(anchors=>anchors.map(a=>a.href));
+  assert.equal(links.length,46);
+  assert(links.every(url=>url.startsWith("https://publications.europa.eu/resource/cellar/")));
+  await panel.locator("summary").press("Space");
+  assert(await rows.first().isHidden());
+  return {editions:23,links:links.length};
+}
+
 async function fieldwork(page) {
   await visit(page,"fieldwork#nine-possibilities");
   const figure=page.locator("#nine-possibilities");
@@ -2227,7 +2473,28 @@ async function fieldwork(page) {
   await figure.locator("button").click();
   assert.equal(await figure.locator("input:checked").count(),0);
   await contains(figure.locator("[role=status]"),"8 of 512 rules fit");
-  return {combinations:64};
+  const series=figure.locator("[name=series]");
+  await switches.nth(2).click();
+  await series.selectOption("revised");
+  assert(await figure.locator("fieldset").isHidden());
+  await contains(figure.locator("[role=status]"),"9 of 9 combinations tested. 1 of 512");
+  for(const plain of [false,true]) {
+    if(plain)await switches.nth(0).check();
+    const counts=[1,1,1,1,1,1,2,1,plain?2:4];
+    assert.deepEqual(await figure.locator("td span").allTextContents(),counts.map(n=>n+(n===1?" test":" tests")));
+    await switches.nth(1).check();
+    await contains(figure.locator("[role=status]"),"1 of 20");
+    await switches.nth(1).uncheck();
+  }
+  await series.selectOption("original");
+  assert(await switches.nth(2).isChecked());
+  await contains(figure.locator("[role=status]"),"6 of 9 combinations tested. 8 of 512");
+  await series.selectOption("revised");
+  await figure.locator("button").click();
+  assert.equal(await series.inputValue(),"original");
+  assert.equal(await figure.locator("input:checked").count(),0);
+  await contains(figure.locator("[role=status]"),"8 of 512");
+  return {combinations:64,revised:4};
 }
 
 async function withoutJS(browser,errors) {
@@ -2244,6 +2511,18 @@ async function withoutJS(browser,errors) {
     await visit(page,"search");
     assert(await page.locator("#directory").isVisible());
     assert(await page.locator(".full-search").isHidden());
+    await visit(page,"management#five-flats");
+    assert(await page.locator("#five-flats form").isHidden());
+    assert.equal(await page.locator("#five-flats .credited").count(),2);
+    await contains(page.locator("#five-flats [role=status]"),"2 of 5 flats count. One more needed.");
+    await visit(page,"capacity#which-flats");
+    assert.equal(await page.locator(".capacity form").count(),3);
+    assert.equal(await page.locator(".capacity form:visible").count(),0);
+    assert.equal(await page.locator("#which-flats .uncertain").count(),2);
+    await contains(page.locator("#which-flats [data-count]"),"2 or 4 flats can count.");
+    await contains(page.locator("#invitation-dates [role=status]"),"given 14 days before the claim");
+    await contains(page.locator("#default-dates [role=status]"),"Too early.");
+    await languageReports(page);
     await visit(page,"fieldwork#nine-possibilities");
     assert.equal(await page.locator(".field-cases td.untried").count(),3);
     await contains(page.locator(".field-count"),"8 of 512");
@@ -2301,8 +2580,8 @@ async function withoutJS(browser,errors) {
     assert(await page.locator("#variant-2025-8-23 .variant-body").isVisible());
     await visit(page,"proof-library");
     assert(await page.locator(".proof-lookup").isHidden());
-    assert.equal(await page.locator(".proof-study").count(),32);
-    assert.equal(await page.locator(".proof-set li").count(),352);
+    assert.equal(await page.locator(".proof-study").count(),34);
+    assert.equal(await page.locator(".proof-set li").count(),374);
     await page.locator("#review .proof-set>summary").click();
     await page.locator("#lexfold-review-bothequalities summary").click();
     assert(await page.locator("#lexfold-review-bothequalities code").isVisible());
@@ -2325,19 +2604,14 @@ async function withoutJS(browser,errors) {
     assert.equal(await restored.getAttribute("data-restored"),"2");
     await contains(restored.locator(".."),"Seizure and");
     assert(await restored.evaluate(n=>n.getBoundingClientRect().bottom>0 && n.getBoundingClientRect().top<innerHeight));
-    // Chromium requests the favicon again on same-page file: navigation.
-    // Let that request finish before leaving the document.
-    await page.waitForLoadState("networkidle");
-    assert(await page.locator(".brand img").evaluateAll(nodes=>nodes.length>0&&nodes.every(i=>i.complete&&i.naturalWidth>0)));
+    await checkMark(page);
     await visit(page,"act-ukpga-11");
     await page.locator('.act-head a.warning-link').click();
     assert(page.url().endsWith("#outward-notes"));
     await page.locator('#note-out-5 a[href="#out-5"]').click();
     assert(page.url().endsWith("#out-5"));
     assert.equal(await page.locator("#out-5").getAttribute("aria-describedby"),"note-out-5");
-    await page.waitForLoadState("networkidle");
-    const brand=page.locator(".brand img");
-    assert(await brand.evaluateAll(images=>images.length>0 && images.every(i=>i.complete && i.naturalWidth>0 && i.currentSrc.endsWith("/mark.svg"))));
+    await checkMark(page);
     await visit(page,"calendar");
     assert(await page.locator(".day-fallback").isVisible());
     await visit(page,"certificates");
@@ -2369,7 +2643,8 @@ async function withoutJS(browser,errors) {
     assert.equal(await page.locator("#marks summary:visible").count(),23);
     await page.locator("#rule-73-3-8 summary").click();
     await contains(page.locator("#rule-73-3-8 blockquote:visible").last(),"permission");
-    await visit(page,"blocks");
+    await depositRoutes(page);
+    await scheduleRoute(page);
     await page.locator('input[value="part"]').check();
     await contains(page.locator(".journey:visible"),"Plain text");
     await visit(page,"rules");
@@ -2385,7 +2660,7 @@ async function main() {
   const browser=await launch(engine);
   const out={engine,version:browser.version(),passed:{},errors};
   try {
-    for(const test of [navigation,sourceNotes,searchIndex,filters,fragments,printState,arithmetic,expenditure,certificates,filmWindow,proofLibrary,sharedLetter,twoDepartures,definitionRecords,sharedAddresses,days,cases,schedules,safeguards,readingDesk,hearingDates,history,secondCopy,paths,datedAtlas,pairedCases,openingChoices,pageFinder,contribution,directions,possibleReturns,assent,van,warnings,reports,ranges,notices,fieldwork,withoutJS]) {
+    for(const test of [navigation,sourceNotes,searchIndex,filters,fragments,printState,arithmetic,expenditure,certificates,filmWindow,proofLibrary,sharedLetter,twoDepartures,definitionRecords,sharedAddresses,days,cases,unpaired,schedules,safeguards,readingDesk,hearingDates,history,secondCopy,paths,datedAtlas,pairedCases,openingChoices,pageFinder,contribution,directions,languageReports,possibleReturns,assent,holdings,capacity,van,warnings,reports,ranges,notices,fieldwork,withoutJS]) {
       if(process.env.LEXFOLD_TESTS && !process.env.LEXFOLD_TESTS.split(",").includes(test.name))continue;
       const page=await reader(browser,errors,[days,hearingDates].includes(test)?{timezoneId:"America/Los_Angeles"}:{});
       try {

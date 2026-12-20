@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-15",
+  "scope": "Direct HTTPS requests after removing fragments. Response digests belong to the failed attempts, never to the expected PDFs. HTTP 0 records a DNS failure.",
+  "documents": [
+    {
+      "url": "https://committees.parliament.uk/publications/45509/documents/225376/default/",
+      "observed": "2026-12-15T19:48:10+00:00",
+      "http": 403,
+      "sha256": "d6c483a21f5cc64ffa1d01c61c18df5e41f94403aa8a6cab860249a469fe7bed",
+      "bytes": 5489,
+      "title": "Just a moment...",
+      "wanted": [
+        5,
+        8
+      ]
+    },
+    {
+      "url": "https://committees.parliament.uk/publications/45511/documents/225524/default/",
+      "observed": "2026-12-15T19:48:11+00:00",
+      "http": 403,
+      "sha256": "5e0325d406e8311ca8f75b1bd4b4ce1b1550479e7ab8b1c6da7e5d114af83b1e",
+      "bytes": 5492,
+      "title": "Just a moment...",
+      "wanted": [
+        19
+      ]
+    },
+    {
+      "url": "https://committees.parliament.uk/publications/48427/documents/253519/default/",
+      "observed": "2026-12-15T19:48:13+00:00",
+      "http": 403,
+      "sha256": "c504075e96e19ca05a61eacd64cb2596a9f6d9a892b640200a4dcf50e8453693",
+      "bytes": 5490,
+      "title": "Just a moment...",
+      "wanted": [
+        9
+      ]
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=celex%3A62015CJ0272",
+      "observed": "2026-12-15T19:48:15+00:00",
+      "http": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "wanted": [
+        7
+      ]
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2000%3A691",
+      "observed": "2026-12-15T19:48:17+00:00",
+      "http": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "wanted": [
+        9
+      ]
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2021%3A602",
+      "observed": "2026-12-15T19:48:18+00:00",
+      "http": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "wanted": [
+        17
+      ]
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/fr/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2016%3A993",
+      "observed": "2026-12-15T19:48:20+00:00",
+      "http": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "wanted": [
+        7
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0004/amend/renters_rm_pbc_1115.pdf",
+      "observed": "2026-12-15T19:48:22+00:00",
+      "http": 403,
+      "sha256": "0d9ca0341eb3f5b7c5a84c67a0c0b3e97731c4225e39b907d594c333069c1e21",
+      "bytes": 5544,
+      "title": "Just a moment...",
+      "wanted": [
+        1,
+        70,
+        71
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0014/230014.pdf",
+      "observed": "2026-12-15T19:48:24+00:00",
+      "http": 403,
+      "sha256": "b3cdac98f96b01e8e89c11abda513d2918d96e8ce9951f19d13138b9c51e5602",
+      "bytes": 5462,
+      "title": "Just a moment...",
+      "wanted": [
+        121
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0015/230015.pdf",
+      "observed": "2026-12-15T19:48:26+00:00",
+      "http": 403,
+      "sha256": "5371eed441a38123cb9bcc29f6aa659f21e446fb07d379b152794a7924de2fa8",
+      "bytes": 5463,
+      "title": "Just a moment...",
+      "wanted": [
+        110,
+        111
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0179/230179.pdf",
+      "observed": "2026-12-15T19:48:27+00:00",
+      "http": 403,
+      "sha256": "67423b795f7f0d8199ade37acd1a13a639fe8665ddadb711f99297a21c53d597",
+      "bytes": 5462,
+      "title": "Just a moment...",
+      "wanted": [
+        16
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0179/en/230179en.pdf",
+      "observed": "2026-12-15T19:48:29+00:00",
+      "http": 403,
+      "sha256": "fbd3fcbe0b5bf262f255b894e8a15397d371cdb66f8f518c2856bcd65f4720ea",
+      "bytes": 5483,
+      "title": "Just a moment...",
+      "wanted": [
+        25
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0008/240008lp.pdf",
+      "observed": "2026-12-15T19:48:31+00:00",
+      "http": 403,
+      "sha256": "c37529d01a497ad578e80e9e30873d55b2994eb419803bb308c71ce56e44accd",
+      "bytes": 5465,
+      "title": "Just a moment...",
+      "wanted": [
+        339,
+        341
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0125/en/240125en.pdf",
+      "observed": "2026-12-15T19:48:33+00:00",
+      "http": 403,
+      "sha256": "6536b0ebedcc910bcde9d474002aaaf827b62340da1d32e9b4048b236819ce03",
+      "bytes": 5482,
+      "title": "Just a moment...",
+      "wanted": [
+        85,
+        86
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0127/240127.pdf",
+      "observed": "2026-12-15T19:48:34+00:00",
+      "http": 403,
+      "sha256": "c30a0ab9a05e99546e2ddf0e134ba826a65699ac7408463a7eb4402fbebff85e",
+      "bytes": 5463,
+      "title": "Just a moment...",
+      "wanted": [
+        150,
+        151
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0205/240205.pdf",
+      "observed": "2026-12-15T19:48:36+00:00",
+      "http": 403,
+      "sha256": "04c39039a767993647dc12d696c6fe4c3a3f7053d14547c59615dd5bfedb32ae",
+      "bytes": 5460,
+      "title": "Just a moment...",
+      "wanted": [
+        41
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0332/240332.pdf",
+      "observed": "2026-12-15T19:48:38+00:00",
+      "http": 403,
+      "sha256": "caf48ec1320899efadad3787fa78110b104ccd53cedf1bd9cada28573c8a72b9",
+      "bytes": 5467,
+      "title": "Just a moment...",
+      "wanted": [
+        10
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0342/en/240342en.pdf",
+      "observed": "2026-12-15T19:48:40+00:00",
+      "http": 403,
+      "sha256": "b1d289afc077e71ff9d7a17b98357d7546fee6fba109ca48a2eb9a9f0e4c66af",
+      "bytes": 5482,
+      "title": "Just a moment...",
+      "wanted": [
+        67
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/bills/cbill/59-02/0012/260012lp.pdf",
+      "observed": "2026-12-15T19:48:41+00:00",
+      "http": 403,
+      "sha256": "4795e69378f7654100c7538ff0076c47ae82c4f9bb329cb2bf2d38241c5d415e",
+      "bytes": 5466,
+      "title": "Just a moment...",
+      "wanted": [
+        51
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/ld200607/ldjudgmt/jd071031/lloyds.pdf",
+      "observed": "2026-12-15T19:48:43+00:00",
+      "http": 403,
+      "sha256": "d9c434f3f040d535e00543391115d6ab2cd35ab0b1eab6fb3724d667a795bdbe",
+      "bytes": 5483,
+      "title": "Just a moment...",
+      "wanted": [
+        3
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/ld200708/ldjudgmt/jd081022/banc.pdf",
+      "observed": "2026-12-15T19:48:45+00:00",
+      "http": 403,
+      "sha256": "baccd0c199d6cbe51c2ef0c2f9502ece50915c06691eb5960959d2c0c55eb8a8",
+      "bytes": 5473,
+      "title": "Just a moment...",
+      "wanted": [
+        1
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/ld200809/ldjudgmt/jd090520/odelol.pdf",
+      "observed": "2026-12-15T19:48:47+00:00",
+      "http": 403,
+      "sha256": "e87a4decf2bda97a73b2b03baa6c3c145e23014ac95e546a625bd2d36f1bdb1d",
+      "bytes": 5486,
+      "title": "Just a moment...",
+      "wanted": [
+        4
+      ]
+    },
+    {
+      "url": "https://publications.parliament.uk/pa/ld200809/ldjudgmt/jd090701/chart.pdf",
+      "observed": "2026-12-15T19:48:48+00:00",
+      "http": 403,
+      "sha256": "22267ca73304fb3fbd9517a79c8d8887cf230f7b3c62b34bec60264533241101",
+      "bytes": 5483,
+      "title": "Just a moment...",
+      "wanted": [
+        1
+      ]
+    },
+    {
+      "url": "https://researchbriefings.files.parliament.uk/documents/SN07156/SN07156.pdf",
+      "observed": "2026-12-15T19:48:50+00:00",
+      "http": 403,
+      "sha256": "5978f54a54da302d685e935673fac4386e930e9bdd60f1997a6aabb1a44daf8b",
+      "bytes": 5482,
+      "title": "Just a moment...",
+      "wanted": [
+        14
+      ]
+    },
+    {
+      "url": "https://unece.org/DAM/env/pp/Publications/Aarhus_Implementation_Guide_interactive_eng.pdf",
+      "observed": "2026-12-15T19:48:52+00:00",
+      "http": 403,
+      "sha256": "8b7759f37658cee7ac50ddfb8674c4505be6831a060fb68d64bd84d642de41ed",
+      "bytes": 5464,
+      "title": "Just a moment...",
+      "wanted": [
+        2,
+        191
+      ]
+    },
+    {
+      "url": "https://unece.org/fileadmin/DAM/env/pp/compliance/C2018-156/Correspondence_with_the_Party_concerned/frPartyC156_22.10.2019/6_Squire.pdf",
+      "observed": "2026-12-15T19:48:54+00:00",
+      "http": 403,
+      "sha256": "d2fcbade7349c9ffd140cd6c1dff2e413d723da34c67d4e50d30019790a095d3",
+      "bytes": 5652,
+      "title": "Just a moment...",
+      "wanted": [
+        1
+      ]
+    },
+    {
+      "url": "https://www.dartmoor.gov.uk/__data/assets/pdf_file/0033/193767/2025-Local-Validation-Checklist-final-Updated-4-11-26.pdf",
+      "observed": "2026-12-15T19:48:55+00:00",
+      "http": 403,
+      "sha256": "1975c582a3d46552f316b5672735608254193b27b561f1e9c32728272324f1ac",
+      "bytes": 5681,
+      "title": "Just a moment...",
+      "wanted": [
+        59
+      ]
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/Notice/000595-2026/PDF",
+      "observed": "2026-12-15T19:48:57+00:00",
+      "http": 403,
+      "sha256": "58bf2215b395dcac74c009aa98701854e43cbe54a1cd3a95fee6a647ca9910d4",
+      "bytes": 118,
+      "title": "403 Forbidden",
+      "wanted": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/Notice/005237-2025/PDF",
+      "observed": "2026-12-15T19:48:59+00:00",
+      "http": 403,
+      "sha256": "58bf2215b395dcac74c009aa98701854e43cbe54a1cd3a95fee6a647ca9910d4",
+      "bytes": 118,
+      "title": "403 Forbidden",
+      "wanted": [
+        1,
+        3
+      ]
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/Notice/005238-2025/PDF",
+      "observed": "2026-12-15T19:49:01+00:00",
+      "http": 403,
+      "sha256": "58bf2215b395dcac74c009aa98701854e43cbe54a1cd3a95fee6a647ca9910d4",
+      "bytes": 118,
+      "title": "403 Forbidden",
+      "wanted": [
+        1,
+        3
+      ]
+    },
+    {
+      "url": "https://www.find-tender.service.gov.uk/Notice/080117-2025/PDF",
+      "observed": "2026-12-15T19:49:02+00:00",
+      "http": 403,
+      "sha256": "58bf2215b395dcac74c009aa98701854e43cbe54a1cd3a95fee6a647ca9910d4",
+      "bytes": 118,
+      "title": "403 Forbidden",
+      "wanted": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "url": "https://www.legislation.govt.nz/act/public/2017/5/en/2017-07-14.pdf",
+      "observed": "2026-12-15T19:49:04+00:00",
+      "http": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "wanted": [
+        136
+      ]
+    },
+    {
+      "url": "https://www.legislation.govt.nz/act/public/2019/58/en/2024-06-30.pdf",
+      "observed": "2026-12-15T19:49:06+00:00",
+      "http": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "wanted": [
+        47
+      ]
+    },
+    {
+      "url": "https://www.legislation.govt.nz/act/public/2019/58/en/2025-11-13.pdf",
+      "observed": "2026-12-15T19:49:08+00:00",
+      "http": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "wanted": [
+        47
+      ]
+    },
+    {
+      "url": "https://www.legislation.govt.nz/act/public/2019/58/en/2026-11-02.pdf",
+      "observed": "2026-12-15T19:49:09+00:00",
+      "http": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "wanted": [
+        60
+      ]
+    },
+    {
+      "url": "https://www.legislation.govt.nz/act/public/2026/7/en/2026-03-16B.pdf",
+      "observed": "2026-12-15T19:49:11+00:00",
+      "http": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "wanted": [
+        25
+      ]
+    },
+    {
+      "url": "https://www.legislation.govt.nz/bill/government/2016/134/en/2016-12-14.pdf",
+      "observed": "2026-12-15T19:49:13+00:00",
+      "http": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "wanted": [
+        2
+      ]
+    },
+    {
+      "url": "https://www2.bfi.org.uk/sites/bfi.org.uk/files/downloads/bfi-british-film-certification-cultural-test-for-video-games-guidance-notes-2014-04-01_1.pdf",
+      "observed": "2026-12-15T19:49:15+00:00",
+      "http": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "curl_error": "curl: (6) Could not resolve host: www2.bfi.org.uk",
+      "wanted": [
+        5
+      ]
+    }
+  ],
+  "unmatched_reading_pages": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=celex%3A62015CJ0272#page=7",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2000%3A691#page=9",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2021%3A602#page=17",
+    "https://eur-lex.europa.eu/legal-content/fr/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2016%3A993#page=7",
+    "https://publications.parliament.uk/pa/bills/cbill/59-01/0205/240205.pdf#page=41"
+  ],
+  "bill": {
+    "url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0205/240205.pdf#page=41",
+    "source": "Indexed parliamentary PDF text, 15 December 2026",
+    "finding": "PDF page 41, printed page 37, starts clause 43 on limited leave and immigration bail. A separate search of the indexed bill returned no match for 210A. The page locates the clause. It cannot alone show absence throughout the Bill."
+  }
+}

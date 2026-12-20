@@ -10,6 +10,8 @@ The original studies ask a common historical question at **1 January 2025**. We 
 
 The follow-up studies use their own dates. [The comparison of cited provisions](comparison.html) takes two dated views, 1 January 2025 and 1 December 2026. It covers 125 distinct locations in 51 instruments cited 262 times. A whole schedule and a single paragraph each count as one location. Of the 51 locations cited by the seven drafts, 11 changed. Only seven were places the drafts would amend directly. [One of those seven changed](changes.html#one-insertion-point-different-tenancies).
 
+Keep a failed comparison in the count even after finding a way to answer a narrower question. In the [four follow-ups](unpaired.html), we requested the files again, checked which versions the publisher returned and read the commencement and saving provisions against specific facts. The resulting answers leave the original comparison intact.
+
 A later decision can also change the reading of words that stayed the same. Before using a proposal, check its [reassessment](reassessment.html), [later developments](updates.html) and the law for the facts and date in question. No study here supplies a comprehensive current citator.
 
 ## Choose the right collection
@@ -30,6 +32,8 @@ These collections answer different questions. A count of links, time spent findi
 For the Supreme Court readings we kept the web and PDF answers separately. [Open the two accounts](opening.html), follow the paragraph numbers and look at the reasons either side. An argument made by counsel, a comment in passing and a ground of decision can each use exactly the words a search is looking for.
 
 The readers were AI systems. Different assignments can repeat the same mistake. Where we could not verify an earlier judgment we kept the gap visible. An agreement rate measures what those assignments returned. A lawyer still needs to check the characterisation, its scope and any subsequent treatment.
+
+Check what the number belongs to as well. In [one judgment in 23 languages](twentyfive.html), paragraph 29 mentions paragraph 25 twice. The first directs the reader back within the judgment. The second refers to a different case. A working link on one number cannot vouch for the other.
 
 ## Try to break the rule
 

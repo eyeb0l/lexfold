@@ -1,0 +1,13 @@
+{
+  "Lexfold.Capacity.completion": "Setting every missing answer alike leaves each known answer undisturbed.",
+  "Lexfold.Capacity.increasing": "Turning unfavourable answers into favourable ones cannot reduce the number of represented flats.",
+  "Lexfold.Capacity.extremes": "Every possible total lies between the totals obtained by resolving all gaps against or in favour of credit.",
+  "Lexfold.Capacity.one_answer": "If only one answer is missing, those extremes are the only possible totals. They can coincide.",
+  "Lexfold.Capacity.one_step": "Changing one answer can add no more flats than the number that rely on it.",
+  "Lexfold.Capacity.crossing": "If the threshold can go either way, two completions exist which differ on a single missing answer and give opposite results.",
+  "Lexfold.Capacity.gap": "Two consecutive attainable totals differ by at most the number of flats relying on some single missing answer.",
+  "Lexfold.Capacity.no_holes": "If each missing answer affects at most one flat, every whole number between the extremes is attainable.",
+  "Lexfold.Capacity.sufficient": "To see if confirmed answers guarantee a pass, check the total with every other missing answer against credit.",
+  "Lexfold.Capacity.blocking": "To see if negative answers rule out a pass, check the total with every other missing answer in favour of credit.",
+  "Lexfold.Capacity.two_groups": "Suppose two groups hold more than two qualifying flats and only one group joins. Counting by flat gives a pass exactly when its flats cover the other group’s flats and all flats without a qualifying tenant combined."
+}

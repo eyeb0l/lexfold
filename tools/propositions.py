@@ -36,7 +36,9 @@ def descriptions():
     for study in studies():
         folder = BUNDLES[study["chapter"]][0]
         drafts.setdefault(folder, []).extend((c["name"], c["statement"]) for c in study["claims"])
-    own_guides = ("judgments/management/model", "verification/pinpoints/reading/detours", "judgments/whole/opening",
+    own_guides = ("judgments/management/model", "judgments/management/holdings",
+                  "judgments/management/capacity",
+                  "verification/pinpoints/reading/detours", "judgments/whole/opening",
                   "judgments/whole/contribution/model", "verification/intervals/destinations/model")
     return distinct([*guides.items(), *((folder, read_study(folder)) for folder in own_guides),
                      *((k, distinct(v)) for k, v in drafts.items())])

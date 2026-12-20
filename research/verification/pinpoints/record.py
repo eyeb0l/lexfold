@@ -226,6 +226,49 @@ def project(links, supplements):
     return records
 
 
+def extend(links, supplements, previous, digest):
+    """Keep frozen observations when only a subset of the original files is available."""
+    require(sha256(serial(previous)).hexdigest() == digest, "Previous observations changed")
+    wanted = defaultdict(set)
+    for url in links:
+        base, fragment = urldefrag(url)
+        wanted[base].add(unquote(fragment, errors="strict"))
+    require(previous.keys() <= wanted.keys(), "Missing previously observed address")
+    revisit = wanted.keys() - previous.keys()
+    for base, row in previous.items():
+        if "register" in row:
+            revisit.add(base)
+        if "targets" in row:
+            old = set(row["targets"])
+            require(old <= wanted[base], "Missing previously observed target " + base)
+            if old < wanted[base]:
+                revisit.add(base)
+    records = previous.copy()
+    new = project([u for u in links if urldefrag(u).url in revisit], supplements)
+    for base, row in new.items():
+        if base in previous:
+            old = previous[base]
+            require(row["sha256"] == old["sha256"], "Different document " + base)
+            if "register" in old:
+                require(row.get("pages") == old["pages"], "Different page count " + base)
+                if "register" in row:
+                    continue
+            else:
+                require(old["targets"].items() <= row.get("targets", {}).items()
+                        and old.get("repeated", {}).items() <= row.get("repeated", {}).items()
+                        and all(row.get(k) == old.get(k) for k in ("alternative", "provision_id")),
+                        "Changed target evidence " + base)
+                # Same bytes, newly inspected identifiers. Keep the original receipt.
+                row = {**old, "targets": row["targets"]}
+                if new[base].get("repeated"):
+                    row["repeated"] = new[base]["repeated"]
+        records[base] = row
+    for base in revisit & previous.keys():
+        if "targets" in previous[base]:
+            require(set(records[base]["targets"]) == wanted[base], "Supply the original copy " + base)
+    return records
+
+
 def proposed(links, records):
     """Prepare provision fallbacks only for exact responses on the three templates."""
     changes = {}
@@ -246,10 +289,16 @@ def main():
     parser.add_argument("--supplement", type=Path, action="append", default=[])
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--write", action="store_true")
+    mode.add_argument("--extend", action="store_true",
+                      help="Write additional observations, preserving existing checked editions")
     mode.add_argument("--propose", action="store_true")
     args = parser.parse_args()
     links = inventory(args.site)
-    records = project(links, args.supplement)
+    if args.extend:
+        records = extend(links, args.supplement, json.loads(gzip.decompress(OBSERVATIONS.read_bytes())),
+                         read(RESULTS)["observations_sha256"])
+    else:
+        records = project(links, args.supplement)
     if OBSERVATIONS.exists():
         previous = json.loads(gzip.decompress(OBSERVATIONS.read_bytes()))
         dropped = sorted({urldefrag(url).url for url in links} & (previous.keys() - records.keys()))
@@ -265,7 +314,7 @@ def main():
             FALLBACKS.write_bytes(serial(changes))
         return
     result = summary(links, records, read(FALLBACKS), read(ATLAS))
-    if args.write:
+    if args.write or args.extend:
         OBSERVATIONS.write_bytes(gzip.compress(serial(records), mtime=0))
         RESULTS.write_bytes(serial(result))
     require(serial(records) == gzip.decompress(OBSERVATIONS.read_bytes()), "Compare the observed responses")

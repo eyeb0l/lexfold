@@ -26,32 +26,30 @@
     }
   },
   "atlas_sha256": "66e75666ff877a0bd73aad69c859a3dbf88a1670616a5abd11a2d8ab55293d67",
-  "destinations": 8617,
+  "destinations": 8886,
   "distinct": {
     "bill-copy": 5,
-    "counted-pages": 5839,
+    "counted-pages": 6059,
     "former": 16,
-    "id": 2620,
+    "id": 2705,
     "missing": 2,
     "nested": 54,
     "provision": 41,
     "repeated": 9,
-    "reported-pages": 29,
-    "unchecked-pdf": 59
+    "unchecked-pdf": 52
   },
-  "documents": 2264,
-  "inventory_sha256": "30203336b81b8d16c129c1a2c9623a72c68f52927fffd00815df183201b35d4e",
-  "observations": 2220,
-  "observations_sha256": "1f779f078ef11a24984a9fc5e42d507a838d7635ff429cae8858ce4f7344dc2b",
+  "documents": 2403,
+  "inventory_sha256": "654e49850da47a29aee72f76b00313b120057df574e64bf63ccb3b1dad3f155c",
+  "observations": 2365,
+  "observations_sha256": "30072477ed8674dcb91d7a8697d605d9de6db206b2e4e409e32510141675a0e1",
   "occurrences": {
     "editorial": {
       "bill-copy": 9,
-      "counted-pages": 16093,
-      "id": 3086,
+      "counted-pages": 16418,
+      "id": 3179,
       "nested": 59,
       "repeated": 10,
-      "reported-pages": 37,
-      "unchecked-pdf": 98
+      "unchecked-pdf": 88
     },
     "provision": {
       "former": 16,
@@ -108,14 +106,6 @@
       ],
       "result": "bill-copy",
       "url": "https://bills.parliament.uk/publications/63460/documents/7319#sec_47"
-    },
-    {
-      "pages": [
-        "immigration"
-      ],
-      "readings": [],
-      "result": "unchecked-pdf",
-      "url": "https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2025/12/Home-Office-response-to-Law-Commission-Immigration-Rules.pdf#page=18"
     },
     {
       "pages": [
@@ -241,20 +231,6 @@
       ],
       "result": "unchecked-pdf",
       "url": "https://eur-lex.europa.eu/legal-content/fr/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2016%3A993#page=7"
-    },
-    {
-      "pages": [
-        "directions"
-      ],
-      "readings": [
-        {
-          "match": "document",
-          "outcome": "indexed-text",
-          "source": "https://hudoc.echr.coe.int/app/conversion/docx/pdf?filename=CASE+OF+SAADI+v.+THE+UNITED+KINGDOM.pdf&id=001-84709&library=ECHR"
-        }
-      ],
-      "result": "unchecked-pdf",
-      "url": "https://hudoc.echr.coe.int/app/conversion/docx/pdf?filename=CASE+OF+SAADI+v.+THE+UNITED+KINGDOM.pdf&id=001-84709&library=ECHR#page=28"
     },
     {
       "pages": [
@@ -604,30 +580,6 @@
     },
     {
       "pages": [
-        "assent"
-      ],
-      "readings": [],
-      "result": "unchecked-pdf",
-      "url": "https://supremecourt.uk/uploads/uksc_2023_0101_press_summary_updated_8c88335044.pdf#page=2"
-    },
-    {
-      "pages": [
-        "assent"
-      ],
-      "readings": [],
-      "result": "unchecked-pdf",
-      "url": "https://supremecourt.uk/uploads/uksc_2023_0101_press_summary_updated_8c88335044.pdf#page=3"
-    },
-    {
-      "pages": [
-        "contribution"
-      ],
-      "readings": [],
-      "result": "unchecked-pdf",
-      "url": "https://supremecourt.uk/uploads/uksc_2023_0110_judgment_225bb619df.pdf#page=77"
-    },
-    {
-      "pages": [
         "sources"
       ],
       "readings": [
@@ -683,21 +635,6 @@
       ],
       "result": "unchecked-pdf",
       "url": "https://www.dartmoor.gov.uk/__data/assets/pdf_file/0033/193767/2025-Local-Validation-Checklist-final-Updated-4-11-26.pdf#page=59"
-    },
-    {
-      "pages": [
-        "reports",
-        "sources"
-      ],
-      "readings": [
-        {
-          "match": "link",
-          "outcome": "indexed-text",
-          "source": "https://www.devereuxchambers.co.uk/assets/docs/general/Marshall_v_Schembri_2020_PIQR_P16.pdf"
-        }
-      ],
-      "result": "unchecked-pdf",
-      "url": "https://www.devereuxchambers.co.uk/assets/docs/general/Marshall_v_Schembri_2020_PIQR_P16.pdf#page=2"
     },
     {
       "pages": [
@@ -842,21 +779,6 @@
       ],
       "result": "unchecked-pdf",
       "url": "https://www.find-tender.service.gov.uk/Notice/080117-2025/PDF#page=3"
-    },
-    {
-      "pages": [
-        "reports",
-        "sources"
-      ],
-      "readings": [
-        {
-          "match": "link",
-          "outcome": "indexed-text",
-          "source": "https://www.judiciary.uk/wp-content/uploads/2019/03/Recovery-Partners-Summary.pdf"
-        }
-      ],
-      "result": "unchecked-pdf",
-      "url": "https://www.judiciary.uk/wp-content/uploads/2019/03/Recovery-Partners-Summary.pdf#page=1"
     },
     {
       "pages": [

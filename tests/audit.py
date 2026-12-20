@@ -17,8 +17,10 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 from sources import citations
 from field_sheets import print_kit
+import field_revision
+import earlier_reader
 from propositions import proof_kit
-from downloads import ARCHIVES, CREDITS, archive_for, archive_credits
+from downloads import ARCHIVES, CREDITS, EVIDENCE, archive_for, archive_credits
 
 SITE = ROOT / "site"
 
@@ -156,8 +158,21 @@ def check():
     for name,digest in hashes.items():
         with (folder/name).open("rb") as stream:
             assert hashlib.file_digest(stream,"sha256").hexdigest()==digest,name
+    for name,source in EVIDENCE.items():
+        assert (folder/name).read_bytes()==(ROOT/"research"/source).read_bytes(),name
+    # Keep the issued questions reproducible and the submitted answers private.
+    reader=read(folder/"earlier-checks.json")["reader"]
+    assert hashes[earlier_reader.PACK]==reader["archive_sha256"]
+    assert reader["return_sha256"] not in hashes.values()
+    # These Companies Act files document an out-of-period response. Keep
+    # them in the research archive, never as dated proof in the source list.
+    evidence=read(folder/"capacity.json")
+    rejected={"research/judgments/management/capacity/evidence/"+evidence["xml"][key]["file"]
+              for key in evidence["legislation"]["outside"]}
+    assert rejected.isdisjoint(row.get("archive") for row in access)
     members=set()
-    generated = {"Lean-studies.zip":proof_kit(), "TX-01-masters.zip":print_kit()}
+    generated = {"Lean-studies.zip":proof_kit(), "TX-01-masters.zip":print_kit(),
+                 earlier_reader.PACK:earlier_reader.kit(), **field_revision.kits()}
     assert {f.name for f in folder.glob("*.zip")} == set(generated) | set(ARCHIVES)
     assert (folder/"credits.md").read_bytes()==CREDITS.read_bytes()
     for term in ["Scottish Parliament Copyright Licence","28 August 2026","FER0655721",
@@ -181,7 +196,10 @@ def check():
                 if name==credit:
                     continue
                 assert archive_for(name)==file,name
-                assert z.read(name)==(ROOT/name).read_bytes(),name
+                body=z.read(name)
+                assert body==(ROOT/name).read_bytes(),name
+                assert hashlib.sha256(body).hexdigest()!=reader["return_sha256"],name
+    assert rejected<=members
     assert "research/annual/bills/minutes-page-2-extract.pdf.gz" in members
     assert "research/annual/bills/minutes.pdf.gz" not in members
     for item in read(ROOT/"docs/source-access.json")["sources"]:

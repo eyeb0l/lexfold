@@ -1,0 +1,3571 @@
+{
+  "date": "2026-12-20",
+  "first_sha256": "bbf2ace5a5a0b6a8c776651b2e95e0bc5897e8319d94367a2c4c5fe0a7c836dd",
+  "follow_up_sha256": "572ae3fd7d96d50699667f6c54303d8683ae827bc3700f4dfdaf329d6735b219",
+  "summary": {
+    "first_unseen": 16,
+    "previously_recovered": 9,
+    "additional_complete_reasons": 0,
+    "still_unverified": 7,
+    "evidence": {
+      "indexed": 1,
+      "opening": 2,
+      "locator": 3,
+      "order": 1,
+      "collated": 3
+    },
+    "fresh_readings": 2,
+    "later_passages": 15
+  },
+  "checks": [
+    {
+      "id": "ash-1",
+      "question": "Is an action against an insurer an alternative to review of the complaints body?",
+      "status": "indexed",
+      "target": "R (Mooyer) v Personal Investment Authority Ombudsman Bureau Ltd, Administrative Court, Newman J, 5 April 2001, CO/2317/2000, [2001] EWHC 247 (Admin). Also indexed as [2001] EWHC Admin 247 and [2002] Lloyd’s Rep IR 45.",
+      "evidence": [
+        "ilaw-moo",
+        "tna-moo",
+        "mooyer",
+        "index-mooyer",
+        "index-mooyer-exa"
+      ],
+      "checked": "The database heading identifies a court-approved transcript. Two indexed renderings reach the refusal in [16]. The first breaks off after a comma in [4]. The second gives the missing list of authorities there, including Datafin, Wachmann and Aga Khan, but has less text at [9] and [10]. The other 13 numbered paragraphs match, including all of [11–16]. Both renderings come from one database. Direct retrieval failed. Neither rendering is a verified complete copy.",
+      "reading": "Provisional aside on adequacy. At [12](3), (4) and (7) the customer’s freedom to sue despite the decision helps establish a consensual jurisdiction. At [13–14] the new statutory scheme does not apply and Aegon governs amenability. At [15] the judge separately considers whether to refuse relief even if the body were reviewable. He would have upheld the objection, addressing finance and this litigant’s ability. He also expressly says that decision is unnecessary. The strongest case for an alternative ground is that firm, particular answer and the inclusive ending in [16]. But the judge does not say he will decide on both bases. The treatment of the merits in [16] is expressly for completeness. Keep the use in [12] distinct from the discretion in [15].",
+      "later": "McAleenon [55–58, 66]. At [57] the court also reads the alternative-remedy observation as obiter and questions it. This does not authenticate the earlier text.",
+      "next": "Read CO/2317/2000 or the complete insurance report. Check especially the transitions from [12] to [15], the status of each reason in [16] and whether the order identifies any additional ground. A list of citations filling the gap in [4] alone will not settle this.",
+      "later_key": "2024-31",
+      "earlier_finding": "unseen"
+    },
+    {
+      "id": "ash-4",
+      "question": "Could a young child recover for earnings in the lost years?",
+      "status": "opening",
+      "target": "Croke v Wiseman [1982] 1 WLR 71, [1981] 3 All ER 852. Civil Division, 15 October 1981, appeal 81/0371 from Michael Davies J, 1976 C No 10324. Lord Denning MR, Shaw and Griffiths LJJ. The All ER heading also lists 21 and 22 July.",
+      "evidence": [
+        "v-cr",
+        "za-cr",
+        "aerindex-1981",
+        "tna-app",
+        "j157m",
+        "j157cw",
+        "croke-r",
+        "croke-totham"
+      ],
+      "checked": "The transcript preview supplies the numbers, names and division. It ends during displayed block 25 in the first judgment. Cross-checked the listing and opening page against the All ER annual index, printed pp 5 and 67. Separate surname searches in J 157 found neither name. The National Archives guide §3.3 describes a selection of appeal files, mostly procedural. This is a limited negative search. JR v Sheffield Teaching Hospitals [24] quotes the passage attributed to Griffiths LJ at 82C–83C. Compare Totham [44] and CCC [31, 113, 203] separately. The submission at JR [25] is the defendant’s. The later criticism at [26, 30] is distinct again.",
+      "reading": "In the opening opinion Lord Denning compares the assumptions behind future care costs and future earnings and questions the evidential basis for a very young child’s award. See displayed blocks 15–19. The opening does not establish the votes or a rule shared by all three judges.",
+      "later": "CCC [27–34]. Lord Reed distinguishes Denning MR’s rejection of both heads from Griffiths LJ’s acceptance of lifetime earnings. For the lost years, check how speculation and the reasoning about dependants relate to each other at p 82. Shaw LJ agreed in the outcome despite the difficulty with the distinction, p 85. These are leads from the later reasons. In CCC [113] Lord Burrows quotes the dependants passage. Lady Rose at [203] quotes the later discussion of surviving into adult life. Both can be located on either side of the example about two doctors in JR [24]. Agreement on a bounded passage does not resolve Shaw LJ’s reasoning.",
+      "next": "Obtain the complete WLR or All ER report or appeal 81/0371. Compare each judge separately on lifetime earnings, the lost years, any categorical exclusion and the evidence of probable dependants. Distinguish dates of argument, decision and report. Check the two passages against pp 82–83 and the move from the general argument on p 84 to the outcome on p 85.",
+      "later_key": "2026-5",
+      "earlier_finding": "unseen"
+    },
+    {
+      "id": "ash-5",
+      "question": "Does it make a difference that two distinct rescue services were involved?",
+      "status": "locator",
+      "target": "OLL Ltd v Secretary of State for Transport [1997] 3 All ER 897, Queen’s Bench Division, May J, 16 June 1997. The All ER heading also gives 4 and 5 June.",
+      "evidence": [
+        "aerindex-1997",
+        "za-ol",
+        "c-oll"
+      ],
+      "checked": "The All ER volume listing, preview and annual index, printed pp 13 and 72, support Transport. The shipping bulletin uses Home Department for the canoeing claim on the same date before the same judge. Search both titles. The image of the index gives QBD even where character recognition suggests OBD.",
+      "reading": "The identification material does not establish the judge’s construction of the pleaded omissions or whether each allegation was independently fatal to the claim.",
+      "later": "Tindall [55–58] locates the example of the two helicopters at pp 907–908. It distinguishes misdirection within one service from interference with another legal person’s rescue, and disagrees with the earlier decision. The knowledge condition at [58] is a separate step.",
+      "next": "Read from p 897 through the order. Match the coastguard and Royal Navy allegations to the assumed facts on strike-out. Determine whether the judge used the answer about separate rescuers or was illustrating a wider conclusion. Record the action number.",
+      "later_key": "2024-33",
+      "earlier_finding": "unseen"
+    },
+    {
+      "id": "oak-8",
+      "question": "What power if any was exercised to realise English land following a foreign bankruptcy?",
+      "status": "order",
+      "target": "In re Kooperman, Chancery Division, Astbury J, 30 March 1928. (1928) 72 SJ 400, [1928] WN 101, (1928) 13 B&CR 49–50.",
+      "evidence": [
+        "nz28",
+        "tna-ch",
+        "j15-1928",
+        "j15-1",
+        "j15-2",
+        "j56-1928",
+        "j4-1928",
+        "j4-73",
+        "j4-74",
+        "j4-prev",
+        "j4-index"
+      ],
+      "checked": "The New Zealand Law Journal of 5 February 1929, p 350, left column under Bankruptcy, refers to WN 101. The sale and handling of proceeds agree with the SJ order checked on 15 December. The date on the page is later than the volume year in the URL. In Discovery the 1928 J 15 return has 33 entries including the series. The two A–K indexes point to J 15/3819–3835. The J 56 search returned the series alone. The archive guide §5.5 describes limited survival of minute books.",
+      "reading": "The reports support appointment as receiver of the English leaseholds with authority to realise them and deal with proceeds as trustee. The foreign order’s effect, a power of assistance and vesting by the English court are distinct questions. Neither the journalist’s opening rule nor counsel’s argument supplies Astbury J’s reason.",
+      "later": "Kireeva [70–73] attributes the submission at 13 B&CR 49–50 to counsel, identifies the reliance on a movables case in WN and says the unopposed order was unreasoned and wrong.",
+      "next": "At Kew consult IND 1/24111 and 24112, by term then K. Take the order number to the A books before ordering an entry book (§5.4). For possible affidavits (§7.1), J 4/10073 (K 1–100) and /10074 (101–317) both name IND 1/24092. That index describes L–P. IND 1/24091 actually lists E–K through /10074. Verify the labels on site. None of these catalogue entries confirms a Kooperman file. Compare both original reports and look for an actual statement by the judge.",
+      "later_key": "2024-39",
+      "earlier_finding": "unseen"
+    },
+    {
+      "id": "elm-16",
+      "question": "How do time-of-supply rules affect chargeability to VAT and the period for accounting?",
+      "status": "locator",
+      "target": "B J Rice & Associates v Customs and Excise Commissioners [1996] STC 581, Court of Appeal. Exact judgment date still unverified.",
+      "evidence": [
+        "bvc-index",
+        "c-rice",
+        "rice-ind",
+        "rice-ut",
+        "rice-ca",
+        "rice-1983",
+        "rice-legacy",
+        "rice-nz-clean"
+      ],
+      "checked": "UK Law Index VAT Entries lists a Court of Appeal Times report on 14 February 1996 and a Queen’s Bench Independent summary on 18 April 1994. The summaries point in different directions. These are dates in an index of press reports. HMRC VATTOS3800 addresses a narrow situation involving a specified customer and continuous supplies which wholly ceased before registration. The Independent summary identifies the earlier judge and hearing date as Macpherson J, 15 March 1994. Prudential [2023] UKUT 54 (TCC) [39–47] and [2024] EWCA Civ 300 [16–21] set out the history and quote separately from the majority opinions. See the 1983 Act as enacted, ss 1, 2, 4 and 5(9)–(10) and SI 1985/886 as made, reg 23(1)–(2), sheets 13–14. SI 1989/1132 reg 5 substituted the whole regulation on 1 August 1989. Both versions of paragraph (1) distinguish a tax invoice from an ordinary bill. The separate VAT record compares the instruments returned by a title search with the 1995 revocations and table of derivations. It does not establish the transaction dates or prove a complete chain of amendments.",
+      "reading": "An accounting rule may fix the period for returning tax. Whether the supplier’s status on that date can itself bring a transaction into charge is the disputed extra step. Neither a press index nor later administrative practice can establish the majority’s reasoning.",
+      "later": "Prudential [30–33, 81–83]. The later court puts Staughton LJ’s treatment of the actual supply and the exception at p 585h, Ward LJ’s accounting point at p 590, and the contrary application of regulation 23 at receipt with Sir Ralph Gibson. It confines the earlier result to its facts. An expired New Zealand Inland Revenue draft (INS0110, comments due 11 April 2012), [98], points to [1996] BVC 211. Its observation about an aside concerns regular payment intervals. It does not classify Ward LJ’s ground on liability.",
+      "next": "Check the caption, date, order and all three opinions from STC 581. For each, distinguish the invoice, completion, registration and payment and test the treatment of sections 1, 2, 4 and 5 of the 1983 Act. Do not import the result at first instance. Also try [1996] BVC 211. Verify the edition of regulation 23 at the transaction dates, the premise of continuous supplies and what work the distinction between the two descriptions of payment does.",
+      "later_key": "2025-34",
+      "earlier_finding": "unseen"
+    },
+    {
+      "id": "ash-13",
+      "question": "When one party prevents a condition being met, can the court treat it as fulfilled so as to give a claim in debt?",
+      "status": "opening",
+      "target": "Compagnie Noga d’Importation et d’Exportation SA v Abacha (No 3) [2002] CLC 207. Rix LJ sitting in the Commercial Court, 23 October 2001.",
+      "evidence": [
+        "v-noga",
+        "aerindex-2001",
+        "noga-appeal",
+        "b-noga-appeal",
+        "tna-noga-04",
+        "noga-hc",
+        "noga-ca"
+      ],
+      "checked": "The CLC preview gives editorial material, [1] and part of [2]. The All ER annual index at printed pp 5 and 73 leads to the different reconsideration decision, [2001] 3 All ER 513. The 2002 appeal about the form of order, [2002] EWCA Civ 1142 [1–4], refers to the opening eleven paragraphs. Its indexed quotation jumps from 1 to 11 and its opening words differ from the CLC preview. Langley J in [2004] EWHC 2601 (Comm) [27–30, 39] traces the other claims and orders in the October proceedings. The King Crude Carriers heading before [2023] EWHC 3220 (Comm) [87] prints CLC 2007. The CLC preview and [2024] EWCA Civ 719 [1] give 207. The latter [60] supplies a further locator, [120(1)].",
+      "reading": "The preview distinguishes the parties to three agreements. The US$100 million dispute involving Noga is a poor search key for the actual issue about when the separate DM300 million payment to Nigeria fell due. The headnote states a result but the visible reasons stop before the relevant analysis.",
+      "later": "King Crude Carriers [39–42] directs attention to [94, 106–108]. A condition concerning the release of bank accounts, breach of a duty to co-operate and a present debt require separate treatment. Damages could give the same economic recovery. At first instance [87–91] the four suggested routes include an unused construction argument that payment was due on signature. The judge treats the debt and damages routes as unresolved alternatives. Compare the Court of Appeal [60] on interest and the Supreme Court [40–42] on what Rix LJ applied and on whether the result would have differed.",
+      "next": "Find the October CLC report under Abacha or the SJ Berwin defendants, checking the Nigerian action (1999 Folio 831) alongside the Noga claims (404 and 405). Ask what was assumed about the condition, what was declared due and whether damages formed a second ground. Read [120(1)] with [94, 106–108]. Distinguish when interest should begin from whether liability in debt made a difference to the amount.",
+      "later_key": "2025-39",
+      "earlier_finding": "unseen"
+    },
+    {
+      "id": "oak-14",
+      "question": "Where remedies are discretionary what decides the limitation period under section 9?",
+      "status": "locator",
+      "target": "Re Priory Garage (Walthamstow) Ltd [2001] BPIR 144, John Randall QC sitting as a deputy High Court judge. The Insolvency Service gives Anwar v Giblet, Chancery Division, 23 May 2000.",
+      "evidence": [
+        "pri-ins",
+        "p-garage",
+        "burnden",
+        "bell",
+        "pri-ca",
+        "pri-hk-alt"
+      ],
+      "checked": "The Insolvency Service guide §31.17 supplies the short title and date. Old Square Chambers gives the division and citation with a page date of 13 July 2001. Burnden [511–512] quotes two examples, a simple payment and money as the only available substantive relief. Bell [23] is another later account. THG [2024] EWCA Civ 158 [104–107] sets out conclusions (1)–(4) with omissions, then gives the result for the leases. In the first example Burnden [511] says “is” where [106] has “might be” and also mentions s 8(2). A third-party text of SFC v Lu Ruifeng [2022] HKCA 326 [48] overlaps with (4), breaks off and includes material from (5). It does not reproduce (3).",
+      "reading": "Two illustrations of a money claim do not identify what the liquidator sought against this director. Check separately what the parties conceded as to a specialty under section 8 and how the judge decided which remedy mattered under section 9(1) of the Limitation Act 1980.",
+      "later": "THG [80] quotes the common ground at p 149. At [142] the majority identifies the test at p 160(3)–(4), then rejects it at [151–155]. Lord Burrows, dissenting at [218], describes the application to set aside transfers with monetary relief ancillary. His account is a locator for the history. For the statute check see statutes/manifest.json. On the three comparison dates s 238(3) refers to the transaction and s 239(3) to the preference. THG in the Court of Appeal [104] prints 239(3) with transaction language. Compare [105–106]. In the Supreme Court [142] the reference in the description of the power is 239(2), the application provision. No conclusion about the effect of either reference on the decision follows.",
+      "next": "Verify the precise party names and date in BPIR 144. Read the relief sought, the concession at p 149, the test at p 160, the two examples and the order. Which part of the reasoning depends on the remedy actually sought, and which on the remedies available in principle? Check the verb and section numbers in illustration (3), the full run of (4) and the warning in (5) against the BPIR text. Separate setting aside the leases from any independent claim for money.",
+      "later_key": "2026-6",
+      "earlier_finding": "unseen"
+    },
+    {
+      "id": "oak-15",
+      "question": "Can there be a parking easement if the owner has no reasonable use of the land?",
+      "status": "collated",
+      "target": "Batchelor v Marlow [2001] EWCA Civ 1051, 28 June 2001, A3/2000/2233. Report references [2003] 1 WLR 764 and [2003] 4 All ER 78.",
+      "evidence": [
+        "oak-15",
+        "tna-batch",
+        "b-batch",
+        "index-batch",
+        "aerindex-2003",
+        "za-batch"
+      ],
+      "checked": "Compared the CaseNode text of [1–21] with the indexed BAILII text, including the two concurrences and the distinct order after the reasons. The covered token sequences agree. The order is expressly outside the approved judgment. The All ER index, printed pp 3 and 55, and report heading supply a further locator.",
+      "reading": "The parties’ agreement matters at [8–9, 13]. Tuckey LJ still uses the test at [15–19], assessing use of the area both for parking and for other purposes. Kay and Henry LJJ agree [20–21]. The agreed test and the court’s application to these facts are separate observations.",
+      "later": "Stenner [47–50]. At [48] the quotation of [18] changes the label for the owner from appellant to plaintiff twice and differs in punctuation. The two practical inquiries remain. The later rejection of the test does not alter the earlier use.",
+      "next": "Compare the entire text, including the agreed basis, against WLR 764 or All ER 78. Resolve the party descriptions in [18] against the report. An indexed transcript and a quotation in a later judgment are different checks.",
+      "later_key": "2026-38",
+      "earlier_finding": "applied"
+    },
+    {
+      "id": "ash-16",
+      "question": "What difference might an acquittal on grounds of insanity have made?",
+      "status": "collated",
+      "target": "Clunis v Camden and Islington Health Authority [1998] QB 978, [1998] 3 All ER 180, Court of Appeal, 5 December 1997. Smith Bernal QBENI 97/0044/E.",
+      "evidence": [
+        "ash-16",
+        "tna-clunis",
+        "b-clunis",
+        "clunis-index",
+        "clunis-order",
+        "clunis-ecthr",
+        "aerindex-1998",
+        "za-cl",
+        "v-clunis"
+      ],
+      "checked": "The LawCare copy credits BAILII. Blocks 79, 85–86, 98 and 105–107 agree with indexed BAILII passages. The block numbers belong to this capture. The opening of a further preview identifies Beldam LJ delivering the court’s judgment. See the All ER annual index, printed pp 5 and 75.",
+      "reading": "The reservation in 79 concerns knowledge and wrongness. The court applied the defence to the actual plea of manslaughter at 85. The next heading marks the change of issue. Block 98 addresses private action and 105–107 give the result on the two grounds and the order. No insanity verdict was before the court.",
+      "later": "Lewis-Ranwell [70] quotes the first 153 of the 218 tokens in 79 and all of 85, locating them at 989E–G and 990D–E. The Strasbourg admissibility decision in Clunis, 45049/98, 11 September 2001, sheets 7–8, varies the party descriptions and a demonstrative in 85 and agrees with 98.",
+      "next": "Collate QB 978 around 989E–990E and through the order. Check the exact qualification and the separate statutory ground. Matching a copy to its apparent source is weak evidence of independent transmission.",
+      "later_key": "2026-2",
+      "earlier_finding": "aside"
+    },
+    {
+      "id": "elm-4",
+      "question": "How much treatment must take place in hospital to justify continuing detention while on leave?",
+      "status": "collated",
+      "target": "R (DR) v Mersey Care NHS Trust [2002] EWHC 1810 (Admin), Wilson J, 7 August 2002. Further report locator [2002] MHLR 386.",
+      "evidence": [
+        "elm-4",
+        "tna-dr",
+        "b-dr",
+        "dr-mental",
+        "v-dr",
+        "dr-renewal",
+        "dr-point",
+        "dr-dismissal"
+      ],
+      "checked": "The CaseNode text of [19–21, 28–34] and the dismissal sentence of [35] agrees with indexed BAILII passages. This includes the statutory text after the introduction at [20]. Stop before the direction about the record and the exchange about costs. The preview and Mental Health Law Online give further routes to the decision.",
+      "reading": "The renewal question and the answer on significant treatment in hospital are linked by the planned work and purpose of attendance [29–31]. Separate the discretion point [32–33], the remarks about reform [34] and the dismissal [35]. Counting hours alone would miss the application.",
+      "later": "RM [46] quotes part of [30], ending before the reference to Barking. The section abbreviation, times, punctuation and the preposition in ‘occasion for’ differ. Neither passage supplies a fixed time threshold. The later court addressed the Northern Ireland legislation.",
+      "next": "Compare the quotation, the reference to Barking, the significant-element test and the dismissal with the complete MHLR report or court text. The later quotation cannot test the missing end of [30] or establish the order.",
+      "later_key": "2024-7",
+      "earlier_finding": "applied"
+    }
+  ],
+  "reader": {
+    "assignment": [
+      "oak-4",
+      "ash-12"
+    ],
+    "archive_sha256": "00134e8571104ea8448d7c9114aef5eb8cd828b4b4d8fa62ae7e4b7d9d7e4b84",
+    "return_sha256": "ee791cb619515b8960e5b280789e81b2a071f998e5d0f15f2f05ab2803eb2ef7",
+    "receipt": "e12e62dcef0a9dfd275309e65f88480d6f156e14eadd0b030cda6fe094f5f2bf",
+    "method": "A separate AI reader received the existing question pack and two IDs, without this discussion or previous answers. The reader consulted the earlier courts’ PDFs. The return and receipt were preserved outside the publication before comparison. The two questions were deliberately selected. This exercise cannot measure human agreement, independence or accuracy.",
+    "readings": [
+      {
+        "id": "oak-4",
+        "question": "Does a clause requiring insurance presumptively confine recovery to the policy?",
+        "first": "applied",
+        "follow_up": "aside",
+        "later_account": "aside",
+        "fresh": {
+          "finding": "applied",
+          "exposure": "prior",
+          "limits": "Recalled that a later appeal divided on joint insurance. Reported no knowledge of its treatment of the precise presumption and no consultation of the later reasons.",
+          "reason": "Read [83] as the starting point used at [84–89, 92]. Joint cover strengthened the inference. The fully argued answer defeated the contractual claim in the alternative. The reader did not treat the extension to every other arrangement as decided."
+        },
+        "assessment": "The exact question is about what the requirement to insure presumptively does. The court states that proposition and reasons from a stronger example. I retain aside for the extension to an obligation to insure without those features. The fresh reading exposes why a simple label loses information. The presumption lends support in the joint case, and applied is defensible if that is what is being coded.",
+        "steps": [
+          [
+            "oak-4",
+            "1,64–67",
+            "choice",
+            "Longmore LJ gives the court’s reasons with Gloster and Underhill LJJ. An abnormal occurrence disposes of breach. The contrast with causation is decisive. After full argument they choose to answer the insurance question on an assumed breach."
+          ],
+          [
+            "oak-4",
+            "81–83",
+            "proposition",
+            "Joint interests, termination on total loss and distribution of the proceeds already support this construction. The court then discusses the warning about negligence and puts forward a wider starting point, stronger where there is joint insurance."
+          ],
+          [
+            "oak-4",
+            "84–85",
+            "objection",
+            "The same group and a safe-port obligation independent of negligence are added to the case for exclusion. The inference in [85] runs straight on. A judge can use a presumption even when the other evidence alone would suffice. But the provision considered on its own at [85] is the whole of clause 12, including joint insurance."
+          ],
+          [
+            "oak-4",
+            "86–89",
+            "answer",
+            "The contrary drafting inference comes from the express exclusion in the alternative, owner-insured clause 13. The different commercial roles and drafting history answer it. Paragraph 89 identifies the resulting scheme for the vessel."
+          ],
+          [
+            "oak-4",
+            "92–95",
+            "order",
+            "Assuming breach, no corresponding insured liability to pass down the charter chain. The bailment route was not pursued. The court leaves the further time-bar point and allows the appeal, setting aside the order below."
+          ],
+          [
+            "2017-35",
+            "53,57,88–89,92–93,106",
+            "disagreement",
+            "Lord Clarke and Lord Sumption agree there was no breach. They would not read the insurance provisions as removing the underlying damages liability. The division concerns the conditional answer."
+          ],
+          [
+            "2017-35",
+            "108,114,126–128",
+            "agreement",
+            "Lord Toulson agrees with Lord Clarke about breach and limitation. His agreement with the Court of Appeal’s reasoning and conclusion on issue two expressly concerns the effect of the charter’s joint insurance provisions. Lord Mance agrees and adds reasons. His rule at [114] assumes agreed protection for both. Lord Hodge agrees with both judgments."
+          ],
+          [
+            "2017-35",
+            "134–136,139–144",
+            "application",
+            "At [135] Lord Toulson actually quotes the Court of Appeal at [88] on the alternative clause. At [139] the fund may be exclusive or coexist with an action. At [141–142] he endorses the answer on clauses 12 and 29. The restriction on the vessel’s use retains work to do. The joint fund also avoids disputes."
+          ],
+          [
+            "2017-35",
+            "145–146",
+            "limit",
+            "The conclusion is conditional on breach. Other possible methods of recovery further down the chain and the case of insolvency of the insurer remain open. Lord Toulson agrees with Lord Mance’s additional reasons."
+          ],
+          [
+            "2024-2",
+            "38–42,57,75",
+            "later",
+            "Lord Hamblen for the court distinguishes the joint scheme. He addresses the argument from [128], calls the general statement at [83] obiter and rejects a default even with joint names. The necessary effect of the whole bargain matters. In this voyage charter with no joint names, he finds no agreed exclusive fund."
+          ]
+        ],
+        "distinctions": [
+          [
+            "If the promise to insure were all we knew, would it presumptively displace inter-party recovery?",
+            "aside",
+            "The general extension would cover a case the court never had. The express decision to reach insurance does not define every statement on the way as another ground."
+          ],
+          [
+            "Did the starting point contribute to the reasoning on the joint facts?",
+            "contested",
+            "The transition from [83] through [85] supports yes. Paragraphs [81] and [86–89] show how the court reasons from the particular bargain. Logical redundancy alone cannot resolve use."
+          ],
+          [
+            "Did clause 12 allocate this insured loss on the assumed breach?",
+            "applied",
+            "The court explicitly chooses to decide it, answers the clause 13 objection, then traces the consequence for this claim."
+          ]
+        ]
+      },
+      {
+        "id": "ash-12",
+        "question": "Who can claim for a third party’s loss in Scots law?",
+        "first": "unseen",
+        "follow_up": "applied",
+        "later_account": "aside",
+        "fresh": {
+          "finding": "applied",
+          "exposure": "none known",
+          "limits": "No prior knowledge of the later treatment reported. The opinion was read from the court PDF. The separate printed citation was not checked.",
+          "reason": "The architects disputed losses borne by others. The judge used the suggested rule at [43] and twice at [44], including for supervision, even though the finding of the defenders’ own loss had already answered the objection."
+        },
+        "assessment": "Count a concrete alternative for this study. The court says what happens on each disputed head if the loss belonged elsewhere, down to who must account. A test restricted to the facts as found would exclude all three applications. Forthwell both calls the earlier answer obiter and rejects the proposed general rule. That is a separate question from how the earlier judge used the rule.",
+        "steps": [
+          [
+            "ash-12",
+            "1–2,32–34",
+            "choice",
+            "The fee claim and counterclaim are different. The defective heating is the loss, incurred on completion by the then owners. The later transfer of the Fiat showroom and Carden’s payment for repairs are collateral. No gap arises on that finding."
+          ],
+          [
+            "ash-12",
+            "39–42",
+            "proposition",
+            "Lord Drummond Young rejects substantial damages for breach alone. He proposes recovery of measurable third-party loss by the innocent contracting party on the third party’s behalf, with a duty to account. He posits a rule of law independent of intention and excepts the case of a direct remedy."
+          ],
+          [
+            "ash-12",
+            "43",
+            "application",
+            "For the Fiat unit the judge states what follows if the loss were Carden’s. The defenders could still recover, on its behalf. Reimbursement and the transfer price do not defeat that hypothetical route."
+          ],
+          [
+            "ash-12",
+            "44",
+            "application",
+            "For units 2–4 he deals with missing proof of payment or recharge and expressly reapplies [42], with accounting to those who incurred the expense. He then invokes [42] again for necessary supervision by another group company’s employee."
+          ],
+          [
+            "ash-12",
+            "45–46",
+            "order",
+            "The separate mains-supply objection turns on reasonableness. The announced decree covers £29,375.57 in fees and a £54,706 counterclaim, £19,234 for unit 1 plus £35,472 for units 2–4. Interest remains for discussion. There is no separate award to a group company or extra award for supervision."
+          ],
+          [
+            "2026-33",
+            "1–3,32,35–37",
+            "later",
+            "The Supreme Court refuses withdrawal after settlement. Lord Doherty for the court calls the conditional discussion obiter and points out the error in treating Lord Clyde’s analysis as the majority view in Panatown."
+          ],
+          [
+            "2026-33",
+            "39–44",
+            "answer",
+            "The proposed exception is too wide and indefinite. It could extend to third parties outside the parties’ contemplation. The appeal is dismissed. A label does not convey the rejection of the rule."
+          ],
+          [
+            "2026-33",
+            "45–47",
+            "limit",
+            "The court recognises the established Albazero exception. The distinct broader ground was outside the parties’ case and expressly left undecided. Refusal of the suggested rule does not resolve that debate."
+          ]
+        ],
+        "distinctions": [
+          [
+            "Who sustained the loss on the judge’s findings?",
+            "applied",
+            "The defenders, on completion. The later payer is not necessarily the person who suffered that loss."
+          ],
+          [
+            "If another company suffered the loss, could the defenders still sue?",
+            "applied",
+            "A conditional application on three actual objections. A stricter test requiring an indispensable ground would return aside."
+          ],
+          [
+            "Was a gap found to exist, or a separate recovery ordered for a third party?",
+            "no",
+            "The operative premise was the defenders’ own loss. The duty to account belongs to the alternative."
+          ]
+        ]
+      }
+    ]
+  },
+  "fields": "See checks/README.md. Earlier findings are the 15 December position. Each later account is separate. Physical sheets start at one. Indexed renderings are extracts. Only the private replay checks the submitted labels.",
+  "comparisons": {
+    "passages": {
+      "ash-1": {
+        "1": [
+          {
+            "tokens": 50,
+            "sha256": "90a29f346a08720fd426b29d397accf283b5b62dffb984cf8de6e6f947dd3a33"
+          },
+          {
+            "tokens": 50,
+            "sha256": "90a29f346a08720fd426b29d397accf283b5b62dffb984cf8de6e6f947dd3a33"
+          }
+        ],
+        "2": [
+          {
+            "tokens": 67,
+            "sha256": "ae68fe7e62107dc741dde68bdfe2b59153865b2ae8dc199834312d00049a6dfd"
+          },
+          {
+            "tokens": 67,
+            "sha256": "ae68fe7e62107dc741dde68bdfe2b59153865b2ae8dc199834312d00049a6dfd"
+          }
+        ],
+        "3": [
+          {
+            "tokens": 434,
+            "sha256": "1214e1924204a0f520f28d6bf8ed6cd17415a3ff543d9401fb9fe5579f9994bb"
+          },
+          {
+            "tokens": 434,
+            "sha256": "1214e1924204a0f520f28d6bf8ed6cd17415a3ff543d9401fb9fe5579f9994bb"
+          }
+        ],
+        "4": [
+          {
+            "tokens": 235,
+            "sha256": "db4aa6828e788cec64c94de5233e5c798c289f360bd4e92bd32ed198c3273a00"
+          },
+          {
+            "tokens": 297,
+            "sha256": "9f3fd2bbeb7ebe960fe0e38de1ab698bc3f2344a58e007bcd2c6b61391051e6b"
+          }
+        ],
+        "5": [
+          {
+            "tokens": 91,
+            "sha256": "82b73d84c879fe658924ab25bbf7562f06baa973a86eb025d5dc069947853631"
+          },
+          {
+            "tokens": 91,
+            "sha256": "82b73d84c879fe658924ab25bbf7562f06baa973a86eb025d5dc069947853631"
+          }
+        ],
+        "6": [
+          {
+            "tokens": 259,
+            "sha256": "259626cee8e059fc96d89afb942d257e8e4ba7a5604b1ed3ef5c8b01aa36bdd4"
+          },
+          {
+            "tokens": 259,
+            "sha256": "259626cee8e059fc96d89afb942d257e8e4ba7a5604b1ed3ef5c8b01aa36bdd4"
+          }
+        ],
+        "7": [
+          {
+            "tokens": 254,
+            "sha256": "ebdd60cfb98f39e638cb2a860b1e3737bcafa8536d6f264cfb68492cc654ab8d"
+          },
+          {
+            "tokens": 254,
+            "sha256": "ebdd60cfb98f39e638cb2a860b1e3737bcafa8536d6f264cfb68492cc654ab8d"
+          }
+        ],
+        "8": [
+          {
+            "tokens": 98,
+            "sha256": "bf2aec774fdd7db3ed1649e7994065cd10f6529e83501469c109c6571250191f"
+          },
+          {
+            "tokens": 98,
+            "sha256": "bf2aec774fdd7db3ed1649e7994065cd10f6529e83501469c109c6571250191f"
+          }
+        ],
+        "9": [
+          {
+            "tokens": 705,
+            "sha256": "61c97e3684af4b0cb13018c6edfee1a208e2de2c62838e3c184700598ebe24b7"
+          },
+          {
+            "tokens": 351,
+            "sha256": "b6bc83359a0189a1c5347c2a8a46965e230b6e7916ee928d8a5c1d70bb4980ac"
+          }
+        ],
+        "10": [
+          {
+            "tokens": 236,
+            "sha256": "fe03dab729d0d436993e6dcb50d36ad5783ab1dd5e673def9bec4c641365f773"
+          },
+          {
+            "tokens": 126,
+            "sha256": "4318b94ecc04c461d50cb378f23e864c35fdb99350fb6ca212564cca4339cca7"
+          }
+        ],
+        "11": [
+          {
+            "tokens": 142,
+            "sha256": "29c07e7df1699eba3a9a9181cab89d4f56a593b7f4559525afe44bf69638fd35"
+          },
+          {
+            "tokens": 142,
+            "sha256": "29c07e7df1699eba3a9a9181cab89d4f56a593b7f4559525afe44bf69638fd35"
+          }
+        ],
+        "12": [
+          {
+            "tokens": 305,
+            "sha256": "8119a52eca7983a74bf776bf36bd07e77ccb8465d68f23ccafb4f22a3d4cf20e"
+          },
+          {
+            "tokens": 305,
+            "sha256": "8119a52eca7983a74bf776bf36bd07e77ccb8465d68f23ccafb4f22a3d4cf20e"
+          }
+        ],
+        "13": [
+          {
+            "tokens": 70,
+            "sha256": "7f849ae4eea18c69b913afd8243d615afbcd77d1c84065fd3bcea0c0e2729b7b"
+          },
+          {
+            "tokens": 70,
+            "sha256": "7f849ae4eea18c69b913afd8243d615afbcd77d1c84065fd3bcea0c0e2729b7b"
+          }
+        ],
+        "14": [
+          {
+            "tokens": 95,
+            "sha256": "488d7cb1db75dfc38a54a03a6e005c6aca2fcd3c771a8ae96dce8108d19ef59c"
+          },
+          {
+            "tokens": 95,
+            "sha256": "488d7cb1db75dfc38a54a03a6e005c6aca2fcd3c771a8ae96dce8108d19ef59c"
+          }
+        ],
+        "15": [
+          {
+            "tokens": 214,
+            "sha256": "ca635784297b2d7920f882ea57077b9aaa0e30917550ea887eebe0a710a0c28e"
+          },
+          {
+            "tokens": 214,
+            "sha256": "ca635784297b2d7920f882ea57077b9aaa0e30917550ea887eebe0a710a0c28e"
+          }
+        ],
+        "16": [
+          {
+            "tokens": 414,
+            "sha256": "1eaeb761f1d031a08876db0137dea85c650217bee63c06c15438f0e80d8dbafd"
+          },
+          {
+            "tokens": 414,
+            "sha256": "1eaeb761f1d031a08876db0137dea85c650217bee63c06c15438f0e80d8dbafd"
+          }
+        ]
+      },
+      "elm-4": {
+        "19": {
+          "tokens": 259,
+          "sha256": "c86c815e21ad94acfbcbdfbb332b245e657db69fe34d88fcaa193758d1ee4204",
+          "witnesses": [
+            "dr-renewal"
+          ]
+        },
+        "20": {
+          "tokens": 179,
+          "sha256": "48ad4b9a2c3ac15b430297621f66a34028a6598ef018750d4e8a6e638c1e0c70",
+          "witnesses": [
+            "dr-renewal"
+          ]
+        },
+        "21": {
+          "tokens": 158,
+          "sha256": "05ff4b2a3721f6b066dc95acd1f8bd421549e2e99542eeadc22dd0f4f10343a5",
+          "witnesses": [
+            "dr-renewal"
+          ]
+        },
+        "28": {
+          "tokens": 115,
+          "sha256": "673137b071046a929a183037e6dc27bfe8fee32708334bf672ffb4e0fcc5dbfc",
+          "witnesses": [
+            "dr-point"
+          ]
+        },
+        "29": {
+          "tokens": 335,
+          "sha256": "c5855d320ed35954f7fb9f3a7360dcad67bf535341892eec424db6663cb652ee",
+          "witnesses": [
+            "dr-point"
+          ]
+        },
+        "30": {
+          "tokens": 292,
+          "sha256": "86c7d04855444bbb493895e0c8974db75bce24c02c6adcaf3193b57a9da41ecc",
+          "witnesses": [
+            "dr-point"
+          ]
+        },
+        "31": {
+          "tokens": 34,
+          "sha256": "152602b0144e39a2d14166a314c31af8f14dcbaa9fde6395efabfb7a462d7b10",
+          "witnesses": [
+            "dr-point",
+            "dr-dismissal"
+          ]
+        },
+        "32": {
+          "tokens": 199,
+          "sha256": "8093c66e0b7620367225e5b4239e6514a1217fdc28685b396f504433513d9437",
+          "witnesses": [
+            "dr-dismissal"
+          ]
+        },
+        "33": {
+          "tokens": 199,
+          "sha256": "c8c29b18b9b5f9270db99cc3bfe42205ae0434fe0785a00b5e1e5381e62b25cb",
+          "witnesses": [
+            "dr-dismissal"
+          ]
+        },
+        "34": {
+          "tokens": 181,
+          "sha256": "2463af797517db95d1a34db8d340d7bd771610e30aed8fc973602dd1437f2d27",
+          "witnesses": [
+            "dr-dismissal"
+          ]
+        },
+        "35": {
+          "tokens": 5,
+          "sha256": "62b64f9df03f12bbc7732fcdce549c46767b57caa9a29358211b9afc60123908",
+          "witnesses": [
+            "dr-dismissal"
+          ]
+        }
+      },
+      "oak-15": {
+        "1": {
+          "tokens": 77,
+          "sha256": "e07cd48214d6577879854ac5626214de413d9f942c7b6dfebeb21052e0da7c36",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "2": {
+          "tokens": 112,
+          "sha256": "730991ca6bd5227025dabd6a4db82131de647d750b695c855a13123a452d5709",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "3": {
+          "tokens": 76,
+          "sha256": "ae96bf28df023dbcb599fe0170b65bd64e53bae0478a85c431942d9a5e9502b4",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "4": {
+          "tokens": 163,
+          "sha256": "7441ce5a869d84dc707b281383776e22c9836d515821f0917a3db37eb4a06436",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "5": {
+          "tokens": 111,
+          "sha256": "4f73d6a196757d333660d3f9777fc9775456cf8103fee15f08dade5151a06764",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "6": {
+          "tokens": 60,
+          "sha256": "3809ff9970a857db06e2fbe38335bad08fef4f248adf9a992bb7f9e8a3c799cc",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "7": {
+          "tokens": 103,
+          "sha256": "337727146ef6f0417c5d09c2e38f44bbd12bd88c8d0f75a183f9b21ff91112b9",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "8": {
+          "tokens": 129,
+          "sha256": "ad41ff82c5c6b0985cb75d42d6e5fac0b6f0af9e90ac9af37f746a2266f0ad4f",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "9": {
+          "tokens": 28,
+          "sha256": "d3c1cfa112726a3a9dc834e2f5ece26606847c43d8e712c19e0a6fdf573e91fb",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "10": {
+          "tokens": 126,
+          "sha256": "b1583db02a6c778d1a2ccc8801127149884103dad6483f3ef6d9b7a58056325c",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "11": {
+          "tokens": 54,
+          "sha256": "1d6da95f52b37d96d4134211f04b86468acbe49494df26663474be614794f3de",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "12": {
+          "tokens": 113,
+          "sha256": "0a92ffdd064544194e310d48a8ebc8ddffe5ee4991f620b4decdc7eaa9b1f41a",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "13": {
+          "tokens": 69,
+          "sha256": "01f77774182b976d1717f31047db0d7b6acd3eba5926c7f0e0340321780b754a",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "14": {
+          "tokens": 134,
+          "sha256": "5ad82c7662713d5c3a9aa7728d0487d3c9b285c7e06805d60de5087efda014df",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "15": {
+          "tokens": 59,
+          "sha256": "511b0f5d23abab4975f023aae9ac4635119ba5d0e1e04a39a54e7b9672e5b5b0",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "16": {
+          "tokens": 180,
+          "sha256": "5aea7176efec17ac90954d725457c6bcee30e9247edc9e71c7d4a6334e041dbd",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "17": {
+          "tokens": 98,
+          "sha256": "a46e1764b67630e487a9ce0a4939e46b266226ddb14a37f67a4674cd78ce21e7",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "18": {
+          "tokens": 114,
+          "sha256": "2cf8dce22befc00272822a1f22d72426a2735b84513918090dd443b1d6440154",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "19": {
+          "tokens": 138,
+          "sha256": "19698f57f3fe07a576bb39bcd275d0e31a8e4d3385913417ee34db109f992f48",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "20": {
+          "tokens": 3,
+          "sha256": "f2d6b4014c5e72665595e576096353f0f14438433338a6de10f5f5999408a8ee",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "21": {
+          "tokens": 4,
+          "sha256": "a85291d39d6e6677e5502f76f46a9c0747ea1f67597643bdcd5e5d84b6e02d52",
+          "witnesses": [
+            "index-batch"
+          ]
+        },
+        "order": {
+          "tokens": 30,
+          "sha256": "dfaf2a45204928d75c53d487c827eecdec573e8e9884e75ea370e741b6fcdb5a",
+          "witnesses": [
+            "index-batch"
+          ]
+        }
+      },
+      "ash-16": {
+        "79": {
+          "tokens": 218,
+          "sha256": "765e5fbe5fa00885c8b81d2ce09a4bcda520b4efe13db43caf0e7f7b6b408daf",
+          "witnesses": [
+            "clunis-index"
+          ]
+        },
+        "85": {
+          "tokens": 99,
+          "sha256": "cc038fcbbbc9202e115bb93166f066ebc647c1e9cc8ef5e0299109268e5f40b7",
+          "witnesses": [
+            "clunis-index"
+          ]
+        },
+        "86": {
+          "tokens": 7,
+          "sha256": "f2870ca0c75a05165017d9e75d1795093711171131e26e24f4afd29daecbf57e",
+          "witnesses": [
+            "clunis-index"
+          ]
+        },
+        "98": {
+          "tokens": 30,
+          "sha256": "466a3eef2fc4bd10ec3c9bafcbb331de71c931ba1e4dee32b507bd128144dc82",
+          "witnesses": [
+            "clunis-index",
+            "clunis-order"
+          ]
+        },
+        "106": {
+          "tokens": 21,
+          "sha256": "b2261133e0176fba8cc397cc332c70463a466d7d23a6dfdaee3623f6e411fc2f",
+          "witnesses": [
+            "clunis-index",
+            "clunis-order"
+          ]
+        },
+        "105": {
+          "tokens": 70,
+          "sha256": "1e4470a12985a5f71c7b74df49a4b2c49d865547a2a74d752e667221478c6e76",
+          "witnesses": [
+            "clunis-order"
+          ]
+        },
+        "107": {
+          "tokens": 50,
+          "sha256": "de5ee193e8071f3eeb2b14b196f8fe175d09ae71b9ad4b9e07761ee44f4f478d",
+          "witnesses": [
+            "clunis-order"
+          ]
+        }
+      }
+    },
+    "quotations": [
+      {
+        "later": "2026-2",
+        "sheets": [
+          24,
+          25
+        ],
+        "earlier": "ash-16",
+        "block": 79,
+        "tokens": 153,
+        "sha256": "9def3235efa15b32df243d631f19be3561c035cbade83c0ee6a8c0f4d66a64d6",
+        "changes": [
+          [
+            "delete",
+            153,
+            218,
+            153,
+            153
+          ]
+        ]
+      },
+      {
+        "later": "2026-2",
+        "sheets": [
+          25,
+          25
+        ],
+        "earlier": "ash-16",
+        "block": 85,
+        "tokens": 99,
+        "sha256": "cc038fcbbbc9202e115bb93166f066ebc647c1e9cc8ef5e0299109268e5f40b7",
+        "changes": []
+      },
+      {
+        "later": "clunis-ecthr",
+        "sheets": [
+          7,
+          7
+        ],
+        "earlier": "ash-16",
+        "block": 85,
+        "tokens": 105,
+        "sha256": "52ecb548a60c1f4f598d4cf1a6f2d4395c46b1ff2b532f15ef4074e16d62f9f3",
+        "changes": [
+          [
+            "replace",
+            6,
+            8,
+            6,
+            10
+          ],
+          [
+            "replace",
+            15,
+            16,
+            17,
+            19
+          ],
+          [
+            "insert",
+            18,
+            18,
+            21,
+            22
+          ],
+          [
+            "replace",
+            82,
+            83,
+            86,
+            88
+          ],
+          [
+            "insert",
+            85,
+            85,
+            90,
+            91
+          ],
+          [
+            "replace",
+            96,
+            97,
+            102,
+            103
+          ]
+        ]
+      },
+      {
+        "later": "clunis-ecthr",
+        "sheets": [
+          8,
+          8
+        ],
+        "earlier": "ash-16",
+        "block": 98,
+        "tokens": 30,
+        "sha256": "466a3eef2fc4bd10ec3c9bafcbb331de71c931ba1e4dee32b507bd128144dc82",
+        "changes": []
+      },
+      {
+        "later": "2024-7",
+        "sheets": [
+          22,
+          22
+        ],
+        "earlier": "elm-4",
+        "block": 30,
+        "tokens": 251,
+        "sha256": "f0ab350ed36b29447f712939497b8c0318800913e00fc9141dbcbf0ffdda1a1c",
+        "changes": [
+          [
+            "replace",
+            30,
+            32,
+            30,
+            31
+          ],
+          [
+            "delete",
+            39,
+            40,
+            38,
+            38
+          ],
+          [
+            "replace",
+            42,
+            43,
+            40,
+            41
+          ],
+          [
+            "replace",
+            45,
+            46,
+            43,
+            44
+          ],
+          [
+            "delete",
+            80,
+            81,
+            78,
+            78
+          ],
+          [
+            "replace",
+            90,
+            92,
+            87,
+            88
+          ],
+          [
+            "replace",
+            103,
+            104,
+            99,
+            100
+          ],
+          [
+            "delete",
+            107,
+            108,
+            103,
+            103
+          ],
+          [
+            "insert",
+            109,
+            109,
+            104,
+            105
+          ],
+          [
+            "replace",
+            116,
+            117,
+            112,
+            113
+          ],
+          [
+            "replace",
+            177,
+            181,
+            173,
+            174
+          ],
+          [
+            "replace",
+            182,
+            186,
+            175,
+            176
+          ],
+          [
+            "replace",
+            246,
+            247,
+            236,
+            237
+          ],
+          [
+            "replace",
+            260,
+            292,
+            250,
+            251
+          ]
+        ]
+      },
+      {
+        "later": "2026-38",
+        "sheets": [
+          15,
+          15
+        ],
+        "earlier": "oak-15",
+        "block": 18,
+        "tokens": 114,
+        "sha256": "5e3580ef802fd6d66cf6403d3baee296881e1e8d6eaca17f977633e9695d64de",
+        "changes": [
+          [
+            "replace",
+            7,
+            8,
+            7,
+            8
+          ],
+          [
+            "replace",
+            10,
+            11,
+            10,
+            11
+          ],
+          [
+            "replace",
+            21,
+            22,
+            21,
+            22
+          ],
+          [
+            "replace",
+            30,
+            31,
+            30,
+            31
+          ],
+          [
+            "replace",
+            32,
+            33,
+            32,
+            33
+          ],
+          [
+            "replace",
+            63,
+            64,
+            63,
+            64
+          ]
+        ]
+      }
+    ],
+    "later_passages": [
+      {
+        "question": "ash-4",
+        "left": {
+          "source": "croke-r",
+          "paragraph": 24,
+          "tokens": 244,
+          "sha256": "6f311d2a041b529d3f45a9e4f074c0d11a9ad8f69a5d706817f5dfbd26aa9411"
+        },
+        "right": {
+          "source": "2026-5",
+          "paragraph": 113,
+          "tokens": 244,
+          "sha256": "e9970339aed3e9beab2bf44d836816a9d83e83a5bcd7ced08073d6f7ce6f3f9f"
+        },
+        "changes": [
+          [
+            "replace",
+            191,
+            192,
+            191,
+            192
+          ]
+        ]
+      },
+      {
+        "question": "ash-4",
+        "left": {
+          "source": "croke-r",
+          "paragraph": 24,
+          "tokens": 302,
+          "sha256": "060256c638ed6cdef37143c3b4fbefcc29ddd24a4162f0a031b57c92f968e129"
+        },
+        "right": {
+          "source": "2026-5",
+          "paragraph": 203,
+          "tokens": 302,
+          "sha256": "060256c638ed6cdef37143c3b4fbefcc29ddd24a4162f0a031b57c92f968e129"
+        },
+        "changes": []
+      },
+      {
+        "question": "ash-4",
+        "left": {
+          "source": "croke-r",
+          "paragraph": 24,
+          "tokens": 34,
+          "sha256": "e19d2baef47d156f888278411c2b6ede716225c67b8471070a814df1b7ec5553"
+        },
+        "right": {
+          "source": "2026-5",
+          "paragraph": 31,
+          "tokens": 34,
+          "sha256": "e19d2baef47d156f888278411c2b6ede716225c67b8471070a814df1b7ec5553"
+        },
+        "changes": []
+      },
+      {
+        "question": "ash-4",
+        "left": {
+          "source": "croke-r",
+          "paragraph": 24,
+          "tokens": 34,
+          "sha256": "e19d2baef47d156f888278411c2b6ede716225c67b8471070a814df1b7ec5553"
+        },
+        "right": {
+          "source": "croke-totham",
+          "paragraph": 44,
+          "tokens": 33,
+          "sha256": "f7f56edf1fe59471ad0805e93196606ef18c3fd793c01f49125f48753c1b0951"
+        },
+        "changes": [
+          [
+            "delete",
+            10,
+            11,
+            10,
+            10
+          ]
+        ]
+      },
+      {
+        "question": "ash-4",
+        "left": {
+          "source": "croke-r",
+          "paragraph": 24,
+          "tokens": 35,
+          "sha256": "57959f408af99d36963a103cf96a2f11f9c1c86c3a0594e836fb051ffaa61e0a"
+        },
+        "right": {
+          "source": "croke-totham",
+          "paragraph": 44,
+          "tokens": 35,
+          "sha256": "57959f408af99d36963a103cf96a2f11f9c1c86c3a0594e836fb051ffaa61e0a"
+        },
+        "changes": []
+      },
+      {
+        "question": "elm-16",
+        "left": {
+          "source": "rice-ut",
+          "paragraph": 43,
+          "tokens": 82,
+          "sha256": "5bd4cebebb49f738fcca252e30166e33cdae5881fd6df14bcc1dd913528136ee"
+        },
+        "right": {
+          "source": "rice-ca",
+          "paragraph": 18,
+          "tokens": 81,
+          "sha256": "1f3d4a6e46693fbec37d2307e6f839435b307d4aa79131646510488d9dfdf534"
+        },
+        "changes": [
+          [
+            "replace",
+            46,
+            48,
+            46,
+            47
+          ]
+        ]
+      },
+      {
+        "question": "elm-16",
+        "left": {
+          "source": "rice-ca",
+          "paragraph": 18,
+          "tokens": 23,
+          "sha256": "76423ae8c4b453ec78630e2a5f1f6f308007337c246393ea282ec7020183ebf9"
+        },
+        "right": {
+          "source": "2025-34",
+          "paragraph": 31,
+          "tokens": 23,
+          "sha256": "76423ae8c4b453ec78630e2a5f1f6f308007337c246393ea282ec7020183ebf9"
+        },
+        "changes": []
+      },
+      {
+        "question": "elm-16",
+        "left": {
+          "source": "rice-ut",
+          "paragraph": 44,
+          "tokens": 105,
+          "sha256": "cbb0ac01edfe5cba27720dd47780948da44d1027a9b5ea2db60504a30bb841dd"
+        },
+        "right": {
+          "source": "rice-ca",
+          "paragraph": 20,
+          "tokens": 199,
+          "sha256": "8d1cf38bc4d381563f43cc22473a7d79b6e17bdf8a907a1fce04def6795e0baf"
+        },
+        "changes": [
+          [
+            "replace",
+            37,
+            38,
+            37,
+            62
+          ],
+          [
+            "replace",
+            52,
+            55,
+            76,
+            102
+          ],
+          [
+            "replace",
+            60,
+            61,
+            107,
+            131
+          ],
+          [
+            "replace",
+            63,
+            64,
+            133,
+            158
+          ]
+        ]
+      },
+      {
+        "question": "elm-16",
+        "left": {
+          "source": "rice-ut",
+          "paragraph": 44,
+          "tokens": 83,
+          "sha256": "cfe73d1c63bb1a0a4ed4271041736a2de9db89967adcefb7556f5f63957c3110"
+        },
+        "right": {
+          "source": "rice-ca",
+          "paragraph": 20,
+          "tokens": 82,
+          "sha256": "911d50b85c4224a84e58e2eccf59b42ead4d91458a508857c93a7fb554aecd90"
+        },
+        "changes": [
+          [
+            "replace",
+            57,
+            59,
+            57,
+            58
+          ]
+        ]
+      },
+      {
+        "question": "elm-16",
+        "left": {
+          "source": "rice-ca",
+          "paragraph": 20,
+          "tokens": 19,
+          "sha256": "637b41a22729357424f40d3243be6b79ec70d34332d34c2999c39f2307b32a66"
+        },
+        "right": {
+          "source": "2025-34",
+          "paragraph": 32,
+          "tokens": 19,
+          "sha256": "637b41a22729357424f40d3243be6b79ec70d34332d34c2999c39f2307b32a66"
+        },
+        "changes": []
+      },
+      {
+        "question": "oak-14",
+        "left": {
+          "source": "burnden",
+          "paragraph": 511,
+          "tokens": 69,
+          "sha256": "e66ac232897dab090939d23437c4d6e2ecf7ba097651d18000ea9d6801dead4f"
+        },
+        "right": {
+          "source": "pri-ca",
+          "paragraph": 106,
+          "tokens": 73,
+          "sha256": "eb8351f5486ef3de783afa2e8d1db5d940d70e722d5b4fded16a84dfecfe5f74"
+        },
+        "changes": [
+          [
+            "replace",
+            7,
+            9,
+            7,
+            8
+          ],
+          [
+            "replace",
+            13,
+            14,
+            12,
+            19
+          ],
+          [
+            "delete",
+            56,
+            57,
+            61,
+            61
+          ]
+        ]
+      },
+      {
+        "question": "oak-14",
+        "left": {
+          "source": "pri-hk-alt",
+          "paragraph": 48,
+          "tokens": 153,
+          "sha256": "4aec0cf19571c43d8bf8076c2f87a82b99910e7a300f4f85ac3b04744e7f7423"
+        },
+        "right": {
+          "source": "pri-ca",
+          "paragraph": 106,
+          "tokens": 153,
+          "sha256": "d2c60cc4d9288d2cd0246cb756475b9c07f572905e95cadf98a409fc39aa4953"
+        },
+        "changes": [
+          [
+            "replace",
+            35,
+            36,
+            35,
+            36
+          ],
+          [
+            "replace",
+            39,
+            40,
+            39,
+            40
+          ]
+        ]
+      },
+      {
+        "question": "oak-14",
+        "left": {
+          "source": "pri-ca",
+          "paragraph": 106,
+          "tokens": 29,
+          "sha256": "dfa9ceaaad16421e8cf27116b2c2281c28ad4f0af58f76f3d8f86565ac711bd3"
+        },
+        "right": {
+          "source": "2026-6",
+          "paragraph": 142,
+          "tokens": 29,
+          "sha256": "76f45f20514a59dd114f5fb4d54bcdc4dfff89087cd8b5619a49699f4e240221"
+        },
+        "changes": [
+          [
+            "replace",
+            17,
+            18,
+            17,
+            18
+          ],
+          [
+            "replace",
+            26,
+            27,
+            26,
+            27
+          ]
+        ]
+      },
+      {
+        "question": "oak-14",
+        "left": {
+          "source": "pri-ca",
+          "paragraph": 106,
+          "tokens": 24,
+          "sha256": "e33b2e41c5f76202f2c053ff353f3349535f5401f7a86abb0ad129cc406e3983"
+        },
+        "right": {
+          "source": "2026-6",
+          "paragraph": 151,
+          "tokens": 24,
+          "sha256": "e33b2e41c5f76202f2c053ff353f3349535f5401f7a86abb0ad129cc406e3983"
+        },
+        "changes": []
+      },
+      {
+        "question": "oak-14",
+        "left": {
+          "source": "pri-ca",
+          "paragraph": 106,
+          "tokens": 23,
+          "sha256": "a7165e19e53b07cbd99637a31d3d73b136023b299c7c353c524adc2674d826ad"
+        },
+        "right": {
+          "source": "2026-6",
+          "paragraph": 151,
+          "tokens": 23,
+          "sha256": "a7165e19e53b07cbd99637a31d3d73b136023b299c7c353c524adc2674d826ad"
+        },
+        "changes": []
+      }
+    ]
+  },
+  "sources": {
+    "2017-35": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2015_0036_judgment_32586c32d5.pdf",
+      "observed": "2026-12-20T09:16:59+00:00",
+      "http": 200,
+      "bytes": 553436,
+      "sha256": "153e6944a7d30de7a214a0b804bf76836442b120023ca21d8ae7fe53de1fce84",
+      "pages": 61,
+      "same_bytes_as_15_december": true,
+      "starts": {
+        "53": 22,
+        "57": 24,
+        "88": 36,
+        "89": 36,
+        "92": 37,
+        "93": 37,
+        "106": 47,
+        "108": 47,
+        "114": 48,
+        "126": 53,
+        "127": 54,
+        "128": 54,
+        "129": 54,
+        "134": 57,
+        "135": 57,
+        "136": 58,
+        "139": 58,
+        "140": 59,
+        "141": 59,
+        "142": 59,
+        "143": 60,
+        "144": 60,
+        "145": 60,
+        "146": 61
+      }
+    },
+    "2024-2": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2022_0009_judgment_d71917e30c.pdf",
+      "observed": "2026-12-20T09:16:59+00:00",
+      "http": 200,
+      "bytes": 327216,
+      "sha256": "fc385d13258ff29d716e8c5ba95418a16480f7135b5a9b523f84e61e0e39fade",
+      "pages": 37,
+      "same_bytes_as_15_december": true,
+      "starts": {
+        "37": 12,
+        "38": 12,
+        "39": 12,
+        "40": 12,
+        "41": 13,
+        "42": 13,
+        "57": 19,
+        "75": 25
+      }
+    },
+    "2024-31": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2023_0092_judgment_a1c5bfb7ea.pdf",
+      "observed": "2026-12-20T09:16:58+00:00",
+      "http": 200,
+      "bytes": 276260,
+      "sha256": "02fd2f0af081d0a57b6257c78b4ae3beff9a804d6222b8bc10ded2a02552e669",
+      "pages": 22,
+      "starts": {
+        "55": 18,
+        "56": 18,
+        "57": 19,
+        "58": 19,
+        "66": 22
+      }
+    },
+    "2024-33": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2023_0059_judgment_869376f90e.pdf",
+      "observed": "2026-12-20T09:17:04+00:00",
+      "http": 200,
+      "bytes": 395227,
+      "sha256": "478e2cd8a75be35d67654653befb8deb47f570aad370ec2239737095c8cfd387",
+      "pages": 31,
+      "starts": {
+        "55": 21,
+        "56": 21,
+        "57": 22,
+        "58": 22,
+        "70": 25,
+        "88": 30
+      }
+    },
+    "2024-39": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2022_0037_judgment_b2ea23ba65.pdf",
+      "observed": "2026-12-20T09:17:02+00:00",
+      "http": 200,
+      "bytes": 330766,
+      "sha256": "a7e2c0b6d2b877fc3a1300504f34df6de3caab627ca97f902a19242e76912133",
+      "pages": 29,
+      "same_bytes_as_15_december": true,
+      "starts": {
+        "69": 18,
+        "70": 19,
+        "71": 19,
+        "72": 19,
+        "73": 19,
+        "111": 29,
+        "112": 29
+      }
+    },
+    "2024-7": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2022_0144_0145_judgment_22ed5a4c4e.pdf",
+      "observed": "2026-12-20T09:17:01+00:00",
+      "http": 200,
+      "bytes": 298103,
+      "sha256": "d6a113f67f5afba71d07730d85c9adae4558f7e4ce11bbe814ae19b888154864",
+      "pages": 35,
+      "same_bytes_as_15_december": true,
+      "starts": {
+        "45": 21,
+        "46": 22,
+        "48": 22,
+        "81": 33,
+        "82": 34,
+        "83": 34
+      }
+    },
+    "2025-34": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2024_0065_judgment_3adb73afbc.pdf",
+      "observed": "2026-12-20T09:17:03+00:00",
+      "http": 200,
+      "bytes": 428459,
+      "sha256": "fccae5eae164c00248d9c23dc65144711b87216823c6954e1063a1c067945f55",
+      "pages": 51,
+      "starts": {
+        "30": 14,
+        "31": 14,
+        "32": 15,
+        "33": 15,
+        "81": 28,
+        "82": 28,
+        "83": 28,
+        "154": 46
+      }
+    },
+    "2025-39": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2024_0106_judgment_updated_7ceea2730b.pdf",
+      "observed": "2026-12-20T09:17:05+00:00",
+      "http": 200,
+      "bytes": 444135,
+      "sha256": "eee724c5ce143fd6f6b89812db9bcb9f9e19a55950955470e1e169af40edf2e9",
+      "pages": 39,
+      "starts": {
+        "39": 14,
+        "40": 14,
+        "41": 15,
+        "42": 15,
+        "61": 21,
+        "63": 21,
+        "125": 39
+      }
+    },
+    "2026-2": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2024_0043_judgment_6b574c28a3.pdf",
+      "observed": "2026-12-20T09:17:00+00:00",
+      "http": 200,
+      "bytes": 504885,
+      "sha256": "afa14b71f25e7104d3ee7517b069e0893de4586862ee24bd68cc45ba6afcdf48",
+      "pages": 57,
+      "same_bytes_as_15_december": true,
+      "starts": {
+        "70": 24,
+        "163": 55,
+        "164": 55,
+        "165": 55,
+        "170": 57,
+        "172": 57
+      }
+    },
+    "2026-33": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2025_0081_judgment_81fecab561.pdf",
+      "observed": "2026-12-20T09:16:59+00:00",
+      "http": 200,
+      "bytes": 301707,
+      "sha256": "c049185da687792c4da1f183c592d0018d41b7c4d77e57310f715c7949c1044a",
+      "pages": 18,
+      "same_bytes_as_15_december": true,
+      "starts": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "32": 12,
+        "33": 13,
+        "34": 13,
+        "35": 14,
+        "36": 15,
+        "37": 15,
+        "38": 15,
+        "39": 16,
+        "40": 16,
+        "41": 16,
+        "42": 16,
+        "43": 17,
+        "44": 17,
+        "45": 17,
+        "46": 17,
+        "47": 17
+      }
+    },
+    "2026-38": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2025_0164_judgment_d5c1ba506a.pdf",
+      "observed": "2026-12-20T09:17:00+00:00",
+      "http": 200,
+      "bytes": 906053,
+      "sha256": "5279975a7dbccce38f83794ec595a077765888c1a8e5ff1c4f47bb76b10e9eb8",
+      "pages": 27,
+      "same_bytes_as_15_december": true,
+      "starts": {
+        "4": 3,
+        "47": 14,
+        "48": 15,
+        "49": 15,
+        "50": 15,
+        "74": 23,
+        "77": 24,
+        "79": 25,
+        "80": 25,
+        "81": 25,
+        "82": 26,
+        "83": 26,
+        "84": 26
+      }
+    },
+    "2026-5": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2023_0111_judgment_bcc0527041.pdf",
+      "observed": "2026-12-20T09:17:05+00:00",
+      "http": 200,
+      "bytes": 456232,
+      "sha256": "d9bb2a2582e8ce5ee16d752bfec2332c314fdc2ff0ab2b1e7d20c64b5601c75a",
+      "pages": 57,
+      "starts": {
+        "27": 10,
+        "28": 10,
+        "29": 10,
+        "30": 11,
+        "31": 11,
+        "32": 11,
+        "33": 11,
+        "34": 12,
+        "48": 15,
+        "64": 20,
+        "112": 31,
+        "113": 31,
+        "114": 32,
+        "136": 37,
+        "150": 41,
+        "152": 42,
+        "203": 56,
+        "204": 57,
+        "205": 57
+      }
+    },
+    "2026-6": {
+      "kind": "court",
+      "url": "https://supremecourt.uk/uploads/uksc_2024_0047_judgment_5ab10b6bdc.pdf",
+      "observed": "2026-12-20T09:17:05+00:00",
+      "http": 200,
+      "bytes": 508625,
+      "sha256": "29348dfca44892cea42d5f9d3d53f369069472fd95304fe3d9d1f1a04c098884",
+      "pages": 71,
+      "starts": {
+        "80": 25,
+        "98": 30,
+        "142": 41,
+        "143": 41,
+        "151": 43,
+        "152": 44,
+        "153": 44,
+        "154": 44,
+        "155": 45,
+        "157": 45,
+        "158": 45,
+        "218": 63,
+        "225": 66
+      }
+    },
+    "aerindex-1981": {
+      "kind": "index",
+      "url": "https://archive.org/download/all-england-law-reports-reprint_1981_index/all-england-law-reports-reprint_1981_index.pdf",
+      "observed": "2026-12-20T09:19:29+00:00",
+      "http": 200,
+      "bytes": 8790369,
+      "sha256": "ed042b00e29b7fc7c96616d821fe956188385498ad9253f703a4d095b71984fa",
+      "pages": 132,
+      "catalogue": "https://archive.org/metadata/all-england-law-reports-reprint_1981_index",
+      "catalogue_sha1": "50258d02be3af1cad0bc0a8daa91bd9da77ecae6",
+      "printed_to_sheet": {
+        "5": 11,
+        "67": 73
+      }
+    },
+    "aerindex-1997": {
+      "kind": "index",
+      "url": "https://archive.org/download/all-england-law-reports-reprint_1997_index/all-england-law-reports-reprint_1997_index.pdf",
+      "observed": "2026-12-20T09:19:07+00:00",
+      "http": 200,
+      "bytes": 7001581,
+      "sha256": "fd4b2d41334871fac348a5ee161f39fa8962de4ca65ab022ef38a5ff4bfe1b5e",
+      "pages": 98,
+      "catalogue": "https://archive.org/metadata/all-england-law-reports-reprint_1997_index",
+      "catalogue_sha1": "ad62ba8ecd6f4203f4bcdb8785d29daaeaa2c6e8",
+      "printed_to_sheet": {
+        "13": 19,
+        "72": 78
+      }
+    },
+    "aerindex-1998": {
+      "kind": "index",
+      "url": "https://archive.org/download/all-england-law-reports-reprint_1998_index/all-england-law-reports-reprint_1998_index.pdf",
+      "observed": "2026-12-20T09:19:06+00:00",
+      "http": 200,
+      "bytes": 7137129,
+      "sha256": "13df452f73a073f09795955bc4b557b373ee673b7ce612d80022730a61b7f99e",
+      "pages": 98,
+      "catalogue": "https://archive.org/metadata/all-england-law-reports-reprint_1998_index",
+      "catalogue_sha1": "0b0bf57a9e174a47bbace62e53b28ff29cec0039",
+      "printed_to_sheet": {
+        "5": 11,
+        "75": 81
+      }
+    },
+    "aerindex-2001": {
+      "kind": "index",
+      "url": "https://archive.org/download/all-england-law-reports-reprint_2001_index/all-england-law-reports-reprint_2001_index.pdf",
+      "observed": "2026-12-20T09:39:29+00:00",
+      "http": 200,
+      "bytes": 7590761,
+      "sha256": "e4ffa854c8db72eb738678cb0ce74937ca872435989a059ea00d2255319f67f1",
+      "pages": 116,
+      "catalogue": "https://archive.org/metadata/all-england-law-reports-reprint_2001_index",
+      "catalogue_sha1": "014b735d531ce0df05eadb060b1fd7ac4b2f17e0",
+      "printed_to_sheet": {
+        "5": 11,
+        "73": 79
+      }
+    },
+    "aerindex-2003": {
+      "kind": "index",
+      "url": "https://archive.org/download/all-england-law-reports-reprint_2003_index/all-england-law-reports-reprint_2003_index.pdf",
+      "observed": "2026-12-20T09:39:29+00:00",
+      "http": 200,
+      "bytes": 7228599,
+      "sha256": "154cb8f7930241f471837a0b74b8041c7e4b8754a565153111446715673fd513",
+      "pages": 116,
+      "catalogue": "https://archive.org/metadata/all-england-law-reports-reprint_2003_index",
+      "catalogue_sha1": "29ddfe76da5dc99502448d6fa81ba9c2a1b76b7e",
+      "printed_to_sheet": {
+        "3": 9,
+        "55": 61
+      }
+    },
+    "ash-12": {
+      "kind": "court",
+      "url": "https://www.scotcourts.gov.uk/media/p2tmwfzk/ca128_00-mclaren-murdoch-and-hamilton-limited-vthe-abercromby-motor-group-ltd.pdf",
+      "observed": "2026-12-20T09:17:01+00:00",
+      "http": 200,
+      "bytes": 307747,
+      "sha256": "e0771f8bc6ee37c3e057c54b6baba3b30afb4f59e0e815a9670ab6b67a10bd73",
+      "pages": 18,
+      "same_bytes_as_15_december": true,
+      "starts": {
+        "1": 1,
+        "2": 1,
+        "32": 12,
+        "33": 13,
+        "34": 13,
+        "35": 13,
+        "36": 14,
+        "37": 15,
+        "38": 15,
+        "39": 16,
+        "40": 16,
+        "41": 16,
+        "42": 17,
+        "43": 18,
+        "44": 18,
+        "45": 18,
+        "46": 18
+      }
+    },
+    "ash-16": {
+      "kind": "transcription",
+      "url": "https://lawcarenigeria.com/clunis-v-camden-islington-health-authority-1997-ewca-civ-2918-5th-december-1997/",
+      "observed": "2026-12-20T09:17:02+00:00",
+      "http": 200,
+      "bytes": 121022,
+      "sha256": "c940786d481c0502613f3f47b56c5875119289648a75ba7c5a605d9cf8710767",
+      "same_bytes_as_15_december": false
+    },
+    "b-batch": {
+      "kind": "failed",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2001/1051.html",
+      "observed": "2026-12-20T09:16:58+00:00",
+      "http": 403,
+      "bytes": 158,
+      "sha256": "180f384f59c06dd3e41bdf462162c6537e57dde43aa4f19d32190d028cf648f7"
+    },
+    "b-clunis": {
+      "kind": "failed",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1997/2918.html",
+      "observed": "2026-12-20T09:16:58+00:00",
+      "http": 403,
+      "bytes": 158,
+      "sha256": "180f384f59c06dd3e41bdf462162c6537e57dde43aa4f19d32190d028cf648f7"
+    },
+    "b-dr": {
+      "kind": "failed",
+      "url": "https://www.bailii.org/ew/cases/EWHC/Admin/2002/1810.html",
+      "observed": "2026-12-20T09:16:58+00:00",
+      "http": 403,
+      "bytes": 158,
+      "sha256": "180f384f59c06dd3e41bdf462162c6537e57dde43aa4f19d32190d028cf648f7"
+    },
+    "b-noga-appeal": {
+      "kind": "failed",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2002/1142.html",
+      "observed": "2026-12-20T09:50:18+00:00",
+      "http": 403,
+      "bytes": 158,
+      "sha256": "180f384f59c06dd3e41bdf462162c6537e57dde43aa4f19d32190d028cf648f7"
+    },
+    "bell": {
+      "kind": "court",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2020/230/data.pdf",
+      "observed": "2026-12-20T09:44:21+00:00",
+      "http": 200,
+      "bytes": 272042,
+      "sha256": "6c0cc1e614d16a8a4be59c185b13339ef4bc83fe74722594c144f951c3452366",
+      "pages": 16,
+      "starts": {
+        "23": 9
+      }
+    },
+    "burnden": {
+      "kind": "court",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2019/1566/data.pdf",
+      "observed": "2026-12-20T09:44:21+00:00",
+      "http": 200,
+      "bytes": 1176987,
+      "sha256": "eeac88e5ad590c158ab2bc00b8451cd75c938b3d206db7eb7484a2d2d90add43",
+      "pages": 111,
+      "starts": {
+        "511": 110,
+        "512": 110
+      }
+    },
+    "bvc-index": {
+      "kind": "locator",
+      "url": "https://groups.google.com/g/misc.legal.moderated/c/tRhUzfumkQw",
+      "observed": "2026-12-20T09:30:05+00:00",
+      "http": 200,
+      "bytes": 1044657,
+      "sha256": "1be0297db03d159ab19c524434779db3b27c5203d6738505d8e9f0d22fcf382b"
+    },
+    "c-oll": {
+      "kind": "preview",
+      "url": "https://www.i-law.com/ilaw/doc/view.htm?id=11344",
+      "observed": "2026-12-20T09:16:59+00:00",
+      "http": 200,
+      "bytes": 61834,
+      "sha256": "781f3f140fc2d9df43d50dee32fc34d988ce5bec2ee8c363d67fc603f882e778"
+    },
+    "c-rice": {
+      "kind": "guidance",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/vat-time-of-supply/vattos3800",
+      "observed": "2026-12-20T09:16:58+00:00",
+      "http": 200,
+      "bytes": 61611,
+      "sha256": "507ff5f3b64c3938f2c45495c84b4547fa18592bdc18f1976457cc9c070a10b5"
+    },
+    "clunis-ecthr": {
+      "kind": "court",
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/pdf?filename=CLUNIS+v.+THE+UNITED+KINGDOM.pdf&id=001-6027&library=ECHR&logEvent=False",
+      "observed": "2026-12-20T09:24:08+00:00",
+      "http": 200,
+      "bytes": 161675,
+      "sha256": "7d89ee9e673005397d862b07a5c06e84e505007a0b37d8cc0a2e16a0fd20bb03",
+      "pages": 23
+    },
+    "clunis-index": {
+      "kind": "indexed",
+      "publisher_copy": "b-clunis",
+      "retrieval": "Exa",
+      "date": "2026-12-20",
+      "detail": "Lines 79, 91, 93, 117 and 127, including the qualification and its actual application.",
+      "bytes": 16080,
+      "sha256": "25135b1521896e365c59d687311f3eeeba0069eeebaeef73ea1412f0d2acfc35"
+    },
+    "clunis-order": {
+      "kind": "indexed",
+      "publisher_copy": "b-clunis",
+      "retrieval": "Exa",
+      "date": "2026-12-20",
+      "detail": "Lines 17 and 31–35. The last line records the order.",
+      "bytes": 7016,
+      "sha256": "2af1617435291a96ac88ed56211d637953fe5c624ccf1053667fc1e68798e0b6"
+    },
+    "dr-dismissal": {
+      "kind": "indexed",
+      "publisher_copy": "b-dr",
+      "retrieval": "Exa",
+      "date": "2026-12-20",
+      "detail": "Lines 1–9. Stop at dismissal, before directions and the exchange on costs.",
+      "bytes": 4000,
+      "sha256": "42268bb308b844e9a0697ecce4ebb90a0d69c760002e8e3aa73ed5eb712d2404"
+    },
+    "dr-mental": {
+      "kind": "locator",
+      "url": "https://www.mentalhealthlaw.co.uk/R_(DR)_v_Mersey_Care_NHS_Trust_(2002)_EWHC_1810_(Admin)",
+      "observed": "2026-12-20T09:26:31+00:00",
+      "http": 200,
+      "bytes": 50581,
+      "sha256": "e0a816142ea4099f4e0644669fed8d8c204eae2a765b05ed3259a920fa418354"
+    },
+    "dr-point": {
+      "kind": "indexed",
+      "publisher_copy": "b-dr",
+      "retrieval": "Exa",
+      "date": "2026-12-20",
+      "detail": "Lines 13, 15, 17, 19. Includes the complete response to counsel in paragraph 29.",
+      "bytes": 4741,
+      "sha256": "219391d0b508c4c0a9bbc136987ab802ee11babd8c3bd6ef00858bebe1f0c046"
+    },
+    "dr-renewal": {
+      "kind": "indexed",
+      "publisher_copy": "b-dr",
+      "retrieval": "Exa",
+      "date": "2026-12-20",
+      "detail": "Lines 5–17. Includes the statutory quotation following the numbered introduction.",
+      "bytes": 5878,
+      "sha256": "ee97d91c58afd89b51ec00801f645abb5e55134e0264b94f8af58f994a8869c8"
+    },
+    "elm-4": {
+      "kind": "transcription",
+      "url": "https://casenode.ai/case/uk.ewhc.admin.2002.1810/r-on-the-application-of-d-r-v-mersey-care-nhs-trust-2002-ewhc-1810-admin",
+      "observed": "2026-12-20T09:17:02+00:00",
+      "http": 200,
+      "bytes": 149073,
+      "sha256": "235883875cfd563cffdfcb8c414b4206c55e80a6c8172916e2fea946a558c001",
+      "same_bytes_as_15_december": false
+    },
+    "ilaw-moo": {
+      "kind": "preview",
+      "url": "https://www.i-law.com/ilaw/doc/view.htm?id=152310",
+      "observed": "2026-12-20T09:20:20+00:00",
+      "http": 200,
+      "bytes": 62688,
+      "sha256": "c7de55ccb3570103c8f3c9262fa431e6e54327abf2d6c52ca84f385db665e01a"
+    },
+    "index-batch": {
+      "kind": "indexed",
+      "publisher_copy": "b-batch",
+      "retrieval": "web",
+      "date": "2026-12-20",
+      "detail": "From the heading of the Civil Division database through the separate order. Numbering 1–21.",
+      "bytes": 11735,
+      "sha256": "bbcdeaee3852eb410369e5da0881aa0a87be35c338d4ed3f64df38eff0008377"
+    },
+    "index-mooyer": {
+      "kind": "indexed",
+      "publisher_copy": "mooyer",
+      "retrieval": "web",
+      "date": "2026-12-20",
+      "detail": "From the heading of the Administrative Court database through the last sentence refusing review. Numbering 1–16, gap after the comma in paragraph 4.",
+      "bytes": 21124,
+      "sha256": "a269780544807164683de13cc0bfc7d10c5af33f0d860d5fbe9b1d603cbe20d4"
+    },
+    "index-mooyer-exa": {
+      "kind": "indexed",
+      "publisher_copy": "mooyer",
+      "retrieval": "Exa",
+      "date": "2026-12-20",
+      "detail": "From the neutral citation through refusal. The list in paragraph 4 is present. Paragraphs 9 and 10 are shorter.",
+      "bytes": 18217,
+      "sha256": "f07e64e60465214b1205c5ba37a2e82ea3c49dba2e65669648d1e2b5be8b426b"
+    },
+    "j15-1": {
+      "kind": "locator",
+      "url": "https://discovery.nationalarchives.gov.uk/API/records/v1/details/C4693202",
+      "observed": "2026-12-20T09:32:17+00:00",
+      "http": 200,
+      "bytes": 1878,
+      "sha256": "e0b494cf986297eae5dd27709461fce45399f35c03e6d469ada95209a85647a9"
+    },
+    "j15-1928": {
+      "kind": "locator",
+      "url": "https://discovery.nationalarchives.gov.uk/API/search/v1/records?sps.searchQuery=*&sps.recordSeries=J%2015&sps.dateFrom=1928-01-01&sps.dateTo=1928-12-31&sps.resultsPageSize=100",
+      "observed": "2026-12-20T09:31:29+00:00",
+      "http": 200,
+      "bytes": 28593,
+      "sha256": "e118533202f26102fbcd60cbaad47562f80e3a82b6da463a88a05ca832e2873a"
+    },
+    "j15-2": {
+      "kind": "locator",
+      "url": "https://discovery.nationalarchives.gov.uk/API/records/v1/details/C4693203",
+      "observed": "2026-12-20T09:32:18+00:00",
+      "http": 200,
+      "bytes": 1878,
+      "sha256": "0ac354f00f168ebddad3036b224767f5737a79aa32140d8cd6fafba9a255f802"
+    },
+    "j157cw": {
+      "kind": "locator",
+      "url": "https://discovery.nationalarchives.gov.uk/API/search/v1/records?sps.searchQuery=Wiseman&sps.recordSeries=J%20157",
+      "observed": "2026-12-20T09:31:29+00:00",
+      "http": 200,
+      "bytes": 238,
+      "sha256": "6e645ce820b257ba86f7d57b1a8aeb1d5611d729646def40e8f13a53ffddf109"
+    },
+    "j157m": {
+      "kind": "locator",
+      "url": "https://discovery.nationalarchives.gov.uk/API/search/v1/records?sps.searchQuery=Croke&sps.recordSeries=J%20157",
+      "observed": "2026-12-20T09:31:29+00:00",
+      "http": 200,
+      "bytes": 238,
+      "sha256": "6e645ce820b257ba86f7d57b1a8aeb1d5611d729646def40e8f13a53ffddf109"
+    },
+    "j4-1928": {
+      "kind": "locator",
+      "url": "https://discovery.nationalarchives.gov.uk/API/search/v1/records?sps.searchQuery=*&sps.recordSeries=J%204&sps.dateFrom=1928-01-01&sps.dateTo=1928-12-31&sps.resultsPageSize=100",
+      "observed": "2026-12-20T09:54:51+00:00",
+      "http": 200,
+      "bytes": 93502,
+      "sha256": "eec4b19b5bbe873b01488cdd8e9bec523192da5d5926f5bc2f31f251fae694d6"
+    },
+    "j4-73": {
+      "kind": "locator",
+      "url": "https://discovery.nationalarchives.gov.uk/API/records/v1/details/C229558",
+      "observed": "2026-12-20T09:55:24+00:00",
+      "http": 200,
+      "bytes": 1821,
+      "sha256": "20eb4e74498f336e36b843d7783431501cb697e899f9870282bcf70a9bd6f265"
+    },
+    "j4-74": {
+      "kind": "locator",
+      "url": "https://discovery.nationalarchives.gov.uk/API/records/v1/details/C229559",
+      "observed": "2026-12-20T09:55:24+00:00",
+      "http": 200,
+      "bytes": 1786,
+      "sha256": "b512858c2c61c90f45874058c482be57caab66e0e93ec67c542361902369742f"
+    },
+    "j4-index": {
+      "kind": "locator",
+      "url": "https://discovery.nationalarchives.gov.uk/API/records/v1/details/C4693183",
+      "observed": "2026-12-20T09:55:18+00:00",
+      "http": 200,
+      "bytes": 1813,
+      "sha256": "f370cb6dcd0e9861102bac4bb97f9626fc2fbb9e2937ea0c898ca17950744859"
+    },
+    "j4-prev": {
+      "kind": "locator",
+      "url": "https://discovery.nationalarchives.gov.uk/API/records/v1/details/C4693182",
+      "observed": "2026-12-20T09:55:24+00:00",
+      "http": 200,
+      "bytes": 1813,
+      "sha256": "b56572798aaa1b76aaa6622a2748d2c0e3dd29e5f7245d1e0f4537b72c7b71b6"
+    },
+    "j56-1928": {
+      "kind": "locator",
+      "url": "https://discovery.nationalarchives.gov.uk/API/search/v1/records?sps.searchQuery=*&sps.recordSeries=J%2056&sps.dateFrom=1928-01-01&sps.dateTo=1928-12-31&sps.resultsPageSize=100",
+      "observed": "2026-12-20T09:54:51+00:00",
+      "http": 200,
+      "bytes": 1463,
+      "sha256": "243216a58159a3545040b14bce5d85c94a3f5a2bb18afcec4f002c59556a46b9"
+    },
+    "mooyer": {
+      "kind": "failed",
+      "url": "https://www.bailii.org/ew/cases/EWHC/Admin/2001/247.html",
+      "observed": "2026-12-20T09:16:58+00:00",
+      "http": 403,
+      "bytes": 158,
+      "sha256": "180f384f59c06dd3e41bdf462162c6537e57dde43aa4f19d32190d028cf648f7"
+    },
+    "noga-appeal": {
+      "kind": "indexed",
+      "publisher_copy": "b-noga-appeal",
+      "retrieval": "web",
+      "date": "2026-12-20",
+      "detail": "Judgment of 31 July 2002, paragraphs 1–4. The rendering of the quotation at 3 jumps from paragraph 1 to paragraph 11.",
+      "bytes": 25463,
+      "sha256": "cc88270bf86bfb63bbf2d55f35588bdb602835bb7a87ebe02a98ad7f58da5618"
+    },
+    "nz28": {
+      "kind": "commentary",
+      "url": "https://library.victoria.ac.nz/databases/nzlawjournal/pubs/1928/1928-23-343.pdf",
+      "observed": "2026-12-20T09:48:39+00:00",
+      "http": 200,
+      "bytes": 3078171,
+      "sha256": "99f0f3c9de289a9f7f277ae11db1b069c89c9be2b8746f24b34635b0f4397a70",
+      "pages": 18,
+      "detail": "New Zealand Law Journal, 5 February 1929, p 350, left column. Checked the page image labelled Bankruptcy, sheet 8. The URL and the volume refer to 1928."
+    },
+    "oak-15": {
+      "kind": "transcription",
+      "url": "https://casenode.ai/case/uk.ewca.civ.2001.1051/william-batchelor-v-peter-robert-marlow-2001-ewca-civ-1051",
+      "observed": "2026-12-20T09:17:02+00:00",
+      "http": 200,
+      "bytes": 113914,
+      "sha256": "9d19a24e683c1665037e8046aef8657acda4f3c8c2ea68dc7df645570a922f3b",
+      "same_bytes_as_15_december": false
+    },
+    "oak-4": {
+      "kind": "court",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/16/data.pdf",
+      "observed": "2026-12-20T09:16:59+00:00",
+      "http": 200,
+      "bytes": 890714,
+      "sha256": "246d5cf2682a6c58a010edcb73a00edde1aaa5bd0b338abaca82c2a243cf583c",
+      "pages": 48,
+      "same_bytes_as_15_december": true,
+      "starts": {
+        "1": 2,
+        "64": 36,
+        "65": 36,
+        "66": 36,
+        "67": 37,
+        "81": 45,
+        "82": 45,
+        "83": 46,
+        "84": 46,
+        "85": 46,
+        "86": 46,
+        "87": 47,
+        "88": 47,
+        "89": 47,
+        "90": 47,
+        "91": 48,
+        "92": 48,
+        "93": 48,
+        "94": 48,
+        "95": 48
+      }
+    },
+    "p-garage": {
+      "kind": "locator",
+      "url": "https://oldsquare.co.uk/re-priory-garage-walthamstow-limited/",
+      "observed": "2026-12-20T09:23:02+00:00",
+      "http": 200,
+      "bytes": 65434,
+      "sha256": "ff00820535b690fc7a768214593515efed3bf0eae67a5e6160de26f2e20ca3d4"
+    },
+    "pri-ins": {
+      "kind": "guidance",
+      "url": "https://www.gov.uk/guidance/technical-guidance-for-official-receivers/31-antecedent-recoveries",
+      "observed": "2026-12-20T09:43:49+00:00",
+      "http": 200,
+      "bytes": 137684,
+      "sha256": "1f4d06d9b6216dbab55e0332c8d255c0eb1e4360239cb96d46edc5cb6f98897c"
+    },
+    "tna-app": {
+      "kind": "locator",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/civil-courts-appeal-cases-after-1875/",
+      "observed": "2026-12-20T09:30:04+00:00",
+      "http": 200,
+      "bytes": 72602,
+      "sha256": "2b137fe4b3231c2f8035d7ff9303fe4efe7e8419ebb087d246e5ea96b1cbe175"
+    },
+    "tna-batch": {
+      "kind": "failed",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2001/1051/data.xml",
+      "observed": "2026-12-20T09:20:20+00:00",
+      "http": 404,
+      "bytes": 13593,
+      "sha256": "3ea15564c0c9c5df13a5dfa2008c65524fb1252cec0d3225da7532b73ecb1615"
+    },
+    "tna-ch": {
+      "kind": "locator",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/civil-court-cases-chancery-division-since-1875/",
+      "observed": "2026-12-20T09:30:04+00:00",
+      "http": 200,
+      "bytes": 80179,
+      "sha256": "adaccb2e0b35f8c30f2e4c4adc4aa59893efad975903813e930aefc01ad91cc6"
+    },
+    "tna-clunis": {
+      "kind": "failed",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/1997/2918/data.xml",
+      "observed": "2026-12-20T09:20:20+00:00",
+      "http": 404,
+      "bytes": 13593,
+      "sha256": "3ea15564c0c9c5df13a5dfa2008c65524fb1252cec0d3225da7532b73ecb1615"
+    },
+    "tna-dr": {
+      "kind": "failed",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2002/1810/data.xml",
+      "observed": "2026-12-20T09:20:20+00:00",
+      "http": 404,
+      "bytes": 13593,
+      "sha256": "3ea15564c0c9c5df13a5dfa2008c65524fb1252cec0d3225da7532b73ecb1615"
+    },
+    "tna-moo": {
+      "kind": "failed",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2001/247/data.xml",
+      "observed": "2026-12-20T09:20:20+00:00",
+      "http": 404,
+      "bytes": 13593,
+      "sha256": "3ea15564c0c9c5df13a5dfa2008c65524fb1252cec0d3225da7532b73ecb1615"
+    },
+    "tna-noga-04": {
+      "kind": "court",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2004/2601/data.pdf",
+      "observed": "2026-12-20T09:48:36+00:00",
+      "http": 200,
+      "bytes": 590587,
+      "sha256": "98b46be95324aee901ebe7de3bdb77deb3c77f604656ff328a72dcc8233e4823",
+      "pages": 27,
+      "starts": {
+        "27": 6,
+        "28": 6,
+        "29": 7,
+        "30": 7,
+        "39": 9
+      }
+    },
+    "v-clunis": {
+      "kind": "preview",
+      "url": "https://vlex.co.uk/vid/clunis-v-camden-and-792913585",
+      "observed": "2026-12-20T09:20:20+00:00",
+      "http": 200,
+      "bytes": 188559,
+      "sha256": "f42a75f85c70b320a988b935e2e4f6a40476eeca3f532d153e9d59eae35e9adf"
+    },
+    "v-cr": {
+      "kind": "preview",
+      "url": "https://vlex.co.uk/vid/james-patrick-croke-minor-793395173",
+      "observed": "2026-12-20T09:23:02+00:00",
+      "http": 200,
+      "bytes": 178334,
+      "sha256": "f4a73d1b62ae3ead11ef1f2aceec11d8e6a9cf1f96e82f85e1963a8e302caa58"
+    },
+    "v-dr": {
+      "kind": "preview",
+      "url": "https://vlex.co.uk/vid/r-dr-v-mersey-802520841",
+      "observed": "2026-12-20T09:20:20+00:00",
+      "http": 200,
+      "bytes": 167739,
+      "sha256": "c93bf720284587da2401408febde04ec6686a8c2345a3a6016f0df5c4674dde8"
+    },
+    "v-noga": {
+      "kind": "preview",
+      "url": "https://vlex.co.uk/vid/compagnie-noga-d-importation-806527425",
+      "observed": "2026-12-20T09:16:58+00:00",
+      "http": 200,
+      "bytes": 175332,
+      "sha256": "2da490bdabf7d6f037cab4d4a29a2fdf13ac2b54e267c73e8a279091b84dfaae"
+    },
+    "za-batch": {
+      "kind": "preview",
+      "url": "https://reports.zalari.co.zw/cases/2001-ewca-civ-1051-batchelor-v-marlow-and-another--en-23909",
+      "observed": "2026-12-20T09:18:16+00:00",
+      "http": 200,
+      "bytes": 107972,
+      "sha256": "4fbc14ca07b8b44d1358bbb8627254947fe41f14fec02efb2decb107658e38c0"
+    },
+    "za-cl": {
+      "kind": "preview",
+      "url": "https://reports.zalari.co.zw/cases/1998-3-all-er-180-clunis-v-camden-and-islington-health-authority--en-22759",
+      "observed": "2026-12-20T09:19:26+00:00",
+      "http": 200,
+      "bytes": 107741,
+      "sha256": "112f8522d2ddcdb9d5cbd0b1cf1d9fc47bd22c0197aad9a0f9b4bc0700ff7d09"
+    },
+    "za-cr": {
+      "kind": "preview",
+      "url": "https://reports.zalari.co.zw/cases/1981-3-all-er-852-croke-a-minor-and-another-v-wiseman-and-others--en-17604",
+      "observed": "2026-12-20T09:19:26+00:00",
+      "http": 200,
+      "bytes": 126823,
+      "sha256": "209f9cbf5954f4e2aa776b38691f9aa20346b602c9622563eab781a25e479282"
+    },
+    "za-ol": {
+      "kind": "preview",
+      "url": "https://reports.zalari.co.zw/cases/1997-3-all-er-897-oll-ltd-v-secretary-of-state-for-transport--en-22529",
+      "observed": "2026-12-20T09:19:26+00:00",
+      "http": 200,
+      "bytes": 98209,
+      "sha256": "38f23367646ed79ac65ae509adb4a8d8595230bc520ec977ac2622534d818383"
+    },
+    "croke-r": {
+      "kind": "court",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/qb/2017/1245/data.pdf",
+      "observed": "2026-12-20T12:04:13+00:00",
+      "http": 200,
+      "bytes": 905785,
+      "sha256": "ec132566e7687e5e70dd1e3514df29bc057b38f705c64e34e58214ae338bdb36",
+      "pages": 41,
+      "starts": {
+        "24": 9,
+        "25": 10,
+        "26": 10,
+        "30": 12
+      }
+    },
+    "croke-totham": {
+      "kind": "court",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/qb/2015/97/data.pdf",
+      "observed": "2026-12-20T12:04:11+00:00",
+      "http": 200,
+      "bytes": 353714,
+      "sha256": "bcc9f784632ff7337b82f4d4281443e010d6447258a84a6ee55c98c99bc57851",
+      "pages": 21,
+      "starts": {
+        "44": 10,
+        "45": 10
+      }
+    },
+    "rice-ca": {
+      "kind": "court",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/300/data.pdf",
+      "observed": "2026-12-20T12:04:11+00:00",
+      "http": 200,
+      "bytes": 565552,
+      "sha256": "2bd62e5f7e792ab62924e4d29504f33e7ea80047f50f87a5152dc8d2b0bf44f5",
+      "pages": 30,
+      "starts": {
+        "16": 7,
+        "17": 7,
+        "18": 7,
+        "19": 7,
+        "20": 8,
+        "21": 8
+      }
+    },
+    "rice-ut": {
+      "kind": "court",
+      "url": "https://assets.publishing.service.gov.uk/media/64071a658fa8f527fc6d9d6c/HMRC_v_Prudential_UT-2021-000175.pdf",
+      "observed": "2026-12-20T12:04:11+00:00",
+      "http": 200,
+      "bytes": 421569,
+      "sha256": "eb519d27d5bdb235fdc3708fd1f957e8f9728c5cedd55578828c66992d319425",
+      "pages": 28,
+      "starts": {
+        "39": 9,
+        "40": 9,
+        "41": 10,
+        "42": 10,
+        "43": 10,
+        "44": 10,
+        "45": 11,
+        "46": 11,
+        "47": 11
+      }
+    },
+    "rice-nz-clean": {
+      "kind": "draft",
+      "url": "https://www.taxpolicy.ird.govt.nz/-/media/project/ir/tp/publications/2013/2013-ip-gst-treatment-immigration/2013-ip-gst-treatment-immigration-is-pdf.pdf",
+      "observed": "2026-12-20T12:14:53+00:00",
+      "http": 200,
+      "bytes": 440859,
+      "sha256": "52af1dc3033d40b3ac2022edb142c3f9112f44f9af4524b5d50e4d61c80289cc",
+      "pages": 27,
+      "starts": {
+        "98": 15
+      }
+    },
+    "pri-ca": {
+      "kind": "court",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/158/data.pdf",
+      "observed": "2026-12-20T12:04:14+00:00",
+      "http": 200,
+      "bytes": 612880,
+      "sha256": "a8692cdd42f7a1b88f947de2ab8e06c5a9295a371b192f6e7678d65b9f8bf9f9",
+      "pages": 42,
+      "starts": {
+        "104": 27,
+        "105": 27,
+        "106": 28,
+        "107": 29
+      }
+    },
+    "noga-hc": {
+      "kind": "court",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2023/3220/data.pdf",
+      "observed": "2026-12-20T12:04:15+00:00",
+      "http": 200,
+      "bytes": 868388,
+      "sha256": "7b66306a419a58d025047591af41a328426c54f57533a05a0ee7ef3ae0b6a184",
+      "pages": 38,
+      "starts": {
+        "87": 22,
+        "88": 22,
+        "89": 23,
+        "90": 23,
+        "91": 23
+      }
+    },
+    "noga-ca": {
+      "kind": "court",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/719/data.pdf",
+      "observed": "2026-12-20T12:04:15+00:00",
+      "http": 200,
+      "bytes": 698485,
+      "sha256": "62f064b55c26a06d0032cbbcc7169558b1b50a0852a5eadb079f473873ccebd9",
+      "pages": 31,
+      "starts": {
+        "1": 3,
+        "60": 19
+      }
+    },
+    "rice-legacy": {
+      "kind": "legislation",
+      "url": "https://www.legislation.gov.uk/uksi/1985/886/pdfs/uksi_19850886_en.pdf",
+      "observed": "2026-12-20T12:07:44+00:00",
+      "http": 200,
+      "bytes": 10390637,
+      "sha256": "b31a4a6b5ea41dda3ddb380da0a282ed2d64c122aa4e0e4289831f59b28a985e",
+      "pages": 44
+    },
+    "rice-1983": {
+      "kind": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1983/55/pdfs/ukpga_19830055_en.pdf",
+      "observed": "2026-12-20T12:07:44+00:00",
+      "http": 200,
+      "bytes": 2061214,
+      "sha256": "5ca7927dd2e09631775263b7d54c890ed1bf5cf9bdc180554a19215e6f79c967",
+      "pages": 90
+    },
+    "rice-ind": {
+      "kind": "commentary",
+      "url": "https://www.independent.co.uk/arts-entertainment/law-report-case-summaries-1370823.html",
+      "observed": "2026-12-20T12:02:41+00:00",
+      "http": 200,
+      "bytes": 258353,
+      "sha256": "c09c50a1598d97c0e30f69252c9e4aaf25ec86bdb54a969cfb758ee9337866ec"
+    },
+    "pri-hk-alt": {
+      "kind": "transcription",
+      "url": "https://babelcite.com/case/142570",
+      "observed": "2026-12-20T12:14:54+00:00",
+      "http": 200,
+      "bytes": 284006,
+      "sha256": "7b1259fb06b94f204eb953e35c07d074c448d921c36cc7fb10b968f2764e3ccd"
+    }
+  },
+  "statutes": {
+    "question": "oak-14",
+    "receipts": {
+      "ukpga/1980/58/section/8/1993-03-24": {
+        "bytes": 10486,
+        "file": "ukpga-1980-58-section-8-1993-03-24.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:36:47+00:00",
+        "sha256": "c1ab23f01d72385589d2de6ea5acd648d32ecf97f847ae17e5fe65e823395711",
+        "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/8/1993-03-24/data.xml",
+        "start": "1991-12-01",
+        "end": "1996-09-04",
+        "compared_at": "1993-03-24"
+      },
+      "ukpga/1980/58/section/8/1999-07-15": {
+        "bytes": 10486,
+        "file": "ukpga-1980-58-section-8-1999-07-15.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:24:35+00:00",
+        "sha256": "04add04dcd7fad31cf942df469e685201a830e4cd3bc33ce9cfadc09ce4ec54d",
+        "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/8/1999-07-15/data.xml",
+        "start": "1997-06-16",
+        "end": "2002-04-01",
+        "compared_at": "1999-07-15"
+      },
+      "ukpga/1980/58/section/8/2000-05-23": {
+        "bytes": 10486,
+        "file": "ukpga-1980-58-section-8-2000-05-23.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:16:58+00:00",
+        "sha256": "5e444d0bc6d61d9531f32c90c2fe4662b7d4090a70b4df6026933ac162c78049",
+        "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/8/2000-05-23/data.xml",
+        "start": "1997-06-16",
+        "end": "2002-04-01",
+        "compared_at": "2000-05-23"
+      },
+      "ukpga/1980/58/section/9/1993-03-24": {
+        "bytes": 9498,
+        "file": "ukpga-1980-58-section-9-1993-03-24.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:28:58+00:00",
+        "sha256": "6754196afeaa36487da126148391e25a087959438bb4c7b0171ab2de41036317",
+        "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/9/1993-03-24/data.xml",
+        "start": "1991-12-01",
+        "end": "1996-09-04",
+        "compared_at": "1993-03-24"
+      },
+      "ukpga/1980/58/section/9/1999-07-15": {
+        "bytes": 9498,
+        "file": "ukpga-1980-58-section-9-1999-07-15.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:25:14+00:00",
+        "sha256": "4cd100f1c38d08de86d3b3e265b70931f230c127d5f0361a196ae134d8154ef1",
+        "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/9/1999-07-15/data.xml",
+        "start": "1997-06-16",
+        "end": "2002-04-01",
+        "compared_at": "1999-07-15"
+      },
+      "ukpga/1980/58/section/9/2000-05-23": {
+        "bytes": 9498,
+        "file": "ukpga-1980-58-section-9-2000-05-23.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:15:57+00:00",
+        "sha256": "ce5b86f03c8a8a8833762f2eae73831e325900a2dfdb9748545cf6373bca4d5d",
+        "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/9/2000-05-23/data.xml",
+        "start": "1997-06-16",
+        "end": "2002-04-01",
+        "compared_at": "2000-05-23"
+      },
+      "ukpga/1986/45/section/238/1993-03-24": {
+        "bytes": 46748,
+        "file": "ukpga-1986-45-section-238-1993-03-24.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:29:53+00:00",
+        "sha256": "f61855c5e32837b0745d96fd4e0e3371ae91573d987288785228ebb28b1b93c6",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/238/1993-03-24/data.xml",
+        "start": "1993-01-01",
+        "end": "1993-04-01",
+        "compared_at": "1993-03-24"
+      },
+      "ukpga/1986/45/section/238/1999-09-01": {
+        "bytes": 46748,
+        "file": "ukpga-1986-45-section-238-1999-09-01.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:41:06+00:00",
+        "sha256": "a1c96e1f5362938b1cdf94ed21aa473567d33b731d53bec5c06cb1c186bf44a3",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/238/1999-09-01/data.xml",
+        "start": "1999-07-01",
+        "end": "1999-09-27",
+        "compared_at": "1999-07-15"
+      },
+      "ukpga/1986/45/section/238/2000-05-23": {
+        "bytes": 46748,
+        "file": "ukpga-1986-45-section-238-2000-05-23.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:08:11+00:00",
+        "sha256": "ba68b46ec4b81bc43f70fbbbf562d8f88fe9a01cd244f7935626bbff672fc8a3",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/238/2000-05-23/data.xml",
+        "start": "2000-04-14",
+        "end": "2000-07-28",
+        "compared_at": "2000-05-23"
+      },
+      "ukpga/1986/45/section/238/2024-02-23": {
+        "bytes": 80753,
+        "file": "ukpga-1986-45-section-238-2024-02-23.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:14:22+00:00",
+        "sha256": "9de84c4c4a21ca7f1d37851fd6c1de47e4fc6a307de9c1110e3f8b7dbdc2fb88",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/238/2024-02-23/data.xml",
+        "start": "2024-02-23",
+        "end": "2024-03-04",
+        "compared_at": "2024-02-23"
+      },
+      "ukpga/1986/45/section/238/2026-02-25": {
+        "bytes": 81900,
+        "file": "ukpga-1986-45-section-238-2026-02-25.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:19:33+00:00",
+        "sha256": "dd458fcc336681b831d4c7795f1270671061a9bbe55021cd543bcd337357416b",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/238/2026-02-25/data.xml",
+        "start": "2026-02-02",
+        "end": "2026-07-15",
+        "compared_at": "2026-02-25"
+      },
+      "ukpga/1986/45/section/239/1993-03-24": {
+        "bytes": 50006,
+        "file": "ukpga-1986-45-section-239-1993-03-24.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:32:58+00:00",
+        "sha256": "fb7ad4fcc0467626a581f3cea836f4e8cceb367ccd61d9f32947e3310a2fc248",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/239/1993-03-24/data.xml",
+        "start": "1993-01-01",
+        "end": "1993-04-01",
+        "compared_at": "1993-03-24"
+      },
+      "ukpga/1986/45/section/239/1999-07-15": {
+        "bytes": 50006,
+        "file": "ukpga-1986-45-section-239-1999-07-15.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:26:59+00:00",
+        "sha256": "481728887c2b87e95143daba8b729f0fe1b33580acbadbd6d283cc04d4b293d7",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/239/1999-07-15/data.xml",
+        "start": "1999-07-01",
+        "end": "1999-09-27",
+        "compared_at": "1999-07-15"
+      },
+      "ukpga/1986/45/section/239/2000-05-23": {
+        "bytes": 50006,
+        "file": "ukpga-1986-45-section-239-2000-05-23.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:08:23+00:00",
+        "sha256": "1cffe04b7cc8447c4be69512591e55dfce8727f4ead55b4047380eb4ddc7e161",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/239/2000-05-23/data.xml",
+        "start": "2000-04-14",
+        "end": "2000-07-28",
+        "compared_at": "2000-05-23"
+      },
+      "ukpga/1986/45/section/239/2024-02-23": {
+        "bytes": 78292,
+        "file": "ukpga-1986-45-section-239-2024-02-23.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:18:41+00:00",
+        "sha256": "6f7fde38d6d56f221582063dcd60b5d3035264e7fc8dc04f5afdd44b6f8665c4",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/239/2024-02-23/data.xml",
+        "start": "2024-02-23",
+        "end": "2024-03-04",
+        "compared_at": "2024-02-23"
+      },
+      "ukpga/1986/45/section/239/2026-02-25": {
+        "bytes": 79439,
+        "file": "ukpga-1986-45-section-239-2026-02-25.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:13:42+00:00",
+        "sha256": "f7d58b9518c9d586497d4a45aa7231dec81ca66ce488f7e0598888c2dede7355",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/239/2026-02-25/data.xml",
+        "start": "2026-02-02",
+        "end": "2026-07-15",
+        "compared_at": "2026-02-25"
+      },
+      "ukpga/1986/45/section/241/1993-03-24": {
+        "bytes": 40557,
+        "file": "ukpga-1986-45-section-241-1993-03-24.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:36:12+00:00",
+        "sha256": "01ad9ae734b96d0e203db89eebe9dbe16d6aed97202dbeb0fd4773834a53121b",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/241/1993-03-24/data.xml",
+        "start": "1993-01-01",
+        "end": "1993-04-01",
+        "compared_at": "1993-03-24"
+      },
+      "ukpga/1986/45/section/241/1999-07-15": {
+        "bytes": 51662,
+        "file": "ukpga-1986-45-section-241-1999-07-15.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:27:43+00:00",
+        "sha256": "d13037337964cbd2137280713fd8410ff297a637296f84e6a20f4b5536c6a7c7",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/241/1999-07-15/data.xml",
+        "start": "1999-07-01",
+        "end": "1999-09-27",
+        "compared_at": "1999-07-15"
+      },
+      "ukpga/1986/45/section/241/2000-05-23": {
+        "bytes": 51662,
+        "file": "ukpga-1986-45-section-241-2000-05-23.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:18:09+00:00",
+        "sha256": "2a74a92520d5abf44c1ccfa3302a197cf4db2eb8a56b576e210b3c112e5e7fd7",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/241/2000-05-23/data.xml",
+        "start": "2000-04-14",
+        "end": "2000-07-28",
+        "compared_at": "2000-05-23"
+      },
+      "ukpga/1986/45/section/241/2024-02-23": {
+        "bytes": 91254,
+        "file": "ukpga-1986-45-section-241-2024-02-23.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:16:13+00:00",
+        "sha256": "07ac1065621e13a4d834d899bc963e13379715c03e577683af2c7973e3baa33e",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/241/2024-02-23/data.xml",
+        "start": "2024-02-23",
+        "end": "2024-03-04",
+        "compared_at": "2024-02-23"
+      },
+      "ukpga/1986/45/section/241/2026-02-25": {
+        "bytes": 92401,
+        "file": "ukpga-1986-45-section-241-2026-02-25.xml.gz",
+        "http": 200,
+        "observed": "2026-12-20T12:14:20+00:00",
+        "sha256": "26b705329d5310bbeb8871df9bd3feddec9f961f09468e387427742eb13d1c97",
+        "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/241/2026-02-25/data.xml",
+        "start": "2026-02-02",
+        "end": "2026-07-15",
+        "compared_at": "2026-02-25"
+      }
+    },
+    "passages": {
+      "8-1": {
+        "1993-03-24": {
+          "tokens": 27,
+          "sha256": "1d8f3df2977423536e406a57da26f74874466676607b1fac3078cdcb636c79e3"
+        },
+        "1999-07-15": {
+          "tokens": 27,
+          "sha256": "1d8f3df2977423536e406a57da26f74874466676607b1fac3078cdcb636c79e3"
+        },
+        "2000-05-23": {
+          "tokens": 27,
+          "sha256": "1d8f3df2977423536e406a57da26f74874466676607b1fac3078cdcb636c79e3"
+        }
+      },
+      "8-2": {
+        "1993-03-24": {
+          "tokens": 28,
+          "sha256": "897140c9fca426964c040f68c3659efcb2715c8b8bd524c0c32ba1809943b65e"
+        },
+        "1999-07-15": {
+          "tokens": 28,
+          "sha256": "897140c9fca426964c040f68c3659efcb2715c8b8bd524c0c32ba1809943b65e"
+        },
+        "2000-05-23": {
+          "tokens": 28,
+          "sha256": "897140c9fca426964c040f68c3659efcb2715c8b8bd524c0c32ba1809943b65e"
+        }
+      },
+      "9-1": {
+        "1993-03-24": {
+          "tokens": 34,
+          "sha256": "e3995853f2a4802ba8a3b86bc9bd45a7077ee151f7475b55be60d7081a1b3aaf"
+        },
+        "1999-07-15": {
+          "tokens": 34,
+          "sha256": "e3995853f2a4802ba8a3b86bc9bd45a7077ee151f7475b55be60d7081a1b3aaf"
+        },
+        "2000-05-23": {
+          "tokens": 34,
+          "sha256": "e3995853f2a4802ba8a3b86bc9bd45a7077ee151f7475b55be60d7081a1b3aaf"
+        }
+      },
+      "238-2": {
+        "1993-03-24": {
+          "tokens": 42,
+          "sha256": "974b486fc012ec9be5b5e52b93fa6065e0de1ce5ee5919d4ae37b42e6efc27d7"
+        },
+        "1999-07-15": {
+          "tokens": 42,
+          "sha256": "974b486fc012ec9be5b5e52b93fa6065e0de1ce5ee5919d4ae37b42e6efc27d7"
+        },
+        "2000-05-23": {
+          "tokens": 42,
+          "sha256": "974b486fc012ec9be5b5e52b93fa6065e0de1ce5ee5919d4ae37b42e6efc27d7"
+        },
+        "2024-02-23": {
+          "tokens": 42,
+          "sha256": "974b486fc012ec9be5b5e52b93fa6065e0de1ce5ee5919d4ae37b42e6efc27d7"
+        },
+        "2026-02-25": {
+          "tokens": 42,
+          "sha256": "974b486fc012ec9be5b5e52b93fa6065e0de1ce5ee5919d4ae37b42e6efc27d7"
+        }
+      },
+      "238-3": {
+        "1993-03-24": {
+          "tokens": 41,
+          "sha256": "e5a1f69a742cce6e984164e4f0fcd7614f76e019a9ae168efb08c79dbec6c741"
+        },
+        "1999-07-15": {
+          "tokens": 41,
+          "sha256": "e5a1f69a742cce6e984164e4f0fcd7614f76e019a9ae168efb08c79dbec6c741"
+        },
+        "2000-05-23": {
+          "tokens": 41,
+          "sha256": "e5a1f69a742cce6e984164e4f0fcd7614f76e019a9ae168efb08c79dbec6c741"
+        },
+        "2024-02-23": {
+          "tokens": 41,
+          "sha256": "e5a1f69a742cce6e984164e4f0fcd7614f76e019a9ae168efb08c79dbec6c741"
+        },
+        "2026-02-25": {
+          "tokens": 41,
+          "sha256": "e5a1f69a742cce6e984164e4f0fcd7614f76e019a9ae168efb08c79dbec6c741"
+        }
+      },
+      "239-2": {
+        "1993-03-24": {
+          "tokens": 39,
+          "sha256": "5bd44f6dcf3ee698d8beb1e22cef61c7f51c255e2f82c0a6be0818a13325f35a"
+        },
+        "1999-07-15": {
+          "tokens": 39,
+          "sha256": "5bd44f6dcf3ee698d8beb1e22cef61c7f51c255e2f82c0a6be0818a13325f35a"
+        },
+        "2000-05-23": {
+          "tokens": 39,
+          "sha256": "5bd44f6dcf3ee698d8beb1e22cef61c7f51c255e2f82c0a6be0818a13325f35a"
+        },
+        "2024-02-23": {
+          "tokens": 39,
+          "sha256": "5bd44f6dcf3ee698d8beb1e22cef61c7f51c255e2f82c0a6be0818a13325f35a"
+        },
+        "2026-02-25": {
+          "tokens": 39,
+          "sha256": "5bd44f6dcf3ee698d8beb1e22cef61c7f51c255e2f82c0a6be0818a13325f35a"
+        }
+      },
+      "239-3": {
+        "1993-03-24": {
+          "tokens": 40,
+          "sha256": "b4389c1e235af813db114eec079342972dd1a92a37ca9de32a7c1d5f6bddb09f"
+        },
+        "1999-07-15": {
+          "tokens": 40,
+          "sha256": "b4389c1e235af813db114eec079342972dd1a92a37ca9de32a7c1d5f6bddb09f"
+        },
+        "2000-05-23": {
+          "tokens": 40,
+          "sha256": "b4389c1e235af813db114eec079342972dd1a92a37ca9de32a7c1d5f6bddb09f"
+        },
+        "2024-02-23": {
+          "tokens": 40,
+          "sha256": "b4389c1e235af813db114eec079342972dd1a92a37ca9de32a7c1d5f6bddb09f"
+        },
+        "2026-02-25": {
+          "tokens": 40,
+          "sha256": "b4389c1e235af813db114eec079342972dd1a92a37ca9de32a7c1d5f6bddb09f"
+        }
+      },
+      "241-1-a": {
+        "1993-03-24": {
+          "tokens": 28,
+          "sha256": "7f6db90298d3f8b06f4d22e7e1cb7c0a87773afa5a3d42c5562af26a9eac2505"
+        },
+        "1999-07-15": {
+          "tokens": 28,
+          "sha256": "7f6db90298d3f8b06f4d22e7e1cb7c0a87773afa5a3d42c5562af26a9eac2505"
+        },
+        "2000-05-23": {
+          "tokens": 28,
+          "sha256": "7f6db90298d3f8b06f4d22e7e1cb7c0a87773afa5a3d42c5562af26a9eac2505"
+        },
+        "2024-02-23": {
+          "tokens": 28,
+          "sha256": "7f6db90298d3f8b06f4d22e7e1cb7c0a87773afa5a3d42c5562af26a9eac2505"
+        },
+        "2026-02-25": {
+          "tokens": 28,
+          "sha256": "7f6db90298d3f8b06f4d22e7e1cb7c0a87773afa5a3d42c5562af26a9eac2505"
+        }
+      }
+    }
+  },
+  "vat": {
+    "scope": "The 31 named amending instruments after SI 1985/886 in the official title search. No inference about the actual service or payment dates in Rice.",
+    "derivation": {
+      "old": "1985/886 reg 23",
+      "new": "1995/2518 reg 90",
+      "source": "Table of derivations, outside the Regulations"
+    },
+    "amendments": [
+      {
+        "instrument": "1985/1650",
+        "title": "The Value Added Tax (General) Regulations 1985 (Amendment) Regulations 1985",
+        "in_revocations": true,
+        "print_reading": {
+          "sheets": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "targets": "4–7, 11, 42–43, 53, 55, 65–66 and Form 5"
+        }
+      },
+      {
+        "instrument": "1986/71",
+        "title": "The Value Added Tax (General) (Amendment) Regulations 1986",
+        "in_revocations": true,
+        "print_reading": {
+          "sheets": [
+            1
+          ],
+          "targets": "58, 65 and 66"
+        }
+      },
+      {
+        "instrument": "1986/305",
+        "title": "The Value Added Tax (General) (Amendment) (No. 2) Regulations 1986",
+        "in_revocations": true,
+        "print_reading": {
+          "sheets": [
+            1
+          ],
+          "targets": "65"
+        }
+      },
+      {
+        "instrument": "1987/150",
+        "title": "The Value Added Tax (General) (Amendment) Regulations 1987",
+        "in_revocations": true,
+        "regulations": 4
+      },
+      {
+        "instrument": "1987/510",
+        "title": "The Value Added Tax (General) (Amendment) (No. 2) Regulations 1987",
+        "in_revocations": true,
+        "regulations": 2
+      },
+      {
+        "instrument": "1987/1916",
+        "title": "The Value Added Tax (General) (Amendment) (No. 3) Regulations 1987",
+        "in_revocations": true,
+        "regulations": 12
+      },
+      {
+        "instrument": "1988/2083",
+        "title": "The Value Added Tax (General) (Amendment) Regulations 1988",
+        "in_revocations": true,
+        "regulations": 2
+      },
+      {
+        "instrument": "1988/2108",
+        "title": "The Value Added Tax (General) (Amendment) (No. 2) Regulations 1988",
+        "in_revocations": true,
+        "regulations": 8
+      },
+      {
+        "instrument": "1989/1132",
+        "title": "The Value Added Tax (General) (Amendment) Regulations 1989",
+        "in_revocations": true,
+        "regulations": 6
+      },
+      {
+        "instrument": "1989/1302",
+        "title": "The Value Added Tax (General) (Amendment) (No. 2) Regulations 1989",
+        "in_revocations": true,
+        "regulations": 6
+      },
+      {
+        "instrument": "1989/2256",
+        "title": "The Value Added Tax (General) (Amendment) (No. 3) Regulations 1989",
+        "in_revocations": true,
+        "regulations": 5
+      },
+      {
+        "instrument": "1989/2355",
+        "title": "The Value Added Tax (General) (Amendment) (No.4) Regulations 1989",
+        "in_revocations": true,
+        "regulations": 4
+      },
+      {
+        "instrument": "1991/691",
+        "title": "The Value Added Tax (General) (Amendment) Regulations 1991",
+        "in_revocations": true,
+        "regulations": 2
+      },
+      {
+        "instrument": "1991/1332",
+        "title": "The Value Added Tax (General) (Amendment) (No. 2) Regulations 1991",
+        "in_revocations": true,
+        "regulations": 5
+      },
+      {
+        "instrument": "1991/2312",
+        "title": "The Value Added Tax (General) (Amendment) (No. 3) Regulations 1991",
+        "in_revocations": false,
+        "regulations": 3
+      },
+      {
+        "instrument": "1992/645",
+        "title": "The Value Added Tax (General) (Amendment) Regulations 1992",
+        "in_revocations": true,
+        "regulations": 7
+      },
+      {
+        "instrument": "1992/1617",
+        "title": "The Value Added Tax (General) (Amendment) (No.2) Regulations 1992",
+        "in_revocations": false,
+        "regulations": 4
+      },
+      {
+        "instrument": "1992/2868",
+        "title": "The Value Added Tax (General) (Amendment) (No. 3) Regulations 1992",
+        "in_revocations": false,
+        "regulations": 2
+      },
+      {
+        "instrument": "1992/3102",
+        "title": "The Value Added Tax (General) (Amendment) (No. 4) Regulations 1992",
+        "in_revocations": true,
+        "regulations": 49
+      },
+      {
+        "instrument": "1993/119",
+        "title": "The Value Added Tax (General) (Amendment) Regulations 1993",
+        "in_revocations": true,
+        "regulations": 2
+      },
+      {
+        "instrument": "1993/764",
+        "title": "The Value Added Tax (General) (Amendment) (No. 2) Regulations 1993",
+        "in_revocations": true,
+        "regulations": 2
+      },
+      {
+        "instrument": "1993/856",
+        "title": "The Value Added Tax (General) (Amendment) (No.3) Regulations 1993",
+        "in_revocations": true,
+        "regulations": 3
+      },
+      {
+        "instrument": "1993/1224",
+        "title": "The Value Added Tax (General) (Amendment) (No. 4) Regulations 1993",
+        "in_revocations": true,
+        "regulations": 2
+      },
+      {
+        "instrument": "1993/1639",
+        "title": "The Value Added Tax (General) (Amendment) (No. 5) Regulations 1993",
+        "in_revocations": true,
+        "regulations": 8
+      },
+      {
+        "instrument": "1993/1941",
+        "title": "The Value Added Tax (General) (Amendment) (No. 6) Regulations 1993",
+        "in_revocations": true,
+        "regulations": 9
+      },
+      {
+        "instrument": "1993/3027",
+        "title": "The Value Added Tax (General) (Amendment) (No.7) Regulations 1993",
+        "in_revocations": true,
+        "regulations": 8
+      },
+      {
+        "instrument": "1994/3015",
+        "title": "The Value Added Tax (General) (Amendment) Regulations 1994",
+        "in_revocations": true,
+        "regulations": 6
+      },
+      {
+        "instrument": "1995/152",
+        "title": "The Value Added Tax (General) (Amendment) Regulations 1995",
+        "in_revocations": true,
+        "regulations": 6
+      },
+      {
+        "instrument": "1995/913",
+        "title": "The Value Added Tax (General) (Amendment) (No. 2) Regulations 1995",
+        "in_revocations": true,
+        "regulations": 4
+      },
+      {
+        "instrument": "1995/1069",
+        "title": "The Value Added Tax (General) (Amendment) (No. 3) Regulations 1995",
+        "in_revocations": true,
+        "regulations": 4
+      },
+      {
+        "instrument": "1995/1280",
+        "title": "The Value Added Tax (General) (Amendment) (No. 4) Regulations 1995",
+        "in_revocations": true,
+        "regulations": 4
+      }
+    ],
+    "timing": {
+      "substitution": [
+        "1 Subject to paragraph (2) below, where services are supplied for a period for a consideration the whole or part of which is determined or payable periodically or from time to time, they shall be treated as separately and successively supplied at the earlier of the following times— a whenever a payment in respect of the supplies is received; or b whenever the supplier issues a tax invoice relating to the supplies.",
+        "2 Where such separate and successive supplies of services as are described in paragraph (1) above are made under an agreement which provides for successive payments, and the supplier at or about the beginning of any period not exceeding one year, issues a tax invoice containing, in addition to the particulars specified in regulation 13, the following particulars— a the dates on which payments under the agreement are to become due in the period b the amount payable (excluding tax) on each such date; and c the rate of tax in force at the time of issue of the tax invoice and the amount of tax chargeable in accordance with that rate on each of such payments, services shall be treated as separately and successively supplied whenever a payment in respect of them becomes due or is received, whichever is the earlier.",
+        "3 Where, on or before any of the dates that a payment is due as stated on an invoice issued as described in paragraph (2) above, there is a change in the tax chargeable on supplies of the description to which the invoice relates, that invoice shall cease to be treated as a tax invoice in respect of any such supplies for which payments are due after the change."
+      ],
+      "explanatory_note": "(This note is not part of the Regulations) These Regulations, which come into force on 1st August 1989, further amend various provisions of the Value Added Tax (General) Regulations 1985 (“the principal Regulations”). Regulations 3, 4 and 5 delete regulations 19, 20 and 23 respectively of the principal Regulations and substitute new regulations. The main amendments are: the new regulation 19 extends to grants of those tenancies and leases whose supply is treated as a supply of goods, and new regulation 20 extends to supplies of water, gas and electricity the facility at present available under regulation 23(2) for continuous supplies of services, whereby a single invoice may be issued for payments due up to a year in advance. These extensions arise from the forthcoming changes in liability of these supplies and are designed to accommodate existing billing practices; the new regulation 23 introduces no substantive change but has been redrafted in a form consistent with the new regulations 19 and 20. These have, in turn, been drafted to reflect more closely the primary legislation under which they are enacted (section 5(9)(a) of the Value Added Tax Act 1983). The changes introduce, by way of clarification, the concept of successive and separate supplies. Regulation 6 amends regulation 31(2) of the principal Regulations. This amendment is in consequence of the repeal of the Banking Act 1979 (c. 37) and its replacement by the Banking Act 1987 (c. 22) .",
+      "successor_as_made": "PART XI TIME OF SUPPLY AND TIME OF ACQUISITION Continuous supplies of services 90. — (1) Subject to paragraph (2) below, where services are supplied for a period for a consideration the whole or part of which is determined or payable periodically or from time to time, they shall be treated as separately and successively supplied at the earlier of the following times— (a) each time that a payment in respect of the supplies is received by the supplier, or (b) each time that the supplier issues a VAT invoice relating to the supplies. (2) Where separate and successive supplies of services as described in paragraph (1) above are made under an agreement which provides for successive payments, and the supplier at or about the beginning of any period not exceeding one year, issues a VAT invoice containing, in addition to the particulars specified in regulation 14, the following particulars— (a) the dates on which payments under the agreement are to become due in the period, (b) the amount payable (excluding VAT) on each such date, and (c) the rate of VAT in force at the time of issue of the VAT invoice and the amount of VAT chargeable in accordance with that rate on each of such payments, services shall be treated as separately and successively supplied each time that a payment in respect of them becomes due or is received by the supplier, whichever is the earlier. (3) Where, on or before any of the dates that a payment is due as stated on an invoice issued as described in paragraph (2) above, there is a change in the VAT chargeable on supplies of the description to which the invoice relates, that invoice shall cease to be treated as a VAT invoice in respect of any such supplies for which payments are due after the change (and not received before the change)."
+    },
+    "invoice": {
+      "existing": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "revoked_before_start": "1993/764",
+      "new_paragraph": 5,
+      "same_words_after_number": "Where a registered taxable person provides a tax invoice relating in whole or in part to a supply the tax upon which is required to be accounted for and paid by the person supplied, on the supplier’s behalf, the supplier shall state that fact, and the amount of tax so to be accounted for and paid, on the tax invoice."
+    },
+    "receipts": {
+      "1985/1650": {
+        "url": "https://www.legislation.gov.uk/uksi/1985/1650/pdfs/uksi_19851650_en.pdf",
+        "observed": "2026-12-20T13:33:24+00:00",
+        "http": 200,
+        "bytes": 1164288,
+        "sha256": "943391895a9dac740b4771857456e5d051636cf2130550ddbfe4135623eb46d0",
+        "pages": 6,
+        "copy": "vat-1985-1650"
+      },
+      "1986/305": {
+        "url": "https://www.legislation.gov.uk/uksi/1986/305/pdfs/uksi_19860305_en.pdf",
+        "observed": "2026-12-20T13:33:27+00:00",
+        "http": 200,
+        "bytes": 191850,
+        "sha256": "72195700bf41ac6847d76e1ec1420b096fb57d2aa8ad242edd27d50c25206485",
+        "pages": 2,
+        "copy": "vat-1986-305"
+      },
+      "1986/71": {
+        "url": "https://www.legislation.gov.uk/uksi/1986/71/pdfs/uksi_19860071_en.pdf",
+        "observed": "2026-12-20T13:33:25+00:00",
+        "http": 200,
+        "bytes": 281807,
+        "sha256": "2b28e78433a8923b78bd7694371cf8071a0cd528e9a2e2d5d590f85f5fcb7600",
+        "pages": 2,
+        "copy": "vat-1986-71"
+      },
+      "1987/150": {
+        "url": "https://www.legislation.gov.uk/uksi/1987/150/made/data.xml",
+        "observed": "2026-12-20T13:34:09+00:00",
+        "http": 200,
+        "bytes": 13775,
+        "sha256": "e1aeec2b734ceb819cc9dd2bad8ed8b3f4bb5cf45895130ba5d26d6e29e8b868",
+        "file": "1987-150.xml.gz"
+      },
+      "1987/1916": {
+        "url": "https://www.legislation.gov.uk/uksi/1987/1916/made/data.xml",
+        "observed": "2026-12-20T13:35:02+00:00",
+        "http": 200,
+        "bytes": 29424,
+        "sha256": "3a8141dd268e2f90f717307802a77012d4d400537d2e6aedab93fb676420442c",
+        "file": "1987-1916.xml.gz"
+      },
+      "1987/510": {
+        "url": "https://www.legislation.gov.uk/uksi/1987/510/made/data.xml",
+        "observed": "2026-12-20T13:34:35+00:00",
+        "http": 200,
+        "bytes": 37998,
+        "sha256": "5f9c899c6586f2831213e52735a57d576de02b23c13842bc4f134e26846d2cb1",
+        "file": "1987-510.xml.gz"
+      },
+      "1988/2083": {
+        "url": "https://www.legislation.gov.uk/uksi/1988/2083/made/data.xml",
+        "observed": "2026-12-20T13:35:26+00:00",
+        "http": 200,
+        "bytes": 12515,
+        "sha256": "5f24417b3c21bed2f63983ec0b5d705b32cb67489632c30ce4d52a77eaa30231",
+        "file": "1988-2083.xml.gz"
+      },
+      "1988/2108": {
+        "url": "https://www.legislation.gov.uk/uksi/1988/2108/made/data.xml",
+        "observed": "2026-12-20T13:36:11+00:00",
+        "http": 200,
+        "bytes": 25963,
+        "sha256": "35852190b42e07c4ce95b4824f25e5dfeccd894087cba222434eb6f713ad28db",
+        "file": "1988-2108.xml.gz"
+      },
+      "1989/1132": {
+        "url": "https://www.legislation.gov.uk/uksi/1989/1132/made/data.xml",
+        "observed": "2026-12-20T13:36:36+00:00",
+        "http": 200,
+        "bytes": 21342,
+        "sha256": "5438d700201ba735e4596fdbb479621219b9048c6cb0b3e1f31784d9de36bf0c",
+        "file": "1989-1132.xml.gz"
+      },
+      "1989/1302": {
+        "url": "https://www.legislation.gov.uk/uksi/1989/1302/made/data.xml",
+        "observed": "2026-12-20T13:37:12+00:00",
+        "http": 200,
+        "bytes": 15731,
+        "sha256": "e819887344cf55d70d4c7943e948809fde774ca60fdce1323205bf79a1d00e1a",
+        "file": "1989-1302.xml.gz"
+      },
+      "1989/2256": {
+        "url": "https://www.legislation.gov.uk/uksi/1989/2256/made/data.xml",
+        "observed": "2026-12-20T13:37:18+00:00",
+        "http": 200,
+        "bytes": 18501,
+        "sha256": "535584bfd68ce8087a430c144fe320349f9949b0ee962eee51876749ef1e1c47",
+        "file": "1989-2256.xml.gz"
+      },
+      "1989/2355": {
+        "url": "https://www.legislation.gov.uk/uksi/1989/2355/made/data.xml",
+        "observed": "2026-12-20T13:37:32+00:00",
+        "http": 200,
+        "bytes": 39168,
+        "sha256": "457833bc306ce09c3c69f4a5bf9e35e1e70cc223864ab33e7d1f5a4c8d352f7f",
+        "file": "1989-2355.xml.gz"
+      },
+      "1991/1332": {
+        "url": "https://www.legislation.gov.uk/uksi/1991/1332/made/data.xml",
+        "observed": "2026-12-20T13:39:11+00:00",
+        "http": 200,
+        "bytes": 17556,
+        "sha256": "11fb4aa98813a087f440169aa51ee6c2f791d2eccebe2720d6df61c7bcc5d012",
+        "file": "1991-1332.xml.gz"
+      },
+      "1991/2312": {
+        "url": "https://www.legislation.gov.uk/uksi/1991/2312/made/data.xht",
+        "observed": "2026-12-20T13:36:14+00:00",
+        "http": 200,
+        "bytes": 9595,
+        "sha256": "de16417f0a6f3305a428ae881c3b418744a25136c17c9c2f6455bba7626bcdd2",
+        "file": "1991-2312.xhtml.gz"
+      },
+      "1991/691": {
+        "url": "https://www.legislation.gov.uk/uksi/1991/691/made/data.xml",
+        "observed": "2026-12-20T13:38:11+00:00",
+        "http": 200,
+        "bytes": 9951,
+        "sha256": "08a3c8597cfe26e203ac874b2f9c452c3960dca7a53fa9db64796883cba41074",
+        "file": "1991-691.xml.gz"
+      },
+      "1992/1617": {
+        "url": "https://www.legislation.gov.uk/uksi/1992/1617/made/data.xml",
+        "observed": "2026-12-20T13:35:38+00:00",
+        "http": 200,
+        "bytes": 11281,
+        "sha256": "e958fa60fe2ac82db85c35c25c0ca18184f924a102f42d3e4b9d9d9837bd1f7b",
+        "file": "1992-1617.xml.gz"
+      },
+      "1992/2868": {
+        "url": "https://www.legislation.gov.uk/uksi/1992/2868/made/data.xht",
+        "observed": "2026-12-20T13:36:15+00:00",
+        "http": 200,
+        "bytes": 4049,
+        "sha256": "be432ba37d40971d7dae32f8dca9f542b1667366a250f2f25114853088e2b62c",
+        "file": "1992-2868.xhtml.gz"
+      },
+      "1992/3102": {
+        "url": "https://www.legislation.gov.uk/uksi/1992/3102/made/data.xml",
+        "observed": "2026-12-20T13:41:59+00:00",
+        "http": 200,
+        "bytes": 162670,
+        "sha256": "46112954da78f6195c9db489fe0320a961071e839f201be01608d3b681d70d48",
+        "file": "1992-3102.xml.gz"
+      },
+      "1992/645": {
+        "url": "https://www.legislation.gov.uk/uksi/1992/645/made/data.xml",
+        "observed": "2026-12-20T13:39:35+00:00",
+        "http": 200,
+        "bytes": 49245,
+        "sha256": "285542d7ac770d32e21b8e97af0df7c6ff612fb7f1f609eabd96da6f719fd2cc",
+        "file": "1992-645.xml.gz"
+      },
+      "1993/119": {
+        "url": "https://www.legislation.gov.uk/uksi/1993/119/made/data.xml",
+        "observed": "2026-12-20T13:41:04+00:00",
+        "http": 200,
+        "bytes": 13639,
+        "sha256": "1939b4e3ed0dfde963bfd939310460b71ef5d645701711c8eac0349441b99f8d",
+        "file": "1993-119.xml.gz"
+      },
+      "1993/1224": {
+        "url": "https://www.legislation.gov.uk/uksi/1993/1224/made/data.xml",
+        "observed": "2026-12-20T13:42:05+00:00",
+        "http": 200,
+        "bytes": 13699,
+        "sha256": "d3fe263a3f4138e55ea9e999eb27a2b8c2968c5f66e5a43e2c6da73c8879988f",
+        "file": "1993-1224.xml.gz"
+      },
+      "1993/1639": {
+        "url": "https://www.legislation.gov.uk/uksi/1993/1639/made/data.xml",
+        "observed": "2026-12-20T13:42:36+00:00",
+        "http": 200,
+        "bytes": 20667,
+        "sha256": "1e4b8af34adf14e6c2f9f023a310cfe4a68e4caa85b693988b44875faef9a4de",
+        "file": "1993-1639.xml.gz"
+      },
+      "1993/1941": {
+        "url": "https://www.legislation.gov.uk/uksi/1993/1941/made/data.xml",
+        "observed": "2026-12-20T13:42:53+00:00",
+        "http": 200,
+        "bytes": 30373,
+        "sha256": "43110faae96a5f9dd4a0e7e772cfa9e3286f270f56caaf26a80210a586c9c378",
+        "file": "1993-1941.xml.gz"
+      },
+      "1993/3027": {
+        "url": "https://www.legislation.gov.uk/uksi/1993/3027/made/data.xml",
+        "observed": "2026-12-20T13:43:03+00:00",
+        "http": 200,
+        "bytes": 25734,
+        "sha256": "6d492d27785373d45b1e7f3ca7b8468e757830f3a84c8c68c0ba83f38dc5c031",
+        "file": "1993-3027.xml.gz"
+      },
+      "1993/764": {
+        "url": "https://www.legislation.gov.uk/uksi/1993/764/made/data.xml",
+        "observed": "2026-12-20T13:41:58+00:00",
+        "http": 200,
+        "bytes": 12507,
+        "sha256": "28c0bfee4e891b638b4f65c683079560cacdb64ba33c87a321e5df29d6862d77",
+        "file": "1993-764.xml.gz"
+      },
+      "1993/856": {
+        "url": "https://www.legislation.gov.uk/uksi/1993/856/made/data.xht",
+        "observed": "2026-12-20T13:42:59+00:00",
+        "http": 200,
+        "bytes": 6330,
+        "sha256": "4080c0375a8314a24b61b1b35c8758f1052d1fcf7a6603b8c451f865f17c9ba1",
+        "file": "1993-856.xhtml.gz"
+      },
+      "1994/3015": {
+        "url": "https://www.legislation.gov.uk/uksi/1994/3015/made/data.xml",
+        "observed": "2026-12-20T13:35:45+00:00",
+        "http": 200,
+        "bytes": 20958,
+        "sha256": "8ac78b714f927e08a23337d4e62323be991a771dfdb38fcd87aba9c5302efc80",
+        "file": "1994-3015.xml.gz"
+      },
+      "1995/1069": {
+        "url": "https://www.legislation.gov.uk/uksi/1995/1069/made/data.xml",
+        "observed": "2026-12-20T13:35:58+00:00",
+        "http": 200,
+        "bytes": 15704,
+        "sha256": "db53e616f5ee26303ae269a00affe16147164efae960508263fb4a66ba8595b6",
+        "file": "1995-1069.xml.gz"
+      },
+      "1995/1280": {
+        "url": "https://www.legislation.gov.uk/uksi/1995/1280/made/data.xml",
+        "observed": "2026-12-20T13:36:04+00:00",
+        "http": 200,
+        "bytes": 15255,
+        "sha256": "80b363343bd7223f5dbe445faa0caca8994073f34d94c5fb464158970f4f98db",
+        "file": "1995-1280.xml.gz"
+      },
+      "1995/152": {
+        "url": "https://www.legislation.gov.uk/uksi/1995/152/made/data.xml",
+        "observed": "2026-12-20T13:35:54+00:00",
+        "http": 200,
+        "bytes": 22612,
+        "sha256": "5067441f8d6141008fef4aefe7bd5928a4f98f72d6831d29894744c4cf90f5e9",
+        "file": "1995-152.xml.gz"
+      },
+      "1995/913": {
+        "url": "https://www.legislation.gov.uk/uksi/1995/913/made/data.xml",
+        "observed": "2026-12-20T13:36:36+00:00",
+        "http": 200,
+        "bytes": 12626,
+        "sha256": "f71694def48a942d710631c35b60bfb51562f458ad867de79ea29a65c7331411",
+        "file": "1995-913.xml.gz"
+      },
+      "commencement": {
+        "url": "https://www.legislation.gov.uk/uksi/1995/2518/regulation/1/made/data.xht",
+        "observed": "2026-12-20T13:39:15+00:00",
+        "http": 200,
+        "bytes": 593,
+        "sha256": "fab2c63d3cfef6eb71f1a93a86f1e41afcccdea1595ceb3739c2a9463526542b",
+        "file": "commencement.xhtml.gz"
+      },
+      "printed": {
+        "url": "https://www.legislation.gov.uk/uksi/1989/1132/pdfs/uksi_19891132_en.pdf",
+        "observed": "2026-12-20T13:39:00+00:00",
+        "http": 200,
+        "bytes": 284457,
+        "sha256": "d6f6184639850aa0609ab33534306b4ae127feb55c423f7f2b0f2ff8aea05a65",
+        "pages": 3,
+        "copy": "vat89-print"
+      },
+      "revocation": {
+        "url": "https://www.legislation.gov.uk/uksi/1995/2518/regulation/3/made/data.xht",
+        "observed": "2026-12-20T13:39:51+00:00",
+        "http": 200,
+        "bytes": 1146,
+        "sha256": "6a84b1507c40ecf5215969a4873ec09fe44004014ecbc01e5e30e201d178ddb7",
+        "file": "revocation.xhtml.gz"
+      },
+      "schedules": {
+        "url": "https://www.legislation.gov.uk/uksi/1995/2518/schedules/made/data.xml",
+        "observed": "2026-12-20T13:35:19+00:00",
+        "http": 200,
+        "bytes": 291736,
+        "sha256": "8721dca90413e89a5cd053a2e598a00794dd058b0a7fa06d639a523beab4cc51",
+        "file": "schedules.xml.gz"
+      },
+      "successor": {
+        "url": "https://www.legislation.gov.uk/uksi/1995/2518/regulation/90/made/data.xht",
+        "observed": "2026-12-20T13:36:49+00:00",
+        "http": 200,
+        "bytes": 3117,
+        "sha256": "c2090cadb6a071aff17e6331058404e89f6a0ca29b1843abe0144789a49e9374",
+        "file": "successor.xhtml.gz"
+      },
+      "title_search": {
+        "url": "https://www.legislation.gov.uk/uksi/data.feed?title=Value%20Added%20Tax%20%28General%29&results-count=100",
+        "observed": "2026-12-20T13:35:02+00:00",
+        "http": 200,
+        "bytes": 184393,
+        "sha256": "e0a778342124cc51712a0e99036b6e08c32c9cabd106a4dde069c68703adb931",
+        "file": "title_search.atom.gz"
+      }
+    },
+    "other_requests": [
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1995/2518/made/data.xml",
+        "observed": "2026-12-20T13:32:23+00:00",
+        "http": 500,
+        "bytes": 12391,
+        "sha256": "b740f1928ae210579493107c022c8d14cfb8eeb0fde40e5fe128b22d0ec76b62"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1995/2518/pdfs/uksi_19952518_en.pdf",
+        "observed": "2026-12-20T13:32:41+00:00",
+        "http": 404,
+        "bytes": 12243,
+        "sha256": "8d7de3be28241ce79361025b8980b18c94d260f29637bf9c4ba31a9fdc05fa2e"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1992/2868/made/data.xml",
+        "observed": "2026-12-20T13:35:08+00:00",
+        "http": 500,
+        "bytes": 12391,
+        "sha256": "25c0d47191fa300636774f6369140bf546f7e099f1ba85527c223d7b24b14971"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1995/2518/regulation/90/made/data.xml",
+        "observed": "2026-12-20T13:35:08+00:00",
+        "http": 500,
+        "bytes": 12405,
+        "sha256": "11022c48757d78abab3a1a5c5a0cc6694e0d0a56a1f1991c44315e4e081d45a0"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1991/2312/made/data.xml",
+        "observed": "2026-12-20T13:35:41+00:00",
+        "http": 500,
+        "bytes": 12391,
+        "sha256": "2e9d16a832f58d05e51d9d2cb12afb944d2160bfdecda5501d9762824b9cce7e"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1992/2868/made/data.xml",
+        "observed": "2026-12-20T13:35:53+00:00",
+        "http": 500,
+        "bytes": 12391,
+        "sha256": "25c0d47191fa300636774f6369140bf546f7e099f1ba85527c223d7b24b14971"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1992/3102/made/data.xml",
+        "observed": "2026-12-20T13:40:37+00:00",
+        "http": 504,
+        "bytes": 132,
+        "sha256": "ac3d2ee82ed9f1e9c9550e5de29c9e0b059296ffd1c5e1b28e2c1ac7d9a7ca66"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1992/3102/made/data.xht",
+        "observed": "2026-12-20T13:41:35+00:00",
+        "http": 500,
+        "bytes": 12391,
+        "sha256": "ff156dfb2fb3f7318f3ccfb176fc43be68d71cf3a8cbb8d3134cc0c4fb5f9693"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1992/3102/pdfs/uksi_19923102_en.pdf",
+        "observed": "2026-12-20T13:41:51+00:00",
+        "http": 404,
+        "bytes": 12243,
+        "sha256": "8d7de3be28241ce79361025b8980b18c94d260f29637bf9c4ba31a9fdc05fa2e"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1993/856/made/data.xml",
+        "observed": "2026-12-20T13:42:02+00:00",
+        "http": 502,
+        "bytes": 122,
+        "sha256": "880c929020d4b79bf1995656d21d9a6859aab3a9460f941eb0b1a6e5502ee4cc"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1993/1639/made/data.xml",
+        "observed": "2026-12-20T13:42:08+00:00",
+        "http": 502,
+        "bytes": 122,
+        "sha256": "880c929020d4b79bf1995656d21d9a6859aab3a9460f941eb0b1a6e5502ee4cc"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1993/1941/made/data.xml",
+        "observed": "2026-12-20T13:42:12+00:00",
+        "http": 502,
+        "bytes": 122,
+        "sha256": "880c929020d4b79bf1995656d21d9a6859aab3a9460f941eb0b1a6e5502ee4cc"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1992/3102/body/made/data.xml",
+        "observed": "2026-12-20T13:42:51+00:00",
+        "http": 504,
+        "bytes": 132,
+        "sha256": "ac3d2ee82ed9f1e9c9550e5de29c9e0b059296ffd1c5e1b28e2c1ac7d9a7ca66"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/1993/856/made/data.xml",
+        "observed": "2026-12-20T13:42:52+00:00",
+        "http": 500,
+        "bytes": 12390,
+        "sha256": "7516ba30e39311131875d99206e1edfe5519aad8cbbf15f65ed1c5b6c4e716fb"
+      }
+    ]
+  }
+}

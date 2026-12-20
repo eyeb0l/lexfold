@@ -1,0 +1,34 @@
+.holdings {
+  margin:2rem 0 2.65rem; padding:1.4rem 0 0; border-block:2px solid var(--green);
+  color:var(--text); font:435 1rem/1.55 var(--body); font-variant-numeric:tabular-nums;
+  container-type:inline-size;
+}
+.holdings figcaption { margin:0 0 .85rem; font:565 clamp(1.65rem,3vw,2rem)/1.2 var(--serif); }
+.holdings fieldset { padding:0; margin:1rem 0 0; border:0; min-width:0; }
+.holdings legend { padding:0; margin-bottom:.5rem; font-weight:600; }
+.holdings label { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:.45rem; padding:.5rem 0; border-top:1px solid var(--line); }
+.holdings b { margin-right:.5rem; color:var(--green); }
+.holdings button { min-height:2.75rem; color:var(--green); text-decoration:underline; text-underline-offset:.2em; }
+.holdings button:hover { color:var(--ruby); }
+.counted-flats { display:grid; grid-template-columns:repeat(5,1fr); gap:.25rem; margin:1rem 0; }
+.counted-flats>div { display:flex; flex-direction:column; padding:.7rem .55rem; gap:.35rem; border-top:3px solid var(--rule); background:var(--faint); }
+.counted-flats span, .counted-flats small { font-size:.875rem; line-height:1.35; }
+.counted-flats strong { flex:1; font-size:1rem; line-height:1.3; }
+.counted-flats .credited { color:var(--deep); border-color:var(--green); background:var(--sage); }
+.counted-flats .uncertain { border-color:var(--ruby); border-top-style:dashed; color:var(--ruby); }
+.counted-flats .credited small { font-weight:630; }
+.holdings [role=status] { display:grid; gap:.28rem; margin:1.35rem 0 1rem; }
+.holdings [role=status] ul { margin:.4rem 0; padding-inline-start:1.35rem; }
+.holdings [role=status] strong { color:var(--deep); font:570 1.5rem/1.2 var(--serif); }
+.holdings p:last-child { font-size:.92rem; color:var(--muted); }
+@container (max-width:34rem) {
+  .counted-flats { grid-template-columns:1fr; }
+  .counted-flats>div { flex-direction:row; align-items:baseline; gap:.55rem; padding:.6rem; border:0; border-left:3px solid var(--rule); }
+  .counted-flats .uncertain { border-width:0 0 0 3px; border-left-style:dashed; }
+  .counted-flats small { text-align:right; max-width:30%; }
+  .holdings label { grid-template-columns:1fr; gap:.35rem; padding:.65rem 0; }
+}
+@media print {
+  .holdings button { display:none; }
+  .holdings fieldset, .counted-flats, .holdings [role=status] { break-inside:avoid; }
+}

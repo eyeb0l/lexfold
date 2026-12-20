@@ -11,30 +11,30 @@ The [intersection](../intersection/results.json) contains 57 judgments on which 
 3. Use [the case key](key.json) to find `2024-2` in [the later readings](later.json). [The Polar, paragraphs 41–42](https://supremecourt.uk/uploads/uksc_2022_0009_judgment_d71917e30c.pdf#page=13) addresses the presumption. The later court can describe it as an aside even though the earlier court gave a second reason for its result.
 4. Keep the original difference. A reviewer should assess the role of the precise proposition in the earlier reasoning separately from the use of the clause. Save that review and its reasons in a new file.
 
-## What to check next
+## Earlier texts missing on the first pass
 
 The [earlier instructions](protocol.md) and [later criteria](comparison.md) distinguish a reader’s judgement about the earlier court, the Supreme Court’s account of it and the Supreme Court’s use of its own answer. Fourteen searches recorded possible exposure to later material. The prompts were framed after the later decisions had been read. The readers share a model family.
 
-A first return reporting an original text is a lead for a second reader. The 16 rows marked `unseen` have no verified original in this exercise. The prompts identify the intended targets and the returns describe search limits, variant citations and secondary leads. A librarian can work from this list without guessing which later passage prompted the search.
+A first return reporting an original text is a lead for a second reader. The first returns left 16 rows marked `unseen`. The [15 December review](review/README.md) checks the insurance question separately and recovers nine of the 16 sets of reasons. The last column below belongs to that review. The prompts identify the intended targets and the returns describe search limits, variant citations and secondary leads. A librarian can work from this list without guessing which later passage prompted the search.
 
-| Return | Earlier authority as requested | Later UKSC citation |
-| --- | --- | --- |
-| elm-8 | The Guildford | [2024] UKSC 6 |
-| elm-4 | R (DR) v Mersey Care NHS Trust | [2024] UKSC 7 |
-| ash-15 | Zagrean v Romania | [2024] UKSC 9 |
-| ash-1 | R (Mooyer) v Personal Investment Authority Ombudsman Bureau | [2024] UKSC 31 |
-| ash-5 | OLL v Secretary of State for Transport | [2024] UKSC 33 |
-| ash-14 | Rambler Cycle v P & O Navigation | [2024] UKSC 38 |
-| oak-8 | In re Kooperman | [2024] UKSC 39 |
-| elm-16 | B J Rice & Associates v Customs and Excise Commissioners | [2025] UKSC 34 |
-| ash-13 | Abacha (No 3) | [2025] UKSC 39 |
-| ash-16 | Clunis v Camden and Islington Health Authority | [2026] UKSC 2 |
-| ash-4 | Croke v Wiseman | [2026] UKSC 5 |
-| oak-14 | Re Priory Garage (Walthamstow) | [2026] UKSC 6 |
-| elm-3 | Tethyan Copper v Pakistan, BVI High Court | [2026] UKSC 9 |
-| ash-11 | McMenemy v Capita Business Services | [2026] UKSC 30 |
-| ash-12 | McLaren Murdoch & Hamilton v The Abercromby Motor Group | [2026] UKSC 33 |
-| oak-15 | Batchelor v Marlow | [2026] UKSC 38 |
+| Return | Earlier authority as requested | Later UKSC citation | Follow-up |
+| --- | --- | --- | --- |
+| elm-8 | The Guildford | [2024] UKSC 6 | Printed report |
+| elm-4 | R (DR) v Mersey Care NHS Trust | [2024] UKSC 7 | Transcription |
+| ash-15 | Zagrean v Romania | [2024] UKSC 9 | Court text |
+| ash-1 | R (Mooyer) v Personal Investment Authority Ombudsman Bureau | [2024] UKSC 31 | Open |
+| ash-5 | OLL v Secretary of State for Transport | [2024] UKSC 33 | Open |
+| ash-14 | Rambler Cycle v P & O Navigation | [2024] UKSC 38 | Printed report |
+| oak-8 | In re Kooperman | [2024] UKSC 39 | Order only |
+| elm-16 | B J Rice & Associates v Customs and Excise Commissioners | [2025] UKSC 34 | Open |
+| ash-13 | Abacha (No 3) | [2025] UKSC 39 | Open |
+| ash-16 | Clunis v Camden and Islington Health Authority | [2026] UKSC 2 | Transcription |
+| ash-4 | Croke v Wiseman | [2026] UKSC 5 | Open |
+| oak-14 | Re Priory Garage (Walthamstow) | [2026] UKSC 6 | Open |
+| elm-3 | Tethyan Copper v Pakistan, BVI High Court | [2026] UKSC 9 | Court text |
+| ash-11 | McMenemy v Capita Business Services | [2026] UKSC 30 | Court text |
+| ash-12 | McLaren Murdoch & Hamilton v The Abercromby Motor Group | [2026] UKSC 33 | Court text |
+| oak-15 | Batchelor v Marlow | [2026] UKSC 38 | Transcription |
 
 ## Replay
 

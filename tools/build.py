@@ -41,6 +41,32 @@ ACCESS = {
 }
 
 
+def outstanding_pages(retries, followups):
+    """Attach each failed PDF count once, including files cited by another edition."""
+    records = {}
+    for response in retries["documents"]:
+        url = response["url"]
+        key, label = url, None
+        if key not in followups:
+            # A report or comparison can cite an adjacent edition. Keep its
+            # actual label so the page is not attributed to the host record.
+            evidence = sorted((key, ref["label"]) for key, note in followups.items()
+                              for ref in note["evidence"] if ref["url"].split("#")[0] == url)
+            if not evidence:
+                raise ValueError("Unmatched page check " + url)
+            key, label = evidence[0]
+        route = None
+        if url.startswith("https://eur-lex.europa.eu/"):
+            route = ("twentyfive.html", "Check the alternative official reports")
+        elif url.startswith("https://www.find-tender.service.gov.uk/"):
+            route = ("corrections.html", "Compare the official data releases")
+        bill = retries["bill"]
+        note = bill["finding"] if bill["url"].split("#")[0] == url else None
+        records.setdefault(key, []).append(dict(url=url, label=label, pages=response["wanted"],
+                                                route=route, note=note))
+    return records
+
+
 def source_pages(pub, registry, chapters, areas, items):
     access=read(ROOT/"docs/source-access.json")
     receipts={r["url"]:r for r in access["sources"]}
@@ -48,6 +74,10 @@ def source_pages(pub, registry, chapters, areas, items):
     followups={r["url"]:r for r in checks}
     if len(followups)!=len(checks) or not followups.keys()<=receipts.keys():
         raise ValueError("Check source addresses for the follow-up readings")
+    retries=read(RESEARCH/"verification/pinpoints/retries.json")
+    missing=outstanding_pages(retries, followups)
+    if not missing.keys() <= registry.keys():
+        raise ValueError("Missing source record for PDF page check")
     links={a["name"]:(url(area_id(a["name"])),a["name"]) for a in areas}
     links.update({k:(url(k),v["title"]) for k,v in chapters.items()})
     links.update({k:(url(k),k) for k in items})
@@ -92,6 +122,7 @@ def source_pages(pub, registry, chapters, areas, items):
         date=(receipt.get("checked_utc") or access["checked_utc"])[:10] if receipt else None
         path=receipt.get("archive","") if receipt else ""
         entry=dict(ref,receipt=receipt, access=status, date=full_date(date) if date else "",
+                   missing=missing.get(ref["url"], []),
                    review=note,archive_name=archive_for(path),
                    uses=uses,host=ref["publisherHost"].removeprefix("www."),search=search)
         entries.append(entry)
@@ -100,9 +131,10 @@ def source_pages(pub, registry, chapters, areas, items):
     for field,key,title in (("kind","kind","Type"),("access","check","Access check")):
         options.append((key,title,[(v,v) for v in sorted({r[field] for r in entries})]))
     methods=sorted({(r["outcome"],r["label"]) for r in checks},key=lambda pair:pair[1])
-    options.append(("reading","Follow-up", [("any","All follow-ups")]+methods))
+    options.append(("reading","Follow-up", [("any","All follow-ups"),("pdf","PDF page count outstanding")]+methods))
     pub.page("sources",ROUTES["sources"],"sources",items=sorted(entries,key=lambda e:e["title"].casefold()),options=options,
-             reviewed=len(checks),
+             reviewed=len(checks), retried=full_date(retries["date"]),
+             page_count=sum(len(r["wanted"]) for r in retries["documents"]),
              description="Search the evidence and access checks for the legislative studies, cases and proposals.")
 
 

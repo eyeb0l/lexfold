@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
 import field_sheets
+import field_revision
+from editions import check_text
 
 BASE = ROOT / "research/fieldwork"
 
@@ -183,6 +185,100 @@ class Masters(unittest.TestCase):
                 (path / "assurance.json").write_text(json.dumps(register))
                 with self.assertRaisesRegex(ValueError, "Wrong prompt for a2"):
                     field_sheets.documents()
+
+
+class ThirdEdition(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        packets = field_revision.kits()
+        cls.prepared = packets[field_revision.STUDY_PACK]
+        cls.review = packets[field_revision.REVIEW_PACK]
+        cls.pages = {name: Sheet(data.decode()) for name, data in cls.prepared.items() if name.endswith(".html")}
+
+    def test_independent_brief(self):
+        self.assertEqual(set(self.review), {"brief.md", "return.csv"})
+        self.assertFalse(set(self.prepared) & set(self.review))
+        brief = self.review["brief.md"].decode()
+        files = [row["id"] for row in json.loads(read("v3/cases.json"))["cases"]]
+        self.assertEqual(re.findall(r"^## ([AB][1-8])$", brief, re.M), files)
+        self.assertEqual(self.review["return.csv"].decode().splitlines()[1:], [k+","*8 for k in files])
+        self.assertEqual(len(re.findall("https://www.legislation.gov.uk/", brief)), 4)
+        self.assertNotIn("ECFI", brief)
+        for file in files:
+            doc = self.pages[f"reader/{file[0].lower()}/{file.lower()}.html"]
+            text = words(brief.split("## "+file+"\n")[1].split("## ")[0])
+            self.assertIn(text, doc.text)
+
+    def test_figures_survive_printing_in_order(self):
+        name = "reader/a/a1.html"
+        master = self.prepared[name].decode()
+        text = self.pages[name].text
+        self.assertIn("£4,000", text)
+        self.assertIn("£3,000", text)
+        check_text(name, master, [text.replace(" ", "\n")])
+        swapped = text.replace("£4,000", "£X").replace("£3,000", "£4,000").replace("£X", "£3,000")
+        for altered in (text.replace("£4,000", ""), text.replace("£3,000", "£3,001"),
+                        swapped, text + "£3,000"):
+            with self.assertRaisesRegex(ValueError, "Printed text differs"):
+                check_text(name, master, [altered])
+
+    def test_folios_and_section_starts(self):
+        html = '<main><h1>First</h1><ol><li>Test</li></ol><h2 class="start">Second</h2></main>'
+        pages = ["1/2 TX-01 · Version 3 · Practice First 1. Test", "2/2 TX-01 · Version 3 · Practice Second"]
+        check_text("staff/practice.html", html, pages)
+        for bad in (pages[::-1], [pages[0].replace("1/2", "2/2"), pages[1]],
+                    [pages[0] + "Second", pages[1].replace("Second", "")]):
+            with self.assertRaisesRegex(ValueError, "Printed text differs"):
+                check_text("staff/practice.html", html, bad)
+        check_text("staff/agreement.html", "<main>Terms<h2>Choices</h2></main>", ["Terms", "Choices"])
+
+    def test_isolated_and_repeatable(self):
+        self.assertEqual(len(self.pages), 30)
+        self.assertEqual(self.prepared, field_revision.kits()[field_revision.STUDY_PACK])
+        for name, page in self.pages.items():
+            with self.subTest(name=name):
+                self.assertEqual(page.attributes("html"), [{"lang": "en-GB"}])
+                self.assertFalse(any(tag in {"a", "link", "img", "iframe", "nav", "script", "form", "object"}
+                                     or "src" in attrs or "href" in attrs for tag, attrs in page.tags))
+                self.assertIn(b"default-src 'none'", self.prepared[name])
+                self.assertNotIn(b"Version 2", self.prepared[name])
+                self.assertNotIn("____", page.text)
+                self.assertNotIn("http", page.text.lower())
+                if name.startswith("reader/"):
+                    self.assertNotIn("slot", page.text.lower())
+
+    def test_no_routing_or_answers(self):
+        readers = {k: v for k, v in self.pages.items() if k.startswith("reader/")}
+        self.assertEqual(len(readers), 20)
+        for name, page in readers.items():
+            if name != "reader/card.html":
+                self.assertNotIn("card", page.text.lower())
+            if re.search(r"/[ab][1-8]\.html$", name):
+                self.assertEqual(set(re.findall(r"\b[AB][1-8]\b", page.text)), {PurePosixPath(name).stem.upper()})
+                self.assertIn("TX-01 · v3", page.text)
+                self.assertEqual(len(page.attributes("input")), 3)
+                self.assertEqual(page.textboxes(), ["Packet code", "Decision", "Working and sources",
+                                                    "Further working", "Checks needed"])
+                self.assertNotRegex(page.text.lower(), r"\b(hold|key|sheet|unseen|block|guide|claimant|staff)\b")
+
+    def test_staff_records(self):
+        for role, cols, rows in (("organiser", 5, 4), ("facilitator", 5, 8), ("assessor", 7, 8)):
+            record = self.pages[f"staff/records/{role}.html"]
+            self.assertEqual(len(record.attributes("td")), rows * cols)
+            self.assertEqual(len(record.textboxes()), len(set(record.textboxes())))
+        self.assertEqual(len(self.pages["staff/agreement.html"].textboxes()), 8)
+
+    def test_frozen_documents(self):
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp)
+            seal = json.loads(read("v3/seal.json"))
+            seal["sha256"] = {"intro.md": seal["sha256"]["intro.md"]}
+            seal["results"] = {}
+            (path/"seal.json").write_text(json.dumps(seal))
+            (path/"intro.md").write_text(read("v3/intro.md").replace("2024–25", "2025–26"))
+            with patch.object(field_revision, "SOURCE", path):
+                with self.assertRaisesRegex(ValueError, "Changed TX-01 v3 material intro"):
+                    field_revision.checked()
 
 
 if __name__ == "__main__":

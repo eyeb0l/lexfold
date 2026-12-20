@@ -3,19 +3,18 @@
 "use strict";
 const {selected,launch,reader,visit,fontsReady,report} = require("./browser-kit.cjs");
 const fs = require("node:fs");
-const axe = require("axe-core");
+const {inspect,tags,version} = require("./accessible.cjs");
 const engine = process.argv[2] || "chromium";
 const widths = (process.env.LEXFOLD_WIDTHS || "320,390,820,1280").split(",").map(Number);
 const accessible = process.argv.includes("--axe");
 const scripting = !process.argv.includes("--no-js");
 const opened = process.argv.includes("--expanded");
-const tags = ["wcag2a","wcag2aa","wcag21a","wcag21aa","wcag22aa"];
 
 async function run() {
   const errors=[];
   const browser=await launch(engine);
   const results={engine,version:browser.version(),scripting,widths,expanded:opened,pages:0,views:0,
-    audit:accessible?{axe:axe.version,tags,automated:0,needsReview:{}}:null,errors};
+    audit:accessible?{axe:version,tags,automated:0,needsReview:{}}:null,errors};
   const queue=selected.slice();
   if(!scripting && accessible) throw Error("Use --axe on a script-enabled run");
   try {
@@ -47,35 +46,7 @@ async function run() {
             results.views++;
             if(info.over>1 || info.wc!==1 || info.font.length || info.broken.length) errors.push([name,width,"layout",info]);
             if(accessible) {
-              if(!await page.evaluate(()=>Boolean(window.axe))) await page.evaluate(axe.source);
-              const checked=await page.evaluate(async tags=>{
-                // No cross-origin requests for a second copy of the local CSS.
-                // axe still uses computed styles and the rendered DOM.
-                const r=await axe.run(document,{preload:false,runOnly:{type:"tag",values:tags},
-                  resultTypes:["violations","incomplete"]});
-                const summarise=items=>items.map(v=>({id:v.id,n:v.nodes.length,
-                  example:v.nodes[0].target,targets:v.nodes.map(n=>n.target),
-                  reason:v.nodes[0].failureSummary?.slice(0,330)}));
-                const issues=summarise(r.violations);
-                const manual=summarise(r.incomplete.filter(check=>check.id!=="color-contrast"));
-                // A scrollable table can put a cell across the viewport edge.
-                // Retest these cells in view, without changing any of the styles.
-                const contrast=r.incomplete.find(check=>check.id==="color-contrast");
-                let retested=0;
-                for(const node of contrast?.nodes||[]) {
-                  const item=document.querySelector(node.target[0]);
-                  if(!item) throw Error("Missing contrast target "+node.target[0]);
-                  item.scrollIntoView({block:"center",inline:"center",behavior:"instant"});
-                  const retest=await axe.run(item,{preload:false,runOnly:["color-contrast"]});
-                  issues.push(...summarise(retest.violations));
-                  manual.push(...summarise(retest.incomplete));
-                  if(!retest.passes.length && !retest.violations.length && !retest.incomplete.length) {
-                    manual.push({id:"color-contrast",n:1,example:node.target,reason:"No positive result after scrolling"});
-                  }
-                  retested++;
-                }
-                return {issues,manual,retested};
-              },tags);
+              const checked=await inspect(page);
               results.audit.automated++;
               if(checked.retested) (results.audit.retestedInView||=[]).push([name,width,checked.retested]);
               if(checked.issues.length) errors.push([name,width,"axe",checked.issues]);

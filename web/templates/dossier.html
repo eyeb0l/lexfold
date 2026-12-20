@@ -7,6 +7,13 @@
     <div class="identity">{{ item.id }}<span>{{ g.scope }}</span><span>Reviewed {{ edition }}</span></div>
     <h1>{{ g.question }}</h1>
     <p class="standfirst">{{ g.answer }}</p>
+    {% if deposit %}
+    <div id="deposit-dates">
+      <p><strong>Received on {{ deposit.received|date }}.</strong> Meet the scheme requirements by <strong>{{ deposit.periods.initial.last|date }}</strong> and give the tenant and any relevant person the information by <strong>{{ deposit.periods.information.last|date }}</strong>. A relevant person is someone who paid on the tenant’s behalf by arrangement with them.</p>
+      <p><a href="{{ deposit.sources.article }}">Article 5B(1) and (3)</a> govern the scheme. See <a href="{{ deposit.sources.information }}">paragraphs (5) and (6)(b)</a> for the information. <a href="{{ deposit.sources.amendment }}">Section 5 of the 2022 Act</a> changed both periods on <a href="{{ deposit.sources.order }}">{{ deposit.start|date }}</a>.</p>
+      <a class="more" href="comparison.html#{{ deposit.comparison }}">Check both dates and the former limits {{ icon('east',16) }}</a>
+    </div>
+    {% endif %}
     <p class="next-action"><a href="#priority">{{ stage.stage }}</a> {{ task.next }}</p>
   </header>
   <div class="reading-grid">

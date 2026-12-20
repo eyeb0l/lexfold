@@ -2,14 +2,22 @@
   <figcaption>Which answers did the files test?</figcaption>
   <p>Each row compares the amount left with £1,000. Each column compares it with a fifth of the assessment. Read “yes” as payments due before any reduction. Where two records conflict, count both possibilities.</p>
   <div class="case-controls" hidden>
-    <label><input type="checkbox" name="ordinary"> Exclude the two examples with a reduction claim</label>
+    <label class="case-series">Files
+      <select name="series">
+        <option value="original">Original · both forms together</option>
+        <option value="revised">Revised · either form alone</option>
+      </select>
+    </label>
+    <label><input type="checkbox" name="ordinary"> Exclude files with a reduction claim</label>
     <label><input type="checkbox" name="consistent"> Assume that improving either comparison alone can never turn a yes into a no</label>
   </div>
   <table>
     <caption>Is a payment due?</caption>
     <thead>
-      <tr><th rowspan="2" scope="col">Against<br>£1,000</th><th colspan="3" scope="colgroup">Against one fifth</th></tr>
-      <tr>{% for label in labels %}<th scope="col">{{ label }}</th>{% endfor %}</tr>
+      <tr>
+        <th scope="col">Against<br>£1,000</th>
+        {% for label in labels %}<th scope="col">{{ label }}{% if label == 'Equal' %} to{% endif %}<br>one fifth</th>{% endfor %}
+      </tr>
     </thead>
     <tbody>
     {% for label, row in grid %}
@@ -17,7 +25,7 @@
         <th scope="row">{{ label }}</th>
         {% for cell in row %}
         {% set count = cell.plain + cell.claims %}
-        <td data-plain="{{ cell.plain }}" data-claims="{{ cell.claims }}" data-due="{{ 1 if cell.answer else 0 }}"{% if not count %} class="untried"{% endif %}>
+        <td data-plain="{{ cell.plain }}" data-claims="{{ cell.claims }}" data-revised="{{ cell.revised }}" data-reductions="{{ cell.reductions }}" data-due="{{ 1 if cell.answer else 0 }}"{% if not count %} class="untried"{% endif %}>
           <strong>{% if count %}{{ 'Yes' if cell.answer else 'No' }}{% else %}Open{% endif %}</strong>
           <span>{{ count }} tests</span>
         </td>
@@ -38,7 +46,7 @@
       </label>
     {% endfor %}
     </div>
-    <button type="button">Restore the original files</button>
   </fieldset>
+  <button type="button" hidden>Restore the original files</button>
   <p class="field-limit">“Open” means both answers still fit. “Inferred” means the extra assumption settles a question that no file tested. These rules decide only whether payments are due. They say nothing about the amount to pay.</p>
 </figure>
